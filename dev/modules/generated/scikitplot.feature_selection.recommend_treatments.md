@@ -1,6 +1,6 @@
 # recommend\_treatments[#](#recommend-treatments "Link to this heading")
 
-scikitplot.feature\_selection.recommend\_treatments(**schema**, **\***, **rule=None**, **role='feature'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/feature_selection/_analysis.py#L358)[#](#scikitplot.feature_selection.recommend_treatments "Link to this definition")
+scikitplot.feature\_selection.recommend\_treatments(**schema**, **\***, **rule=None**, **role='feature'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_analysis.py#L360)[#](#scikitplot.feature_selection.recommend_treatments "Link to this definition")
 :   Recommend an ordered preprocessing chain per feature.
 
     Parameters:
@@ -18,12 +18,12 @@ scikitplot.feature\_selection.recommend\_treatments(**schema**, **\***, **rule=N
         :   Indexed by feature with `kind`, `steps` and `reasons` (tuples).
 
     Parameters:
-    :   * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema"))
-        * ****rule**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**FeatureSpec**](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")**]****,** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****]** **|** **None**)
-        * ****role**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection.FeatureSchema"))
+        * ****rule**** (**Callable****[****[**[**FeatureSpec**](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection.FeatureSpec")**]****,** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[****Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** **Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****]** **|** **None**)
+        * ****role**** (**Any**)
 
     Return type:
-    :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+    :   pd.DataFrame
 
     Examples
 

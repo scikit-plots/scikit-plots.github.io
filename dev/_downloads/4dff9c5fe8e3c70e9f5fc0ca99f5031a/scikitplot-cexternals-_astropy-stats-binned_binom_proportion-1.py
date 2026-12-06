@@ -35,7 +35,7 @@ np.random.seed(600)
 detected = binom.rvs(1, true_efficiency(mag))
 bins, binshw, p, perr = binned_binom_proportion(mag, detected, bins=20)
 plt.errorbar(bins, p, xerr=binshw, yerr=perr, ls='none', marker='o',
-            label='estimate')
+             label='estimate')
 X = np.linspace(20., 30., 1000)
 plt.plot(X, true_efficiency(X), label='true efficiency')
 plt.ylim(0., 1.)
@@ -75,7 +75,7 @@ detected = binom.rvs(1, true_efficiency(mag))
 bins, binshw, p, perr = binned_binom_proportion(mag, detected, bins=20,
                                                 interval='wald')
 plt.errorbar(bins, p, xerr=binshw, yerr=perr, ls='none', marker='o',
-            label='estimate')
+             label='estimate')
 X = np.linspace(20., 30., 1000)
 plt.plot(X, true_efficiency(X), label='true efficiency')
 plt.ylim(0., 1.)

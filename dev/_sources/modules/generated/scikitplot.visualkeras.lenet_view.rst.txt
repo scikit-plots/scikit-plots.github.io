@@ -1,0 +1,12 @@
+﻿lenet\_view
+===========
+
+.. function
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autofunction:: lenet_view
+
+.. minigallery:: scikitplot.visualkeras.lenet_view
+   :add-heading: Gallery examples
+   :heading-level: -

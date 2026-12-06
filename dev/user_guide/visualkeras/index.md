@@ -1,12 +1,12 @@
 # Keras architecture visualization[#](#keras-architecture-visualization "Link to this heading")
 
-`scikitplot.visualkeras` renders Keras/TensorFlow model structure as either a layered architecture diagram or a graph/connectivity diagram. It includes the vendored visualkeras behavior behind the Scikit-Plots namespace.
+`scikitplot.visualkeras` renders Keras/TensorFlow model structure as a layered architecture diagram, a graph/connectivity diagram, a graph-aware functional diagram or a LeNet-style feature-map diagram. It is the upstream visualkeras project, vendored behind the Scikit-Plots namespace.
 
 > **Important**
 > Visualization is derived from model metadata and framework internals. Test representative models against the exact Keras/TensorFlow version you ship; a rendered diagram is not a validation of model computation or tensor correctness.
 Getting started
 
-Render a Keras model with layered\_view or graph\_view.
+Render a Keras model and choose among the views.
 
 [Getting started](getting_started.html#visualkeras-getting-started)Layered view
 
@@ -16,17 +16,21 @@ Dimension scaling, ignored layers, text, spacing, colors, and CNN-style diagrams
 
 Connectivity-oriented visualization for functional/branched models.
 
-[Graph view](graph_view.html#visualkeras-graph-view)Styling and spacing
+[Graph view](graph_view.html#visualkeras-graph-view)Functional and LeNet views
+
+Graph-aware layered diagrams, feature-map stacks, and the show() entry point.
+
+[Functional and LeNet views](functional_and_lenet.html#visualkeras-functional-and-lenet)Styling and spacing
 
 Color maps, labels, SpacingDummyLayer, image output, and layout trade-offs.
 
 [Styling and spacing](styling_and_spacing.html#visualkeras-styling-and-spacing)Python API
 
-The three stable top-level exports and dependency behavior.
+The stable exports: views, options, presets and SpacingDummyLayer.
 
 [Python API](python_api.html#visualkeras-python-api)Dependencies and limits
 
-TensorFlow/Keras/Pillow/aggdraw optionality, model-shape caveats, and current maintenance findings.
+Required packages, import behavior, the vendored copy, and large-model limits.
 
 [Dependencies and limits](dependencies_and_limits.html#visualkeras-dependencies-and-limits)Troubleshooting
 

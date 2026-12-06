@@ -1,6 +1,6 @@
 # split\_cjk\_chars[#](#split-cjk-chars "Link to this heading")
 
-scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1427)[#](#scikitplot.corpus.split_cjk_chars "Link to this definition")
+scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1428)[#](#scikitplot.corpus.split_cjk_chars "Link to this definition")
 :   Split **text** into individual CJK character tokens.
 
     Non-CJK runs (Latin words, numbers, spaces) are kept as contiguous
@@ -43,7 +43,8 @@ scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/sciki
     raw codepoints via `for ch in text:`, which is not grapheme-cluster-
     safe. After Layer 0 (GraphemeClusterNormalizer) is applied, use the
     `regex` path. The legacy path is preserved as
-    `_split_cjk_chars_legacy` for environments without `regex`.
+    `_split_cjk_chars_legacy`
+    for environments without `regex`.
 
     Examples
 

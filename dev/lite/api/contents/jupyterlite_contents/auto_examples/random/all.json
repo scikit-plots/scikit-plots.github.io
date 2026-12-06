@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-27T22:07:12.655289Z",
+      "created": "2026-12-06T14:31:39.956822Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-27T21:57:34.639400Z",
+      "last_modified": "2026-12-06T14:19:54.606110Z",
       "mimetype": null,
       "name": "plot_kiss_random.ipynb",
       "path": "jupyterlite_contents/auto_examples/random/plot_kiss_random.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-27T22:07:12.655289Z",
+  "created": "2026-12-06T14:31:39.956822Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-27T22:07:12.655289Z",
+  "last_modified": "2026-12-06T14:31:39.956822Z",
   "mimetype": null,
   "name": "random",
   "path": "jupyterlite_contents/auto_examples/random",

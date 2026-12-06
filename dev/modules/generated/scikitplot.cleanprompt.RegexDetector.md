@@ -1,6 +1,6 @@
 # RegexDetector[#](#regexdetector "Link to this heading")
 
-class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cleanprompt/_detectors.py#L140)[#](#scikitplot.cleanprompt.RegexDetector "Link to this definition")
+class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_detectors.py#L142)[#](#scikitplot.cleanprompt.RegexDetector "Link to this definition")
 :   Detector backed by one entry of the pattern library.
 
     Parameters:
@@ -76,7 +76,7 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
     confidence[#](#scikitplot.cleanprompt.RegexDetector.confidence "Link to this definition")
     :   !! processed by numpydoc !!
 
-    detect(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cleanprompt/_detectors.py#L222)[#](#scikitplot.cleanprompt.RegexDetector.detect "Link to this definition")
+    detect(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_detectors.py#L224)[#](#scikitplot.cleanprompt.RegexDetector.detect "Link to this definition")
     :   Yield one span per accepted match.
 
         Parameters:
@@ -92,10 +92,10 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
 
         Parameters:
         :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy"))
+            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
 
         Return type:
-        :   [**Iterator**](https://docs.python.org/3/library/typing.html#typing.Iterator "(in Python v3.15)")[[**Span**](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt._types.Span")]
+        :   Iterator[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span")]
 
     kind[#](#scikitplot.cleanprompt.RegexDetector.kind "Link to this definition")
     :   !! processed by numpydoc !!

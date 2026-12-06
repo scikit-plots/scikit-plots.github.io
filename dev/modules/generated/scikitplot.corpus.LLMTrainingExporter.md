@@ -1,6 +1,6 @@
 # LLMTrainingExporter[#](#llmtrainingexporter "Link to this heading")
 
-class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_prompt='You are a helpful assistant.'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1597)[#](#scikitplot.corpus.LLMTrainingExporter "Link to this definition")
+class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_prompt='You are a helpful assistant.'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1606)[#](#scikitplot.corpus.LLMTrainingExporter "Link to this definition")
 :   Export a corpus with embeddings to LLM training formats.
 
     Orchestrates the full journey from
@@ -62,7 +62,7 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
 
     engine: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.LLMTrainingExporter.engine "Link to this definition")
 
-    log\_to\_mlflow(**documents**, **\***, **run\_name=None**, **artifact\_dir='corpus\_embeddings'**, **log\_params=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2134)[#](#scikitplot.corpus.LLMTrainingExporter.log_to_mlflow "Link to this definition")
+    log\_to\_mlflow(**documents**, **\***, **run\_name=None**, **artifact\_dir='corpus\_embeddings'**, **log\_params=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2143)[#](#scikitplot.corpus.LLMTrainingExporter.log_to_mlflow "Link to this definition")
     :   Log embedding matrix and metadata as MLflow artifacts.
 
         Parameters:
@@ -85,7 +85,7 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
             :   If `mlflow` is not installed.
 
         Parameters:
-        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")**]** **|** **None**)
+        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]** **|** **None**)
             * ****run\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
             * ****artifact\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
             * ****log\_params**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
@@ -93,7 +93,7 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
         Return type:
         :   None
 
-    to\_embedding\_matrix(**documents**, **\***, **include\_metadata=True**, **output\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2001)[#](#scikitplot.corpus.LLMTrainingExporter.to_embedding_matrix "Link to this definition")
+    to\_embedding\_matrix(**documents**, **\***, **include\_metadata=True**, **output\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2010)[#](#scikitplot.corpus.LLMTrainingExporter.to_embedding_matrix "Link to this definition")
     :   Export embeddings as a `(N, D)` NumPy matrix with metadata.
 
         Parameters:
@@ -126,14 +126,14 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
             :   If any document lacks an embedding and `engine=None`.
 
         Parameters:
-        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")**]** **|** **None**)
+        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]** **|** **None**)
             * ****include\_metadata**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****output\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+            * ****output\_path**** ([**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
 
         Return type:
-        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray**, [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[npt.NDArray, Any]
 
-    to\_huggingface\_training\_dataset(**documents**, **\***, **tokenizer\_name='gpt2'**, **max\_length=512**, **task='clm'**, **text\_field='text'**, **label\_field=None**, **include\_embeddings=False**, **stride=0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1834)[#](#scikitplot.corpus.LLMTrainingExporter.to_huggingface_training_dataset "Link to this definition")
+    to\_huggingface\_training\_dataset(**documents**, **\***, **tokenizer\_name='gpt2'**, **max\_length=512**, **task='clm'**, **text\_field='text'**, **label\_field=None**, **include\_embeddings=False**, **stride=0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1843)[#](#scikitplot.corpus.LLMTrainingExporter.to_huggingface_training_dataset "Link to this definition")
     :   Build a HuggingFace `datasets.Dataset` for LLM training.
 
         Parameters:
@@ -185,7 +185,7 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
             :   If `transformers` is not installed.
 
         Parameters:
-        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")**]** **|** **None**)
+        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]** **|** **None**)
             * ****tokenizer\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
             * ****max\_length**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
             * ****task**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
@@ -195,9 +195,9 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
             * ****stride**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+        :   Any
 
-    to\_openai\_finetuning\_jsonl(**documents**, **output\_path**, **\***, **system\_prompt=None**, **response\_fn=None**, **user\_field='text'**, **include\_embeddings=False**, **skip\_empty=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1705)[#](#scikitplot.corpus.LLMTrainingExporter.to_openai_finetuning_jsonl "Link to this definition")
+    to\_openai\_finetuning\_jsonl(**documents**, **output\_path**, **\***, **system\_prompt=None**, **response\_fn=None**, **user\_field='text'**, **include\_embeddings=False**, **skip\_empty=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1714)[#](#scikitplot.corpus.LLMTrainingExporter.to_openai_finetuning_jsonl "Link to this definition")
     :   Export documents as OpenAI chat fine-tuning JSONL.
 
         Each line is a valid fine-tuning example:
@@ -247,16 +247,16 @@ class scikitplot.corpus.LLMTrainingExporter(**engine=None**, **default\_system\_
             :   Path to the written `.jsonl` file.
 
         Parameters:
-        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")**]** **|** **None**)
-            * ****output\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * ****documents**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]** **|** **None**)
+            * ****output\_path**** ([**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
             * ****system\_prompt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****response\_fn**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+            * ****response\_fn**** (**Callable****[****[****Any****]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
             * ****user\_field**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
             * ****include\_embeddings**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
             * ****skip\_empty**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
         Notes
 

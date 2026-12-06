@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-27T22:07:12.605088Z",
+      "created": "2026-12-06T14:31:39.928957Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-27T21:57:34.603315Z",
+      "last_modified": "2026-12-06T14:19:54.564743Z",
       "mimetype": null,
       "name": "plot_elbow_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/clustering/plot_elbow_script.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-11-27T22:07:12.605853Z",
+      "created": "2026-12-06T14:31:39.929601Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-27T21:57:34.603770Z",
+      "last_modified": "2026-12-06T14:19:54.565110Z",
       "mimetype": null,
       "name": "plot_silhouette_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/clustering/plot_silhouette_script.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-27T22:07:12.605853Z",
+  "created": "2026-12-06T14:31:39.929601Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-27T22:07:12.605853Z",
+  "last_modified": "2026-12-06T14:31:39.929601Z",
   "mimetype": null,
   "name": "clustering",
   "path": "jupyterlite_contents/auto_examples/clustering",

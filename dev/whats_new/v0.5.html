@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-11-27T21:57:33Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:19:52Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"whats_new/v0.5","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -713,9 +713,24 @@ future; or a feature will be removed in the future.</p></li>
 </ul>
 <section id="version-0-5">
 <span id="release-notes-0-5"></span><h1>Version 0.5<a class="headerlink" href="#version-0-5" title="Link to this heading">#</a></h1>
-<section id="version-0-5-dev0-git-20261128-0f76614">
-<span id="changes-0-5-dev0-git-20261128-0f76614"></span><h2>Version 0.5.dev0+git.20261128.0f76614<a class="headerlink" href="#version-0-5-dev0-git-20261128-0f76614" title="Link to this heading">#</a></h2>
-<p><strong>November 2026</strong></p>
+<section id="version-0-5-dev0-git-20261206-9d6bf27">
+<span id="changes-0-5-dev0-git-20261206-9d6bf27"></span><h2>Version 0.5.dev0+git.20261206.9d6bf27<a class="headerlink" href="#version-0-5-dev0-git-20261206-9d6bf27" title="Link to this heading">#</a></h2>
+<p><strong>December 2026</strong></p>
+<section id="array-api-support">
+<h3>Array API support<a class="headerlink" href="#array-api-support" title="Link to this heading">#</a></h3>
+<p>Changes in this section affect support for
+<a class="reference external" href="https://data-apis.org/array-api/latest/">Array API</a> compatible inputs.
+See <a class="reference internal" href="../user_guide/_lib/index.html#array-api-index"><span class="std std-ref">Array API support</span></a> for the current Scikit-Plots guidance.</p>
+<ul class="simple">
+<li><p>The array-api-compat copy vendored in <code class="docutils literal notranslate"><span class="pre">scikitplot.externals</span></code> (used by the
+array API helpers of <code class="docutils literal notranslate"><span class="pre">scikitplot.utils</span></code> and <code class="docutils literal notranslate"><span class="pre">scikitplot._lib</span></code>) is
+updated from 1.12 to 1.16, the latest release. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1087">#1087</a></p></li>
+<li><p>The array-api-extra copy vendored in <code class="docutils literal notranslate"><span class="pre">scikitplot.externals</span></code> is updated
+from 0.7.1 to 0.11.5, the latest release, so the <code class="docutils literal notranslate"><span class="pre">xpx</span></code> functions the array
+API helpers call (<code class="docutils literal notranslate"><span class="pre">nan_to_num</span></code>, <code class="docutils literal notranslate"><span class="pre">nanmax</span></code>, <code class="docutils literal notranslate"><span class="pre">searchsorted</span></code>,
+<code class="docutils literal notranslate"><span class="pre">unravel_index</span></code> and others missing from 0.7.1) are present. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1088">#1088</a></p></li>
+</ul>
+</section>
 <section id="build-and-packaging">
 <h3>Build and packaging<a class="headerlink" href="#build-and-packaging" title="Link to this heading">#</a></h3>
 <ul class="simple">
@@ -761,11 +776,39 @@ so a future mismatch stops there with the Clang version required. <a class="refe
 Actions workflow, so an unknown key, a bad <code class="docutils literal notranslate"><span class="pre">needs</span></code> reference or a glob
 that matches nothing fails at commit time instead of when the workflow
 runs; <code class="docutils literal notranslate"><span class="pre">zizmor</span></code> keeps covering security. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/952">#952</a></p></li>
+<li><p>The NumCpp headers vendored in <code class="docutils literal notranslate"><span class="pre">scikitplot.cexternals._numcpp</span></code> (built into
+<code class="docutils literal notranslate"><span class="pre">scikitplot.nc</span></code>) are updated from 2.16.0 to 2.18.0, the latest release.
+Upstream’s experimental <code class="docutils literal notranslate"><span class="pre">develop</span></code> headers, which no scikit-plots extension
+used, are gone with it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1089">#1089</a></p></li>
 </ul>
 </section>
 <section id="compatibility-and-dependencies">
 <h3>Compatibility and dependencies<a class="headerlink" href="#compatibility-and-dependencies" title="Link to this heading">#</a></h3>
 <ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot</span></code> modules that imported a standard-library name newer than
+Python 3.11 or 3.10 at import time now import on older Pythons:
+<code class="docutils literal notranslate"><span class="pre">typing.Self</span></code> (<code class="docutils literal notranslate"><span class="pre">scikitplot._globals</span></code>, <code class="docutils literal notranslate"><span class="pre">scikitplot._docstrings</span></code>,
+<code class="docutils literal notranslate"><span class="pre">scikitplot.utils</span></code>, <code class="docutils literal notranslate"><span class="pre">scikitplot.mlflow</span></code>) is imported for type checkers
+only, <code class="docutils literal notranslate"><span class="pre">scikitplot.mlflow</span></code> reads TOML with the declared <code class="docutils literal notranslate"><span class="pre">tomli</span></code> backport
+before Python 3.11, and <code class="docutils literal notranslate"><span class="pre">importlib.metadata.packages_distributions</span></code> (3.10)
+is only needed on a rare lookup path. <code class="docutils literal notranslate"><span class="pre">scikitplot.mlflow</span></code> now passes its
+tests on Python 3.8 to 3.10, as on 3.11 and newer. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1090">#1090</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.preprocessing</span></code> and the array API helpers of
+<code class="docutils literal notranslate"><span class="pre">scikitplot.utils</span></code> work with NumPy 1.20 and 1.21 again: the vendored
+array-api-compat’s <code class="docutils literal notranslate"><span class="pre">asarray</span></code> used <code class="docutils literal notranslate"><span class="pre">numpy._CopyMode</span></code> (NumPy 1.22+), so
+<code class="docutils literal notranslate"><span class="pre">DummyCodeEncoder</span></code> failed with NumPy 1.21 on Python 3.10. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1093">#1093</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot._utils.plugins.get_entry_points</span></code> returns a new <code class="docutils literal notranslate"><span class="pre">list</span></code> on
+every supported Python, as documented. It returned a tuple from Python 3.12
+and the raw tuple of a group on 3.8 and 3.9, and the module did not import on
+Python 3.8 because of its <code class="docutils literal notranslate"><span class="pre">list[...]</span></code> annotations. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1096">#1096</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The <code class="docutils literal notranslate"><span class="pre">scikitplot.datasets</span></code> export command line builds and shows <code class="docutils literal notranslate"><span class="pre">--help</span></code>
+on Python 3.14. Two option help texts had a bare <code class="docutils literal notranslate"><span class="pre">%</span></code>, which argparse
+formats: <code class="docutils literal notranslate"><span class="pre">--help</span></code> failed on every Python, and Python 3.14 refuses to build
+the parser at all. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1097">#1097</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.corpus</span></code> (and <code class="docutils literal notranslate"><span class="pre">scikitplot.mcp</span></code>, which uses it) imports on
+NumPy 1.20 again. A type alias of its embedding module built
+<code class="docutils literal notranslate"><span class="pre">numpy.typing.NDArray</span></code>, which NumPy has from 1.21, when the module was
+imported; it now exists for type checkers only. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1098">#1098</a></p></li>
 <li><p>New optional extra <code class="docutils literal notranslate"><span class="pre">rank-bm25</span></code> (<code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">&quot;scikit-plots[rank-bm25]&quot;</span></code>,
 or <code class="docutils literal notranslate"><span class="pre">scikit-plots-rank-bm25[rank-bm25]</span></code>) installs <code class="docutils literal notranslate"><span class="pre">numba&gt;=0.57.0</span></code> for the
 compiled BM25 scoring backend, on Python below 3.15 until Numba supports
@@ -816,6 +859,16 @@ The section’s label was also missing its colon, so links to it did not
 resolve. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/911">#911</a></p></li>
 </ul>
 </section>
+<section id="changes-impacting-many-modules">
+<h3>Changes impacting many modules<a class="headerlink" href="#changes-impacting-many-modules" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  Row positions and counts given as NumPy booleans are refused with a
+<code class="docutils literal notranslate"><span class="pre">TypeError</span></code> in <a class="reference internal" href="../apis/scikitplot.corpus.html#module-scikitplot.corpus" title="scikitplot.corpus"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.corpus</span></code></a>, <a class="reference internal" href="../apis/scikitplot.mcp.html#module-scikitplot.mcp" title="scikitplot.mcp"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.mcp</span></code></a> and
+<a class="reference internal" href="../apis/scikitplot.rank_bm25.html#module-scikitplot.rank_bm25" title="scikitplot.rank_bm25"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.rank_bm25</span></code></a>. Python’s <code class="docutils literal notranslate"><span class="pre">True</span></code> already was, but with NumPy
+1.x <code class="docutils literal notranslate"><span class="pre">np.True_</span></code> passed as <code class="docutils literal notranslate"><span class="pre">1</span></code> (<code class="docutils literal notranslate"><span class="pre">get_top_ids(n=np.True_)</span></code> returned one
+hit), because NumPy 1.x gives its booleans an <code class="docutils literal notranslate"><span class="pre">__index__</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1038">#1038</a></p></li>
+</ul>
+</section>
 <section id="security">
 <h3>Security<a class="headerlink" href="#security" title="Link to this heading">#</a></h3>
 <ul class="simple">
@@ -864,6 +917,14 @@ or digit of another script that looks like an ASCII one (a Cyrillic <code class=
 in an AWS access key, a Cyrillic <code class="docutils literal notranslate"><span class="pre">a</span></code> in a URL) no longer hides the value
 or cuts it short: detection reads it as the ASCII character it imitates,
 from a table generated from the Unicode confusables data. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/909">#909</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.mlflow</span></code>: an active <a class="reference internal" href="../modules/generated/scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy" title="scikitplot.mlflow.SecurityPolicy"><code class="xref py py-class docutils literal notranslate"><span class="pre">SecurityPolicy</span></code></a>
+is now enforced. <a class="reference internal" href="../modules/generated/scikitplot.mlflow.session.html#scikitplot.mlflow.session" title="scikitplot.mlflow.session"><code class="xref py py-func docutils literal notranslate"><span class="pre">session</span></code></a> checks the session and
+server configuration (including the variables in <code class="docutils literal notranslate"><span class="pre">env_file</span></code>),
+<code class="docutils literal notranslate"><span class="pre">allow_spawn_server</span></code> and the URIs it resolves from the environment before
+it changes anything, and <a class="reference internal" href="../modules/generated/scikitplot.mlflow.spawn_server.html#scikitplot.mlflow.spawn_server" title="scikitplot.mlflow.spawn_server"><code class="xref py py-func docutils literal notranslate"><span class="pre">spawn_server</span></code></a> checks its
+configuration for direct callers. Previously the policy was never
+consulted. Nothing changes when no policy is set. A rejected value raises
+<code class="docutils literal notranslate"><span class="pre">SecurityPolicyViolationError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1117">#1117</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-top-level">
@@ -910,6 +971,12 @@ nearest step of their own scale; text can be live or drawn as outlines from
 a font file. The generic helpers it is built on (colour scales and contrast,
 a safe SVG writer, font outlines, atomic writing) are in
 <code class="docutils literal notranslate"><span class="pre">scikitplot._brand._kit</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/949">#949</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The banner command (<code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">scikitplot._brand._banner</span></code>) waits up to 10
+seconds for <code class="docutils literal notranslate"><span class="pre">figlet</span></code> instead of 0.1, reports a timeout as a banner error,
+and exits with status 1 when no banner could be generated. The logo
+command’s help names its real module, <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">scikitplot._brand._logo</span></code>,
+and <code class="docutils literal notranslate"><span class="pre">scikitplot._brand.__all__</span></code> lists the logo names (<code class="docutils literal notranslate"><span class="pre">draw</span></code>,
+<code class="docutils literal notranslate"><span class="pre">save</span></code>, …) as well as the banner names. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1108">#1108</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-build-utils">
@@ -950,6 +1017,23 @@ that the package does not import itself (such as
 <code class="docutils literal notranslate"><span class="pre">scikitplot.experimental.enable_ann_imputer</span></code>) as stale: a simple name is
 resolved as autosummary resolves it, the attribute or else the submodule of
 that name, so <code class="docutils literal notranslate"><span class="pre">check</span></code> passes on a complete build. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/891">#891</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The build helpers read and write UTF-8 whatever the locale:
+<code class="docutils literal notranslate"><span class="pre">conv_template.py</span></code> and <code class="docutils literal notranslate"><span class="pre">process_src_template.py</span></code> (<code class="docutils literal notranslate"><span class="pre">.src</span></code> templates and
+the generated C), and the output silencer of <code class="docutils literal notranslate"><span class="pre">gitversion.py</span></code>
+(<code class="docutils literal notranslate"><span class="pre">run_with_debug</span></code>, <code class="docutils literal notranslate"><span class="pre">debug_wrapper</span></code>). Under a locale that is not UTF-8,
+a template with non-ASCII text raised <code class="docutils literal notranslate"><span class="pre">UnicodeDecodeError</span></code> and a
+silenced non-ASCII message raised <code class="docutils literal notranslate"><span class="pre">UnicodeEncodeError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1070">#1070</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">fix_submodule_import_v2.py</span></code> rewrites only the import statements of a
+vendored package and keeps comments, docstrings and layout unchanged (it
+re-emitted whole files and dropped every comment). Imports without a safe
+relative form (<code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pkg</span></code>, <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">pkg.sub</span></code> without <code class="docutils literal notranslate"><span class="pre">as</span></code>, mixed
+<code class="docutils literal notranslate"><span class="pre">import</span></code> lines) now fail the run instead of producing wrong code. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1120">#1120</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">fix_submodule_import_v2.py</span></code> keeps a module’s docstring as its
+<code class="docutils literal notranslate"><span class="pre">__doc__</span></code> (the future import went above a docstring that follows a
+comment), rewrites Cython files and <code class="docutils literal notranslate"><span class="pre">TYPE_CHECKING</span></code> imports by default,
+and never edits strings or comments; every vendored copy now rebuilds
+unchanged from its <code class="docutils literal notranslate"><span class="pre">tools/Makefile</span></code> target. The regex-based
+<code class="docutils literal notranslate"><span class="pre">fix_submodule_import.py</span></code>, which had no remaining caller, is removed. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1121">#1121</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-cli">
@@ -1107,6 +1191,14 @@ plotting functions that do not exist, imported matplotlib and NumPy and
 created <code class="docutils literal notranslate"><span class="pre">~/.scikitplot</span></code> as soon as it was loaded. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/870">#870</a></p></li>
 </ul>
 </section>
+<section id="scikitplot-lib">
+<h3>scikitplot._lib<a class="headerlink" href="#scikitplot-lib" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The test helper that builds the Cython examples writes its Meson native
+file as UTF-8, as Meson reads it, so an interpreter path with non-ASCII
+characters works under any locale; <code class="docutils literal notranslate"><span class="pre">/proc/meminfo</span></code> is read as UTF-8. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1070">#1070</a></p></li>
+</ul>
+</section>
 <section id="scikitplot-testing">
 <h3>scikitplot._testing<a class="headerlink" href="#scikitplot-testing" title="Link to this heading">#</a></h3>
 <ul class="simple">
@@ -1209,6 +1301,18 @@ were all <code class="docutils literal notranslate"><span class="pre">xfail</spa
 <code class="docutils literal notranslate"><span class="pre">xfail</span></code> on that <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/865">#865</a></p></li>
 </ul>
 </section>
+<section id="scikitplot-cexternals">
+<h3>scikitplot.cexternals<a class="headerlink" href="#scikitplot-cexternals" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The bundled astropy copy has upstream’s text again where an earlier
+import rewrite had changed strings and comments (for example
+<code class="docutils literal notranslate"><span class="pre">'%s</span> <span class="pre">-&gt;</span> <span class="pre">%s'</span></code> became <code class="docutils literal notranslate"><span class="pre">'%s</span> <span class="pre">-&gt;%s'</span></code> in the grammar printouts of
+<code class="docutils literal notranslate"><span class="pre">extern/ply/yacc.py</span></code>). <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1121">#1121</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  Importing <code class="docutils literal notranslate"><span class="pre">scikitplot.cexternals._astropy.utils.data</span></code> (and calling
+<code class="docutils literal notranslate"><span class="pre">utils.misc.find_api_page</span></code>, which imports it) raises an <code class="docutils literal notranslate"><span class="pre">ImportError</span></code>
+that names the missing astropy parts, instead of a <code class="docutils literal notranslate"><span class="pre">NameError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1124">#1124</a></p></li>
+</ul>
+</section>
 <section id="scikitplot-cleanprompt">
 <h3>scikitplot.cleanprompt<a class="headerlink" href="#scikitplot-cleanprompt" title="Link to this heading">#</a></h3>
 <ul class="simple">
@@ -1293,6 +1397,9 @@ is the same one <code class="docutils literal notranslate"><span class="pre">too
 commit and date; nothing is read from the network. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/909">#909</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.config.__all__</span></code> lists <code class="docutils literal notranslate"><span class="pre">test</span></code> once, and only when the
 pytest runner imports; it was listed twice before. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/937">#937</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">get_sample_data</span></code> opens text sample files (<code class="docutils literal notranslate"><span class="pre">.csv</span></code>, <code class="docutils literal notranslate"><span class="pre">.txt</span></code>, <code class="docutils literal notranslate"><span class="pre">.xrc</span></code>) as
+UTF-8 instead of in the locale’s encoding, so they read the same on every
+machine. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1070">#1070</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-corpus">
@@ -1642,7 +1749,7 @@ record each theorem’s statement, and puts on each chunk the
 <code class="docutils literal notranslate"><span class="pre">source_problems</span></code> Lean refuses to read (an <code class="docutils literal notranslate"><span class="pre">end</span></code> that closes nothing,
 a file ending inside a comment, bytes that are not UTF-8). Chunks read
 with <code class="docutils literal notranslate"><span class="pre">references=True,</span> <span class="pre">statements=True,</span> <span class="pre">lines_per_chunk=None</span></code> now give
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">add_chunks</span></code> the index reading the
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_chunks" title="scikitplot.lean.LeanIndex.add_chunks"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_chunks</span></code></a> the index reading the
 file gives, statement shapes and source problems included, which it
 lost before: checked on mathlib4, pfr, batteries and aesop. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1024">#1024</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  Keyword (BM25) search over an unscoped index scores from contributions
@@ -2031,7 +2138,7 @@ chardet used to guess: pass <code class="docutils literal notranslate"><span cla
 modules. 29 public names (capability registry, download and backend
 policies, speech-recognition backends, <code class="docutils literal notranslate"><span class="pre">runtime_policy</span></code> and others)
 are now in the API reference. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/937">#937</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">LeanIndex</span></code> is <code class="xref py py-class docutils literal notranslate"><span class="pre">scikitplot.lean.LeanIndex</span></code>; it is no longer in
+<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">LeanIndex</span></code> is <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">scikitplot.lean.LeanIndex</span></code></a>; it is no longer in
 <a class="reference internal" href="../apis/scikitplot.corpus.html#module-scikitplot.corpus" title="scikitplot.corpus"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.corpus</span></code></a>. <a class="reference internal" href="../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader" title="scikitplot.corpus.LeanReader"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanReader</span></code></a> is
 built on <a class="reference internal" href="../apis/scikitplot.lean.html#module-scikitplot.lean" title="scikitplot.lean"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.lean</span></code></a>: the partial <code class="docutils literal notranslate"><span class="pre">scikit-plots-corpus</span></code>
 needs its <code class="docutils literal notranslate"><span class="pre">lean</span></code> extra to read <code class="docutils literal notranslate"><span class="pre">.lean</span></code> files, and without it the
@@ -2052,6 +2159,11 @@ the refusal is shown as its own edge case. <a class="reference external" href="h
 <section id="scikitplot-datasets">
 <h3>scikitplot.datasets<a class="headerlink" href="#scikitplot-datasets" title="Link to this heading">#</a></h3>
 <ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-info">Enhancement</span></span>  The SQL loaders (<code class="docutils literal notranslate"><span class="pre">load_data</span></code>, <code class="docutils literal notranslate"><span class="pre">load_data_meta</span></code>, <code class="docutils literal notranslate"><span class="pre">upload_handler</span></code>,
+<code class="docutils literal notranslate"><span class="pre">load_sqlite</span></code>, <code class="docutils literal notranslate"><span class="pre">load_duckdb</span></code>, <code class="docutils literal notranslate"><span class="pre">load_sqlalchemy</span></code> and
+<code class="docutils literal notranslate"><span class="pre">async_load_sqlalchemy</span></code>) accept <code class="docutils literal notranslate"><span class="pre">remove_comment</span></code>. It defaults to True,
+which removes comments as before; set it to False to run the query with
+its comments, such as an optimizer hint. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1111">#1111</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../apis/scikitplot.datasets.html#module-scikitplot.datasets" title="scikitplot.datasets"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.datasets</span></code></a> no longer unpickles a file it was not told to
 trust. Pickle, joblib, cloudpickle and pandas-pickle files (<code class="docutils literal notranslate"><span class="pre">.pkl</span></code>,
 <code class="docutils literal notranslate"><span class="pre">.pickle</span></code>, <code class="docutils literal notranslate"><span class="pre">.joblib</span></code>, <code class="docutils literal notranslate"><span class="pre">.cloudpkl</span></code>, <code class="docutils literal notranslate"><span class="pre">.pd.pkl</span></code>), and <code class="docutils literal notranslate"><span class="pre">.npy</span></code> files
@@ -2070,8 +2182,58 @@ included) and name the URL in errors; <code class="docutils literal notranslate"
 take <code class="docutils literal notranslate"><span class="pre">timeout=</span></code> and <code class="docutils literal notranslate"><span class="pre">max_bytes=</span></code>. The dataset cache is written
 atomically, so an interrupted download no longer leaves a partial file to
 be read as the dataset next time. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/974">#974</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The data loaders read the first member of a <code class="docutils literal notranslate"><span class="pre">.zip</span></code> archive instead of
+reopening the archive, and refuse an empty archive. <code class="docutils literal notranslate"><span class="pre">upload_handler</span></code> keeps
+the temporary file when <code class="docutils literal notranslate"><span class="pre">return_file=True</span></code>, logs why a load failed, and a
+database file loaded without a query runs <code class="docutils literal notranslate"><span class="pre">&quot;SELECT</span> <span class="pre">1;&quot;</span></code> instead of failing.
+<code class="docutils literal notranslate"><span class="pre">clean_sql</span></code> no longer removes <code class="docutils literal notranslate"><span class="pre">--</span></code> or <code class="docutils literal notranslate"><span class="pre">/*</span> <span class="pre">*/</span></code> inside quoted strings,
+and a removed <code class="docutils literal notranslate"><span class="pre">/*</span> <span class="pre">*/</span></code> comment leaves a space, so <code class="docutils literal notranslate"><span class="pre">SELECT/*c*/1</span></code> stays
+valid. The <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span></code> examples in <code class="docutils literal notranslate"><span class="pre">_autoscout24_tasks</span></code> name modules. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1111">#1111</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">clean_sql</span></code> takes <code class="docutils literal notranslate"><span class="pre">remove_comment</span></code> instead of
+<code class="docutils literal notranslate"><span class="pre">remove_inline_comments</span></code>; <code class="docutils literal notranslate"><span class="pre">remove_comment=False</span></code> keeps every comment.
+It raises <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> for a query with nothing left to run or a <code class="docutils literal notranslate"><span class="pre">/*</span></code>
+comment that is never closed. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1111">#1111</a></p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">scikitplot.datasets</span></code> declares <code class="docutils literal notranslate"><span class="pre">__all__</span></code> (the loader functions it
 already exported), so the API-reference check reads it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/937">#937</a></p></li>
+</ul>
+</section>
+<section id="scikitplot-decile">
+<h3>scikitplot.decile<a class="headerlink" href="#scikitplot-decile" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.decile.kds.plot_lift.html#scikitplot.decile.kds.plot_lift" title="scikitplot.decile.kds.plot_lift"><code class="xref py py-func docutils literal notranslate"><span class="pre">plot_lift</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.decile.kds.plot_lift_decile_wise.html#scikitplot.decile.kds.plot_lift_decile_wise" title="scikitplot.decile.kds.plot_lift_decile_wise"><code class="xref py py-func docutils literal notranslate"><span class="pre">plot_lift_decile_wise</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.decile.kds.plot_cumulative_gain.html#scikitplot.decile.kds.plot_cumulative_gain" title="scikitplot.decile.kds.plot_cumulative_gain"><code class="xref py py-func docutils literal notranslate"><span class="pre">plot_cumulative_gain</span></code></a> and
+<a class="reference internal" href="../modules/generated/scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic" title="scikitplot.decile.kds.plot_ks_statistic"><code class="xref py py-func docutils literal notranslate"><span class="pre">plot_ks_statistic</span></code></a> now draw the class you ask
+for: <code class="docutils literal notranslate"><span class="pre">class_index</span></code> and <code class="docutils literal notranslate"><span class="pre">pos_label</span></code> reached the plot but not the decile
+table it is drawn from, so <code class="docutils literal notranslate"><span class="pre">class_index=0</span></code> plotted class 1.
+<a class="reference internal" href="../modules/generated/scikitplot.decile.kds.report.html#scikitplot.decile.kds.report" title="scikitplot.decile.kds.report"><code class="xref py py-func docutils literal notranslate"><span class="pre">report</span></code></a> now passes <code class="docutils literal notranslate"><span class="pre">class_index</span></code>,
+<code class="docutils literal notranslate"><span class="pre">pos_label</span></code> and <code class="docutils literal notranslate"><span class="pre">digits</span></code> to the table and to all four panels; <code class="docutils literal notranslate"><span class="pre">digits</span></code>
+had been passed under a name the table ignored, so it always used 6. Also,
+<a class="reference internal" href="../modules/generated/scikitplot.decile.kds.decile_table.html#scikitplot.decile.kds.decile_table" title="scikitplot.decile.kds.decile_table"><code class="xref py py-func docutils literal notranslate"><span class="pre">decile_table</span></code></a> warns (<code class="docutils literal notranslate"><span class="pre">UserWarning</span></code>) when it
+is given a keyword it has no option for, or <code class="docutils literal notranslate"><span class="pre">labels</span></code>, instead of ignoring
+it silently; the table is unchanged. This is how <code class="docutils literal notranslate"><span class="pre">round_decimal</span></code> went
+unnoticed, and <code class="docutils literal notranslate"><span class="pre">sample_weight</span></code>, listed in its docstring but never
+implemented, produced an unweighted table. The docstring no longer lists
+<code class="docutils literal notranslate"><span class="pre">sample_weight</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1061">#1061</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.decile.modelplotpy.ModelPlotPy.prepare_scores_and_ntiles</span></code> no
+longer reseeds NumPy’s global random generator with <code class="docutils literal notranslate"><span class="pre">np.random.seed</span></code>. Your
+own <code class="docutils literal notranslate"><span class="pre">np.random</span></code> draws after it no longer restart from the plot’s <code class="docutils literal notranslate"><span class="pre">seed</span></code>.
+The tie-breaking jitter comes from a private generator with the same seed, so
+the ntiles are identical. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1062">#1062</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../apis/scikitplot.decile.html#module-scikitplot.decile" title="scikitplot.decile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.decile</span></code></a> imports and works without <code class="docutils literal notranslate"><span class="pre">seaborn</span></code> installed.
+<code class="docutils literal notranslate"><span class="pre">scikitplot.decile.kds</span></code> took one pandas-compatibility helper from the
+vendored seaborn copy, and importing that copy needs the installed
+<code class="docutils literal notranslate"><span class="pre">seaborn</span></code> package, which only the <code class="docutils literal notranslate"><span class="pre">core</span></code> extra declares. The helper now
+lives in <code class="docutils literal notranslate"><span class="pre">kds</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1064">#1064</a></p></li>
+</ul>
+</section>
+<section id="scikitplot-externals-seaborn">
+<h3>scikitplot.externals._seaborn<a class="headerlink" href="#scikitplot-externals-seaborn" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The seaborn copy bundled in <code class="docutils literal notranslate"><span class="pre">scikitplot.externals._seaborn</span></code> now imports
+its own modules, so <a class="reference internal" href="../apis/scikitplot.seaborn.html#module-scikitplot.seaborn" title="scikitplot.seaborn"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.seaborn</span></code></a> works when seaborn is not
+installed; <code class="docutils literal notranslate"><span class="pre">lmplot</span></code> and other <code class="docutils literal notranslate"><span class="pre">FacetGrid</span></code> plots work in the bundled
+copy too. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1120">#1120</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-feature-selection">
@@ -2099,11 +2261,26 @@ any exactly traced) importances and SHAP values back to raw columns.
 PSI, Jensen-Shannon distance, missingness change and unseen categories. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/867">#867</a></p></li>
 </ul>
 </section>
+<section id="scikitplot-impute">
+<h3>scikitplot.impute<a class="headerlink" href="#scikitplot-impute" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">ANNImputer</span></code> with <code class="docutils literal notranslate"><span class="pre">backend=&quot;annoy&quot;</span></code> uses the
+Annoy extension built with scikit-plots and nothing else. It used to fall
+back silently to the separate <code class="docutils literal notranslate"><span class="pre">annoy</span></code> package on <em>any</em> error importing that
+extension, so a broken build ran on a different library with its own index
+format. If the extension cannot be imported, <code class="docutils literal notranslate"><span class="pre">fit</span></code> and <code class="docutils literal notranslate"><span class="pre">transform</span></code> now
+raise an <code class="docutils literal notranslate"><span class="pre">ImportError</span></code> that gives the reason; <code class="docutils literal notranslate"><span class="pre">backend=&quot;voyager&quot;</span></code> is
+unaffected. <code class="docutils literal notranslate"><span class="pre">scikitplot.impute</span></code> no longer imports pandas. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1063">#1063</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.impute</span></code> imports with scikit-learn 1.10: the <code class="docutils literal notranslate"><span class="pre">most_frequent</span></code>
+strategy took <code class="docutils literal notranslate"><span class="pre">_mode</span></code> from <code class="docutils literal notranslate"><span class="pre">sklearn.utils.fixes</span></code>, which scikit-learn 1.10
+removes; it now uses scikitplot’s identical copy. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1084">#1084</a></p></li>
+</ul>
+</section>
 <section id="scikitplot-lean">
 <h3>scikitplot.lean<a class="headerlink" href="#scikitplot-lean" title="Link to this heading">#</a></h3>
 <ul class="simple">
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> gathers the evidence on a claim in
-a Lean project: <code class="xref py py-meth docutils literal notranslate"><span class="pre">dossier</span></code> gives a
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> gathers the evidence on a claim in
+a Lean project: <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.dossier" title="scikitplot.lean.LeanIndex.dossier"><code class="xref py py-meth docutils literal notranslate"><span class="pre">dossier</span></code></a> gives a
 theorem’s statement, the project definitions it unfolds to (quoted),
 the names it takes from dependencies, every declaration its proof names
 (directly or through others) with the path to each audit flag, the
@@ -2111,35 +2288,35 @@ flagged instances and syntax extensions a proof could use without
 naming them, and checks with a verdict that never claims more than the
 text shows, followed by the kernel steps that settle it (<code class="docutils literal notranslate"><span class="pre">lake</span> <span class="pre">build</span></code>,
 <code class="docutils literal notranslate"><span class="pre">#print</span> <span class="pre">axioms</span></code>, an independent replay).
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code> covers the project: flags,
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary" title="scikitplot.lean.LeanIndex.summary"><code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code></a> covers the project: flags,
 duplicate names, imported modules no file provides, syntax extensions,
 skipped files. Reports are JSON with a file and line on every item, and
 render as Markdown; <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">scikitplot.lean</span> <span class="pre">FOLDER</span> <span class="pre">--target</span> <span class="pre">NAME</span>
 <span class="pre">--fail-on</span> <span class="pre">sorry</span></code> runs it in a pipeline.
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code> lists candidates a project
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover" title="scikitplot.lean.LeanIndex.discover"><code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code></a> lists candidates a project
 implies, each with its file and lines: theorems and definitions named
 from the most files, theorems of one statement shape and numbered series
 of names, <code class="docutils literal notranslate"><span class="pre">Prop</span></code> definitions, axioms, <code class="docutils literal notranslate"><span class="pre">proof_wanted</span></code> and <code class="docutils literal notranslate"><span class="pre">sorry</span></code>,
 names declared in parallel, code that adds declarations at build time,
-and results nothing names; <code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code>
+and results nothing names; <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export" title="scikitplot.lean.LeanIndex.export"><code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code></a>
 writes them, with dossiers, as Markdown, JSON and one JSON record per
 item for a corpus or an MCP server. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/994">#994</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../apis/scikitplot.lean.html#module-scikitplot.lean" title="scikitplot.lean"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.lean</span></code></a> is a subpackage of its own: <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code>,
-<code class="xref py py-data docutils literal notranslate"><span class="pre">AUDIT_FLAGS</span></code> and <code class="xref py py-data docutils literal notranslate"><span class="pre">LEAN_FLAGS</span></code>,
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../apis/scikitplot.lean.html#module-scikitplot.lean" title="scikitplot.lean"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.lean</span></code></a> is a subpackage of its own: <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.lean.AUDIT_FLAGS.html#scikitplot.lean.AUDIT_FLAGS" title="scikitplot.lean.AUDIT_FLAGS"><code class="xref py py-data docutils literal notranslate"><span class="pre">AUDIT_FLAGS</span></code></a> and <a class="reference internal" href="../modules/generated/scikitplot.lean.LEAN_FLAGS.html#scikitplot.lean.LEAN_FLAGS" title="scikitplot.lean.LEAN_FLAGS"><code class="xref py py-data docutils literal notranslate"><span class="pre">LEAN_FLAGS</span></code></a>,
 standard library only, with the command <code class="docutils literal notranslate"><span class="pre">scikitplot</span> <span class="pre">lean</span> <span class="pre">FOLDER</span>
 <span class="pre">[--target</span> <span class="pre">NAME]</span> <span class="pre">[--fail-on</span> <span class="pre">FLAG]</span></code> (also <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">scikitplot.lean</span></code>)
 and the partial distribution <code class="docutils literal notranslate"><span class="pre">scikit-plots-lean</span></code>.
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code> into a folder it exported to
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export" title="scikitplot.lean.LeanIndex.export"><code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code></a> into a folder it exported to
 before removes the files it no longer writes, and no other file; a
 project import no file provides is reported missing whenever it makes
 a proof’s imports unknown. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/996">#996</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> reads files in parallel with
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> reads files in parallel with
 <code class="docutils literal notranslate"><span class="pre">workers=</span></code> (<code class="docutils literal notranslate"><span class="pre">--workers</span></code>) and takes an optional graph backend with
 <code class="docutils literal notranslate"><span class="pre">graph=&quot;numpy&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">graph=&quot;scipy&quot;</span></code> (<code class="docutils literal notranslate"><span class="pre">--graph</span></code>); every choice gives
 the same reports. Discovery reads each file once, and past 20,000 files
 the import sets are stored compressed (peak memory 5.5 GB to 2.1 GB on
 a 175,187-file project). <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1002">#1002</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> finds vacuous predicates: <code class="docutils literal notranslate"><span class="pre">Prop</span></code>
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> finds vacuous predicates: <code class="docutils literal notranslate"><span class="pre">Prop</span></code>
 definitions whose body is <code class="docutils literal notranslate"><span class="pre">True</span></code>, <code class="docutils literal notranslate"><span class="pre">False</span></code> and connectives only, or
 uses none of their parameters, so that a theorem stated with them can
 hold without saying anything about its subject. Discovery lists them
@@ -2148,41 +2325,41 @@ each one its statement unfolds to and reviews them in the check
 <code class="docutils literal notranslate"><span class="pre">vacuous_definitions</span></code>. A new gallery example audits an AI-assisted
 proof: vacuous statements, <code class="docutils literal notranslate"><span class="pre">sorry</span></code> behind notation, axioms,
 <code class="docutils literal notranslate"><span class="pre">native_decide</span></code>, text Lean refuses and the CI gate. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1010">#1010</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code> counts syntax extensions by
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary" title="scikitplot.lean.LeanIndex.summary"><code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code></a> counts syntax extensions by
 kind (<code class="docutils literal notranslate"><span class="pre">syntax_extensions.by_kind</span></code>) and lists the flagged ones apart
 (<code class="docutils literal notranslate"><span class="pre">syntax_extensions.flagged</span></code>): Lean applies an extension without its
 name, so a macro that expands to <code class="docutils literal notranslate"><span class="pre">sorry</span></code> can enter a proof that never
 names it. The Markdown summary shows both. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1011">#1011</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> resolves names in worker processes
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> resolves names in worker processes
 with <code class="docutils literal notranslate"><span class="pre">workers</span> <span class="pre">&gt;</span> <span class="pre">1</span></code> (a new constructor option, also set by
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code> and <code class="docutils literal notranslate"><span class="pre">--workers</span></code>): on
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder" title="scikitplot.lean.LeanIndex.from_folder"><code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code></a> and <code class="docutils literal notranslate"><span class="pre">--workers</span></code>): on
 Linux, for projects of 20,000 declarations or more, the steps that need
 every edge (summary, discovery, export) resolve them in forked workers
 that start from the index in memory (nothing is sent to them). On mathlib4 a summary takes 6.8 s with two workers
 instead of 12.5 s; every report is the same for any number of workers. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1012">#1012</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">save</span></code> writes an index to one file and
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">load</span></code> reads it back with the same
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.save" title="scikitplot.lean.LeanIndex.save"><code class="xref py py-meth docutils literal notranslate"><span class="pre">save</span></code></a> writes an index to one file and
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.load" title="scikitplot.lean.LeanIndex.load"><code class="xref py py-meth docutils literal notranslate"><span class="pre">load</span></code></a> reads it back with the same
 reports (also <code class="docutils literal notranslate"><span class="pre">--save</span></code> and <code class="docutils literal notranslate"><span class="pre">--load</span></code> on the command line): mathlib4
 loads in 1.4 s instead of 30 s of reading. The format holds numbers and
 text only, carries a checksum and is checked number by number when
 loaded, gives the same bytes for the same files, and names files by
 label: they are read only inside the <code class="docutils literal notranslate"><span class="pre">root</span></code> a load is given. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1017">#1017</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">add_folder</span></code> adds a project over the
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_folder" title="scikitplot.lean.LeanIndex.add_folder"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_folder</span></code></a> adds a project over the
 index of its dependencies as a named layer (also <code class="docutils literal notranslate"><span class="pre">--base</span></code> on the
 command line): mathlib4 loaded from a snapshot with PFR added takes
 1.4 s instead of 24 s, with the same dossiers. Each layer finds its own
 source root, labels its files <code class="docutils literal notranslate"><span class="pre">name:path</span></code> and learns its own
 commands; modules two layers provide are listed under
 <code class="docutils literal notranslate"><span class="pre">module_clashes</span></code>, and snapshots keep the layers. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1018">#1018</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code>,
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code> and
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code> take <code class="docutils literal notranslate"><span class="pre">layer=</span></code> (<code class="docutils literal notranslate"><span class="pre">--layer</span></code>
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary" title="scikitplot.lean.LeanIndex.summary"><code class="xref py py-meth docutils literal notranslate"><span class="pre">summary</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover" title="scikitplot.lean.LeanIndex.discover"><code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code></a> and
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export" title="scikitplot.lean.LeanIndex.export"><code class="xref py py-meth docutils literal notranslate"><span class="pre">export</span></code></a> take <code class="docutils literal notranslate"><span class="pre">layer=</span></code> (<code class="docutils literal notranslate"><span class="pre">--layer</span></code>
 on the command line) to report on one layer’s files, with uses still
 counted across layers; with <code class="docutils literal notranslate"><span class="pre">--layer</span></code>, <code class="docutils literal notranslate"><span class="pre">--fail-on</span></code> checks that
 layer’s flags only. On PFR over mathlib4 the layer’s summary equals PFR
 indexed alone. Snapshots now keep the counts of each layer, and a new
 gallery example shows saving, layers and layer reports end to end. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1019">#1019</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">refresh</span></code> reads again only the new and
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.refresh" title="scikitplot.lean.LeanIndex.refresh"><code class="xref py py-meth docutils literal notranslate"><span class="pre">refresh</span></code></a> reads again only the new and
 changed files of one layer and drops those gone (<code class="docutils literal notranslate"><span class="pre">--refresh</span></code> with
 <code class="docutils literal notranslate"><span class="pre">--load</span></code> on the command line); the index then saves to the same
 bytes as a new read. On mathlib4 a refresh after 20 edits takes 1.4 s
@@ -2191,7 +2368,7 @@ When the commands a layer defines change, it and the layers above are
 read again. Snapshots now keep each file’s digest and command counts
 and each layer’s commands; snapshots written by earlier development
 versions are refused with a request to save again. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1020">#1020</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">near_duplicates</span></code> lists pairs of
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.near_duplicates" title="scikitplot.lean.LeanIndex.near_duplicates"><code class="xref py py-meth docutils literal notranslate"><span class="pre">near_duplicates</span></code></a> lists pairs of
 results whose statements are nearly the same but not of one shape
 (<code class="docutils literal notranslate"><span class="pre">--near-duplicates</span></code> on the command line), by the Jaccard similarity
 of their statement shapes’ adjacent token pairs; <code class="docutils literal notranslate"><span class="pre">layer</span></code> and
@@ -2200,30 +2377,30 @@ search is exact, by prefix filtering: every pair at or above the
 threshold and none below, in 27 s on mathlib4 with PFR (196,029
 statements). Quoted statements of a lower layer are now split with that
 layer’s commands only. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1021">#1021</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> takes <code class="docutils literal notranslate"><span class="pre">keep_shapes=True</span></code>
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> takes <code class="docutils literal notranslate"><span class="pre">keep_shapes=True</span></code>
 (<code class="docutils literal notranslate"><span class="pre">--keep-shapes</span></code>) to keep each result’s statement shape when the
 files are read, and save it, so
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">near_duplicates</span></code> reads no file, works
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.near_duplicates" title="scikitplot.lean.LeanIndex.near_duplicates"><code class="xref py py-meth docutils literal notranslate"><span class="pre">near_duplicates</span></code></a> reads no file, works
 on a saved index without its files, and gives the same report: on
 mathlib4 10 s instead of 34 s, for 29 MB more in memory and a saved
 index of 85 MB instead of 57 MB. Without it, statements are now read
 again exactly as the index read them (33 s instead of 27 s on mathlib4
 with PFR), so the two always agree. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1023">#1023</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="xref py py-func docutils literal notranslate"><span class="pre">defined_commands</span></code>,
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">learn_commands</span></code> and
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">commands</span></code> let files read one at a time
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.defined_commands.html#scikitplot.lean.defined_commands" title="scikitplot.lean.defined_commands"><code class="xref py py-func docutils literal notranslate"><span class="pre">defined_commands</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.learn_commands" title="scikitplot.lean.LeanIndex.learn_commands"><code class="xref py py-meth docutils literal notranslate"><span class="pre">learn_commands</span></code></a> and
+<a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.commands" title="scikitplot.lean.LeanIndex.commands"><code class="xref py py-meth docutils literal notranslate"><span class="pre">commands</span></code></a> let files read one at a time
 with <a class="reference internal" href="../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader" title="scikitplot.corpus.LeanReader"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanReader</span></code></a> (an archive’s members, say)
-be indexed as <code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code> indexes a
+be indexed as <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder" title="scikitplot.lean.LeanIndex.from_folder"><code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code></a> indexes a
 folder, commands a project defines included: on mathlib4, batteries and
 aesop the summary is the same, learned commands and generators included. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1025">#1025</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> keeps the names each declaration
+<li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> keeps the names each declaration
 uses as numbers in two arrays, each distinct name once, instead of one
 tuple of strings per declaration: on mathlib4 peak memory falls by
 27 MB with one worker and by about 60 MB with two, since a worker
 reading the arrays copies none of them (1 MB, against 124 MB for the
 tuples). Name resolution is cached by those numbers; reports, edges and
 speed are unchanged. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1014">#1014</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code> sends files to its
+<li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder" title="scikitplot.lean.LeanIndex.from_folder"><code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code></a> sends files to its
 workers in batches of at most 64, so the memory of a batch no longer
 grows with the project: on a project of 175,187 files, reading with two
 workers peaks at 1.5 GB instead of 2.1 GB (each worker 140 MB instead of
@@ -2235,14 +2412,14 @@ every name of mathlib4 copies 62 MB instead of 125 MB. With two workers
 a summary’s peak memory falls from 550 MB to 451 MB on mathlib4 and from
 3.0 GB to 2.6 GB on a project of a million declarations; one worker is
 unchanged. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1016">#1016</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> links a name only into the files
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> links a name only into the files
 its own file imports, as Lean sees them, with modules named from the
 project’s source root found from the imports (<code class="docutils literal notranslate"><span class="pre">source_root</span></code> sets it);
 a file whose project imports are not all indexed hides nothing, and
 <code class="docutils literal notranslate"><span class="pre">visibility=&quot;all&quot;</span></code> links by text alone. Dossiers no longer report
 dependencies, flags or generated declarations from files a proof cannot
 reach. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/995">#995</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> gives declarations after
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> gives declarations after
 <code class="docutils literal notranslate"><span class="pre">section</span> <span class="pre">A.B</span></code> … <code class="docutils literal notranslate"><span class="pre">end</span> <span class="pre">A.B</span></code> their namespace: the <code class="docutils literal notranslate"><span class="pre">end</span></code> closed one
 scope too many (105 declarations in 7 mathlib4 files were misnamed). A
 token inside a «quoted name» no longer raises an audit flag
@@ -2251,10 +2428,10 @@ names another scope or closes none and a file ending inside a comment
 or string, is reported by file and line in the summary
 (<code class="docutils literal notranslate"><span class="pre">source_problems</span></code>) and in a dossier (check <code class="docutils literal notranslate"><span class="pre">source_text</span></code>), the same
 for any number of workers. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1003">#1003</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> gives the same reports whatever the
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> gives the same reports whatever the
 order files are added in, as its documentation says: files added out of
 label order are renumbered before the next query, so lists, ties and the
-paths a dossier shows equal <code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code>’s
+paths a dossier shows equal <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder" title="scikitplot.lean.LeanIndex.from_folder"><code class="xref py py-meth docutils literal notranslate"><span class="pre">from_folder</span></code></a>’s
 (before, reversed order changed the summary, the shape patterns and the
 headline results). A file without declarations now refreshes the cached
 project-wide results (code that adds declarations, name clashes, imports). <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1004">#1004</a></p></li>
@@ -2265,14 +2442,14 @@ misspelled, renamed or ambiguous theorem; every option has help text. A
 <code class="docutils literal notranslate"><span class="pre">.lean</span></code> file with bytes that are not UTF-8 (Lean reads UTF-8 only) is
 reported in <code class="docutils literal notranslate"><span class="pre">source_problems</span></code> at the line of the first invalid byte,
 and the rest of the file is still indexed. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1005">#1005</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  Statement shapes in <code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code> treat a
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  Statement shapes in <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover" title="scikitplot.lean.LeanIndex.discover"><code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code></a> treat a
 binder without a type in the signature (<code class="docutils literal notranslate"><span class="pre">{l}</span></code>, <code class="docutils literal notranslate"><span class="pre">(hx)</span></code>) as bound, so
 <code class="docutils literal notranslate"><span class="pre">{l}</span> <span class="pre">(h</span> <span class="pre">:</span> <span class="pre">a</span> <span class="pre">∈</span> <span class="pre">l)</span></code> and <code class="docutils literal notranslate"><span class="pre">{s}</span> <span class="pre">(h</span> <span class="pre">:</span> <span class="pre">a</span> <span class="pre">∈</span> <span class="pre">s)</span></code> share a shape (7 more
 parallel pairs in mathlib4, such as <code class="docutils literal notranslate"><span class="pre">List</span></code> and <code class="docutils literal notranslate"><span class="pre">Multiset</span></code>’s
 <code class="docutils literal notranslate"><span class="pre">of_mem_filter</span></code>), and keep each string or char literal as one token,
 as numerals are kept as <code class="docutils literal notranslate"><span class="pre">#</span></code>: <code class="docutils literal notranslate"><span class="pre">f</span> <span class="pre">&quot;a&quot;</span> <span class="pre">=</span> <span class="pre">1</span></code> no longer shares the shape
 of <code class="docutils literal notranslate"><span class="pre">f</span> <span class="pre">=</span> <span class="pre">1</span></code>. Each statement is masked once instead of three times. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1006">#1006</a></p></li>
-<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code> counts every load-bearing
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover" title="scikitplot.lean.LeanIndex.discover"><code class="xref py py-meth docutils literal notranslate"><span class="pre">discover</span></code></a> counts every load-bearing
 theorem and central concept, not only the <code class="docutils literal notranslate"><span class="pre">top</span></code> it lists: the two
 rules said <code class="docutils literal notranslate"><span class="pre">count</span></code> = <code class="docutils literal notranslate"><span class="pre">top</span></code> and <code class="docutils literal notranslate"><span class="pre">cut</span></code> = false however many there
 were (on mathlib4, 50 instead of 113,506 and 37,935). Items are built
@@ -2286,7 +2463,7 @@ field after an expression (<code class="docutils literal notranslate"><span clas
 names (<code class="docutils literal notranslate"><span class="pre">.inl</span></code>) as references. A dossier no longer misses a flagged
 definition named under notation; on mathlib4, 13,036 declarations gain
 14,742 dependencies and none loses one. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1009">#1009</a></p></li>
-<li><p>The user guide and <code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code> give what
+<li><p>The user guide and <a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex" title="scikitplot.lean.LeanIndex"><code class="xref py py-class docutils literal notranslate"><span class="pre">LeanIndex</span></code></a> give what
 <code class="docutils literal notranslate"><span class="pre">workers</span></code> costs as well as what it saves, measured per stage on a
 project of a million declarations (see the user guide’s table): with
 two workers a summary takes about 180 s instead of 318 s, and its peak
@@ -2302,6 +2479,23 @@ peak memory (PSS) on Linux. <a class="reference external" href="https://github.c
 <code class="docutils literal notranslate"><span class="pre">IPython.get_ipython()</span></code> and inspects the shell it returns; it read an
 attribute of the function instead, so a running Jupyter kernel without
 <code class="docutils literal notranslate"><span class="pre">JPY_PARENT_PID</span></code> or a loaded <code class="docutils literal notranslate"><span class="pre">ipykernel</span></code> was taken for a terminal <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/867">#867</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.logging</span></code> fixes:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">error_log</span></code> logs its message; before, it discarded it.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SKPLT_LOGGING_LEVEL</span></code> and <code class="docutils literal notranslate"><span class="pre">SKPLT_VERBOSE</span></code> set the logger’s level on
+first use, unless a level was already set. <code class="docutils literal notranslate"><span class="pre">SKPLT_VERBOSE=0</span></code> means off,
+and an invalid <code class="docutils literal notranslate"><span class="pre">SKPLT_LOGGING_LEVEL</span></code> raises an error that names it.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">AlwaysStdErrHandler.setStream</span></code> changes the stream it writes to.</p></li>
+<li><p>The shared logger no longer adds a second handler after the command line
+interface installed one, so records are not written twice.</p></li>
+<li><p>Records report the line that logged them when <code class="docutils literal notranslate"><span class="pre">get_logger()</span></code> is used
+directly or <code class="docutils literal notranslate"><span class="pre">stacklevel</span></code> is passed, and <code class="docutils literal notranslate"><span class="pre">log_first_n</span></code> /
+<code class="docutils literal notranslate"><span class="pre">log_every_n</span></code> count each call site separately.</p></li>
+<li><p>Looking up a name that does not exist on <code class="docutils literal notranslate"><span class="pre">scikitplot.logging</span></code> no longer
+sets up the logger, and logger values such as <code class="docutils literal notranslate"><span class="pre">propagate</span></code> are read
+fresh each time instead of being cached. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1112">#1112</a></p></li>
+</ul>
+</li>
 <li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.logging</span></code> no longer exports <code class="docutils literal notranslate"><span class="pre">_default_logging_level</span></code>,
 <code class="docutils literal notranslate"><span class="pre">_get_thread_id</span></code> and <code class="docutils literal notranslate"><span class="pre">_is_jupyter_notebook</span></code> by <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">*</span></code>; they stay
 reachable as attributes. <code class="docutils literal notranslate"><span class="pre">TaskLevelStatusMessage</span></code> is now exported, and
@@ -2354,11 +2548,65 @@ unmapped it under a live view (SIGSEGV). <a class="reference external" href="htt
 </li>
 </ul>
 </section>
+<section id="scikitplot-mlflow">
+<h3>scikitplot.mlflow<a class="headerlink" href="#scikitplot-mlflow" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-info">Enhancement</span></span>  YAML loading and dumping report a broken PyYAML installation with its real
+error instead of “requires PyYAML”. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1117">#1117</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The shipped type stubs now type <a class="reference internal" href="../modules/generated/scikitplot.mlflow.session.html#scikitplot.mlflow.session" title="scikitplot.mlflow.session"><code class="xref py py-func docutils literal notranslate"><span class="pre">session</span></code></a>,
+<code class="docutils literal notranslate"><span class="pre">session_from_file</span></code>, <code class="docutils literal notranslate"><span class="pre">session_from_toml</span></code>, <code class="docutils literal notranslate"><span class="pre">MlflowHandle.start_run</span></code> and
+<code class="docutils literal notranslate"><span class="pre">project_markers</span></code> as context managers, so <code class="docutils literal notranslate"><span class="pre">with</span> <span class="pre">session()</span> <span class="pre">as</span> <span class="pre">h:</span></code>
+type-checks and <code class="docutils literal notranslate"><span class="pre">h</span></code> is a <code class="docutils literal notranslate"><span class="pre">MlflowHandle</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1117">#1117</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">security_policy</span></code> now applies to the calling thread or asyncio task only:
+another thread’s <code class="docutils literal notranslate"><span class="pre">security_policy(None)</span></code> block no longer switches off an
+active policy, and overlapping blocks no longer leave a policy behind.
+<code class="docutils literal notranslate"><span class="pre">set_security_policy</span></code> still sets the process-wide policy. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1127">#1127</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  With an MLflow release older than 2.8.0, the oldest one tested,
+<code class="docutils literal notranslate"><span class="pre">scikitplot.mlflow</span></code> logs one warning naming the known failure and the fix
+(no install floor is declared). For MLflow 2.0 to 2.7, <code class="docutils literal notranslate"><span class="pre">spawn_server()</span></code>
+now puts the interpreter’s scripts folder on the server’s <code class="docutils literal notranslate"><span class="pre">PATH</span></code> (new
+helper <code class="docutils literal notranslate"><span class="pre">interpreter_scripts_env</span></code>), so a managed server starts without an
+activated environment. When <code class="docutils literal notranslate"><span class="pre">mlflow</span> <span class="pre">server</span> <span class="pre">--help</span></code> fails (MLflow 1.x), the
+CLI check says so instead of reporting an unsupported <code class="docutils literal notranslate"><span class="pre">--host</span></code>, and it no
+longer waits forever. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1128">#1128</a></p></li>
+</ul>
+</section>
 <section id="scikitplot-nc">
 <h3>scikitplot.nc<a class="headerlink" href="#scikitplot-nc" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">scikitplot.nc</span></code> declares <code class="docutils literal notranslate"><span class="pre">__all__</span></code> (<code class="docutils literal notranslate"><span class="pre">dot</span></code> and <code class="docutils literal notranslate"><span class="pre">get_include</span></code>, as
 exported before), so the API-reference check reads it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/937">#937</a></p></li>
+</ul>
+</section>
+<section id="scikitplot-preprocessing">
+<h3>scikitplot.preprocessing<a class="headerlink" href="#scikitplot-preprocessing" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.preprocessing</span></code> (<code class="docutils literal notranslate"><span class="pre">GetDummies</span></code>, <code class="docutils literal notranslate"><span class="pre">DummyCodeEncoder</span></code>) imports
+with scikit-learn 1.10: it used <code class="docutils literal notranslate"><span class="pre">sklearn.utils._encode._check_unknown</span></code>,
+a private helper scikit-learn 1.10 removes, and <code class="docutils literal notranslate"><span class="pre">is_scalar_nan</span></code> from
+<code class="docutils literal notranslate"><span class="pre">sklearn.utils._missing</span></code>, absent before 1.5. Both now come from
+scikitplot’s own copies, so the encoders behave the same from scikit-learn
+1.6 to 1.10. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1084">#1084</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">DummyCodeEncoder</span></code></a> with given
+<code class="docutils literal notranslate"><span class="pre">categories</span></code> and <code class="docutils literal notranslate"><span class="pre">handle_unknown='error'</span></code> now lists the unknown
+categories found during <code class="docutils literal notranslate"><span class="pre">fit</span></code> sorted, so the error message is the same in
+every Python process (it followed the string hash seed), and names a
+missing value such as NaN once instead of once per row. Encoded output is
+unchanged. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1086">#1086</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">DummyCodeEncoder</span></code></a> now returns exactly the
+columns named by <code class="docutils literal notranslate"><span class="pre">get_feature_names_out</span></code>: the same label in two input
+columns gets two output columns, <code class="docutils literal notranslate"><span class="pre">min_frequency</span></code> and <code class="docutils literal notranslate"><span class="pre">max_categories</span></code>
+group infrequent labels into one column, <code class="docutils literal notranslate"><span class="pre">handle_unknown</span></code> set to
+<code class="docutils literal notranslate"><span class="pre">&quot;infrequent_if_exist&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;warn&quot;</span></code> sends unknown labels to that
+column, and <code class="docutils literal notranslate"><span class="pre">inverse_transform</span></code> decodes with the same layout after
+<code class="docutils literal notranslate"><span class="pre">drop</span></code> or grouping. Missing cells are no longer treated as unknown, so
+the default <code class="docutils literal notranslate"><span class="pre">handle_unknown=&quot;error&quot;</span></code> accepts the training data. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1118">#1118</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.preprocessing.GetDummies.html#scikitplot.preprocessing.GetDummies" title="scikitplot.preprocessing.GetDummies"><code class="xref py py-class docutils literal notranslate"><span class="pre">GetDummies</span></code></a> validates its parameters in
+<code class="docutils literal notranslate"><span class="pre">fit</span></code>: an unsupported <code class="docutils literal notranslate"><span class="pre">handle_unknown</span></code> or <code class="docutils literal notranslate"><span class="pre">drop</span></code> value now raises
+<code class="docutils literal notranslate"><span class="pre">InvalidParameterError</span></code> instead of being treated as <code class="docutils literal notranslate"><span class="pre">&quot;ignore&quot;</span></code> or “no
+drop”. <code class="docutils literal notranslate"><span class="pre">drop=&quot;first&quot;</span></code> drops the first <em>fitted</em> label, so every transform
+batch gets the same columns and the dropped label is not reported as
+unknown. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1118">#1118</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-random">
@@ -2394,6 +2642,22 @@ digests), a fit that would reverse the ranking raises, and
 <code class="docutils literal notranslate"><span class="pre">shift_prior</span></code> moves a calibrator to a population with another share of
 relevant documents by the Bayes prior correction. <code class="docutils literal notranslate"><span class="pre">to_dict</span></code> and
 <code class="docutils literal notranslate"><span class="pre">from_dict</span></code> store it as JSON. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/906">#906</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Adpt.html#scikitplot.rank_bm25.BM25Adpt" title="scikitplot.rank_bm25.BM25Adpt"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25Adpt</span></code></a> and <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25T.html#scikitplot.rank_bm25.BM25T" title="scikitplot.rank_bm25.BM25T"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25T</span></code></a>
+rank with a <code class="docutils literal notranslate"><span class="pre">k1</span></code> estimated per term from the collection, so <code class="docutils literal notranslate"><span class="pre">b</span></code> is the
+only parameter to tune: BM25-Adpt fits <code class="docutils literal notranslate"><span class="pre">k1</span></code> to the information gain of
+repeated occurrences and uses the first occurrence’s gain as the term weight,
+and BM25T solves a log-logistic moment equation whose root is unique. Both
+score bit for bit alike on every backend, save and reload with their
+estimates (<code class="docutils literal notranslate"><span class="pre">term_k1</span></code>) exactly, and are refused on load if those estimates
+are missing or malformed. <code class="docutils literal notranslate"><span class="pre">BM25</span></code>, <code class="docutils literal notranslate"><span class="pre">BM25L</span></code> and <code class="docutils literal notranslate"><span class="pre">BM25Plus</span></code> now have
+docstrings. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1027">#1027</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Atire.html#scikitplot.rank_bm25.BM25Atire" title="scikitplot.rank_bm25.BM25Atire"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25Atire</span></code></a> (idf <code class="docutils literal notranslate"><span class="pre">log(N</span> <span class="pre">/</span> <span class="pre">df)</span></code>, never negative;
+defaults <code class="docutils literal notranslate"><span class="pre">k1=0.9</span></code>, <code class="docutils literal notranslate"><span class="pre">b=0.4</span></code>) and <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Lucene.html#scikitplot.rank_bm25.BM25Lucene" title="scikitplot.rank_bm25.BM25Lucene"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25Lucene</span></code></a>
+(idf <code class="docutils literal notranslate"><span class="pre">log(1</span> <span class="pre">+</span> <span class="pre">(N</span> <span class="pre">-</span> <span class="pre">df</span> <span class="pre">+</span> <span class="pre">0.5)</span> <span class="pre">/</span> <span class="pre">(df</span> <span class="pre">+</span> <span class="pre">0.5))</span></code> and the term part without
+<code class="docutils literal notranslate"><span class="pre">(k1</span> <span class="pre">+</span> <span class="pre">1)</span></code>; defaults <code class="docutils literal notranslate"><span class="pre">k1=1.2</span></code>, <code class="docutils literal notranslate"><span class="pre">b=0.75</span></code>, exact document lengths) are
+two more BM25 recipes. They are also available under the descriptive names
+<a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.html#scikitplot.rank_bm25.BM25NonNegIdf" title="scikitplot.rank_bm25.BM25NonNegIdf"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25NonNegIdf</span></code></a> and
+<a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25SmoothIdf.html#scikitplot.rank_bm25.BM25SmoothIdf" title="scikitplot.rank_bm25.BM25SmoothIdf"><code class="xref py py-class docutils literal notranslate"><span class="pre">BM25SmoothIdf</span></code></a>, which are the same classes. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1041">#1041</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-info">Efficiency</span></span>  <code class="docutils literal notranslate"><span class="pre">BM25Okapi</span></code>, <code class="docutils literal notranslate"><span class="pre">BM25L</span></code> and <code class="docutils literal notranslate"><span class="pre">BM25Plus</span></code> score from contributions computed
 once per index (on the first query, or by the new <code class="docutils literal notranslate"><span class="pre">prepare()</span></code>) instead of
 re-evaluating the formula for every document on every query: <code class="docutils literal notranslate"><span class="pre">get_top_ids</span></code>
@@ -2423,6 +2687,52 @@ query term. Scores of non-empty documents are unchanged bit for bit. The
 recipes are now <code class="docutils literal notranslate"><span class="pre">okapi-epsilon-floor/2</span></code>, <code class="docutils literal notranslate"><span class="pre">bm25l-delta/2</span></code> and
 <code class="docutils literal notranslate"><span class="pre">bm25plus-delta/2</span></code>, so <code class="docutils literal notranslate"><span class="pre">identity</span></code> tells indexes built before and after
 the change apart. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/909">#909</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.Analyzer.html#scikitplot.rank_bm25.Analyzer" title="scikitplot.rank_bm25.Analyzer"><code class="xref py py-class docutils literal notranslate"><span class="pre">Analyzer</span></code></a> folds case by the Unicode rules
+instead of <code class="docutils literal notranslate"><span class="pre">str.lower</span></code>, which left sharp s unfolded and turned a capital I
+with dot above into <code class="docutils literal notranslate"><span class="pre">i</span></code> plus a combining dot, so a Turkish “Istanbul” never
+matched <code class="docutils literal notranslate"><span class="pre">istanbul</span></code>. Text is normalized (<code class="docutils literal notranslate"><span class="pre">normalization=&quot;NFKC&quot;</span></code> by
+default, or <code class="docutils literal notranslate"><span class="pre">&quot;NFC&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code>), case-folded with the Turkic mappings
+when <code class="docutils literal notranslate"><span class="pre">language</span></code> is <code class="docutils literal notranslate"><span class="pre">&quot;tr&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;az&quot;</span></code>, and optionally stripped of accents
+(<code class="docutils literal notranslate"><span class="pre">strip_accents=True</span></code>) for matching across spelling conventions; stop words
+are compared after folding. ASCII text tokenizes as before. The analyzer
+fingerprint records the new options, so an index saved with an
+<code class="docutils literal notranslate"><span class="pre">Analyzer</span></code> must be built again. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1029">#1029</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi.load" title="scikitplot.rank_bm25.BM25Okapi.load"><code class="xref py py-meth docutils literal notranslate"><span class="pre">BM25.load</span></code></a> refuses a saved
+index it cannot trust instead of scoring it: a <code class="docutils literal notranslate"><span class="pre">current.json</span></code> naming a
+folder outside the index root, a published <code class="docutils literal notranslate"><span class="pre">index.json</span></code> that no longer
+hashes to its generation’s name, and statistics that contradict the
+postings (<code class="docutils literal notranslate"><span class="pre">corpus_size</span></code>, <code class="docutils literal notranslate"><span class="pre">doc_len</span></code>, <code class="docutils literal notranslate"><span class="pre">avgdl</span></code>, <code class="docutils literal notranslate"><span class="pre">doc_ids</span></code>, or an
+invalid postings layout), each with a <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> naming the cause
+rather than a <code class="docutils literal notranslate"><span class="pre">KeyError</span></code>. An index of an earlier schema still gets the
+message to rebuild it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1031">#1031</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  With <code class="docutils literal notranslate"><span class="pre">workers=</span></code>, an error a tokenizer raises is now reported as itself.
+Every such error was reported as a picklability problem, and one whose
+type takes several constructor arguments (<code class="docutils literal notranslate"><span class="pre">UnicodeDecodeError</span></code>) became an
+unrelated <code class="docutils literal notranslate"><span class="pre">TypeError</span></code>; an unpicklable tokenizer is now refused with a
+<code class="docutils literal notranslate"><span class="pre">TypeError</span></code> before any process starts. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1032">#1032</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">save</span></code> replaces an index’s <code class="docutils literal notranslate"><span class="pre">current.json</span></code> atomically. It was rewritten
+in place, so a save failing while writing it (a full disk) truncated the
+pointer and left an index whose generations were all intact unloadable;
+now the previous generation stays current. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1034">#1034</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">save</span></code> keeps the same earlier generation whatever order the filesystem
+lists the index folder in: generations with equal modification times are
+ordered by name, and times are compared in integer nanoseconds. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1035">#1035</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  An index saved on Windows loads again. <code class="docutils literal notranslate"><span class="pre">save</span></code> wrote <code class="docutils literal notranslate"><span class="pre">index.json</span></code> in text
+mode, which turns every newline into <code class="docutils literal notranslate"><span class="pre">\r\n</span></code> on Windows, so the file no
+longer hashed to the generation name it is published under and <code class="docutils literal notranslate"><span class="pre">load</span></code>
+refused it as changed after publication. The bytes hashed are now the bytes
+written. An index saved on Windows since the digest check must be saved
+again. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1036">#1036</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html#scikitplot.rank_bm25.ScoreCalibrator.from_dict" title="scikitplot.rank_bm25.ScoreCalibrator.from_dict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ScoreCalibrator.from_dict</span></code></a>
+accepts only states <a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html#scikitplot.rank_bm25.ScoreCalibrator.fit" title="scikitplot.rank_bm25.ScoreCalibrator.fit"><code class="xref py py-meth docutils literal notranslate"><span class="pre">fit</span></code></a> and
+<a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html#scikitplot.rank_bm25.ScoreCalibrator.shift_prior" title="scikitplot.rank_bm25.ScoreCalibrator.shift_prior"><code class="xref py py-meth docutils literal notranslate"><span class="pre">shift_prior</span></code></a> can produce. It
+accepted any values, so a restored calibrator could reverse the ranking (a
+negative slope, decreasing isotonic values), return a “probability” of 3 or
+NaN, read <code class="docutils literal notranslate"><span class="pre">&quot;false&quot;</span></code> as <code class="docutils literal notranslate"><span class="pre">True</span></code>, or fail later in <code class="docutils literal notranslate"><span class="pre">shift_prior</span></code>; each is
+now a <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> naming the field. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1037">#1037</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">get_batch_scores</span></code> scores positions given as any integer-like object
+(one with <code class="docutils literal notranslate"><span class="pre">__index__</span></code>): it checked each position and then indexed NumPy
+with the original objects, which NumPy refused with an <code class="docutils literal notranslate"><span class="pre">IndexError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1039">#1039</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">BM25Okapi.load</span></code>, <code class="docutils literal notranslate"><span class="pre">BM25L.load</span></code> and <code class="docutils literal notranslate"><span class="pre">BM25Plus.load</span></code> now verify what they
 load before rebuilding the index, and refuse with a <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> naming
 the cause: a generation of another scorer (<code class="docutils literal notranslate"><span class="pre">load</span> <span class="pre">it</span> <span class="pre">with</span> <span class="pre">BM25Okapi</span></code>), one
@@ -2433,6 +2743,24 @@ domain (a persisted <code class="docutils literal notranslate"><span class="pre"
 Loading with the <code class="docutils literal notranslate"><span class="pre">BM25</span></code> base class raises <code class="docutils literal notranslate"><span class="pre">TypeError</span></code>. Generations of
 schema <code class="docutils literal notranslate"><span class="pre">bm25-index/1</span></code> are no longer read: every one was written with a
 previous recipe version, so rebuild those indexes with this version. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/909">#909</a></p></li>
+</ul>
+</section>
+<section id="scikitplot-seaborn">
+<h3>scikitplot.seaborn<a class="headerlink" href="#scikitplot-seaborn" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <a class="reference internal" href="../apis/scikitplot.seaborn.html#module-scikitplot.seaborn" title="scikitplot.seaborn"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.seaborn</span></code></a> plots no longer fail with <code class="docutils literal notranslate"><span class="pre">Invalid</span> <span class="pre">RGBA</span>
+<span class="pre">argument:</span> <span class="pre">None</span></code> when <code class="docutils literal notranslate"><span class="pre">Axes.plot</span></code> is wrapped by another library; default
+colors come from the Axes’ property cycle through scikit-plots’ own helper.
+<a class="reference internal" href="../modules/generated/scikitplot.seaborn.decileplot.html#scikitplot.seaborn.decileplot" title="scikitplot.seaborn.decileplot"><code class="xref py py-func docutils literal notranslate"><span class="pre">decileplot</span></code></a> now uses <code class="docutils literal notranslate"><span class="pre">weights</span></code> (each decile
+holds an equal share of the total weight and counts are weighted), applies
+<code class="docutils literal notranslate"><span class="pre">palette</span></code>, <code class="docutils literal notranslate"><span class="pre">hue_order</span></code> and <code class="docutils literal notranslate"><span class="pre">hue_norm</span></code>, and assigns deciles exactly
+(rows at exact boundaries were sometimes placed one decile early). <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1119">#1119</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <a class="reference internal" href="../modules/generated/scikitplot.seaborn.modelplot.html#scikitplot.seaborn.modelplot" title="scikitplot.seaborn.modelplot"><code class="xref py py-func docutils literal notranslate"><span class="pre">modelplot</span></code></a> now plots
+<code class="docutils literal notranslate"><span class="pre">x_estimator.feature_importances_</span></code> as sorted bars labelled with the
+feature names, with the spread across ensemble members and a new <code class="docutils literal notranslate"><span class="pre">top_n</span></code>
+option. Passing <code class="docutils literal notranslate"><span class="pre">data</span></code>, <code class="docutils literal notranslate"><span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">y</span></code> or <code class="docutils literal notranslate"><span class="pre">hue</span></code> raises <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>
+instead of drawing a confusion matrix; use
+<a class="reference internal" href="../modules/generated/scikitplot.seaborn.evalplot.html#scikitplot.seaborn.evalplot" title="scikitplot.seaborn.evalplot"><code class="xref py py-func docutils literal notranslate"><span class="pre">evalplot</span></code></a> for that. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1119">#1119</a></p></li>
 </ul>
 </section>
 <section id="scikitplot-stats">
@@ -2453,9 +2781,73 @@ now in the API reference. <a class="reference external" href="https://github.com
 Python without tar extraction filters it fell back to extracting with no
 filter, which follows absolute paths, <code class="docutils literal notranslate"><span class="pre">..</span></code> and links out of the target
 directory; nothing in the package called it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/962">#962</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.utils._array_api</span></code> uses the array-api-compat and array-api-extra
+copies vendored in <code class="docutils literal notranslate"><span class="pre">scikitplot.externals</span></code> instead of scikit-learn’s
+bundled ones, which exist only from scikit-learn 1.7. With it,
+<code class="docutils literal notranslate"><span class="pre">scikitplot.utils._encode</span></code> keeps scikit-learn’s array API logic and imports
+with every supported scikit-learn; its results equal scikit-learn’s own
+helpers, checked by a test where scikit-learn still has them. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1084">#1084</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.utils</span></code> declares <code class="docutils literal notranslate"><span class="pre">__all__</span></code>: <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">scikitplot.utils</span> <span class="pre">import</span> <span class="pre">*</span></code>
 no longer leaks <code class="docutils literal notranslate"><span class="pre">logger</span></code> and <code class="docutils literal notranslate"><span class="pre">annotations</span></code>. <code class="docutils literal notranslate"><span class="pre">get_path</span></code> and
 <code class="docutils literal notranslate"><span class="pre">remove_path</span></code> are now in the API reference. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/937">#937</a></p></li>
+</ul>
+</section>
+<section id="scikitplot-visualkeras">
+<h3>scikitplot.visualkeras<a class="headerlink" href="#scikitplot-visualkeras" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-success">Feature</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code> now ships upstream visualkeras 0.3.0, vendored at
+a pinned commit, with its new views and options: <code class="docutils literal notranslate"><span class="pre">functional_view</span></code> (a
+graph-aware layered diagram for branching models), <code class="docutils literal notranslate"><span class="pre">lenet_view</span></code>
+(feature-map stacks), <code class="docutils literal notranslate"><span class="pre">show</span></code> (one entry point for every view),
+<code class="docutils literal notranslate"><span class="pre">LayeredOptions</span></code>, <code class="docutils literal notranslate"><span class="pre">GraphOptions</span></code>, <code class="docutils literal notranslate"><span class="pre">FunctionalOptions</span></code>, <code class="docutils literal notranslate"><span class="pre">LenetOptions</span></code>
+and the preset tables, <code class="docutils literal notranslate"><span class="pre">sizing_mode</span></code>, and <code class="docutils literal notranslate"><span class="pre">styles</span></code> for per-class or
+per-layer styling that follows the class hierarchy. Refresh the copy with
+<code class="docutils literal notranslate"><span class="pre">make</span> <span class="pre">visualkeras</span></code> in <code class="docutils literal notranslate"><span class="pre">tools/</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1116">#1116</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code> fixes:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">graph_view(...,</span> <span class="pre">inout_as_tensor=False)</span></code> works for a model with one
+output; before, it failed with a <code class="docutils literal notranslate"><span class="pre">TypeError</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">graph_view</span></code> draws an ellipsis only in a layer with more units than
+<code class="docutils literal notranslate"><span class="pre">ellipsize_after</span></code>; a layer at or below the limit showed one by mistake.
+<code class="docutils literal notranslate"><span class="pre">ellipsize_after</span></code> must now be an integer of at least 1.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SpacingDummyLayer</span></code> raises <code class="docutils literal notranslate"><span class="pre">ImportError</span></code> naming Keras and TensorFlow
+when neither is installed, instead of a <code class="docutils literal notranslate"><span class="pre">TypeError</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">layered_view</span></code> no longer logs a deprecation warning on every call;
+<code class="docutils literal notranslate"><span class="pre">legend_text_spacing_offset</span></code> warns only when you pass it. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1114">#1114</a></p></li>
+</ul>
+</li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  More <code class="docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code> fixes:</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">layered_view</span></code> draws models with an unknown dimension (a variable-length
+sequence, an embedding, an image of any size), layers with several
+outputs, and TensorFlow shapes; an unknown dimension is drawn at the
+minimum size. Before, these raised <code class="docutils literal notranslate"><span class="pre">TypeError</span></code> or <code class="docutils literal notranslate"><span class="pre">RuntimeError</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">graph_view</span></code> draws a model whose layer is also used by another model,
+and with a fixed batch size it no longer counts the batch as neurons.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">color_map</span></code> is no longer modified, and an entry for a layer class also
+styles its subclasses.</p></li>
+<li><p>A model holding <code class="docutils literal notranslate"><span class="pre">SpacingDummyLayer</span></code> can be saved and loaded.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">layered_view</span></code> raises <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> when every layer is ignored,
+instead of returning an empty image, and checks <code class="docutils literal notranslate"><span class="pre">one_dim_orientation</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1115">#1115</a></p></li>
+</ul>
+</li>
+<li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code> follows upstream visualkeras 0.3.0:</p>
+<ul>
+<li><p>The views return a <code class="docutils literal notranslate"><span class="pre">PIL.Image.Image</span></code> and save with <code class="docutils literal notranslate"><span class="pre">to_file</span></code>; the
+arguments <code class="docutils literal notranslate"><span class="pre">show_fig</span></code>, <code class="docutils literal notranslate"><span class="pre">save_fig</span></code>, <code class="docutils literal notranslate"><span class="pre">save_fig_filename</span></code>,
+<code class="docutils literal notranslate"><span class="pre">overwrite</span></code>, <code class="docutils literal notranslate"><span class="pre">add_timestamp</span></code>, <code class="docutils literal notranslate"><span class="pre">verbose</span></code>, <code class="docutils literal notranslate"><span class="pre">show_os_viewer</span></code> and
+<code class="docutils literal notranslate"><span class="pre">backend</span></code> are removed. Display an image with <code class="docutils literal notranslate"><span class="pre">image.show()</span></code> or
+<code class="docutils literal notranslate"><span class="pre">plt.imshow(image)</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">text_callable</span></code> takes a preset (<code class="docutils literal notranslate"><span class="pre">name</span></code>, <code class="docutils literal notranslate"><span class="pre">name_shape</span></code>, <code class="docutils literal notranslate"><span class="pre">shape</span></code>,
+<code class="docutils literal notranslate"><span class="pre">type</span></code>) or a callable; <code class="docutils literal notranslate"><span class="pre">&quot;default&quot;</span></code> is now <code class="docutils literal notranslate"><span class="pre">&quot;name_shape&quot;</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">font</span></code> takes a <code class="docutils literal notranslate"><span class="pre">PIL.ImageFont.ImageFont</span></code>; the dict form is removed.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">graph_view(...,</span> <span class="pre">inout_as_tensor=False)</span></code> refuses a model with an
+unknown dimension and suggests <code class="docutils literal notranslate"><span class="pre">inout_as_tensor=True</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ellipsize_after=None</span></code> or <code class="docutils literal notranslate"><span class="pre">0</span></code> draws every unit.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">color_map</span></code> matches the exact layer class; use <code class="docutils literal notranslate"><span class="pre">styles</span></code> for rules that
+also apply to subclasses. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1116">#1116</a></p></li>
+</ul>
+</li>
 </ul>
 </section>
 <section id="tools-top-level">
@@ -2516,6 +2908,13 @@ false. <code class="docutils literal notranslate"><span class="pre">ledger_notes
 longer on disk, so a note closed by deleting its file cannot be written
 again by the next <code class="docutils literal notranslate"><span class="pre">render</span> <span class="pre">--apply</span></code>; five such entries are removed from the
 sweeps catalog. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/973">#973</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">check_records.py</span></code> checks that every note a ledger-note catalog
+(<code class="docutils literal notranslate"><span class="pre">tools/maint_tools/catalogs/</span></code>) lists is still in <code class="docutils literal notranslate"><span class="pre">upcoming_changes/</span></code>.
+A note closed by deleting its file while its entry stayed would be written
+again by the next <code class="docutils literal notranslate"><span class="pre">ledger_notes.py</span> <span class="pre">render</span> <span class="pre">--apply</span></code>; <code class="docutils literal notranslate"><span class="pre">ledger_notes.py</span>
+<span class="pre">check</span></code> reported this but needs a snapshot of the installed package, so it
+ran nowhere on its own, and three such entries had come back since it was
+added. The records checks run in pre-push and CI. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1070">#1070</a></p></li>
 <li><p>The usage skills of the <code class="docutils literal notranslate"><span class="pre">scikitplot</span></code> Claude plugin no longer ship a frozen
 <code class="docutils literal notranslate"><span class="pre">references/API.md</span></code> per module (1,331 lines removed). Each skill tells the
 assistant to read the API of the installed version: <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">scikitplot</span>
@@ -2584,10 +2983,12 @@ the project since version 0.4, including:</p>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-5-dev0-git-20261128-0f76614">Version 0.5.dev0+git.20261128.0f76614</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-5-dev0-git-20261206-9d6bf27">Version 0.5.dev0+git.20261206.9d6bf27</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#array-api-support">Array API support</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#build-and-packaging">Build and packaging</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#compatibility-and-dependencies">Compatibility and dependencies</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#documentation">Documentation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#changes-impacting-many-modules">Changes impacting many modules</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#security">Security</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-top-level">scikitplot (top-level)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-brand">scikitplot._brand</a></li>
@@ -2600,24 +3001,33 @@ the project since version 0.4, including:</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-externals-sphinx-ext-sphinx-feedback">scikitplot._externals._sphinx_ext._sphinx_feedback</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-externals-sphinx-ext-sphinx-gallery-grid">scikitplot._externals._sphinx_ext._sphinx_gallery_grid</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-ipymagic">scikitplot._ipymagic</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-lib">scikitplot._lib</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-testing">scikitplot._testing</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-utils">scikitplot._utils</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-agent">scikitplot.agent</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-annoy">scikitplot.annoy</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-cexternals">scikitplot.cexternals</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-cleanprompt">scikitplot.cleanprompt</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-config">scikitplot.config</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-corpus">scikitplot.corpus</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-datasets">scikitplot.datasets</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-decile">scikitplot.decile</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-externals-seaborn">scikitplot.externals._seaborn</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-feature-selection">scikitplot.feature_selection</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-impute">scikitplot.impute</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-lean">scikitplot.lean</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-logging">scikitplot.logging</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-mcp">scikitplot.mcp</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-memmap">scikitplot.memmap</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-mlflow">scikitplot.mlflow</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-nc">scikitplot.nc</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-preprocessing">scikitplot.preprocessing</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-random">scikitplot.random</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-rank-bm25">scikitplot.rank_bm25</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-seaborn">scikitplot.seaborn</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-stats">scikitplot.stats</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">scikitplot.utils</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#scikitplot-visualkeras">scikitplot.visualkeras</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tools-top-level">tools (top-level)</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tools-citation">tools/citation</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tools-maint-tools">tools/maint_tools</a></li>
@@ -2675,7 +3085,7 @@ the project since version 0.4, including:</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261128.0f76614 2026-11-27T21:44Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
       <br/>
     
   </p>

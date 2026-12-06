@@ -1,0 +1,16 @@
+﻿BM25Atire
+=========
+
+.. class 
+
+.. currentmodule:: scikitplot.rank_bm25
+
+.. autoclass:: BM25Atire
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.rank_bm25.BM25Atire scikitplot.rank_bm25.BM25Atire.__init__ scikitplot.rank_bm25.BM25Atire.candidate_count scikitplot.rank_bm25.BM25Atire.get_batch_scores scikitplot.rank_bm25.BM25Atire.get_scores scikitplot.rank_bm25.BM25Atire.get_top_ids scikitplot.rank_bm25.BM25Atire.get_top_n scikitplot.rank_bm25.BM25Atire.load scikitplot.rank_bm25.BM25Atire.prepare scikitplot.rank_bm25.BM25Atire.save 
+   :add-heading: Gallery examples
+   :heading-level: -

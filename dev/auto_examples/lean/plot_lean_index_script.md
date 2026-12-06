@@ -7,7 +7,7 @@ to download the full example code or to run this example in your browser via Jup
 A reviewer of a formal proof asks three questions first: what does the
 theorem claim, what does its proof rest on, and does any of that rest on
 `sorry`, an axiom, `native_decide` or code that adds declarations when
-Lean builds the project? `LeanIndex` answers them from the source
+Lean builds the project? [`LeanIndex`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex") answers them from the source
 text, every item with its file and lines. This example goes from a project
 of three files to a generated one of a few hundred:
 
@@ -69,7 +69,7 @@ def where(item):
 ## 1. A project summary[#](#a-project-summary "Link to this heading")
 
 Three files: definitions that state a claim, lemmas (one of them left
-`sorry`), and the main results. `LeanIndex.summary` covers the
+`sorry`), and the main results. [`LeanIndex.summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary") covers the
 whole project; every flag comes with where it is.
 
 ```
@@ -113,7 +113,7 @@ missing project modules: 0
 
 ## 2. A dossier[#](#a-dossier "Link to this heading")
 
-`LeanIndex.dossier` quotes the statement and the project
+[`LeanIndex.dossier`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier") quotes the statement and the project
 definitions it unfolds to (what the claim **means**), follows the proof
 through every declaration it names, and gives the path to each flag. The
 verdict never claims more than the text shows.
@@ -149,7 +149,7 @@ lexical red flags: named_dependencies ['sorry']
 
 ```
 
-`LeanIndex.render` turns any report into Markdown, every item
+[`LeanIndex.render`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.render "scikitplot.lean.LeanIndex.render") turns any report into Markdown, every item
 keeping its `file:line`.
 
 ```
@@ -308,7 +308,7 @@ from S/: flags ['sorry'], imported modules: fail
 
 ## 7. Discovery[#](#discovery "Link to this heading")
 
-`LeanIndex.discover` lists candidates, each by a stated rule:
+[`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") lists candidates, each by a stated rule:
 results named from many files (rules), theorems of one statement shape
 (patterns), what is stated without proof (claims), and questions the
 structure raises (anomalies). A candidate is not a conclusion.
@@ -333,7 +333,7 @@ headline results: ['main', 'main_shaky']
 
 ## 8. Helper documents, exported twice[#](#helper-documents-exported-twice "Link to this heading")
 
-`LeanIndex.export` writes the summary, discovery, a dossier per
+[`LeanIndex.export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") writes the summary, discovery, a dossier per
 headline result (and per target) as Markdown and JSON, and one JSON
 record per item for a corpus or an MCP server. Exporting again with
 fewer targets removes what it no longer writes, and nothing else.

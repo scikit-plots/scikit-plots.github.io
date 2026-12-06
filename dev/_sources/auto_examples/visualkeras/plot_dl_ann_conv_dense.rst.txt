@@ -119,6 +119,8 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
  .. code-block:: none
 
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/keras/src/layers/core/input_layer.py:31: UserWarning: Argument `input_shape` is deprecated. Use `shape` instead.
+      warnings.warn(
     Model: "sequential"
     ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
     ┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
@@ -160,7 +162,39 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 76-94
+.. GENERATED FROM PYTHON SOURCE LINES 76-79
+
+Every view returns a ``PIL.Image.Image``; ``_show`` draws it with Matplotlib
+so the gallery captures it. ``_font`` is a TrueType font of a given size
+(Matplotlib's DejaVu Sans), for captions and legends.
+
+.. GENERATED FROM PYTHON SOURCE LINES 79-94
+
+.. code-block:: Python
+
+    from matplotlib import font_manager
+    from PIL import ImageFont
+
+
+    def _font(size):
+        return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+    def _show(image):
+        plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+        plt.imshow(image)
+        plt.axis("off")
+        plt.show()
+
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 95-110
 
 .. code-block:: Python
 
@@ -172,15 +206,12 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
         max_xy=4096,
         scale_z=6,
         scale_xy=0.2,
-        font={"font_size": 14},
-        text_callable="default",
+        font=_font(14),
+        text_callable="name_shape",
         one_dim_orientation="x",
         # to_file="./spam_conv_x.png",
-        save_fig=True,
-        save_fig_filename="spam_conv_x.png",
-        show_fig=True,
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -195,12 +226,13 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:95: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00c408fda0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 95-112
+.. GENERATED FROM PYTHON SOURCE LINES 111-126
 
 .. code-block:: Python
 
@@ -212,14 +244,12 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
         max_xy=4096,
         scale_z=6,
         scale_xy=0.2,
-        font={"font_size": 14},
-        text_callable="default",
+        font=_font(14),
+        text_callable="name_shape",
         one_dim_orientation="y",
         # to_file="./spam_conv_y.png",
-        save_fig=True,
-        save_fig_filename="spam_conv_y.png",
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -234,12 +264,13 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:111: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00b478e180>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 113-133
+.. GENERATED FROM PYTHON SOURCE LINES 127-142
 
 .. code-block:: Python
 
@@ -251,17 +282,12 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
         max_xy=4096,
         scale_z=0.2,
         scale_xy=1,
-        font={"font_size": 9},
-        text_callable="default",
+        font=_font(9),
+        text_callable="name_shape",
         one_dim_orientation="z",
         # to_file="./spam_conv_z.png",
-        save_fig=True,
-        save_fig_filename="spam_conv_z.png",
-        overwrite=False,
-        add_timestamp=True,
-        verbose=True,
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -276,13 +302,13 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
  .. code-block:: none
 
-    [INFO] Saving path to: /home/circleci/repo/galleries/examples/visualkeras/result_images/spam_conv_z_20261126_151915Z.png
-
-    <matplotlib.image.AxesImage object at 0x7b00b4328350>
-
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:127: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 134-142
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 143-151
 
 .. tags::
 
@@ -296,7 +322,7 @@ https://sphinx-gallery.github.io/stable/configuration.html#using-multiple-code-b
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 4.359 seconds)
+   **Total running time of the script:** (0 minutes 1.065 seconds)
 
 
 .. _sphx_glr_download_auto_examples_visualkeras_plot_dl_ann_conv_dense.py:

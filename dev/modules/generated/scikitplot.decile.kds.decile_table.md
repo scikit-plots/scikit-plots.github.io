@@ -1,6 +1,6 @@
 # decile\_table[#](#decile-table "Link to this heading")
 
-scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=None**, **class\_index=1**, **pos\_label=None**, **change\_deciles=10**, **digits=6**, **feature\_infos=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/decile/kds/_kds.py#L116)[#](#scikitplot.decile.kds.decile_table "Link to this definition")
+scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=None**, **class\_index=1**, **pos\_label=None**, **change\_deciles=10**, **digits=6**, **feature\_infos=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/decile/kds/_kds.py#L134)[#](#scikitplot.decile.kds.decile_table "Link to this definition")
 :   Generate the Decile Table from labels and probabilities.
 
     The Decile Table is creared by first sorting the customers by their predicted
@@ -32,14 +32,9 @@ scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=
 
             Added in version 0.3.9.
 
-        ****labels****array-like of shape (n\_classes,), default=None
-        :   List of labels to index the matrix.
-            This may be used to reorder or select a subset of labels.
-            If None is given, those that appear at least once in y\_true or
-            y\_pred are used in sorted order.
-
-        ****sample\_weightarray-like of shape (n\_samples,), default=None****
-        :   Sample weights.
+        ****labels****None
+        :   Not used: the table is always built for the class that `pos_label`
+            and `class_index` select. Passing anything else warns.
 
         ****change\_deciles****int, optional, default=10
         :   The number of partitions for creating the table. Defaults to 10 for deciles.
@@ -53,7 +48,11 @@ scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=
         :   If True, prints a legend for the abbreviations of decile table column names.
 
         ****\*\*kwargs****dict, optional
-        :   Added in version 0.3.9.
+        :   Not used. A keyword this function does not know warns and is ignored:
+            it is usually a misspelled option (`round_decimal` for `digits`)
+            or one it does not support (`sample_weight`).
+
+            Added in version 0.3.9.
 
     Returns:
     :   pandas.DataFrame

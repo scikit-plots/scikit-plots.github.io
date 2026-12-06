@@ -41,7 +41,7 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 15-33
+.. GENERATED FROM PYTHON SOURCE LINES 15-34
 
 .. code-block:: Python
 
@@ -61,6 +61,7 @@ used by a :py:class:`~tensorflow.keras.Model` model.
     # Clear any session to reset the state of TensorFlow/Keras
     tf.keras.backend.clear_session()
 
+    import matplotlib.pyplot as plt
     from scikitplot import visualkeras
 
 
@@ -70,11 +71,43 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 34-35
+.. GENERATED FROM PYTHON SOURCE LINES 35-38
+
+Every view returns a ``PIL.Image.Image``; ``_show`` draws it with Matplotlib
+so the gallery captures it. ``_font`` is a TrueType font of a given size
+(Matplotlib's DejaVu Sans), for captions and legends.
+
+.. GENERATED FROM PYTHON SOURCE LINES 38-53
+
+.. code-block:: Python
+
+    from matplotlib import font_manager
+    from PIL import ImageFont
+
+
+    def _font(size):
+        return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+    def _show(image):
+        plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+        plt.imshow(image)
+        plt.axis("off")
+        plt.show()
+
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 54-55
 
 create VGG16
 
-.. GENERATED FROM PYTHON SOURCE LINES 35-89
+.. GENERATED FROM PYTHON SOURCE LINES 55-109
 
 .. code-block:: Python
 
@@ -139,11 +172,11 @@ create VGG16
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 90-91
+.. GENERATED FROM PYTHON SOURCE LINES 110-111
 
 Now visualize the model!
 
-.. GENERATED FROM PYTHON SOURCE LINES 91-101
+.. GENERATED FROM PYTHON SOURCE LINES 111-121
 
 .. code-block:: Python
 
@@ -164,7 +197,7 @@ Now visualize the model!
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 102-106
+.. GENERATED FROM PYTHON SOURCE LINES 122-126
 
 .. code-block:: Python
 
@@ -181,11 +214,11 @@ Now visualize the model!
  .. code-block:: none
 
 
-    <PIL.ImageFont.FreeTypeFont object at 0x7b010e7c51f0>
+    <PIL.ImageFont.FreeTypeFont object at 0x7acab41bb6e0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 107-115
+.. GENERATED FROM PYTHON SOURCE LINES 127-134
 
 .. code-block:: Python
 
@@ -193,9 +226,8 @@ Now visualize the model!
         model,
         type_ignore=[visualkeras.SpacingDummyLayer],
         # to_file="result_images/vgg16.png",
-        save_fig=True,
-        save_fig_filename="vgg16.png",
     )
+    _show(img_vgg16)
 
 
 
@@ -209,7 +241,7 @@ Now visualize the model!
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 116-131
+.. GENERATED FROM PYTHON SOURCE LINES 135-144
 
 .. code-block:: Python
 
@@ -217,16 +249,10 @@ Now visualize the model!
         model,
         type_ignore=[visualkeras.SpacingDummyLayer],
         legend=True,
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_legend.png",
-        save_fig=True,
-        save_fig_filename="vgg16_legend.png",
     )
-    img_vgg16_legend
+    _show(img_vgg16_legend)
 
 
 
@@ -237,16 +263,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b00803c16d0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 132-142
+.. GENERATED FROM PYTHON SOURCE LINES 145-153
 
 .. code-block:: Python
 
@@ -255,10 +275,8 @@ Now visualize the model!
         type_ignore=[],
         spacing=0,
         # to_file="result_images/vgg16_spacing_layers.png",
-        save_fig=True,
-        save_fig_filename="vgg16_spacing_layers.png",
     )
-    img_vgg16_spacing_layers
+    _show(img_vgg16_spacing_layers)
 
 
 
@@ -269,16 +287,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b0080217dd0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 143-157
+.. GENERATED FROM PYTHON SOURCE LINES 154-166
 
 .. code-block:: Python
 
@@ -291,10 +303,8 @@ Now visualize the model!
             visualkeras.SpacingDummyLayer,
         ],
         # to_file="result_images/vgg16_type_ignore.png",
-        save_fig=True,
-        save_fig_filename="vgg16_type_ignore.png",
     )
-    img_vgg16_type_ignore
+    _show(img_vgg16_type_ignore)
 
 
 
@@ -305,16 +315,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b008022a090>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 158-168
+.. GENERATED FROM PYTHON SOURCE LINES 167-175
 
 .. code-block:: Python
 
@@ -323,10 +327,8 @@ Now visualize the model!
         type_ignore=[visualkeras.SpacingDummyLayer],
         color_map=color_map,
         # to_file="result_images/vgg16_color_map.png",
-        save_fig=True,
-        save_fig_filename="vgg16_color_map.png",
     )
-    img_vgg16_color_map
+    _show(img_vgg16_color_map)
 
 
 
@@ -337,16 +339,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b00802d6540>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 169-179
+.. GENERATED FROM PYTHON SOURCE LINES 176-184
 
 .. code-block:: Python
 
@@ -355,10 +351,8 @@ Now visualize the model!
         type_ignore=[visualkeras.SpacingDummyLayer],
         draw_volume=False,
         # to_file="result_images/vgg16_flat.png",
-        save_fig=True,
-        save_fig_filename="vgg16_flat.png",
     )
-    img_vgg16_flat
+    _show(img_vgg16_flat)
 
 
 
@@ -369,16 +363,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b0080136420>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 180-197
+.. GENERATED FROM PYTHON SOURCE LINES 185-200
 
 .. code-block:: Python
 
@@ -394,10 +382,8 @@ Now visualize the model!
         scale_xy=11,
         # font={'font_size': 99},
         # to_file="result_images/vgg16_scaling.png",
-        save_fig=True,
-        save_fig_filename="vgg16_scaling.png",
     )
-    img_vgg16_scaling
+    _show(img_vgg16_scaling)
 
 
 
@@ -412,12 +398,13 @@ Now visualize the model!
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16.py:185: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_vgg16_scaling = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b0080193aa0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 198-206
+.. GENERATED FROM PYTHON SOURCE LINES 201-209
 
 .. tags::
 
@@ -431,7 +418,7 @@ Now visualize the model!
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 20.093 seconds)
+   **Total running time of the script:** (0 minutes 17.208 seconds)
 
 
 .. _sphx_glr_download_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16.py:

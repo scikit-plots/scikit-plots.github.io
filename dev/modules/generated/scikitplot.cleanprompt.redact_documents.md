@@ -1,6 +1,6 @@
 # redact\_documents[#](#redact-documents "Link to this heading")
 
-scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='text'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cleanprompt/_corpus.py#L262)[#](#scikitplot.cleanprompt.redact_documents "Link to this definition")
+scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='text'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_corpus.py#L264)[#](#scikitplot.cleanprompt.redact_documents "Link to this definition")
 :   Return corpus documents with every text field redacted by one cleaner.
 
     Parameters:
@@ -31,12 +31,12 @@ scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='t
             returned partly redacted.
 
     Parameters:
-    :   * ****documents**** ([**Iterable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****cleaner**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * ****documents**** (**Iterable****[****Any****]**)
+        * ****cleaner**** (**Any**)
         * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
     Examples
 

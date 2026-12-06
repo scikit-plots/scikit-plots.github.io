@@ -211,6 +211,7 @@ Go BackOpen In Tab
 | [`SpawnedServer`](../modules/generated/scikitplot.mlflow.SpawnedServer.html#scikitplot.mlflow.SpawnedServer "scikitplot.mlflow.SpawnedServer") | Spawned MLflow server process state. |
 | [`build_server_args`](../modules/generated/scikitplot.mlflow.build_server_args.html#scikitplot.mlflow.build_server_args "scikitplot.mlflow.build_server_args") | Build the CLI args for `mlflow server` from a ServerConfig. |
 | [`build_server_command`](../modules/generated/scikitplot.mlflow.build_server_command.html#scikitplot.mlflow.build_server_command "scikitplot.mlflow.build_server_command") | Build a deterministic `mlflow server` command. |
+| [`interpreter_scripts_env`](../modules/generated/scikitplot.mlflow.interpreter_scripts_env.html#scikitplot.mlflow.interpreter_scripts_env "scikitplot.mlflow.interpreter_scripts_env") | Return a copy of **env** with this interpreter's scripts folder first on `PATH`. |
 | [`spawn_server`](../modules/generated/scikitplot.mlflow.spawn_server.html#scikitplot.mlflow.spawn_server "scikitplot.mlflow.spawn_server") | Spawn an MLflow server subprocess. |
 
 ## Session Helper[#](#session-helper "Link to this heading")

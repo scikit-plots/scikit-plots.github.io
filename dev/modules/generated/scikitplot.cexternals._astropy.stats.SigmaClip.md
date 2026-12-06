@@ -1,6 +1,6 @@
 # SigmaClip[#](#sigmaclip "Link to this heading")
 
-class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lower=None**, **sigma\_upper=None**, **maxiters=5**, **cenfunc='median'**, **stdfunc='std'**, **grow=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L35)[#](#scikitplot.cexternals._astropy.stats.SigmaClip "Link to this definition")
+class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lower=None**, **sigma\_upper=None**, **maxiters=5**, **cenfunc='median'**, **stdfunc='std'**, **grow=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L37)[#](#scikitplot.cexternals._astropy.stats.SigmaClip "Link to this definition")
 :   Class to perform sigma clipping.
 
     The data will be iterated over, each time rejecting values that are
@@ -94,9 +94,9 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
         * ****sigma\_lower**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
         * ****sigma\_upper**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
         * ****maxiters**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****cenfunc**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'median'****,** **'mean'****]** **|** **~collections.abc.Callable**)
-        * ****stdfunc**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'std'****,** **'mad\_std'****]** **|** **~collections.abc.Callable**)
-        * ****grow**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** [**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****False****]** **|** **None**)
+        * ****cenfunc**** (**Literal****[****'median'****,** **'mean'****]** **|** **Callable**)
+        * ****stdfunc**** (**Literal****[****'std'****,** **'mad\_std'****]** **|** **Callable**)
+        * ****grow**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **Literal****[****False****]** **|** **None**)
 
     > **See also**
     > [`sigma_clip`](scikitplot.cexternals._astropy.stats.sigma_clip.html#scikitplot.cexternals._astropy.stats.sigma_clip "scikitplot.cexternals._astropy.stats.sigma_clip"), [`sigma_clipped_stats`](scikitplot.cexternals._astropy.stats.sigma_clipped_stats.html#scikitplot.cexternals._astropy.stats.sigma_clipped_stats "scikitplot.cexternals._astropy.stats.sigma_clipped_stats"), [`SigmaClippedStats`](scikitplot.cexternals._astropy.stats.SigmaClippedStats.html#scikitplot.cexternals._astropy.stats.SigmaClippedStats "scikitplot.cexternals._astropy.stats.SigmaClippedStats")
@@ -159,7 +159,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
 
     Go BackOpen In Tab
 
-    \_\_call\_\_(**data**, **axis=None**, **masked=True**, **return\_bounds=False**, **copy=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L552)[#](#scikitplot.cexternals._astropy.stats.SigmaClip.__call__ "Link to this definition")
+    \_\_call\_\_(**data**, **axis=None**, **masked=True**, **return\_bounds=False**, **copy=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L554)[#](#scikitplot.cexternals._astropy.stats.SigmaClip.__call__ "Link to this definition")
     :   Perform sigma clipping on the provided data.
 
         Parameters:
@@ -224,4 +224,4 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
             * ****copy**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
 
         Return type:
-        :   **NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.6.dev0)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.6.dev0)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")] | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.6.dev0)"), **NDArray**, **NDArray**]
+        :   **NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.7.dev0)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.7.dev0)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")] | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray** | [**MaskedArray**](https://numpy.org/devdocs/reference/maskedarray.baseclass.html#numpy.ma.MaskedArray "(in NumPy v2.7.dev0)"), **NDArray**, **NDArray**]

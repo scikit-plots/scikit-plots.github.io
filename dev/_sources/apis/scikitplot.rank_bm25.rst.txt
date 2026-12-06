@@ -37,7 +37,13 @@ BM25 Variations
   BM25  
   BM25Okapi  
   BM25L  
-  BM25Plus
+  BM25Plus  
+  BM25Adpt  
+  BM25T  
+  BM25Atire  
+  BM25Lucene  
+  BM25NonNegIdf  
+  BM25SmoothIdf
 
 .. _rank_bm25_ref-score-calibration:
 

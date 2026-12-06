@@ -28,7 +28,29 @@ import tensorflow as tf
 # Clear any session to reset the state of TensorFlow/Keras
 tf.keras.backend.clear_session()
 
+import matplotlib.pyplot as plt
 from scikitplot import visualkeras
+
+```
+
+Every view returns a `PIL.Image.Image`; `_show` draws it with Matplotlib
+so the gallery captures it. `_font` is a TrueType font of a given size
+(Matplotlib’s DejaVu Sans), for captions and legends.
+
+```
+from matplotlib import font_manager
+from PIL import ImageFont
+
+
+def _font(size):
+    return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+def _show(image):
+    plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+    plt.imshow(image)
+    plt.axis("off")
+    plt.show()
 
 ```
 ```
@@ -55,17 +77,16 @@ img_efficientnetv2 = visualkeras.layered_view(
     max_xy=4096,
     scale_z=0.01,
     scale_xy=10,
-    font={"font_size": 99},
+    font=_font(99),
     # to_file="result_images/efficientnetv2-b0.png",
-    save_fig=True,
-    save_fig_filename="efficientnetv2-b0.png",
 )
-img_efficientnetv2
+_show(img_efficientnetv2)
 
 ```
 ![plot dl cnn efficientnetv2](../../_images/sphx_glr_plot_dl_cnn_efficientnetv2_001.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b478fcb0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_efficientnetv2.py:68: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_efficientnetv2 = visualkeras.layered_view(
 
 ```
 
@@ -176,7 +197,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 ```
 
-****Total running time of the script:**** (0 minutes 6.443 seconds)
+****Total running time of the script:**** (0 minutes 3.488 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_efficientnetv2.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_efficientnetv2.ipynb)
 

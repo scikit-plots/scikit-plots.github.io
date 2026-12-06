@@ -28,7 +28,29 @@ import tensorflow as tf
 # Clear any session to reset the state of TensorFlow/Keras
 tf.keras.backend.clear_session()
 
+import matplotlib.pyplot as plt
 from scikitplot import visualkeras
+
+```
+
+Every view returns a `PIL.Image.Image`; `_show` draws it with Matplotlib
+so the gallery captures it. `_font` is a TrueType font of a given size
+(Matplotlib’s DejaVu Sans), for captions and legends.
+
+```
+from matplotlib import font_manager
+from PIL import ImageFont
+
+
+def _font(size):
+    return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+def _show(image):
+    plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+    plt.imshow(image)
+    plt.axis("off")
+    plt.show()
 
 ```
 
@@ -112,7 +134,7 @@ ImageFont.load_default()
 
 ```
 ```
-<PIL.ImageFont.FreeTypeFont object at 0x7b00801d3e60>
+<PIL.ImageFont.FreeTypeFont object at 0x7aca96409cd0>
 
 ```
 ```
@@ -121,46 +143,26 @@ img_vgg16_show_dimension = visualkeras.layered_view(
     legend=True,
     show_dimension=True,
     type_ignore=[visualkeras.SpacingDummyLayer],
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_show_dimension.png",
 )
-img_vgg16_show_dimension
+_show(img_vgg16_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_001.png)
-```
-<matplotlib.image.AxesImage object at 0x7b008034c290>
-
-```
 ```
 img_vgg16_legend_show_dimension = visualkeras.layered_view(
     model,
     legend=True,
     show_dimension=True,
     type_ignore=[visualkeras.SpacingDummyLayer],
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_legend_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_legend_show_dimension.png",
 )
-img_vgg16_legend_show_dimension
+_show(img_vgg16_legend_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_002.png)
-```
-<matplotlib.image.AxesImage object at 0x7b00803c1d00>
-
-```
 ```
 img_vgg16_spacing_layers_show_dimension = visualkeras.layered_view(
     model,
@@ -168,21 +170,16 @@ img_vgg16_spacing_layers_show_dimension = visualkeras.layered_view(
     show_dimension=True,
     type_ignore=[],
     spacing=0,
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_spacing_layers_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_spacing_layers_show_dimension.png",
 )
-img_vgg16_spacing_layers_show_dimension
+_show(img_vgg16_spacing_layers_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_003.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b008026f0b0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:151: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_vgg16_spacing_layers_show_dimension = visualkeras.layered_view(
 
 ```
 ```
@@ -196,23 +193,13 @@ img_vgg16_type_ignore_show_dimension = visualkeras.layered_view(
         tf.keras.layers.Flatten,
         visualkeras.SpacingDummyLayer,
     ],
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_type_ignore_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_type_ignore_show_dimension.png",
 )
-img_vgg16_type_ignore_show_dimension
+_show(img_vgg16_type_ignore_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_004.png)
-```
-<matplotlib.image.AxesImage object at 0x7b0080202060>
-
-```
 ```
 img_vgg16_color_map_show_dimension = visualkeras.layered_view(
     model,
@@ -220,21 +207,16 @@ img_vgg16_color_map_show_dimension = visualkeras.layered_view(
     show_dimension=True,
     type_ignore=[visualkeras.SpacingDummyLayer],
     color_map=color_map,
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_color_map_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_color_map_show_dimension.png",
 )
-img_vgg16_color_map_show_dimension
+_show(img_vgg16_color_map_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_005.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b42d2cc0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:179: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_vgg16_color_map_show_dimension = visualkeras.layered_view(
 
 ```
 ```
@@ -244,21 +226,16 @@ img_vgg16_flat_show_dimension = visualkeras.layered_view(
     show_dimension=True,
     type_ignore=[visualkeras.SpacingDummyLayer],
     draw_volume=False,
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_flat_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_flat_show_dimension.png",
 )
-img_vgg16_flat_show_dimension
+_show(img_vgg16_flat_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_006.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b4283d40>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:191: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_vgg16_flat_show_dimension = visualkeras.layered_view(
 
 ```
 ```
@@ -273,23 +250,17 @@ img_vgg16_scaling_show_dimension = visualkeras.layered_view(
     # max_xy = 4096,
     # scale_z = 0.25,
     # scale_xy = 5,
-    font={"font_size": 61},
+    font=_font(61),
     # to_file="result_images/vgg16_scaling_show_dimension.png",
-    save_fig=True,
-    save_fig_filename="vgg16_scaling_show_dimension.png",
 )
-img_vgg16_scaling_show_dimension
+_show(img_vgg16_scaling_show_dimension)
 
 ```
 ![plot dl cnn custom vgg16 show dimension](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_007.png)
-```
-<matplotlib.image.AxesImage object at 0x7b008070d490>
-
-```
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 20.371 seconds)
+****Total running time of the script:**** (0 minutes 14.703 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.ipynb)
 

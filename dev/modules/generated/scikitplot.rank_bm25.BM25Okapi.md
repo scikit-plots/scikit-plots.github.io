@@ -1,6 +1,6 @@
 # BM25Okapi[#](#bm25okapi "Link to this heading")
 
-class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**, **b=0.75**, **epsilon=0.25**, **doc\_ids=None**, **workers=None**, **backend='auto'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L1237)[#](#scikitplot.rank_bm25.BM25Okapi "Link to this definition")
+class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**, **b=0.75**, **epsilon=0.25**, **doc\_ids=None**, **workers=None**, **backend='auto'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1635)[#](#scikitplot.rank_bm25.BM25Okapi "Link to this definition")
 :   Okapi BM25 with an epsilon floor on negative IDFs (ATIRE-style IDF).
 
     Notes
@@ -29,7 +29,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         Type:
         :   The backend this index scores with
 
-    candidate\_count(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L800)[#](#scikitplot.rank_bm25.BM25Okapi.candidate_count "Link to this definition")
+    candidate\_count(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1094)[#](#scikitplot.rank_bm25.BM25Okapi.candidate_count "Link to this definition")
     :   Number of documents that contain at least one query term.
 
         Parameters:
@@ -65,7 +65,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") or None
 
-    get\_batch\_scores(**query**, **doc\_ids**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L540)[#](#scikitplot.rank_bm25.BM25Okapi.get_batch_scores "Link to this definition")
+    get\_batch\_scores(**query**, **doc\_ids**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L837)[#](#scikitplot.rank_bm25.BM25Okapi.get_batch_scores "Link to this definition")
     :   Score the documents at the row positions `doc_ids` against `query`.
 
         Parameters:
@@ -86,7 +86,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
                 to skip the check, so a bare string was scored one character at a
                 time – the defect the check exists to prevent.
 
-    get\_scores(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L491)[#](#scikitplot.rank_bm25.BM25Okapi.get_scores "Link to this definition")
+    get\_scores(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L786)[#](#scikitplot.rank_bm25.BM25Okapi.get_scores "Link to this definition")
     :   Score every document in the corpus against `query`.
 
         Parameters:
@@ -108,7 +108,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         recipe formula, `_term_contribution`, term by term in query
         order, so all three produce the same floating-point values.
 
-    get\_top\_ids(**query**, **n=5**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L732)[#](#scikitplot.rank_bm25.BM25Okapi.get_top_ids "Link to this definition")
+    get\_top\_ids(**query**, **n=5**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1026)[#](#scikitplot.rank_bm25.BM25Okapi.get_top_ids "Link to this definition")
     :   Return the `n` best `(doc_id, score)` pairs.
 
         Parameters:
@@ -133,7 +133,40 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         while that sequence is in the same order as the corpus the index was
         built from – a precondition nothing can check for you.
 
-    get\_top\_n(**query**, **documents**, **n=5**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L1229)[#](#scikitplot.rank_bm25.BM25Okapi.get_top_n "Link to this definition")
+    get\_top\_n(**query**, **documents**, **n=5**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1593)[#](#scikitplot.rank_bm25.BM25Okapi.get_top_n "Link to this definition")
+    :   Return the `n` best entries of `documents`, by row position.
+
+        Parameters:
+        :   ****query****sequence of str
+            :   Query tokens.
+
+            ****documents****sequence
+            :   One entry per indexed document, in corpus order.
+
+            ****n****int, optional
+            :   Maximum number of entries.
+
+        Returns:
+        :   list
+            :   Entries of `documents`, best first, ties in row order.
+
+        Raises:
+        :   ValueError
+            :   If `documents` does not have one entry per indexed document, or
+                `n` is not a valid count.
+
+            TypeError
+            :   If `query` is a string or holds a non-string token.
+
+        > **See also**
+        > [`get_top_ids`](#scikitplot.rank_bm25.BM25Okapi.get_top_ids "scikitplot.rank_bm25.BM25Okapi.get_top_ids")
+        :   Bind hits to the identities the index holds instead.
+
+        Notes
+
+        ****User.**** Correct only while `documents` is in the order of the corpus
+        the index was built from; the length is checked, the order cannot be.
+        Prefer [`get_top_ids`](#scikitplot.rank_bm25.BM25Okapi.get_top_ids "scikitplot.rank_bm25.BM25Okapi.get_top_ids").
 
     property identity: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.rank_bm25.BM25Okapi.identity "Link to this definition")
     :   recipe, analyzer and parameters.
@@ -148,7 +181,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         Type:
         :   Digest of what produced this index
 
-    classmethod load(**directory**, **\***, **mmap\_mode=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L1096)[#](#scikitplot.rank_bm25.BM25Okapi.load "Link to this definition")
+    classmethod load(**directory**, **\***, **mmap\_mode=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1453)[#](#scikitplot.rank_bm25.BM25Okapi.load "Link to this definition")
     :   Load a published index, or a generation directory directly.
 
         Parameters:
@@ -168,8 +201,13 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
             :   If called on [`BM25`](scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25 "scikitplot.rank_bm25.BM25") itself, which has no formula.
 
             ValueError
-            :   If the root has no readable pointer (a root with no pointer is
-                refused rather than guessed at); the generation was written under
+            :   If the root has no readable pointer, or its pointer does not name
+                a `generation-<sha256>` folder in the root (a root with no
+                pointer is refused rather than guessed at); a published
+                generation’s `index.json` does not hash to its folder’s name;
+                a required key is missing; the statistics contradict the postings
+                (`corpus_size`, `doc_len`, `avgdl`, `doc_ids`, or an
+                invalid postings layout); the generation was written under
                 another schema; its recipe is not this class’s recipe (another
                 scorer, or an earlier version of this one’s formula); a parameter
                 is missing, unknown or outside its domain; or the recorded
@@ -187,11 +225,16 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
         inside the formula. `identity` is recomputed from what the generation
         declares and must equal the recorded value, so edited metadata is
         refused; the arrays are covered separately by their SHA-256 digests.
+        A generation loaded through its root (or by its published folder
+        name) is verified end to end: the folder name is the digest of
+        `index.json`, which records the digest of every array. Every load,
+        including a renamed copy, also checks that the statistics agree with
+        the postings, at a cost linear in the number of postings.
 
     property parameters: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[#](#scikitplot.rank_bm25.BM25Okapi.parameters "Link to this definition")
     :   The scoring parameters that belong to this index’s identity.
 
-    prepare()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L710)[#](#scikitplot.rank_bm25.BM25Okapi.prepare "Link to this definition")
+    prepare()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1004)[#](#scikitplot.rank_bm25.BM25Okapi.prepare "Link to this definition")
     :   Build the scoring engine now, and compile the compiled backend if used.
 
         Returns:
@@ -208,7 +251,7 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
     property recipe: [Recipe](scikitplot.rank_bm25.Recipe.html#scikitplot.rank_bm25.Recipe "scikitplot.rank_bm25._identity.Recipe")[#](#scikitplot.rank_bm25.BM25Okapi.recipe "Link to this definition")
     :   The named, versioned scoring formula this index used.
 
-    save(**directory**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/rank_bm25/_rank_bm25.py#L1014)[#](#scikitplot.rank_bm25.BM25Okapi.save "Link to this definition")
+    save(**directory**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_rank_bm25.py#L1364)[#](#scikitplot.rank_bm25.BM25Okapi.save "Link to this definition")
     :   Publish this index as a generation behind a pointer.
 
         Parameters:
@@ -221,8 +264,9 @@ class scikitplot.rank\_bm25.BM25Okapi(**corpus**, **tokenizer=None**, **k1=1.5**
 
         Raises:
         :   OSError
-            :   If the generation could not be written. Nothing is published in that
-                case, and any previously published generation is untouched.
+            :   If the generation or the pointer could not be written. Nothing is
+                published in that case, and any previously published generation
+                stays current: the pointer is replaced atomically.
 
         Notes
 

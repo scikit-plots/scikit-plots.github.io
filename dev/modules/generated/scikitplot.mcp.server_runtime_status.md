@@ -1,6 +1,6 @@
 # server\_runtime\_status[#](#server-runtime-status "Link to this heading")
 
-scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/mcp/_capabilities.py#L295)[#](#scikitplot.mcp.server_runtime_status "Link to this definition")
+scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/mcp/_capabilities.py#L295)[#](#scikitplot.mcp.server_runtime_status "Link to this definition")
 :   Report, ****without importing the MCP SDK****, whether the protocol server can
     run in this interpreter — so callers can degrade gracefully to the SDK-free
     retrieval layer instead of catching an exception from [`create_server`](scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server").
@@ -22,7 +22,7 @@ scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plo
 
     Notes
 
-    Tier model (see `RULESET.md`): the retrieval contracts, result/provenance
+    Tier model: the retrieval contracts, result/provenance
     models, native search APIs, and Corpus/Annoy adapters are ****Tier L**** (Python
     3.8+). The MCP **protocol server** is ****Tier S**** (Python >= 3.10 with
     `mcp>=2.0.0,<3`). There is deliberately no ad-hoc JSON-RPC “MCP fallback”.

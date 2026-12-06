@@ -1,0 +1,12 @@
+﻿LAYERED\_PRESETS
+================
+
+.. data
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autodata:: LAYERED_PRESETS 
+
+.. minigallery:: scikitplot.visualkeras.LAYERED_PRESETS
+   :add-heading: Gallery examples
+   :heading-level: -

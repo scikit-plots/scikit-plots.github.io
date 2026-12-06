@@ -26,7 +26,7 @@ aucplot, evalplot, decileplot, modelplot, and print\_labels.
 
 [Python API](python_api.html#seaborn-python-api)Known limits and troubleshooting
 
-Experimental status, upstream-private compatibility, and current open maintenance findings.
+Experimental status, upstream-private compatibility, dependencies and interpretation limits.
 
 [Known limits and troubleshooting](known_limits_and_troubleshooting.html#seaborn-known-limits-and-troubleshooting)
 

@@ -1,6 +1,6 @@
 📚 Scikit-plots Documentation
   
- 0.5.dev0+git.20261128.0f76614 - November 27, 2026 21:44 UTC
+ 0.5.dev0+git.20261206.9d6bf27 - December 06, 2026 14:02 UTC
 
 # User Guide[#](#user-guide "Link to this heading")
 

@@ -1,6 +1,6 @@
 Scikit-plots Contributing
   
- 0.5.dev0+git.20261128.0f76614 - November 27, 2026 21:44 UTC
+ 0.5.dev0+git.20261206.9d6bf27 - December 06, 2026 14:02 UTC
 
 # [Contributing Guidelines to scikit-plots](#id1)[#](#contributing-guidelines-to-scikit-plots "Link to this heading")
 
@@ -61,6 +61,7 @@ docker
 
 * [Docker Guidelines](guide_docker.html)
   * [🐋 Docker Containerization](guide_docker.html#docker-containerization)
+  * [Docker Bind-Mount Performance & Consistency Options](guide_docker.html#docker-bind-mount-performance-consistency-options)
   * [🏷️ Github Codespaces Guide](guide_docker.html#github-codespaces-guide)
   * [🏷️ Docker Desktop Guide](guide_docker.html#docker-desktop-guide)
   * [🐳 Docker Compose Quickstart Guide](guide_docker.html#docker-compose-quickstart-guide)

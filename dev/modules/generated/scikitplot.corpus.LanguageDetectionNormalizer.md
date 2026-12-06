@@ -1,6 +1,6 @@
 # LanguageDetectionNormalizer[#](#languagedetectionnormalizer "Link to this heading")
 
-class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**, **min\_confidence=0.7**, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L619)[#](#scikitplot.corpus.LanguageDetectionNormalizer "Link to this definition")
+class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**, **min\_confidence=0.7**, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L625)[#](#scikitplot.corpus.LanguageDetectionNormalizer "Link to this definition")
 :   Detect document language and set `CorpusDocument.language`.
 
     Uses `langdetect` (`pip install langdetect`) which is a port of
@@ -32,6 +32,7 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
     Try it in your browser!
     ```
     >>> norm = LanguageDetectionNormalizer(fallback_language="en")
+    >>> from scikitplot.corpus._schema import CorpusDocument
     >>> doc = CorpusDocument.create("f.txt", 0, "The quick brown fox.")
     >>> result = norm.normalize_doc(doc)
     >>> result.language
@@ -40,7 +41,7 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
     ```
     Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L665)[#](#scikitplot.corpus.LanguageDetectionNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L672)[#](#scikitplot.corpus.LanguageDetectionNormalizer.normalize_doc "Link to this definition")
     :   Detect language and update `doc.language`.
 
         Parameters:
@@ -55,7 +56,7 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
             :   If `langdetect` is not installed.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
-        :   [**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
+        :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")

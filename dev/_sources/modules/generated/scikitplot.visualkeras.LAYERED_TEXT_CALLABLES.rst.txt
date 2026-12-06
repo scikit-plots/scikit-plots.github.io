@@ -1,0 +1,12 @@
+﻿LAYERED\_TEXT\_CALLABLES
+========================
+
+.. data
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autodata:: LAYERED_TEXT_CALLABLES 
+
+.. minigallery:: scikitplot.visualkeras.LAYERED_TEXT_CALLABLES
+   :add-heading: Gallery examples
+   :heading-level: -

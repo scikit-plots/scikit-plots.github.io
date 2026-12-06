@@ -1,0 +1,16 @@
+﻿BM25NonNegIdf
+=============
+
+.. class 
+
+.. currentmodule:: scikitplot.rank_bm25
+
+.. autoclass:: BM25NonNegIdf
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.rank_bm25.BM25NonNegIdf scikitplot.rank_bm25.BM25NonNegIdf.__init__ scikitplot.rank_bm25.BM25NonNegIdf.candidate_count scikitplot.rank_bm25.BM25NonNegIdf.get_batch_scores scikitplot.rank_bm25.BM25NonNegIdf.get_scores scikitplot.rank_bm25.BM25NonNegIdf.get_top_ids scikitplot.rank_bm25.BM25NonNegIdf.get_top_n scikitplot.rank_bm25.BM25NonNegIdf.load scikitplot.rank_bm25.BM25NonNegIdf.prepare scikitplot.rank_bm25.BM25NonNegIdf.save 
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -1,0 +1,16 @@
+﻿GraphOptions
+============
+
+.. class 
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autoclass:: GraphOptions
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.visualkeras.GraphOptions scikitplot.visualkeras.GraphOptions.__init__ scikitplot.visualkeras.GraphOptions.to_kwargs 
+   :add-heading: Gallery examples
+   :heading-level: -

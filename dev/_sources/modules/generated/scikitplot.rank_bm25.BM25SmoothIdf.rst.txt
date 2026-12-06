@@ -1,0 +1,16 @@
+﻿BM25SmoothIdf
+=============
+
+.. class 
+
+.. currentmodule:: scikitplot.rank_bm25
+
+.. autoclass:: BM25SmoothIdf
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.rank_bm25.BM25SmoothIdf scikitplot.rank_bm25.BM25SmoothIdf.__init__ scikitplot.rank_bm25.BM25SmoothIdf.candidate_count scikitplot.rank_bm25.BM25SmoothIdf.get_batch_scores scikitplot.rank_bm25.BM25SmoothIdf.get_scores scikitplot.rank_bm25.BM25SmoothIdf.get_top_ids scikitplot.rank_bm25.BM25SmoothIdf.get_top_n scikitplot.rank_bm25.BM25SmoothIdf.load scikitplot.rank_bm25.BM25SmoothIdf.prepare scikitplot.rank_bm25.BM25SmoothIdf.save 
+   :add-heading: Gallery examples
+   :heading-level: -

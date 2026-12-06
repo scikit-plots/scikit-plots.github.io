@@ -1,6 +1,6 @@
 # BinningPolicy[#](#binningpolicy "Link to this heading")
 
-class scikitplot.feature\_selection.BinningPolicy(**enabled=True**, **rule='auto'**, **n\_bins=None**, **min\_bins=2**, **max\_bins=64**, **min\_count=30**, **strategy='uniform'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/feature_selection/_policy.py#L511)[#](#scikitplot.feature_selection.BinningPolicy "Link to this definition")
+class scikitplot.feature\_selection.BinningPolicy(**enabled=True**, **rule='auto'**, **n\_bins=None**, **min\_bins=2**, **max\_bins=64**, **min\_count=30**, **strategy='uniform'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_policy.py#L511)[#](#scikitplot.feature_selection.BinningPolicy "Link to this definition")
 :   How bin recommendations are computed for numeric features.
 
     Parameters:
@@ -12,7 +12,7 @@ class scikitplot.feature\_selection.BinningPolicy(**enabled=True**, **rule='auto
         :   Bin-count rule. `"knuth"` maximises Knuth’s Bayesian posterior over
             every integer count in `[min_bins, max_bins]` (an exhaustive, exact
             search); `"fixed"` uses `n_bins`; the others are the rules of
-            [`numpy.histogram_bin_edges`](https://numpy.org/devdocs/reference/generated/numpy.histogram_bin_edges.html#numpy.histogram_bin_edges "(in NumPy v2.6.dev0)").
+            [`numpy.histogram_bin_edges`](https://numpy.org/devdocs/reference/generated/numpy.histogram_bin_edges.html#numpy.histogram_bin_edges "(in NumPy v2.7.dev0)").
 
         ****n\_bins****int or None, default=None
         :   Bin count for `rule="fixed"`; must be None for other rules.
@@ -58,7 +58,7 @@ class scikitplot.feature\_selection.BinningPolicy(**enabled=True**, **rule='auto
 
     strategy: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'uniform'[#](#scikitplot.feature_selection.BinningPolicy.strategy "Link to this definition")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/feature_selection/_policy.py#L582)[#](#scikitplot.feature_selection.BinningPolicy.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_policy.py#L582)[#](#scikitplot.feature_selection.BinningPolicy.to_dict "Link to this definition")
     :   Return the config form.
 
         Return type:

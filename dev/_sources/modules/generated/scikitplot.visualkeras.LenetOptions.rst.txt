@@ -1,0 +1,16 @@
+﻿LenetOptions
+============
+
+.. class 
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autoclass:: LenetOptions
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.visualkeras.LenetOptions scikitplot.visualkeras.LenetOptions.__init__ scikitplot.visualkeras.LenetOptions.to_kwargs 
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -1,6 +1,6 @@
 # set\_security\_policy[#](#set-security-policy "Link to this heading")
 
-scikitplot.mlflow.set\_security\_policy(**policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/mlflow/_security.py#L688)[#](#scikitplot.mlflow.set_security_policy "Link to this definition")
+scikitplot.mlflow.set\_security\_policy(**policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/mlflow/_security.py#L718)[#](#scikitplot.mlflow.set_security_policy "Link to this definition")
 :   Set the active [`SecurityPolicy`](scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy") globally.
 
     Parameters:
@@ -26,5 +26,6 @@ scikitplot.mlflow.set\_security\_policy(**policy**)[[source]](https://github.com
 
     Notes
 
-    Mutates module-level state. For scope-limited use, prefer
-    [`security_policy`](scikitplot.mlflow.security_policy.html#scikitplot.mlflow.security_policy "scikitplot.mlflow.security_policy").
+    Sets the process-wide policy, seen by every thread and task outside a
+    [`security_policy`](scikitplot.mlflow.security_policy.html#scikitplot.mlflow.security_policy "scikitplot.mlflow.security_policy") block (an open block keeps its own policy until
+    it exits). For scope-limited use, prefer [`security_policy`](scikitplot.mlflow.security_policy.html#scikitplot.mlflow.security_policy "scikitplot.mlflow.security_policy").

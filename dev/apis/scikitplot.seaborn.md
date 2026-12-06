@@ -17,7 +17,7 @@ machine-learning model exploration.
 | --- | --- |
 | [`aucplot`](../modules/generated/scikitplot.seaborn.aucplot.html#scikitplot.seaborn.aucplot "scikitplot.seaborn.aucplot") | Plot PR or ROC curves with a seaborn-like API. |
 | [`evalplot`](../modules/generated/scikitplot.seaborn.evalplot.html#scikitplot.seaborn.evalplot "scikitplot.seaborn.evalplot") | Visualization of the Confusion Matrix [[Ra7e29df24177-1]](../modules/generated/scikitplot.seaborn.evalplot.html#ra7e29df24177-1) alongside a text report showing key classification metrics. |
-| [`modelplot`](../modules/generated/scikitplot.seaborn.modelplot.html#scikitplot.seaborn.modelplot "scikitplot.seaborn.modelplot") | Model Instance and/or Attributes Visualization. |
+| [`modelplot`](../modules/generated/scikitplot.seaborn.modelplot.html#scikitplot.seaborn.modelplot "scikitplot.seaborn.modelplot") | Plot a fitted model's attributes. |
 
 ## .decile.kds into .seaborn[#](#module-scikitplot.seaborn._decile "Link to this heading")
 

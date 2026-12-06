@@ -39,16 +39,7 @@ y_val_prob = model.predict_proba(X_val)
 
 ```
 ```
-sp.kds.decile_table(
-    y_val,
-    y_val_prob,
-    save_fig=True,
-    save_fig_filename="",
-    # overwrite=True,
-    add_timestamp=True,
-    # verbose=True,
-    display_term_tables=True,
-)
+sp.kds.decile_table(y_val, y_val_prob)
 
 ```
 
@@ -111,7 +102,7 @@ LABELS INFO:
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 3.311 seconds)
+****Total running time of the script:**** (0 minutes 3.563 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_report_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_report_script.ipynb)
 

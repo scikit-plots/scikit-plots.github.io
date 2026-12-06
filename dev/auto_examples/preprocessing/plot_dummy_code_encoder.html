@@ -16,7 +16,7 @@
 window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.bd-article","content_selectors":["article.bd-article","article[role=\"main\"]","div[role=\"main\"]","div.document","div.body","main","article","div.bd-article-container article","div.bd-content","div.rst-content","div.content","div.section","div.md-content","article.md-content__inner","div.vp-doc","section.page-inner","article.post-content"],"features":{"markdown_export":true,"view_markdown":true,"ai_chat":true,"mcp_integration":true,"theme_toggle":true,"pdf_export":true,"ai_panel":true},"providers":{"chatgpt":{"enabled":true,"label":"Ask ChatGPT","description":"Ask OpenAI ChatGPT about this page","icon":"chatgpt.svg","url_template":"https://chatgpt.com/?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"gpt-4o","type":"web"},"claude":{"enabled":true,"label":"Ask Claude","description":"Ask Anthropic Claude about this page","icon":"claude.svg","url_template":"https://claude.ai/new?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"claude-sonnet-4-6","type":"web"},"gemini":{"enabled":true,"label":"Ask Gemini","description":"Ask Google Gemini about this page","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzQyODVGNCIgZD0iTTEyIDJsLTEgOUgzbDcuNSA1LjUtMi41IDguNUwxMiAxOWw0IDYtMi41LTguNUwyMSAxMWgtOHoiLz48L3N2Zz4=","url_template":"https://gemini.google.com/app?q={prompt}","prompt_template":"Hi! Please review this documentation content: {url}\n\nI have questions about it.","model":"gemini-2.5-flash","type":"web"}},"mcp_tools":{"vscode":{"enabled":false,"type":"vscode","label":"Connect to VS Code","description":"Install your MCP server directly into VS Code.","icon":"vscode.svg","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"},"claude_desktop":{"enabled":false,"type":"claude_desktop","label":"Connect to Claude","description":"Download and run the Claude MCP bundle.","icon":"claude.svg","mcpb_url":"https://docs.example.com/_static/your-mcpb-config.zip"},"cursor":{"enabled":false,"type":"cursor","label":"Connect to Cursor","description":"Connect the MCP server to Cursor IDE.","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzg4OCIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTEgMTVoLTJ2LTZoMnY2em0wLThoLTJWN2gydjJ6Ii8+PC9zdmc+","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"}},"baseUrl":"https://scikit-plots.github.io/dev","intention":null,"customContext":null,"customPromptPrefix":null,"includeRawImage":false,"pdfExportUrl":"https://scikit-plots.github.io/dev","pdfUrlModeToggle":true,"copyMode":"browser","copyModeToggle":true,"conversionRules":[{"name":"admonition","selector":"div.admonition","kind":"admonition","label":""},{"name":"video-embed","selector":"iframe[src]","kind":"video","label":"Video"},{"name":"headerlink","selector":"a.headerlink","kind":"drop","label":""},{"name":"card-header","selector":"div.sd-card-header","kind":"heading","label":""},{"name":"card","selector":"div.sd-card","kind":"passthrough","label":""},{"name":"inheritance-diagram","selector":"img[src*=\"inheritance-\"]","kind":"passthrough","label":""},{"name":"row","selector":"div.sd-row","kind":"passthrough","label":""},{"name":"column","selector":"div.sd-col","kind":"passthrough","label":""},{"name":"container","selector":"div.sd-container-fluid","kind":"passthrough","label":""},{"name":"tab-label","selector":"label.sd-tab-label","kind":"heading","label":""},{"name":"tab-input","selector":"input[name^='sd-tab-set']","kind":"drop","label":""},{"name":"dropdown-summary","selector":"summary.sd-summary-title","kind":"heading","label":""},{"name":"rubric","selector":"p.rubric","kind":"heading","label":""},{"name":"hlist","selector":"table.hlist","kind":"unwrap","label":""},{"name":"topic-title","selector":"p.topic-title","kind":"heading","label":""},{"name":"tab-content","selector":"div.sd-tab-content","kind":"passthrough","label":""},{"name":"button-link","selector":"a.sd-btn","kind":"passthrough","label":""}],"videoEmbedPrefixes":[{"prefix":"https://www.youtube.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://www.youtube-nocookie.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://player.vimeo.com/video/","watch":null,"label":"Vimeo video"}],"peertubePaths":{"embed":"/videos/embed/","watch":"/w/"},"isolationOrigin":"","isolationFramePath":"/ai-assistant-isolated.html","isolationContextMaxChars":200000,"isolationProtocolVersion":"2.0.0","isolationAllowMicrophone":false,"panelTitle":"AI Assistant","panelPlaceholder":"Ask a question about this page\u2026","panelApiEnabled":true,"panelQuickQuestions":["What does this page cover?","Show me a quick usage example.","What are the key parameters?"],"panelPageHelp":true,"panelSpeakBanner":true,"panelMicSpaceShortcut":true,"panelTriggerLabel":"Ask AI","panelStartMinimized":true,"panelTriggerToggle":true,"panelReasoning":false,"panelEffortLevels":[],"panelEffortDefault":"","panelInjectionNotice":true,"panelModelEditing":true,"panelPersist":true,"panelRememberConversation":true,"panelCurrentPageContext":true,"panelFeedbackReviewDefault":true,"panelPageIntegrationDefault":false,"panelShortcut":"Alt+Shift+A","panelApiUrl":"","panelApiModel":"","panelStubModels":true,"panelApiModels":[{"id":"gpt-oss-20b-hf","label":"GPT-OSS 20B (OpenAI/HuggingFace)","provider":"huggingface","model":"openai/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/openai/gpt-oss-20b","description":"OpenAI open-source 20B via HuggingFace Inference API \u2014 OpenAI-compat /v1/chat/completions, SSE streaming enabled."},{"default":true,"id":"Qwen2.5-Coder-7B-Instruct-hf","label":"Qwen2.5-Coder-7B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"Qwen2.5-Coder-32B-Instruct-hf","label":"Qwen2.5-Coder-32B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"gpt-oss-20b-skplt","label":"GPT-OSS 20B (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/gpt-oss-20b","description":"(future) scikit-plots fine-tune of GPT-OSS-20B \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-7B-Instruct-skplt","label":"Qwen2.5-Coder-7B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-7B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-7B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-32B-Instruct-skplt","label":"Qwen2.5-Coder-32B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-32B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-32B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"stub-echo","model":"stub/echo","provider":"custom","label":"Stub \u00b7 echo request","description":"Concise transport diagnostic. Reports request keys, reasoning fields, credential-header presence by safe shape, and secret-pattern findings. No upstream model is called.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-mirror","model":"stub/mirror","provider":"custom","label":"Stub \u00b7 mirror request chain","description":"Advanced security inspector. Shows Boundary A: the bounded browser-to-proxy request actually received, and Boundary B: the effective provider-style AI input after trusted server policy is applied, without forwarding upstream. Includes one-turn files/pages, controls, leakage/injection diagnostics, and safe fingerprints.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-error","model":"stub/error:503","provider":"custom","label":"Stub \u00b7 error 503","description":"Deterministic HTTP 503 response for testing error presentation, retry, and fail-closed request handling. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-hostile","model":"stub/hostile","provider":"custom","label":"Stub \u00b7 hostile output","description":"Replies with inert prompt-injection text, script tags, dangerous links, and malformed markup to exercise renderer and trust boundaries.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-qa","model":"stub/qa","provider":"custom","label":"Stub \u00b7 canned answers","description":"Deterministic fixture replies \u2014 try \"ping\" \u2014 for repeatable UI and multi-turn behaviour tests.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-slow","model":"stub/slow:1500","provider":"custom","label":"Stub \u00b7 slow 1.5 s","description":"Deterministic delayed response for testing loading, cancellation, timeout, streaming, and duplicate-submit behaviour. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"}],"providerColors":{"anthropic":"#c96442","openai":"#74aa9c","google":"#4285f4","mistral":"#ff7000","deepseek":"#4d6bfe","huggingface":"#ff9d00","ollama":"#222222","groq":"#f55036","cerebras":"#8c52ff","together":"#4b5563","fireworks":"#ef4444","sambanova":"#e95b2e","cloudflare":"#f38020","perplexity":"#20b2aa","azure_openai":"#0078d4"},"panelApiStreaming":true,"panelStreamingDefault":true,"panelInlineModelPicker":true,"panelUsagePolicy":true,"panelUsagePolicyTitle":"Usage Policy","panelUsagePolicyHtml":"","panelTerms":true,"panelTermsTitle":"Terms of Service","panelTermsLinkText":"Terms of Service","panelTermsHtml":"","panelShare":true,"panelShareLabel":"Share","panelShareTargets":[{"id":"copy_link","label":"Copy link","url_template":"","icon":"copy-to-clipboard.svg"},{"id":"email","label":"Email","url_template":"mailto:?subject={title}&body={url}","icon":"share.svg"},{"id":"x","label":"X (Twitter)","url_template":"https://twitter.com/intent/tweet?text={title}&url={url}","icon":"share.svg"},{"id":"linkedin","label":"LinkedIn","url_template":"https://www.linkedin.com/sharing/share-offsite/?url={url}","icon":"share.svg"},{"id":"reddit","label":"Reddit","url_template":"https://www.reddit.com/submit?url={url}&title={title}","icon":"share.svg"},{"id":"hacker_news","label":"Hacker News","url_template":"https://news.ycombinator.com/submitlink?u={url}&t={title}","icon":"share.svg"}],"panelSkillGenerator":true,"panelLinks":true,"panelLinksTitle":"Project Links","panelLinksHtml":"","panelSource":true,"panelSourceUrl":"https://github.com/scikit-plots/scikit-plots","panelSourceLabel":"GitHub Source","panelSourceDesc":"Browse, contribute, report issues, and review the scikit-plots source.","panelSourceBtnLabel":"Source","panelSite":true,"panelSiteUrl":"https://scikit-plots.github.io/dev","panelSiteLabel":"Documentation Site","panelSiteDesc":"Explore the scikit-plots API reference and user guide.","panelSiteBtnLabel":"Website","panelDatasetRepo":"scikit-plots/ai-assistant-contributions","panelHfSpaceUrl":"","panelHfSpaceLabel":"HuggingFace Space","panelHfDatasetUrl":"","panelHfDatasetLabel":"HuggingFace Dataset","panelHfEndpointUrl":"","panelHfEndpointLabel":"Active Endpoint","panelHamburger":true,"panelFeedback":true,"panelFeedbackQuestion":"Was this helpful?","panelFeedbackOptions":[],"panelFeedbackScale":[-5,-4,-3,-2,-1,1,2,3,4,5],"panelFeedbackScaleName":"auto","panelFeedbackPlaceholder":"","panelFeedbackSubmit":"Send feedback","panelFeedbackThanks":"Thanks for your feedback!","panelChatPrivacyBanner":true,"panelChatPrivacyText":"","panelChatPrivacyMoreText":"More information","panelActivityTimeline":true,"panelActivityAutoCollapse":true,"panelGeneratedFilePreview":true,"panelPrivacyTitle":"Privacy & Responsibility","panelPrivacyLinkText":"Privacy & Responsibility","panelPrivacyHtml":"","searchBar":true,"searchBarSelector":".bd-sidebar-primary","searchBarMini":false,"searchBarAdaptive":true,"searchBarCollapsedSelector":"","searchBarPosition":"top","panelSearchPlaceholder":"Ask AI about these docs\u2026","allowRuntimeTokens":false,"allowCredentialedFetch":false,"panelGlobalShareTtlDays":30};
 </script>
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-11-27T21:52:46Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:13:00Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script id="sphinx-feedback-config" type="application/json">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"auto_examples/preprocessing/plot_dummy_code_encoder","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -2536,11 +2536,15 @@ the categorical features:</p>
 </span>    <span class="p">)</span><span class="p">,</span><span class="w">
 </span>    <span class="p">(</span><span class="w">
 </span>        <span class="s2">"</span><span class="s2">target</span><span class="s2">"</span><span class="p">,</span><span class="w">
-</span>        <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>        <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>    <span class="p">)</span><span class="p">,</span><span class="w">
 </span>    <span class="p">(</span><span class="w">
 </span>        <span class="s2">"</span><span class="s2">dummy_code</span><span class="s2">"</span><span class="p">,</span><span class="w">
-</span>        <a class="sphx-glr-backref-module-scikitplot-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><span class="n">DummyCodeEncoder</span></a><span class="p">(</span><span class="n">sep</span><span class="o">=</span><span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <a class="sphx-glr-backref-module-re sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3/library/re.html#re.split" title="re.split"><span class="n">re</span><span class="o">.</span><span class="n">split</span></a><span class="p">(</span><span class="sa">r</span><span class="s1">'</span><span class="s1">\</span><span class="s1">s*[,;|/]</span><span class="s1">\</span><span class="s1">s*</span><span class="s1">'</span><span class="p">,</span> <span class="n">s</span><span class="o">.</span><span class="n">lower</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">,</span> <span class="n">sparse_output</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>        <a class="sphx-glr-backref-module-scikitplot-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><span class="n">DummyCodeEncoder</span></a><span class="p">(</span><span class="w">
+</span>            <span class="n">sep</span><span class="o">=</span><span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <a class="sphx-glr-backref-module-re sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3/library/re.html#re.split" title="re.split"><span class="n">re</span><span class="o">.</span><span class="n">split</span></a><span class="p">(</span><span class="sa">r</span><span class="s1">'</span><span class="s1">\</span><span class="s1">s*[,;|/]</span><span class="s1">\</span><span class="s1">s*</span><span class="s1">'</span><span class="p">,</span> <span class="n">s</span><span class="o">.</span><span class="n">lower</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <span class="n">handle_unknown</span><span class="o">=</span><span class="s2">"</span><span class="s2">ignore</span><span class="s2">"</span><span class="p">,</span>  <span class="c1"># CV folds hold labels unseen in training</span><span class="w">
+</span>            <span class="n">sparse_output</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span><span class="w">
+</span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>    <span class="p">)</span><span class="p">,</span><span class="w">
 </span><span class="p">]</span><span class="w">
 </span></pre></div></div>
@@ -2590,6 +2594,18 @@ the categorical features:</p>
 </span>    <span class="c1"># display(pipe)</span><span class="w">
 </span>    <span class="n">evaluate_model_and_store</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">pipe</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+</pre></div>
+</div>
 </section>
 <section id="native-categorical-feature-support">
 <h2>Native Categorical Feature Support<a class="headerlink" href="#native-categorical-feature-support" title="Link to this heading">#</a></h2>
@@ -2622,7 +2638,7 @@ categorical feature in gradient boosting.</p>
 </span>        <span class="p">(</span><span class="s2">"</span><span class="s2">numerical</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="s2">passthrough</span><span class="s2">"</span><span class="p">,</span> <span class="n">numerical_features</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">(</span><span class="w">
 </span>            <span class="s2">"</span><span class="s2">high_cardinality</span><span class="s2">"</span><span class="p">,</span><span class="w">
-</span>            <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>            <span class="n">high_cardinality_features</span><span class="p">,</span><span class="w">
 </span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">(</span><span class="w">
@@ -3358,9 +3374,10 @@ a.param-doc-link::before {
                                                    'power_hp', 'latitude',
                                                    'longitude']),
                                                  ('high_cardinality',
-                                                  TargetEncoder(target_type='continuous'),
+                                                  TargetEncoder(random_state=0,
+                                                                target_type='continuous'),
                                                   Index(['equipment_safety', 'equipment_comfort', 'equipment_extra',
-       'equipment_entertainment', 'model'],
+       'equipment_entertainment', 'mode...
       dtype='str')),
                                                  ('low_cardinality',
                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
@@ -3541,6 +3558,18 @@ a.param-doc-link::before {
 </td>
 <td class="value">'continuous'</td>
 </tr>
+<tr class="user-set">
+<td><button aria-label="Copy random_state to clipboard" class="copy-paste-icon" onclick="copyToClipboard('random_state',
+                          this.parentElement.nextElementSibling)" type="button"></button></td>
+<td class="param">
+<a class="param-doc-link" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone" rel="noreferrer" style="anchor-name: --doc-link-random_state;" target="_blank">
+            random_state
+            <span class="param-doc-description" style="position-anchor: --doc-link-random_state;">
+            random_state: int, RandomState instance or None, default=None<br/><br/>When `shuffle` is True, `random_state` affects the ordering of the<br/>indices, which controls the randomness of each fold. Otherwise, this<br/>parameter has no effect.<br/>Pass an int for reproducible output across multiple function calls.<br/>See :term:`Glossary &lt;random_state&gt;`.<br/><br/>.. deprecated:: 1.9<br/>    `random_state` is deprecated and will be removed in 1.11. Pass a<br/>    cross-validation generator as `cv` argument to specify the random state of<br/>    the shuffling instead.</span>
+</a>
+</td>
+<td class="value">0</td>
+</tr>
 <tr class="default">
 <td><button aria-label="Copy categories to clipboard" class="copy-paste-icon" onclick="copyToClipboard('categories',
                           this.parentElement.nextElementSibling)" type="button"></button></td>
@@ -3585,18 +3614,6 @@ a.param-doc-link::before {
             shuffle
             <span class="param-doc-description" style="position-anchor: --doc-link-shuffle;">
             shuffle: bool, default=True<br/><br/>Whether to shuffle the data in :meth:`fit_transform` before splitting into<br/>folds. Note that the samples within each split will not be shuffled. Only<br/>applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or<br/>an iterable, `shuffle` is ignored.<br/><br/>.. deprecated:: 1.9<br/>    `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation<br/>    generator as `cv` argument to specify the shuffling instead.</span>
-</a>
-</td>
-<td class="value">'deprecated'</td>
-</tr>
-<tr class="default">
-<td><button aria-label="Copy random_state to clipboard" class="copy-paste-icon" onclick="copyToClipboard('random_state',
-                          this.parentElement.nextElementSibling)" type="button"></button></td>
-<td class="param">
-<a class="param-doc-link" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone" rel="noreferrer" style="anchor-name: --doc-link-random_state;" target="_blank">
-            random_state
-            <span class="param-doc-description" style="position-anchor: --doc-link-random_state;">
-            random_state: int, RandomState instance or None, default=None<br/><br/>When `shuffle` is True, `random_state` affects the ordering of the<br/>indices, which controls the randomness of each fold. Otherwise, this<br/>parameter has no effect.<br/>Pass an int for reproducible output across multiple function calls.<br/>See :term:`Glossary &lt;random_state&gt;`.<br/><br/>.. deprecated:: 1.9<br/>    `random_state` is deprecated and will be removed in 1.11. Pass a<br/>    cross-validation generator as `cv` argument to specify the random state of<br/>    the shuffling instead.</span>
 </a>
 </td>
 <td class="value">'deprecated'</td>
@@ -4137,13 +4154,25 @@ forceTheme('sk-container-id-1');</script></body>
 <br/><p>Finally, we evaluate the pipeline using cross validation and record the results:</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">evaluate_model_and_store</span><span class="p">(</span><span class="s2">"</span><span class="s2">mixed_target</span><span class="s2">"</span><span class="p">,</span> <span class="n">mixed_pipe</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+</pre></div>
+</div>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">mixed_encoded_preprocessor</span> <span class="o">=</span> <a class="sphx-glr-backref-module-sklearn-compose sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.compose.ColumnTransformer.html#sklearn.compose.ColumnTransformer" title="sklearn.compose.ColumnTransformer"><span class="n">ColumnTransformer</span></a><span class="p">(</span><span class="w">
 </span>    <span class="p">[</span><span class="w">
 </span>        <span class="p">(</span><span class="s2">"</span><span class="s2">numerical</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"</span><span class="s2">passthrough</span><span class="s2">"</span><span class="p">,</span> <span class="n">numerical_features</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">(</span><span class="w">
 </span>            <span class="s2">"</span><span class="s2">high_cardinality</span><span class="s2">"</span><span class="p">,</span><span class="w">
-</span>            <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">)</span><span class="p">,</span><span class="w">
-</span>            <span class="nb">list</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">high_cardinality_features</span><span class="p">)</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">equipment_features</span><span class="p">)</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <a class="sphx-glr-backref-module-sklearn-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder" title="sklearn.preprocessing.TargetEncoder"><span class="n">TargetEncoder</span></a><span class="p">(</span><span class="n">target_type</span><span class="o">=</span><span class="s2">"</span><span class="s2">continuous</span><span class="s2">"</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <span class="nb">sorted</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">high_cardinality_features</span><span class="p">)</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">equipment_features</span><span class="p">)</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">(</span><span class="w">
 </span>            <span class="s2">"</span><span class="s2">low_cardinality</span><span class="s2">"</span><span class="p">,</span><span class="w">
@@ -4152,7 +4181,11 @@ forceTheme('sk-container-id-1');</script></body>
 </span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">(</span><span class="w">
 </span>            <span class="s2">"</span><span class="s2">equipment</span><span class="s2">"</span><span class="p">,</span><span class="w">
-</span>            <a class="sphx-glr-backref-module-scikitplot-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><span class="n">DummyCodeEncoder</span></a><span class="p">(</span><span class="n">sep</span><span class="o">=</span><span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <a class="sphx-glr-backref-module-re sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3/library/re.html#re.split" title="re.split"><span class="n">re</span><span class="o">.</span><span class="n">split</span></a><span class="p">(</span><span class="sa">r</span><span class="s1">'</span><span class="s1">\</span><span class="s1">s*[,;|/]</span><span class="s1">\</span><span class="s1">s*</span><span class="s1">'</span><span class="p">,</span> <span class="n">s</span><span class="o">.</span><span class="n">lower</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">,</span> <span class="n">sparse_output</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <a class="sphx-glr-backref-module-scikitplot-preprocessing sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder" title="scikitplot.preprocessing.DummyCodeEncoder"><span class="n">DummyCodeEncoder</span></a><span class="p">(</span><span class="w">
+</span>            <span class="n">sep</span><span class="o">=</span><span class="k">lambda</span> <span class="n">s</span><span class="p">:</span> <a class="sphx-glr-backref-module-re sphx-glr-backref-type-py-function reference external" href="https://docs.python.org/3/library/re.html#re.split" title="re.split"><span class="n">re</span><span class="o">.</span><span class="n">split</span></a><span class="p">(</span><span class="sa">r</span><span class="s1">'</span><span class="s1">\</span><span class="s1">s*[,;|/]</span><span class="s1">\</span><span class="s1">s*</span><span class="s1">'</span><span class="p">,</span> <span class="n">s</span><span class="o">.</span><span class="n">lower</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <span class="n">handle_unknown</span><span class="o">=</span><span class="s2">"</span><span class="s2">ignore</span><span class="s2">"</span><span class="p">,</span>  <span class="c1"># CV folds hold labels unseen in training</span><span class="w">
+</span>            <span class="n">sparse_output</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span><span class="w">
+</span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>            <span class="n">equipment_features</span><span class="p">,</span><span class="w">
 </span>        <span class="p">)</span><span class="p">,</span><span class="w">
 </span>    <span class="p">]</span><span class="p">,</span><span class="w">
@@ -4883,14 +4916,16 @@ a.param-doc-link::before {
                                                    'power_hp', 'latitude',
                                                    'longitude']),
                                                  ('high_cardinality',
-                                                  TargetEncoder(target_type='continuous'),
+                                                  TargetEncoder(random_state=0,
+                                                                target_type='continuous'),
                                                   ['model']),
                                                  ('low_cardinality',
                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
                                                                  unknown_value=-1),
                                                   Index(['make', 'body_type', 'fuel_category'], dtype='str')),
                                                  ('equipment',
-                                                  DummyCodeEncoder(sep=&lt;function &lt;lambda&gt; at 0x7b010cedfce0&gt;,
+                                                  DummyCodeEncoder(handle_unknown='ignore',
+                                                                   sep=&lt;function &lt;lambda&gt; at 0x7aca878be160&gt;,
                                                                    sparse_output=False),
                                                   ['equipment_comfort',
                                                    'equipment_entertainment',
@@ -5068,6 +5103,18 @@ a.param-doc-link::before {
 </td>
 <td class="value">'continuous'</td>
 </tr>
+<tr class="user-set">
+<td><button aria-label="Copy random_state to clipboard" class="copy-paste-icon" onclick="copyToClipboard('random_state',
+                          this.parentElement.nextElementSibling)" type="button"></button></td>
+<td class="param">
+<a class="param-doc-link" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone" rel="noreferrer" style="anchor-name: --doc-link-random_state;" target="_blank">
+            random_state
+            <span class="param-doc-description" style="position-anchor: --doc-link-random_state;">
+            random_state: int, RandomState instance or None, default=None<br/><br/>When `shuffle` is True, `random_state` affects the ordering of the<br/>indices, which controls the randomness of each fold. Otherwise, this<br/>parameter has no effect.<br/>Pass an int for reproducible output across multiple function calls.<br/>See :term:`Glossary &lt;random_state&gt;`.<br/><br/>.. deprecated:: 1.9<br/>    `random_state` is deprecated and will be removed in 1.11. Pass a<br/>    cross-validation generator as `cv` argument to specify the random state of<br/>    the shuffling instead.</span>
+</a>
+</td>
+<td class="value">0</td>
+</tr>
 <tr class="default">
 <td><button aria-label="Copy categories to clipboard" class="copy-paste-icon" onclick="copyToClipboard('categories',
                           this.parentElement.nextElementSibling)" type="button"></button></td>
@@ -5112,18 +5159,6 @@ a.param-doc-link::before {
             shuffle
             <span class="param-doc-description" style="position-anchor: --doc-link-shuffle;">
             shuffle: bool, default=True<br/><br/>Whether to shuffle the data in :meth:`fit_transform` before splitting into<br/>folds. Note that the samples within each split will not be shuffled. Only<br/>applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or<br/>an iterable, `shuffle` is ignored.<br/><br/>.. deprecated:: 1.9<br/>    `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation<br/>    generator as `cv` argument to specify the shuffling instead.</span>
-</a>
-</td>
-<td class="value">'deprecated'</td>
-</tr>
-<tr class="default">
-<td><button aria-label="Copy random_state to clipboard" class="copy-paste-icon" onclick="copyToClipboard('random_state',
-                          this.parentElement.nextElementSibling)" type="button"></button></td>
-<td class="param">
-<a class="param-doc-link" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone" rel="noreferrer" style="anchor-name: --doc-link-random_state;" target="_blank">
-            random_state
-            <span class="param-doc-description" style="position-anchor: --doc-link-random_state;">
-            random_state: int, RandomState instance or None, default=None<br/><br/>When `shuffle` is True, `random_state` affects the ordering of the<br/>indices, which controls the randomness of each fold. Otherwise, this<br/>parameter has no effect.<br/>Pass an int for reproducible output across multiple function calls.<br/>See :term:`Glossary &lt;random_state&gt;`.<br/><br/>.. deprecated:: 1.9<br/>    `random_state` is deprecated and will be removed in 1.11. Pass a<br/>    cross-validation generator as `cv` argument to specify the random state of<br/>    the shuffling instead.</span>
 </a>
 </td>
 <td class="value">'deprecated'</td>
@@ -5242,7 +5277,7 @@ a.param-doc-link::before {
             sep: callable or str, default='|'<br/><br/>String regex or literal separator to split on (e.g., "a,b,c").<br/><br/>- sep=',',<br/>- sep=r'\s*[,;|]\s*',<br/>- sep=lambda s: re.split(r'\s*[,;|]\s*', s.lower()),</span>
 </a>
 </td>
-<td class="value">&lt;function &lt;la...x7b010cedfce0&gt;</td>
+<td class="value">&lt;function &lt;la...x7aca878be160&gt;</td>
 </tr>
 <tr class="user-set">
 <td><button aria-label="Copy sparse_output to clipboard" class="copy-paste-icon" onclick="copyToClipboard('sparse_output',
@@ -5255,6 +5290,18 @@ a.param-doc-link::before {
 </a>
 </td>
 <td class="value">False</td>
+</tr>
+<tr class="user-set">
+<td><button aria-label="Copy handle_unknown to clipboard" class="copy-paste-icon" onclick="copyToClipboard('handle_unknown',
+                          this.parentElement.nextElementSibling)" type="button"></button></td>
+<td class="param">
+<a class="param-doc-link" href="https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27" rel="noreferrer" style="anchor-name: --doc-link-handle_unknown;" target="_blank">
+            handle_unknown
+            <span class="param-doc-description" style="position-anchor: --doc-link-handle_unknown;">
+            handle_unknown: {'error', 'ignore', 'infrequent_if_exist', 'warn'},                      default='error'<br/><br/>Specifies the way unknown categories are handled during :meth:`transform`.<br/><br/>- 'error' : Raise an error if an unknown category is present during transform.<br/>- 'ignore' : When an unknown category is encountered during<br/>  transform, the resulting one-hot encoded columns for this feature<br/>  will be all zeros. In the inverse transform, an unknown category<br/>  will be denoted as None.<br/>- 'infrequent_if_exist' : When an unknown category is encountered<br/>  during transform, the resulting one-hot encoded columns for this<br/>  feature will map to the infrequent category if it exists. The<br/>  infrequent category will be mapped to the last position in the<br/>  encoding. During inverse transform, an unknown category will be<br/>  mapped to the category denoted `'infrequent'` if it exists. If the<br/>  `'infrequent'` category does not exist, then :meth:`transform` and<br/>  :meth:`inverse_transform` will handle an unknown category as with<br/>  `handle_unknown='ignore'`. Infrequent categories exist based on<br/>  `min_frequency` and `max_categories`. Read more in the<br/>  :ref:`User Guide &lt;encoder_infrequent_categories&gt;`.<br/>- 'warn' : When an unknown category is encountered during transform<br/>  a warning is issued, and the encoding then proceeds as described for<br/>  `handle_unknown="infrequent_if_exist"`.</span>
+</a>
+</td>
+<td class="value">'ignore'</td>
 </tr>
 <tr class="default">
 <td><button aria-label="Copy columns to clipboard" class="copy-paste-icon" onclick="copyToClipboard('columns',
@@ -5351,18 +5398,6 @@ a.param-doc-link::before {
 </a>
 </td>
 <td class="value">&lt;class 'numpy.float64'&gt;</td>
-</tr>
-<tr class="default">
-<td><button aria-label="Copy handle_unknown to clipboard" class="copy-paste-icon" onclick="copyToClipboard('handle_unknown',
-                          this.parentElement.nextElementSibling)" type="button"></button></td>
-<td class="param">
-<a class="param-doc-link" href="https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27" rel="noreferrer" style="anchor-name: --doc-link-handle_unknown;" target="_blank">
-            handle_unknown
-            <span class="param-doc-description" style="position-anchor: --doc-link-handle_unknown;">
-            handle_unknown: {'error', 'ignore', 'infrequent_if_exist', 'warn'},                      default='error'<br/><br/>Specifies the way unknown categories are handled during :meth:`transform`.<br/><br/>- 'error' : Raise an error if an unknown category is present during transform.<br/>- 'ignore' : When an unknown category is encountered during<br/>  transform, the resulting one-hot encoded columns for this feature<br/>  will be all zeros. In the inverse transform, an unknown category<br/>  will be denoted as None.<br/>- 'infrequent_if_exist' : When an unknown category is encountered<br/>  during transform, the resulting one-hot encoded columns for this<br/>  feature will map to the infrequent category if it exists. The<br/>  infrequent category will be mapped to the last position in the<br/>  encoding. During inverse transform, an unknown category will be<br/>  mapped to the category denoted `'infrequent'` if it exists. If the<br/>  `'infrequent'` category does not exist, then :meth:`transform` and<br/>  :meth:`inverse_transform` will handle an unknown category as with<br/>  `handle_unknown='ignore'`. Infrequent categories exist based on<br/>  `min_frequency` and `max_categories`. Read more in the<br/>  :ref:`User Guide &lt;encoder_infrequent_categories&gt;`.<br/>- 'warn' : When an unknown category is encountered during transform<br/>  a warning is issued, and the encoding then proceeds as described for<br/>  `handle_unknown="infrequent_if_exist"`.</span>
-</a>
-</td>
-<td class="value">'error'</td>
 </tr>
 <tr class="default">
 <td><button aria-label="Copy min_frequency to clipboard" class="copy-paste-icon" onclick="copyToClipboard('min_frequency',
@@ -5842,6 +5877,18 @@ forceTheme('sk-container-id-2');</script></body>
 <br/><p>Finally, we evaluate the pipeline using cross validation and record the results:</p>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">evaluate_model_and_store</span><span class="p">(</span><span class="s2">"</span><span class="s2">mixed_dummy</span><span class="s2">"</span><span class="p">,</span> <span class="n">mixed_pipe</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+</pre></div>
+</div>
 </section>
 <section id="plotting-the-results">
 <h2>Plotting the Results<a class="headerlink" href="#plotting-the-results" title="Link to this heading">#</a></h2>
@@ -5912,7 +5959,7 @@ makes sense and leads to good results: the combination of smoothed target
 encoding and binning works as a good regularizing strategy against
 overfitting while not limiting the expressiveness of the pipeline too much.</p></li>
 </ul>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 5.311 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 7.028 seconds)</p>
 
 <p class="rubric">Related examples</p>
 <div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="A notebook is not prose, and what leaks out of one is not what leaks out of a paragraph. Three classes run through every stage of a project — exploration, analytics, modelling, model analysis — and none is reachable by matching patterns in text:"><img alt="" src="../../_images/sphx_glr_plot_cleanprompt_notebooks_script_thumb.png"/>
@@ -6032,7 +6079,7 @@ overfitting while not limiting the expressiveness of the pipeline too much.</p><
 <div class="footer-item">
 <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261128.0f76614 2026-11-27T21:44Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
       <br/>
 </p>
 </div>

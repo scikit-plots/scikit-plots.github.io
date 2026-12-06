@@ -1,6 +1,6 @@
 # NormalizerBase[#](#normalizerbase "Link to this heading")
 
-class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L129)[#](#scikitplot.corpus.NormalizerBase "Link to this definition")
+class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L130)[#](#scikitplot.corpus.NormalizerBase "Link to this definition")
 :   Abstract base class for all text normalisers.
 
     A normaliser receives a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
@@ -16,7 +16,7 @@ class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots
     call [`CorpusDocument.replace`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument.replace "scikitplot.corpus.CorpusDocument.replace") with `text=` — only
     `normalized_text=` may be modified.
 
-    abstractmethod normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L147)[#](#scikitplot.corpus.NormalizerBase.normalize_doc "Link to this definition")
+    abstractmethod normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L148)[#](#scikitplot.corpus.NormalizerBase.normalize_doc "Link to this definition")
     :   Apply normalisation to `doc`.
 
         Parameters:
@@ -29,7 +29,7 @@ class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots
                 never modified.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
-        :   [**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
+        :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")

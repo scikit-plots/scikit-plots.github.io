@@ -67,7 +67,7 @@ therefore cannot be silently omitted from this page.
 | Distribution | Import surface | Python | Build | Purpose |
 | --- | --- | --- | --- | --- |
 | `scikit-plots-skinny` | `scikitplot`, `scikitplot._cli`, `scikitplot.logging` | same as scikit-plots core | pure Python | Dependency-free core of scikit-plots: the root package, logging and the scikitplot command line. |
-| `scikit-plots-rank-bm25` | `scikitplot.rank_bm25` | same as scikit-plots core | pure Python | BM25 ranking algorithms (Okapi BM25, BM25L, BM25+) from scikit-plots. |
+| `scikit-plots-rank-bm25` | `scikitplot.rank_bm25` | same as scikit-plots core | pure Python | BM25 ranking algorithms (Okapi BM25, BM25L, BM25+, BM25-Adpt, BM25T, ATIRE, Lucene) from scikit-plots. |
 | `scikit-plots-corpus` | `scikitplot.corpus` | >=3.9 | pure Python | Document ingestion, chunking, embedding and retrieval pipeline from scikit-plots. |
 | `scikit-plots-lean` | `scikitplot.lean` | same as scikit-plots core | pure Python | Evidence on Lean projects (dossiers, project summaries, discovery), read from source text, from scikit-plots. |
 | `scikit-plots-annoy` | `scikitplot.annoy`, `scikitplot.cexternals._annoy` | >=3.10 | compiled | Approximate nearest-neighbour index (Annoy) with the scikit-plots high-level wrapper; the one partial distribution that is compiled. |

@@ -5,13 +5,17 @@ Various BM25 algorithms for document ranking.
 A collection of algorithms for querying a set of documents and returning the ones most relevant to the query.
 The most common use case for these algorithms is, as you might have guessed, to create search engines.
 
-So far the algorithms that have been implemented are:
+The algorithms implemented are:
 
-* ▣ Okapi BM25
-* ▣ BM25L
-* ▣ BM25+
-* ▢ BM25-Adpt
-* ▢ BM25T
+* Okapi BM25 ([`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"))
+* BM25L ([`BM25L`](../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L"))
+* BM25+ ([`BM25Plus`](../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus"))
+* BM25-Adpt ([`BM25Adpt`](../modules/generated/scikitplot.rank_bm25.BM25Adpt.html#scikitplot.rank_bm25.BM25Adpt "scikitplot.rank_bm25.BM25Adpt")), `k1` estimated per term by information gain
+* BM25T ([`BM25T`](../modules/generated/scikitplot.rank_bm25.BM25T.html#scikitplot.rank_bm25.BM25T "scikitplot.rank_bm25.BM25T")), `k1` estimated per term by a log-logistic model
+* BM25 with the idf `log(N / df)` ([`BM25Atire`](../modules/generated/scikitplot.rank_bm25.BM25Atire.html#scikitplot.rank_bm25.BM25Atire "scikitplot.rank_bm25.BM25Atire"), alias
+  [`BM25NonNegIdf`](../modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.html#scikitplot.rank_bm25.BM25NonNegIdf "scikitplot.rank_bm25.BM25NonNegIdf"))
+* BM25 with the smoothed idf `log(1 + (N - df + 0.5) / (df + 0.5))`
+  ([`BM25Lucene`](../modules/generated/scikitplot.rank_bm25.BM25Lucene.html#scikitplot.rank_bm25.BM25Lucene "scikitplot.rank_bm25.BM25Lucene"), alias [`BM25SmoothIdf`](../modules/generated/scikitplot.rank_bm25.BM25SmoothIdf.html#scikitplot.rank_bm25.BM25SmoothIdf "scikitplot.rank_bm25.BM25SmoothIdf"))
 
 > **See also**
 > * [dorianbrown/rank\_bm25](https://github.com/dorianbrown/rank_bm25)
@@ -72,6 +76,19 @@ The scoring formula is named and versioned rather than implied by the class:
 'okapi-epsilon-floor/2'
 
 ```
+
+BM25-Adpt and BM25T have no `k1` to tune; each term’s `k1` is estimated
+from the collection:
+
+```
+>>> from scikitplot.rank_bm25 import BM25T
+>>> adaptive = BM25T(tokenized_corpus, doc_ids=["greeting", "weather", "question"])
+>>> [doc_id for doc_id, _score in adaptive.get_top_ids(tokenized_query, n=1)]
+['weather']
+>>> sorted(adaptive.parameters)
+['b']
+
+```
 Go BackOpen In Tab
 
 ****User guide.**** See the [BM25 lexical ranking](../user_guide/rank_bm25/index.html#id1) section for further details.
@@ -89,10 +106,16 @@ Go BackOpen In Tab
 
 |  |  |
 | --- | --- |
-| [`BM25`](../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25 "scikitplot.rank_bm25.BM25") |  |
+| [`BM25`](../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25 "scikitplot.rank_bm25.BM25") | Base class of the BM25 scorers: indexing, scoring paths and persistence. |
 | [`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi") | Okapi BM25 with an epsilon floor on negative IDFs (ATIRE-style IDF). |
-| [`BM25L`](../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L") |  |
-| [`BM25Plus`](../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus") |  |
+| [`BM25L`](../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L") | BM25L: a `delta` added to the length-normalised term frequency. |
+| [`BM25Plus`](../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus") | BM25+: a `delta` lower bound on every term's contribution. |
+| [`BM25Adpt`](../modules/generated/scikitplot.rank_bm25.BM25Adpt.html#scikitplot.rank_bm25.BM25Adpt "scikitplot.rank_bm25.BM25Adpt") | BM25-Adpt: `k1` and term weight estimated per term by information gain. |
+| [`BM25T`](../modules/generated/scikitplot.rank_bm25.BM25T.html#scikitplot.rank_bm25.BM25T "scikitplot.rank_bm25.BM25T") | BM25T: `k1` estimated per term from a log-logistic model of its counts. |
+| [`BM25Atire`](../modules/generated/scikitplot.rank_bm25.BM25Atire.html#scikitplot.rank_bm25.BM25Atire "scikitplot.rank_bm25.BM25Atire") | BM25 with the idf `log(N / df)`, never negative. |
+| [`BM25Lucene`](../modules/generated/scikitplot.rank_bm25.BM25Lucene.html#scikitplot.rank_bm25.BM25Lucene "scikitplot.rank_bm25.BM25Lucene") | BM25 with a smoothed, always positive idf. |
+| [`BM25NonNegIdf`](../modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.html#scikitplot.rank_bm25.BM25NonNegIdf "scikitplot.rank_bm25.BM25NonNegIdf") |  |
+| [`BM25SmoothIdf`](../modules/generated/scikitplot.rank_bm25.BM25SmoothIdf.html#scikitplot.rank_bm25.BM25SmoothIdf "scikitplot.rank_bm25.BM25SmoothIdf") |  |
 
 ## Score calibration[#](#score-calibration "Link to this heading")
 

@@ -9,39 +9,52 @@ scikitplot.visualkeras
 
 **User guide.** See the :ref:`visualkeras-index` section for further details.
 
-.. _visualkeras_ref-graphical-visualization:
+.. _visualkeras_ref-views:
 
-Graphical Visualization
------------------------
-
-.. automodule:: scikitplot.visualkeras._graph
-
-.. currentmodule:: scikitplot.visualkeras
-
+Views
+-----
 
 .. autosummary::
   :nosignatures:
   :toctree: ../modules/generated/
   :template: base.rst
     
-  graph_view
+  layered_view  
+  graph_view  
+  functional_view  
+  lenet_view  
+  show
 
-.. _visualkeras_ref-layered-visualization:
+.. _visualkeras_ref-options:
 
-Layered Visualization
----------------------
-
-.. automodule:: scikitplot.visualkeras._layered
-
-.. currentmodule:: scikitplot.visualkeras
-
+Options
+-------
 
 .. autosummary::
   :nosignatures:
   :toctree: ../modules/generated/
   :template: base.rst
     
-  layered_view
+  LayeredOptions  
+  GraphOptions  
+  FunctionalOptions  
+  LenetOptions
+
+.. _visualkeras_ref-presets:
+
+Presets
+-------
+
+.. autosummary::
+  :nosignatures:
+  :toctree: ../modules/generated/
+  :template: base.rst
+    
+  LAYERED_PRESETS  
+  GRAPH_PRESETS  
+  FUNCTIONAL_PRESETS  
+  LENET_PRESETS  
+  LAYERED_TEXT_CALLABLES
 
 .. _visualkeras_ref-visualization-helper:
 

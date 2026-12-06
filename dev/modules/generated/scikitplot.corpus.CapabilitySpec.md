@@ -1,6 +1,6 @@
 # CapabilitySpec[#](#capabilityspec "Link to this heading")
 
-class scikitplot.corpus.CapabilitySpec(**name**, **role**, **module=None**, **distributions=()**, **assets\_required=False**, **asset\_probe=None**, **may\_download=False**, **requires\_network=False**, **remedy=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_capabilities.py#L363)[#](#scikitplot.corpus.CapabilitySpec "Link to this definition")
+class scikitplot.corpus.CapabilitySpec(**name**, **role**, **module=None**, **distributions=()**, **assets\_required=False**, **asset\_probe=None**, **may\_download=False**, **requires\_network=False**, **remedy=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_capabilities.py#L365)[#](#scikitplot.corpus.CapabilitySpec "Link to this definition")
 :   Declarative probe specification for one optional component.
 
     A spec deliberately separates **installation** from **readiness**. A Python
@@ -43,7 +43,7 @@ class scikitplot.corpus.CapabilitySpec(**name**, **role**, **module=None**, **di
         * ****module**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
         * ****distributions**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]**)
         * ****assets\_required**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****asset\_probe**** ([**Callable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")**[****[****]****,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None****]** **|** **None**)
+        * ****asset\_probe**** (**Callable****[****[****]****,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None****]** **|** **None**)
         * ****may\_download**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****requires\_network**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****remedy**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
@@ -53,7 +53,7 @@ class scikitplot.corpus.CapabilitySpec(**name**, **role**, **module=None**, **di
     Probes must not download assets, initialise models, or contact the network.
     `UNKNOWN` is preferable to inventing readiness.
 
-    asset\_probe: [Callable](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")[[], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CapabilitySpec.asset_probe "Link to this definition")
+    asset\_probe: Callable[[], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CapabilitySpec.asset_probe "Link to this definition")
 
     assets\_required: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.CapabilitySpec.assets_required "Link to this definition")
 
@@ -63,10 +63,10 @@ class scikitplot.corpus.CapabilitySpec(**name**, **role**, **module=None**, **di
 
     module: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CapabilitySpec.module "Link to this definition")
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_capabilities.py#L363)[#](#scikitplot.corpus.CapabilitySpec.name "Link to this definition")
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_capabilities.py#L365)[#](#scikitplot.corpus.CapabilitySpec.name "Link to this definition")
 
     remedy: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CapabilitySpec.remedy "Link to this definition")
 
     requires\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.CapabilitySpec.requires_network "Link to this definition")
 
-    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_capabilities.py#L363)[#](#scikitplot.corpus.CapabilitySpec.role "Link to this definition")
+    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_capabilities.py#L365)[#](#scikitplot.corpus.CapabilitySpec.role "Link to this definition")

@@ -1,185 +1,319 @@
 # layered\_view[#](#layered-view "Link to this heading")
 
-scikitplot.visualkeras.layered\_view(**model**, **to\_file=None**, **min\_z=20**, **min\_xy=20**, **max\_z=400**, **max\_xy=2000**, **scale\_z=0.1**, **scale\_xy=4**, **type\_ignore=None**, **index\_ignore=None**, **color\_map=None**, **one\_dim\_orientation='z'**, **index\_2d=None**, **background\_fill='white'**, **draw\_volume=True**, **draw\_reversed=False**, **padding=10**, **text\_callable=None**, **text\_vspacing=4**, **spacing=10**, **draw\_funnel=True**, **shade\_step=10**, **legend=False**, **legend\_text\_spacing\_offset=15**, **font=None**, **font\_color='black'**, **show\_dimension=False**, **backend=None**, **show\_os\_viewer=False**, **show\_fig=True**, **save\_fig=False**, **save\_fig\_filename=''**, **overwrite=True**, **add\_timestamp=False**, **verbose=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/visualkeras/_layered.py#L62)[#](#scikitplot.visualkeras.layered_view "Link to this definition")
-:   Generates an architectural visualization for a given linear Keras
-    [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model
-    (i.e., one input and output tensor for each layer) in a layered style,
-    which is particularly suitable for convolutional neural networks (CNNs).
+scikitplot.visualkeras.layered\_view(**model**, **to\_file=None**, **min\_z=20**, **min\_xy=20**, **max\_z=400**, **max\_xy=2000**, **scale\_z=1.5**, **scale\_xy=4**, **type\_ignore=None**, **index\_ignore=None**, **color\_map=None**, **one\_dim\_orientation='z'**, **index\_2D=[]**, **background\_fill='white'**, **draw\_volume=True**, **draw\_reversed=False**, **padding=10**, **text\_callable=None**, **text\_vspacing=4**, **spacing=10**, **draw\_funnel=True**, **shade\_step=10**, **legend=False**, **legend\_text\_spacing\_offset=15**, **font=None**, **font\_color='black'**, **show\_dimension=False**, **sizing\_mode='accurate'**, **dimension\_caps=None**, **relative\_base\_size=20**, **connector\_fill='gray'**, **connector\_width=1**, **image\_fit='fill'**, **image\_axis='z'**, **layered\_groups=None**, **logo\_groups=None**, **logos\_legend=False**, **styles=None**, **\***, **options=None**, **preset=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/externals/_visualkeras/layered.py#L270)[#](#scikitplot.visualkeras.layered_view "Link to this definition")
+:   Render a Keras model as a layered architecture diagram.
+
+    This renderer is best suited to sequential or effectively linear models
+    where layer order and tensor shape progression are the main story.
 
     Parameters:
-    :   ****model****tensorflow.keras.Model
-        :   A Keras [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model to be visualized.
+    :   ****model****Any
+        :   Keras model instance to visualize.
 
-        ****to\_file****str or None
-        :   Path to the file where the generated image will be saved.
-            If the image does not exist yet it will be created, else overwritten.
-            The file type is inferred from the file extension.
-            If None, no file is created.
+            Layered view works best when the model can be understood as a left to
+            right sequence of transformations. It is usually the clearest choice
+            for CNN style architectures and other models where tensor size changes
+            are part of the explanation.
 
-            Changed in version 0.4.0: The `to_file` is now deprecated, and will be removed in a future release.
-            Users are encouraged to use `'save_fig'` and `'save_fig_filename'`
-            instead for improved compatibility.
+        ****to\_file****str, optional
+        :   Path to save the rendered image. The image format is inferred from the
+            file extension.
 
-        ****min\_z****int
-        :   Minimum z-dimension size (in pixels) for a layer.
+            The rendered `PIL.Image` is returned whether or not this value is
+            provided. Use this when you want the renderer to both write an image to
+            disk and keep the in-memory result for further processing.
 
-        ****min\_xy****int
-        :   Minimum x- and y-dimension size (in pixels) for a layer.
+        ****min\_z****int, default=20
+        :   Minimum rendered depth in pixels for a layer box.
 
-        ****max\_z****int
-        :   Maximum z-dimension size (in pixels) for a layer.
+            This lower bound is applied after scaling. It prevents layers with very
+            small channel counts from collapsing into thin slivers that are hard to
+            see or compare.
 
-        ****max\_xy****int
-        :   Maximum x- and y-dimension size (in pixels) for a layer.
+        ****min\_xy****int, default=20
+        :   Minimum rendered width and height in pixels for a layer box.
 
-        ****scale\_z****float
-        :   Scalar multiplier for the z-dimension size of each layer.
+            This is especially useful when a model mixes small tensors with much
+            larger ones. A reasonable minimum keeps every layer visible without
+            letting a few large layers define the entire layout.
 
-        ****scale\_xy****float
-        :   Scalar multiplier for the x- and y-dimension size of each layer.
+        ****max\_z****int, default=400
+        :   Maximum rendered depth in pixels for a layer box.
 
-        ****type\_ignore****list of str
-        :   List of layer types to ignore when visualizing the model.
+            Use this to keep channel-heavy layers from dominating the visual depth
+            of the diagram. It is most useful for deep convolutional stacks where
+            late layers would otherwise become excessively thick.
 
-        ****index\_ignore****list of int
-        :   List of layer indices to ignore when visualizing the model.
+        ****max\_xy****int, default=2000
+        :   Maximum rendered width and height in pixels for a layer box.
 
-        ****color\_map****dict
-        :   A dictionary mapping layer defining fill and outline for each layer by class type.
-            Layers not specified in the dictionary will use default colors.
+            This cap protects the layout from becoming impractically large when the
+            model contains very large spatial dimensions or long sequences. It acts
+            as a safety rail after scaling has been applied.
 
-        ****one\_dim\_orientation****{‘x’, ‘y’, ‘z’}
-        :   Axis along which one-dimensional layers should be drawn.
+        ****scale\_z****float, default=1.5
+        :   Multiplier applied to the depth dimension before clamping.
 
-        ****index\_2d****list of int
-        :   Indices of layers to be drawn in 2D when `draw_volume` is True.
+            Increase this value when channel depth should read more strongly in the
+            diagram. Reduce it when depth cues feel exaggerated or when channel rich
+            layers overshadow the rest of the architecture.
 
-        ****background\_fill****str or tuple
-        :   Background color of the image.
-            Can be a string or a tuple (R, G, B, A).
+        ****scale\_xy****float, default=4
+        :   Multiplier applied to the width and height dimensions before clamping.
 
-        ****draw\_volume****bool
-        :   Whether to use a 3D volumetric view (True) or a 2D box view (False).
+            This is one of the main controls for the overall apparent size of the
+            rendered layers. Lower values usually make crowded diagrams easier to
+            fit, while higher values make individual layers easier to inspect.
 
-        ****draw\_reversed****bool
-        :   Whether to draw 3D boxes in reverse order, from front-right to back-left.
+        ****type\_ignore****list, optional
+        :   Sequence of layer classes to exclude from rendering.
 
-        ****padding****int
-        :   Distance in pixels before the first and after the last layer.
+            This is the simplest way to hide utility or low-information layers such
+            as dropout, padding, or normalization layers without modifying the
+            model itself. Every instance of a matching class is skipped.
 
-        ****text\_callable****{callable, ‘default’, None}
-        :   A callable that generates text for layers,
-            ‘default’ to use default behavior, or None to skip.
-            The callable should take two arguments: the layer index (int) and the layer (Layer).
+        ****index\_ignore****list, optional
+        :   Sequence of layer indices to exclude from rendering.
 
-        ****text\_vspacing****int
-        :   Vertical spacing in pixels between lines of text produced by `text_callable`.
+            Use this when you want precise control over individual layers rather
+            than entire layer types. Indices refer to positions in the model’s
+            layer list before rendering-time filtering is applied.
 
-        ****spacing****int
-        :   Horizontal spacing in pixels between consecutive layers.
+        ****color\_map****dict, optional
+        :   Mapping from layer class to style values such as `fill` and
+            `outline`.
 
-        ****draw\_funnel****bool
-        :   If set to True, a funnel will be drawn between consecutive layers.
+            This provides broad styling by layer type and is the quickest way to
+            create a consistent color language across the diagram. It is best suited
+            to coarse styling rules, while `styles` is better for fine-grained
+            per-layer overrides.
 
-        ****shade\_step****float
-        :   Lightness deviation step for shades in the visualization
-            (only applicable in 3D volumetric view).
+        ****one\_dim\_orientation****{‘x’, ‘y’, ‘z’}, default=’z’
+        :   Axis used when rendering one dimensional layers such as dense or
+            flattened outputs.
 
-        ****legend****bool
-        :   Whether to include a legend of the layers in the image.
+            Dense and flattened layers do not naturally have both width and height,
+            so this setting controls how they are represented visually. Changing it
+            can make mixed CNN and MLP models much easier to read.
 
-        ****legend\_text\_spacing\_offset****float
-        :   Offset for the space allocated to legend text.
-            Useful for preventing text cutoff in the legend.
+        ****index\_2D****list, optional
+        :   Layer indices that should be forced into flat 2D rendering even when
+            `draw_volume` is enabled.
 
-        ****font****Union[ImageFont.ImageFont, dict[str, any]], optional
-        :   Font to be used for text rendering (e.g., legend or labels).
+            This is useful when most of the model benefits from 3D boxes but a few
+            layers read better as flat blocks. Common cases include classifier heads
+            and summary style terminal layers.
 
-            * If an `ImageFont.ImageFont` object is provided, it is used directly.
-            * If a dictionary is provided, it can include customization options:
-              :   * `font_path`str, optional
-                    :   Path to a one of ‘.ttf .otf .ttc’ font file.
-                  * `font_size`int, optional
-                    :   Size of the font. Must be a positive integer.
-                  * `use_default_font`bool, optional
-                    :   If True, uses the default system font.
-                        Default is True.
+        ****background\_fill****Any, default=’white’
+        :   Background color for the final image.
 
-            If `None`, the default font is used.
+            This value accepts any Pillow-compatible color form, including named
+            colors and RGBA tuples. Darker backgrounds often pair well with bright
+            fills, while neutral backgrounds keep the focus on shape and layout.
 
-        ****font\_color****str or tuple
-        :   Color of the font.
-            Can be a string or a tuple (R, G, B, A).
+        ****draw\_volume****bool, default=True
+        :   If `True`, render boxes with 3D depth cues. If `False`, render flat
+            2D rectangles.
 
-        ****show\_dimension****bool
-        :   Whether to display layer dimensions in the legend (only when `legend` is True).
+            The volumetric mode is usually the signature layered-view look. Flat
+            mode is simpler and often preferable for documentation, compact figures,
+            or models where depth would add noise rather than clarity.
 
-        ****\*\*kwargs****dict
-        :   Generic keyword arguments.
+        ****draw\_reversed****bool, default=False
+        :   Reverse the 3D viewing direction when `draw_volume` is enabled.
+
+            This changes which faces of a 3D layer box are visible. It can be
+            helpful for decoder style networks or for diagrams where the default
+            perspective makes the flow feel visually backward.
+
+        ****padding****int, default=10
+        :   Outer padding around the full diagram in pixels.
+
+            Increase this when legends, labels, or grouped overlays are too close
+            to the image boundary. Padding affects the whole canvas rather than
+            spacing between individual layers.
+
+        ****text\_callable****callable, optional
+        :   Callable receiving `(layer_index, layer)` and returning
+            `(text, above)` to annotate a layer. Built-in helpers are available in
+            `visualkeras.options.LAYERED_TEXT_CALLABLES`.
+
+            This is the main hook for custom per-layer text. Use it when you want
+            labels such as layer names, tensor shapes, block roles, or any other
+            model-specific notes placed above or below each rendered box.
+
+        ****text\_vspacing****int, default=4
+        :   Vertical spacing between lines produced by `text_callable`.
+
+            Increase this for multiline labels that feel cramped. Smaller values
+            help conserve vertical space when you are already using generous
+            padding or wide layer spacing.
+
+        ****spacing****int, default=10
+        :   Horizontal spacing between consecutive rendered layers.
+
+            This is the main control for how tightly packed the diagram feels.
+            Increasing it can make grouped stages and labels easier to follow, while
+            smaller values produce more compact figures.
+
+        ****draw\_funnel****bool, default=True
+        :   If `True`, draw tapered transitions between consecutive layers.
+
+            Funnels emphasize size changes between adjacent layers. They can be
+            visually helpful in CNN diagrams, but turning them off produces a
+            cleaner and more schematic look.
+
+        ****shade\_step****int, default=10
+        :   Amount of shading variation used for 3D faces.
+
+            Larger values create stronger contrast between faces and make the depth
+            effect more pronounced. Smaller values produce a flatter and more subtle
+            appearance.
+
+        ****legend****bool, default=False
+        :   If `True`, add a legend describing rendered layer types and colors.
+
+            A legend is useful when the diagram uses custom colors or contains many
+            repeated layer classes. For small internal diagrams it may be unnecessary,
+            but for external readers it often improves readability.
+
+        ****legend\_text\_spacing\_offset****int, default=15
+        :   Extra width reserved for legend labels.
+
+            Increase this when legend text is clipped or when long layer names need
+            more room. This setting affects legend layout only.
+
+        ****font****PIL.ImageFont.ImageFont, optional
+        :   Font used for legend and annotation text. If omitted, the default PIL
+            font is used.
+
+            Use a custom font when you need the figure to match a publication or
+            presentation style. The font choice can have a noticeable effect on the
+            final layout, especially when legends or custom labels are enabled.
+
+        ****font\_color****Any, default=’black’
+        :   Text color used for legends and annotations.
+
+            This should contrast clearly with `background_fill` and any other
+            styling applied to the figure. In practice, it is often adjusted together
+            with `font` and `legend` settings.
+
+        ****show\_dimension****bool, default=False
+        :   If `True` and `legend` is enabled, include output dimensions in the
+            legend entries.
+
+            This adds shape information to the legend without requiring custom text
+            on every layer. It is useful when you want to preserve a clean diagram
+            while still exposing the underlying tensor sizes.
+
+        ****sizing\_mode****{‘accurate’, ‘balanced’, ‘capped’, ‘logarithmic’, ‘relative’}, default=’accurate’
+        :   Strategy used to convert tensor dimensions into rendered sizes.
+
+            `accurate` stays closest to the underlying tensor dimensions after
+            scaling and clamping. `balanced` reduces extreme differences so the
+            whole figure remains readable. `capped` respects `dimension_caps` to
+            constrain large dimensions. `logarithmic` compresses very large ranges.
+            `relative` scales layers directly from their dimensions using
+            `relative_base_size`.
+
+        ****dimension\_caps****dict, optional
+        :   Custom caps used by `capped` mode. Supported keys are `channels`,
+            `sequence`, and `general`.
+
+            This is useful when a small number of very large layers distort the
+            overall layout. By capping specific dimension groups, you can keep the
+            diagram readable while still preserving meaningful differences.
+
+        ****relative\_base\_size****int, default=20
+        :   Base pixel unit used by `relative` sizing mode.
+
+            In `relative` mode, visual size is driven directly by the actual
+            tensor dimensions. This value defines the pixel size associated with a
+            dimension of one and therefore controls the overall scale of the figure.
+
+        ****connector\_fill****Any, default=’gray’
+        :   Color used for connector and transition elements.
+
+            This should usually complement rather than compete with the layer fills.
+            Neutral colors tend to work best when the boxes themselves already carry
+            most of the semantic styling.
+
+        ****connector\_width****int, default=1
+        :   Line width used for connector and transition elements.
+
+            Increase this for presentation sized figures or when connectors are hard
+            to distinguish at your chosen output resolution.
+
+        ****image\_fit****str, default=’fill’
+        :   Default fit mode for images injected through `styles`. Individual
+            style entries can override this.
+
+            This controls how images are resized within the layer face they occupy.
+            Choose a mode based on whether you prefer full coverage, preserved aspect
+            ratio, or exact fill behavior.
+
+        ****image\_axis****{‘x’, ‘y’, ‘z’}, default=’z’
+        :   Default axis used when rendering per-layer images in 3D mode.
+
+            This matters when images are applied to volumetric boxes. It determines
+            which face or orientation should be treated as the primary image plane
+            unless a per-layer override is supplied through `styles`.
+
+        ****layered\_groups****sequence of dict, optional
+        :   Group definitions used to draw labeled background regions behind sets of
+            layers.
+
+            Groups are useful for separating architectural stages such as feature
+            extraction, bottlenecks, and classifier heads. They add visual structure
+            without changing the rendered layers themselves.
+
+        ****logo\_groups****sequence of dict, optional
+        :   Logo placement definitions used to add icons or other overlays to
+            selected layers.
+
+            This is mainly intended for annotated presentation graphics and other
+            highly styled diagrams. It is less common than `layered_groups` but can
+            be useful when you want compact visual markers on specific layers.
+
+        ****logos\_legend****bool or dict, default=False
+        :   If truthy, render a legend describing entries supplied through
+            `logo_groups`.
+
+            A simple boolean enables the default legend behavior. A mapping allows
+            more control over how the legend is rendered when logo overlays are part
+            of the figure.
+
+        ****styles****mapping, optional
+        :   Fine-grained per-layer style overrides keyed by layer name or layer
+            class.
+
+            This is the most flexible styling mechanism in layered mode. Use it for
+            per-layer images, detailed text and outline overrides, or any case where
+            `color_map` is too coarse. See the layered API reference for supported
+            style keys and examples.
+
+        ****options****LayeredOptions or mapping, optional
+        :   Configuration bundle applied after `preset` and before explicit keyword
+            arguments.
+
+            This is the preferred way to reuse a consistent layered style across
+            multiple models. It also keeps larger examples and application code much
+            easier to read than passing many keyword arguments inline.
+
+        ****preset****str, optional
+        :   Name of a preset from `visualkeras.LAYERED_PRESETS`. Layered mode
+            currently provides `default`, `compact`, `flat`, and `presentation`.
+
+            Presets are useful starting points rather than strict modes. They can be
+            combined with `options` and explicit overrides when you want the
+            convenience of a predefined style without giving up control.
 
     Returns:
-    :   PIL.Image.Image or matplotlib.image.AxesImage
-        :   The generated architecture visualization image.
-
-    Other Parameters:
-    :   ****backend****bool, str, optional, default=None
-        :   Specifies the backend used to process and save the image.
-            If the value is one of `'matplotlib'`, `'true'`, or `'none'` (case-insensitive),
-            the Matplotlib backend will be used. This is useful for better DPI control and
-            consistent rendering. Any other value will fall back to using the PIL backend.
-            Default is `None`. Common values include:
-
-            * `'matplotlib'`, `'true'`, `'none'` : Use Matplotlib
-            * `'pil'`, `'fast'`, etc. : Use PIL (Python Imaging Library)
-
-            Added in version 0.4.0: The `backend` parameter was added to allow switching between PIL and Matplotlib.
-
-        ****show\_os\_viewer****bool, optional, default=False
-        :   If True, displays the saved image (by PIL) in the system’s default image viewer
-            using PIL’s `.show()` method. Default is False.
-
-            Added in version 0.4.0.
-
-        ****show\_fig****bool, default=True
-        :   Show the plot.
-
-            Added in version 0.4.0.
-
-        ****save\_fig****bool, default=False
-        :   Save the plot.
-
-            Added in version 0.4.0.
-
-        ****save\_fig\_filename****str, optional, default=’’
-        :   Specify the path and filetype to save the plot.
-            If nothing specified, the plot will be saved as png
-            inside `result_images` under to the current working directory.
-            Defaults to plot image named to used `func.__name__`.
-
-            Added in version 0.4.0.
-
-        ****overwrite****bool, optional, default=True
-        :   If False and a file exists, auto-increments the filename to avoid overwriting.
-
-            Added in version 0.4.0.
-
-        ****add\_timestamp****bool, optional, default=False
-        :   Whether to append a timestamp to the filename.
-            Default is False.
-
-            Added in version 0.4.0.
-
-        ****verbose****bool, optional
-        :   If True, enables verbose output with informative messages during execution.
-            Useful for debugging or understanding internal operations such as backend selection,
-            font loading, and file saving status. If False, runs silently unless errors occur.
-
-            Default is False.
-
-            Added in version 0.4.0: The `verbose` parameter was added to control logging and user feedback verbosity.
+    :   PIL.Image.Image
+        :   Rendered layered diagram.
 
     Parameters:
-    :   * ****to\_file**** (**Optional****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+    :   * ****to\_file**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * ****min\_z**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****min\_xy**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****max\_z**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
@@ -190,32 +324,42 @@ scikitplot.visualkeras.layered\_view(**model**, **to\_file=None**, **min\_z=20**
         * ****index\_ignore**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)"))
         * ****color\_map**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
         * ****one\_dim\_orientation**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****index\_2d**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)"))
-        * ****background\_fill**** (**any**)
+        * ****index\_2D**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)"))
+        * ****background\_fill**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
         * ****draw\_volume**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****draw\_reversed**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****padding**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****text\_callable**** (**Optional****[****\n Union****[****Callable****[****[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **Layer****]****,** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")**]****]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****\n** **]**)
+        * ****text\_callable**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **Layer****]****,** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**]**)
         * ****text\_vspacing**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****spacing**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****draw\_funnel**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****legend**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****font**** (**Optional****[****\n Union****[****ImageFont.ImageFont****,** [**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **"any"****]****]****\n** **]**)
-        * ****font\_color**** (**any**)
-        * ****backend**** (**Optional****[****Union****[**[**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")**,**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]**)
-        * ****show\_os\_viewer**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****show\_fig**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****save\_fig**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****save\_fig\_filename**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****verbose**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * ****font**** (**<module 'PIL.ImageFont' from '/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/PIL/ImageFont.py'>**)
+        * ****font\_color**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * ****sizing\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * ****dimension\_caps**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
+        * ****relative\_base\_size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * ****connector\_fill**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * ****connector\_width**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * ****image\_fit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * ****image\_axis**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * ****layered\_groups**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Dict**](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]** **|** **None**)
+        * ****logo\_groups**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Dict**](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]** **|** **None**)
+        * ****logos\_legend**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** [**Dict**](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        * ****styles**** ([**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**type**](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")**,** [**Dict**](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]** **|** **None**)
+        * ****options**** ([**LayeredOptions**](scikitplot.visualkeras.LayeredOptions.html#scikitplot.visualkeras.LayeredOptions "scikitplot.externals._visualkeras.options.LayeredOptions") **|** [**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+        * ****preset**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
 
     Return type:
-    :   [PIL.Image.Image](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image "(in Pillow (PIL Fork) v13.0.0)") | [matplotlib.image.AxesImage](https://matplotlib.org/devdocs/api/image_api.html#matplotlib.image.AxesImage "(in Matplotlib v3.12.0.dev968+gb3693318c)")
+    :   <module ‘PIL.Image’ from ‘/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/PIL/Image.py’>
 
     Notes
 
-    This function calls `get_font(font)` internally to normalize the input.
+    Configuration precedence is `preset` followed by `options` followed by
+    explicit keyword arguments.
+
+    Full documentation:
+    <https://visualkeras.readthedocs.io/en/latest/api/layered.html>
 
 ## Gallery examples[#](#gallery-examples "Link to this heading")
 

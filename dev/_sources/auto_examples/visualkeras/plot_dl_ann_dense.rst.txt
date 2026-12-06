@@ -115,10 +115,11 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 50-52
+.. GENERATED FROM PYTHON SOURCE LINES 50-53
 
 .. code-block:: Python
 
+    import matplotlib.pyplot as plt
     from scikitplot import visualkeras
 
 
@@ -128,17 +129,47 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 53-61
+.. GENERATED FROM PYTHON SOURCE LINES 54-57
+
+Every view returns a ``PIL.Image.Image``; ``_show`` draws it with Matplotlib
+so the gallery captures it. ``_font`` is a TrueType font of a given size
+(Matplotlib's DejaVu Sans), for captions and legends.
+
+.. GENERATED FROM PYTHON SOURCE LINES 57-72
+
+.. code-block:: Python
+
+    from matplotlib import font_manager
+    from PIL import ImageFont
+
+
+    def _font(size):
+        return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+    def _show(image):
+        plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+        plt.imshow(image)
+        plt.axis("off")
+        plt.show()
+
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 73-79
 
 .. code-block:: Python
 
     img_spam = visualkeras.graph_view(
         model,
         # to_file="result_images/spam_dense_x.png",
-        save_fig=True,
-        save_fig_filename="spam_dense_graph.png",
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -149,16 +180,10 @@ used by a :py:class:`~tensorflow.keras.Model` model.
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b010e7c6c90>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 62-79
+.. GENERATED FROM PYTHON SOURCE LINES 80-95
 
 .. code-block:: Python
 
@@ -170,14 +195,12 @@ used by a :py:class:`~tensorflow.keras.Model` model.
         max_xy=4096,
         scale_z=1,
         scale_xy=1,
-        font={"font_size": 7},
-        text_callable="default",
+        font=_font(7),
+        text_callable="name_shape",
         one_dim_orientation="x",
         # to_file="result_images/spam_dense_x.png",
-        save_fig=True,
-        save_fig_filename="spam_dense_x.png",
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -192,12 +215,13 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:80: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00b47412e0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 80-97
+.. GENERATED FROM PYTHON SOURCE LINES 96-111
 
 .. code-block:: Python
 
@@ -209,14 +233,12 @@ used by a :py:class:`~tensorflow.keras.Model` model.
         max_xy=4096,
         scale_z=1,
         scale_xy=1,
-        font={"font_size": 7},
-        text_callable="default",
+        font=_font(7),
+        text_callable="name_shape",
         one_dim_orientation="y",
         # to_file="result_images/spam_dense_y.png",
-        save_fig=True,
-        save_fig_filename="spam_dense_y.png",
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -231,12 +253,13 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:96: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00b433f7d0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 98-115
+.. GENERATED FROM PYTHON SOURCE LINES 112-127
 
 .. code-block:: Python
 
@@ -248,14 +271,12 @@ used by a :py:class:`~tensorflow.keras.Model` model.
         max_xy=4096,
         scale_z=1,
         scale_xy=1,
-        font={"font_size": 7},
-        text_callable="default",
+        font=_font(7),
+        text_callable="name_shape",
         one_dim_orientation="z",
         # to_file="result_images/spam_dense_z.png",
-        save_fig=True,
-        save_fig_filename="spam_dense_z.png",
     )
-    img_spam
+    _show(img_spam)
 
 
 
@@ -270,12 +291,13 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:112: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_spam = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b010e7c75c0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 116-124
+.. GENERATED FROM PYTHON SOURCE LINES 128-136
 
 .. tags::
 
@@ -289,7 +311,7 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.242 seconds)
+   **Total running time of the script:** (0 minutes 1.002 seconds)
 
 
 .. _sphx_glr_download_auto_examples_visualkeras_plot_dl_ann_dense.py:

@@ -1,0 +1,12 @@
+﻿GRAPH\_PRESETS
+==============
+
+.. data
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autodata:: GRAPH_PRESETS 
+
+.. minigallery:: scikitplot.visualkeras.GRAPH_PRESETS
+   :add-heading: Gallery examples
+   :heading-level: -

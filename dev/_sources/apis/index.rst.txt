@@ -9889,6 +9889,15 @@ reference on concepts repeated across the APIs, see :ref:`glossary-index`.
 
           :mod:`scikitplot.mlflow`
 
+  * - :obj:`~scikitplot.mlflow.interpreter_scripts_env` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.mlflow
+        .. autoshortsummary:: scikitplot.mlflow.interpreter_scripts_env
+        .. div:: caption
+
+          :mod:`scikitplot.mlflow`
+
   * - :obj:`~scikitplot.mlflow.spawn_server` 
     - .. div:: sk-apis-search-desc
 
@@ -10272,6 +10281,60 @@ reference on concepts repeated across the APIs, see :ref:`glossary-index`.
 
         .. currentmodule:: scikitplot.rank_bm25
         .. autoshortsummary:: scikitplot.rank_bm25.BM25Plus
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25Adpt` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25Adpt
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25T` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25T
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25Atire` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25Atire
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25Lucene` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25Lucene
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25NonNegIdf` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25NonNegIdf
+        .. div:: caption
+
+          :mod:`scikitplot.rank_bm25`
+
+  * - :obj:`~scikitplot.rank_bm25.BM25SmoothIdf` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.rank_bm25
+        .. autoshortsummary:: scikitplot.rank_bm25.BM25SmoothIdf
         .. div:: caption
 
           :mod:`scikitplot.rank_bm25`
@@ -10870,6 +10933,15 @@ reference on concepts repeated across the APIs, see :ref:`glossary-index`.
 
           :mod:`scikitplot.utils._path`
 
+  * - :obj:`~scikitplot.visualkeras.layered_view` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.layered_view
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
   * - :obj:`~scikitplot.visualkeras.graph_view` 
     - .. div:: sk-apis-search-desc
 
@@ -10879,11 +10951,110 @@ reference on concepts repeated across the APIs, see :ref:`glossary-index`.
 
           :mod:`scikitplot.visualkeras`
 
-  * - :obj:`~scikitplot.visualkeras.layered_view` 
+  * - :obj:`~scikitplot.visualkeras.functional_view` 
     - .. div:: sk-apis-search-desc
 
         .. currentmodule:: scikitplot.visualkeras
-        .. autoshortsummary:: scikitplot.visualkeras.layered_view
+        .. autoshortsummary:: scikitplot.visualkeras.functional_view
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.lenet_view` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.lenet_view
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.show` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.show
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.LayeredOptions` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.LayeredOptions
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.GraphOptions` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.GraphOptions
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.FunctionalOptions` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.FunctionalOptions
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.LenetOptions` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.LenetOptions
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.LAYERED_PRESETS` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.LAYERED_PRESETS
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.GRAPH_PRESETS` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.GRAPH_PRESETS
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.FUNCTIONAL_PRESETS` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.FUNCTIONAL_PRESETS
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.LENET_PRESETS` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.LENET_PRESETS
+        .. div:: caption
+
+          :mod:`scikitplot.visualkeras`
+
+  * - :obj:`~scikitplot.visualkeras.LAYERED_TEXT_CALLABLES` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot.visualkeras
+        .. autoshortsummary:: scikitplot.visualkeras.LAYERED_TEXT_CALLABLES
         .. div:: caption
 
           :mod:`scikitplot.visualkeras`

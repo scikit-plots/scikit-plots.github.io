@@ -1,15 +1,15 @@
 # dot[#](#dot "Link to this heading")
 
-scikitplot.nc.dot(**a: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.6.dev0)")**, **b: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.6.dev0)")**) → [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.6.dev0)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/nc/_wrappers.py#L193)[#](#scikitplot.nc.dot "Link to this definition")
+scikitplot.nc.dot(**a: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")**, **b: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")**) → [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/nc/_wrappers.py#L193)[#](#scikitplot.nc.dot "Link to this definition")
 :   Dot product of two arrays using the C++ NumCpp backend.
 
-    This function behaves similarly to [`numpy.dot`](https://numpy.org/devdocs/reference/generated/numpy.dot.html#numpy.dot "(in NumPy v2.6.dev0)") for 1-D and 2-D
+    This function behaves similarly to [`numpy.dot`](https://numpy.org/devdocs/reference/generated/numpy.dot.html#numpy.dot "(in NumPy v2.7.dev0)") for 1-D and 2-D
     arrays but executes the computation in C++ via the NumCpp library.
 
     Parameters:
     :   ****a, b****array\_like
         :   Input vectors or matrices. They are converted to
-            [`numpy.ndarray`](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.6.dev0)") without copying whenever possible.
+            [`numpy.ndarray`](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)") without copying whenever possible.
             Arrays must
 
             * have the same dtype, and
@@ -36,10 +36,10 @@ scikitplot.nc.dot(**a: [numpy.ndarray](https://numpy.org/devdocs/reference/gener
         * ****b**** (**ArrayLike**)
 
     Return type:
-    :   [**ndarray**](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.6.dev0)")
+    :   [**ndarray**](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
     > **See also**
-    > [`numpy.dot`](https://numpy.org/devdocs/reference/generated/numpy.dot.html#numpy.dot "(in NumPy v2.6.dev0)")
+    > [`numpy.dot`](https://numpy.org/devdocs/reference/generated/numpy.dot.html#numpy.dot "(in NumPy v2.7.dev0)")
 
 
     [`scikitplot.nc.dot`](#scikitplot.nc.dot "scikitplot.nc.dot")
@@ -54,7 +54,7 @@ scikitplot.nc.dot(**a: [numpy.ndarray](https://numpy.org/devdocs/reference/gener
 
     This is a low-level C++ binding. It expects NumPy arrays and is
     typically called via [`dot`](#scikitplot.nc.dot "scikitplot.nc.dot"), which accepts
-    generic array-like inputs and calls [`numpy.asarray`](https://numpy.org/devdocs/reference/generated/numpy.asarray.html#numpy.asarray "(in NumPy v2.6.dev0)") on them.
+    generic array-like inputs and calls [`numpy.asarray`](https://numpy.org/devdocs/reference/generated/numpy.asarray.html#numpy.asarray "(in NumPy v2.7.dev0)") on them.
 
     At the moment the following NumPy dtypes are supported:
 

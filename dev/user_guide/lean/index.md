@@ -101,7 +101,7 @@ Limits
     project.
 
 `--fail-on FLAG`
-:   One of `AUDIT_FLAGS`; an unknown flag is refused, so a typo
+:   One of [`AUDIT_FLAGS`](../../modules/generated/scikitplot.lean.AUDIT_FLAGS.html#scikitplot.lean.AUDIT_FLAGS "scikitplot.lean.AUDIT_FLAGS"); an unknown flag is refused, so a typo
     cannot pass a pipeline.
 
 ## What a text index cannot see[#](#what-a-text-index-cannot-see "Link to this heading")
@@ -151,7 +151,7 @@ statements are quoted only from files inside it.
 
 ### Refreshing an index[#](#refreshing-an-index "Link to this heading")
 
-After an edit, `refresh` reads again only what changed in
+After an edit, [`refresh`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") reads again only what changed in
 one layer’s folder: new files and files whose bytes changed are read, files
 gone are dropped:
 
@@ -224,8 +224,8 @@ theorems are the same, labels aside.
 
 ### Reports on one layer[#](#reports-on-one-layer "Link to this heading")
 
-`layer=` in `summary`, `discover` and
-`export` (`--layer NAME` on the command line) describes
+`layer=` in [`summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") and
+[`export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") (`--layer NAME` on the command line) describes
 one layer’s files: the project without its dependencies, or `""` for the
 first layer:
 
@@ -256,7 +256,7 @@ run end to end.
 
 Files read one at a time (the members of an archive, extracted, say) are
 read with [`scikitplot.corpus.LeanReader`](../../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") and added with
-`add_chunks`. To get the index `from_folder`
+[`add_chunks`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks"). To get the index [`from_folder`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder")
 gives, learn every file’s commands first, then read each file with them;
 both loops take the files in any order:
 
@@ -286,7 +286,7 @@ included. (`from_folder` also leaves out hidden folders such as
 
 ## Near-duplicate statements[#](#near-duplicate-statements "Link to this heading")
 
-Discovery groups theorems of one statement shape. `near_duplicates`
+Discovery groups theorems of one statement shape. [`near_duplicates`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates")
 finds the pairs that are nearly the same: a hypothesis more, a relation
 changed, a lemma restated under another name:
 

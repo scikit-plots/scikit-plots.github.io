@@ -1,6 +1,6 @@
 # GraphemeClusterNormalizer[#](#graphemeclusternormalizer "Link to this heading")
 
-class scikitplot.corpus.GraphemeClusterNormalizer(**form='NFC'**, **\***, **strip\_bom=True**, **strip\_control=True**, **max\_text\_length=None**, **write\_normalized\_text=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L851)[#](#scikitplot.corpus.GraphemeClusterNormalizer "Link to this definition")
+class scikitplot.corpus.GraphemeClusterNormalizer(**form='NFC'**, **\***, **strip\_bom=True**, **strip\_control=True**, **max\_text\_length=None**, **write\_normalized\_text=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L858)[#](#scikitplot.corpus.GraphemeClusterNormalizer "Link to this definition")
 :   Normalize text to NFC and compute grapheme cluster boundaries.
 
     ****This is the mandatory first step for all multilang processing.****
@@ -92,6 +92,7 @@ class scikitplot.corpus.GraphemeClusterNormalizer(**form='NFC'**, **\***, **stri
     Try it in your browser!
     ```
     >>> norm = GraphemeClusterNormalizer()
+    >>> from scikitplot.corpus._schema import CorpusDocument
     >>> doc = CorpusDocument.create(
     ...     input_path="f.txt",
     ...     chunk_index=0,
@@ -106,7 +107,7 @@ class scikitplot.corpus.GraphemeClusterNormalizer(**form='NFC'**, **\***, **stri
     ```
     Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_normalizers/_normalizer.py#L992)[#](#scikitplot.corpus.GraphemeClusterNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L1000)[#](#scikitplot.corpus.GraphemeClusterNormalizer.normalize_doc "Link to this definition")
     :   Normalize **doc** text to NFC and populate grapheme-cluster counts.
 
         Parameters:
@@ -124,7 +125,7 @@ class scikitplot.corpus.GraphemeClusterNormalizer(**form='NFC'**, **\***, **stri
             :   If `max_text_length` is set and the text exceeds it.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
-        :   [**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
+        :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")

@@ -1,0 +1,16 @@
+﻿LeanIndex
+=========
+
+.. class 
+
+.. currentmodule:: scikitplot.lean
+
+.. autoclass:: LeanIndex
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.lean.LeanIndex scikitplot.lean.LeanIndex.__init__ scikitplot.lean.LeanIndex.add_chunks scikitplot.lean.LeanIndex.add_file scikitplot.lean.LeanIndex.add_folder scikitplot.lean.LeanIndex.commands scikitplot.lean.LeanIndex.discover scikitplot.lean.LeanIndex.dossier scikitplot.lean.LeanIndex.export scikitplot.lean.LeanIndex.find scikitplot.lean.LeanIndex.from_folder scikitplot.lean.LeanIndex.learn_commands scikitplot.lean.LeanIndex.load scikitplot.lean.LeanIndex.near_duplicates scikitplot.lean.LeanIndex.refresh scikitplot.lean.LeanIndex.render scikitplot.lean.LeanIndex.save scikitplot.lean.LeanIndex.summary 
+   :add-heading: Gallery examples
+   :heading-level: -

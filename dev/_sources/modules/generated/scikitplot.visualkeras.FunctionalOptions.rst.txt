@@ -1,0 +1,16 @@
+﻿FunctionalOptions
+=================
+
+.. class 
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autoclass:: FunctionalOptions
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.visualkeras.FunctionalOptions scikitplot.visualkeras.FunctionalOptions.__init__ scikitplot.visualkeras.FunctionalOptions.to_kwargs 
+   :add-heading: Gallery examples
+   :heading-level: -

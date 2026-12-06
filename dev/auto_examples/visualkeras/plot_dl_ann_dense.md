@@ -66,25 +66,41 @@ _________________________________________________________________
 
 ```
 ```
+import matplotlib.pyplot as plt
 from scikitplot import visualkeras
+
+```
+
+Every view returns a `PIL.Image.Image`; `_show` draws it with Matplotlib
+so the gallery captures it. `_font` is a TrueType font of a given size
+(Matplotlib’s DejaVu Sans), for captions and legends.
+
+```
+from matplotlib import font_manager
+from PIL import ImageFont
+
+
+def _font(size):
+    return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+def _show(image):
+    plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+    plt.imshow(image)
+    plt.axis("off")
+    plt.show()
 
 ```
 ```
 img_spam = visualkeras.graph_view(
     model,
     # to_file="result_images/spam_dense_x.png",
-    save_fig=True,
-    save_fig_filename="spam_dense_graph.png",
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann dense](../../_images/sphx_glr_plot_dl_ann_dense_001.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b010e7c6c90>
-
-```
-```
 img_spam = visualkeras.layered_view(
     model,
     min_z=1,
@@ -93,19 +109,18 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=1,
     scale_xy=1,
-    font={"font_size": 7},
-    text_callable="default",
+    font=_font(7),
+    text_callable="name_shape",
     one_dim_orientation="x",
     # to_file="result_images/spam_dense_x.png",
-    save_fig=True,
-    save_fig_filename="spam_dense_x.png",
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann dense](../../_images/sphx_glr_plot_dl_ann_dense_002.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b47412e0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:80: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 ```
@@ -117,19 +132,18 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=1,
     scale_xy=1,
-    font={"font_size": 7},
-    text_callable="default",
+    font=_font(7),
+    text_callable="name_shape",
     one_dim_orientation="y",
     # to_file="result_images/spam_dense_y.png",
-    save_fig=True,
-    save_fig_filename="spam_dense_y.png",
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann dense](../../_images/sphx_glr_plot_dl_ann_dense_003.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b433f7d0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:96: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 ```
@@ -141,25 +155,24 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=1,
     scale_xy=1,
-    font={"font_size": 7},
-    text_callable="default",
+    font=_font(7),
+    text_callable="name_shape",
     one_dim_orientation="z",
     # to_file="result_images/spam_dense_z.png",
-    save_fig=True,
-    save_fig_filename="spam_dense_z.png",
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann dense](../../_images/sphx_glr_plot_dl_ann_dense_004.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b010e7c75c0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_dense.py:112: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.242 seconds)
+****Total running time of the script:**** (0 minutes 1.002 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_ann_dense.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_ann_dense.ipynb)
 

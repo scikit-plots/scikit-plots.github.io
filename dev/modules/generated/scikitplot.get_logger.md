@@ -1,6 +1,6 @@
 # get\_logger[#](#get-logger "Link to this heading")
 
-scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/logging/_logging.py#L1159)[#](#scikitplot.get_logger "Link to this definition")
+scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/logging/_logging.py#L1233)[#](#scikitplot.get_logger "Link to this definition")
 :   Return SP (scikitplot) logger instance.
 
     Returns:
@@ -62,6 +62,16 @@ scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/
     >>> sp.get_logger().warning("This is a warning.")
 
     ```
+
+    The first call configures the `"scikitplot"` logger once:
+
+    * Its level comes from `SKPLT_LOGGING_LEVEL` or `SKPLT_VERBOSE` (see
+      `_default_logging_level`), else INFO in an interactive shell, else it
+      is left unset (WARNING through the root logger). A level already set,
+      for example by the command line interface, is kept.
+    * A stderr handler is added only when the logger has none, so a handler
+      the command line interface installed is not doubled.
+    * `propagate` is set to False.
 
     Examples
 

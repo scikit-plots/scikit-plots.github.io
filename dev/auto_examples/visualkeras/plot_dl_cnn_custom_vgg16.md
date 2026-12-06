@@ -28,7 +28,29 @@ import tensorflow as tf
 # Clear any session to reset the state of TensorFlow/Keras
 tf.keras.backend.clear_session()
 
+import matplotlib.pyplot as plt
 from scikitplot import visualkeras
+
+```
+
+Every view returns a `PIL.Image.Image`; `_show` draws it with Matplotlib
+so the gallery captures it. `_font` is a TrueType font of a given size
+(Matplotlib’s DejaVu Sans), for captions and legends.
+
+```
+from matplotlib import font_manager
+from PIL import ImageFont
+
+
+def _font(size):
+    return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+def _show(image):
+    plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+    plt.imshow(image)
+    plt.axis("off")
+    plt.show()
 
 ```
 
@@ -112,7 +134,7 @@ ImageFont.load_default()
 
 ```
 ```
-<PIL.ImageFont.FreeTypeFont object at 0x7b010e7c51f0>
+<PIL.ImageFont.FreeTypeFont object at 0x7acab41bb6e0>
 
 ```
 ```
@@ -120,9 +142,8 @@ img_vgg16 = visualkeras.layered_view(
     model,
     type_ignore=[visualkeras.SpacingDummyLayer],
     # to_file="result_images/vgg16.png",
-    save_fig=True,
-    save_fig_filename="vgg16.png",
 )
+_show(img_vgg16)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_001.png)
@@ -131,40 +152,24 @@ img_vgg16_legend = visualkeras.layered_view(
     model,
     type_ignore=[visualkeras.SpacingDummyLayer],
     legend=True,
-    font={
-        "font_size": 61,
-        # 'use_default_font': False,
-        # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-    },
+    font=_font(61),
     # to_file="result_images/vgg16_legend.png",
-    save_fig=True,
-    save_fig_filename="vgg16_legend.png",
 )
-img_vgg16_legend
+_show(img_vgg16_legend)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_002.png)
-```
-<matplotlib.image.AxesImage object at 0x7b00803c16d0>
-
-```
 ```
 img_vgg16_spacing_layers = visualkeras.layered_view(
     model,
     type_ignore=[],
     spacing=0,
     # to_file="result_images/vgg16_spacing_layers.png",
-    save_fig=True,
-    save_fig_filename="vgg16_spacing_layers.png",
 )
-img_vgg16_spacing_layers
+_show(img_vgg16_spacing_layers)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_003.png)
-```
-<matplotlib.image.AxesImage object at 0x7b0080217dd0>
-
-```
 ```
 img_vgg16_type_ignore = visualkeras.layered_view(
     model,
@@ -175,51 +180,33 @@ img_vgg16_type_ignore = visualkeras.layered_view(
         visualkeras.SpacingDummyLayer,
     ],
     # to_file="result_images/vgg16_type_ignore.png",
-    save_fig=True,
-    save_fig_filename="vgg16_type_ignore.png",
 )
-img_vgg16_type_ignore
+_show(img_vgg16_type_ignore)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_004.png)
-```
-<matplotlib.image.AxesImage object at 0x7b008022a090>
-
-```
 ```
 img_vgg16_color_map = visualkeras.layered_view(
     model,
     type_ignore=[visualkeras.SpacingDummyLayer],
     color_map=color_map,
     # to_file="result_images/vgg16_color_map.png",
-    save_fig=True,
-    save_fig_filename="vgg16_color_map.png",
 )
-img_vgg16_color_map
+_show(img_vgg16_color_map)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_005.png)
-```
-<matplotlib.image.AxesImage object at 0x7b00802d6540>
-
-```
 ```
 img_vgg16_flat = visualkeras.layered_view(
     model,
     type_ignore=[visualkeras.SpacingDummyLayer],
     draw_volume=False,
     # to_file="result_images/vgg16_flat.png",
-    save_fig=True,
-    save_fig_filename="vgg16_flat.png",
 )
-img_vgg16_flat
+_show(img_vgg16_flat)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_006.png)
-```
-<matplotlib.image.AxesImage object at 0x7b0080136420>
-
-```
 ```
 img_vgg16_scaling = visualkeras.layered_view(
     model,
@@ -233,21 +220,20 @@ img_vgg16_scaling = visualkeras.layered_view(
     scale_xy=11,
     # font={'font_size': 99},
     # to_file="result_images/vgg16_scaling.png",
-    save_fig=True,
-    save_fig_filename="vgg16_scaling.png",
 )
-img_vgg16_scaling
+_show(img_vgg16_scaling)
 
 ```
 ![plot dl cnn custom vgg16](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_007.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b0080193aa0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16.py:185: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_vgg16_scaling = visualkeras.layered_view(
 
 ```
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 20.093 seconds)
+****Total running time of the script:**** (0 minutes 17.208 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)
 

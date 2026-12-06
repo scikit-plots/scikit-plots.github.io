@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**13:17.788** total execution time for 103 files **from all galleries**:
+**12:48.973** total execution time for 103 files **from all galleries**:
 
 .. container::
 
@@ -47,23 +47,23 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_cli_usage_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_cli_usage_script.py``)
      - 00:32.186
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_vgg.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_vgg.py``)
-     - 00:23.885
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16_show_dimension.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py``)
-     - 00:20.371
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16.py``)
-     - 00:20.093
-     - 0.0
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_moderate_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_moderate_script.py``)
      - 00:19.569
      - 0.0
    * - :ref:`sphx_glr_auto_examples_decile_plot_modelplotpy_script.py` (``../../galleries/examples/decile/plot_modelplotpy_script.py``)
      - 00:19.352
      - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16.py``)
+     - 00:17.208
+     - 0.0
    * - :ref:`sphx_glr_auto_examples_corpus_plot_corpus_who_zip_script.py` (``../../galleries/examples/corpus/plot_corpus_who_zip_script.py``)
      - 00:14.739
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16_show_dimension.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py``)
+     - 00:14.703
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_vgg.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_vgg.py``)
+     - 00:10.375
      - 0.0
    * - :ref:`sphx_glr_auto_examples_decile_plot_modelplotpy_legacy_script.py` (``../../galleries/examples/decile/plot_modelplotpy_legacy_script.py``)
      - 00:09.662
@@ -77,14 +77,14 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_recipes_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_recipes_script.py``)
      - 00:07.362
      - 0.0
+   * - :ref:`sphx_glr_auto_examples_preprocessing_plot_dummy_code_encoder.py` (``../../galleries/examples/preprocessing/plot_dummy_code_encoder.py``)
+     - 00:07.028
+     - 0.0
    * - :ref:`sphx_glr_auto_examples_annoy_plot_annoy_cython_0benchmark.py` (``../../galleries/examples/annoy/plot_annoy_cython_0benchmark.py``)
      - 00:06.802
      - 0.0
    * - :ref:`sphx_glr_auto_examples_classification_plot_learning_curve_script.py` (``../../galleries/examples/classification/plot_learning_curve_script.py``)
      - 00:06.691
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_efficientnetv2.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_efficientnetv2.py``)
-     - 00:06.443
      - 0.0
    * - :ref:`sphx_glr_auto_examples_corpus_plot_corpus_a_tale_of_two_cities_mp3_script.py` (``../../galleries/examples/corpus/plot_corpus_a_tale_of_two_cities_mp3_script.py``)
      - 00:06.213
@@ -95,20 +95,11 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_advanced_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_advanced_script.py``)
      - 00:05.880
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_preprocessing_plot_dummy_code_encoder.py` (``../../galleries/examples/preprocessing/plot_dummy_code_encoder.py``)
-     - 00:05.311
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_resnetv2.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_resnetv2.py``)
-     - 00:05.073
-     - 0.0
    * - :ref:`sphx_glr_auto_examples_corpus_plot_corpus_who_per_file_script.py` (``../../galleries/examples/corpus/plot_corpus_who_per_file_script.py``)
      - 00:04.817
      - 0.0
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_notebooks_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_notebooks_script.py``)
      - 00:04.800
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_ann_conv_dense.py` (``../../galleries/examples/visualkeras/plot_dl_ann_conv_dense.py``)
-     - 00:04.359
      - 0.0
    * - :ref:`sphx_glr_auto_examples_corpus_plot_corpus_knowledge_script.py` (``../../galleries/examples/corpus/plot_corpus_knowledge_script.py``)
      - 00:04.004
@@ -116,17 +107,23 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_cython_plot_00_quickstart_compile_and_load.py` (``../../galleries/examples/cython/plot_00_quickstart_compile_and_load.py``)
      - 00:03.583
      - 0.0
+   * - :ref:`sphx_glr_auto_examples_decile_plot_report_script.py` (``../../galleries/examples/decile/plot_report_script.py``)
+     - 00:03.563
+     - 0.0
    * - :ref:`sphx_glr_auto_examples_cleanprompt_plot_cleanprompt_guard_agents_script.py` (``../../galleries/examples/cleanprompt/plot_cleanprompt_guard_agents_script.py``)
      - 00:03.559
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_efficientnetv2.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_efficientnetv2.py``)
+     - 00:03.488
      - 0.0
    * - :ref:`sphx_glr_auto_examples_env_plot_env_create_run_remove_script.py` (``../../galleries/examples/env/plot_env_create_run_remove_script.py``)
      - 00:03.457
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_decile_plot_report_script.py` (``../../galleries/examples/decile/plot_report_script.py``)
-     - 00:03.311
-     - 0.0
    * - :ref:`sphx_glr_auto_examples_calibration_plot_calibration_script.py` (``../../galleries/examples/calibration/plot_calibration_script.py``)
      - 00:02.945
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_resnetv2.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_resnetv2.py``)
+     - 00:02.929
      - 0.0
    * - :ref:`sphx_glr_auto_examples_seaborn_plot_decileplot_script.py` (``../../galleries/examples/seaborn/plot_decileplot_script.py``)
      - 00:02.591
@@ -185,14 +182,11 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_cython_plot_07_cpp_mode_basics.py` (``../../galleries/examples/cython/plot_07_cpp_mode_basics.py``)
      - 00:01.459
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_autoencoder.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_autoencoder.py``)
-     - 00:01.306
-     - 0.0
    * - :ref:`sphx_glr_auto_examples_misc_plot_misc_script.py` (``../../galleries/examples/misc/plot_misc_script.py``)
      - 00:01.283
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_ann_dense.py` (``../../galleries/examples/visualkeras/plot_dl_ann_dense.py``)
-     - 00:01.242
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_cnn_autoencoder.py` (``../../galleries/examples/visualkeras/plot_dl_cnn_autoencoder.py``)
+     - 00:01.221
      - 0.0
    * - :ref:`sphx_glr_auto_examples_ipymagic_plot_ipymagic_scikit-plots_mcp.py` (``../../galleries/examples/ipymagic/plot_ipymagic_scikit-plots_mcp.py``)
      - 00:01.158
@@ -203,8 +197,14 @@ Computation times
    * - :ref:`sphx_glr_auto_examples_classification_plot_confusion_matrix_script.py` (``../../galleries/examples/classification/plot_confusion_matrix_script.py``)
      - 00:01.106
      - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_ann_conv_dense.py` (``../../galleries/examples/visualkeras/plot_dl_ann_conv_dense.py``)
+     - 00:01.065
+     - 0.0
    * - :ref:`sphx_glr_auto_examples_lean_plot_lean_index_script.py` (``../../galleries/examples/lean/plot_lean_index_script.py``)
      - 00:01.061
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_visualkeras_plot_dl_ann_dense.py` (``../../galleries/examples/visualkeras/plot_dl_ann_dense.py``)
+     - 00:01.002
      - 0.0
    * - :ref:`sphx_glr_auto_examples_corpus_plot_corpus_who_youtube_script.py` (``../../galleries/examples/corpus/plot_corpus_who_youtube_script.py``)
      - 00:00.900

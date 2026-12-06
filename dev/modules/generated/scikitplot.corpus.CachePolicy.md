@@ -1,6 +1,6 @@
 # CachePolicy[#](#cachepolicy "Link to this heading")
 
-class scikitplot.corpus.CachePolicy(**unpinned='bypass'**, **revision\_resolver=None**, **max\_entries=None**, **max\_bytes=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_embeddings/_cache_policy.py#L146)[#](#scikitplot.corpus.CachePolicy "Link to this definition")
+class scikitplot.corpus.CachePolicy(**unpinned='bypass'**, **revision\_resolver=None**, **max\_entries=None**, **max\_bytes=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_embeddings/_cache_policy.py#L148)[#](#scikitplot.corpus.CachePolicy "Link to this definition")
 :   How [`EmbeddingEngine`](scikitplot.corpus.EmbeddingEngine.html#scikitplot.corpus.EmbeddingEngine "scikitplot.corpus.EmbeddingEngine") uses its disk cache.
 
     Parameters:
@@ -33,7 +33,7 @@ class scikitplot.corpus.CachePolicy(**unpinned='bypass'**, **revision\_resolver=
 
     Parameters:
     :   * ****unpinned**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****revision\_resolver**** ([**Callable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")**[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+        * ****revision\_resolver**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
         * ****max\_entries**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****max\_bytes**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
 
@@ -74,6 +74,6 @@ class scikitplot.corpus.CachePolicy(**unpinned='bypass'**, **revision\_resolver=
 
     max\_entries: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CachePolicy.max_entries "Link to this definition")
 
-    revision\_resolver: [Callable](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CachePolicy.revision_resolver "Link to this definition")
+    revision\_resolver: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CachePolicy.revision_resolver "Link to this definition")
 
     unpinned: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'bypass'[#](#scikitplot.corpus.CachePolicy.unpinned "Link to this definition")

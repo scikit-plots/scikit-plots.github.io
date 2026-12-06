@@ -1,6 +1,6 @@
 # AudioReader[#](#audioreader "Link to this heading")
 
-class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_uri=None**, **source\_provenance=<factory>**, **custom\_extractor=None**, **custom\_extractor\_kwargs=<factory>**, **max\_text\_chars=None**, **max\_text\_chars\_per\_byte=None**, **on\_text\_limit='refuse'**, **transcribe=False**, **whisper\_model='base'**, **classify=False**, **classifier=None**, **segment\_duration=5.0**, **segment\_overlap=1.0**, **extract\_features=False**, **txt\_as\_single\_chunk=False**, **companion\_options=None**, **max\_file\_bytes=5368709120**, **strict=False**, **backend\_policy=None**, **asr\_backends=<factory>**, **capability\_registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L685)[#](#scikitplot.corpus.AudioReader "Link to this definition")
+class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_uri=None**, **source\_provenance=<factory>**, **custom\_extractor=None**, **custom\_extractor\_kwargs=<factory>**, **max\_text\_chars=None**, **max\_text\_chars\_per\_byte=None**, **on\_text\_limit='refuse'**, **transcribe=False**, **whisper\_model='base'**, **classify=False**, **classifier=None**, **segment\_duration=5.0**, **segment\_overlap=1.0**, **extract\_features=False**, **txt\_as\_single\_chunk=False**, **companion\_options=None**, **max\_file\_bytes=5368709120**, **strict=False**, **backend\_policy=None**, **asr\_backends=<factory>**, **capability\_registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L689)[#](#scikitplot.corpus.AudioReader "Link to this definition")
 :   Text extraction from audio files via companion transcript/lyrics parsing,
     Whisper ASR, and optional audio classification.
 
@@ -123,32 +123,32 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
             backends fail at runtime.
 
     Parameters:
-    :   * ****input\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") **|** **None**)
-        * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") **|** **None**)
+    :   * ****input\_path**** ([**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") **|** **None**)
+        * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus.FilterBase") **|** **None**)
         * ****filename\_override**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
         * ****default\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
         * ****source\_uri**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****source\_provenance**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****custom\_extractor**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") **|** **None**)
-        * ****custom\_extractor\_kwargs**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        * ****source\_provenance**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]**)
+        * ****custom\_extractor**** (**Any** **|** **None**)
+        * ****custom\_extractor\_kwargs**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]**)
         * ****max\_text\_chars**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****max\_text\_chars\_per\_byte**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
         * ****on\_text\_limit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * ****transcribe**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****whisper\_model**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * ****classify**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****classifier**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[****...****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]****]** **|** **None**)
+        * ****classifier**** (**Callable****[****...****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]****]****]** **|** **None**)
         * ****segment\_duration**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * ****segment\_overlap**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * ****extract\_features**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * ****txt\_as\_single\_chunk**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****companion\_options**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+        * ****companion\_options**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
         * ****max\_file\_bytes**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****backend\_policy**** ([**BackendPolicy**](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****asr\_backends**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**ASRBackend**](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus._readers._whisper.ASRBackend")**,** **...****]**)
-        * ****capability\_registry**** ([**CapabilityRegistry**](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus._capabilities.CapabilityRegistry") **|** **None**)
+        * ****backend\_policy**** ([**BackendPolicy**](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus.BackendPolicy") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Mapping****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
+        * ****asr\_backends**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**ASRBackend**](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus.ASRBackend")**,** **...****]**)
+        * ****capability\_registry**** ([**CapabilityRegistry**](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus.CapabilityRegistry") **|** **None**)
 
     > **See also**
     > `scikitplot.corpus._readers.VideoReader`
@@ -252,10 +252,10 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
     ```
     Go BackOpen In Tab
 
-    asr\_backends: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[ASRBackend](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus._readers._whisper.ASRBackend"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L685)[#](#scikitplot.corpus.AudioReader.asr_backends "Link to this definition")
+    asr\_backends: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[ASRBackend](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus.ASRBackend"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L689)[#](#scikitplot.corpus.AudioReader.asr_backends "Link to this definition")
     :   User-provided ASR backends appended to the built-in backend registry.
 
-    backend\_policy: [BackendPolicy](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.backend_policy "Link to this definition")
+    backend\_policy: [BackendPolicy](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus.BackendPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.backend_policy "Link to this definition")
     :   Optional backend policy preset/object/config mapping.
 
     property backend\_reports: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], ...][#](#scikitplot.corpus.AudioReader.backend_reports "Link to this definition")
@@ -272,14 +272,14 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
             :   One report per backend operation that opted into central
                 orchestration. Empty when no optional backend operation ran.
 
-    capability\_registry: [CapabilityRegistry](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus._capabilities.CapabilityRegistry") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.capability_registry "Link to this definition")
+    capability\_registry: [CapabilityRegistry](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus.CapabilityRegistry") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.capability_registry "Link to this definition")
     :   Optional private readiness registry for custom ASR capabilities.
 
-    chunker: [ChunkerBase](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.chunker "Link to this definition")
+    chunker = None[#](#scikitplot.corpus.AudioReader.chunker "Link to this definition")
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    classifier: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.classifier "Link to this definition")
+    classifier: Callable[..., [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.classifier "Link to this definition")
     :   Audio classification callable. Signature:
 
         ```
@@ -293,20 +293,20 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
     classify: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.AudioReader.classify "Link to this definition")
     :   Enable audio classification via `classifier` callable.
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L1345)[#](#scikitplot.corpus.AudioReader.clear_backend_reports "Link to this definition")
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L1346)[#](#scikitplot.corpus.AudioReader.clear_backend_reports "Link to this definition")
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
         :   None
 
-    companion\_options: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.companion_options "Link to this definition")
+    companion\_options: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.companion_options "Link to this definition")
     :   `encoding`, `dedupe_rolling` and
         `language` (the tag preferred, `song.en.lrc` for `"en"`).
 
         Type:
         :   Options for the companion file
 
-    classmethod create(**\*input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L2215)[#](#scikitplot.corpus.AudioReader.create "Link to this definition")
+    classmethod create(**\*input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L2216)[#](#scikitplot.corpus.AudioReader.create "Link to this definition")
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -479,7 +479,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    custom\_extractor: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.custom_extractor "Link to this definition")
+    custom\_extractor = None[#](#scikitplot.corpus.AudioReader.custom_extractor "Link to this definition")
     :   User-supplied extraction callable that ****replaces**** [`get_raw_chunks`](#scikitplot.corpus.AudioReader.get_raw_chunks "scikitplot.corpus.AudioReader.get_raw_chunks")
         entirely for this reader instance.
 
@@ -528,7 +528,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L685)[#](#scikitplot.corpus.AudioReader.custom_extractor_kwargs "Link to this definition")
+    custom\_extractor\_kwargs[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L689)[#](#scikitplot.corpus.AudioReader.custom_extractor_kwargs "Link to this definition")
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.AudioReader.custom_extractor "scikitplot.corpus.AudioReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -545,10 +545,10 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L748)[#](#scikitplot.corpus.AudioReader.default_filter "Link to this definition")
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L749)[#](#scikitplot.corpus.AudioReader.default_filter "Link to this definition")
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
-    default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.default_language "Link to this definition")
+    default\_language = None[#](#scikitplot.corpus.AudioReader.default_language "Link to this definition")
     :   ISO 639-1 language code to assign when the source has no language info.
 
     extract\_features: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.AudioReader.extract_features "Link to this definition")
@@ -576,7 +576,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = None[#](#scikitplot.corpus.AudioReader.file_type "Link to this definition")
+    file\_type: ClassVar[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = None[#](#scikitplot.corpus.AudioReader.file_type "Link to this definition")
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
@@ -584,7 +584,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         (plural) instead. ****Exactly one**** of `file_type` or `file_types`
         must be defined on every concrete subclass.
 
-    file\_types: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = ['.mp3', '.wav', '.flac', '.ogg', '.m4a', '.wma', '.aac', '.aiff', '.opus', '.wv'][#](#scikitplot.corpus.AudioReader.file_types "Link to this definition")
+    file\_types: ClassVar[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = ['.mp3', '.wav', '.flac', '.ogg', '.m4a', '.wma', '.aac', '.aiff', '.opus', '.wv'][#](#scikitplot.corpus.AudioReader.file_types "Link to this definition")
     :   List of file extensions this reader handles (lowercase, leading dot).
         Use instead of `file_type` when a single reader class should be
         registered for several extensions — e.g. an image reader for
@@ -593,15 +593,15 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         When both `file_type` and `file_types` are defined on the same
         class, `file_types` takes precedence and `file_type` is ignored.
 
-    filename\_override: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.filename_override "Link to this definition")
+    filename\_override = None[#](#scikitplot.corpus.AudioReader.filename_override "Link to this definition")
     :   Override for the `input_path` label in generated documents.
 
-    filter\_: [FilterBase](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.filter_ "Link to this definition")
+    filter\_ = None[#](#scikitplot.corpus.AudioReader.filter_ "Link to this definition")
     :   Filter applied after chunking. `None` uses the reader’s
         [`default_filter`](#scikitplot.corpus.AudioReader.default_filter "scikitplot.corpus.AudioReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(**manifest\_path**, **\***, **chunker=None**, **filter\_=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **encoding='utf-8'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L2532)[#](#scikitplot.corpus.AudioReader.from_manifest "Link to this definition")
+    classmethod from\_manifest(**manifest\_path**, **\***, **chunker=None**, **filter\_=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **encoding='utf-8'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L2533)[#](#scikitplot.corpus.AudioReader.from_manifest "Link to this definition")
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -728,7 +728,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    classmethod from\_url(**url**, **\***, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L2728)[#](#scikitplot.corpus.AudioReader.from_url "Link to this definition")
+    classmethod from\_url(**url**, **\***, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L2729)[#](#scikitplot.corpus.AudioReader.from_url "Link to this definition")
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -829,7 +829,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L1684)[#](#scikitplot.corpus.AudioReader.get_documents "Link to this definition")
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L1685)[#](#scikitplot.corpus.AudioReader.get_documents "Link to this definition")
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -874,7 +874,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L1025)[#](#scikitplot.corpus.AudioReader.get_raw_chunks "Link to this definition")
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L1029)[#](#scikitplot.corpus.AudioReader.get_raw_chunks "Link to this definition")
     :   Attempts companion detection first. Falls back to Whisper only
         when `transcribe=True` and no companion was found. Classification
         via `classify=True` runs independently (can combine with
@@ -902,7 +902,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         Return type:
         :   [**Generator**](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], None, None]
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L685)[#](#scikitplot.corpus.AudioReader.input_path "Link to this definition")
+    input\_path[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L689)[#](#scikitplot.corpus.AudioReader.input_path "Link to this definition")
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -916,7 +916,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         Type:
         :   Maximum audio file size. Default
 
-    max\_text\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.max_text_chars "Link to this definition")
+    max\_text\_chars = None[#](#scikitplot.corpus.AudioReader.max_text_chars "Link to this definition")
     :   Most characters of text one input may yield, over all its chunks.
 
         The bound on what a small input can expand into (compressed or
@@ -927,7 +927,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         place every chunk passes (`_iter_raw_chunks`), custom extractors
         included.
 
-    max\_text\_chars\_per\_byte: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.max_text_chars_per_byte "Link to this definition")
+    max\_text\_chars\_per\_byte = None[#](#scikitplot.corpus.AudioReader.max_text_chars_per_byte "Link to this definition")
     :   Most characters of text per byte of the input file.
 
         Keeps the output, and so the work of extracting it, in proportion to
@@ -939,7 +939,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         yield under 10 characters per byte). Not applied when the input is not
         a file on disk.
 
-    on\_text\_limit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'refuse'[#](#scikitplot.corpus.AudioReader.on_text_limit "Link to this definition")
+    on\_text\_limit = 'refuse'[#](#scikitplot.corpus.AudioReader.on_text_limit "Link to this definition")
     :   What happens past the text limit ([`max_text_chars`](#scikitplot.corpus.AudioReader.max_text_chars "scikitplot.corpus.AudioReader.max_text_chars"),
         [`max_text_chars_per_byte`](#scikitplot.corpus.AudioReader.max_text_chars_per_byte "scikitplot.corpus.AudioReader.max_text_chars_per_byte")): `"refuse"` (default) raises
         `ValueError`; `"truncate"` keeps exactly the first
@@ -947,7 +947,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         `text_truncated=True` (none when the limit falls between chunks) and
         logs a warning either way.
 
-    plan\_asr\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L1009)[#](#scikitplot.corpus.AudioReader.plan_asr_backends "Link to this definition")
+    plan\_asr\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L1013)[#](#scikitplot.corpus.AudioReader.plan_asr_backends "Link to this definition")
     :   Return the exact side-effect-free ASR backend preflight plan.
 
     segment\_duration: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 5.0[#](#scikitplot.corpus.AudioReader.segment_duration "Link to this definition")
@@ -962,7 +962,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         Type:
         :   Classification window overlap in seconds. Default
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_readers/_audio.py#L685)[#](#scikitplot.corpus.AudioReader.source_provenance "Link to this definition")
+    source\_provenance[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_readers/_audio.py#L689)[#](#scikitplot.corpus.AudioReader.source_provenance "Link to this definition")
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -970,7 +970,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         Populated by [`create`](#scikitplot.corpus.AudioReader.create "scikitplot.corpus.AudioReader.create") / [`from_url`](#scikitplot.corpus.AudioReader.from_url "scikitplot.corpus.AudioReader.from_url") from their keyword
         arguments.
 
-    source\_uri: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.AudioReader.source_uri "Link to this definition")
+    source\_uri = None[#](#scikitplot.corpus.AudioReader.source_uri "Link to this definition")
     :   Original URI for URL-based readers (web pages, YouTube videos).
 
         Set this to the full URL string when `input_path` is a synthetic
@@ -992,7 +992,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
     strict: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.AudioReader.strict "Link to this definition")
     :   Raise when all Whisper backends fail instead of yielding no ASR chunks.
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L2074)[#](#scikitplot.corpus.AudioReader.subclass_by_type "Link to this definition")
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L2075)[#](#scikitplot.corpus.AudioReader.subclass_by_type "Link to this definition")
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -1014,7 +1014,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
         ```
         Go BackOpen In Tab
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L2056)[#](#scikitplot.corpus.AudioReader.supported_types "Link to this definition")
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L2057)[#](#scikitplot.corpus.AudioReader.supported_types "Link to this definition")
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -1040,7 +1040,7 @@ class scikitplot.corpus.AudioReader(**input\_path**, **chunker=None**, **filter\
 
     txt\_as\_single\_chunk: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.AudioReader.txt_as_single_chunk "Link to this definition")
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_base.py#L1379)[#](#scikitplot.corpus.AudioReader.validate_input "Link to this definition")
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L1380)[#](#scikitplot.corpus.AudioReader.validate_input "Link to this definition")
     :   Assert that the input file exists and is readable.
 
         Raises:

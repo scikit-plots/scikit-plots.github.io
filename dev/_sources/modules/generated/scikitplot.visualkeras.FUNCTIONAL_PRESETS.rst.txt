@@ -1,0 +1,12 @@
+﻿FUNCTIONAL\_PRESETS
+===================
+
+.. data
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autodata:: FUNCTIONAL_PRESETS 
+
+.. minigallery:: scikitplot.visualkeras.FUNCTIONAL_PRESETS
+   :add-heading: Gallery examples
+   :heading-level: -

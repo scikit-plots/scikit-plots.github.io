@@ -1,0 +1,16 @@
+﻿LayeredOptions
+==============
+
+.. class 
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autoclass:: LayeredOptions
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.visualkeras.LayeredOptions scikitplot.visualkeras.LayeredOptions.__init__ scikitplot.visualkeras.LayeredOptions.to_kwargs 
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -41,7 +41,7 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 15-33
+.. GENERATED FROM PYTHON SOURCE LINES 15-34
 
 .. code-block:: Python
 
@@ -61,6 +61,7 @@ used by a :py:class:`~tensorflow.keras.Model` model.
     # Clear any session to reset the state of TensorFlow/Keras
     tf.keras.backend.clear_session()
 
+    import matplotlib.pyplot as plt
     from scikitplot import visualkeras
 
 
@@ -70,11 +71,43 @@ used by a :py:class:`~tensorflow.keras.Model` model.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 34-35
+.. GENERATED FROM PYTHON SOURCE LINES 35-38
+
+Every view returns a ``PIL.Image.Image``; ``_show`` draws it with Matplotlib
+so the gallery captures it. ``_font`` is a TrueType font of a given size
+(Matplotlib's DejaVu Sans), for captions and legends.
+
+.. GENERATED FROM PYTHON SOURCE LINES 38-53
+
+.. code-block:: Python
+
+    from matplotlib import font_manager
+    from PIL import ImageFont
+
+
+    def _font(size):
+        return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+    def _show(image):
+        plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+        plt.imshow(image)
+        plt.axis("off")
+        plt.show()
+
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 54-55
 
 create VGG16
 
-.. GENERATED FROM PYTHON SOURCE LINES 35-89
+.. GENERATED FROM PYTHON SOURCE LINES 55-109
 
 .. code-block:: Python
 
@@ -139,11 +172,11 @@ create VGG16
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 90-91
+.. GENERATED FROM PYTHON SOURCE LINES 110-111
 
 Now visualize the model!
 
-.. GENERATED FROM PYTHON SOURCE LINES 91-102
+.. GENERATED FROM PYTHON SOURCE LINES 111-122
 
 .. code-block:: Python
 
@@ -165,7 +198,7 @@ Now visualize the model!
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 103-108
+.. GENERATED FROM PYTHON SOURCE LINES 123-128
 
 .. code-block:: Python
 
@@ -183,11 +216,11 @@ Now visualize the model!
  .. code-block:: none
 
 
-    <PIL.ImageFont.FreeTypeFont object at 0x7b00801d3e60>
+    <PIL.ImageFont.FreeTypeFont object at 0x7aca96409cd0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 109-125
+.. GENERATED FROM PYTHON SOURCE LINES 129-139
 
 .. code-block:: Python
 
@@ -196,16 +229,10 @@ Now visualize the model!
         legend=True,
         show_dimension=True,
         type_ignore=[visualkeras.SpacingDummyLayer],
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_show_dimension.png",
     )
-    img_vgg16_show_dimension
+    _show(img_vgg16_show_dimension)
 
 
 
@@ -216,16 +243,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b008034c290>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 126-142
+.. GENERATED FROM PYTHON SOURCE LINES 140-150
 
 .. code-block:: Python
 
@@ -234,16 +255,10 @@ Now visualize the model!
         legend=True,
         show_dimension=True,
         type_ignore=[visualkeras.SpacingDummyLayer],
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_legend_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_legend_show_dimension.png",
     )
-    img_vgg16_legend_show_dimension
+    _show(img_vgg16_legend_show_dimension)
 
 
 
@@ -254,16 +269,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b00803c1d00>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 143-160
+.. GENERATED FROM PYTHON SOURCE LINES 151-162
 
 .. code-block:: Python
 
@@ -273,16 +282,10 @@ Now visualize the model!
         show_dimension=True,
         type_ignore=[],
         spacing=0,
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_spacing_layers_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_spacing_layers_show_dimension.png",
     )
-    img_vgg16_spacing_layers_show_dimension
+    _show(img_vgg16_spacing_layers_show_dimension)
 
 
 
@@ -297,12 +300,13 @@ Now visualize the model!
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:151: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_vgg16_spacing_layers_show_dimension = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b008026f0b0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 161-182
+.. GENERATED FROM PYTHON SOURCE LINES 163-178
 
 .. code-block:: Python
 
@@ -316,16 +320,10 @@ Now visualize the model!
             tf.keras.layers.Flatten,
             visualkeras.SpacingDummyLayer,
         ],
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_type_ignore_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_type_ignore_show_dimension.png",
     )
-    img_vgg16_type_ignore_show_dimension
+    _show(img_vgg16_type_ignore_show_dimension)
 
 
 
@@ -336,16 +334,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b0080202060>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 183-200
+.. GENERATED FROM PYTHON SOURCE LINES 179-190
 
 .. code-block:: Python
 
@@ -355,16 +347,10 @@ Now visualize the model!
         show_dimension=True,
         type_ignore=[visualkeras.SpacingDummyLayer],
         color_map=color_map,
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_color_map_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_color_map_show_dimension.png",
     )
-    img_vgg16_color_map_show_dimension
+    _show(img_vgg16_color_map_show_dimension)
 
 
 
@@ -379,12 +365,13 @@ Now visualize the model!
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:179: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_vgg16_color_map_show_dimension = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00b42d2cc0>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 201-218
+.. GENERATED FROM PYTHON SOURCE LINES 191-202
 
 .. code-block:: Python
 
@@ -394,16 +381,10 @@ Now visualize the model!
         show_dimension=True,
         type_ignore=[visualkeras.SpacingDummyLayer],
         draw_volume=False,
-        font={
-            "font_size": 61,
-            # 'use_default_font': False,
-            # 'font_path': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
-        },
+        font=_font(61),
         # to_file="result_images/vgg16_flat_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_flat_show_dimension.png",
     )
-    img_vgg16_flat_show_dimension
+    _show(img_vgg16_flat_show_dimension)
 
 
 
@@ -418,12 +399,13 @@ Now visualize the model!
 
  .. code-block:: none
 
+    /home/circleci/repo/galleries/examples/visualkeras/plot_dl_cnn_custom_vgg16_show_dimension.py:191: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+      img_vgg16_flat_show_dimension = visualkeras.layered_view(
 
-    <matplotlib.image.AxesImage object at 0x7b00b4283d40>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 219-237
+.. GENERATED FROM PYTHON SOURCE LINES 203-219
 
 .. code-block:: Python
 
@@ -438,12 +420,10 @@ Now visualize the model!
         # max_xy = 4096,
         # scale_z = 0.25,
         # scale_xy = 5,
-        font={"font_size": 61},
+        font=_font(61),
         # to_file="result_images/vgg16_scaling_show_dimension.png",
-        save_fig=True,
-        save_fig_filename="vgg16_scaling_show_dimension.png",
     )
-    img_vgg16_scaling_show_dimension
+    _show(img_vgg16_scaling_show_dimension)
 
 
 
@@ -454,16 +434,10 @@ Now visualize the model!
    :class: sphx-glr-single-img
 
 
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <matplotlib.image.AxesImage object at 0x7b008070d490>
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 238-246
+.. GENERATED FROM PYTHON SOURCE LINES 220-228
 
 .. tags::
 
@@ -477,7 +451,7 @@ Now visualize the model!
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 20.371 seconds)
+   **Total running time of the script:** (0 minutes 14.703 seconds)
 
 
 .. _sphx_glr_download_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16_show_dimension.py:

@@ -1,6 +1,6 @@
 # Lean[#](#lean "Link to this heading")
 
-Evidence on Lean projects, read from source text with `LeanIndex`:
+Evidence on Lean projects, read from source text with [`LeanIndex`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"):
 what a theorem claims, what its proof rests on, and whether any of that is
 `sorry`, an axiom or code that adds declarations at build time. Every
 item names its file and lines. The examples write their own projects: no

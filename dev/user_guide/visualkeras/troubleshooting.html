@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-11-27T21:57:32Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:19:52Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"user_guide/visualkeras/troubleshooting","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -886,6 +886,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="getting_started.html">Getting started</a></li>
 <li class="toctree-l2"><a class="reference internal" href="layered_view.html">Layered view</a></li>
 <li class="toctree-l2"><a class="reference internal" href="graph_view.html">Graph view</a></li>
+<li class="toctree-l2"><a class="reference internal" href="functional_and_lenet.html">Functional and LeNet views</a></li>
 <li class="toctree-l2"><a class="reference internal" href="styling_and_spacing.html">Styling and spacing</a></li>
 <li class="toctree-l2"><a class="reference internal" href="python_api.html">Python API</a></li>
 <li class="toctree-l2"><a class="reference internal" href="dependencies_and_limits.html">Dependencies and limits</a></li>
@@ -1032,14 +1033,22 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 time. Build/call the model as appropriate or provide labels that do not
 require unavailable shape metadata.</p>
 </dd>
+<dt><code class="docutils literal notranslate"><span class="pre">neuron</span> <span class="pre">rendering</span> <span class="pre">requires</span> <span class="pre">known</span> <span class="pre">positive</span> <span class="pre">non-batch</span> <span class="pre">dimensions</span></code></dt><dd><p><code class="xref py py-func docutils literal notranslate"><span class="pre">graph_view</span></code> with <code class="docutils literal notranslate"><span class="pre">inout_as_tensor=False</span></code> draws one node per scalar,
+which needs every dimension known. Use <code class="docutils literal notranslate"><span class="pre">inout_as_tensor=True</span></code>.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">Unknown</span> <span class="pre">text_callable</span> <span class="pre">preset</span></code></dt><dd><p>Use a name from <code class="xref py py-data docutils literal notranslate"><span class="pre">LAYERED_TEXT_CALLABLES</span></code> (<code class="docutils literal notranslate"><span class="pre">name</span></code>, <code class="docutils literal notranslate"><span class="pre">name_shape</span></code>,
+<code class="docutils literal notranslate"><span class="pre">shape</span></code>, <code class="docutils literal notranslate"><span class="pre">type</span></code>) or pass a callable.</p>
+</dd>
+<dt><code class="docutils literal notranslate"><span class="pre">layered_view</span> <span class="pre">has</span> <span class="pre">no</span> <span class="pre">layer</span> <span class="pre">to</span> <span class="pre">draw</span></code></dt><dd><p>Every layer is ignored by <code class="docutils literal notranslate"><span class="pre">type_ignore</span></code>/<code class="docutils literal notranslate"><span class="pre">index_ignore</span></code>; keep at least one.</p>
+</dd>
 <dt>Graph edges missing after framework upgrade</dt><dd><p>Verify Keras/TensorFlow compatibility and layer-node traversal rather than
 changing graph layout parameters first.</p>
 </dd>
 <dt>Text/font errors</dt><dd><p>Confirm the selected font exists in the documentation/runtime environment.
 Avoid embedding machine-specific font paths in reusable examples.</p>
 </dd>
-<dt>Image too large</dt><dd><p>Reduce scale, ignore non-essential layers, use a graph view, or render a
-selected sub-model.</p>
+<dt>Image too large</dt><dd><p>Reduce scale, ignore non-essential layers, lower <code class="docutils literal notranslate"><span class="pre">ellipsize_after</span></code>, or
+render a selected sub-model.</p>
 </dd>
 </dl>
 </section>
@@ -1136,7 +1145,7 @@ selected sub-model.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261128.0f76614 2026-11-27T21:44Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
       <br/>
     
   </p>

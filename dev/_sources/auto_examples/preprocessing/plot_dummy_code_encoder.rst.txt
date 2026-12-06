@@ -1993,7 +1993,7 @@ In this section, we will evaluate pipelines with
 strategies. First, we list out the encoders we will be using to preprocess
 the categorical features:
 
-.. GENERATED FROM PYTHON SOURCE LINES 84-112
+.. GENERATED FROM PYTHON SOURCE LINES 84-116
 
 .. code-block:: Python
 
@@ -2017,11 +2017,15 @@ the categorical features:
         ),
         (
             "target",
-            TargetEncoder(target_type="continuous"),
+            TargetEncoder(target_type="continuous", random_state=0),
         ),
         (
             "dummy_code",
-            DummyCodeEncoder(sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()), sparse_output=False),
+            DummyCodeEncoder(
+                sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()),
+                handle_unknown="ignore",  # CV folds hold labels unseen in training
+                sparse_output=False,
+            ),
         ),
     ]
 
@@ -2032,11 +2036,11 @@ the categorical features:
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 113-114
+.. GENERATED FROM PYTHON SOURCE LINES 117-118
 
 Next, we evaluate the models using cross validation and record the results:
 
-.. GENERATED FROM PYTHON SOURCE LINES 114-160
+.. GENERATED FROM PYTHON SOURCE LINES 118-164
 
 .. code-block:: Python
 
@@ -2090,10 +2094,25 @@ Next, we evaluate the models using cross validation and record the results:
 
 
 
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 161-167
+
+.. GENERATED FROM PYTHON SOURCE LINES 165-171
 
 Native Categorical Feature Support
 ==================================
@@ -2102,7 +2121,7 @@ feature support in :class:`~sklearn.ensemble.HistGradientBoostingRegressor`,
 which only supports up to 255 unique categories. In our dataset, the most of
 the categorical features have more than 255 unique categories:
 
-.. GENERATED FROM PYTHON SOURCE LINES 167-170
+.. GENERATED FROM PYTHON SOURCE LINES 171-174
 
 .. code-block:: Python
 
@@ -2130,14 +2149,14 @@ the categorical features have more than 255 unique categories:
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 171-175
+.. GENERATED FROM PYTHON SOURCE LINES 175-179
 
 To workaround the limitation above, we group the categorical features into
 low cardinality and high cardinality features. The high cardinality features
 will be target encoded and the low cardinality features will use the native
 categorical feature in gradient boosting.
 
-.. GENERATED FROM PYTHON SOURCE LINES 175-205
+.. GENERATED FROM PYTHON SOURCE LINES 179-209
 
 .. code-block:: Python
 
@@ -2148,7 +2167,7 @@ categorical feature in gradient boosting.
             ("numerical", "passthrough", numerical_features),
             (
                 "high_cardinality",
-                TargetEncoder(target_type="continuous"),
+                TargetEncoder(target_type="continuous", random_state=0),
                 high_cardinality_features,
             ),
             (
@@ -2891,9 +2910,10 @@ categorical feature in gradient boosting.
                                                        &#x27;power_hp&#x27;, &#x27;latitude&#x27;,
                                                        &#x27;longitude&#x27;]),
                                                      (&#x27;high_cardinality&#x27;,
-                                                      TargetEncoder(target_type=&#x27;continuous&#x27;),
+                                                      TargetEncoder(random_state=0,
+                                                                    target_type=&#x27;continuous&#x27;),
                                                       Index([&#x27;equipment_safety&#x27;, &#x27;equipment_comfort&#x27;, &#x27;equipment_extra&#x27;,
-           &#x27;equipment_entertainment&#x27;, &#x27;model&#x27;],
+           &#x27;equipment_entertainment&#x27;, &#x27;mode...
           dtype=&#x27;str&#x27;)),
                                                      (&#x27;low_cardinality&#x27;,
                                                       OrdinalEncoder(handle_unknown=&#x27;use_encoded_value&#x27;,
@@ -3171,6 +3191,26 @@ categorical feature in gradient boosting.
             </tr>
     
 
+            <tr class="user-set">
+                <td><button type="button" class="copy-paste-icon"
+                     aria-label="Copy random_state to clipboard"
+                     onclick="copyToClipboard('random_state',
+                              this.parentElement.nextElementSibling)"
+                ></button></td>
+                <td class="param">
+            <a class="param-doc-link"
+                style="anchor-name: --doc-link-random_state;"
+                rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+                random_state
+                <span class="param-doc-description"
+                style="position-anchor: --doc-link-random_state;">
+                random_state: int, RandomState instance or None, default=None<br><br>When `shuffle` is True, `random_state` affects the ordering of the<br>indices, which controls the randomness of each fold. Otherwise, this<br>parameter has no effect.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:`Glossary &lt;random_state&gt;`.<br><br>.. deprecated:: 1.9<br>    `random_state` is deprecated and will be removed in 1.11. Pass a<br>    cross-validation generator as `cv` argument to specify the random state of<br>    the shuffling instead.</span>
+            </a>
+        </td>
+                <td class="value">0</td>
+            </tr>
+    
+
             <tr class="default">
                 <td><button type="button" class="copy-paste-icon"
                      aria-label="Copy categories to clipboard"
@@ -3245,26 +3285,6 @@ categorical feature in gradient boosting.
                 <span class="param-doc-description"
                 style="position-anchor: --doc-link-shuffle;">
                 shuffle: bool, default=True<br><br>Whether to shuffle the data in :meth:`fit_transform` before splitting into<br>folds. Note that the samples within each split will not be shuffled. Only<br>applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or<br>an iterable, `shuffle` is ignored.<br><br>.. deprecated:: 1.9<br>    `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation<br>    generator as `cv` argument to specify the shuffling instead.</span>
-            </a>
-        </td>
-                <td class="value">&#x27;deprecated&#x27;</td>
-            </tr>
-    
-
-            <tr class="default">
-                <td><button type="button" class="copy-paste-icon"
-                     aria-label="Copy random_state to clipboard"
-                     onclick="copyToClipboard('random_state',
-                              this.parentElement.nextElementSibling)"
-                ></button></td>
-                <td class="param">
-            <a class="param-doc-link"
-                style="anchor-name: --doc-link-random_state;"
-                rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
-                random_state
-                <span class="param-doc-description"
-                style="position-anchor: --doc-link-random_state;">
-                random_state: int, RandomState instance or None, default=None<br><br>When `shuffle` is True, `random_state` affects the ordering of the<br>indices, which controls the randomness of each fold. Otherwise, this<br>parameter has no effect.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:`Glossary &lt;random_state&gt;`.<br><br>.. deprecated:: 1.9<br>    `random_state` is deprecated and will be removed in 1.11. Pass a<br>    cross-validation generator as `cv` argument to specify the random state of<br>    the shuffling instead.</span>
             </a>
         </td>
                 <td class="value">&#x27;deprecated&#x27;</td>
@@ -4029,11 +4049,11 @@ categorical feature in gradient boosting.
     <br />
     <br />
 
-.. GENERATED FROM PYTHON SOURCE LINES 206-207
+.. GENERATED FROM PYTHON SOURCE LINES 210-211
 
 Finally, we evaluate the pipeline using cross validation and record the results:
 
-.. GENERATED FROM PYTHON SOURCE LINES 207-209
+.. GENERATED FROM PYTHON SOURCE LINES 211-213
 
 .. code-block:: Python
 
@@ -4043,10 +4063,25 @@ Finally, we evaluate the pipeline using cross validation and record the results:
 
 
 
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 210-244
+
+.. GENERATED FROM PYTHON SOURCE LINES 214-252
 
 .. code-block:: Python
 
@@ -4056,8 +4091,8 @@ Finally, we evaluate the pipeline using cross validation and record the results:
             ("numerical", "passthrough", numerical_features),
             (
                 "high_cardinality",
-                TargetEncoder(target_type="continuous"),
-                list(set(high_cardinality_features) - set(equipment_features)),
+                TargetEncoder(target_type="continuous", random_state=0),
+                sorted(set(high_cardinality_features) - set(equipment_features)),
             ),
             (
                 "low_cardinality",
@@ -4066,7 +4101,11 @@ Finally, we evaluate the pipeline using cross validation and record the results:
             ),
             (
                 "equipment",
-                DummyCodeEncoder(sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()), sparse_output=False),
+                DummyCodeEncoder(
+                sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()),
+                handle_unknown="ignore",  # CV folds hold labels unseen in training
+                sparse_output=False,
+            ),
                 equipment_features,
             ),
         ],
@@ -4804,14 +4843,16 @@ Finally, we evaluate the pipeline using cross validation and record the results:
                                                        &#x27;power_hp&#x27;, &#x27;latitude&#x27;,
                                                        &#x27;longitude&#x27;]),
                                                      (&#x27;high_cardinality&#x27;,
-                                                      TargetEncoder(target_type=&#x27;continuous&#x27;),
+                                                      TargetEncoder(random_state=0,
+                                                                    target_type=&#x27;continuous&#x27;),
                                                       [&#x27;model&#x27;]),
                                                      (&#x27;low_cardinality&#x27;,
                                                       OrdinalEncoder(handle_unknown=&#x27;use_encoded_value&#x27;,
                                                                      unknown_value=-1),
                                                       Index([&#x27;make&#x27;, &#x27;body_type&#x27;, &#x27;fuel_category&#x27;], dtype=&#x27;str&#x27;)),
                                                      (&#x27;equipment&#x27;,
-                                                      DummyCodeEncoder(sep=&lt;function &lt;lambda&gt; at 0x7b010cedfce0&gt;,
+                                                      DummyCodeEncoder(handle_unknown=&#x27;ignore&#x27;,
+                                                                       sep=&lt;function &lt;lambda&gt; at 0x7aca878be160&gt;,
                                                                        sparse_output=False),
                                                       [&#x27;equipment_comfort&#x27;,
                                                        &#x27;equipment_entertainment&#x27;,
@@ -5086,6 +5127,26 @@ Finally, we evaluate the pipeline using cross validation and record the results:
             </tr>
     
 
+            <tr class="user-set">
+                <td><button type="button" class="copy-paste-icon"
+                     aria-label="Copy random_state to clipboard"
+                     onclick="copyToClipboard('random_state',
+                              this.parentElement.nextElementSibling)"
+                ></button></td>
+                <td class="param">
+            <a class="param-doc-link"
+                style="anchor-name: --doc-link-random_state;"
+                rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
+                random_state
+                <span class="param-doc-description"
+                style="position-anchor: --doc-link-random_state;">
+                random_state: int, RandomState instance or None, default=None<br><br>When `shuffle` is True, `random_state` affects the ordering of the<br>indices, which controls the randomness of each fold. Otherwise, this<br>parameter has no effect.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:`Glossary &lt;random_state&gt;`.<br><br>.. deprecated:: 1.9<br>    `random_state` is deprecated and will be removed in 1.11. Pass a<br>    cross-validation generator as `cv` argument to specify the random state of<br>    the shuffling instead.</span>
+            </a>
+        </td>
+                <td class="value">0</td>
+            </tr>
+    
+
             <tr class="default">
                 <td><button type="button" class="copy-paste-icon"
                      aria-label="Copy categories to clipboard"
@@ -5160,26 +5221,6 @@ Finally, we evaluate the pipeline using cross validation and record the results:
                 <span class="param-doc-description"
                 style="position-anchor: --doc-link-shuffle;">
                 shuffle: bool, default=True<br><br>Whether to shuffle the data in :meth:`fit_transform` before splitting into<br>folds. Note that the samples within each split will not be shuffled. Only<br>applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or<br>an iterable, `shuffle` is ignored.<br><br>.. deprecated:: 1.9<br>    `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation<br>    generator as `cv` argument to specify the shuffling instead.</span>
-            </a>
-        </td>
-                <td class="value">&#x27;deprecated&#x27;</td>
-            </tr>
-    
-
-            <tr class="default">
-                <td><button type="button" class="copy-paste-icon"
-                     aria-label="Copy random_state to clipboard"
-                     onclick="copyToClipboard('random_state',
-                              this.parentElement.nextElementSibling)"
-                ></button></td>
-                <td class="param">
-            <a class="param-doc-link"
-                style="anchor-name: --doc-link-random_state;"
-                rel="noreferrer" target="_blank" href="https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone">
-                random_state
-                <span class="param-doc-description"
-                style="position-anchor: --doc-link-random_state;">
-                random_state: int, RandomState instance or None, default=None<br><br>When `shuffle` is True, `random_state` affects the ordering of the<br>indices, which controls the randomness of each fold. Otherwise, this<br>parameter has no effect.<br>Pass an int for reproducible output across multiple function calls.<br>See :term:`Glossary &lt;random_state&gt;`.<br><br>.. deprecated:: 1.9<br>    `random_state` is deprecated and will be removed in 1.11. Pass a<br>    cross-validation generator as `cv` argument to specify the random state of<br>    the shuffling instead.</span>
             </a>
         </td>
                 <td class="value">&#x27;deprecated&#x27;</td>
@@ -5362,7 +5403,7 @@ Finally, we evaluate the pipeline using cross validation and record the results:
                 sep: callable or str, default=&#x27;|&#x27;<br><br>String regex or literal separator to split on (e.g., &quot;a,b,c&quot;).<br><br>- sep=&#x27;,&#x27;,<br>- sep=r&#x27;\s*[,;|]\s*&#x27;,<br>- sep=lambda s: re.split(r&#x27;\s*[,;|]\s*&#x27;, s.lower()),</span>
             </a>
         </td>
-                <td class="value">&lt;function &lt;la...x7b010cedfce0&gt;</td>
+                <td class="value">&lt;function &lt;la...x7aca878be160&gt;</td>
             </tr>
     
 
@@ -5383,6 +5424,26 @@ Finally, we evaluate the pipeline using cross validation and record the results:
             </a>
         </td>
                 <td class="value">False</td>
+            </tr>
+    
+
+            <tr class="user-set">
+                <td><button type="button" class="copy-paste-icon"
+                     aria-label="Copy handle_unknown to clipboard"
+                     onclick="copyToClipboard('handle_unknown',
+                              this.parentElement.nextElementSibling)"
+                ></button></td>
+                <td class="param">
+            <a class="param-doc-link"
+                style="anchor-name: --doc-link-handle_unknown;"
+                rel="noreferrer" target="_blank" href="https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
+                handle_unknown
+                <span class="param-doc-description"
+                style="position-anchor: --doc-link-handle_unknown;">
+                handle_unknown: {&#x27;error&#x27;, &#x27;ignore&#x27;, &#x27;infrequent_if_exist&#x27;, &#x27;warn&#x27;},                      default=&#x27;error&#x27;<br><br>Specifies the way unknown categories are handled during :meth:`transform`.<br><br>- &#x27;error&#x27; : Raise an error if an unknown category is present during transform.<br>- &#x27;ignore&#x27; : When an unknown category is encountered during<br>  transform, the resulting one-hot encoded columns for this feature<br>  will be all zeros. In the inverse transform, an unknown category<br>  will be denoted as None.<br>- &#x27;infrequent_if_exist&#x27; : When an unknown category is encountered<br>  during transform, the resulting one-hot encoded columns for this<br>  feature will map to the infrequent category if it exists. The<br>  infrequent category will be mapped to the last position in the<br>  encoding. During inverse transform, an unknown category will be<br>  mapped to the category denoted `&#x27;infrequent&#x27;` if it exists. If the<br>  `&#x27;infrequent&#x27;` category does not exist, then :meth:`transform` and<br>  :meth:`inverse_transform` will handle an unknown category as with<br>  `handle_unknown=&#x27;ignore&#x27;`. Infrequent categories exist based on<br>  `min_frequency` and `max_categories`. Read more in the<br>  :ref:`User Guide &lt;encoder_infrequent_categories&gt;`.<br>- &#x27;warn&#x27; : When an unknown category is encountered during transform<br>  a warning is issued, and the encoding then proceeds as described for<br>  `handle_unknown=&quot;infrequent_if_exist&quot;`.</span>
+            </a>
+        </td>
+                <td class="value">&#x27;ignore&#x27;</td>
             </tr>
     
 
@@ -5543,26 +5604,6 @@ Finally, we evaluate the pipeline using cross validation and record the results:
             </a>
         </td>
                 <td class="value">&lt;class &#x27;numpy.float64&#x27;&gt;</td>
-            </tr>
-    
-
-            <tr class="default">
-                <td><button type="button" class="copy-paste-icon"
-                     aria-label="Copy handle_unknown to clipboard"
-                     onclick="copyToClipboard('handle_unknown',
-                              this.parentElement.nextElementSibling)"
-                ></button></td>
-                <td class="param">
-            <a class="param-doc-link"
-                style="anchor-name: --doc-link-handle_unknown;"
-                rel="noreferrer" target="_blank" href="https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27">
-                handle_unknown
-                <span class="param-doc-description"
-                style="position-anchor: --doc-link-handle_unknown;">
-                handle_unknown: {&#x27;error&#x27;, &#x27;ignore&#x27;, &#x27;infrequent_if_exist&#x27;, &#x27;warn&#x27;},                      default=&#x27;error&#x27;<br><br>Specifies the way unknown categories are handled during :meth:`transform`.<br><br>- &#x27;error&#x27; : Raise an error if an unknown category is present during transform.<br>- &#x27;ignore&#x27; : When an unknown category is encountered during<br>  transform, the resulting one-hot encoded columns for this feature<br>  will be all zeros. In the inverse transform, an unknown category<br>  will be denoted as None.<br>- &#x27;infrequent_if_exist&#x27; : When an unknown category is encountered<br>  during transform, the resulting one-hot encoded columns for this<br>  feature will map to the infrequent category if it exists. The<br>  infrequent category will be mapped to the last position in the<br>  encoding. During inverse transform, an unknown category will be<br>  mapped to the category denoted `&#x27;infrequent&#x27;` if it exists. If the<br>  `&#x27;infrequent&#x27;` category does not exist, then :meth:`transform` and<br>  :meth:`inverse_transform` will handle an unknown category as with<br>  `handle_unknown=&#x27;ignore&#x27;`. Infrequent categories exist based on<br>  `min_frequency` and `max_categories`. Read more in the<br>  :ref:`User Guide &lt;encoder_infrequent_categories&gt;`.<br>- &#x27;warn&#x27; : When an unknown category is encountered during transform<br>  a warning is issued, and the encoding then proceeds as described for<br>  `handle_unknown=&quot;infrequent_if_exist&quot;`.</span>
-            </a>
-        </td>
-                <td class="value">&#x27;error&#x27;</td>
             </tr>
     
 
@@ -6234,11 +6275,11 @@ Finally, we evaluate the pipeline using cross validation and record the results:
     <br />
     <br />
 
-.. GENERATED FROM PYTHON SOURCE LINES 245-246
+.. GENERATED FROM PYTHON SOURCE LINES 253-254
 
 Finally, we evaluate the pipeline using cross validation and record the results:
 
-.. GENERATED FROM PYTHON SOURCE LINES 246-248
+.. GENERATED FROM PYTHON SOURCE LINES 254-256
 
 .. code-block:: Python
 
@@ -6248,16 +6289,31 @@ Finally, we evaluate the pipeline using cross validation and record the results:
 
 
 
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
+    /home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+      warnings.warn(
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 249-252
+
+.. GENERATED FROM PYTHON SOURCE LINES 257-260
 
 Plotting the Results
 ====================
 In this section, we display the results by plotting the test and train scores:
 
-.. GENERATED FROM PYTHON SOURCE LINES 252-293
+.. GENERATED FROM PYTHON SOURCE LINES 260-301
 
 .. code-block:: Python
 
@@ -6314,7 +6370,7 @@ In this section, we display the results by plotting the test and train scores:
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 294-318
+.. GENERATED FROM PYTHON SOURCE LINES 302-326
 
 When evaluating the predictive performance on the test set, dropping the
 categories perform the worst and the target encoders performs the best. This
@@ -6344,7 +6400,7 @@ can be explained as follows:
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 5.311 seconds)
+   **Total running time of the script:** (0 minutes 7.028 seconds)
 
 
 .. _sphx_glr_download_auto_examples_preprocessing_plot_dummy_code_encoder.py:

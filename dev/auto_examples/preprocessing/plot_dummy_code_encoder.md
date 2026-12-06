@@ -194,11 +194,15 @@ categorical_preprocessors = [
     ),
     (
         "target",
-        TargetEncoder(target_type="continuous"),
+        TargetEncoder(target_type="continuous", random_state=0),
     ),
     (
         "dummy_code",
-        DummyCodeEncoder(sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()), sparse_output=False),
+        DummyCodeEncoder(
+            sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()),
+            handle_unknown="ignore",  # CV folds hold labels unseen in training
+            sparse_output=False,
+        ),
     ),
 ]
 
@@ -253,6 +257,19 @@ for name, categorical_preprocessor in categorical_preprocessors:
     evaluate_model_and_store(name, pipe)
 
 ```
+```
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+
+```
 
 ## Native Categorical Feature Support[#](#native-categorical-feature-support "Link to this heading")
 
@@ -292,7 +309,7 @@ mixed_encoded_preprocessor = ColumnTransformer(
         ("numerical", "passthrough", numerical_features),
         (
             "high_cardinality",
-            TargetEncoder(target_type="continuous"),
+            TargetEncoder(target_type="continuous", random_state=0),
             high_cardinality_features,
         ),
         (
@@ -324,9 +341,10 @@ Pipeline(steps=[('columntransformer',
                                                    'power_hp', 'latitude',
                                                    'longitude']),
                                                  ('high_cardinality',
-                                                  TargetEncoder(target_type='continuous'),
+                                                  TargetEncoder(random_state=0,
+                                                                target_type='continuous'),
                                                   Index(['equipment_safety', 'equipment_comfort', 'equipment_extra',
-       'equipment_entertainment', 'model'],
+       'equipment_entertainment', 'mode...
       dtype='str')),
                                                  ('low_cardinality',
                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
@@ -377,11 +395,11 @@ Parameters
 |  |  |  |
 | --- | --- | --- |
 |  | [target\_type target\_type: {"auto", "continuous", "binary", "multiclass"}, default="auto"  Type of target.  - `"auto"` : Type of target is inferred with  :func:`~sklearn.utils.multiclass.type\_of\_target`. - `"continuous"` : Continuous target - `"binary"` : Binary target - `"multiclass"` : Multiclass target  .. note::  The type of target inferred with `"auto"` may not be the desired target  type used for modeling. For example, if the target consisted of integers  between 0 and 100, then :func:`~sklearn.utils.multiclass.type\_of\_target`  will infer the target as `"multiclass"`. In this case, setting  `target\_type="continuous"` will specify the target as a regression  problem. The `target\_type\_` attribute gives the target type used by the  encoder.  .. versionchanged:: 1.4  Added the option 'multiclass'.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=target_type,-%7B%22auto%22%2C%20%22continuous%22%2C%20%22binary%22%2C%20%22multiclass%22%7D%2C%20default%3D%22auto%22) | 'continuous' |
+|  | [random\_state random\_state: int, RandomState instance or None, default=None  When `shuffle` is True, `random\_state` affects the ordering of the indices, which controls the randomness of each fold. Otherwise, this parameter has no effect. Pass an int for reproducible output across multiple function calls. See :term:`Glossary <random\_state>`.  .. deprecated:: 1.9  `random\_state` is deprecated and will be removed in 1.11. Pass a  cross-validation generator as `cv` argument to specify the random state of  the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone) | 0 |
 |  | [categories categories: "auto" or list of shape (n\_features,) of array-like, default="auto"  Categories (unique values) per feature:  - `"auto"` : Determine categories automatically from the training data. - list : `categories[i]` holds the categories expected in the i-th column. The  passed categories should not mix strings and numeric values within a single  feature, and should be sorted in case of numeric values.  The used categories are stored in the `categories\_` fitted attribute.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=categories,-%22auto%22%20or%20list%20of%20shape%20%28n_features%2C%29%20of%20array-like%2C%20default%3D%22auto%22) | 'auto' |
 |  | [smooth smooth: "auto" or float, default="auto"  The amount of mixing of the target mean conditioned on the value of the category with the global target mean. A larger `smooth` value will put more weight on the global target mean. If `"auto"`, then `smooth` is set to an empirical Bayes estimate.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=smooth,-%22auto%22%20or%20float%2C%20default%3D%22auto%22) | 'auto' |
 |  | [cv cv: int, cross-validation generator or an iterable, default=5  Determines the splitting strategy used in the internal :term:`cross fitting` during :meth:`fit\_transform`. Splitters where each sample index doesn't appear in the validation fold exactly once, raise a `ValueError`. Possible inputs for cv are:  - `None`, to use a 5-fold cross-validation chosen internally based on  `target\_type`, - integer, to specify the number of folds for the cross-validation chosen  internally based on `target\_type`, - :term:`CV splitter` that does not repeat samples across validation folds, - an iterable yielding (train, test) splits as arrays of indices.  For integer/None inputs, if `target\_type` is `"continuous"`, :class:`KFold` is used, otherwise :class:`StratifiedKFold` is used.  Refer :ref:`User Guide <cross\_validation>` for more information on cross-validation strategies.  .. versionchanged:: 1.9  Cross-validation generators and iterables can also be passed as `cv`.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=cv,-int%2C%20cross-validation%20generator%20or%20an%20iterable%2C%20default%3D5) | 5 |
 |  | [shuffle shuffle: bool, default=True  Whether to shuffle the data in :meth:`fit\_transform` before splitting into folds. Note that the samples within each split will not be shuffled. Only applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or an iterable, `shuffle` is ignored.  .. deprecated:: 1.9  `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation  generator as `cv` argument to specify the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=shuffle,-bool%2C%20default%3DTrue) | 'deprecated' |
-|  | [random\_state random\_state: int, RandomState instance or None, default=None  When `shuffle` is True, `random\_state` affects the ordering of the indices, which controls the randomness of each fold. Otherwise, this parameter has no effect. Pass an int for reproducible output across multiple function calls. See :term:`Glossary <random\_state>`.  .. deprecated:: 1.9  `random\_state` is deprecated and will be removed in 1.11. Pass a  cross-validation generator as `cv` argument to specify the random state of  the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone) | 'deprecated' |
 
 low\_cardinality
 ```
@@ -437,13 +455,26 @@ evaluate_model_and_store("mixed_target", mixed_pipe)
 
 ```
 ```
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+
+```
+```
 mixed_encoded_preprocessor = ColumnTransformer(
     [
         ("numerical", "passthrough", numerical_features),
         (
             "high_cardinality",
-            TargetEncoder(target_type="continuous"),
-            list(set(high_cardinality_features) - set(equipment_features)),
+            TargetEncoder(target_type="continuous", random_state=0),
+            sorted(set(high_cardinality_features) - set(equipment_features)),
         ),
         (
             "low_cardinality",
@@ -452,7 +483,11 @@ mixed_encoded_preprocessor = ColumnTransformer(
         ),
         (
             "equipment",
-            DummyCodeEncoder(sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()), sparse_output=False),
+            DummyCodeEncoder(
+            sep=lambda s: re.split(r'\s*[,;|/]\s*', s.lower()),
+            handle_unknown="ignore",  # CV folds hold labels unseen in training
+            sparse_output=False,
+        ),
             equipment_features,
         ),
     ],
@@ -479,14 +514,16 @@ Pipeline(steps=[('columntransformer',
                                                    'power_hp', 'latitude',
                                                    'longitude']),
                                                  ('high_cardinality',
-                                                  TargetEncoder(target_type='continuous'),
+                                                  TargetEncoder(random_state=0,
+                                                                target_type='continuous'),
                                                   ['model']),
                                                  ('low_cardinality',
                                                   OrdinalEncoder(handle_unknown='use_encoded_value',
                                                                  unknown_value=-1),
                                                   Index(['make', 'body_type', 'fuel_category'], dtype='str')),
                                                  ('equipment',
-                                                  DummyCodeEncoder(sep=<function <lambda> at 0x7b010cedfce0>,
+                                                  DummyCodeEncoder(handle_unknown='ignore',
+                                                                   sep=<function <lambda> at 0x7aca878be160>,
                                                                    sparse_output=False),
                                                   ['equipment_comfort',
                                                    'equipment_entertainment',
@@ -534,11 +571,11 @@ Parameters
 |  |  |  |
 | --- | --- | --- |
 |  | [target\_type target\_type: {"auto", "continuous", "binary", "multiclass"}, default="auto"  Type of target.  - `"auto"` : Type of target is inferred with  :func:`~sklearn.utils.multiclass.type\_of\_target`. - `"continuous"` : Continuous target - `"binary"` : Binary target - `"multiclass"` : Multiclass target  .. note::  The type of target inferred with `"auto"` may not be the desired target  type used for modeling. For example, if the target consisted of integers  between 0 and 100, then :func:`~sklearn.utils.multiclass.type\_of\_target`  will infer the target as `"multiclass"`. In this case, setting  `target\_type="continuous"` will specify the target as a regression  problem. The `target\_type\_` attribute gives the target type used by the  encoder.  .. versionchanged:: 1.4  Added the option 'multiclass'.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=target_type,-%7B%22auto%22%2C%20%22continuous%22%2C%20%22binary%22%2C%20%22multiclass%22%7D%2C%20default%3D%22auto%22) | 'continuous' |
+|  | [random\_state random\_state: int, RandomState instance or None, default=None  When `shuffle` is True, `random\_state` affects the ordering of the indices, which controls the randomness of each fold. Otherwise, this parameter has no effect. Pass an int for reproducible output across multiple function calls. See :term:`Glossary <random\_state>`.  .. deprecated:: 1.9  `random\_state` is deprecated and will be removed in 1.11. Pass a  cross-validation generator as `cv` argument to specify the random state of  the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone) | 0 |
 |  | [categories categories: "auto" or list of shape (n\_features,) of array-like, default="auto"  Categories (unique values) per feature:  - `"auto"` : Determine categories automatically from the training data. - list : `categories[i]` holds the categories expected in the i-th column. The  passed categories should not mix strings and numeric values within a single  feature, and should be sorted in case of numeric values.  The used categories are stored in the `categories\_` fitted attribute.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=categories,-%22auto%22%20or%20list%20of%20shape%20%28n_features%2C%29%20of%20array-like%2C%20default%3D%22auto%22) | 'auto' |
 |  | [smooth smooth: "auto" or float, default="auto"  The amount of mixing of the target mean conditioned on the value of the category with the global target mean. A larger `smooth` value will put more weight on the global target mean. If `"auto"`, then `smooth` is set to an empirical Bayes estimate.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=smooth,-%22auto%22%20or%20float%2C%20default%3D%22auto%22) | 'auto' |
 |  | [cv cv: int, cross-validation generator or an iterable, default=5  Determines the splitting strategy used in the internal :term:`cross fitting` during :meth:`fit\_transform`. Splitters where each sample index doesn't appear in the validation fold exactly once, raise a `ValueError`. Possible inputs for cv are:  - `None`, to use a 5-fold cross-validation chosen internally based on  `target\_type`, - integer, to specify the number of folds for the cross-validation chosen  internally based on `target\_type`, - :term:`CV splitter` that does not repeat samples across validation folds, - an iterable yielding (train, test) splits as arrays of indices.  For integer/None inputs, if `target\_type` is `"continuous"`, :class:`KFold` is used, otherwise :class:`StratifiedKFold` is used.  Refer :ref:`User Guide <cross\_validation>` for more information on cross-validation strategies.  .. versionchanged:: 1.9  Cross-validation generators and iterables can also be passed as `cv`.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=cv,-int%2C%20cross-validation%20generator%20or%20an%20iterable%2C%20default%3D5) | 5 |
 |  | [shuffle shuffle: bool, default=True  Whether to shuffle the data in :meth:`fit\_transform` before splitting into folds. Note that the samples within each split will not be shuffled. Only applies if `cv` is an int or `None`. If `cv` is a cross-validation generator or an iterable, `shuffle` is ignored.  .. deprecated:: 1.9  `shuffle` is deprecated and will be removed in 1.11. Pass a cross-validation  generator as `cv` argument to specify the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=shuffle,-bool%2C%20default%3DTrue) | 'deprecated' |
-|  | [random\_state random\_state: int, RandomState instance or None, default=None  When `shuffle` is True, `random\_state` affects the ordering of the indices, which controls the randomness of each fold. Otherwise, this parameter has no effect. Pass an int for reproducible output across multiple function calls. See :term:`Glossary <random\_state>`.  .. deprecated:: 1.9  `random\_state` is deprecated and will be removed in 1.11. Pass a  cross-validation generator as `cv` argument to specify the random state of  the shuffling instead.](https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html#:~:text=random_state,-int%2C%20RandomState%20instance%20or%20None%2C%20default%3DNone) | 'deprecated' |
 
 low\_cardinality
 ```
@@ -566,8 +603,9 @@ Parameters
 
 |  |  |  |
 | --- | --- | --- |
-|  | [sep sep: callable or str, default='|'  String regex or literal separator to split on (e.g., "a,b,c").  - sep=',', - sep=r'\s\*[,;|]\s\*', - sep=lambda s: re.split(r'\s\*[,;|]\s\*', s.lower()),](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=sep,-callable%20or%20str%2C%20default%3D%27%7C%27) | <function <la...x7b010cedfce0> |
+|  | [sep sep: callable or str, default='|'  String regex or literal separator to split on (e.g., "a,b,c").  - sep=',', - sep=r'\s\*[,;|]\s\*', - sep=lambda s: re.split(r'\s\*[,;|]\s\*', s.lower()),](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=sep,-callable%20or%20str%2C%20default%3D%27%7C%27) | <function <la...x7aca878be160> |
 |  | [sparse\_output sparse\_output: bool, default=True  When ``True``, it returns a :class:`scipy.sparse.csr\_matrix`, i.e. a sparse matrix in "Compressed Sparse Row" (CSR) format.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=sparse_output,-bool%2C%20default%3DTrue) | False |
+|  | [handle\_unknown handle\_unknown: {'error', 'ignore', 'infrequent\_if\_exist', 'warn'}, default='error'  Specifies the way unknown categories are handled during :meth:`transform`.  - 'error' : Raise an error if an unknown category is present during transform. - 'ignore' : When an unknown category is encountered during  transform, the resulting one-hot encoded columns for this feature  will be all zeros. In the inverse transform, an unknown category  will be denoted as None. - 'infrequent\_if\_exist' : When an unknown category is encountered  during transform, the resulting one-hot encoded columns for this  feature will map to the infrequent category if it exists. The  infrequent category will be mapped to the last position in the  encoding. During inverse transform, an unknown category will be  mapped to the category denoted `'infrequent'` if it exists. If the  `'infrequent'` category does not exist, then :meth:`transform` and  :meth:`inverse\_transform` will handle an unknown category as with  `handle\_unknown='ignore'`. Infrequent categories exist based on  `min\_frequency` and `max\_categories`. Read more in the  :ref:`User Guide <encoder\_infrequent\_categories>`. - 'warn' : When an unknown category is encountered during transform  a warning is issued, and the encoding then proceeds as described for  `handle\_unknown="infrequent\_if\_exist"`.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27) | 'ignore' |
 |  | [columns columns: list-like, default=None  Column names in the DataFrame to be encoded. If `columns` is None then all the columns with `object`, `string`, or `category` dtype will be converted.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=columns,-list-like%2C%20default%3DNone) | None |
 |  | [regex regex: bool, default=True  Use regex to split on (e.g., "a,b|C;") by ``sep`` like:  - ``pattern=r'\s\*[,;|]\s\*'``](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=regex,-bool%2C%20default%3DTrue) | False |
 |  | [prefix prefix: str, list of str, or dict of str, default=None  String to append DataFrame column names. Pass a list with length equal to the number of columns when calling get\_dummies on a DataFrame. Alternatively, `prefix` can be a dictionary mapping column names to prefixes.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=prefix,-str%2C%20list%20of%20str%2C%20or%20dict%20of%20str%2C%20default%3DNone) | None |
@@ -576,7 +614,6 @@ Parameters
 |  | [categories categories: 'auto' or a list of array-like, default='auto'  Categories (unique values) per feature:  - 'auto' : Determine categories automatically from the training data. - list : ``categories[i]`` holds the categories expected in the ith  column. The passed categories should not mix strings and numeric  values within a single feature, and should be sorted in case of  numeric values.  The used categories can be found in the ``categories\_`` attribute.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=categories,-%27auto%27%20or%20a%20list%20of%20array-like%2C%20default%3D%27auto%27) | 'auto' |
 |  | [drop drop: {'first', 'if\_binary'} or an array-like of shape (n\_features,), default=None  Specifies a methodology to use to drop one of the categories per feature. This is useful in situations where perfectly collinear features cause problems, such as when feeding the resulting data into an unregularized linear regression model.  However, dropping one category breaks the symmetry of the original representation and can therefore induce a bias in downstream models, for instance for penalized linear classification or regression models.  - None : retain all features (the default). - 'first' : drop the first category in each feature. If only one  category is present, the feature will be dropped entirely. - 'if\_binary' : drop the first category in each feature with two  categories. Features with 1 or more than 2 categories are  left intact. - array : ``drop[i]`` is the category in feature ``X[:, i]`` that  should be dropped.  When `max\_categories` or `min\_frequency` is configured to group infrequent categories, the dropping behavior is handled after the grouping.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=drop,-%7B%27first%27%2C%20%27if_binary%27%7D%20or%20an%20array-like%20of%20shape%20%28n_features%2C%29%2C%20%20%20%20%20%20%20%20%20%20%20%20%20default%3DNone) | None |
 |  | [dtype dtype: number type, default=np.float64  Desired dtype of output.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=dtype,-number%20type%2C%20default%3Dnp.float64) | <class 'numpy.float64'> |
-|  | [handle\_unknown handle\_unknown: {'error', 'ignore', 'infrequent\_if\_exist', 'warn'}, default='error'  Specifies the way unknown categories are handled during :meth:`transform`.  - 'error' : Raise an error if an unknown category is present during transform. - 'ignore' : When an unknown category is encountered during  transform, the resulting one-hot encoded columns for this feature  will be all zeros. In the inverse transform, an unknown category  will be denoted as None. - 'infrequent\_if\_exist' : When an unknown category is encountered  during transform, the resulting one-hot encoded columns for this  feature will map to the infrequent category if it exists. The  infrequent category will be mapped to the last position in the  encoding. During inverse transform, an unknown category will be  mapped to the category denoted `'infrequent'` if it exists. If the  `'infrequent'` category does not exist, then :meth:`transform` and  :meth:`inverse\_transform` will handle an unknown category as with  `handle\_unknown='ignore'`. Infrequent categories exist based on  `min\_frequency` and `max\_categories`. Read more in the  :ref:`User Guide <encoder\_infrequent\_categories>`. - 'warn' : When an unknown category is encountered during transform  a warning is issued, and the encoding then proceeds as described for  `handle\_unknown="infrequent\_if\_exist"`.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=handle_unknown,-%7B%27error%27%2C%20%27ignore%27%2C%20%27infrequent_if_exist%27%2C%20%27warn%27%7D%2C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20default%3D%27error%27) | 'error' |
 |  | [min\_frequency min\_frequency: int or float, default=None  Specifies the minimum frequency below which a category will be considered infrequent.  - If `int`, categories with a smaller cardinality will be considered  infrequent.  - If `float`, categories with a smaller cardinality than  `min\_frequency \* n\_samples` will be considered infrequent.  .. versionadded:: 1.1  Read more in the :ref:`User Guide <encoder\_infrequent\_categories>`.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=min_frequency,-int%20or%20float%2C%20default%3DNone) | None |
 |  | [max\_categories max\_categories: int, default=None  Specifies an upper limit to the number of output features for each input feature when considering infrequent categories. If there are infrequent categories, `max\_categories` includes the category representing the infrequent categories along with the frequent categories. If `None`, there is no limit to the number of output features.  .. versionadded:: 1.1  Read more in the :ref:`User Guide <encoder\_infrequent\_categories>`.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=max_categories,-int%2C%20default%3DNone) | None |
 |  | [feature\_name\_combiner feature\_name\_combiner: "concat" or callable, default="concat"  Callable with signature `def callable(input\_feature, category)` that returns a string. This is used to create feature names to be returned by :meth:`get\_feature\_names\_out`.  `"concat"` concatenates encoded feature name and category with `feature + "\_" + str(category)`.E.g. feature X with values 1, 6, 7 create feature names `X\_1, X\_6, X\_7`.](https://scikit-plots.github.io/dev/modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#:~:text=feature_name_combiner,-%22concat%22%20or%20callable%2C%20default%3D%22concat%22) | 'concat' |
@@ -615,6 +652,19 @@ Finally, we evaluate the pipeline using cross validation and record the results:
 
 ```
 evaluate_model_and_store("mixed_dummy", mixed_pipe)
+
+```
+```
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/sklearn/preprocessing/_target_encoder.py:342: FutureWarning: `TargetEncoder.shuffle` and `TargetEncoder.random_state` are deprecated in version 1.9 and will be removed in version 1.11. Pass a cross-validation generator as `cv` argument to specify the shuffling behaviour instead.
+  warnings.warn(
 
 ```
 
@@ -692,7 +742,7 @@ can be explained as follows:
   encoding and binning works as a good regularizing strategy against
   overfitting while not limiting the expressiveness of the pipeline too much.
 
-****Total running time of the script:**** (0 minutes 5.311 seconds)
+****Total running time of the script:**** (0 minutes 7.028 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo19.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/preprocessing/plot_dummy_code_encoder.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo19.svg)](../../lite/lab/index.html?path=auto_examples/preprocessing/plot_dummy_code_encoder.ipynb)
 

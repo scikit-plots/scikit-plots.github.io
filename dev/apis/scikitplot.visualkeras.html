@@ -10,17 +10,17 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://scikit-plots.github.io/stable/apis/scikitplot.visualkeras.html" />
 <meta property="og:site_name" content="scikit-plots" />
-<meta property="og:description" content="User guide. See the Keras architecture visualization section for further details. Graphical Visualization: visualkeras _graph.py Layered Visualization: visualkeras _layered.py Visualization Helper:" />
+<meta property="og:description" content="Architecture diagrams of Keras models. scikitplot.visualkeras draws a Keras model as a diagram and returns it as a PIL.Image.Image: layered_view: one box per layer, sized by its output shape;, grap..." />
 <meta property="og:image" content="https://scikit-plots.github.io/stable/_static/scikit-plots-logo-small.png" />
 <meta property="og:image:alt" content="scikit-plots" />
-<meta name="description" content="User guide. See the Keras architecture visualization section for further details. Graphical Visualization: visualkeras _graph.py Layered Visualization: visualkeras _layered.py Visualization Helper:" />
+<meta name="description" content="Architecture diagrams of Keras models. scikitplot.visualkeras draws a Keras model as a diagram and returns it as a PIL.Image.Image: layered_view: one box per layer, sized by its output shape;, grap..." />
 
 <script>
 window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.bd-article","content_selectors":["article.bd-article","article[role=\"main\"]","div[role=\"main\"]","div.document","div.body","main","article","div.bd-article-container article","div.bd-content","div.rst-content","div.content","div.section","div.md-content","article.md-content__inner","div.vp-doc","section.page-inner","article.post-content"],"features":{"markdown_export":true,"view_markdown":true,"ai_chat":true,"mcp_integration":true,"theme_toggle":true,"pdf_export":true,"ai_panel":true},"providers":{"chatgpt":{"enabled":true,"label":"Ask ChatGPT","description":"Ask OpenAI ChatGPT about this page","icon":"chatgpt.svg","url_template":"https://chatgpt.com/?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"gpt-4o","type":"web"},"claude":{"enabled":true,"label":"Ask Claude","description":"Ask Anthropic Claude about this page","icon":"claude.svg","url_template":"https://claude.ai/new?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"claude-sonnet-4-6","type":"web"},"gemini":{"enabled":true,"label":"Ask Gemini","description":"Ask Google Gemini about this page","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzQyODVGNCIgZD0iTTEyIDJsLTEgOUgzbDcuNSA1LjUtMi41IDguNUwxMiAxOWw0IDYtMi41LTguNUwyMSAxMWgtOHoiLz48L3N2Zz4=","url_template":"https://gemini.google.com/app?q={prompt}","prompt_template":"Hi! Please review this documentation content: {url}\n\nI have questions about it.","model":"gemini-2.5-flash","type":"web"}},"mcp_tools":{"vscode":{"enabled":false,"type":"vscode","label":"Connect to VS Code","description":"Install your MCP server directly into VS Code.","icon":"vscode.svg","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"},"claude_desktop":{"enabled":false,"type":"claude_desktop","label":"Connect to Claude","description":"Download and run the Claude MCP bundle.","icon":"claude.svg","mcpb_url":"https://docs.example.com/_static/your-mcpb-config.zip"},"cursor":{"enabled":false,"type":"cursor","label":"Connect to Cursor","description":"Connect the MCP server to Cursor IDE.","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzg4OCIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTEgMTVoLTJ2LTZoMnY2em0wLThoLTJWN2gydjJ6Ii8+PC9zdmc+","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"}},"baseUrl":"https://scikit-plots.github.io/dev","intention":null,"customContext":null,"customPromptPrefix":null,"includeRawImage":false,"pdfExportUrl":"https://scikit-plots.github.io/dev","pdfUrlModeToggle":true,"copyMode":"browser","copyModeToggle":true,"conversionRules":[{"name":"admonition","selector":"div.admonition","kind":"admonition","label":""},{"name":"video-embed","selector":"iframe[src]","kind":"video","label":"Video"},{"name":"headerlink","selector":"a.headerlink","kind":"drop","label":""},{"name":"card-header","selector":"div.sd-card-header","kind":"heading","label":""},{"name":"card","selector":"div.sd-card","kind":"passthrough","label":""},{"name":"inheritance-diagram","selector":"img[src*=\"inheritance-\"]","kind":"passthrough","label":""},{"name":"row","selector":"div.sd-row","kind":"passthrough","label":""},{"name":"column","selector":"div.sd-col","kind":"passthrough","label":""},{"name":"container","selector":"div.sd-container-fluid","kind":"passthrough","label":""},{"name":"tab-label","selector":"label.sd-tab-label","kind":"heading","label":""},{"name":"tab-input","selector":"input[name^='sd-tab-set']","kind":"drop","label":""},{"name":"dropdown-summary","selector":"summary.sd-summary-title","kind":"heading","label":""},{"name":"rubric","selector":"p.rubric","kind":"heading","label":""},{"name":"hlist","selector":"table.hlist","kind":"unwrap","label":""},{"name":"topic-title","selector":"p.topic-title","kind":"heading","label":""},{"name":"tab-content","selector":"div.sd-tab-content","kind":"passthrough","label":""},{"name":"button-link","selector":"a.sd-btn","kind":"passthrough","label":""}],"videoEmbedPrefixes":[{"prefix":"https://www.youtube.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://www.youtube-nocookie.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://player.vimeo.com/video/","watch":null,"label":"Vimeo video"}],"peertubePaths":{"embed":"/videos/embed/","watch":"/w/"},"isolationOrigin":"","isolationFramePath":"/ai-assistant-isolated.html","isolationContextMaxChars":200000,"isolationProtocolVersion":"2.0.0","isolationAllowMicrophone":false,"panelTitle":"AI Assistant","panelPlaceholder":"Ask a question about this page\u2026","panelApiEnabled":true,"panelQuickQuestions":["What does this page cover?","Show me a quick usage example.","What are the key parameters?"],"panelPageHelp":true,"panelSpeakBanner":true,"panelMicSpaceShortcut":true,"panelTriggerLabel":"Ask AI","panelStartMinimized":true,"panelTriggerToggle":true,"panelReasoning":false,"panelEffortLevels":[],"panelEffortDefault":"","panelInjectionNotice":true,"panelModelEditing":true,"panelPersist":true,"panelRememberConversation":true,"panelCurrentPageContext":true,"panelFeedbackReviewDefault":true,"panelPageIntegrationDefault":false,"panelShortcut":"Alt+Shift+A","panelApiUrl":"","panelApiModel":"","panelStubModels":true,"panelApiModels":[{"id":"gpt-oss-20b-hf","label":"GPT-OSS 20B (OpenAI/HuggingFace)","provider":"huggingface","model":"openai/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/openai/gpt-oss-20b","description":"OpenAI open-source 20B via HuggingFace Inference API \u2014 OpenAI-compat /v1/chat/completions, SSE streaming enabled."},{"default":true,"id":"Qwen2.5-Coder-7B-Instruct-hf","label":"Qwen2.5-Coder-7B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"Qwen2.5-Coder-32B-Instruct-hf","label":"Qwen2.5-Coder-32B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"gpt-oss-20b-skplt","label":"GPT-OSS 20B (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/gpt-oss-20b","description":"(future) scikit-plots fine-tune of GPT-OSS-20B \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-7B-Instruct-skplt","label":"Qwen2.5-Coder-7B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-7B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-7B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-32B-Instruct-skplt","label":"Qwen2.5-Coder-32B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-32B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-32B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"stub-echo","model":"stub/echo","provider":"custom","label":"Stub \u00b7 echo request","description":"Concise transport diagnostic. Reports request keys, reasoning fields, credential-header presence by safe shape, and secret-pattern findings. No upstream model is called.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-mirror","model":"stub/mirror","provider":"custom","label":"Stub \u00b7 mirror request chain","description":"Advanced security inspector. Shows Boundary A: the bounded browser-to-proxy request actually received, and Boundary B: the effective provider-style AI input after trusted server policy is applied, without forwarding upstream. Includes one-turn files/pages, controls, leakage/injection diagnostics, and safe fingerprints.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-error","model":"stub/error:503","provider":"custom","label":"Stub \u00b7 error 503","description":"Deterministic HTTP 503 response for testing error presentation, retry, and fail-closed request handling. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-hostile","model":"stub/hostile","provider":"custom","label":"Stub \u00b7 hostile output","description":"Replies with inert prompt-injection text, script tags, dangerous links, and malformed markup to exercise renderer and trust boundaries.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-qa","model":"stub/qa","provider":"custom","label":"Stub \u00b7 canned answers","description":"Deterministic fixture replies \u2014 try \"ping\" \u2014 for repeatable UI and multi-turn behaviour tests.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-slow","model":"stub/slow:1500","provider":"custom","label":"Stub \u00b7 slow 1.5 s","description":"Deterministic delayed response for testing loading, cancellation, timeout, streaming, and duplicate-submit behaviour. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"}],"providerColors":{"anthropic":"#c96442","openai":"#74aa9c","google":"#4285f4","mistral":"#ff7000","deepseek":"#4d6bfe","huggingface":"#ff9d00","ollama":"#222222","groq":"#f55036","cerebras":"#8c52ff","together":"#4b5563","fireworks":"#ef4444","sambanova":"#e95b2e","cloudflare":"#f38020","perplexity":"#20b2aa","azure_openai":"#0078d4"},"panelApiStreaming":true,"panelStreamingDefault":true,"panelInlineModelPicker":true,"panelUsagePolicy":true,"panelUsagePolicyTitle":"Usage Policy","panelUsagePolicyHtml":"","panelTerms":true,"panelTermsTitle":"Terms of Service","panelTermsLinkText":"Terms of Service","panelTermsHtml":"","panelShare":true,"panelShareLabel":"Share","panelShareTargets":[{"id":"copy_link","label":"Copy link","url_template":"","icon":"copy-to-clipboard.svg"},{"id":"email","label":"Email","url_template":"mailto:?subject={title}&body={url}","icon":"share.svg"},{"id":"x","label":"X (Twitter)","url_template":"https://twitter.com/intent/tweet?text={title}&url={url}","icon":"share.svg"},{"id":"linkedin","label":"LinkedIn","url_template":"https://www.linkedin.com/sharing/share-offsite/?url={url}","icon":"share.svg"},{"id":"reddit","label":"Reddit","url_template":"https://www.reddit.com/submit?url={url}&title={title}","icon":"share.svg"},{"id":"hacker_news","label":"Hacker News","url_template":"https://news.ycombinator.com/submitlink?u={url}&t={title}","icon":"share.svg"}],"panelSkillGenerator":true,"panelLinks":true,"panelLinksTitle":"Project Links","panelLinksHtml":"","panelSource":true,"panelSourceUrl":"https://github.com/scikit-plots/scikit-plots","panelSourceLabel":"GitHub Source","panelSourceDesc":"Browse, contribute, report issues, and review the scikit-plots source.","panelSourceBtnLabel":"Source","panelSite":true,"panelSiteUrl":"https://scikit-plots.github.io/dev","panelSiteLabel":"Documentation Site","panelSiteDesc":"Explore the scikit-plots API reference and user guide.","panelSiteBtnLabel":"Website","panelDatasetRepo":"scikit-plots/ai-assistant-contributions","panelHfSpaceUrl":"","panelHfSpaceLabel":"HuggingFace Space","panelHfDatasetUrl":"","panelHfDatasetLabel":"HuggingFace Dataset","panelHfEndpointUrl":"","panelHfEndpointLabel":"Active Endpoint","panelHamburger":true,"panelFeedback":true,"panelFeedbackQuestion":"Was this helpful?","panelFeedbackOptions":[],"panelFeedbackScale":[-5,-4,-3,-2,-1,1,2,3,4,5],"panelFeedbackScaleName":"auto","panelFeedbackPlaceholder":"","panelFeedbackSubmit":"Send feedback","panelFeedbackThanks":"Thanks for your feedback!","panelChatPrivacyBanner":true,"panelChatPrivacyText":"","panelChatPrivacyMoreText":"More information","panelActivityTimeline":true,"panelActivityAutoCollapse":true,"panelGeneratedFilePreview":true,"panelPrivacyTitle":"Privacy & Responsibility","panelPrivacyLinkText":"Privacy & Responsibility","panelPrivacyHtml":"","searchBar":true,"searchBarSelector":".bd-sidebar-primary","searchBarMini":false,"searchBarAdaptive":true,"searchBarCollapsedSelector":"","searchBarPosition":"top","panelSearchPlaceholder":"Ask AI about these docs\u2026","allowRuntimeTokens":false,"allowCredentialedFetch":false,"panelGlobalShareTtlDays":30};
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-11-27T21:52:17Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:12:21Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"apis/scikitplot.visualkeras","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -109,7 +109,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="icon" href="../_static/scikit-plots-favicon.ico"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="graph_view" href="../modules/generated/scikitplot.visualkeras.graph_view.html" />
+    <link rel="next" title="layered_view" href="../modules/generated/scikitplot.visualkeras.layered_view.html" />
     <link rel="prev" title="remove_path" href="../modules/generated/scikitplot.utils._path.remove_path.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
@@ -1623,7 +1623,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.Match.html">Match</a></li>
@@ -1777,6 +1783,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.SpawnedServer.html">SpawnedServer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.build_server_args.html">build_server_args</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.build_server_command.html">build_server_command</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.interpreter_scripts_env.html">interpreter_scripts_env</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.spawn_server.html">spawn_server</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.MlflowHandle.html">MlflowHandle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.mlflow.session.html">session</a></li>
@@ -1832,6 +1839,12 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Okapi.html">BM25Okapi</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25L.html">BM25L</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Plus.html">BM25Plus</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Adpt.html">BM25Adpt</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25T.html">BM25T</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Atire.html">BM25Atire</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25Lucene.html">BM25Lucene</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.html">BM25NonNegIdf</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.BM25SmoothIdf.html">BM25SmoothIdf</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.CALIBRATION_METHODS.html">CALIBRATION_METHODS</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html">ScoreCalibrator</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.rank_bm25.require_count.html">require_count</a></li>
@@ -1910,8 +1923,20 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </ul>
 </details></li>
 <li class="toctree-l1 current active has-children"><a aria-current="page" class="current reference internal" href="#">scikitplot.visualkeras</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.graph_view.html">graph_view</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.layered_view.html">layered_view</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.graph_view.html">graph_view</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.functional_view.html">functional_view</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.lenet_view.html">lenet_view</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.show.html">show</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LayeredOptions.html">LayeredOptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.GraphOptions.html">GraphOptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.FunctionalOptions.html">FunctionalOptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LenetOptions.html">LenetOptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LAYERED_PRESETS.html">LAYERED_PRESETS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.GRAPH_PRESETS.html">GRAPH_PRESETS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.FUNCTIONAL_PRESETS.html">FUNCTIONAL_PRESETS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LENET_PRESETS.html">LENET_PRESETS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LAYERED_TEXT_CALLABLES.html">LAYERED_TEXT_CALLABLES</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.SpacingDummyLayer.html">SpacingDummyLayer</a></li>
 </ul>
 </details></li>
@@ -2056,26 +2081,93 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
                   
   <section id="module-scikitplot.visualkeras">
 <span id="scikitplot-visualkeras"></span><span id="visualkeras-ref"></span><h1>scikitplot.visualkeras<a class="headerlink" href="#module-scikitplot.visualkeras" title="Link to this heading">#</a></h1>
+<p>Architecture diagrams of Keras models.</p>
+<p><a class="reference internal" href="#module-scikitplot.visualkeras" title="scikitplot.visualkeras"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code></a> draws a Keras model as a diagram and returns
+it as a <a class="reference external" href="https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image" title="(in Pillow (PIL Fork) v13.0.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">PIL.Image.Image</span></code></a>:</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.layered_view.html#scikitplot.visualkeras.layered_view" title="scikitplot.visualkeras.layered_view"><code class="xref py py-func docutils literal notranslate"><span class="pre">layered_view</span></code></a>: one box per layer, sized by its output shape;</p></li>
+<li><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.graph_view.html#scikitplot.visualkeras.graph_view" title="scikitplot.visualkeras.graph_view"><code class="xref py py-func docutils literal notranslate"><span class="pre">graph_view</span></code></a>: neurons and connections, for small dense networks;</p></li>
+<li><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.functional_view.html#scikitplot.visualkeras.functional_view" title="scikitplot.visualkeras.functional_view"><code class="xref py py-func docutils literal notranslate"><span class="pre">functional_view</span></code></a>: a graph-aware layered diagram for branching models;</p></li>
+<li><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.lenet_view.html#scikitplot.visualkeras.lenet_view" title="scikitplot.visualkeras.lenet_view"><code class="xref py py-func docutils literal notranslate"><span class="pre">lenet_view</span></code></a>: feature maps drawn as stacked planes;</p></li>
+<li><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.show.html#scikitplot.visualkeras.show" title="scikitplot.visualkeras.show"><code class="xref py py-func docutils literal notranslate"><span class="pre">show</span></code></a>: one entry point for every view, by <code class="docutils literal notranslate"><span class="pre">mode</span></code>.</p></li>
+</ul>
+<p>Each view takes an options object (<a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LayeredOptions.html#scikitplot.visualkeras.LayeredOptions" title="scikitplot.visualkeras.LayeredOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">LayeredOptions</span></code></a>,
+<a class="reference internal" href="../modules/generated/scikitplot.visualkeras.GraphOptions.html#scikitplot.visualkeras.GraphOptions" title="scikitplot.visualkeras.GraphOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">GraphOptions</span></code></a>, <a class="reference internal" href="../modules/generated/scikitplot.visualkeras.FunctionalOptions.html#scikitplot.visualkeras.FunctionalOptions" title="scikitplot.visualkeras.FunctionalOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">FunctionalOptions</span></code></a>, <a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LenetOptions.html#scikitplot.visualkeras.LenetOptions" title="scikitplot.visualkeras.LenetOptions"><code class="xref py py-class docutils literal notranslate"><span class="pre">LenetOptions</span></code></a>) or
+a named preset, and <code class="docutils literal notranslate"><span class="pre">to_file</span></code> saves the image. <a class="reference internal" href="../modules/generated/scikitplot.visualkeras.SpacingDummyLayer.html#scikitplot.visualkeras.SpacingDummyLayer" title="scikitplot.visualkeras.SpacingDummyLayer"><code class="xref py py-class docutils literal notranslate"><span class="pre">SpacingDummyLayer</span></code></a>
+adds a visual gap between layers.</p>
+<p class="rubric">Notes</p>
+<p><strong>User notes.</strong> Pillow, NumPy and aggdraw are required; a Keras model needs
+Keras or TensorFlow. Display the returned image with <code class="docutils literal notranslate"><span class="pre">image.show()</span></code>, or in
+Matplotlib with <code class="docutils literal notranslate"><span class="pre">plt.imshow(image)</span></code>.</p>
+<p><strong>Developer notes.</strong> The drawing code is upstream visualkeras, vendored
+unchanged apart from package-relative imports, <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">__future__</span> <span class="pre">import</span>
+<span class="pre">annotations</span></code>, the repository’s text rules and the patches under
+<code class="docutils literal notranslate"><span class="pre">tools/submodules/patches/visualkeras/</span></code> (one per upstream file, or a
+folder of numbered parts for a large one). Refresh it with <code class="docutils literal notranslate"><span class="pre">make</span>
+<span class="pre">visualkeras</span></code> in <code class="docutils literal notranslate"><span class="pre">tools/</span></code>; <code class="docutils literal notranslate"><span class="pre">scikitplot/externals/_visualkeras/</span>
+<span class="pre">vendor.lock.json</span></code> records the commit. This module only re-exports it.</p>
 <p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/visualkeras/index.html#visualkeras-index"><span class="std std-ref">Keras architecture visualization</span></a> section for further details.</p>
-<section id="module-scikitplot.visualkeras._graph">
-<span id="graphical-visualization"></span><span id="visualkeras-ref-graphical-visualization"></span><h2>Graphical Visualization<a class="headerlink" href="#module-scikitplot.visualkeras._graph" title="Link to this heading">#</a></h2>
-<p>visualkeras _graph.py</p>
+<section id="views">
+<span id="visualkeras-ref-views"></span><h2>Views<a class="headerlink" href="#views" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.graph_view.html#scikitplot.visualkeras.graph_view" title="scikitplot.visualkeras.graph_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">graph_view</span></code></a></p></td>
-<td><p>Generates an architectural visualization for a given linear Keras <a class="reference external" href="https://www.tensorflow.org/api_docs/python/tf/keras/Model" title="(in TensorFlow v2.8)"><code class="docutils literal notranslate"><span class="pre">tf.keras.Model</span></code></a> model (i.e., one input and output tensor for each layer) in graph style.</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.layered_view.html#scikitplot.visualkeras.layered_view" title="scikitplot.visualkeras.layered_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">layered_view</span></code></a></p></td>
+<td><p>Render a Keras model as a layered architecture diagram.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.graph_view.html#scikitplot.visualkeras.graph_view" title="scikitplot.visualkeras.graph_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">graph_view</span></code></a></p></td>
+<td><p>Render a Keras model as a graph-style architecture diagram.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.functional_view.html#scikitplot.visualkeras.functional_view" title="scikitplot.visualkeras.functional_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">functional_view</span></code></a></p></td>
+<td><p>Render a functional model using a graph-aware layered layout.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.lenet_view.html#scikitplot.visualkeras.lenet_view" title="scikitplot.visualkeras.lenet_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">lenet_view</span></code></a></p></td>
+<td><p>Render a Keras model using a LeNet-style feature-map diagram.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.show.html#scikitplot.visualkeras.show" title="scikitplot.visualkeras.show"><code class="xref py py-obj docutils literal notranslate"><span class="pre">show</span></code></a></p></td>
+<td><p>Render a model visualization using a selected renderer.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 </section>
-<section id="module-scikitplot.visualkeras._layered">
-<span id="layered-visualization"></span><span id="visualkeras-ref-layered-visualization"></span><h2>Layered Visualization<a class="headerlink" href="#module-scikitplot.visualkeras._layered" title="Link to this heading">#</a></h2>
-<p>visualkeras _layered.py</p>
+<section id="options">
+<span id="visualkeras-ref-options"></span><h2>Options<a class="headerlink" href="#options" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.layered_view.html#scikitplot.visualkeras.layered_view" title="scikitplot.visualkeras.layered_view"><code class="xref py py-obj docutils literal notranslate"><span class="pre">layered_view</span></code></a></p></td>
-<td><p>Generates an architectural visualization for a given linear Keras <a class="reference external" href="https://www.tensorflow.org/api_docs/python/tf/keras/Model" title="(in TensorFlow v2.8)"><code class="docutils literal notranslate"><span class="pre">tf.keras.Model</span></code></a> model (i.e., one input and output tensor for each layer) in a layered style, which is particularly suitable for convolutional neural networks (CNNs).</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LayeredOptions.html#scikitplot.visualkeras.LayeredOptions" title="scikitplot.visualkeras.LayeredOptions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LayeredOptions</span></code></a></p></td>
+<td><p>Typed configuration bundle for <code class="xref py py-func docutils literal notranslate"><span class="pre">visualkeras.layered_view</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.GraphOptions.html#scikitplot.visualkeras.GraphOptions" title="scikitplot.visualkeras.GraphOptions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GraphOptions</span></code></a></p></td>
+<td><p>Typed configuration bundle for <code class="xref py py-func docutils literal notranslate"><span class="pre">visualkeras.graph_view</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.FunctionalOptions.html#scikitplot.visualkeras.FunctionalOptions" title="scikitplot.visualkeras.FunctionalOptions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">FunctionalOptions</span></code></a></p></td>
+<td><p>Typed configuration bundle for <code class="xref py py-func docutils literal notranslate"><span class="pre">visualkeras.functional_view</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LenetOptions.html#scikitplot.visualkeras.LenetOptions" title="scikitplot.visualkeras.LenetOptions"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LenetOptions</span></code></a></p></td>
+<td><p>Typed configuration bundle for <code class="xref py py-func docutils literal notranslate"><span class="pre">visualkeras.lenet_view</span></code>.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="presets">
+<span id="visualkeras-ref-presets"></span><h2>Presets<a class="headerlink" href="#presets" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LAYERED_PRESETS.html#scikitplot.visualkeras.LAYERED_PRESETS" title="scikitplot.visualkeras.LAYERED_PRESETS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LAYERED_PRESETS</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.GRAPH_PRESETS.html#scikitplot.visualkeras.GRAPH_PRESETS" title="scikitplot.visualkeras.GRAPH_PRESETS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GRAPH_PRESETS</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.FUNCTIONAL_PRESETS.html#scikitplot.visualkeras.FUNCTIONAL_PRESETS" title="scikitplot.visualkeras.FUNCTIONAL_PRESETS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">FUNCTIONAL_PRESETS</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LENET_PRESETS.html#scikitplot.visualkeras.LENET_PRESETS" title="scikitplot.visualkeras.LENET_PRESETS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LENET_PRESETS</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.LAYERED_TEXT_CALLABLES.html#scikitplot.visualkeras.LAYERED_TEXT_CALLABLES" title="scikitplot.visualkeras.LAYERED_TEXT_CALLABLES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LAYERED_TEXT_CALLABLES</span></code></a></p></td>
+<td><p></p></td>
 </tr>
 </tbody>
 </table>
@@ -2086,7 +2178,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.visualkeras.SpacingDummyLayer.html#scikitplot.visualkeras.SpacingDummyLayer" title="scikitplot.visualkeras.SpacingDummyLayer"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SpacingDummyLayer</span></code></a></p></td>
-<td><p>A factory class for dynamically generating a dummy Keras layer with custom spacing.</p></td>
+<td><p>Placeholder layer used only to create visual gaps in a diagram.</p></td>
 </tr>
 </tbody>
 </table>
@@ -2114,11 +2206,11 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
       </div>
     </a>
     <a class="right-next"
-       href="../modules/generated/scikitplot.visualkeras.graph_view.html"
+       href="../modules/generated/scikitplot.visualkeras.layered_view.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">graph_view</p>
+        <p class="prev-next-title">layered_view</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -2156,7 +2248,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261128.0f76614 2026-11-27T21:44Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
       <br/>
     
   </p>

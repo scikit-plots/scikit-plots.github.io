@@ -1,6 +1,6 @@
 # analysis\_plan[#](#analysis-plan "Link to this heading")
 
-scikitplot.feature\_selection.analysis\_plan(**schema**, **target=None**, **\***, **rules=None**, **role='feature'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/feature_selection/_analysis.py#L184)[#](#scikitplot.feature_selection.analysis_plan "Link to this definition")
+scikitplot.feature\_selection.analysis\_plan(**schema**, **target=None**, **\***, **rules=None**, **role='feature'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_analysis.py#L186)[#](#scikitplot.feature_selection.analysis_plan "Link to this definition")
 :   Route every feature to the plots, summaries and tests that fit its kind.
 
     Parameters:
@@ -24,13 +24,13 @@ scikitplot.feature\_selection.analysis\_plan(**schema**, **target=None**, **\***
             `target_tests`, `target_plots` and `notes` (tuples of names).
 
     Parameters:
-    :   * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema"))
+    :   * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection.FeatureSchema"))
         * ****target**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****rules**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****role**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * ****rules**** (**Mapping****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
+        * ****role**** (**Any**)
 
     Return type:
-    :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+    :   pd.DataFrame
 
     Examples
 

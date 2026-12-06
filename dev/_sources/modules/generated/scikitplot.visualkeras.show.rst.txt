@@ -1,0 +1,12 @@
+﻿show
+====
+
+.. function
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autofunction:: show
+
+.. minigallery:: scikitplot.visualkeras.show
+   :add-heading: Gallery examples
+   :heading-level: -

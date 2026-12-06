@@ -2,7 +2,7 @@
   "jupyter-config-data": {
     "appName": "scikit-plots Examples",
     "appUrl": "./lab",
-    "appVersion": "0.8.7",
+    "appVersion": "0.8.8",
     "baseUrl": "./",
     "contentsAllJsonFile": "all.json",
     "defaultKernelName": "python",
@@ -39,7 +39,7 @@
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.b55ee7d5c6f1e604.js",
+        "load": "static/remoteEntry.7d376b7f29ace7aa.js",
         "name": "@jupyterlite/xeus-extension",
         "style": "./style"
       },
@@ -499,11 +499,11 @@
     "versionInfo": {
       "@jupyter-notebook/application": {
         "label": "Jupyter Notebook",
-        "version": "7.6.4"
+        "version": "7.6.6"
       },
       "@jupyterlab/application": {
         "label": "JupyterLab",
-        "version": "4.6.5"
+        "version": "4.6.7"
       }
     }
   },

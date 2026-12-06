@@ -1,6 +1,6 @@
 # ChunkerBridge[#](#chunkerbridge "Link to this heading")
 
-class scikitplot.corpus.ChunkerBridge(**inner**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_chunkers/_chunker_bridge.py#L122)[#](#scikitplot.corpus.ChunkerBridge "Link to this definition")
+class scikitplot.corpus.ChunkerBridge(**inner**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_chunkers/_chunker_bridge.py#L124)[#](#scikitplot.corpus.ChunkerBridge "Link to this definition")
 :   Adapter that wraps a new-style chunker as a `ChunkerBase`-
     compatible object.
 
@@ -34,7 +34,7 @@ class scikitplot.corpus.ChunkerBridge(**inner**)[[source]](https://github.com/sc
     This bridge satisfies both without touching `ChunkerBase` or
     the new chunkers.
 
-    chunk(**text**, **metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_chunkers/_chunker_bridge.py#L161)[#](#scikitplot.corpus.ChunkerBridge.chunk "Link to this definition")
+    chunk(**text**, **metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)[#](#scikitplot.corpus.ChunkerBridge.chunk "Link to this definition")
     :   Chunk **text** and return a `ChunkResult`.
 
         ****CRITICAL-02 (Phase 2):**** Returns `ChunkResult` directly.
@@ -57,10 +57,10 @@ class scikitplot.corpus.ChunkerBridge(**inner**)[[source]](https://github.com/sc
 
         Parameters:
         :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+            * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
 
         Return type:
-        :   [**ChunkResult**](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
+        :   [ChunkResult](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus.ChunkResult")
 
         Notes
 

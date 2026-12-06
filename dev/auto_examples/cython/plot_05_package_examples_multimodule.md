@@ -185,15 +185,15 @@ Related examples
 
 [Cython quickstart: compile\_and\_load](plot_00_quickstart_compile_and_load.html)
 
-Cython quickstart: compile\_and\_load![](../../_images/sphx_glr_plot_04_pin_alias_thumb.png)
-
-[Pin/Alias: stable handles for cached builds](plot_04_pin_alias.html)
-
-Pin/Alias: stable handles for cached builds![](../../_images/sphx_glr_plot_01_browse_and_compile_templates_thumb.png)
+Cython quickstart: compile\_and\_load![](../../_images/sphx_glr_plot_01_browse_and_compile_templates_thumb.png)
 
 [Browse and compile templates](plot_01_browse_and_compile_templates.html)
 
-Browse and compile templates![](../../_images/sphx_glr_plot_03_cache_and_restart_reuse_thumb.png)
+Browse and compile templates![](../../_images/sphx_glr_plot_04_pin_alias_thumb.png)
+
+[Pin/Alias: stable handles for cached builds](plot_04_pin_alias.html)
+
+Pin/Alias: stable handles for cached builds![](../../_images/sphx_glr_plot_03_cache_and_restart_reuse_thumb.png)
 
 [Cache and restart reuse](plot_03_cache_and_restart_reuse.html)
 

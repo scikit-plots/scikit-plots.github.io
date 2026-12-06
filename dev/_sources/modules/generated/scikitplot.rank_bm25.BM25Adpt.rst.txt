@@ -1,0 +1,16 @@
+﻿BM25Adpt
+========
+
+.. class 
+
+.. currentmodule:: scikitplot.rank_bm25
+
+.. autoclass:: BM25Adpt
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.rank_bm25.BM25Adpt scikitplot.rank_bm25.BM25Adpt.__init__ scikitplot.rank_bm25.BM25Adpt.candidate_count scikitplot.rank_bm25.BM25Adpt.get_batch_scores scikitplot.rank_bm25.BM25Adpt.get_scores scikitplot.rank_bm25.BM25Adpt.get_top_ids scikitplot.rank_bm25.BM25Adpt.get_top_n scikitplot.rank_bm25.BM25Adpt.load scikitplot.rank_bm25.BM25Adpt.prepare scikitplot.rank_bm25.BM25Adpt.save 
+   :add-heading: Gallery examples
+   :heading-level: -

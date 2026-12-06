@@ -26,12 +26,28 @@ Version 0.5
 
 .. towncrier release notes start
 
-.. _changes_0_5_dev0+git_20261128_0f76614:
+.. _changes_0_5_dev0+git_20261206_9d6bf27:
 
-Version 0.5.dev0+git.20261128.0f76614
+Version 0.5.dev0+git.20261206.9d6bf27
 =====================================
 
-**November 2026**
+**December 2026**
+
+Array API support
+-----------------
+
+Changes in this section affect support for
+`Array API <https://data-apis.org/array-api/latest/>`_ compatible inputs.
+See :ref:`array_api-index` for the current Scikit-Plots guidance.
+
+- The array-api-compat copy vendored in ``scikitplot.externals`` (used by the
+  array API helpers of ``scikitplot.utils`` and ``scikitplot._lib``) is
+  updated from 1.12 to 1.16, the latest release. :pr:`1087`
+
+- The array-api-extra copy vendored in ``scikitplot.externals`` is updated
+  from 0.7.1 to 0.11.5, the latest release, so the ``xpx`` functions the array
+  API helpers call (``nan_to_num``, ``nanmax``, ``searchsorted``,
+  ``unravel_index`` and others missing from 0.7.1) are present. :pr:`1088`
 
 Build and packaging
 -------------------
@@ -84,8 +100,42 @@ Build and packaging
   that matches nothing fails at commit time instead of when the workflow
   runs; ``zizmor`` keeps covering security. :pr:`952`
 
+- The NumCpp headers vendored in ``scikitplot.cexternals._numcpp`` (built into
+  ``scikitplot.nc``) are updated from 2.16.0 to 2.18.0, the latest release.
+  Upstream's experimental ``develop`` headers, which no scikit-plots extension
+  used, are gone with it. :pr:`1089`
+
 Compatibility and dependencies
 ------------------------------
+
+- |Fix| ``scikitplot`` modules that imported a standard-library name newer than
+  Python 3.11 or 3.10 at import time now import on older Pythons:
+  ``typing.Self`` (``scikitplot._globals``, ``scikitplot._docstrings``,
+  ``scikitplot.utils``, ``scikitplot.mlflow``) is imported for type checkers
+  only, ``scikitplot.mlflow`` reads TOML with the declared ``tomli`` backport
+  before Python 3.11, and ``importlib.metadata.packages_distributions`` (3.10)
+  is only needed on a rare lookup path. ``scikitplot.mlflow`` now passes its
+  tests on Python 3.8 to 3.10, as on 3.11 and newer. :pr:`1090`
+
+- |Fix| ``scikitplot.preprocessing`` and the array API helpers of
+  ``scikitplot.utils`` work with NumPy 1.20 and 1.21 again: the vendored
+  array-api-compat's ``asarray`` used ``numpy._CopyMode`` (NumPy 1.22+), so
+  ``DummyCodeEncoder`` failed with NumPy 1.21 on Python 3.10. :pr:`1093`
+
+- |Fix| ``scikitplot._utils.plugins.get_entry_points`` returns a new ``list`` on
+  every supported Python, as documented. It returned a tuple from Python 3.12
+  and the raw tuple of a group on 3.8 and 3.9, and the module did not import on
+  Python 3.8 because of its ``list[...]`` annotations. :pr:`1096`
+
+- |Fix| The ``scikitplot.datasets`` export command line builds and shows ``--help``
+  on Python 3.14. Two option help texts had a bare ``%``, which argparse
+  formats: ``--help`` failed on every Python, and Python 3.14 refuses to build
+  the parser at all. :pr:`1097`
+
+- |Fix| ``scikitplot.corpus`` (and ``scikitplot.mcp``, which uses it) imports on
+  NumPy 1.20 again. A type alias of its embedding module built
+  ``numpy.typing.NDArray``, which NumPy has from 1.21, when the module was
+  imported; it now exists for type checkers only. :pr:`1098`
 
 - New optional extra ``rank-bm25`` (``pip install "scikit-plots[rank-bm25]"``,
   or ``scikit-plots-rank-bm25[rank-bm25]``) installs ``numba>=0.57.0`` for the
@@ -141,6 +191,15 @@ Documentation
   The section's label was also missing its colon, so links to it did not
   resolve. :pr:`911`
 
+Changes impacting many modules
+------------------------------
+
+- |Fix| Row positions and counts given as NumPy booleans are refused with a
+  ``TypeError`` in :mod:`scikitplot.corpus`, :mod:`scikitplot.mcp` and
+  :mod:`scikitplot.rank_bm25`. Python's ``True`` already was, but with NumPy
+  1.x ``np.True_`` passed as ``1`` (``get_top_ids(n=np.True_)`` returned one
+  hit), because NumPy 1.x gives its booleans an ``__index__``. :pr:`1038`
+
 Security
 --------
 
@@ -194,6 +253,15 @@ Security
   or cuts it short: detection reads it as the ASCII character it imitates,
   from a table generated from the Unicode confusables data. :pr:`909`
 
+- |Fix| ``scikitplot.mlflow``: an active :class:`~scikitplot.mlflow.SecurityPolicy`
+  is now enforced. :func:`~scikitplot.mlflow.session` checks the session and
+  server configuration (including the variables in ``env_file``),
+  ``allow_spawn_server`` and the URIs it resolves from the environment before
+  it changes anything, and :func:`~scikitplot.mlflow.spawn_server` checks its
+  configuration for direct callers. Previously the policy was never
+  consulted. Nothing changes when no policy is set. A rejected value raises
+  ``SecurityPolicyViolationError``. :pr:`1117`
+
 scikitplot (top-level)
 ----------------------
 
@@ -240,6 +308,13 @@ scikitplot._brand
   a safe SVG writer, font outlines, atomic writing) are in
   ``scikitplot._brand._kit``. :pr:`949`
 
+- |Fix| The banner command (``python -m scikitplot._brand._banner``) waits up to 10
+  seconds for ``figlet`` instead of 0.1, reports a timeout as a banner error,
+  and exits with status 1 when no banner could be generated. The logo
+  command's help names its real module, ``python -m scikitplot._brand._logo``,
+  and ``scikitplot._brand.__all__`` lists the logo names (``draw``,
+  ``save``, ...) as well as the banner names. :pr:`1108`
+
 scikitplot._build_utils
 -----------------------
 
@@ -280,6 +355,26 @@ scikitplot._build_utils
   ``scikitplot.experimental.enable_ann_imputer``) as stale: a simple name is
   resolved as autosummary resolves it, the attribute or else the submodule of
   that name, so ``check`` passes on a complete build. :pr:`891`
+
+- |Fix| The build helpers read and write UTF-8 whatever the locale:
+  ``conv_template.py`` and ``process_src_template.py`` (``.src`` templates and
+  the generated C), and the output silencer of ``gitversion.py``
+  (``run_with_debug``, ``debug_wrapper``). Under a locale that is not UTF-8,
+  a template with non-ASCII text raised ``UnicodeDecodeError`` and a
+  silenced non-ASCII message raised ``UnicodeEncodeError``. :pr:`1070`
+
+- |Fix| ``fix_submodule_import_v2.py`` rewrites only the import statements of a
+  vendored package and keeps comments, docstrings and layout unchanged (it
+  re-emitted whole files and dropped every comment). Imports without a safe
+  relative form (``import pkg``, ``import pkg.sub`` without ``as``, mixed
+  ``import`` lines) now fail the run instead of producing wrong code. :pr:`1120`
+
+- |Fix| ``fix_submodule_import_v2.py`` keeps a module's docstring as its
+  ``__doc__`` (the future import went above a docstring that follows a
+  comment), rewrites Cython files and ``TYPE_CHECKING`` imports by default,
+  and never edits strings or comments; every vendored copy now rebuilds
+  unchanged from its ``tools/Makefile`` target. The regex-based
+  ``fix_submodule_import.py``, which had no remaining caller, is removed. :pr:`1121`
 
 scikitplot._cli
 ---------------
@@ -432,6 +527,13 @@ scikitplot._ipymagic
   plotting functions that do not exist, imported matplotlib and NumPy and
   created ``~/.scikitplot`` as soon as it was loaded. :pr:`870`
 
+scikitplot._lib
+---------------
+
+- |Fix| The test helper that builds the Cython examples writes its Meson native
+  file as UTF-8, as Meson reads it, so an interpreter path with non-ASCII
+  characters works under any locale; ``/proc/meminfo`` is read as UTF-8. :pr:`1070`
+
 scikitplot._testing
 -------------------
 
@@ -532,6 +634,18 @@ scikitplot.annoy
   65-dimensional index from 64-dimensional rows; it is now a strict
   ``xfail`` on that ``ValueError``. :pr:`865`
 
+scikitplot.cexternals
+---------------------
+
+- |Fix| The bundled astropy copy has upstream's text again where an earlier
+  import rewrite had changed strings and comments (for example
+  ``'%s -> %s'`` became ``'%s ->%s'`` in the grammar printouts of
+  ``extern/ply/yacc.py``). :pr:`1121`
+
+- |Fix| Importing ``scikitplot.cexternals._astropy.utils.data`` (and calling
+  ``utils.misc.find_api_page``, which imports it) raises an ``ImportError``
+  that names the missing astropy parts, instead of a ``NameError``. :pr:`1124`
+
 scikitplot.cleanprompt
 ----------------------
 
@@ -622,6 +736,10 @@ scikitplot.config
 
 - |Fix| ``scikitplot.config.__all__`` lists ``test`` once, and only when the
   pytest runner imports; it was listed twice before. :pr:`937`
+
+- |Fix| ``get_sample_data`` opens text sample files (``.csv``, ``.txt``, ``.xrc``) as
+  UTF-8 instead of in the locale's encoding, so they read the same on every
+  machine. :pr:`1070`
 
 scikitplot.corpus
 -----------------
@@ -1444,6 +1562,12 @@ scikitplot.corpus
 scikitplot.datasets
 -------------------
 
+- |Enhancement| The SQL loaders (``load_data``, ``load_data_meta``, ``upload_handler``,
+  ``load_sqlite``, ``load_duckdb``, ``load_sqlalchemy`` and
+  ``async_load_sqlalchemy``) accept ``remove_comment``. It defaults to True,
+  which removes comments as before; set it to False to run the query with
+  its comments, such as an optimizer hint. :pr:`1111`
+
 - |Fix| :mod:`scikitplot.datasets` no longer unpickles a file it was not told to
   trust. Pickle, joblib, cloudpickle and pandas-pickle files (``.pkl``,
   ``.pickle``, ``.joblib``, ``.cloudpkl``, ``.pd.pkl``), and ``.npy`` files
@@ -1464,8 +1588,60 @@ scikitplot.datasets
   atomically, so an interrupted download no longer leaves a partial file to
   be read as the dataset next time. :pr:`974`
 
+- |Fix| The data loaders read the first member of a ``.zip`` archive instead of
+  reopening the archive, and refuse an empty archive. ``upload_handler`` keeps
+  the temporary file when ``return_file=True``, logs why a load failed, and a
+  database file loaded without a query runs ``"SELECT 1;"`` instead of failing.
+  ``clean_sql`` no longer removes ``--`` or ``/* */`` inside quoted strings,
+  and a removed ``/* */`` comment leaves a space, so ``SELECT/*c*/1`` stays
+  valid. The ``python -m`` examples in ``_autoscout24_tasks`` name modules. :pr:`1111`
+
+- |API| ``clean_sql`` takes ``remove_comment`` instead of
+  ``remove_inline_comments``; ``remove_comment=False`` keeps every comment.
+  It raises ``ValueError`` for a query with nothing left to run or a ``/*``
+  comment that is never closed. :pr:`1111`
+
 - ``scikitplot.datasets`` declares ``__all__`` (the loader functions it
   already exported), so the API-reference check reads it. :pr:`937`
+
+scikitplot.decile
+-----------------
+
+- |Fix| :func:`~scikitplot.decile.kds.plot_lift`,
+  :func:`~scikitplot.decile.kds.plot_lift_decile_wise`,
+  :func:`~scikitplot.decile.kds.plot_cumulative_gain` and
+  :func:`~scikitplot.decile.kds.plot_ks_statistic` now draw the class you ask
+  for: ``class_index`` and ``pos_label`` reached the plot but not the decile
+  table it is drawn from, so ``class_index=0`` plotted class 1.
+  :func:`~scikitplot.decile.kds.report` now passes ``class_index``,
+  ``pos_label`` and ``digits`` to the table and to all four panels; ``digits``
+  had been passed under a name the table ignored, so it always used 6. Also,
+  :func:`~scikitplot.decile.kds.decile_table` warns (``UserWarning``) when it
+  is given a keyword it has no option for, or ``labels``, instead of ignoring
+  it silently; the table is unchanged. This is how ``round_decimal`` went
+  unnoticed, and ``sample_weight``, listed in its docstring but never
+  implemented, produced an unweighted table. The docstring no longer lists
+  ``sample_weight``. :pr:`1061`
+
+- |Fix| ``scikitplot.decile.modelplotpy.ModelPlotPy.prepare_scores_and_ntiles`` no
+  longer reseeds NumPy's global random generator with ``np.random.seed``. Your
+  own ``np.random`` draws after it no longer restart from the plot's ``seed``.
+  The tie-breaking jitter comes from a private generator with the same seed, so
+  the ntiles are identical. :pr:`1062`
+
+- |Fix| :mod:`scikitplot.decile` imports and works without ``seaborn`` installed.
+  ``scikitplot.decile.kds`` took one pandas-compatibility helper from the
+  vendored seaborn copy, and importing that copy needs the installed
+  ``seaborn`` package, which only the ``core`` extra declares. The helper now
+  lives in ``kds``. :pr:`1064`
+
+scikitplot.externals._seaborn
+-----------------------------
+
+- |Fix| The seaborn copy bundled in ``scikitplot.externals._seaborn`` now imports
+  its own modules, so :mod:`scikitplot.seaborn` works when seaborn is not
+  installed; ``lmplot`` and other ``FacetGrid`` plots work in the bundled
+  copy too. :pr:`1120`
 
 scikitplot.feature_selection
 ----------------------------
@@ -1490,6 +1666,21 @@ scikitplot.feature_selection
   any exactly traced) importances and SHAP values back to raw columns.
   ``ReferenceProfile`` freezes a training reference and reports per-feature
   PSI, Jensen-Shannon distance, missingness change and unseen categories. :pr:`867`
+
+scikitplot.impute
+-----------------
+
+- |Fix| :class:`~scikitplot.impute.ANNImputer` with ``backend="annoy"`` uses the
+  Annoy extension built with scikit-plots and nothing else. It used to fall
+  back silently to the separate ``annoy`` package on *any* error importing that
+  extension, so a broken build ran on a different library with its own index
+  format. If the extension cannot be imported, ``fit`` and ``transform`` now
+  raise an ``ImportError`` that gives the reason; ``backend="voyager"`` is
+  unaffected. ``scikitplot.impute`` no longer imports pandas. :pr:`1063`
+
+- |Fix| ``scikitplot.impute`` imports with scikit-learn 1.10: the ``most_frequent``
+  strategy took ``_mode`` from ``sklearn.utils.fixes``, which scikit-learn 1.10
+  removes; it now uses scikitplot's identical copy. :pr:`1084`
 
 scikitplot.lean
 ---------------
@@ -1717,6 +1908,22 @@ scikitplot.logging
   attribute of the function instead, so a running Jupyter kernel without
   ``JPY_PARENT_PID`` or a loaded ``ipykernel`` was taken for a terminal :pr:`867`
 
+- |Fix| ``scikitplot.logging`` fixes:
+
+  - ``error_log`` logs its message; before, it discarded it.
+  - ``SKPLT_LOGGING_LEVEL`` and ``SKPLT_VERBOSE`` set the logger's level on
+    first use, unless a level was already set. ``SKPLT_VERBOSE=0`` means off,
+    and an invalid ``SKPLT_LOGGING_LEVEL`` raises an error that names it.
+  - ``AlwaysStdErrHandler.setStream`` changes the stream it writes to.
+  - The shared logger no longer adds a second handler after the command line
+    interface installed one, so records are not written twice.
+  - Records report the line that logged them when ``get_logger()`` is used
+    directly or ``stacklevel`` is passed, and ``log_first_n`` /
+    ``log_every_n`` count each call site separately.
+  - Looking up a name that does not exist on ``scikitplot.logging`` no longer
+    sets up the logger, and logger values such as ``propagate`` are read
+    fresh each time instead of being cached. :pr:`1112`
+
 - |API| ``scikitplot.logging`` no longer exports ``_default_logging_level``,
   ``_get_thread_id`` and ``_is_jupyter_notebook`` by ``import *``; they stay
   reachable as attributes. ``TaskLevelStatusMessage`` is now exported, and
@@ -1767,11 +1974,69 @@ scikitplot.memmap
   exporting views lost counts: ``close()`` left the region mapped, or
   unmapped it under a live view (SIGSEGV). :pr:`865`
 
+scikitplot.mlflow
+-----------------
+
+- |Enhancement| YAML loading and dumping report a broken PyYAML installation with its real
+  error instead of "requires PyYAML". :pr:`1117`
+
+- |Fix| The shipped type stubs now type :func:`~scikitplot.mlflow.session`,
+  ``session_from_file``, ``session_from_toml``, ``MlflowHandle.start_run`` and
+  ``project_markers`` as context managers, so ``with session() as h:``
+  type-checks and ``h`` is a ``MlflowHandle``. :pr:`1117`
+
+- |Fix| ``security_policy`` now applies to the calling thread or asyncio task only:
+  another thread's ``security_policy(None)`` block no longer switches off an
+  active policy, and overlapping blocks no longer leave a policy behind.
+  ``set_security_policy`` still sets the process-wide policy. :pr:`1127`
+
+- |Fix| With an MLflow release older than 2.8.0, the oldest one tested,
+  ``scikitplot.mlflow`` logs one warning naming the known failure and the fix
+  (no install floor is declared). For MLflow 2.0 to 2.7, ``spawn_server()``
+  now puts the interpreter's scripts folder on the server's ``PATH`` (new
+  helper ``interpreter_scripts_env``), so a managed server starts without an
+  activated environment. When ``mlflow server --help`` fails (MLflow 1.x), the
+  CLI check says so instead of reporting an unsupported ``--host``, and it no
+  longer waits forever. :pr:`1128`
+
 scikitplot.nc
 -------------
 
 - ``scikitplot.nc`` declares ``__all__`` (``dot`` and ``get_include``, as
   exported before), so the API-reference check reads it. :pr:`937`
+
+scikitplot.preprocessing
+------------------------
+
+- |Fix| ``scikitplot.preprocessing`` (``GetDummies``, ``DummyCodeEncoder``) imports
+  with scikit-learn 1.10: it used ``sklearn.utils._encode._check_unknown``,
+  a private helper scikit-learn 1.10 removes, and ``is_scalar_nan`` from
+  ``sklearn.utils._missing``, absent before 1.5. Both now come from
+  scikitplot's own copies, so the encoders behave the same from scikit-learn
+  1.6 to 1.10. :pr:`1084`
+
+- |Fix| :class:`~scikitplot.preprocessing.DummyCodeEncoder` with given
+  ``categories`` and ``handle_unknown='error'`` now lists the unknown
+  categories found during ``fit`` sorted, so the error message is the same in
+  every Python process (it followed the string hash seed), and names a
+  missing value such as NaN once instead of once per row. Encoded output is
+  unchanged. :pr:`1086`
+
+- |Fix| :class:`~scikitplot.preprocessing.DummyCodeEncoder` now returns exactly the
+  columns named by ``get_feature_names_out``: the same label in two input
+  columns gets two output columns, ``min_frequency`` and ``max_categories``
+  group infrequent labels into one column, ``handle_unknown`` set to
+  ``"infrequent_if_exist"`` or ``"warn"`` sends unknown labels to that
+  column, and ``inverse_transform`` decodes with the same layout after
+  ``drop`` or grouping. Missing cells are no longer treated as unknown, so
+  the default ``handle_unknown="error"`` accepts the training data. :pr:`1118`
+
+- |API| :class:`~scikitplot.preprocessing.GetDummies` validates its parameters in
+  ``fit``: an unsupported ``handle_unknown`` or ``drop`` value now raises
+  ``InvalidParameterError`` instead of being treated as ``"ignore"`` or "no
+  drop". ``drop="first"`` drops the first *fitted* label, so every transform
+  batch gets the same columns and the dropped label is not reported as
+  unknown. :pr:`1118`
 
 scikitplot.random
 -----------------
@@ -1806,6 +2071,24 @@ scikitplot.rank_bm25
   relevant documents by the Bayes prior correction. ``to_dict`` and
   ``from_dict`` store it as JSON. :pr:`906`
 
+- |Feature| :class:`~scikitplot.rank_bm25.BM25Adpt` and :class:`~scikitplot.rank_bm25.BM25T`
+  rank with a ``k1`` estimated per term from the collection, so ``b`` is the
+  only parameter to tune: BM25-Adpt fits ``k1`` to the information gain of
+  repeated occurrences and uses the first occurrence's gain as the term weight,
+  and BM25T solves a log-logistic moment equation whose root is unique. Both
+  score bit for bit alike on every backend, save and reload with their
+  estimates (``term_k1``) exactly, and are refused on load if those estimates
+  are missing or malformed. ``BM25``, ``BM25L`` and ``BM25Plus`` now have
+  docstrings. :pr:`1027`
+
+- |Feature| :class:`~scikitplot.rank_bm25.BM25Atire` (idf ``log(N / df)``, never negative;
+  defaults ``k1=0.9``, ``b=0.4``) and :class:`~scikitplot.rank_bm25.BM25Lucene`
+  (idf ``log(1 + (N - df + 0.5) / (df + 0.5))`` and the term part without
+  ``(k1 + 1)``; defaults ``k1=1.2``, ``b=0.75``, exact document lengths) are
+  two more BM25 recipes. They are also available under the descriptive names
+  :class:`~scikitplot.rank_bm25.BM25NonNegIdf` and
+  :class:`~scikitplot.rank_bm25.BM25SmoothIdf`, which are the same classes. :pr:`1041`
+
 - |Efficiency| ``BM25Okapi``, ``BM25L`` and ``BM25Plus`` score from contributions computed
   once per index (on the first query, or by the new ``prepare()``) instead of
   re-evaluating the formula for every document on every query: ``get_top_ids``
@@ -1837,6 +2120,60 @@ scikitplot.rank_bm25
   ``bm25plus-delta/2``, so ``identity`` tells indexes built before and after
   the change apart. :pr:`909`
 
+- |Fix| :class:`~scikitplot.rank_bm25.Analyzer` folds case by the Unicode rules
+  instead of ``str.lower``, which left sharp s unfolded and turned a capital I
+  with dot above into ``i`` plus a combining dot, so a Turkish "Istanbul" never
+  matched ``istanbul``. Text is normalized (``normalization="NFKC"`` by
+  default, or ``"NFC"`` or ``None``), case-folded with the Turkic mappings
+  when ``language`` is ``"tr"`` or ``"az"``, and optionally stripped of accents
+  (``strip_accents=True``) for matching across spelling conventions; stop words
+  are compared after folding. ASCII text tokenizes as before. The analyzer
+  fingerprint records the new options, so an index saved with an
+  ``Analyzer`` must be built again. :pr:`1029`
+
+- |Fix| :meth:`BM25.load <scikitplot.rank_bm25.BM25Okapi.load>` refuses a saved
+  index it cannot trust instead of scoring it: a ``current.json`` naming a
+  folder outside the index root, a published ``index.json`` that no longer
+  hashes to its generation's name, and statistics that contradict the
+  postings (``corpus_size``, ``doc_len``, ``avgdl``, ``doc_ids``, or an
+  invalid postings layout), each with a ``ValueError`` naming the cause
+  rather than a ``KeyError``. An index of an earlier schema still gets the
+  message to rebuild it. :pr:`1031`
+
+- |Fix| With ``workers=``, an error a tokenizer raises is now reported as itself.
+  Every such error was reported as a picklability problem, and one whose
+  type takes several constructor arguments (``UnicodeDecodeError``) became an
+  unrelated ``TypeError``; an unpicklable tokenizer is now refused with a
+  ``TypeError`` before any process starts. :pr:`1032`
+
+- |Fix| ``save`` replaces an index's ``current.json`` atomically. It was rewritten
+  in place, so a save failing while writing it (a full disk) truncated the
+  pointer and left an index whose generations were all intact unloadable;
+  now the previous generation stays current. :pr:`1034`
+
+- |Fix| ``save`` keeps the same earlier generation whatever order the filesystem
+  lists the index folder in: generations with equal modification times are
+  ordered by name, and times are compared in integer nanoseconds. :pr:`1035`
+
+- |Fix| An index saved on Windows loads again. ``save`` wrote ``index.json`` in text
+  mode, which turns every newline into ``\r\n`` on Windows, so the file no
+  longer hashed to the generation name it is published under and ``load``
+  refused it as changed after publication. The bytes hashed are now the bytes
+  written. An index saved on Windows since the digest check must be saved
+  again. :pr:`1036`
+
+- |Fix| :meth:`ScoreCalibrator.from_dict <scikitplot.rank_bm25.ScoreCalibrator.from_dict>`
+  accepts only states :meth:`~scikitplot.rank_bm25.ScoreCalibrator.fit` and
+  :meth:`~scikitplot.rank_bm25.ScoreCalibrator.shift_prior` can produce. It
+  accepted any values, so a restored calibrator could reverse the ranking (a
+  negative slope, decreasing isotonic values), return a "probability" of 3 or
+  NaN, read ``"false"`` as ``True``, or fail later in ``shift_prior``; each is
+  now a ``ValueError`` naming the field. :pr:`1037`
+
+- |Fix| ``get_batch_scores`` scores positions given as any integer-like object
+  (one with ``__index__``): it checked each position and then indexed NumPy
+  with the original objects, which NumPy refused with an ``IndexError``. :pr:`1039`
+
 - |API| ``BM25Okapi.load``, ``BM25L.load`` and ``BM25Plus.load`` now verify what they
   load before rebuilding the index, and refuse with a ``ValueError`` naming
   the cause: a generation of another scorer (``load it with BM25Okapi``), one
@@ -1847,6 +2184,24 @@ scikitplot.rank_bm25
   Loading with the ``BM25`` base class raises ``TypeError``. Generations of
   schema ``bm25-index/1`` are no longer read: every one was written with a
   previous recipe version, so rebuild those indexes with this version. :pr:`909`
+
+scikitplot.seaborn
+------------------
+
+- |Fix| :mod:`scikitplot.seaborn` plots no longer fail with ``Invalid RGBA
+  argument: None`` when ``Axes.plot`` is wrapped by another library; default
+  colors come from the Axes' property cycle through scikit-plots' own helper.
+  :func:`~scikitplot.seaborn.decileplot` now uses ``weights`` (each decile
+  holds an equal share of the total weight and counts are weighted), applies
+  ``palette``, ``hue_order`` and ``hue_norm``, and assigns deciles exactly
+  (rows at exact boundaries were sometimes placed one decile early). :pr:`1119`
+
+- |API| :func:`~scikitplot.seaborn.modelplot` now plots
+  ``x_estimator.feature_importances_`` as sorted bars labelled with the
+  feature names, with the spread across ensemble members and a new ``top_n``
+  option. Passing ``data``, ``x``, ``y`` or ``hue`` raises ``ValueError``
+  instead of drawing a confusion matrix; use
+  :func:`~scikitplot.seaborn.evalplot` for that. :pr:`1119`
 
 scikitplot.stats
 ----------------
@@ -1866,9 +2221,70 @@ scikitplot.utils
   filter, which follows absolute paths, ``..`` and links out of the target
   directory; nothing in the package called it. :pr:`962`
 
+- |Fix| ``scikitplot.utils._array_api`` uses the array-api-compat and array-api-extra
+  copies vendored in ``scikitplot.externals`` instead of scikit-learn's
+  bundled ones, which exist only from scikit-learn 1.7. With it,
+  ``scikitplot.utils._encode`` keeps scikit-learn's array API logic and imports
+  with every supported scikit-learn; its results equal scikit-learn's own
+  helpers, checked by a test where scikit-learn still has them. :pr:`1084`
+
 - |API| ``scikitplot.utils`` declares ``__all__``: ``from scikitplot.utils import *``
   no longer leaks ``logger`` and ``annotations``. ``get_path`` and
   ``remove_path`` are now in the API reference. :pr:`937`
+
+scikitplot.visualkeras
+----------------------
+
+- |Feature| ``scikitplot.visualkeras`` now ships upstream visualkeras 0.3.0, vendored at
+  a pinned commit, with its new views and options: ``functional_view`` (a
+  graph-aware layered diagram for branching models), ``lenet_view``
+  (feature-map stacks), ``show`` (one entry point for every view),
+  ``LayeredOptions``, ``GraphOptions``, ``FunctionalOptions``, ``LenetOptions``
+  and the preset tables, ``sizing_mode``, and ``styles`` for per-class or
+  per-layer styling that follows the class hierarchy. Refresh the copy with
+  ``make visualkeras`` in ``tools/``. :pr:`1116`
+
+- |Fix| ``scikitplot.visualkeras`` fixes:
+
+  - ``graph_view(..., inout_as_tensor=False)`` works for a model with one
+    output; before, it failed with a ``TypeError``.
+  - ``graph_view`` draws an ellipsis only in a layer with more units than
+    ``ellipsize_after``; a layer at or below the limit showed one by mistake.
+    ``ellipsize_after`` must now be an integer of at least 1.
+  - ``SpacingDummyLayer`` raises ``ImportError`` naming Keras and TensorFlow
+    when neither is installed, instead of a ``TypeError``.
+  - ``layered_view`` no longer logs a deprecation warning on every call;
+    ``legend_text_spacing_offset`` warns only when you pass it. :pr:`1114`
+
+- |Fix| More ``scikitplot.visualkeras`` fixes:
+
+  - ``layered_view`` draws models with an unknown dimension (a variable-length
+    sequence, an embedding, an image of any size), layers with several
+    outputs, and TensorFlow shapes; an unknown dimension is drawn at the
+    minimum size. Before, these raised ``TypeError`` or ``RuntimeError``.
+  - ``graph_view`` draws a model whose layer is also used by another model,
+    and with a fixed batch size it no longer counts the batch as neurons.
+  - ``color_map`` is no longer modified, and an entry for a layer class also
+    styles its subclasses.
+  - A model holding ``SpacingDummyLayer`` can be saved and loaded.
+  - ``layered_view`` raises ``ValueError`` when every layer is ignored,
+    instead of returning an empty image, and checks ``one_dim_orientation``. :pr:`1115`
+
+- |API| ``scikitplot.visualkeras`` follows upstream visualkeras 0.3.0:
+
+  - The views return a ``PIL.Image.Image`` and save with ``to_file``; the
+    arguments ``show_fig``, ``save_fig``, ``save_fig_filename``,
+    ``overwrite``, ``add_timestamp``, ``verbose``, ``show_os_viewer`` and
+    ``backend`` are removed. Display an image with ``image.show()`` or
+    ``plt.imshow(image)``.
+  - ``text_callable`` takes a preset (``name``, ``name_shape``, ``shape``,
+    ``type``) or a callable; ``"default"`` is now ``"name_shape"``.
+  - ``font`` takes a ``PIL.ImageFont.ImageFont``; the dict form is removed.
+  - ``graph_view(..., inout_as_tensor=False)`` refuses a model with an
+    unknown dimension and suggests ``inout_as_tensor=True``.
+  - ``ellipsize_after=None`` or ``0`` draws every unit.
+  - ``color_map`` matches the exact layer class; use ``styles`` for rules that
+    also apply to subclasses. :pr:`1116`
 
 tools (top-level)
 -----------------
@@ -1930,6 +2346,14 @@ tools/maint_tools
   longer on disk, so a note closed by deleting its file cannot be written
   again by the next ``render --apply``; five such entries are removed from the
   sweeps catalog. :pr:`973`
+
+- |Fix| ``check_records.py`` checks that every note a ledger-note catalog
+  (``tools/maint_tools/catalogs/``) lists is still in ``upcoming_changes/``.
+  A note closed by deleting its file while its entry stayed would be written
+  again by the next ``ledger_notes.py render --apply``; ``ledger_notes.py
+  check`` reported this but needs a snapshot of the installed package, so it
+  ran nowhere on its own, and three such entries had come back since it was
+  added. The records checks run in pre-push and CI. :pr:`1070`
 
 - The usage skills of the ``scikitplot`` Claude plugin no longer ship a frozen
   ``references/API.md`` per module (1,331 lines removed). Each skill tells the

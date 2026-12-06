@@ -1,0 +1,16 @@
+﻿BM25Lucene
+==========
+
+.. class 
+
+.. currentmodule:: scikitplot.rank_bm25
+
+.. autoclass:: BM25Lucene
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.rank_bm25.BM25Lucene scikitplot.rank_bm25.BM25Lucene.__init__ scikitplot.rank_bm25.BM25Lucene.candidate_count scikitplot.rank_bm25.BM25Lucene.get_batch_scores scikitplot.rank_bm25.BM25Lucene.get_scores scikitplot.rank_bm25.BM25Lucene.get_top_ids scikitplot.rank_bm25.BM25Lucene.get_top_n scikitplot.rank_bm25.BM25Lucene.load scikitplot.rank_bm25.BM25Lucene.prepare scikitplot.rank_bm25.BM25Lucene.save 
+   :add-heading: Gallery examples
+   :heading-level: -

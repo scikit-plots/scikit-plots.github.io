@@ -1,6 +1,6 @@
 # build\_server\_command[#](#build-server-command "Link to this heading")
 
-scikitplot.mlflow.build\_server\_command(**cfg**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/mlflow/_server.py#L180)[#](#scikitplot.mlflow.build_server_command "Link to this definition")
+scikitplot.mlflow.build\_server\_command(**cfg**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/mlflow/_server.py#L289)[#](#scikitplot.mlflow.build_server_command "Link to this definition")
 :   Build a deterministic `mlflow server` command.
 
     Parameters:
@@ -12,7 +12,7 @@ scikitplot.mlflow.build\_server\_command(**cfg**)[[source]](https://github.com/s
         :   Command list suitable for `subprocess.Popen`.
 
     Parameters:
-    :   ****cfg**** ([**ServerConfig**](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow._config.ServerConfig"))
+    :   ****cfg**** ([**ServerConfig**](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

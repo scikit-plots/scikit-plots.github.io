@@ -1,6 +1,6 @@
 # binned\_binom\_proportion[#](#binned-binom-proportion "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success**, **bins=10**, **range=None**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/cexternals/_astropy/stats/funcs.py#L298)[#](#scikitplot.cexternals._astropy.stats.binned_binom_proportion "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success**, **bins=10**, **range=None**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/funcs.py#L300)[#](#scikitplot.cexternals._astropy.stats.binned_binom_proportion "Link to this definition")
 :   Binomial proportion and confidence interval in bins of a continuous
     variable `x`.
 
@@ -117,14 +117,14 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     >>> import matplotlib.pyplot as plt
     >>> from scikitplot.stats import binned_binom_proportion
     >>> def true_efficiency(x):
-    >>>     return 0.5 - 0.5 * erf((x - 25.) / 2.)
+    ...     return 0.5 - 0.5 * erf((x - 25.) / 2.)
     >>> np.random.seed(400)
     >>> mag = 20. + 10. * np.random.rand(100)
     >>> np.random.seed(600)
     >>> detected = binom.rvs(1, true_efficiency(mag))
     >>> bins, binshw, p, perr = binned_binom_proportion(mag, detected, bins=20)
     >>> plt.errorbar(bins, p, xerr=binshw, yerr=perr, ls='none', marker='o',
-    >>>             label='estimate')
+    ...              label='estimate')
     >>> X = np.linspace(20., 30., 1000)
     >>> plt.plot(X, true_efficiency(X), label='true efficiency')
     >>> plt.ylim(0., 1.)
@@ -165,15 +165,15 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     >>> import matplotlib.pyplot as plt
     >>> from scikitplot.stats import binned_binom_proportion
     >>> def true_efficiency(x):
-    >>>     return 0.5 - 0.5 * erf((x - 25.) / 2.)
+    ...     return 0.5 - 0.5 * erf((x - 25.) / 2.)
     >>> np.random.seed(400)
     >>> mag = 20. + 10. * np.random.rand(100)
     >>> np.random.seed(600)
     >>> detected = binom.rvs(1, true_efficiency(mag))
     >>> bins, binshw, p, perr = binned_binom_proportion(mag, detected, bins=20,
-    >>>                                                 interval='wald')
+    ...                                                 interval='wald')
     >>> plt.errorbar(bins, p, xerr=binshw, yerr=perr, ls='none', marker='o',
-    >>>             label='estimate')
+    ...              label='estimate')
     >>> X = np.linspace(20., 30., 1000)
     >>> plt.plot(X, true_efficiency(X), label='true efficiency')
     >>> plt.ylim(0., 1.)

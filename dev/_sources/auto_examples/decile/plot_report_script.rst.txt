@@ -77,20 +77,11 @@ with a scikit-learn classifier (e.g., :py:class:`~sklearn.linear_model.LogisticR
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 41-53
+.. GENERATED FROM PYTHON SOURCE LINES 41-44
 
 .. code-block:: Python
 
-    sp.kds.decile_table(
-        y_val,
-        y_val_prob,
-        save_fig=True,
-        save_fig_filename="",
-        # overwrite=True,
-        add_timestamp=True,
-        # verbose=True,
-        display_term_tables=True,
-    )
+    sp.kds.decile_table(y_val, y_val_prob)
 
 
 
@@ -379,11 +370,11 @@ with a scikit-learn classifier (e.g., :py:class:`~sklearn.linear_model.LogisticR
     <br />
     <br />
 
-.. GENERATED FROM PYTHON SOURCE LINES 54-55
+.. GENERATED FROM PYTHON SOURCE LINES 45-46
 
 Plot!
 
-.. GENERATED FROM PYTHON SOURCE LINES 55-66
+.. GENERATED FROM PYTHON SOURCE LINES 46-57
 
 .. code-block:: Python
 
@@ -436,7 +427,7 @@ Plot!
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 67-75
+.. GENERATED FROM PYTHON SOURCE LINES 58-66
 
 .. tags::
 
@@ -450,7 +441,7 @@ Plot!
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 3.311 seconds)
+   **Total running time of the script:** (0 minutes 3.563 seconds)
 
 
 .. _sphx_glr_download_auto_examples_decile_plot_report_script.py:

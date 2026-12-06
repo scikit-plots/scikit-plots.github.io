@@ -71,6 +71,8 @@ model.summary()
 
 ```
 ```
+/home/circleci/.pyenv/versions/3.12.16/lib/python3.12/site-packages/keras/src/layers/core/input_layer.py:31: UserWarning: Argument `input_shape` is deprecated. Use `shape` instead.
+  warnings.warn(
 Model: "sequential"
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
 ┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
@@ -101,6 +103,27 @@ import matplotlib.pyplot as plt
 from scikitplot import visualkeras
 
 ```
+
+Every view returns a `PIL.Image.Image`; `_show` draws it with Matplotlib
+so the gallery captures it. `_font` is a TrueType font of a given size
+(Matplotlib’s DejaVu Sans), for captions and legends.
+
+```
+from matplotlib import font_manager
+from PIL import ImageFont
+
+
+def _font(size):
+    return ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+
+
+def _show(image):
+    plt.figure(figsize=(10, 10 * image.height / max(image.width, 1)))
+    plt.imshow(image)
+    plt.axis("off")
+    plt.show()
+
+```
 ```
 img_spam = visualkeras.layered_view(
     model,
@@ -110,20 +133,18 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=6,
     scale_xy=0.2,
-    font={"font_size": 14},
-    text_callable="default",
+    font=_font(14),
+    text_callable="name_shape",
     one_dim_orientation="x",
     # to_file="./spam_conv_x.png",
-    save_fig=True,
-    save_fig_filename="spam_conv_x.png",
-    show_fig=True,
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann conv dense](../../_images/sphx_glr_plot_dl_ann_conv_dense_001.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00c408fda0>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:95: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 ```
@@ -135,19 +156,18 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=6,
     scale_xy=0.2,
-    font={"font_size": 14},
-    text_callable="default",
+    font=_font(14),
+    text_callable="name_shape",
     one_dim_orientation="y",
     # to_file="./spam_conv_y.png",
-    save_fig=True,
-    save_fig_filename="spam_conv_y.png",
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann conv dense](../../_images/sphx_glr_plot_dl_ann_conv_dense_002.png)
 ```
-<matplotlib.image.AxesImage object at 0x7b00b478e180>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:111: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 ```
@@ -159,30 +179,24 @@ img_spam = visualkeras.layered_view(
     max_xy=4096,
     scale_z=0.2,
     scale_xy=1,
-    font={"font_size": 9},
-    text_callable="default",
+    font=_font(9),
+    text_callable="name_shape",
     one_dim_orientation="z",
     # to_file="./spam_conv_z.png",
-    save_fig=True,
-    save_fig_filename="spam_conv_z.png",
-    overwrite=False,
-    add_timestamp=True,
-    verbose=True,
 )
-img_spam
+_show(img_spam)
 
 ```
 ![plot dl ann conv dense](../../_images/sphx_glr_plot_dl_ann_conv_dense_003.png)
 ```
-[INFO] Saving path to: /home/circleci/repo/galleries/examples/visualkeras/result_images/spam_conv_z_20261126_151915Z.png
-
-<matplotlib.image.AxesImage object at 0x7b00b4328350>
+/home/circleci/repo/galleries/examples/visualkeras/plot_dl_ann_conv_dense.py:127: UserWarning: layered_view received many custom keyword arguments. Consider using visualkeras.show(..., preset=...) for a simpler workflow.
+  img_spam = visualkeras.layered_view(
 
 ```
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 4.359 seconds)
+****Total running time of the script:**** (0 minutes 1.065 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)
 
@@ -202,14 +216,14 @@ visualkeras: Spam Dense example![](../../_images/sphx_glr_plot_dl_cnn_vgg_thumb.
 
 [visualkeras: custom VGG example](plot_dl_cnn_vgg.html)
 
-visualkeras: custom VGG example![](../../_images/sphx_glr_plot_dl_cnn_autoencoder_thumb.png)
-
-[visualkeras: autoencoder example](plot_dl_cnn_autoencoder.html)
-
-visualkeras: autoencoder example![](../../_images/sphx_glr_plot_dl_cnn_resnetv2_thumb.png)
+visualkeras: custom VGG example![](../../_images/sphx_glr_plot_dl_cnn_resnetv2_thumb.png)
 
 [visualkeras: ResNetV2 example](plot_dl_cnn_resnetv2.html)
 
-visualkeras: ResNetV2 example
+visualkeras: ResNetV2 example![](../../_images/sphx_glr_plot_dl_cnn_autoencoder_thumb.png)
+
+[visualkeras: autoencoder example](plot_dl_cnn_autoencoder.html)
+
+visualkeras: autoencoder example
 
 [Gallery generated by Sphinx-Gallery](https://sphinx-gallery.github.io)

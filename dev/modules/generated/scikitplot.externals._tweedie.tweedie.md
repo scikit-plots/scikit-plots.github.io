@@ -1,6 +1,6 @@
 # tweedie[#](#tweedie "Link to this heading")
 
-scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweedie\_dist.tweedie\_gen object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/externals/_tweedie/_tweedie_dist.py#L)[#](#scikitplot.externals._tweedie.tweedie "Link to this definition")
+scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweedie\_dist.tweedie\_gen object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/externals/_tweedie/_tweedie_dist.py#L)[#](#scikitplot.externals._tweedie.tweedie "Link to this definition")
 :   An instance of [`tweedie_gen`](scikitplot.externals._tweedie.tweedie_gen.html#scikitplot.externals._tweedie.tweedie_gen "scikitplot.externals._tweedie.tweedie_gen"), providing Tweedie distribution functionality.
 
     This instance provides:
@@ -64,10 +64,10 @@ scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweed
 
     ```
     ```
-    array([0.724404  , 0.94717887, 0.97660782, 0.        , 0.        ,
-           1.71777967, 0.502609  , 3.14629197, 1.01796208, 0.57871344,
-           3.25078178, 0.34017806, 0.65212266, 2.84872494, 1.85901062,
-           2.17353127])
+    array([0.        , 0.17685964, 0.06325887, 0.51210582, 1.36630894,
+           1.87039201, 0.94783942, 3.84341479, 0.        , 0.89160086,
+           3.44461421, 0.        , 1.98721986, 1.24690796, 1.04645397,
+           0.13381813])
 
     ```
 

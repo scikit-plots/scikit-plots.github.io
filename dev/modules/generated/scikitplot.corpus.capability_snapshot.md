@@ -1,6 +1,6 @@
 # capability\_snapshot[#](#capability-snapshot "Link to this heading")
 
-scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **load=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/0f76614b/scikitplot/corpus/_capabilities.py#L301)[#](#scikitplot.corpus.capability_snapshot "Link to this definition")
+scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **load=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_capabilities.py#L303)[#](#scikitplot.corpus.capability_snapshot "Link to this definition")
 :   Return a read-only snapshot of the runtime corpus capabilities.
 
     Parameters:
@@ -37,11 +37,11 @@ scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **lo
                 packages (plus any **extra\_distributions**).
 
     Parameters:
-    :   * ****extra\_distributions**** ([**Iterable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+    :   * ****extra\_distributions**** (**Iterable****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
         * ****load**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
     Notes
 

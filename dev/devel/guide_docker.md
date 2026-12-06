@@ -1,4 +1,4 @@
-# [Docker Containerization Guidelines](#id1)[#](#docker-containerization-guidelines "Link to this heading")
+# [Docker Containerization Guidelines](#id2)[#](#docker-containerization-guidelines "Link to this heading")
 
 > **Important**
 > By default, all Docker containers are pre-configured and ready to use.
@@ -16,11 +16,13 @@ quickstart section to verify the build:
 
 See [Checking the scikit-plots build](guide_qu_contribute.html#contributing-check-build).
 > **See also**
-> * [“🐳 Run the latest scikit-plots container — with full or partial preinstallation — interactively”](https://hub.docker.com/r/scikitplot/scikit-plots)
-* [“🐋 docker/README.md”](https://github.com/scikit-plots/scikit-plots/blob/main/docker/README.md)
-* [“💡 bash-first-run-notice.txt”](https://github.com/scikit-plots/scikit-plots/blob/main/docker/scripts/bash-first-run-notice.txt)
+> * `🐳 Extended Docker Guide ``hub.docker.com``
+  <[scikit-plots/scikit-plots](https://github.com/scikit-plots/scikit-plots/blob/main/docker/hub.docker.com.md)>`\_\_
+* [🐳 Run the latest scikit-plots container — with full or partial preinstallation — interactively](https://hub.docker.com/r/scikitplot/scikit-plots)
+* [🐋 docker/README.md](https://github.com/scikit-plots/scikit-plots/blob/main/docker/README.md)
+* [💡 bash-first-run-notice.txt](https://github.com/scikit-plots/scikit-plots/blob/main/docker/scripts/bash-first-run-notice.txt)
 
-## [🐋 Docker Containerization](#id2)[#](#docker-containerization "Link to this heading")
+## [🐋 Docker Containerization](#id3)[#](#docker-containerization "Link to this heading")
 
 💡 Work on Docker Desktop or Github Codespaces
 
@@ -31,7 +33,27 @@ Here’s how containerization works:
 * ****Efficiency****: Containers are more lightweight than virtual machines (VMs) because they share the host OS’s kernel rather than running their own separate operating system. This makes them faster and more resource-efficient.
 * ****Consistency****: The application inside the container runs the same way regardless of where it’s deployed, ensuring consistency across environments.
 
-## [🏷️ Github Codespaces Guide](#id3)[#](#github-codespaces-guide "Link to this heading")
+## [Docker Bind-Mount Performance & Consistency Options](#id4)[#](#docker-bind-mount-performance-consistency-options "Link to this heading")
+
+Docker Bind-Mount Consistency & Modern Alternatives[#](#id1 "Link to this table")
+
+
+
+
+
+
+
+| Feature | `:consistent` (Default) | `:cached` (Legacy) | `:delegated` (Legacy) | ****VirtioFS / Sync Shares**** (Modern) |
+| --- | --- | --- | --- | --- |
+| ****Who is the boss?**** | ****Both**** (Strict 1:1 sync) | ****Your computer (Host)**** | ****The Docker container**** | ****Automatic**** (Engine-managed) |
+| ****Use it when…**** | You need strict sync—or want to bypass Synchronized File Shares. | Legacy macOS setups where Docker mostly ****reads**** host code. | Legacy macOS setups where Docker ****writes**** heavy build/test files. | Any modern Docker Desktop setup (VirtioFS is default; Sync Shares for huge repos). |
+| ****Biggest Pro**** | Guaranteed real-time sync; zero stale data. | Faster host-to-container reads on older Docker versions. | Faster container writes/compiles on older Docker versions. | Near-native speed without per-mount flag tuning; supports `.syncignore`. |
+| ****Biggest Con**** | Slowest I/O over VM boundary; disables Sync Shares. | Ignored by modern VirtioFS; slight delay seeing host edits. | Ignored by modern VirtioFS; risk of lost writes on crash. | Synchronized File Shares requires a paid Docker subscription (Pro/Team/Business). |
+
+> **Note**
+> No new consistency flags exist beyond `:consistent`, `:cached`, and `:delegated`. On modern Docker Desktop (VirtioFS), `:cached` and `:delegated` are no-ops kept only for backward compatibility—omit them and use ****named volumes**** for heavy folders like `node_modules`.
+
+## [🏷️ Github Codespaces Guide](#id5)[#](#github-codespaces-guide "Link to this heading")
 
 (Connect IDE Interface Vscode or Jupyter Notebook)
 
@@ -47,7 +69,7 @@ Here’s how containerization works:
   
 ![](https://docs.github.com/assets/cb-66206/mw-1440/images/help/codespaces/advanced-options.webp)
 
-## [🏷️ Docker Desktop Guide](#id4)[#](#docker-desktop-guide "Link to this heading")
+## [🏷️ Docker Desktop Guide](#id6)[#](#docker-desktop-guide "Link to this heading")
 
 ```
 ## Forked repo: https://github.com/scikit-plots/scikit-plots.git
@@ -65,7 +87,7 @@ This repository contains Docker & Docker Compose configurations for running Jupy
 
 You can run containers with either host-installed CUDA or pre-installed CUDA inside the container.
 
-## [🐳 Docker Compose Quickstart Guide](#id5)[#](#docker-compose-quickstart-guide "Link to this heading")
+## [🐳 Docker Compose Quickstart Guide](#id7)[#](#docker-compose-quickstart-guide "Link to this heading")
 
 ### (Optionally) 📦 Prebuilt Image from Docker Hub[#](#optionally-prebuilt-image-from-docker-hub "Link to this heading")
 
@@ -270,7 +292,7 @@ docker compose down
 
 ```
 
-## [🐳 Docker Compose Configuration](#id6)[#](#docker-compose-configuration "Link to this heading")
+## [🐳 Docker Compose Configuration](#id8)[#](#docker-compose-configuration "Link to this heading")
 
 This project is based on Docker Compose and includes multiple services:
 
@@ -304,7 +326,7 @@ Requires NVIDIA runtime (–runtime=nvidia)
 
 Runs on port `8890`
 
-## [🛠️ Custom Docker Commands](#id7)[#](#custom-docker-commands "Link to this heading")
+## [🛠️ Custom Docker Commands](#id9)[#](#custom-docker-commands "Link to this heading")
 
 If you need more control, you can use Docker CLI commands.
 
@@ -323,7 +345,7 @@ docker exec -it <container_id> nvidia-smi
 
 ```
 
-## [📂 Folder Structure](#id8)[#](#folder-structure "Link to this heading")
+## [📂 Folder Structure](#id10)[#](#folder-structure "Link to this heading")
 
 ```
 docker/
@@ -335,7 +357,7 @@ docker/
 
 ```
 
-## [🖥️ Useful References](#id9)[#](#useful-references "Link to this heading")
+## [🖥️ Useful References](#id11)[#](#useful-references "Link to this heading")
 
 📚 [Jupyter Docker Stacks: Read the Docs](https://jupyter-docker-stacks.readthedocs.io/en/latest/)
 

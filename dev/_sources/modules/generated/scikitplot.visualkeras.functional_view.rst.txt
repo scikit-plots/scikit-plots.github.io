@@ -1,0 +1,12 @@
+﻿functional\_view
+================
+
+.. function
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autofunction:: functional_view
+
+.. minigallery:: scikitplot.visualkeras.functional_view
+   :add-heading: Gallery examples
+   :heading-level: -

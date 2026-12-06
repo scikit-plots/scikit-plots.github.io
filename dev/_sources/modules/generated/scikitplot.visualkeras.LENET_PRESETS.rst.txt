@@ -1,0 +1,12 @@
+﻿LENET\_PRESETS
+==============
+
+.. data
+
+.. currentmodule:: scikitplot.visualkeras
+
+.. autodata:: LENET_PRESETS 
+
+.. minigallery:: scikitplot.visualkeras.LENET_PRESETS
+   :add-heading: Gallery examples
+   :heading-level: -
