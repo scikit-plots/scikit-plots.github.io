@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:18:53Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:12:15Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.mcp.server_runtime_status","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -43,8 +43,8 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -69,10 +69,10 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="stylesheet" type="text/css" href="../../_static/styles/principles-ticker.css" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=de0fc20e"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -95,7 +95,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'modules/generated/scikitplot.mcp.server_runtime_status';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://scikit-plots.github.io/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.5.dev0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -652,6 +652,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.get_config.html">get_config</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.set_config.html">set_config</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.show_config.html">show_config</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.show_runtime.html">show_runtime</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.show_versions.html">show_versions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.get_logger.html">get_logger</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.logger.html">logger</a></li>
@@ -1628,13 +1629,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2091,7 +2086,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>server_runtime_status<a class="headerlink" href="#server-runtime-status" title="Link to this heading">#</a></h1>
 <dl class="py function">
 <dt class="sig sig-object py" id="scikitplot.mcp.server_runtime_status">
-<span class="sig-prename descclassname"><span class="pre">scikitplot.mcp.</span></span><span class="sig-name descname"><span class="pre">server_runtime_status</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/mcp/_capabilities.py#L295"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.server_runtime_status" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">scikitplot.mcp.</span></span><span class="sig-name descname"><span class="pre">server_runtime_status</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mcp/_capabilities.py#L295"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.server_runtime_status" title="Link to this definition">#</a></dt>
 <dd><p>Report, <strong>without importing the MCP SDK</strong>, whether the protocol server can
 run in this interpreter — so callers can degrade gracefully to the SDK-free
 retrieval layer instead of catching an exception from <a class="reference internal" href="scikitplot.mcp.create_server.html#scikitplot.mcp.create_server" title="scikitplot.mcp.create_server"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_server</span></code></a>.</p>
@@ -2119,8 +2114,8 @@ models, native search APIs, and Corpus/Annoy adapters are <strong>Tier L</strong
 3.8+). The MCP <em>protocol server</em> is <strong>Tier S</strong> (Python &gt;= 3.10 with
 <code class="docutils literal notranslate"><span class="pre">mcp&gt;=2.0.0,&lt;3</span></code>). There is deliberately no ad-hoc JSON-RPC “MCP fallback”.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="234ad130-d07f-47a0-81d3-87affcc31dff">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('234ad130-d07f-47a0-81d3-87affcc31dff','50c23e86-0a1a-44ec-97cb-5c3e8b5d9e4b','f214ac7f-0710-4a64-8528-eb35c3644f39','../../lite/tree/../notebooks/index.html?path=443c650a_f4f5_4cb8_9b03_b8be9e7843c8.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="33a35a6d-8b74-4839-836a-e12328959099">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('33a35a6d-8b74-4839-836a-e12328959099','61e95862-02f6-4daf-9755-e0fffabd8fe5','5c10e4b4-02a5-46db-8afb-4a6f527c53be','../../lite/tree/../notebooks/index.html?path=52f0caf4_4b17_446a_86b7_b8386c451d95.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">status</span> <span class="o">=</span> <span class="n">server_runtime_status</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">if</span> <span class="n">status</span><span class="p">[</span><span class="s2">"server_available"</span><span class="p">]:</span>
 <span class="gp">... </span>    <span class="n">server</span> <span class="o">=</span> <span class="n">create_server</span><span class="p">(</span><span class="n">retriever</span><span class="p">)</span>
@@ -2132,7 +2127,7 @@ models, native search APIs, and Corpus/Annoy adapters are <strong>Tier L</strong
 </div>
 </div>
 </div>
-<div id="f214ac7f-0710-4a64-8528-eb35c3644f39" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('234ad130-d07f-47a0-81d3-87affcc31dff','f214ac7f-0710-4a64-8528-eb35c3644f39')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('234ad130-d07f-47a0-81d3-87affcc31dff','f214ac7f-0710-4a64-8528-eb35c3644f39')">Open In Tab</button></div><div id="50c23e86-0a1a-44ec-97cb-5c3e8b5d9e4b" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="5c10e4b4-02a5-46db-8afb-4a6f527c53be" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('33a35a6d-8b74-4839-836a-e12328959099','5c10e4b4-02a5-46db-8afb-4a6f527c53be')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('33a35a6d-8b74-4839-836a-e12328959099','5c10e4b4-02a5-46db-8afb-4a6f527c53be')">Open In Tab</button></div><div id="61e95862-02f6-4daf-9755-e0fffabd8fe5" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <section id="gallery-examples">
 <h2>Gallery examples<a class="headerlink" href="#gallery-examples" title="Link to this heading">#</a></h2>
@@ -2239,8 +2234,8 @@ models, native search APIs, and Corpus/Annoy adapters are <strong>Tier L</strong
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2251,7 +2246,7 @@ models, native search APIs, and Corpus/Annoy adapters are <strong>Tier L</strong
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
       <br/>
     
   </p>

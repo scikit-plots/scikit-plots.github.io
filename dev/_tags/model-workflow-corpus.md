@@ -6,6 +6,8 @@ With this tag
 * [Read Source Code with CodeReader: from One File to a Whole Project](../auto_examples/corpus/plot_corpus_code_reader_script.html)
 * [Configure Corpus with FluentCorpus](../auto_examples/corpus/plot_corpus_fluent_corpus_script.html)
 * [Build and Search a Hamlet Corpus, Step by Step](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script.html)
+* [Build and Search a Real Hamlet Corpus with FluentCorpus](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v1.html)
+* [Build and Search a Real Hamlet Corpus with FluentCorpus](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v2.html)
 * [Write Your Own Corpus Components: a Hamlet Walkthrough](../auto_examples/corpus/plot_corpus_hamlet_custom_components_script.html)
 * [Compare Corpus Chunking Strategies on OCR Text](../auto_examples/corpus/plot_corpus_knowledge_script.html)
 * [Read Lean Proofs with LeanReader: Tracing Every Line of a Formal Development](../auto_examples/corpus/plot_corpus_lean_reader_script.html)

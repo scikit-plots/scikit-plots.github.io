@@ -1,6 +1,6 @@
 # reserved\_label\_spans[#](#reserved-label-spans "Link to this heading")
 
-scikitplot.cleanprompt.reserved\_label\_spans(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_engine.py#L107)[#](#scikitplot.cleanprompt.reserved_label_spans "Link to this definition")
+scikitplot.cleanprompt.reserved\_label\_spans(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_engine.py#L107)[#](#scikitplot.cleanprompt.reserved_label_spans "Link to this definition")
 :   Find substrings of `text` that already match the placeholder grammar.
 
     Parameters:

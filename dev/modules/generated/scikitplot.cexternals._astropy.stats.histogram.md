@@ -1,6 +1,6 @@
 # histogram[#](#histogram "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None**, **weights=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/histogram.py#L110)[#](#scikitplot.cexternals._astropy.stats.histogram "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None**, **weights=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/histogram.py#L114)[#](#scikitplot.cexternals._astropy.stats.histogram "Link to this definition")
 :   Enhanced histogram function, providing adaptive binnings.
 
     This is a histogram function that enables the use of more sophisticated
@@ -43,12 +43,12 @@ scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None
 
     Parameters:
     :   * ****a**** (**ArrayLike**)
-        * ****bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** [**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'blocks'****,** **'knuth'****,** **'scott'****,** **'freedman'****]** **|** **None**)
+        * ****bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **Literal****[****'blocks'****,** **'knuth'****,** **'scott'****,** **'freedman'****]** **|** **None**)
         * ****range**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
         * ****weights**** (**ArrayLike** **|** **None**)
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[**NDArray**, **NDArray**]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray, NDArray]
 
     > **See also**
     > [`numpy.histogram`](https://numpy.org/devdocs/reference/generated/numpy.histogram.html#numpy.histogram "(in NumPy v2.7.dev0)")

@@ -1,6 +1,6 @@
 # Analyzer[#](#analyzer "Link to this heading")
 
-class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None**, **stopwords=frozenset({})**, **stemmer=None**, **lowercase=True**, **normalization='NFKC'**, **strip\_accents=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer "Link to this definition")
+class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None**, **stopwords=frozenset({})**, **stemmer=None**, **lowercase=True**, **normalization='NFKC'**, **strip\_accents=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer "Link to this definition")
 :   How text becomes tokens, declared so a build can record it.
 
     Parameters:
@@ -76,7 +76,7 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
             :   A 64-character hex digest, stable across processes because every
                 part is a declared string and sets are sorted before hashing.
 
-    fold(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_identity.py#L227)[#](#scikitplot.rank_bm25.Analyzer.fold "Link to this definition")
+    fold(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_identity.py#L227)[#](#scikitplot.rank_bm25.Analyzer.fold "Link to this definition")
     :   Normalize, case-fold and strip accents from `text` as declared.
 
         Parameters:
@@ -114,7 +114,7 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
 
     lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.rank_bm25.Analyzer.lowercase "Link to this definition")
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer.name "Link to this definition")
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer.name "Link to this definition")
 
     normalization: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 'NFKC'[#](#scikitplot.rank_bm25.Analyzer.normalization "Link to this definition")
 
@@ -124,7 +124,7 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
 
     strip\_accents: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.rank_bm25.Analyzer.strip_accents "Link to this definition")
 
-    tokenize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/rank_bm25/_identity.py#L273)[#](#scikitplot.rank_bm25.Analyzer.tokenize "Link to this definition")
+    tokenize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_identity.py#L273)[#](#scikitplot.rank_bm25.Analyzer.tokenize "Link to this definition")
     :   Split `text` into tokens, applying what this analyzer declares.
 
         Parameters:

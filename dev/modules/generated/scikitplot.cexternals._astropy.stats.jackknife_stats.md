@@ -1,6 +1,6 @@
 # jackknife\_stats[#](#jackknife-stats "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, **confidence\_level=0.95**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/jackknife.py#L62)[#](#scikitplot.cexternals._astropy.stats.jackknife_stats "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, **confidence\_level=0.95**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/jackknife.py#L65)[#](#scikitplot.cexternals._astropy.stats.jackknife_stats "Link to this definition")
 :   Performs jackknife estimation on the basis of jackknife resamples.
 
     This function requires [SciPy](https://www.scipy.org/) to be installed.
@@ -37,11 +37,11 @@ scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, 
 
     Parameters:
     :   * ****data**** (**NDArray**)
-        * ****statistic**** ([**Callable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)"))
+        * ****statistic**** (**Callable**)
         * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **NDArray**, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **NDArray**, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **NDArray**, **NDArray**]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, NDArray]
 
     Examples
 

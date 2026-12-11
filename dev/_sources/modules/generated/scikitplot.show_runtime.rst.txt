@@ -1,0 +1,12 @@
+﻿show\_runtime
+=============
+
+.. function
+
+.. currentmodule:: scikitplot
+
+.. autofunction:: show_runtime
+
+.. minigallery:: scikitplot.show_runtime
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T14:31:39.956290Z",
+      "created": "2026-12-11T16:22:56.443976Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T14:19:54.605110Z",
+      "last_modified": "2026-12-11T16:13:07.139024Z",
       "mimetype": null,
       "name": "plot_dummy_code_encoder.ipynb",
       "path": "jupyterlite_contents/auto_examples/preprocessing/plot_dummy_code_encoder.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T14:31:39.956290Z",
+  "created": "2026-12-11T16:22:56.443976Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T14:31:39.956290Z",
+  "last_modified": "2026-12-11T16:22:56.443976Z",
   "mimetype": null,
   "name": "preprocessing",
   "path": "jupyterlite_contents/auto_examples/preprocessing",

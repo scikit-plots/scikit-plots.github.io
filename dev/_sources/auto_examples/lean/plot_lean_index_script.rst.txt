@@ -586,7 +586,7 @@ proof back through every module to the flag.
 
  .. code-block:: none
 
-    300 files indexed in 0.89 s; dossier in 0.007 s
+    300 files indexed in 0.64 s; dossier in 0.007 s
     lexical red flags: named_dependencies - 299 declarations reached
 
 
@@ -604,7 +604,7 @@ proof back through every module to the flag.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.061 seconds)
+   **Total running time of the script:** (0 minutes 0.744 seconds)
 
 
 .. _sphx_glr_download_auto_examples_lean_plot_lean_index_script.py:

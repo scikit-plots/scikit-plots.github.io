@@ -60,7 +60,7 @@ Go BackOpen In Tab
 
 Class inheritance
 
-![Inheritance diagram of _annoy.Annoy, _annoy.AnnoyIndex](../_images/inheritance-dacc5bbf9c876b294930b282507b8776a8e684a1.png)
+![Inheritance diagram of _annoy.Annoy, _annoy.AnnoyIndex](../_images/inheritance-b1e21d161c56dba43cb82ff7e170907bdae6ecad.png)
 
 
 
@@ -73,7 +73,7 @@ Class inheritance
 
 |  |  |
 | --- | --- |
-| [`_annoy.annoylib`](../modules/generated/scikitplot.cexternals._annoy.annoylib.html#module-scikitplot.cexternals._annoy.annoylib "scikitplot.cexternals._annoy.annoylib") | Compiled with GCC/Clang(Using 512-bit AVX instructions). |
+| [`_annoy.annoylib`](../modules/generated/scikitplot.cexternals._annoy.annoylib.html#module-scikitplot.cexternals._annoy.annoylib "scikitplot.cexternals._annoy.annoylib") | Compiled with GCC/Clang(Not using AVX instructions). |
 | [`_annoy.Annoy`](../modules/generated/scikitplot.cexternals._annoy.Annoy.html#scikitplot.cexternals._annoy.Annoy "scikitplot.cexternals._annoy.Annoy") | Compiled with GCC/Clang. |
 | [`_annoy.AnnoyIndex`](../modules/generated/scikitplot.cexternals._annoy.AnnoyIndex.html#scikitplot.cexternals._annoy.AnnoyIndex "scikitplot.cexternals._annoy.AnnoyIndex") |  |
 

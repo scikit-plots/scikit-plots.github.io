@@ -1,6 +1,6 @@
 # PatternRiskWarning[#](#patternriskwarning "Link to this heading")
 
-exception scikitplot.cleanprompt.PatternRiskWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_pattern_risk.py#L114)[#](#scikitplot.cleanprompt.PatternRiskWarning "Link to this definition")
+exception scikitplot.cleanprompt.PatternRiskWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_pattern_risk.py#L114)[#](#scikitplot.cleanprompt.PatternRiskWarning "Link to this definition")
 :   A pack pattern has a shape that can backtrack catastrophically.
 
     Annotation:

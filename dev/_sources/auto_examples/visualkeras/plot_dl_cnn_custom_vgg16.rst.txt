@@ -214,7 +214,7 @@ Now visualize the model!
  .. code-block:: none
 
 
-    <PIL.ImageFont.FreeTypeFont object at 0x7acab41bb6e0>
+    <PIL.ImageFont.FreeTypeFont object at 0x75991c9bc410>
 
 
 
@@ -418,7 +418,7 @@ Now visualize the model!
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 17.208 seconds)
+   **Total running time of the script:** (0 minutes 17.800 seconds)
 
 
 .. _sphx_glr_download_auto_examples_visualkeras_plot_dl_cnn_custom_vgg16.py:

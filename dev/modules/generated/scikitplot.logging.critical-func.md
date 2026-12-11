@@ -1,6 +1,6 @@
 # critical[#](#critical "Link to this heading")
 
-scikitplot.logging.critical(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/logging/_logging.py#L1465)[#](#scikitplot.logging.critical "Link to this definition")
+scikitplot.logging.critical(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/logging/_logging.py#L1465)[#](#scikitplot.logging.critical "Link to this definition")
 :   Log a message at the CRITICAL log level.
 
     Parameters:

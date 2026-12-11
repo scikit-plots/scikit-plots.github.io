@@ -212,9 +212,9 @@ thresholded silently. No scikit-learn is needed; the results equal
 
 ## scikit-learn scorers[#](#scikit-learn-scorers "Link to this heading")
 
-[`make_corpus_scorer`](../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") mirrors [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.10)")
+[`make_corpus_scorer`](../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") mirrors [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.11)")
 (`score_func`, `greater_is_better`, `**kwargs`), and
-[`get_corpus_scorer`](../../modules/generated/scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer") mirrors [`sklearn.metrics.get_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer "(in scikit-learn v1.10)") with names
+[`get_corpus_scorer`](../../modules/generated/scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer") mirrors [`sklearn.metrics.get_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer "(in scikit-learn v1.11)") with names
 such as `"ndcg@10"`. Both add two ways to get predictions (for `sample_weight` and metadata
 routing, see [Metadata routing](../metadata_routing.html#metadata-routing)):
 
@@ -223,7 +223,7 @@ routing, see [Metadata routing](../metadata_routing.html#metadata-routing)):
   shares one `predict` call across several scorers; 1.3 calls it once per
   scorer.
 * `response_method="search"`: `estimator.search(query)` for each query, so
-  a corpus index can be scored directly. [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.10)")
+  a corpus index can be scored directly. [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.11)")
   cannot do this: its scorer calls `is_regressor(estimator)`, which needs
   scikit-learn’s estimator tags.
 

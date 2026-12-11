@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:14:14Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:30Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.cleanprompt.Guard","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -41,8 +41,8 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -67,10 +67,10 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="stylesheet" type="text/css" href="../../_static/styles/principles-ticker.css" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=de0fc20e"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -93,7 +93,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'modules/generated/scikitplot.cleanprompt.Guard';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://scikit-plots.github.io/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.5.dev0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -650,6 +650,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.get_config.html">get_config</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.set_config.html">set_config</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.show_config.html">show_config</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.show_runtime.html">show_runtime</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.show_versions.html">show_versions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.get_logger.html">get_logger</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.logger.html">logger</a></li>
@@ -1626,13 +1627,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2089,7 +2084,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>Guard<a class="headerlink" href="#guard" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">Guard</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cleaner</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'text'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verify</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L385"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">Guard</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cleaner</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'text'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verify</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L385"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard" title="Link to this definition">#</a></dt>
 <dd><p>Encode what goes to a model, check it, and decode what comes back.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2119,8 +2114,8 @@ placeholder for every turn, and the vault is cleared when the <code class="docut
 block ends. Nothing about the guard needs the network; you pass the
 function that calls the model.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="2b861f8a-199a-4466-88c0-531a68fc372b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('2b861f8a-199a-4466-88c0-531a68fc372b','fa0bbe43-a1f3-4cb0-8992-69fb31eda0b4','4aaf4ae0-73fe-4ccc-a3d7-64d309371c00','../../lite/tree/../notebooks/index.html?path=c1f26426_0c2c_497c_bc49_c21771f1184f.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="aa6a90de-da6b-4fbe-a13f-7ab5408cb798">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('aa6a90de-da6b-4fbe-a13f-7ab5408cb798','9065d348-ce8e-4270-acc5-8f2fff8643c7','61aac3ef-a1e8-4441-bccd-5a4189a4f1bd','../../lite/tree/../notebooks/index.html?path=61620c3f_420c_4a0e_8833_8bb1f88450e3.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cleanprompt</span><span class="w"> </span><span class="kn">import</span> <span class="n">FluentCleanPrompt</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">FluentCleanPrompt</span><span class="p">()</span><span class="o">.</span><span class="n">guard</span><span class="p">()</span> <span class="k">as</span> <span class="n">guard</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">guard</span><span class="o">.</span><span class="n">ask</span><span class="p">(</span>
@@ -2131,9 +2126,9 @@ function that calls the model.</p>
 </div>
 </div>
 </div>
-<div id="4aaf4ae0-73fe-4ccc-a3d7-64d309371c00" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('2b861f8a-199a-4466-88c0-531a68fc372b','4aaf4ae0-73fe-4ccc-a3d7-64d309371c00')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('2b861f8a-199a-4466-88c0-531a68fc372b','4aaf4ae0-73fe-4ccc-a3d7-64d309371c00')">Open In Tab</button></div><div id="fa0bbe43-a1f3-4cb0-8992-69fb31eda0b4" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="61aac3ef-a1e8-4441-bccd-5a4189a4f1bd" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('aa6a90de-da6b-4fbe-a13f-7ab5408cb798','61aac3ef-a1e8-4441-bccd-5a4189a4f1bd')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('aa6a90de-da6b-4fbe-a13f-7ab5408cb798','61aac3ef-a1e8-4441-bccd-5a4189a4f1bd')">Open In Tab</button></div><div id="9065d348-ce8e-4270-acc5-8f2fff8643c7" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.aask">
-<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">aask</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prompt</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L832"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.aask" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">aask</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prompt</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L832"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.aask" title="Link to this definition">#</a></dt>
 <dd><p>Guard <code class="docutils literal notranslate"><span class="pre">prompt</span></code>, await <code class="docutils literal notranslate"><span class="pre">call</span></code> with it, and decode the answer.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2178,7 +2173,7 @@ prompt. For a large document, <code class="docutils literal notranslate"><span c
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.achat">
-<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">achat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">messages</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L903"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.achat" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">achat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">messages</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L903"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.achat" title="Link to this definition">#</a></dt>
 <dd><p>Guard every message, await <code class="docutils literal notranslate"><span class="pre">call</span></code> with them, and decode the reply.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2218,7 +2213,7 @@ string or a message mapping.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.adecode_stream">
-<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">adecode_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chunks</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L777"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.adecode_stream" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">async</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">adecode_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chunks</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L777"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.adecode_stream" title="Link to this definition">#</a></dt>
 <dd><p>Decode a reply streamed by an asynchronous client.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2250,7 +2245,7 @@ string or a message mapping.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.ask">
-<span class="sig-name descname"><span class="pre">ask</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prompt</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L807"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.ask" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">ask</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prompt</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L807"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.ask" title="Link to this definition">#</a></dt>
 <dd><p>Guard <code class="docutils literal notranslate"><span class="pre">prompt</span></code>, pass it to <code class="docutils literal notranslate"><span class="pre">call</span></code>, and decode the answer.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2289,7 +2284,7 @@ string or a message mapping.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.chat">
-<span class="sig-name descname"><span class="pre">chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">messages</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L873"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.chat" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">messages</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">call</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L873"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.chat" title="Link to this definition">#</a></dt>
 <dd><p>Guard every message, pass them to <code class="docutils literal notranslate"><span class="pre">call</span></code>, and decode the reply.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2340,7 +2335,7 @@ part’s <code class="docutils literal notranslate"><span class="pre">text</span
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.clear">
-<span class="sig-name descname"><span class="pre">clear</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L446"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.clear" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">clear</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L446"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.clear" title="Link to this definition">#</a></dt>
 <dd><p>Drop every value; the guard cannot be used afterwards.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
@@ -2351,7 +2346,7 @@ part’s <code class="docutils literal notranslate"><span class="pre">text</span
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.decode_object">
-<span class="sig-name descname"><span class="pre">decode_object</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L584"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_object" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">decode_object</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L584"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_object" title="Link to this definition">#</a></dt>
 <dd><p>Return a JSON-like value with every string decoded.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2379,7 +2374,7 @@ the decoded JSON string.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.decode_stream">
-<span class="sig-name descname"><span class="pre">decode_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chunks</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L740"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_stream" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">decode_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chunks</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L740"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_stream" title="Link to this definition">#</a></dt>
 <dd><p>Decode a streamed reply, chunk by chunk.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2409,8 +2404,8 @@ decoded at once.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="3f89e1fc-8fe1-48b3-98af-6071f0dd3d8a">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('3f89e1fc-8fe1-48b3-98af-6071f0dd3d8a','7f3a2a58-cf7b-4077-a5a1-27966c7452cd','fbc30db3-ea0f-4eae-a23c-c688dbec517c','../../lite/tree/../notebooks/index.html?path=651da32e_600b_4bb1_b069_76c842de11bf.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="d1b956c2-5d14-47c4-af03-4e520560b6ac">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d1b956c2-5d14-47c4-af03-4e520560b6ac','09e3502d-3477-4897-a355-0e63fa3818a3','fd9c585f-e604-4947-aa9e-eb7269479d5f','../../lite/tree/../notebooks/index.html?path=7c489192_e460_44c9_8d0e_83e35e207f57.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cleanprompt</span><span class="w"> </span><span class="kn">import</span> <span class="n">FluentCleanPrompt</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">guard</span> <span class="o">=</span> <span class="n">FluentCleanPrompt</span><span class="p">()</span><span class="o">.</span><span class="n">guard</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">safe</span> <span class="o">=</span> <span class="n">guard</span><span class="o">.</span><span class="n">outgoing</span><span class="p">(</span><span class="s2">"mail ann@example.com"</span><span class="p">)</span>
@@ -2420,11 +2415,11 @@ decoded at once.</p>
 </div>
 </div>
 </div>
-<div id="fbc30db3-ea0f-4eae-a23c-c688dbec517c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('3f89e1fc-8fe1-48b3-98af-6071f0dd3d8a','fbc30db3-ea0f-4eae-a23c-c688dbec517c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('3f89e1fc-8fe1-48b3-98af-6071f0dd3d8a','fbc30db3-ea0f-4eae-a23c-c688dbec517c')">Open In Tab</button></div><div id="7f3a2a58-cf7b-4077-a5a1-27966c7452cd" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="fd9c585f-e604-4947-aa9e-eb7269479d5f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d1b956c2-5d14-47c4-af03-4e520560b6ac','fd9c585f-e604-4947-aa9e-eb7269479d5f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d1b956c2-5d14-47c4-af03-4e520560b6ac','fd9c585f-e604-4947-aa9e-eb7269479d5f')">Open In Tab</button></div><div id="09e3502d-3477-4897-a355-0e63fa3818a3" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.decode_tool_arguments">
-<span class="sig-name descname"><span class="pre">decode_tool_arguments</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">arguments</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">on_withheld</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'raise'</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L615"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_tool_arguments" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">decode_tool_arguments</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">arguments</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">on_withheld</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'raise'</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L615"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.decode_tool_arguments" title="Link to this definition">#</a></dt>
 <dd><p>Restore a tool call’s arguments with only the values this tool may get.</p>
 <dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2479,8 +2474,8 @@ network tool usually needs none.</p>
 <a class="reference internal" href="scikitplot.cleanprompt.Cleaner.html#scikitplot.cleanprompt.Cleaner.kinds_in" title="scikitplot.cleanprompt.Cleaner.kinds_in"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Cleaner.kinds_in</span></code></a>, the same restoration that decoding runs, so
 the check and the decode cannot disagree (<code class="docutils literal notranslate"><span class="pre">CP-073</span></code>).</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="ab051d78-630f-4b2a-a5db-9b77992ef857">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ab051d78-630f-4b2a-a5db-9b77992ef857','76a2b2ce-a1f1-47a2-9e33-7eed7d6808c3','e19b33d2-b1a6-46bb-bada-824bf51df577','../../lite/tree/../notebooks/index.html?path=dd1c7652_511c_435e_989a_b623e0837e1d.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="330eebc2-3a1a-4f02-b261-d46dfa1b5b87">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('330eebc2-3a1a-4f02-b261-d46dfa1b5b87','83b3a4ec-58ed-4e4a-be5e-9c5d059d3748','669cc130-27bc-491a-8b9b-6fb68a4af9ec','../../lite/tree/../notebooks/index.html?path=36fd863f_8b36_42c8_b40f_fa8319a034c9.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cleanprompt</span><span class="w"> </span><span class="kn">import</span> <span class="n">FluentCleanPrompt</span><span class="p">,</span> <span class="n">LeakError</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">guard</span> <span class="o">=</span> <span class="n">FluentCleanPrompt</span><span class="p">()</span><span class="o">.</span><span class="n">guard</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">_</span> <span class="o">=</span> <span class="n">guard</span><span class="o">.</span><span class="n">outgoing</span><span class="p">(</span><span class="s2">"mail ann@example.com, card 4242 4242 4242 4242"</span><span class="p">)</span>
@@ -2495,11 +2490,11 @@ the check and the decode cannot disagree (<code class="docutils literal notransl
 </div>
 </div>
 </div>
-<div id="e19b33d2-b1a6-46bb-bada-824bf51df577" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ab051d78-630f-4b2a-a5db-9b77992ef857','e19b33d2-b1a6-46bb-bada-824bf51df577')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ab051d78-630f-4b2a-a5db-9b77992ef857','e19b33d2-b1a6-46bb-bada-824bf51df577')">Open In Tab</button></div><div id="76a2b2ce-a1f1-47a2-9e33-7eed7d6808c3" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="669cc130-27bc-491a-8b9b-6fb68a4af9ec" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('330eebc2-3a1a-4f02-b261-d46dfa1b5b87','669cc130-27bc-491a-8b9b-6fb68a4af9ec')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('330eebc2-3a1a-4f02-b261-d46dfa1b5b87','669cc130-27bc-491a-8b9b-6fb68a4af9ec')">Open In Tab</button></div><div id="83b3a4ec-58ed-4e4a-be5e-9c5d059d3748" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.encode_object">
-<span class="sig-name descname"><span class="pre">encode_object</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L499"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.encode_object" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">encode_object</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L499"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.encode_object" title="Link to this definition">#</a></dt>
 <dd><p>Return a JSON-like value guarded as the JSON document it will become.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2549,8 +2544,8 @@ number under a sensitive field a numeric stand-in that keeps the JSON
 valid, reads <code class="docutils literal notranslate"><span class="pre">Key:</span> <span class="pre">value</span></code> prose inside strings (<code class="docutils literal notranslate"><span class="pre">CP-078</span></code>), and puts
 the whole document through the independent check.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="eb60b938-285b-46fa-8b40-3a7cf7fff8c8">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('eb60b938-285b-46fa-8b40-3a7cf7fff8c8','55829705-0a8d-4e22-a144-cfc37e9b5450','fa68d459-8a68-4906-9170-a7d33a4c7846','../../lite/tree/../notebooks/index.html?path=56e17358_18c9_438a_b751_5d3c9d402f75.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="6a6c7b84-f22b-4934-8743-040707cd3983">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('6a6c7b84-f22b-4934-8743-040707cd3983','643eb062-9151-4a81-b386-7aab9f83b8ff','d5d65086-b013-4519-900d-8be4b4191c4b','../../lite/tree/../notebooks/index.html?path=5b15e2ab_2576_4dee_98f9_c532c914b198.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cleanprompt</span><span class="w"> </span><span class="kn">import</span> <span class="n">FluentCleanPrompt</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">guard</span> <span class="o">=</span> <span class="n">FluentCleanPrompt</span><span class="p">()</span><span class="o">.</span><span class="n">guard</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">guard</span><span class="o">.</span><span class="n">encode_object</span><span class="p">({</span><span class="s2">"ann@example.com"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"card"</span><span class="p">:</span> <span class="mi">4242424242424242</span><span class="p">}})</span>
@@ -2559,11 +2554,11 @@ the whole document through the independent check.</p>
 </div>
 </div>
 </div>
-<div id="fa68d459-8a68-4906-9170-a7d33a4c7846" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('eb60b938-285b-46fa-8b40-3a7cf7fff8c8','fa68d459-8a68-4906-9170-a7d33a4c7846')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('eb60b938-285b-46fa-8b40-3a7cf7fff8c8','fa68d459-8a68-4906-9170-a7d33a4c7846')">Open In Tab</button></div><div id="55829705-0a8d-4e22-a144-cfc37e9b5450" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="d5d65086-b013-4519-900d-8be4b4191c4b" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('6a6c7b84-f22b-4934-8743-040707cd3983','d5d65086-b013-4519-900d-8be4b4191c4b')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('6a6c7b84-f22b-4934-8743-040707cd3983','d5d65086-b013-4519-900d-8be4b4191c4b')">Open In Tab</button></div><div id="643eb062-9151-4a81-b386-7aab9f83b8ff" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.incoming">
-<span class="sig-name descname"><span class="pre">incoming</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reply</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">strict</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L564"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.incoming" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">incoming</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reply</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">strict</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L564"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.incoming" title="Link to this definition">#</a></dt>
 <dd><p>Put the values back into a model’s reply.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2594,7 +2589,7 @@ the whole document through the independent check.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.outgoing">
-<span class="sig-name descname"><span class="pre">outgoing</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L452"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.outgoing" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">outgoing</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L452"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.outgoing" title="Link to this definition">#</a></dt>
 <dd><p>Return <code class="docutils literal notranslate"><span class="pre">text</span></code> safe to send, or raise before anything is sent.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2636,7 +2631,7 @@ the plan’s actions left a value in the text (<code class="docutils literal not
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.Guard.stream">
-<span class="sig-name descname"><span class="pre">stream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_guard.py#L729"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.stream" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">stream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_guard.py#L729"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.Guard.stream" title="Link to this definition">#</a></dt>
 <dd><p>Return a decoder for one streamed reply.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2767,8 +2762,8 @@ the plan’s actions left a value in the text (<code class="docutils literal not
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -2779,7 +2774,7 @@ the plan’s actions left a value in the text (<code class="docutils literal not
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
       <br/>
     
   </p>

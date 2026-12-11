@@ -1,6 +1,6 @@
 # get\_logger[#](#get-logger "Link to this heading")
 
-scikitplot.cleanprompt.get\_logger(**name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_logging.py#L136)[#](#scikitplot.cleanprompt.get_logger "Link to this definition")
+scikitplot.cleanprompt.get\_logger(**name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_logging.py#L136)[#](#scikitplot.cleanprompt.get_logger "Link to this definition")
 :   Return a logger under this submodule’s namespace.
 
     Parameters:

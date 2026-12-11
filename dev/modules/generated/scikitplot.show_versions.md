@@ -1,6 +1,6 @@
 # show\_versions[#](#show-versions "Link to this heading")
 
-scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/utils/_show_versions.py#L298)[#](#scikitplot.show_versions "Link to this definition")
+scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/utils/_show_versions.py#L298)[#](#scikitplot.show_versions "Link to this definition")
 :   Print or return debugging information about the system, Python, dependencies, and hardware.
 
     Parameters:
@@ -56,8 +56,8 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261206.9d6bf27
-                          pip: 26.3
+                   scikitplot: 0.5.dev0+git.20261211.f11d295
+                          pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
                         numpy: 2.5.5
@@ -67,7 +67,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                    matplotlib: 3.11.2
                        joblib: 1.6.0
                 threadpoolctl: 3.8.0
-                 scikit-learn: 1.9.1
+                 scikit-learn: 1.10.0
                       seaborn: 0.13.2
 
     Environment Variables:
@@ -113,8 +113,8 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
       'is_free_threaded_build': False,
       'is_running_no_gil': False,
       'is_gil_enabled': True},
-     'dependencies': {'scikitplot': '0.5.dev0+git.20261206.9d6bf27',
-      'pip': '26.3',
+     'dependencies': {'scikitplot': '0.5.dev0+git.20261211.f11d295',
+      'pip': '26.3.1',
       'setuptools': '84.2.1',
       'cython': '3.3.2',
       'numpy': '2.5.5',
@@ -124,7 +124,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
       'matplotlib': '3.11.2',
       'joblib': '1.6.0',
       'threadpoolctl': '3.8.0',
-      'scikit-learn': '1.9.1',
+      'scikit-learn': '1.10.0',
       'seaborn': '0.13.2'},
      'environment': {'runtime_envs': ['docker'],
       'CI': 'true',
@@ -163,8 +163,8 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261206.9d6bf27
-                          pip: 26.3
+                   scikitplot: 0.5.dev0+git.20261211.f11d295
+                          pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
                         numpy: 2.5.5
@@ -174,7 +174,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                    matplotlib: 3.11.2
                        joblib: 1.6.0
                 threadpoolctl: 3.8.0
-                 scikit-learn: 1.9.1
+                 scikit-learn: 1.10.0
                       seaborn: 0.13.2
 
     Environment Variables:

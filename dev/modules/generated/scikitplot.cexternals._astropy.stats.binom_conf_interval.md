@@ -1,6 +1,6 @@
 # binom\_conf\_interval[#](#binom-conf-interval "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/funcs.py#L66)[#](#scikitplot.cexternals._astropy.stats.binom_conf_interval "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/funcs.py#L70)[#](#scikitplot.cexternals._astropy.stats.binom_conf_interval "Link to this definition")
 :   Binomial proportion confidence interval given k successes,
     n trials.
 
@@ -35,10 +35,10 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
     :   * ****k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **NDArray**)
         * ****n**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **NDArray**)
         * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****interval**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'wilson'****,** **'jeffreys'****,** **'flat'****,** **'wald'****]**)
+        * ****interval**** (**Literal****[****'wilson'****,** **'jeffreys'****,** **'flat'****,** **'wald'****]**)
 
     Return type:
-    :   **NDArray**
+    :   NDArray
 
     Notes
 

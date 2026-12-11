@@ -1,6 +1,6 @@
 # FeatureColumnSelector[#](#featurecolumnselector "Link to this heading")
 
-class scikitplot.feature\_selection.FeatureColumnSelector(**kind=None**, **family=None**, **role='feature'**, **tag=None**, **is\_=()**, **is\_not=()**, **names=None**, **policy=None**, **schema=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_estimators.py#L484)[#](#scikitplot.feature_selection.FeatureColumnSelector "Link to this definition")
+class scikitplot.feature\_selection.FeatureColumnSelector(**kind=None**, **family=None**, **role='feature'**, **tag=None**, **is\_=()**, **is\_not=()**, **names=None**, **policy=None**, **schema=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/feature_selection/_estimators.py#L484)[#](#scikitplot.feature_selection.FeatureColumnSelector "Link to this definition")
 :   Column selector for `ColumnTransformer` driven by a feature schema.
 
     Called with the training frame when the `ColumnTransformer` is fitted, it
@@ -32,7 +32,7 @@ class scikitplot.feature\_selection.FeatureColumnSelector(**kind=None**, **famil
         * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema") **|** **None**)
 
     > **See also**
-    > [`sklearn.compose.make_column_selector`](https://scikit-learn.org/dev/modules/generated/sklearn.compose.make_column_selector.html#sklearn.compose.make_column_selector "(in scikit-learn v1.10)")
+    > [`sklearn.compose.make_column_selector`](https://scikit-learn.org/dev/modules/generated/sklearn.compose.make_column_selector.html#sklearn.compose.make_column_selector "(in scikit-learn v1.11)")
     :   The dtype-based counterpart.
 
     Notes
@@ -85,7 +85,7 @@ class scikitplot.feature\_selection.FeatureColumnSelector(**kind=None**, **famil
     ```
     Go BackOpen In Tab
 
-    \_\_call\_\_(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/feature_selection/_estimators.py#L573)[#](#scikitplot.feature_selection.FeatureColumnSelector.__call__ "Link to this definition")
+    \_\_call\_\_(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/feature_selection/_estimators.py#L573)[#](#scikitplot.feature_selection.FeatureColumnSelector.__call__ "Link to this definition")
     :   Return the matching columns of `X`.
 
         Parameters:

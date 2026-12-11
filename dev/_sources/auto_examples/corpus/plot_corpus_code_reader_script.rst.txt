@@ -614,7 +614,7 @@ result, and the time is in proportion to the text.
 
  .. code-block:: none
 
-    300 files, 104,850 lines, each line in exactly one chunk; read twice, identical; 0.18 s
+    300 files, 104,850 lines, each line in exactly one chunk; read twice, identical; 0.11 s
 
 
 
@@ -631,7 +631,7 @@ result, and the time is in proportion to the text.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.449 seconds)
+   **Total running time of the script:** (0 minutes 0.310 seconds)
 
 
 .. _sphx_glr_download_auto_examples_corpus_plot_corpus_code_reader_script.py:

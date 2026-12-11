@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-06T14:19:38Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:12:52Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"user_guide/corpus/evaluation","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -43,8 +43,8 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -68,10 +68,10 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="stylesheet" type="text/css" href="../../_static/styles/principles-ticker.css" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=de0fc20e"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -94,7 +94,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user_guide/corpus/evaluation';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://scikit-plots.github.io/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.5.dev0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -1250,9 +1250,9 @@ thresholded silently. No scikit-learn is needed; the results equal
 </section>
 <section id="scikit-learn-scorers">
 <h2>scikit-learn scorers<a class="headerlink" href="#scikit-learn-scorers" title="Link to this heading">#</a></h2>
-<p><a class="reference internal" href="../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer" title="scikitplot.corpus.make_corpus_scorer"><code class="xref py py-func docutils literal notranslate"><span class="pre">make_corpus_scorer</span></code></a> mirrors <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer" title="(in scikit-learn v1.10)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.make_scorer</span></code></a>
+<p><a class="reference internal" href="../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer" title="scikitplot.corpus.make_corpus_scorer"><code class="xref py py-func docutils literal notranslate"><span class="pre">make_corpus_scorer</span></code></a> mirrors <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer" title="(in scikit-learn v1.11)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.make_scorer</span></code></a>
 (<code class="docutils literal notranslate"><span class="pre">score_func</span></code>, <code class="docutils literal notranslate"><span class="pre">greater_is_better</span></code>, <code class="docutils literal notranslate"><span class="pre">**kwargs</span></code>), and
-<a class="reference internal" href="../../modules/generated/scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer" title="scikitplot.corpus.get_corpus_scorer"><code class="xref py py-func docutils literal notranslate"><span class="pre">get_corpus_scorer</span></code></a> mirrors <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer" title="(in scikit-learn v1.10)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.get_scorer</span></code></a> with names
+<a class="reference internal" href="../../modules/generated/scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer" title="scikitplot.corpus.get_corpus_scorer"><code class="xref py py-func docutils literal notranslate"><span class="pre">get_corpus_scorer</span></code></a> mirrors <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer" title="(in scikit-learn v1.11)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.get_scorer</span></code></a> with names
 such as <code class="docutils literal notranslate"><span class="pre">&quot;ndcg&#64;10&quot;</span></code>. Both add two ways to get predictions (for <code class="docutils literal notranslate"><span class="pre">sample_weight</span></code> and metadata
 routing, see <a class="reference internal" href="../metadata_routing.html#metadata-routing"><span class="std std-ref">Metadata routing</span></a>):</p>
 <ul class="simple">
@@ -1261,7 +1261,7 @@ routing, see <a class="reference internal" href="../metadata_routing.html#metada
 shares one <code class="docutils literal notranslate"><span class="pre">predict</span></code> call across several scorers; 1.3 calls it once per
 scorer.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">response_method=&quot;search&quot;</span></code>: <code class="docutils literal notranslate"><span class="pre">estimator.search(query)</span></code> for each query, so
-a corpus index can be scored directly. <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer" title="(in scikit-learn v1.10)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.make_scorer</span></code></a>
+a corpus index can be scored directly. <a class="reference external" href="https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer" title="(in scikit-learn v1.11)"><code class="xref py py-func docutils literal notranslate"><span class="pre">sklearn.metrics.make_scorer</span></code></a>
 cannot do this: its scorer calls <code class="docutils literal notranslate"><span class="pre">is_regressor(estimator)</span></code>, which needs
 scikit-learn’s estimator tags.</p></li>
 </ul>
@@ -1420,8 +1420,8 @@ a ranker from a pairwise function.</p></li>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1432,7 +1432,7 @@ a ranker from a pairwise function.</p></li>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261206.9d6bf27 2026-12-06T14:02Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
       <br/>
     
   </p>

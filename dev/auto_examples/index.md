@@ -1,6 +1,6 @@
 🤓 Scikit-plots Examples & Tutorials
   
- 0.5.dev0+git.20261206.9d6bf27 - December 06, 2026 14:02 UTC
+ 0.5.dev0+git.20261211.f11d295 - December 11, 2026 15:57 UTC
 
 # Examples[#](#examples "Link to this heading")
 
@@ -427,11 +427,11 @@ Compile and run the C++ Annoy with examples
 
 ## Array API support[#](#array-api-support "Link to this heading")
 
-Examples related to the `_lib` submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.10)") instance.
+Examples related to the `_lib` submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
 ## Calibration[#](#calibration "Link to this heading")
 
-Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_calibration_script_thumb.png)
 
@@ -441,7 +441,7 @@ plot\_calibration with examples
 
 ## Classification[#](#classification "Link to this heading")
 
-Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_classifier_eval_script_thumb.png)
 
@@ -675,7 +675,7 @@ Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents
 
 ## Clustering[#](#clustering "Link to this heading")
 
-Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_elbow_script_thumb.png)
 
@@ -924,7 +924,7 @@ Cython: Realtime compile\_and\_load (.pyx)
 
 ## Decile[#](#decile "Link to this heading")
 
-Examples related to the [`decile`](../apis/scikitplot.decile.html#module-scikitplot.decile "scikitplot.decile") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`decile`](../apis/scikitplot.decile.html#module-scikitplot.decile "scikitplot.decile") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
 > **See also**
 > * Seaborn-style decile analysis (Lift / Gain / KS) [`decileplot`](../modules/generated/scikitplot.seaborn.decileplot.html#scikitplot.seaborn.decileplot "scikitplot.seaborn.decileplot")
@@ -956,7 +956,7 @@ plot\_report with examples
 
 ## Decomposition[#](#decomposition "Link to this heading")
 
-Examples related to the [`decomposition`](../apis/scikitplot.api.html#module-scikitplot.api.decomposition "scikitplot.api.decomposition") submodule with e.g. [`PCA`](https://scikit-learn.org/dev/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA "(in scikit-learn v1.10)") instance.
+Examples related to the [`decomposition`](../apis/scikitplot.api.html#module-scikitplot.api.decomposition "scikitplot.api.decomposition") submodule with e.g. [`PCA`](https://scikit-learn.org/dev/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_pca_2d_projection_script_thumb.png)
 
@@ -1037,7 +1037,7 @@ Profile, route, trace and monitor wide tables
 ## Impute[#](#impute "Link to this heading")
 
 Examples related to the [`impute`](../apis/scikitplot.impute.html#module-scikitplot.impute "scikitplot.impute") submodule
-with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)")) instance.
+with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
 
 > **See also**
 > * [Houses Prices Tree Based Models (pickling ANNImputer)](https://www.kaggle.com/code/clkmuhammed/houses-prices-tree-based-models)
@@ -1120,7 +1120,7 @@ Profile a Notebook Cell with %%scikitplot\_profile
 
 # Lean[#](#lean "Link to this heading")
 
-Evidence on Lean projects, read from source text with [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"):
+Evidence on Lean projects, read from source text with `LeanIndex`:
 what a theorem claims, what its proof rests on, and whether any of that is
 `sorry`, an axiom or code that adds declarations at build time. Every
 item names its file and lines. The examples write their own projects: no
@@ -1464,7 +1464,7 @@ Misc Showcase
 ## MLflow[#](#id13 "Link to this heading")
 
 Examples related to the [`mlflow`](../apis/scikitplot.mlflow.html#module-scikitplot.mlflow "scikitplot.mlflow") submodule
-with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)")) instance.
+with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
 
 ```
 # 💡mlflow Need mlflow
@@ -1626,7 +1626,7 @@ Sparse Retrieval and Dense BM25 Diagnostics
 
 ## Regression[#](#regression "Link to this heading")
 
-Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_residuals_distribution_script_thumb1.png)
 
@@ -1637,7 +1637,7 @@ plot\_residuals\_distribution with examples
 ## Seaborn[#](#id15 "Link to this heading")
 
 Examples related to the [`seaborn`](../apis/scikitplot.seaborn.html#module-scikitplot.seaborn "scikitplot.seaborn") submodule
-with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)")) instance.
+with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
 
 ![](../_images/sphx_glr_plot_aucplot_script_thumb.png)
 
@@ -1655,7 +1655,7 @@ plot\_evalplot\_script with examples
 
 ## Stats[#](#stats "Link to this heading")
 
-Examples related to the [`stats`](../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats") submodule with e.g. [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)") instance.
+Examples related to the [`stats`](../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats") submodule with e.g. [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)") instance.
 
 ![](../_images/sphx_glr_plot_gaussian_mixture_models_thumb.png)
 

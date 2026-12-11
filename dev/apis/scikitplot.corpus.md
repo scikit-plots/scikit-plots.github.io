@@ -243,7 +243,7 @@ Class inheritance
 
 Class inheritance
 
-![Inheritance diagram of DocumentReader, DummyReader](../_images/inheritance-75931e4dd4613ee57dcc1c46d5ec4fea421d3e77.png)
+![Inheritance diagram of DocumentReader, DummyReader](../_images/inheritance-6d83bd6a8c65b37953dfa0bc56064c2182e94805.png)
 
 
 

@@ -423,6 +423,7 @@ reference and troubleshooting.
 **Dependencies**
 
 * [Troubleshooting](troubleshooting_faq.inc.html)
+  * [`Illegal instruction` on import, and the CPU a build needs](troubleshooting_faq.inc.html#illegal-instruction-on-import-and-the-cpu-a-build-needs)
   * [Obtaining Matplotlib version](troubleshooting_faq.inc.html#obtaining-matplotlib-version)
   * [`matplotlib` install location](troubleshooting_faq.inc.html#matplotlib-install-location)
   * [`matplotlib` configuration and cache directory locations](troubleshooting_faq.inc.html#matplotlib-configuration-and-cache-directory-locations)

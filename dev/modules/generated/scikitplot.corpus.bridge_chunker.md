@@ -1,6 +1,6 @@
 # bridge\_chunker[#](#bridge-chunker "Link to this heading")
 
-scikitplot.corpus.bridge\_chunker(**chunker**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_chunkers/_chunker_bridge.py#L525)[#](#scikitplot.corpus.bridge_chunker "Link to this definition")
+scikitplot.corpus.bridge\_chunker(**chunker**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_chunker_bridge.py#L525)[#](#scikitplot.corpus.bridge_chunker "Link to this definition")
 :   Wrap **chunker** in a bridge if it is a new-style chunker.
 
     Parameters:

@@ -1,6 +1,6 @@
 # RipleysKEstimator[#](#ripleyskestimator "Link to this heading")
 
-class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(**area**, **x\_max=None**, **y\_max=None**, **x\_min=None**, **y\_min=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L20)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator "Link to this definition")
+class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(**area**, **x\_max=None**, **y\_max=None**, **x\_min=None**, **y\_min=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L26)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator "Link to this definition")
 :   Estimators for Ripley’s K function for two-dimensional spatial data.
     See [[1]](#rc5e9dbe789b2-1), [[2]](#rc5e9dbe789b2-2), [[3]](#rc5e9dbe789b2-3), [[4]](#rc5e9dbe789b2-4), [[5]](#rc5e9dbe789b2-5) for detailed mathematical and
     practical aspects of those estimators.
@@ -75,45 +75,45 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(**area**, **x\_max
 
     Go BackOpen In Tab
 
-    Hfunction(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L188)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.Hfunction "Link to this definition")
+    Hfunction(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L194)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.Hfunction "Link to this definition")
     :   Evaluates the H function at `radii`. For parameter description
         see `evaluate` method.
 
         Parameters:
         :   * ****data**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
             * ****radii**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****mode**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'none'****,** **'translation'****,** **'ohser'****,** **'var-width'****,** **'ripley'****]**)
+            * ****mode**** (**\_ModeOps**)
 
         Return type:
-        :   **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+        :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    Lfunction(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L176)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.Lfunction "Link to this definition")
+    Lfunction(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L182)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.Lfunction "Link to this definition")
     :   Evaluates the L function at `radii`. For parameter description
         see `evaluate` method.
 
         Parameters:
         :   * ****data**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
             * ****radii**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****mode**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'none'****,** **'translation'****,** **'ohser'****,** **'var-width'****,** **'ripley'****]**)
+            * ****mode**** (**\_ModeOps**)
 
         Return type:
-        :   **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+        :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    \_\_call\_\_(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L140)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.__call__ "Link to this definition")
+    \_\_call\_\_(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L146)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.__call__ "Link to this definition")
     :   Call self as a function.
 
         Parameters:
         :   * ****data**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
             * ****radii**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****mode**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'none'****,** **'translation'****,** **'ohser'****,** **'var-width'****,** **'ripley'****]**)
+            * ****mode**** (**\_ModeOps**)
 
         Return type:
-        :   **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+        :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
     property area: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.area "Link to this definition")
     :   !! processed by numpydoc !!
 
-    evaluate(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L200)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.evaluate "Link to this definition")
+    evaluate(**data**, **radii**, **mode='none'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L206)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.evaluate "Link to this definition")
     :   Evaluates the Ripley K estimator for a given set of values `radii`.
 
         Parameters:
@@ -164,12 +164,12 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(**area**, **x\_max
         Parameters:
         :   * ****data**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
             * ****radii**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****mode**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'none'****,** **'translation'****,** **'ohser'****,** **'var-width'****,** **'ripley'****]**)
+            * ****mode**** (**\_ModeOps**)
 
         Return type:
-        :   **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+        :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    poisson(**radii**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/spatial.py#L159)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.poisson "Link to this definition")
+    poisson(**radii**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/spatial.py#L165)[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.poisson "Link to this definition")
     :   Evaluates the Ripley K function for the homogeneous Poisson process,
         also known as Complete State of Randomness (CSR).
 
@@ -185,7 +185,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(**area**, **x\_max
         :   ****radii**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
 
         Return type:
-        :   **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+        :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
     property x\_max: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.cexternals._astropy.stats.RipleysKEstimator.x_max "Link to this definition")
     :   !! processed by numpydoc !!

@@ -35,6 +35,8 @@ My tags: purpose: showcase
     ../auto_examples/corpus/plot_corpus_code_reader_script.rst
     ../auto_examples/corpus/plot_corpus_fluent_corpus_script.rst
     ../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script.rst
+    ../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v1.rst
+    ../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v2.rst
     ../auto_examples/corpus/plot_corpus_hamlet_custom_components_script.rst
     ../auto_examples/corpus/plot_corpus_knowledge_script.rst
     ../auto_examples/corpus/plot_corpus_lean_reader_script.rst

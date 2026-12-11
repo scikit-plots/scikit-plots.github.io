@@ -9,6 +9,8 @@ With this tag
 * [Cleanprompt from Python: Single Calls and Edge Cases](../auto_examples/cleanprompt/plot_cleanprompt_python_api_script.html)
 * [Read Source Code with CodeReader: from One File to a Whole Project](../auto_examples/corpus/plot_corpus_code_reader_script.html)
 * [Build and Search a Hamlet Corpus, Step by Step](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script.html)
+* [Build and Search a Real Hamlet Corpus with FluentCorpus](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v1.html)
+* [Build and Search a Real Hamlet Corpus with FluentCorpus](../auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v2.html)
 * [Read Lean Proofs with LeanReader: Tracing Every Line of a Formal Development](../auto_examples/corpus/plot_corpus_lean_reader_script.html)
 * [Build a Multi-Source WHO Corpus](../auto_examples/corpus/plot_corpus_who_per_file_script.html)
 * [One Configuration File for Laptops, CI and Agents](../auto_examples/env/plot_env_config_policy_script.html)

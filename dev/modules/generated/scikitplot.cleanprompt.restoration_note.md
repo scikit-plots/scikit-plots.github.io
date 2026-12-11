@@ -1,6 +1,6 @@
 # restoration\_note[#](#restoration-note "Link to this heading")
 
-scikitplot.cleanprompt.restoration\_note(**result**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_render.py#L207)[#](#scikitplot.cleanprompt.restoration_note "Link to this definition")
+scikitplot.cleanprompt.restoration\_note(**result**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_render.py#L207)[#](#scikitplot.cleanprompt.restoration_note "Link to this definition")
 :   Return a one-line, secret-free description of a restoration.
 
     Parameters:

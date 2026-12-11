@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T14:31:39.947963Z",
+      "created": "2026-12-11T16:22:56.435876Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T14:19:54.593110Z",
+      "last_modified": "2026-12-11T16:13:07.128024Z",
       "mimetype": null,
       "name": "plot_impute_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/impute/plot_impute_script.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T14:31:39.947963Z",
+  "created": "2026-12-11T16:22:56.435876Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T14:31:39.947963Z",
+  "last_modified": "2026-12-11T16:22:56.435876Z",
   "mimetype": null,
   "name": "impute",
   "path": "jupyterlite_contents/auto_examples/impute",

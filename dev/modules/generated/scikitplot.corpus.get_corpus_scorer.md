@@ -1,6 +1,6 @@
 # get\_corpus\_scorer[#](#get-corpus-scorer "Link to this heading")
 
-scikitplot.corpus.get\_corpus\_scorer(**name**, **\***, **response\_method='predict'**, **id\_getter=None**, **on\_degraded='raise'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_metrics/_scorer.py#L524)[#](#scikitplot.corpus.get_corpus_scorer "Link to this definition")
+scikitplot.corpus.get\_corpus\_scorer(**name**, **\***, **response\_method='predict'**, **id\_getter=None**, **on\_degraded='raise'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_metrics/_scorer.py#L524)[#](#scikitplot.corpus.get_corpus_scorer "Link to this definition")
 :   Return a new scorer for a metric name.
 
     Parameters:
@@ -23,7 +23,7 @@ scikitplot.corpus.get\_corpus\_scorer(**name**, **\***, **response\_method='pred
 
     Returns:
     :   scorer
-        :   A new instance on every call, as [`sklearn.metrics.get_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer "(in scikit-learn v1.10)").
+        :   A new instance on every call, as [`sklearn.metrics.get_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.get_scorer.html#sklearn.metrics.get_scorer "(in scikit-learn v1.11)").
 
     Raises:
     :   ValueError

@@ -29,7 +29,7 @@ own to these estimators.
 
 ## `scikitplot.experimental.pipeline.Pipeline`[#](#scikitplot-experimental-pipeline-pipeline "Link to this heading")
 
-The experimental `Pipeline` subclasses [`sklearn.pipeline.Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.10)")
+The experimental `Pipeline` subclasses [`sklearn.pipeline.Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)")
 and inherits its `get_metadata_routing`, so the rules are scikit-learn’s:
 
 | Routing | Call | Result |

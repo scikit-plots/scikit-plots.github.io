@@ -7,7 +7,7 @@ to download the full example code or to run this example in your browser via Jup
 A reviewer of a formal proof asks three questions first: what does the
 theorem claim, what does its proof rest on, and does any of that rest on
 `sorry`, an axiom, `native_decide` or code that adds declarations when
-Lean builds the project? [`LeanIndex`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex") answers them from the source
+Lean builds the project? `LeanIndex` answers them from the source
 text, every item with its file and lines. This example goes from a project
 of three files to a generated one of a few hundred:
 
@@ -69,7 +69,7 @@ def where(item):
 ## 1. A project summary[#](#a-project-summary "Link to this heading")
 
 Three files: definitions that state a claim, lemmas (one of them left
-`sorry`), and the main results. [`LeanIndex.summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary") covers the
+`sorry`), and the main results. `LeanIndex.summary` covers the
 whole project; every flag comes with where it is.
 
 ```
@@ -113,7 +113,7 @@ missing project modules: 0
 
 ## 2. A dossier[#](#a-dossier "Link to this heading")
 
-[`LeanIndex.dossier`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier") quotes the statement and the project
+`LeanIndex.dossier` quotes the statement and the project
 definitions it unfolds to (what the claim **means**), follows the proof
 through every declaration it names, and gives the path to each flag. The
 verdict never claims more than the text shows.
@@ -149,7 +149,7 @@ lexical red flags: named_dependencies ['sorry']
 
 ```
 
-[`LeanIndex.render`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.render "scikitplot.lean.LeanIndex.render") turns any report into Markdown, every item
+`LeanIndex.render` turns any report into Markdown, every item
 keeping its `file:line`.
 
 ```
@@ -308,7 +308,7 @@ from S/: flags ['sorry'], imported modules: fail
 
 ## 7. Discovery[#](#discovery "Link to this heading")
 
-[`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") lists candidates, each by a stated rule:
+`LeanIndex.discover` lists candidates, each by a stated rule:
 results named from many files (rules), theorems of one statement shape
 (patterns), what is stated without proof (claims), and questions the
 structure raises (anomalies). A candidate is not a conclusion.
@@ -333,7 +333,7 @@ headline results: ['main', 'main_shaky']
 
 ## 8. Helper documents, exported twice[#](#helper-documents-exported-twice "Link to this heading")
 
-[`LeanIndex.export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") writes the summary, discovery, a dossier per
+`LeanIndex.export` writes the summary, discovery, a dossier per
 headline result (and per target) as Markdown and JSON, and one JSON
 record per item for a corpus or an MCP server. Exporting again with
 fewer targets removes what it no longer writes, and nothing else.
@@ -403,14 +403,14 @@ print(far["verdict"], "-", far["dependencies"]["declarations"], "declarations re
 
 ```
 ```
-300 files indexed in 0.89 s; dossier in 0.007 s
+300 files indexed in 0.64 s; dossier in 0.007 s
 lexical red flags: named_dependencies - 299 declarations reached
 
 ```
 
 Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.061 seconds)
+****Total running time of the script:**** (0 minutes 0.744 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_index_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_index_script.ipynb)
 

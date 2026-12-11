@@ -1,6 +1,6 @@
 # UnicodeNormalizer[#](#unicodenormalizer "Link to this heading")
 
-class scikitplot.corpus.UnicodeNormalizer(**form='NFC'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L259)[#](#scikitplot.corpus.UnicodeNormalizer "Link to this definition")
+class scikitplot.corpus.UnicodeNormalizer(**form='NFC'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L259)[#](#scikitplot.corpus.UnicodeNormalizer "Link to this definition")
 :   Apply Unicode normalisation (NFC, NFD, NFKC, or NFKD).
 
     Parameters:
@@ -26,7 +26,7 @@ class scikitplot.corpus.UnicodeNormalizer(**form='NFC'**)[[source]](https://gith
     ```
     Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L226)[#](#scikitplot.corpus.UnicodeNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L226)[#](#scikitplot.corpus.UnicodeNormalizer.normalize_doc "Link to this definition")
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -44,7 +44,7 @@ class scikitplot.corpus.UnicodeNormalizer(**form='NFC'**)[[source]](https://gith
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_normalizers/_normalizer.py#L290)[#](#scikitplot.corpus.UnicodeNormalizer.normalize_text "Link to this definition")
+    normalize\_text(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L290)[#](#scikitplot.corpus.UnicodeNormalizer.normalize_text "Link to this definition")
     :   Apply Unicode normalisation to the text.
 
         Parameters:

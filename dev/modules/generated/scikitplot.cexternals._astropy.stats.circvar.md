@@ -1,6 +1,6 @@
 # circvar[#](#circvar "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.circvar(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L133)[#](#scikitplot.cexternals._astropy.stats.circvar "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circvar(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L136)[#](#scikitplot.cexternals._astropy.stats.circvar "Link to this definition")
 :   Computes the circular variance of an array of circular data.
 
     There are some concepts for defining measures of dispersion for circular
@@ -28,12 +28,12 @@ scikitplot.cexternals.\_astropy.stats.circvar(**data**, **axis=None**, **weights
         :   Circular variance.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   **NDArray** | **DummyQuantity**
+    :   NDArray | Quantity
 
     Notes
 

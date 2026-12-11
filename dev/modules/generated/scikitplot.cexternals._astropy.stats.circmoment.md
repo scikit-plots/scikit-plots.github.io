@@ -1,6 +1,6 @@
 # circmoment[#](#circmoment "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.circmoment(**data**, **p=1.0**, **centered=False**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L275)[#](#scikitplot.cexternals._astropy.stats.circmoment "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circmoment(**data**, **p=1.0**, **centered=False**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L278)[#](#scikitplot.cexternals._astropy.stats.circmoment "Link to this definition")
 :   Computes the `p`-th trigonometric circular moment for an array
     of circular data.
 
@@ -32,14 +32,14 @@ scikitplot.cexternals.\_astropy.stats.circmoment(**data**, **p=1.0**, **centered
             the `p`-th circular moment, respectively.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****p**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * ****centered**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   **NDArray** | **DummyQuantity**
+    :   NDArray | Quantity
 
     References
 

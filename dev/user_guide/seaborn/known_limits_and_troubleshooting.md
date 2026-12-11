@@ -18,7 +18,7 @@ Default colors
 Feature importances
 :   `modelplot` shows impurity-based importances, computed on training data;
     they favour high-cardinality features. Prefer
-    [`sklearn.inspection.permutation_importance`](https://scikit-learn.org/dev/modules/generated/sklearn.inspection.permutation_importance.html#sklearn.inspection.permutation_importance "(in scikit-learn v1.10)") on held-out data when
+    [`sklearn.inspection.permutation_importance`](https://scikit-learn.org/dev/modules/generated/sklearn.inspection.permutation_importance.html#sklearn.inspection.permutation_importance "(in scikit-learn v1.11)") on held-out data when
     that matters.
 
 If a plot fails after a seaborn upgrade, determine whether the wrapper relies on

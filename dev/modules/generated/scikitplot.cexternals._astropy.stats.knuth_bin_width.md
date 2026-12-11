@@ -1,6 +1,6 @@
 # knuth\_bin\_width[#](#knuth-bin-width "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.knuth\_bin\_width(**data**, **return\_bins=False**, **quiet=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/histogram.py#L315)[#](#scikitplot.cexternals._astropy.stats.knuth_bin_width "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.knuth\_bin\_width(**data**, **return\_bins=False**, **quiet=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/histogram.py#L319)[#](#scikitplot.cexternals._astropy.stats.knuth_bin_width "Link to this definition")
 :   Return the optimal histogram bin width using Knuth’s rule.
 
     Knuth’s rule is a fixed-width, Bayesian approach to determining
@@ -29,7 +29,7 @@ scikitplot.cexternals.\_astropy.stats.knuth\_bin\_width(**data**, **return\_bins
         * ****quiet**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
 
     Return type:
-    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), **NDArray**]
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), NDArray]
 
     > **See also**
     > [`freedman_bin_width`](scikitplot.cexternals._astropy.stats.freedman_bin_width.html#scikitplot.cexternals._astropy.stats.freedman_bin_width "scikitplot.cexternals._astropy.stats.freedman_bin_width")

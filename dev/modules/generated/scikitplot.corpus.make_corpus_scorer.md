@@ -1,6 +1,6 @@
 # make\_corpus\_scorer[#](#make-corpus-scorer "Link to this heading")
 
-scikitplot.corpus.make\_corpus\_scorer(**score\_func**, **\***, **response\_method='predict'**, **greater\_is\_better=True**, **id\_getter=None**, **on\_degraded='raise'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_metrics/_scorer.py#L407)[#](#scikitplot.corpus.make_corpus_scorer "Link to this definition")
+scikitplot.corpus.make\_corpus\_scorer(**score\_func**, **\***, **response\_method='predict'**, **greater\_is\_better=True**, **id\_getter=None**, **on\_degraded='raise'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_metrics/_scorer.py#L407)[#](#scikitplot.corpus.make_corpus_scorer "Link to this definition")
 :   Make a scikit-learn compatible scorer from a corpus metric.
 
     Parameters:
@@ -55,7 +55,7 @@ scikitplot.corpus.make\_corpus\_scorer(**score\_func**, **\***, **response\_meth
     > [`get_corpus_scorer`](scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer")
     :   The same from a name such as `"ndcg@10"`.
 
-    [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.10)")
+    [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.11)")
     :   The scikit-learn original.
 
     Examples

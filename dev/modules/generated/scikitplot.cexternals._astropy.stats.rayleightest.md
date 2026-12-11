@@ -1,6 +1,6 @@
 # rayleightest[#](#rayleightest "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L404)[#](#scikitplot.cexternals._astropy.stats.rayleightest "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L407)[#](#scikitplot.cexternals._astropy.stats.rayleightest "Link to this definition")
 :   Performs the Rayleigh test of uniformity.
 
     This test is used to identify a non-uniform distribution, i.e. it is
@@ -30,12 +30,12 @@ scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **we
     :   ****p-value****float or `~astropy.units.Quantity` [‘dimensionless’]
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **DummyQuantity**
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | Quantity
 
     References
 

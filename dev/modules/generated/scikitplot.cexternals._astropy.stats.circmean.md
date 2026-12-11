@@ -1,6 +1,6 @@
 # circmean[#](#circmean "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.circmean(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L87)[#](#scikitplot.cexternals._astropy.stats.circmean "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circmean(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L90)[#](#scikitplot.cexternals._astropy.stats.circmean "Link to this definition")
 :   Computes the circular mean angle of an array of circular data.
 
     Parameters:
@@ -23,12 +23,12 @@ scikitplot.cexternals.\_astropy.stats.circmean(**data**, **axis=None**, **weight
         :   Circular mean.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   **NDArray** | **DummyQuantity**
+    :   NDArray | Quantity
 
     References
 

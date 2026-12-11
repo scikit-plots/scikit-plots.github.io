@@ -1,6 +1,6 @@
 # biweight\_location[#](#biweight-location "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **M=None**, **axis=None**, **\***, **ignore\_nan=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/biweight.py#L46)[#](#scikitplot.cexternals._astropy.stats.biweight_location "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **M=None**, **axis=None**, **\***, **ignore\_nan=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/biweight.py#L50)[#](#scikitplot.cexternals._astropy.stats.biweight_location "Link to this definition")
 :   Compute the biweight location.
 
     The biweight location is a robust statistic for determining the
@@ -60,7 +60,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
         * ****ignore\_nan**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
 
     Return type:
-    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **NDArray**[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
     > **See also**
     > [`biweight_scale`](scikitplot.cexternals._astropy.stats.biweight_scale.html#scikitplot.cexternals._astropy.stats.biweight_scale "scikitplot.cexternals._astropy.stats.biweight_scale"), [`biweight_midvariance`](scikitplot.cexternals._astropy.stats.biweight_midvariance.html#scikitplot.cexternals._astropy.stats.biweight_midvariance "scikitplot.cexternals._astropy.stats.biweight_midvariance"), [`biweight_midcovariance`](scikitplot.cexternals._astropy.stats.biweight_midcovariance.html#scikitplot.cexternals._astropy.stats.biweight_midcovariance "scikitplot.cexternals._astropy.stats.biweight_midcovariance")

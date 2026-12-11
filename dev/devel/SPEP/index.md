@@ -2,7 +2,7 @@ Release:
 :   0.5
 
 Date:
-:   December 06, 2026 14:02 UTC
+:   December 11, 2026 15:57 UTC
 
 # Scikit-plots Enhancement Proposals[#](#scikit-plots-enhancement-proposals "Link to this heading")
 

@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T14:31:39.955327Z",
+      "created": "2026-12-11T16:22:56.443026Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T14:19:54.604240Z",
+      "last_modified": "2026-12-11T16:13:07.138024Z",
       "mimetype": null,
       "name": "plot_mlflow.ipynb",
       "path": "jupyterlite_contents/auto_examples/mlflow/plot_mlflow.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T14:31:39.955327Z",
+  "created": "2026-12-11T16:22:56.443026Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T14:31:39.955327Z",
+  "last_modified": "2026-12-11T16:22:56.443026Z",
   "mimetype": null,
   "name": "mlflow",
   "path": "jupyterlite_contents/auto_examples/mlflow",

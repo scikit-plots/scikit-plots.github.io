@@ -1,15 +1,12 @@
 # SimpleImputer[#](#simpleimputer "Link to this heading")
 
-class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strategy='mean'**, **fill\_value=None**, **copy=True**, **add\_indicator=False**, **keep\_empty\_features=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/impute/_base.py#L171)[#](#scikitplot.impute.SimpleImputer "Link to this definition")
+class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strategy='mean'**, **fill\_value=None**, **copy=True**, **add\_indicator=False**, **keep\_empty\_features=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/impute/_base.py#L170)[#](#scikitplot.impute.SimpleImputer "Link to this definition")
 :   Univariate imputer for completing missing values with simple strategies.
 
     Replace missing values using a descriptive statistic (e.g. mean, median, or
     most frequent) along each column, or using a constant value.
 
-    Read more in the [User Guide](https://scikit-learn.org/dev/modules/impute.html#impute "(in scikit-learn v1.10)").
-
-    Added in version 0.20: `SimpleImputer` replaces the previous `sklearn.preprocessing.Imputer`
-    estimator which is now removed.
+    Read more in the [User Guide](https://scikit-learn.org/dev/modules/impute.html#impute "(in scikit-learn v1.11)").
 
     Parameters:
     :   ****missing\_values****int, float, str, np.nan, None or pandas.NA, default=np.nan
@@ -33,8 +30,6 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
             * If an instance of Callable, then replace missing values using the
               scalar statistic returned by running the callable over a dense 1d
               array containing non-missing values of each column.
-
-            Added in version 0.20: strategy=”constant” for fixed value imputation.
 
             Added in version 1.5: strategy=callable for custom value imputation.
 
@@ -77,17 +72,15 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
             During [`transform`](#scikitplot.impute.SimpleImputer.transform "scikitplot.impute.SimpleImputer.transform"), features corresponding to `np.nan`
             statistics will be discarded.
 
-        ****indicator\_****[`MissingIndicator`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.MissingIndicator.html#sklearn.impute.MissingIndicator "(in scikit-learn v1.10)")
+        ****indicator\_****[`MissingIndicator`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.MissingIndicator.html#sklearn.impute.MissingIndicator "(in scikit-learn v1.11)")
         :   Indicator used to add binary indicators for missing values.
             `None` if `add_indicator=False`.
 
         ****n\_features\_in\_****int
-        :   Number of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.10)").
-
-            Added in version 0.24.
+        :   Number of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)").
 
         ****feature\_names\_in\_****ndarray of shape (`n_features_in_`,)
-        :   Names of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.10)"). Defined only when `X`
+        :   Names of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)"). Defined only when `X`
             has feature names that are all strings.
 
             Added in version 1.0.
@@ -107,7 +100,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
     In a prediction context, simple imputation usually performs poorly when
     associated with a weak learner. However, with a powerful learner, it can
     lead to as good or better performance than complex imputation such as
-    [`IterativeImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.IterativeImputer.html#sklearn.impute.IterativeImputer "(in scikit-learn v1.10)") or [`KNNImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.KNNImputer.html#sklearn.impute.KNNImputer "(in scikit-learn v1.10)").
+    [`IterativeImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.IterativeImputer.html#sklearn.impute.IterativeImputer "(in scikit-learn v1.11)") or [`KNNImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.KNNImputer.html#sklearn.impute.KNNImputer "(in scikit-learn v1.11)").
 
     Examples
 
@@ -127,11 +120,11 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
     ```
 
     For a more detailed example see
-    [Imputing missing values before building an estimator](https://scikit-learn.org/dev/auto_examples/impute/plot_missing_values.html#sphx-glr-auto-examples-impute-plot-missing-values-py "(in scikit-learn v1.10)").
+    [Imputing missing values before building an estimator](https://scikit-learn.org/dev/auto_examples/impute/plot_missing_values.html#sphx-glr-auto-examples-impute-plot-missing-values-py "(in scikit-learn v1.11)").
 
     Go BackOpen In Tab
 
-    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/impute/_base.py#L430)[#](#scikitplot.impute.SimpleImputer.fit "Link to this definition")
+    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/impute/_base.py#L420)[#](#scikitplot.impute.SimpleImputer.fit "Link to this definition")
     :   Fit the imputer on `X`.
 
         Parameters:
@@ -146,7 +139,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****self****object
             :   Fitted estimator.
 
-    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.impute.SimpleImputer.fit_transform "Link to this definition")
+    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.impute.SimpleImputer.fit_transform "Link to this definition")
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -167,7 +160,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****X\_new****ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/impute/_base.py#L760)[#](#scikitplot.impute.SimpleImputer.get_feature_names_out "Link to this definition")
+    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/impute/_base.py#L748)[#](#scikitplot.impute.SimpleImputer.get_feature_names_out "Link to this definition")
     :   Get output feature names for transformation.
 
         Parameters:
@@ -185,7 +178,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****feature\_names\_out****ndarray of str objects
             :   Transformed feature names.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_metadata_requests.py#L1743)[#](#scikitplot.impute.SimpleImputer.get_metadata_routing "Link to this definition")
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)[#](#scikitplot.impute.SimpleImputer.get_metadata_routing "Link to this definition")
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -193,10 +186,10 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
 
         Returns:
         :   ****routing****MetadataRequest
-            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.10)") encapsulating
+            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.impute.SimpleImputer.get_params "Link to this definition")
+    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.impute.SimpleImputer.get_params "Link to this definition")
     :   Get parameters for this estimator.
 
         Parameters:
@@ -208,7 +201,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****params****dict
             :   Parameter names mapped to their values.
 
-    inverse\_transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/impute/_base.py#L690)[#](#scikitplot.impute.SimpleImputer.inverse_transform "Link to this definition")
+    inverse\_transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/impute/_base.py#L680)[#](#scikitplot.impute.SimpleImputer.inverse_transform "Link to this definition")
     :   Convert the data back to the original representation.
 
         Inverts the `transform` operation performed on an array.
@@ -221,8 +214,6 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         indicator, and the imputation done at `transform` time won’t be
         inverted.
 
-        Added in version 0.24.
-
         Parameters:
         :   ****X****array-like of shape (n\_samples, n\_features + n\_features\_missing\_indicator)
             :   The imputed data to be reverted to original data. It has to be
@@ -233,11 +224,11 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
             :   The original `X` with missing values as it was prior
                 to imputation.
 
-    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_set_output.py#L400)[#](#scikitplot.impute.SimpleImputer.set_output "Link to this definition")
+    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_set_output.py#L394)[#](#scikitplot.impute.SimpleImputer.set_output "Link to this definition")
     :   Set output container.
 
-        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.10)") for more details
-        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.10)") for an
+        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
+        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.11)") for an
         example on how to use the API.
 
         Parameters:
@@ -255,11 +246,11 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****self****estimator instance
             :   Estimator instance.
 
-    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.impute.SimpleImputer.set_params "Link to this definition")
+    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.impute.SimpleImputer.set_params "Link to this definition")
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
-        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.10)")). The latter have
+        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)")). The latter have
         parameters of the form `<component>__<parameter>` so that it’s
         possible to update each component of a nested object.
 
@@ -271,7 +262,7 @@ class scikitplot.impute.SimpleImputer(**\***, **missing\_values=nan**, **strateg
         :   ****self****estimator instance
             :   Estimator instance.
 
-    transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/impute/_base.py#L601)[#](#scikitplot.impute.SimpleImputer.transform "Link to this definition")
+    transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/impute/_base.py#L591)[#](#scikitplot.impute.SimpleImputer.transform "Link to this definition")
     :   Impute all missing values in `X`.
 
         Parameters:

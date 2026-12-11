@@ -35,6 +35,7 @@ Configure global settings and get information about the working environment.
   get_config  
   set_config  
   show_config  
+  show_runtime  
   show_versions
 
 .. _scikitplot_ref-module-level-globals:

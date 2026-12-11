@@ -5,7 +5,7 @@ to download the full example code or to run this example in your browser via Jup
 # annoy impute with examples[#](#annoy-impute-with-examples "Link to this heading")
 
 Examples related to the [`ANNImputer`](../../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer") class
-with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.10)")) instance.
+with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
 
 > **See also**
 > * <https://scikit-learn.org/stable/auto_examples/impute/plot_missing_values.html#sphx-glr-auto-examples-impute-plot-missing-values-py>
@@ -200,7 +200,7 @@ time_data[0] = T
 
 ```
 ```
-18.72468376159668
+16.983400583267212
 
 ```
 
@@ -229,7 +229,7 @@ time_data[1] = T
 
 ```
 ```
-19.001749515533447
+17.942554235458374
 
 ```
 
@@ -255,7 +255,7 @@ time_data[2] = T
 
 ```
 ```
-20.461365222930908
+22.572795867919922
 
 ```
 
@@ -285,13 +285,13 @@ time_data[3] = T
 
 ```
 ```
-20.737470865249634
+21.545021772384644
 
 ```
 
 ### kNN-imputation of the missing values[#](#knn-imputation-of-the-missing-values "Link to this heading")
 
-[`KNNImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.KNNImputer.html#sklearn.impute.KNNImputer "(in scikit-learn v1.10)") imputes missing values using the weighted
+[`KNNImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.KNNImputer.html#sklearn.impute.KNNImputer "(in scikit-learn v1.11)") imputes missing values using the weighted
 or unweighted mean of the desired number of nearest neighbors. If your features
 have vastly different scales (as in the California housing dataset),
 consider re-scaling them to potentially improve performance.
@@ -319,16 +319,16 @@ time_data[4] = T
 
 ```
 ```
-33.77466320991516
+38.595579862594604
 
 ```
 
 ### Iterative imputation of the missing values[#](#iterative-imputation-of-the-missing-values "Link to this heading")
 
-Another option is the [`IterativeImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.IterativeImputer.html#sklearn.impute.IterativeImputer "(in scikit-learn v1.10)"). This uses
+Another option is the [`IterativeImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.IterativeImputer.html#sklearn.impute.IterativeImputer "(in scikit-learn v1.11)"). This uses
 round-robin regression, modeling each feature with missing values as a
 function of other features, in turn. We use the class’s default choice
-of the regressor model ([`BayesianRidge`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.BayesianRidge.html#sklearn.linear_model.BayesianRidge "(in scikit-learn v1.10)"))
+of the regressor model ([`BayesianRidge`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.BayesianRidge.html#sklearn.linear_model.BayesianRidge "(in scikit-learn v1.11)"))
 to predict missing feature values. The performance of the predictor
 may be negatively affected by vastly different scales of the features,
 so we re-scale the features in the California housing dataset.
@@ -357,7 +357,7 @@ time_data[5] = T
 
 ```
 ```
-20.773829221725464
+25.047865629196167
 
 ```
 
@@ -378,7 +378,7 @@ from scikitplot.impute import ANNImputer
 
 ```
 ```
-0.5.dev0+git.20261126.740e0f5
+0.5.dev0+git.20261108.f7759b5
 
 ```
 ```
@@ -404,7 +404,7 @@ time_data[6] = T
 
 ```
 ```
-24.14823818206787
+26.728587865829468
 
 ```
 ```
@@ -438,7 +438,7 @@ time_data[7] = T
 
 ```
 ```
-22.87216806411743
+22.812661170959473
 
 ```
 
@@ -549,7 +549,7 @@ neighbor retrieval and degraded imputation quality.
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: impute](../../_tags/model-workflow-impute.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (3 minutes 1.077 seconds)
+****Total running time of the script:**** (3 minutes 12.846 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo11.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/impute/plot_impute_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo11.svg)](../../lite/lab/index.html?path=auto_examples/impute/plot_impute_script.ipynb)
 

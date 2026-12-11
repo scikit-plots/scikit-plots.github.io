@@ -1,6 +1,6 @@
 # exception[#](#exception "Link to this heading")
 
-scikitplot.logging.exception(**msg**, **\*args**, **exc\_info=True**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/logging/_logging.py#L1542)[#](#scikitplot.logging.exception "Link to this definition")
+scikitplot.logging.exception(**msg**, **\*args**, **exc\_info=True**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/logging/_logging.py#L1542)[#](#scikitplot.logging.exception "Link to this definition")
 :   Log a message with severity ‘ERROR’ on the root logger.
 
     With exception information. If the logger has no handlers,

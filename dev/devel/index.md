@@ -1,6 +1,6 @@
 Scikit-plots Contributing
   
- 0.5.dev0+git.20261206.9d6bf27 - December 06, 2026 14:02 UTC
+ 0.5.dev0+git.20261211.f11d295 - December 11, 2026 15:57 UTC
 
 # [Contributing Guidelines to scikit-plots](#id1)[#](#contributing-guidelines-to-scikit-plots "Link to this heading")
 
@@ -199,6 +199,16 @@ and managing a development environment and workflow:
   * [Installing C header files](guide_ccython.html#installing-c-header-files)
   * [Preventing importing at build time](guide_ccython.html#preventing-importing-at-build-time)
   * [Speed up your builds with ccache](guide_ccython.html#speed-up-your-builds-with-ccache)
+* [CPU Baseline and Run-time Dispatch](guide_cpu_dispatch.html)
+  * [The model](guide_cpu_dispatch.html#the-model)
+  * [Build options](guide_cpu_dispatch.html#build-options)
+  * [Adding a dispatched kernel](guide_cpu_dispatch.html#adding-a-dispatched-kernel)
+  * [Adding a native module](guide_cpu_dispatch.html#adding-a-native-module)
+  * [Keeping in sync with NumPy](guide_cpu_dispatch.html#keeping-in-sync-with-numpy)
+  * [Checks](guide_cpu_dispatch.html#checks)
+  * [Performance](guide_cpu_dispatch.html#performance)
+  * [CI and wheels](guide_cpu_dispatch.html#ci-and-wheels)
+  * [Review checklist](guide_cpu_dispatch.html#review-checklist)
 **Python Free-threaded (No-GIL) Guide**
 
 * [Python Free-threaded Guide](guide_python_nogil.html)

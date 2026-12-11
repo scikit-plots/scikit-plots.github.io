@@ -573,7 +573,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.989 seconds)
+****Total running time of the script:**** (0 minutes 2.011 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_packs_formats_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_packs_formats_script.ipynb)
 
@@ -589,15 +589,15 @@ Related examples
 
 [Cleanprompt as a Gate: Any Model, Any Agent, Nothing Private Leaves](plot_cleanprompt_guard_agents_script.html)
 
-Cleanprompt as a Gate: Any Model, Any Agent, Nothing Private Leaves![](../../_images/sphx_glr_plot_cleanprompt_notebooks_script_thumb.png)
-
-[Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data](plot_cleanprompt_notebooks_script.html)
-
-Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data![](../../_images/sphx_glr_plot_cleanprompt_recipes_script_thumb.png)
+Cleanprompt as a Gate: Any Model, Any Agent, Nothing Private Leaves![](../../_images/sphx_glr_plot_cleanprompt_recipes_script_thumb.png)
 
 [Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents](plot_cleanprompt_recipes_script.html)
 
-Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
+Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents![](../../_images/sphx_glr_plot_cleanprompt_notebooks_script_thumb.png)
+
+[Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data](plot_cleanprompt_notebooks_script.html)
+
+Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 
 [Cleanprompt Moderate: Policies, Entities, and the Vault’s Lifecycle](plot_cleanprompt_moderate_script.html)
 

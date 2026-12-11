@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-06T14:31:39.947459Z",
+      "created": "2026-12-11T16:22:56.435397Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-06T14:19:54.592184Z",
+      "last_modified": "2026-12-11T16:13:07.127024Z",
       "mimetype": null,
       "name": "plot_feature_profiling_and_lineage.ipynb",
       "path": "jupyterlite_contents/auto_examples/feature_selection/plot_feature_profiling_and_lineage.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-06T14:31:39.947459Z",
+  "created": "2026-12-11T16:22:56.435397Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-06T14:31:39.947459Z",
+  "last_modified": "2026-12-11T16:22:56.435397Z",
   "mimetype": null,
   "name": "feature_selection",
   "path": "jupyterlite_contents/auto_examples/feature_selection",

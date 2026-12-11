@@ -151,6 +151,15 @@ reference on concepts repeated across the APIs, see :ref:`glossary-index`.
 
           :mod:`scikitplot`
 
+  * - :obj:`~scikitplot.show_runtime` 
+    - .. div:: sk-apis-search-desc
+
+        .. currentmodule:: scikitplot
+        .. autoshortsummary:: scikitplot.show_runtime
+        .. div:: caption
+
+          :mod:`scikitplot`
+
   * - :obj:`~scikitplot.show_versions` 
     - .. div:: sk-apis-search-desc
 

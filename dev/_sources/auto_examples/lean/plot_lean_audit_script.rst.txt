@@ -408,7 +408,7 @@ does not say the proof holds. Each dossier ends with the steps that do.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.039 seconds)
+   **Total running time of the script:** (0 minutes 0.034 seconds)
 
 
 .. _sphx_glr_download_auto_examples_lean_plot_lean_audit_script.py:

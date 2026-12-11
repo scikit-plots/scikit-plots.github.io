@@ -1,6 +1,6 @@
 # circstd[#](#circstd "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights=None**, **method='angular'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L192)[#](#scikitplot.cexternals._astropy.stats.circstd "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights=None**, **method='angular'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L195)[#](#scikitplot.cexternals._astropy.stats.circstd "Link to this definition")
 :   Computes the circular standard deviation of an array of circular data.
 
     The standard deviation implemented here is based on the definitions given
@@ -40,13 +40,13 @@ scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights
         :   Angular or circular standard deviation.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
         * ****method**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
 
     Return type:
-    :   **NDArray** | **DummyQuantity**
+    :   NDArray | Quantity
 
     References
 

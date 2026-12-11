@@ -1,6 +1,6 @@
 # PackError[#](#packerror "Link to this heading")
 
-exception scikitplot.cleanprompt.PackError(**source**, **problems**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_packs.py#L176)[#](#scikitplot.cleanprompt.PackError "Link to this definition")
+exception scikitplot.cleanprompt.PackError(**source**, **problems**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_packs.py#L176)[#](#scikitplot.cleanprompt.PackError "Link to this definition")
 :   A pack document is invalid.
 
     Parameters:

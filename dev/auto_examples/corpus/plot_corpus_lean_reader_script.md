@@ -185,7 +185,7 @@ show(read(refs, "Refs.lean", references=True), "references", "opens")
 
 With `statements=True` (whole commands: `lines_per_chunk=None`) each
 theorem also carries its statement. Chunks read with both are what
-[`scikitplot.lean.LeanIndex.add_chunks`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks") indexes, for a file inside an
+`scikitplot.lean.LeanIndex.add_chunks` indexes, for a file inside an
 archive, say: the same index as reading the file. A project that defines
 commands gives them first (`learn_commands`, `defined_commands`) and
 reads each file with `commands=index.commands()`.
@@ -311,7 +311,7 @@ all 5,002 lines are in exactly one chunk
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.247 seconds)
+****Total running time of the script:**** (0 minutes 0.226 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_lean_reader_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_lean_reader_script.ipynb)
 

@@ -1,6 +1,6 @@
 # GetDummies[#](#getdummies "Link to this heading")
 
-class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, **'**, **col\_name\_sep='\_'**, **drop=None**, **sparse\_output=False**, **dtype=<class 'numpy.float64'>**, **handle\_unknown='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L108)[#](#scikitplot.preprocessing.GetDummies "Link to this definition")
+class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, **'**, **col\_name\_sep='\_'**, **drop=None**, **sparse\_output=False**, **dtype=<class 'numpy.float64'>**, **handle\_unknown='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L108)[#](#scikitplot.preprocessing.GetDummies "Link to this definition")
 :   Multi-column multi-label string column one-hot encoder [[1]](#rbcee2ffc57f9-1).
 
     Custom transformer to expand string columns that contain multiple labels
@@ -47,10 +47,10 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
     [`pandas.from_dummies`](https://pandas.pydata.org/docs/dev/reference/api/pandas.from_dummies.html#pandas.from_dummies "(in pandas v3.2)")
     :   Convert dummy codes back to categorical DataFrame.
 
-    [`sklearn.preprocessing.OneHotEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.OneHotEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder "(in scikit-learn v1.11)")
     :   General-purpose one-hot encoder.
 
-    [`sklearn.preprocessing.MultiLabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html#sklearn.preprocessing.MultiLabelBinarizer "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.MultiLabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html#sklearn.preprocessing.MultiLabelBinarizer "(in scikit-learn v1.11)")
     :   Multi-label binarizer for iterable of iterables.
 
     References
@@ -98,12 +98,12 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
     ```
     Go BackOpen In Tab
 
-    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L402)[#](#scikitplot.preprocessing.GetDummies.fit "Link to this definition")
+    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L402)[#](#scikitplot.preprocessing.GetDummies.fit "Link to this definition")
     :   Learn dummy categories from training data.
 
         Stores column order, prefixes, and categories for later alignment.
 
-    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.preprocessing.GetDummies.fit_transform "Link to this definition")
+    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.preprocessing.GetDummies.fit_transform "Link to this definition")
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -124,10 +124,10 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
         :   ****X\_new****ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L537)[#](#scikitplot.preprocessing.GetDummies.get_feature_names_out "Link to this definition")
+    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L537)[#](#scikitplot.preprocessing.GetDummies.get_feature_names_out "Link to this definition")
     :   Return feature names after transformation.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_metadata_requests.py#L1743)[#](#scikitplot.preprocessing.GetDummies.get_metadata_routing "Link to this definition")
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)[#](#scikitplot.preprocessing.GetDummies.get_metadata_routing "Link to this definition")
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -135,10 +135,10 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
 
         Returns:
         :   ****routing****MetadataRequest
-            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.10)") encapsulating
+            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.preprocessing.GetDummies.get_params "Link to this definition")
+    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.preprocessing.GetDummies.get_params "Link to this definition")
     :   Get parameters for this estimator.
 
         Parameters:
@@ -150,11 +150,11 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
         :   ****params****dict
             :   Parameter names mapped to their values.
 
-    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_set_output.py#L400)[#](#scikitplot.preprocessing.GetDummies.set_output "Link to this definition")
+    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_set_output.py#L394)[#](#scikitplot.preprocessing.GetDummies.set_output "Link to this definition")
     :   Set output container.
 
-        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.10)") for more details
-        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.10)") for an
+        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
+        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.11)") for an
         example on how to use the API.
 
         Parameters:
@@ -172,11 +172,11 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
         :   ****self****estimator instance
             :   Estimator instance.
 
-    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.preprocessing.GetDummies.set_params "Link to this definition")
+    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.preprocessing.GetDummies.set_params "Link to this definition")
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
-        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.10)")). The latter have
+        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)")). The latter have
         parameters of the form `<component>__<parameter>` so that it’s
         possible to update each component of a nested object.
 
@@ -188,7 +188,7 @@ class scikitplot.preprocessing.GetDummies(**\***, **columns=None**, **sep='**, *
         :   ****self****estimator instance
             :   Estimator instance.
 
-    transform(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L478)[#](#scikitplot.preprocessing.GetDummies.transform "Link to this definition")
+    transform(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L478)[#](#scikitplot.preprocessing.GetDummies.transform "Link to this definition")
     :   Transform new data into dummy-expanded format.
 
         Steps:

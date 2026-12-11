@@ -92,7 +92,7 @@ ANNoy (Approximate Nearest Neighbors Oh Yeah)
 
 Class inheritance
 
-![Inheritance diagram of Index](../_images/inheritance-7d3bf2b5e90632e5fa2e703ef843e7b0116fd3d5.png)
+![Inheritance diagram of Index](../_images/inheritance-dfc61a4114eebeef98ddb510e933849e5ce591cb.png)
 
 
 

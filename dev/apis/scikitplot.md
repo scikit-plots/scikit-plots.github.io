@@ -23,6 +23,7 @@ Documentation is available in the docstrings and online at
 | [`get_config`](../modules/generated/scikitplot.get_config.html#scikitplot.get_config "scikitplot.get_config") | Retrieve current values for configuration set by [`set_config`](../modules/generated/scikitplot.set_config.html#scikitplot.set_config "scikitplot.set_config"). |
 | [`set_config`](../modules/generated/scikitplot.set_config.html#scikitplot.set_config "scikitplot.set_config") | Set global scikit-plots configuration. |
 | [`show_config`](../modules/generated/scikitplot.show_config.html#scikitplot.show_config "scikitplot.show_config") | Show libraries and system information on which SciPy was built and is being used |
+| [`show_runtime`](../modules/generated/scikitplot.show_runtime.html#scikitplot.show_runtime "scikitplot.show_runtime") | Print or return the CPU features and kernels used on this machine. |
 | [`show_versions`](../modules/generated/scikitplot.show_versions.html#scikitplot.show_versions "scikitplot.show_versions") | Print or return debugging information about the system, Python, dependencies, and hardware. |
 
 ## Module-Level Globals[#](#module-level-globals "Link to this heading")

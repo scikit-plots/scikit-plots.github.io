@@ -506,9 +506,9 @@ be squashed because the intent is to merge the branch histories.
 After the release is published to PyPI and conda, it should be announced
 through our communication channels:
 
-* Send a short version of the release notes and acknowledgments to all the [Mailing lists](https://matplotlib.org/devdocs/devel/communication_guide.html#mailing-lists "(in Matplotlib v3.12.0.dev1000+g8aff9c314)")
-* Post highlights and link to [What’s new](https://matplotlib.org/devdocs/release/release_notes.html#release-notes "(in Matplotlib v3.12.0.dev1000+g8aff9c314)") on the
-  active [social media accounts](https://matplotlib.org/devdocs/devel/communication_guide.html#social-media "(in Matplotlib v3.12.0.dev1000+g8aff9c314)")
+* Send a short version of the release notes and acknowledgments to all the [Mailing lists](https://matplotlib.org/devdocs/devel/communication_guide.html#mailing-lists "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+* Post highlights and link to [What’s new](https://matplotlib.org/devdocs/release/release_notes.html#release-notes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") on the
+  active [social media accounts](https://matplotlib.org/devdocs/devel/communication_guide.html#social-media "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
 * Add a release announcement to the “News” section of
   [matplotlib.org](https://github.com/matplotlib/mpl-brochure-site) by editing
   `docs/body.html`. Link to the auto-generated announcement discourse post,

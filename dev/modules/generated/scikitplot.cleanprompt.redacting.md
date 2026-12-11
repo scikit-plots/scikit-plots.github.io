@@ -1,6 +1,6 @@
 # redacting[#](#redacting "Link to this heading")
 
-class scikitplot.cleanprompt.redacting(**secrets=None**, **logger=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_logging.py#L439)[#](#scikitplot.cleanprompt.redacting "Link to this definition")
+class scikitplot.cleanprompt.redacting(**secrets=None**, **logger=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_logging.py#L439)[#](#scikitplot.cleanprompt.redacting "Link to this definition")
 :   Scrub known secrets from log records for the duration of a block.
 
     Parameters:

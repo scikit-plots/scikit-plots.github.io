@@ -1,6 +1,6 @@
 # LenetOptions[#](#lenetoptions "Link to this heading")
 
-class scikitplot.visualkeras.LenetOptions(**to\_file=None**, **min\_xy=20**, **max\_xy=220**, **scale\_xy=4.0**, **type\_ignore=None**, **index\_ignore=None**, **color\_map=None**, **background\_fill='black'**, **padding=20**, **layer\_spacing=40**, **map\_spacing=4**, **max\_visual\_channels=12**, **connector\_fill='gray'**, **connector\_width=1**, **patch\_fill='#7db7ff'**, **patch\_outline='black'**, **patch\_scale=1.0**, **patch\_alpha\_on\_image=140**, **seed=None**, **draw\_connections=True**, **draw\_patches=True**, **font=None**, **font\_color='white'**, **top\_label\_padding=6**, **bottom\_label\_padding=6**, **top\_label=True**, **bottom\_label=True**, **styles=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/externals/_visualkeras/options.py#L312)[#](#scikitplot.visualkeras.LenetOptions "Link to this definition")
+class scikitplot.visualkeras.LenetOptions(**to\_file=None**, **min\_xy=20**, **max\_xy=220**, **scale\_xy=4.0**, **type\_ignore=None**, **index\_ignore=None**, **color\_map=None**, **background\_fill='black'**, **padding=20**, **layer\_spacing=40**, **map\_spacing=4**, **max\_visual\_channels=12**, **connector\_fill='gray'**, **connector\_width=1**, **patch\_fill='#7db7ff'**, **patch\_outline='black'**, **patch\_scale=1.0**, **patch\_alpha\_on\_image=140**, **seed=None**, **draw\_connections=True**, **draw\_patches=True**, **font=None**, **font\_color='white'**, **top\_label\_padding=6**, **bottom\_label\_padding=6**, **top\_label=True**, **bottom\_label=True**, **styles=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/options.py#L312)[#](#scikitplot.visualkeras.LenetOptions "Link to this definition")
 :   Typed configuration bundle for `visualkeras.lenet_view`.
 
     The fields correspond directly to the parameters documented on
@@ -96,7 +96,7 @@ class scikitplot.visualkeras.LenetOptions(**to\_file=None**, **min\_xy=20**, **m
 
     to\_file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.visualkeras.LenetOptions.to_file "Link to this definition")
 
-    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/externals/_visualkeras/options.py#L358)[#](#scikitplot.visualkeras.LenetOptions.to_kwargs "Link to this definition")
+    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/options.py#L358)[#](#scikitplot.visualkeras.LenetOptions.to_kwargs "Link to this definition")
     :   Return the options object as a plain keyword-argument mapping.
 
         Return type:

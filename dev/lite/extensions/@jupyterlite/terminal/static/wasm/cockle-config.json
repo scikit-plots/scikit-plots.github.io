@@ -19,7 +19,7 @@
         }
       },
       "wasm": true,
-      "build_string": "hbf2ed24_3",
+      "build_string": "hbf2ed24_4",
       "platform": "emscripten-wasm32",
       "version": "9.12",
       "channel": "https://prefix.dev/emscripten-forge/6x"
@@ -38,7 +38,7 @@
     },
     "less": {
       "wasm": true,
-      "build_string": "h0f36635_0",
+      "build_string": "h0f36635_1",
       "platform": "emscripten-wasm32",
       "version": "710",
       "channel": "https://prefix.dev/emscripten-forge/6x",

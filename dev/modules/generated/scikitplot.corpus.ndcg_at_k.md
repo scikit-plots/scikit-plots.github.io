@@ -1,6 +1,6 @@
 # ndcg\_at\_k[#](#ndcg-at-k "Link to this heading")
 
-scikitplot.corpus.ndcg\_at\_k(**y\_true**, **y\_pred**, **\***, **k=10**, **gain='linear'**, **sample\_weight=None**, **relevance\_threshold=1**, **duplicates='raise'**, **zero\_division='warn'**, **average='mean'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_metrics/_ranking.py#L811)[#](#scikitplot.corpus.ndcg_at_k "Link to this definition")
+scikitplot.corpus.ndcg\_at\_k(**y\_true**, **y\_pred**, **\***, **k=10**, **gain='linear'**, **sample\_weight=None**, **relevance\_threshold=1**, **duplicates='raise'**, **zero\_division='warn'**, **average='mean'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_metrics/_ranking.py#L811)[#](#scikitplot.corpus.ndcg_at_k "Link to this definition")
 :   Normalised discounted cumulative gain (nDCG@k) over graded judgments.
 
     Parameters:
@@ -56,7 +56,7 @@ scikitplot.corpus.ndcg\_at\_k(**y\_true**, **y\_pred**, **\***, **k=10**, **gain
     Notes
 
     This takes rankings of identifiers and graded judgments, the form a
-    retrieval system produces. [`sklearn.metrics.ndcg_score`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.ndcg_score.html#sklearn.metrics.ndcg_score "(in scikit-learn v1.10)") takes score
+    retrieval system produces. [`sklearn.metrics.ndcg_score`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.ndcg_score.html#sklearn.metrics.ndcg_score "(in scikit-learn v1.11)") takes score
     matrices over a fixed label set instead.
 
     Examples

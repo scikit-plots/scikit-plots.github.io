@@ -1,6 +1,6 @@
 # as\_dict[#](#as-dict "Link to this heading")
 
-scikitplot.cleanprompt.as\_dict(**obj**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cleanprompt/_types.py#L329)[#](#scikitplot.cleanprompt.as_dict "Link to this definition")
+scikitplot.cleanprompt.as\_dict(**obj**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_types.py#L329)[#](#scikitplot.cleanprompt.as_dict "Link to this definition")
 :   Return a JSON-safe, secret-free dictionary for a result object.
 
     Parameters:

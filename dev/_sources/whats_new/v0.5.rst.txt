@@ -26,9 +26,9 @@ Version 0.5
 
 .. towncrier release notes start
 
-.. _changes_0_5_dev0+git_20261206_9d6bf27:
+.. _changes_0_5_dev0+git_20261211_f11d295:
 
-Version 0.5.dev0+git.20261206.9d6bf27
+Version 0.5.dev0+git.20261211.f11d295
 =====================================
 
 **December 2026**
@@ -64,6 +64,12 @@ Build and packaging
   its JupyterLite requirements ``python_version >= "3.10"``, the only
   Pythons they install on. :pr:`954`
 
+- |Feature| Every native extension checks the CPU at import the way NumPy does: a build
+  whose baseline the CPU lacks (for example ``-Dcpu-baseline=native`` copied
+  to another machine) raises NumPy's ``RuntimeError`` naming the missing
+  features instead of crashing with ``Illegal instruction``, and each module
+  reports ``__cpu_baseline__``, ``__cpu_dispatch__`` and ``__cpu_features__``. :pr:`1140`
+
 - |Fix| Building scikit-plots from a checkout owned by another user (conda-forge,
   Docker, CI caches) no longer writes ``safe.directory`` into your global Git
   configuration, which also named the wrong directory and so never helped: the
@@ -95,6 +101,12 @@ Build and packaging
   compiles one line against the runner's standard library before building,
   so a future mismatch stops there with the Clang version required. :pr:`948`
 
+- |Fix| Wheels no longer crash with ``Illegal instruction`` (SIGILL) on CPUs older
+  than the machine that built them: the extensions were compiled with
+  ``-march=native``, and now use the same CPU baseline as NumPy's wheels
+  (x86-64-v2 on x86_64). For the fastest build that runs only on the building
+  machine, use ``pip install . -Csetup-args=-Dcpu-baseline=native``. :pr:`1140`
+
 - ``.pre-commit-config.yaml`` runs ``action-validator`` on every GitHub
   Actions workflow, so an unknown key, a bad ``needs`` reference or a glob
   that matches nothing fails at commit time instead of when the workflow
@@ -104,6 +116,26 @@ Build and packaging
   ``scikitplot.nc``) are updated from 2.16.0 to 2.18.0, the latest release.
   Upstream's experimental ``develop`` headers, which no scikit-plots extension
   used, are gone with it. :pr:`1089`
+
+- The pinned uv and Pipenv environments can be regenerated for every Python
+  from 3.8 to 3.15. ``docker/environments.json`` lists the versions, the ones
+  kept in this repository (3.10 to 3.15) and requirements left out where they
+  cannot install (the MCP SDK below Python 3.10). Python 3.8 and 3.9 are
+  published in ``scikit-plots/scikit-plots-envs``. :pr:`1133`
+
+- The pinned Pipenv environments are locked without installing the
+  development set: the Pipfile is written from the requirements and only the
+  runtime set is installed as a check, so a new Python whose development
+  packages have no wheels yet (3.15) still gets its lock. :pr:`1136`
+
+- The pinned uv and Pipenv environments in ``docker/`` cover Python 3.11 to
+  3.15. Environments for 3.8, 3.9 and 3.10 are published in
+  ``scikit-plots/scikit-plots-envs``, which keeps every version from 3.8 to 3.15. :pr:`1137`
+
+- Building scikit-plots from source needs Meson 1.10 or newer (it declared
+  1.5): the CPU-feature module behind ``import('features')``, now vendored
+  from NumPy's Meson at a recorded commit, fails on Meson 1.5 to 1.9. Meson
+  now stops with its own version error instead of a ``TypeError``. :pr:`1139`
 
 Compatibility and dependencies
 ------------------------------
@@ -261,6 +293,14 @@ Security
   configuration for direct callers. Previously the policy was never
   consulted. Nothing changes when no policy is set. A rejected value raises
   ``SecurityPolicyViolationError``. :pr:`1117`
+
+- |Fix| Pull requests are labelled again. GitHub has blocked ``pull_request_target``
+  by default in public repositories since 2026-12-02, so the labeler stopped
+  starting. It now runs on ``workflow_run`` after an unprivileged
+  ``pull_request`` workflow, from the default branch, and never runs code from
+  the pull request. ``tools/maint_tools/generate_pr_labeler.py check`` fails
+  when the labeler uses ``pull_request_target`` again or names a trigger
+  workflow that does not exist. :pr:`1141`
 
 scikitplot (top-level)
 ----------------------
@@ -645,6 +685,17 @@ scikitplot.cexternals
 - |Fix| Importing ``scikitplot.cexternals._astropy.utils.data`` (and calling
   ``utils.misc.find_api_page``, which imports it) raises an ``ImportError``
   that names the missing astropy parts, instead of a ``NameError``. :pr:`1124`
+
+scikitplot.cexternals._annoy
+----------------------------
+
+- |Feature| Annoy's float32 distance kernels (dot, Euclidean, Manhattan) are compiled
+  for the CPU baseline and again for AVX2/FMA (``X86_V3``) and AVX-512
+  (``X86_V4``), and the fastest one the running CPU supports is picked at
+  import with NumPy's dispatcher, so wheels stay portable and still use the
+  wide vector units, as fast as or faster than a ``-march=native`` build
+  (four accumulators). ``NPY_DISABLE_CPU_FEATURES`` / ``NPY_ENABLE_CPU_FEATURES``
+  pin the choice; ``annoylib.__cpu_targets_info__`` reports it. :pr:`1140`
 
 scikitplot.cleanprompt
 ----------------------
@@ -2002,6 +2053,10 @@ scikitplot.mlflow
 scikitplot.nc
 -------------
 
+- |Fix| ``scikitplot.nc._nc`` can be imported: it exported its init function under
+  the wrong name. The unused, empty ``scikitplot.nc._nc_develop`` extension
+  is no longer built. :pr:`1140`
+
 - ``scikitplot.nc`` declares ``__all__`` (``dot`` and ``get_include``, as
   exported before), so the API-reference check reads it. :pr:`937`
 
@@ -2206,6 +2261,13 @@ scikitplot.seaborn
 scikitplot.stats
 ----------------
 
+- |Fix| On Python 3.8, 3.9 and 3.10, ``scikitplot.stats`` lacked the bundled
+  astropy statistics (``sigma_clip``, ``sigma_clipped_stats``,
+  ``bayesian_blocks``, ``biweight_location`` and the rest): the bundled copy
+  needed Python 3.11 and NumPy 1.21 to import, and the failure was hidden.
+  It now imports on every supported Python, and a bundled backend that fails
+  to import logs a warning with the cause. :pr:`1134`
+
 - |API| ``scikitplot.stats`` declares ``__all__``: each optional backend
   (astropy statistics, Tweedie) adds its names only when it imports, so
   ``__all__`` never lists an absent name, and ``import *`` no longer leaks
@@ -2215,6 +2277,12 @@ scikitplot.stats
 
 scikitplot.utils
 ----------------
+
+- |Feature| :func:`scikitplot.show_runtime` reports, like :func:`numpy.show_runtime`, the
+  CPU baseline of the build, the dispatch targets this machine has and lacks,
+  NumPy's two environment variables and the kernel each module chose.
+  ``import scikitplot`` runs the CPU check first (``scikitplot._core._cpu``),
+  so even the vendored compiled modules are covered. :pr:`1140`
 
 - |Fix| Removed the private ``scikitplot.utils._fixes.tarfile_extractall``. On a
   Python without tar extraction filters it fell back to extracting with no
@@ -2231,6 +2299,12 @@ scikitplot.utils
 - |API| ``scikitplot.utils`` declares ``__all__``: ``from scikitplot.utils import *``
   no longer leaks ``logger`` and ``annotations``. ``get_path`` and
   ``remove_path`` are now in the API reference. :pr:`937`
+
+- ``scikitplot.utils.validation.check_array(..., copy=False,
+  force_writeable=True)`` keeps making the read-only view of a pandas 3
+  DataFrame writeable without a copy, when the frame's array allows it.
+  scikit-learn 1.10 copies in this case; the two now differ, and the tests
+  check scikit-plots' function (they had imported scikit-learn's). :pr:`1135`
 
 scikitplot.visualkeras
 ----------------------

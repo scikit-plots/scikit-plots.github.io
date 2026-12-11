@@ -1,6 +1,6 @@
 # vtest[#](#vtest "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.vtest(**data**, **mu=0.0**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L477)[#](#scikitplot.cexternals._astropy.stats.vtest "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.vtest(**data**, **mu=0.0**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L480)[#](#scikitplot.cexternals._astropy.stats.vtest "Link to this definition")
 :   Performs the Rayleigh test of uniformity where the alternative
     hypothesis H1 is assumed to have a known mean angle `mu`.
 
@@ -25,13 +25,13 @@ scikitplot.cexternals.\_astropy.stats.vtest(**data**, **mu=0.0**, **axis=None**,
     :   ****p-value****float or `~astropy.units.Quantity` [‘dimensionless’]
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
-        * ****mu**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **DummyQuantity** **|** **None**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
+        * ****mu**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **Quantity** **|** **None**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **DummyQuantity**
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | Quantity
 
     References
 

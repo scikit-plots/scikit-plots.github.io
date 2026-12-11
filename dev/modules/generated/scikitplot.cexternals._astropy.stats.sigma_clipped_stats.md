@@ -1,6 +1,6 @@
 # sigma\_clipped\_stats[#](#sigma-clipped-stats "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.sigma\_clipped\_stats(**data**, **mask=None**, **mask\_value=None**, **sigma=3.0**, **sigma\_lower=None**, **sigma\_upper=None**, **maxiters=5**, **cenfunc='median'**, **stdfunc='std'**, **std\_ddof=0**, **axis=None**, **grow=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1212)[#](#scikitplot.cexternals._astropy.stats.sigma_clipped_stats "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.sigma\_clipped\_stats(**data**, **mask=None**, **mask\_value=None**, **sigma=3.0**, **sigma\_lower=None**, **sigma\_upper=None**, **maxiters=5**, **cenfunc='median'**, **stdfunc='std'**, **std\_ddof=0**, **axis=None**, **grow=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1216)[#](#scikitplot.cexternals._astropy.stats.sigma_clipped_stats "Link to this definition")
 :   Calculate sigma-clipped statistics on the provided data.
 
     Parameters:
@@ -90,11 +90,11 @@ scikitplot.cexternals.\_astropy.stats.sigma\_clipped\_stats(**data**, **mask=Non
         * ****sigma\_lower**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
         * ****sigma\_upper**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
         * ****maxiters**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****cenfunc**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'median'****,** **'mean'****]** **|** **~collections.abc.Callable**)
-        * ****stdfunc**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'std'****,** **'mad\_std'****]** **|** **~collections.abc.Callable**)
+        * ****cenfunc**** (**Literal****[****'median'****,** **'mean'****]** **|** **Callable**)
+        * ****stdfunc**** (**Literal****[****'std'****,** **'mad\_std'****]** **|** **Callable**)
         * ****std\_ddof**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-        * ****grow**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** [**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****False****]** **|** **None**)
+        * ****grow**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **Literal****[****False****]** **|** **None**)
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]

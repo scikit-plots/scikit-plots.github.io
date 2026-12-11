@@ -688,20 +688,20 @@ PHASE 5 — SEARCH
 
 KEYWORD: 'catastrophic health spending Greece'
 status=success hits=3
-  [1] score=6.1380 source='Financial Protection Review: Greece Summary'
+  [1] score=6.1729 source='Financial Protection Review: Greece Summary'
       'Can people afford  to pay for health care?  New evidence on  financial protection  in Greece: summar'
-  [2] score=5.8104 source='Financial Protection Review: Greece Summary'
+  [2] score=5.7109 source='Financial Protection Review: Greece Summary'
       'Fig. 2. Breakdown of catastrophic  health spending by type of health  care and consumption quintile '
-  [3] score=4.9529 source='Financial Protection Review: Greece Summary'
+  [3] score=4.9020 source='Financial Protection Review: Greece Summary'
       'Fig. 3. Households with catastrophic  health spending and out-of-pocket  payments as a share of curr'
 
 KEYWORD: 'out-of-pocket payments medicines'
 status=success hits=3
-  [1] score=6.2796 source='Financial Protection Review: Greece Summary'
-      'Fig. 2. Breakdown of catastrophic  health spending by type of health  care and consumption quintile '
-  [2] score=6.1240 source='Financial Protection Review: Greece Summary'
+  [1] score=6.5382 source='Financial Protection Review: Greece Summary'
       'Fig. 3. Households with catastrophic  health spending and out-of-pocket  payments as a share of curr'
-  [3] score=3.6861 source='Can people afford to pay for health care? (podcast)'
+  [2] score=6.4352 source='Financial Protection Review: Greece Summary'
+      'Fig. 2. Breakdown of catastrophic  health spending by type of health  care and consumption quintile '
+  [3] score=3.6752 source='Can people afford to pay for health care? (podcast)'
       "When people have to pay out of pocket for healthcare and they can't afford it,"
 
 STRICT: 'dental care'
@@ -800,8 +800,8 @@ else:
 ```
 Protocol handoff — MCP
 MCP resources: 3
-  corpus://834b3dc0c3c2163a1d45017092df7892d8152ed8cbe26b842a2eb1be24bfc856 → 'Can people afford \nto pay for health care? \nNew evidence on \nfinancial'
-  corpus://b78e43ced7a7f2d9892f58eb01f5f18fc7498294bc4027b0ee31425435641117 → 'Fig. 2. Breakdown of catastrophic \nhealth spending by type of health \n'
+  corpus://f9f663cbd785e0a2950a503349f85b493029da264f7c8e30a10f9c0b81bd3537 → 'Can people afford \nto pay for health care? \nNew evidence on \nfinancial'
+  corpus://d7bdbfea8ead277ed6391be1f856781d56fe997e1fb0a67b768783a875ef40c5 → 'Fig. 2. Breakdown of catastrophic \nhealth spending by type of health \n'
 MCP tool content items: 3
 MCP tool isError: False
 MCP server tools: ['corpus_search']
@@ -982,7 +982,7 @@ Use:
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 4.817 seconds)
+****Total running time of the script:**** (0 minutes 4.437 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_who_per_file_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_who_per_file_script.ipynb)
 

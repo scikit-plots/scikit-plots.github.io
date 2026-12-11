@@ -1,6 +1,6 @@
 🤗 Welcome to Scikit-plots 101
   
- 0.5.dev0+git.20261206.9d6bf27 - December 06, 2026 14:02 UTC
+ 0.5.dev0+git.20261211.f11d295 - December 11, 2026 15:57 UTC
 
 # Introduction[#](#introduction "Link to this heading")
 

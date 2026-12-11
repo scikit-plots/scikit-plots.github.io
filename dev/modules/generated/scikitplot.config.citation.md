@@ -1,6 +1,6 @@
 # citation[#](#citation "Link to this heading")
 
-scikitplot.config.citation(**which='all'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/config/_citation.py#L193)[#](#scikitplot.config.citation "Link to this definition")
+scikitplot.config.citation(**which='all'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/config/_citation.py#L193)[#](#scikitplot.config.citation "Link to this definition")
 :   Return a BibTeX citation of scikit-plots.
 
     Parameters:

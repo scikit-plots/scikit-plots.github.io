@@ -63,7 +63,7 @@ retrieval contract.
 
 [`make_pairwise_ranker`](../../modules/generated/scikitplot.corpus.make_pairwise_ranker.html#scikitplot.corpus.make_pairwise_ranker "scikitplot.corpus.make_pairwise_ranker") accepts any `score_func(query, text)`. Pass
 `greater_is_better=False` for a distance, which is negated so that higher is
-better, as [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.10)") does for a loss:
+better, as [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.11)") does for a loss:
 
 ```
 from scikitplot import levenshtein

@@ -1,6 +1,6 @@
 # CodeAwareFilter[#](#codeawarefilter "Link to this heading")
 
-class scikitplot.corpus.CodeAwareFilter(**prose=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L749)[#](#scikitplot.corpus.CodeAwareFilter "Link to this definition")
+class scikitplot.corpus.CodeAwareFilter(**prose=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_base.py#L749)[#](#scikitplot.corpus.CodeAwareFilter "Link to this definition")
 :   Keep code that is not blank; filter everything else as prose.
 
     The default filter of every reader. A document whose `section_type`
@@ -31,7 +31,7 @@ class scikitplot.corpus.CodeAwareFilter(**prose=None**)[[source]](https://github
     ```
     Go BackOpen In Tab
 
-    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/corpus/_base.py#L783)[#](#scikitplot.corpus.CodeAwareFilter.include "Link to this definition")
+    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_base.py#L783)[#](#scikitplot.corpus.CodeAwareFilter.include "Link to this definition")
     :   Return `True` when **doc** is non-blank code, or prose **prose** keeps.
 
         Parameters:

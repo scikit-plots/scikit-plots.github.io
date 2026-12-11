@@ -1,6 +1,6 @@
 # DummyCodeEncoder[#](#dummycodeencoder "Link to this heading")
 
-class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep='|'**, **regex=False**, **prefix=None**, **prefix\_sep='\_'**, **dummy\_na=False**, **categories='auto'**, **drop=None**, **sparse\_output=True**, **dtype=<class 'numpy.float64'>**, **handle\_unknown='error'**, **min\_frequency=None**, **max\_categories=None**, **feature\_name\_combiner='concat'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L959)[#](#scikitplot.preprocessing.DummyCodeEncoder "Link to this definition")
+class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep='|'**, **regex=False**, **prefix=None**, **prefix\_sep='\_'**, **dummy\_na=False**, **categories='auto'**, **drop=None**, **sparse\_output=True**, **dtype=<class 'numpy.float64'>**, **handle\_unknown='error'**, **min\_frequency=None**, **max\_categories=None**, **feature\_name\_combiner='concat'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L959)[#](#scikitplot.preprocessing.DummyCodeEncoder "Link to this definition")
 :   Encode categorical features into dummy/indicator 0/1 variables.
 
     Each string in Series is split by `sep` and returned as a DataFrame
@@ -28,9 +28,9 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
     Compatible with sklearn pipelines, `set_output` API, and supports both
     dense and sparse output.
 
-    Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#preprocessing-categorical-features "(in scikit-learn v1.10)").
+    Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#preprocessing-categorical-features "(in scikit-learn v1.11)").
     For a comparison of different encoders, refer to:
-    [Comparing Target Encoder with Other Encoders](https://scikit-learn.org/dev/auto_examples/preprocessing/plot_target_encoder.html#sphx-glr-auto-examples-preprocessing-plot-target-encoder-py "(in scikit-learn v1.10)").
+    [Comparing Target Encoder with Other Encoders](https://scikit-learn.org/dev/auto_examples/preprocessing/plot_target_encoder.html#sphx-glr-auto-examples-preprocessing-plot-target-encoder-py "(in scikit-learn v1.11)").
 
     > **Caution**
     > ⚠️ These parameters are reserved for future use;
@@ -133,7 +133,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
               [`inverse_transform`](#scikitplot.preprocessing.DummyCodeEncoder.inverse_transform "scikitplot.preprocessing.DummyCodeEncoder.inverse_transform") will handle an unknown category as with
               `handle_unknown='ignore'`. Infrequent categories exist based on
               `min_frequency` and `max_categories`. Read more in the
-              [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.10)").
+              [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.11)").
             * ‘warn’ : When an unknown category is encountered during transform
               a warning is issued, and the encoding then proceeds as described for
               `handle_unknown="infrequent_if_exist"`.
@@ -147,7 +147,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
             * If `float`, categories with a smaller cardinality than
               `min_frequency * n_samples` will be considered infrequent.
 
-            Added in version 1.1: Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.10)").
+            Added in version 1.1: Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.11)").
 
         ****max\_categories****int, default=None
         :   Specifies an upper limit to the number of output features for each input
@@ -156,7 +156,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
             infrequent categories along with the frequent categories. If `None`,
             there is no limit to the number of output features.
 
-            Added in version 1.1: Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.10)").
+            Added in version 1.1: Read more in the [User Guide](https://scikit-learn.org/dev/modules/preprocessing.html#encoder-infrequent-categories "(in scikit-learn v1.11)").
 
         ****feature\_name\_combiner****“concat” or callable, default=”concat”
         :   Callable with signature `def callable(input_feature, category)` that returns a
@@ -194,12 +194,12 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
         :   Infrequent categories for each feature.
 
         ****n\_features\_in\_****int
-        :   Number of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.10)").
+        :   Number of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)").
 
             Added in version 1.0.
 
         ****feature\_names\_in\_****ndarray of shape (`n_features_in_`,)
-        :   Names of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.10)"). Defined only when `X`
+        :   Names of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)"). Defined only when `X`
             has feature names that are all strings.
 
             Added in version 1.0.
@@ -226,22 +226,22 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
     [`pandas.from_dummies`](https://pandas.pydata.org/docs/dev/reference/api/pandas.from_dummies.html#pandas.from_dummies "(in pandas v3.2)")
     :   Convert dummy codes back to categorical DataFrame.
 
-    [`sklearn.preprocessing.OrdinalEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.OrdinalEncoder.html#sklearn.preprocessing.OrdinalEncoder "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.OrdinalEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.OrdinalEncoder.html#sklearn.preprocessing.OrdinalEncoder "(in scikit-learn v1.11)")
     :   Performs an ordinal (integer) encoding of the categorical features.
 
-    [`sklearn.preprocessing.TargetEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.TargetEncoder`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.TargetEncoder.html#sklearn.preprocessing.TargetEncoder "(in scikit-learn v1.11)")
     :   Encodes categorical features using the target.
 
-    [`sklearn.feature_extraction.DictVectorizer`](https://scikit-learn.org/dev/modules/generated/sklearn.feature_extraction.DictVectorizer.html#sklearn.feature_extraction.DictVectorizer "(in scikit-learn v1.10)")
+    [`sklearn.feature_extraction.DictVectorizer`](https://scikit-learn.org/dev/modules/generated/sklearn.feature_extraction.DictVectorizer.html#sklearn.feature_extraction.DictVectorizer "(in scikit-learn v1.11)")
     :   Performs a one-hot encoding of dictionary items (also handles string-valued features).
 
-    [`sklearn.feature_extraction.FeatureHasher`](https://scikit-learn.org/dev/modules/generated/sklearn.feature_extraction.FeatureHasher.html#sklearn.feature_extraction.FeatureHasher "(in scikit-learn v1.10)")
+    [`sklearn.feature_extraction.FeatureHasher`](https://scikit-learn.org/dev/modules/generated/sklearn.feature_extraction.FeatureHasher.html#sklearn.feature_extraction.FeatureHasher "(in scikit-learn v1.11)")
     :   Performs an approximate one-hot encoding of dictionary items or strings.
 
-    [`sklearn.preprocessing.LabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.LabelBinarizer.html#sklearn.preprocessing.LabelBinarizer "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.LabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.LabelBinarizer.html#sklearn.preprocessing.LabelBinarizer "(in scikit-learn v1.11)")
     :   Binarizes labels in a one-vs-all fashion.
 
-    [`sklearn.preprocessing.MultiLabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html#sklearn.preprocessing.MultiLabelBinarizer "(in scikit-learn v1.10)")
+    [`sklearn.preprocessing.MultiLabelBinarizer`](https://scikit-learn.org/dev/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html#sklearn.preprocessing.MultiLabelBinarizer "(in scikit-learn v1.11)")
     :   Transforms between iterable of iterables and a multilabel format, e.g. a (samples x classes) binary matrix indicating the presence of a class label.
 
     References
@@ -325,7 +325,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
     ```
     Go BackOpen In Tab
 
-    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L1741)[#](#scikitplot.preprocessing.DummyCodeEncoder.fit "Link to this definition")
+    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L1741)[#](#scikitplot.preprocessing.DummyCodeEncoder.fit "Link to this definition")
     :   Fit OneHotEncoder to X.
 
         Parameters:
@@ -334,13 +334,13 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
 
             ****y****None
             :   Ignored. This parameter exists only for compatibility with
-                [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.10)").
+                [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)").
 
         Returns:
         :   self
             :   Fitted encoder.
 
-    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.preprocessing.DummyCodeEncoder.fit_transform "Link to this definition")
+    fit\_transform(**X**, **y=None**, **\*\*fit\_params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L913)[#](#scikitplot.preprocessing.DummyCodeEncoder.fit_transform "Link to this definition")
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -361,7 +361,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
         :   ****X\_new****ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L2161)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_feature_names_out "Link to this definition")
+    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L2161)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_feature_names_out "Link to this definition")
     :   Get output feature names for transformation.
 
         Parameters:
@@ -379,7 +379,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
         :   ****feature\_names\_out****ndarray of str objects
             :   Transformed feature names.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_metadata_requests.py#L1743)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_metadata_routing "Link to this definition")
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_metadata_routing "Link to this definition")
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -387,10 +387,10 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
 
         Returns:
         :   ****routing****MetadataRequest
-            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.10)") encapsulating
+            :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_params "Link to this definition")
+    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.preprocessing.DummyCodeEncoder.get_params "Link to this definition")
     :   Get parameters for this estimator.
 
         Parameters:
@@ -405,7 +405,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
     property infrequent\_categories\_[#](#scikitplot.preprocessing.DummyCodeEncoder.infrequent_categories_ "Link to this definition")
     :   Infrequent categories for each feature.
 
-    inverse\_transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L2108)[#](#scikitplot.preprocessing.DummyCodeEncoder.inverse_transform "Link to this definition")
+    inverse\_transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L2108)[#](#scikitplot.preprocessing.DummyCodeEncoder.inverse_transform "Link to this definition")
     :   Convert the data back to the original representation.
 
         For each input feature, a row with no active column decodes to
@@ -428,11 +428,11 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
             :   If `X` has the wrong number of columns or holds values other
                 than 0 and 1.
 
-    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/utils/_set_output.py#L400)[#](#scikitplot.preprocessing.DummyCodeEncoder.set_output "Link to this definition")
+    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/utils/_set_output.py#L394)[#](#scikitplot.preprocessing.DummyCodeEncoder.set_output "Link to this definition")
     :   Set output container.
 
-        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.10)") for more details
-        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.10)") for an
+        Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
+        and [Introducing the set\_output API](https://scikit-learn.org/dev/auto_examples/miscellaneous/plot_set_output.html#sphx-glr-auto-examples-miscellaneous-plot-set-output-py "(in scikit-learn v1.11)") for an
         example on how to use the API.
 
         Parameters:
@@ -450,11 +450,11 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
         :   ****self****estimator instance
             :   Estimator instance.
 
-    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.preprocessing.DummyCodeEncoder.set_params "Link to this definition")
+    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.preprocessing.DummyCodeEncoder.set_params "Link to this definition")
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
-        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.10)")). The latter have
+        (such as [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)")). The latter have
         parameters of the form `<component>__<parameter>` so that it’s
         possible to update each component of a nested object.
 
@@ -466,7 +466,7 @@ class scikitplot.preprocessing.DummyCodeEncoder(**\***, **columns=None**, **sep=
         :   ****self****estimator instance
             :   Estimator instance.
 
-    transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/preprocessing/_encoders.py#L1961)[#](#scikitplot.preprocessing.DummyCodeEncoder.transform "Link to this definition")
+    transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/preprocessing/_encoders.py#L1961)[#](#scikitplot.preprocessing.DummyCodeEncoder.transform "Link to this definition")
     :   Transform X using one-hot encoding.
 
         If `sparse_output=True` (default), it returns an instance of

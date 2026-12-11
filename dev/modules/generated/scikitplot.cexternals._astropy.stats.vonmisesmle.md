@@ -1,6 +1,6 @@
 # vonmisesmle[#](#vonmisesmle "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.vonmisesmle(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/9d6bf273/scikitplot/cexternals/_astropy/stats/circstats.py#L568)[#](#scikitplot.cexternals._astropy.stats.vonmisesmle "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.vonmisesmle(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/circstats.py#L571)[#](#scikitplot.cexternals._astropy.stats.vonmisesmle "Link to this definition")
 :   Computes the Maximum Likelihood Estimator (MLE) for the parameters of
     the von Mises distribution.
 
@@ -26,12 +26,12 @@ scikitplot.cexternals.\_astropy.stats.vonmisesmle(**data**, **axis=None**, **wei
         :   The concentration parameter.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **DummyQuantity**)
+    :   * ****data**** (**NDArray** **|** **Quantity**)
         * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
         * ****weights**** (**NDArray** **|** **None**)
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **DummyQuantity**, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | **DummyQuantity**]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | Quantity, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | Quantity]
 
     References
 
