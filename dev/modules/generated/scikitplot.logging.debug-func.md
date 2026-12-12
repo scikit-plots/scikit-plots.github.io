@@ -1,6 +1,6 @@
 # debug[#](#debug "Link to this heading")
 
-scikitplot.logging.debug(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/logging/_logging.py#L1614)[#](#scikitplot.logging.debug "Link to this definition")
+scikitplot.logging.debug(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1614)[#](#scikitplot.logging.debug "Link to this definition")
 :   Log a message at the DEBUG log level.
 
     Parameters:

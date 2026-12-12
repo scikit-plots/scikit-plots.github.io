@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:10:22Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:21:47Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.corpus.StructureChunker","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>StructureChunker<a class="headerlink" href="#structurechunker" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">StructureChunker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">config</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_structure.py#L576"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">StructureChunker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">config</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_structure.py#L576"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker" title="Link to this definition">#</a></dt>
 <dd><p>Chunk Markdown or reStructuredText by its headings and code blocks.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2115,8 +2121,8 @@ no heading’s words are lost (unless <code class="docutils literal notranslate"
 blocks are never merged with prose, and a code chunk starts at the
 beginning of its first line, so its indentation is kept.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="d3463a36-444b-4161-b4d8-e5aadacc8f26">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d3463a36-444b-4161-b4d8-e5aadacc8f26','416e2b89-b5a5-48b9-bc59-8b08a745ecd6','2614a56e-6b69-4244-922f-b82d6d296225','../../lite/tree/../notebooks/index.html?path=4eeca65a_0665_4909_9dd2_766176cee4e0.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="a5972cd6-89c7-454b-bb67-53950a0b1383">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a5972cd6-89c7-454b-bb67-53950a0b1383','d58c93f7-3823-4c12-98b6-0293db7912c8','cd02ef32-e6cb-44ce-84ab-1d937ac8f7e4','../../lite/tree/../notebooks/index.html?path=e947b407_4130_47b2_a53a_5e14a93bf8bf.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="s2">"# Guide</span><span class="se">\n\n</span><span class="s2">Intro text.</span><span class="se">\n\n</span><span class="s2">## Install</span><span class="se">\n\n</span><span class="s2">```</span><span class="se">\n</span><span class="s2">pip install x</span><span class="se">\n</span><span class="s2">```</span><span class="se">\n</span><span class="s2">"</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">chunks</span> <span class="o">=</span> <span class="n">StructureChunker</span><span class="p">()</span><span class="o">.</span><span class="n">chunk</span><span class="p">(</span><span class="n">text</span><span class="p">)</span><span class="o">.</span><span class="n">chunks</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">[</span>
@@ -2129,9 +2135,9 @@ beginning of its first line, so its indentation is kept.</p>
 </div>
 </div>
 </div>
-<div id="2614a56e-6b69-4244-922f-b82d6d296225" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d3463a36-444b-4161-b4d8-e5aadacc8f26','2614a56e-6b69-4244-922f-b82d6d296225')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d3463a36-444b-4161-b4d8-e5aadacc8f26','2614a56e-6b69-4244-922f-b82d6d296225')">Open In Tab</button></div><div id="416e2b89-b5a5-48b9-bc59-8b08a745ecd6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="cd02ef32-e6cb-44ce-84ab-1d937ac8f7e4" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a5972cd6-89c7-454b-bb67-53950a0b1383','cd02ef32-e6cb-44ce-84ab-1d937ac8f7e4')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a5972cd6-89c7-454b-bb67-53950a0b1383','cd02ef32-e6cb-44ce-84ab-1d937ac8f7e4')">Open In Tab</button></div><div id="d58c93f7-3823-4c12-98b6-0293db7912c8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker.blocks">
-<span class="sig-name descname"><span class="pre">blocks</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_structure.py#L629"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.blocks" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">blocks</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_structure.py#L629"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.blocks" title="Link to this definition">#</a></dt>
 <dd><p>Return the document’s blocks: <code class="docutils literal notranslate"><span class="pre">(kind,</span> <span class="pre">span,</span> <span class="pre">level,</span> <span class="pre">title)</span></code>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2159,7 +2165,7 @@ blank lines between blocks.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker.chunk">
-<span class="sig-name descname"><span class="pre">chunk</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc_id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_metadata</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_structure.py#L669"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.chunk" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">chunk</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc_id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_metadata</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_structure.py#L669"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.chunk" title="Link to this definition">#</a></dt>
 <dd><p>Split <em>text</em> into prose and code chunks with their heading path.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2202,7 +2208,7 @@ or a lone surrogate.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker.chunk_batch">
-<span class="sig-name descname"><span class="pre">chunk_batch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">texts</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc_ids</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_metadata</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_recursive.py#L242"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.chunk_batch" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">chunk_batch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">texts</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc_ids</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_metadata</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_recursive.py#L242"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.chunk_batch" title="Link to this definition">#</a></dt>
 <dd><p>Chunk a list of documents.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2250,13 +2256,13 @@ or a lone surrogate.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker.config_class">
-<span class="sig-name descname"><span class="pre">config_class</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_structure.py#L520"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.config_class" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">config_class</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_structure.py#L520"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.config_class" title="Link to this definition">#</a></dt>
 <dd><p>alias of <a class="reference internal" href="scikitplot.corpus.StructureChunkerConfig.html#scikitplot.corpus.StructureChunkerConfig" title="scikitplot.corpus._chunkers._structure.StructureChunkerConfig"><code class="xref py py-class docutils literal notranslate"><span class="pre">StructureChunkerConfig</span></code></a></p>
 </dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.corpus.StructureChunker.strategy">
-<span class="sig-name descname"><span class="pre">strategy</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy" title="scikitplot.corpus._schema.ChunkingStrategy"><span class="pre">ChunkingStrategy</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'block'</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_schema.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.strategy" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">strategy</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/library/typing.html#typing.ClassVar" title="(in Python v3.15)"><span class="pre">ClassVar</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy" title="scikitplot.corpus._schema.ChunkingStrategy"><span class="pre">ChunkingStrategy</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'block'</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.StructureChunker.strategy" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
@@ -2385,7 +2391,7 @@ or a lone surrogate.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

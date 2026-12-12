@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:09:03Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:42Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.corpus.CharBudgetCompressor","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>CharBudgetCompressor<a class="headerlink" href="#charbudgetcompressor" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.corpus.CharBudgetCompressor">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">CharBudgetCompressor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_chars</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">whole_words</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_execution.py#L523"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">CharBudgetCompressor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_chars</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">whole_words</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_execution.py#L523"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor" title="Link to this definition">#</a></dt>
 <dd><p>Keep each hit’s text, best first, until a character budget is spent.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2110,8 +2116,8 @@ whose first word does not fit keeps nothing. Text without whitespace
 and each keeps one span from the start of its text. Hits after the budget
 is spent keep nothing.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="b5a62c11-2abe-465c-842a-5ca0ae7e3ecd">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('b5a62c11-2abe-465c-842a-5ca0ae7e3ecd','58d227bb-60b3-4a3c-9ca5-29a5273d33a8','617e2d39-b6bc-4d17-9b4b-51ab64f63d65','../../lite/tree/../notebooks/index.html?path=64179c8f_9db2_4f1c_b9f5_a1e1207bdc9a.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="7a790fbb-89ae-40e3-9273-ebdad99310b6">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('7a790fbb-89ae-40e3-9273-ebdad99310b6','a9cc76f1-3a67-4a24-b9ed-3909c9e3e895','090613b8-907b-4aaf-a7cd-6dcc0accf5e2','../../lite/tree/../notebooks/index.html?path=5e056eab_ace3_4dd4_84f0_0815e58587e9.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">class</span><span class="w"> </span><span class="nc">Doc</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">text</span><span class="p">):</span>
 <span class="gp">... </span>        <span class="bp">self</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">text</span>
@@ -2124,9 +2130,9 @@ is spent keep nothing.</p>
 </div>
 </div>
 </div>
-<div id="617e2d39-b6bc-4d17-9b4b-51ab64f63d65" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('b5a62c11-2abe-465c-842a-5ca0ae7e3ecd','617e2d39-b6bc-4d17-9b4b-51ab64f63d65')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('b5a62c11-2abe-465c-842a-5ca0ae7e3ecd','617e2d39-b6bc-4d17-9b4b-51ab64f63d65')">Open In Tab</button></div><div id="58d227bb-60b3-4a3c-9ca5-29a5273d33a8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="090613b8-907b-4aaf-a7cd-6dcc0accf5e2" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('7a790fbb-89ae-40e3-9273-ebdad99310b6','090613b8-907b-4aaf-a7cd-6dcc0accf5e2')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('7a790fbb-89ae-40e3-9273-ebdad99310b6','090613b8-907b-4aaf-a7cd-6dcc0accf5e2')">Open In Tab</button></div><div id="a9cc76f1-3a67-4a24-b9ed-3909c9e3e895" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.corpus.CharBudgetCompressor.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">query</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">hits</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_execution.py#L564"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor.__call__" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">query</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">hits</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_execution.py#L564"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor.__call__" title="Link to this definition">#</a></dt>
 <dd><p>Return one tuple of spans per hit.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2143,7 +2149,7 @@ is spent keep nothing.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.corpus.CharBudgetCompressor.max_chars">
-<span class="sig-name descname"><span class="pre">max_chars</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_execution.py#L523"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor.max_chars" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">max_chars</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><span class="pre">int</span></a></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_execution.py#L523"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.CharBudgetCompressor.max_chars" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
@@ -2268,7 +2274,7 @@ is spent keep nothing.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

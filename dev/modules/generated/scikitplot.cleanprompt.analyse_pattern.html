@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:39Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:22Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.cleanprompt.analyse_pattern","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1629,7 +1629,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2086,7 +2092,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>analyse_pattern<a class="headerlink" href="#analyse-pattern" title="Link to this heading">#</a></h1>
 <dl class="py function">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.analyse_pattern">
-<span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">analyse_pattern</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_pattern_risk.py#L865"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.analyse_pattern" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">analyse_pattern</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_pattern_risk.py#L865"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.analyse_pattern" title="Link to this definition">#</a></dt>
 <dd><p>Report the shapes in <code class="docutils literal notranslate"><span class="pre">source</span></code> that can backtrack catastrophically.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2116,8 +2122,8 @@ cannot model gives one <code class="docutils literal notranslate"><span class="p
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="c2425e75-d75f-4a30-943f-2cf18c104a2b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('c2425e75-d75f-4a30-943f-2cf18c104a2b','4c7bff2f-7a59-4ff0-8409-4b8e97c2e313','7fca35fe-3559-4060-9e70-495ee7d27b44','../../lite/tree/../notebooks/index.html?path=9de26076_5f71_4827_b53e_df693c056fef.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="999cfe9e-e9cc-4a9e-9536-fc33682aaf0d">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('999cfe9e-e9cc-4a9e-9536-fc33682aaf0d','b4f46b3e-cd68-41f3-9672-303e5d4bf050','7b4e96d8-2142-4e68-a060-f2d0cda1cdef','../../lite/tree/../notebooks/index.html?path=65a6e9a8_9bdb_41fe_a8cf_d04e5c1cff99.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">risk</span><span class="o">.</span><span class="n">rule</span> <span class="k">for</span> <span class="n">risk</span> <span class="ow">in</span> <span class="n">analyse_pattern</span><span class="p">(</span><span class="sa">r</span><span class="s2">"^(a+)+$"</span><span class="p">)]</span>
 <span class="go">['nested-quantifier']</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">analyse_pattern</span><span class="p">(</span><span class="sa">r</span><span class="s2">"\bEMP-\d</span><span class="si">{6}</span><span class="s2">\b"</span><span class="p">)</span>
@@ -2128,7 +2134,7 @@ cannot model gives one <code class="docutils literal notranslate"><span class="p
 </div>
 </div>
 </div>
-<div id="7fca35fe-3559-4060-9e70-495ee7d27b44" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('c2425e75-d75f-4a30-943f-2cf18c104a2b','7fca35fe-3559-4060-9e70-495ee7d27b44')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('c2425e75-d75f-4a30-943f-2cf18c104a2b','7fca35fe-3559-4060-9e70-495ee7d27b44')">Open In Tab</button></div><div id="4c7bff2f-7a59-4ff0-8409-4b8e97c2e313" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="7b4e96d8-2142-4e68-a060-f2d0cda1cdef" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('999cfe9e-e9cc-4a9e-9536-fc33682aaf0d','7b4e96d8-2142-4e68-a060-f2d0cda1cdef')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('999cfe9e-e9cc-4a9e-9536-fc33682aaf0d','7b4e96d8-2142-4e68-a060-f2d0cda1cdef')">Open In Tab</button></div><div id="b4f46b3e-cd68-41f3-9672-303e5d4bf050" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <section id="gallery-examples">
 <h2>Gallery examples<a class="headerlink" href="#gallery-examples" title="Link to this heading">#</a></h2>
@@ -2247,7 +2253,7 @@ cannot model gives one <code class="docutils literal notranslate"><span class="p
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

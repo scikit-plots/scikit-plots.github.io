@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:12:09Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:23:17Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.mcp.RetrievalOutcome","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>RetrievalOutcome<a class="headerlink" href="#retrievaloutcome" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.mcp.RetrievalOutcome">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.mcp.</span></span><span class="sig-name descname"><span class="pre">RetrievalOutcome</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">hits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">legs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">status</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mcp/_outcome.py#L153"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.mcp.</span></span><span class="sig-name descname"><span class="pre">RetrievalOutcome</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">hits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">legs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">status</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_outcome.py#L153"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome" title="Link to this definition">#</a></dt>
 <dd><p>Ranked hits plus the story of how they were obtained.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2126,8 +2132,8 @@ The derivation order mirrors
 (<a class="reference internal" href="scikitplot.mcp.EMPTY.html#scikitplot.mcp.EMPTY" title="scikitplot.mcp.EMPTY"><code class="xref py py-data docutils literal notranslate"><span class="pre">EMPTY</span></code></a> when there are no hits, <a class="reference internal" href="scikitplot.mcp.SUCCESS.html#scikitplot.mcp.SUCCESS" title="scikitplot.mcp.SUCCESS"><code class="xref py py-data docutils literal notranslate"><span class="pre">SUCCESS</span></code></a> otherwise), so a
 retriever that has not yet been updated keeps its previous meaning.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="c3b33edb-9cc6-4abd-a8e6-76fa9027897b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('c3b33edb-9cc6-4abd-a8e6-76fa9027897b','88a9b12d-8540-47f2-adcb-43edc92b026e','695e7b3d-9fe7-447b-b47e-fd130faf9801','../../lite/tree/../notebooks/index.html?path=d416dfb7_053c_4abf_8fb7_4fce29ce89f6.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="00f3f525-d982-4fbb-bcef-941f52caf9b2">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('00f3f525-d982-4fbb-bcef-941f52caf9b2','3a48e492-ae55-41ea-ac69-c2fe1bc21ea2','3b068dad-0bcd-4a8d-a9fe-ca91b8f7c104','../../lite/tree/../notebooks/index.html?path=c821b7db_af27_474d_9eb7_a1c21b87209c.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">RetrievalOutcome</span><span class="p">([])</span><span class="o">.</span><span class="n">status</span>
 <span class="go">'empty'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">failed</span> <span class="o">=</span> <span class="n">LegRecord</span><span class="p">(</span><span class="s2">"dense"</span><span class="p">,</span> <span class="n">FAILED</span><span class="p">,</span> <span class="n">error</span><span class="o">=</span><span class="s2">"index unavailable"</span><span class="p">)</span>
@@ -2140,7 +2146,7 @@ retriever that has not yet been updated keeps its previous meaning.</p>
 </div>
 </div>
 </div>
-<div id="695e7b3d-9fe7-447b-b47e-fd130faf9801" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('c3b33edb-9cc6-4abd-a8e6-76fa9027897b','695e7b3d-9fe7-447b-b47e-fd130faf9801')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('c3b33edb-9cc6-4abd-a8e6-76fa9027897b','695e7b3d-9fe7-447b-b47e-fd130faf9801')">Open In Tab</button></div><div id="88a9b12d-8540-47f2-adcb-43edc92b026e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="3b068dad-0bcd-4a8d-a9fe-ca91b8f7c104" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('00f3f525-d982-4fbb-bcef-941f52caf9b2','3b068dad-0bcd-4a8d-a9fe-ca91b8f7c104')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('00f3f525-d982-4fbb-bcef-941f52caf9b2','3b068dad-0bcd-4a8d-a9fe-ca91b8f7c104')">Open In Tab</button></div><div id="3a48e492-ae55-41ea-ac69-c2fe1bc21ea2" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.mcp.RetrievalOutcome.append">
 <span class="sig-name descname"><span class="pre">append</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="positional-only-separator o"><abbr title="Positional-only parameter separator (PEP 570)"><span class="pre">/</span></abbr></span></em><span class="sig-paren">)</span><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome.append" title="Link to this definition">#</a></dt>
 <dd><p>Append object to the end of the list.</p>
@@ -2148,7 +2154,7 @@ retriever that has not yet been updated keeps its previous meaning.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.mcp.RetrievalOutcome.as_dict">
-<span class="sig-name descname"><span class="pre">as_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mcp/_outcome.py#L254"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome.as_dict" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">as_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_outcome.py#L254"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome.as_dict" title="Link to this definition">#</a></dt>
 <dd><p>Return a JSON-safe mapping describing the outcome, without the hits.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2194,7 +2200,7 @@ retriever that has not yet been updated keeps its previous meaning.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.mcp.RetrievalOutcome.errors">
-<span class="sig-name descname"><span class="pre">errors</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mcp/_outcome.py#L244"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome.errors" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">errors</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_outcome.py#L244"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.mcp.RetrievalOutcome.errors" title="Link to this definition">#</a></dt>
 <dd><p>Return the explanations from every leg that did not run cleanly.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2412,7 +2418,7 @@ ascending or descending, according to their function values.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

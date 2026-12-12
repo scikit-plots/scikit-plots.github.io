@@ -63,7 +63,7 @@ def project(name, files):
 
 ## 1. A dependency, indexed once and saved[#](#a-dependency-indexed-once-and-saved "Link to this heading")
 
-`LeanIndex.save` writes the index to one file: numbers and text only,
+[`LeanIndex.save`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save") writes the index to one file: numbers and text only,
 a checksum, the same bytes for the same files. Nothing in it runs when it
 is loaded.
 
@@ -97,8 +97,8 @@ same bytes from a second build: True
 
 ## 2. A project over the dependency[#](#a-project-over-the-dependency "Link to this heading")
 
-`LeanIndex.load` reads the saved dependency (`root` is where its
-files are, to quote statements); `LeanIndex.add_folder` reads only
+[`LeanIndex.load`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load") reads the saved dependency (`root` is where its
+files are, to quote statements); [`LeanIndex.add_folder`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder") reads only
 the project’s files, labelled `name:path`. The project’s names resolve
 into the layer below.
 
@@ -167,8 +167,8 @@ main_shaky same: True
 
 ## 4. Reports on one layer[#](#reports-on-one-layer "Link to this heading")
 
-`layer=` in `LeanIndex.summary`, `LeanIndex.discover` and
-`LeanIndex.export` describes one layer’s files (`""` is the
+`layer=` in [`LeanIndex.summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") and
+[`LeanIndex.export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") describes one layer’s files (`""` is the
 first). Uses are still counted across layers: the dependency’s
 `good_all` is load-bearing because the project names it, and listed
 only in the dependency’s layer.
@@ -209,7 +209,7 @@ print(index.summary()["imports"]["module_clashes"]["items"])
 
 ```
 
-`LeanIndex.near_duplicates` pairs results whose statements are nearly
+[`LeanIndex.near_duplicates`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates") pairs results whose statements are nearly
 the same, one side in each layer asked for. The search is exact: every
 pair at or above the threshold, none below.
 
@@ -302,7 +302,7 @@ for layer in ("app", ""):
 
 ## 8. Refresh after an edit[#](#refresh-after-an-edit "Link to this heading")
 
-`LeanIndex.refresh` reads every file of one layer once, for its
+[`LeanIndex.refresh`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") reads every file of one layer once, for its
 digest and the commands it defines, and parses only the new and changed
 ones. The refreshed index saves to the same bytes as a new read.
 

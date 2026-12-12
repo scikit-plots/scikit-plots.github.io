@@ -1,6 +1,6 @@
 # lexical\_identity[#](#lexical-identity "Link to this heading")
 
-scikitplot.rank\_bm25.lexical\_identity(**recipe**, **analyzer**, **parameters**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_identity.py#L410)[#](#scikitplot.rank_bm25.lexical_identity "Link to this definition")
+scikitplot.rank\_bm25.lexical\_identity(**recipe**, **analyzer**, **parameters**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_identity.py#L410)[#](#scikitplot.rank_bm25.lexical_identity "Link to this definition")
 :   Return the identity of a lexical build.
 
     Parameters:

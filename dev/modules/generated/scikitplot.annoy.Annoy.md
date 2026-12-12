@@ -1,6 +1,6 @@
 # Annoy[#](#annoy "Link to this heading")
 
-class scikitplot.annoy.Annoy[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_annoy/__init__.py#L)[#](#scikitplot.annoy.Annoy "Link to this definition")
+class scikitplot.annoy.Annoy[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_annoy/__init__.py#L)[#](#scikitplot.annoy.Annoy "Link to this definition")
 :   Compiled with GCC/Clang. Not using AVX instructions.
 
     Approximate Nearest Neighbors index (Annoy) with a small, lazy C-extension wrapper.

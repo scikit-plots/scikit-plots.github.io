@@ -1,6 +1,6 @@
 # ConfigConflictError[#](#configconflicterror "Link to this heading")
 
-exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_plan.py#L141)[#](#scikitplot.corpus.ConfigConflictError "Link to this definition")
+exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L141)[#](#scikitplot.corpus.ConfigConflictError "Link to this definition")
 :   Raised when one domain is configured twice without an explicit intent.
 
     Notes

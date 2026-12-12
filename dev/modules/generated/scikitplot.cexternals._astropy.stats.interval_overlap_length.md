@@ -1,6 +1,6 @@
 # interval\_overlap\_length[#](#interval-overlap-length "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.interval\_overlap\_length(**i1**, **i2**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/funcs.py#L1629)[#](#scikitplot.cexternals._astropy.stats.interval_overlap_length "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.interval\_overlap\_length(**i1**, **i2**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1629)[#](#scikitplot.cexternals._astropy.stats.interval_overlap_length "Link to this definition")
 :   Compute the length of overlap of two intervals.
 
     Parameters:

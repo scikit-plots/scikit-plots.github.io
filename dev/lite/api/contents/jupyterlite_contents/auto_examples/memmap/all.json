@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-11T16:22:56.442016Z",
+      "created": "2026-12-12T10:32:53.493172Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-11T16:13:07.137024Z",
+      "last_modified": "2026-12-12T10:24:05.234194Z",
       "mimetype": null,
       "name": "plot_mman.ipynb",
       "path": "jupyterlite_contents/auto_examples/memmap/plot_mman.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-11T16:22:56.442016Z",
+  "created": "2026-12-12T10:32:53.493172Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-11T16:22:56.442016Z",
+  "last_modified": "2026-12-12T10:32:53.493172Z",
   "mimetype": null,
   "name": "memmap",
   "path": "jupyterlite_contents/auto_examples/memmap",

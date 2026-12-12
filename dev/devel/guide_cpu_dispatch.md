@@ -35,13 +35,44 @@ pip install . -Csetup-args=-Ddisable-optimization=true  # no CPU flags at all (d
 
 ```
 
+### [Compilers whose default is above the baseline](#id3)[#](#compilers-whose-default-is-above-the-baseline "Link to this heading")
+
+Some toolchains already target more than x86-64-v2 with no flag at all: GCC
+15 on Ubuntu 26.04 (GitHub’s `ubuntu-latest`) is configured
+`--with-arch-64=x86-64-v3`, and RHEL 10 builds for x86-64-v3. Every object
+a source build compiles there uses AVX2 and FMA, whatever `cpu-baseline`
+asks for. `meson.options` sets `cpu-baseline-detect=enabled` (NumPy’s own
+option; NumPy’s default `auto` reacts only to a `-march` in
+`c_args`), so such a build ****declares**** what it really requires:
+
+```
+CPU Optimization Options
+  baseline:
+    Requested : min+detect
+    Enabled   : X86_V2 X86_V3
+
+```
+
+The import check then refuses an older CPU with NumPy’s `RuntimeError`
+instead of crashing with `SIGILL`, and `show_runtime()` reports the true
+baseline. Where the compiler defaults to plain x86-64 (the manylinux images,
+macOS, MSVC), detection adds nothing: wheels keep the X86\_V2 baseline. To
+build portable binaries on such a host anyway, lower the compiler’s target:
+`-Csetup-args=-Dc_args=-march=x86-64-v2 -Csetup-args=-Dcpp_args=-march=x86-64-v2`.
+
 At run time, without rebuilding (same variables as NumPy):
 
 ```
-NPY_DISABLE_CPU_FEATURES="AVX512F AVX512_SKX" python -c "import scikitplot; scikitplot.show_runtime()"
-NPY_ENABLE_CPU_FEATURES="..."   # enable only these dispatched features
+NPY_DISABLE_CPU_FEATURES="X86_V4" python -c "import scikitplot; scikitplot.show_runtime()"   # never AVX-512
+NPY_DISABLE_CPU_FEATURES="X86_V4 X86_V3" python ...   # the baseline kernels everywhere
+NPY_ENABLE_CPU_FEATURES="X86_V3" python ...           # only these dispatch targets
 
 ```
+
+The names are NumPy’s dispatch targets (`X86_V3`, `X86_V4`,
+`AVX512_ICL`, `AVX512_SPR` on x86\_64), not single instructions: NumPy
+refuses `AVX512F` or `AVX2` here.
+
 > **Warning**
 > A `native` (or `-march=native`) build runs only on CPUs with every
 feature of the build machine. Never publish one, never cache one across
@@ -49,7 +80,7 @@ machines (Docker layers, conda environments shared between hosts), and
 never add `-march=native` / `-mcpu=native` to a `meson.build`:
 `check_cpu_isa.py source` refuses it.
 
-## [Adding a dispatched kernel](#id3)[#](#adding-a-dispatched-kernel "Link to this heading")
+## [Adding a dispatched kernel](#id4)[#](#adding-a-dispatched-kernel "Link to this heading")
 
 1. Write the kernel once in `<name>.dispatch.c` with `npyv_*` intrinsics,
    under `#if NPY_SIMD` with a scalar tail, and name each function with
@@ -81,7 +112,7 @@ in the last bits, and between targets. Compare with a tolerance against
 a float64 reference, never with `==`; keep the summation order fixed
 so one target always gives the same bits.
 
-## [Adding a native module](#id4)[#](#adding-a-native-module "Link to this heading")
+## [Adding a native module](#id5)[#](#adding-a-native-module "Link to this heading")
 
 Every new C, C++ or Cython extension must run the CPU check at import:
 
@@ -103,7 +134,7 @@ state; a process-wide Python object would be shared between
 sub-interpreters, which pybind11 `per_interpreter_gil` modules must
 not do.
 
-## [Keeping in sync with NumPy](#id5)[#](#keeping-in-sync-with-numpy "Link to this heading")
+## [Keeping in sync with NumPy](#id6)[#](#keeping-in-sync-with-numpy "Link to this heading")
 
 Three folders come from one NumPy commit, `NUMPY_CPU_REF` in
 `tools/Makefile`:
@@ -139,12 +170,13 @@ longer applies, re-make the change on the new upstream file and
 regenerate the patch; never edit the vendored files without one, or the
 next `make cpu` drops the change and `vendor_check.py repro` fails.
 
-## [Checks](#id6)[#](#checks "Link to this heading")
+## [Checks](#id7)[#](#checks "Link to this heading")
 
 | Command | What it proves |
 | --- | --- |
 | `python tools/maint_tools/check_cpu_isa.py source` | no host-only CPU flag in any build recipe; `meson.options` keeps `cpu-baseline=min` |
 | `python tools/maint_tools/check_cpu_isa.py binary --package scikitplot` | no instruction above the baseline outside dispatched functions (disassembly; runs on every Linux x86\_64 wheel) |
+| `... binary --package scikitplot --baseline X86_V3` | the same, against the baseline a source build declares (`show_runtime(mode="dict")["baseline"]`); the sdist job of `ci_wheels_conda.yml` passes it |
 | `python tools/maint_tools/check_cpu_isa.py smoke --emulator "qemu-x86_64 -cpu Nehalem" ...` | every extension imports on an x86-64-v2 CPU (QEMU user mode) |
 | `NPY_DISABLE_CPU_FEATURES=... pytest scikitplot/cexternals/_annoy/tests/test_cpu_dispatch.py` | each target gives the same distances as a float64 reference |
 | `pytest scikitplot/_core/tests` | every compiled module runs the check or is exempt; `show_runtime` |
@@ -156,7 +188,7 @@ next `make cpu` drops the change and `vendor_check.py repro` fails.
 fails before ours is reached. QEMU’s TCG has no AVX-512: `-cpu Haswell`
 tests `X86_V3`, the host tests `X86_V4`.
 
-## [Performance](#id7)[#](#performance "Link to this heading")
+## [Performance](#id8)[#](#performance "Link to this heading")
 
 `maintenances/cexternals/_annoy/_maintenance/tools/bench_kernels.py`
 builds a C harness against each target’s static library and times every
@@ -164,7 +196,7 @@ kernel (`--native-reference` adds the old `-march=native` build). Time
 kernels this way, not with Python-level loops: an end-to-end timing is
 dominated by Python and hides a 2x kernel change.
 
-## [CI and wheels](#id8)[#](#ci-and-wheels "Link to this heading")
+## [CI and wheels](#id9)[#](#ci-and-wheels "Link to this heading")
 
 > **Warning**
 > Wheel workflows run only when the latest commit message contains
@@ -177,7 +209,12 @@ the source and unit checks do not see the wheel’s instructions.
   `binary` gate; one manylinux wheel also runs the QEMU `smoke` on
   x86-64-v2 (`ci_wheels_conda.yml`).
 * `scikit-plots-annoy` wheels: the same `binary` gate
-  (`ci_wheels_conda_libs.yml`).
+  (`ci_wheels_conda_libs.yml`). They are built by setuptools
+  (`libs/annoy/setup.py`), without run-time dispatch and without CPU
+  flags: Annoy’s float kernels there are the `lanes` backend, plain C with
+  sixteen independent accumulators that the compiler vectorizes for its
+  default target (`SIMD_BACKEND == "lanes"`); time them with
+  `bench_kernels.py --reference portable`.
 * Pyodide (WebAssembly) wheels: no SIMD dispatch, one process, no
   `subprocess`; `wasm_smoke.py` is the test command. The build step is a
   gate: it must not have `continue-on-error`.
@@ -193,7 +230,7 @@ silently keeps the first. Link each source once.
 `except ImportError` branch of `scikitplot/__init__.py`); keep new
 imports of compiled modules behind it.
 
-## [Review checklist](#id9)[#](#review-checklist "Link to this heading")
+## [Review checklist](#id10)[#](#review-checklist "Link to this heading")
 
 For a change in this area, check that:
 

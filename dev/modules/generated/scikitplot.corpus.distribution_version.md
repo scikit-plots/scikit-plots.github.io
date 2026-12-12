@@ -1,6 +1,6 @@
 # distribution\_version[#](#distribution-version "Link to this heading")
 
-scikitplot.corpus.distribution\_version(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_capabilities.py#L113)[#](#scikitplot.corpus.distribution_version "Link to this definition")
+scikitplot.corpus.distribution\_version(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_capabilities.py#L113)[#](#scikitplot.corpus.distribution_version "Link to this definition")
 :   Return the installed version of a distribution, or `None` if absent.
 
     Parameters:

@@ -1,6 +1,6 @@
 # require\_index[#](#require-index "Link to this heading")
 
-scikitplot.mcp.require\_index(**value**, **count**, **\***, **name='index'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mcp/_validation.py#L86)[#](#scikitplot.mcp.require_index "Link to this definition")
+scikitplot.mcp.require\_index(**value**, **count**, **\***, **name='index'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_validation.py#L86)[#](#scikitplot.mcp.require_index "Link to this definition")
 :   Return `value` as a position valid in `[0, count)`.
 
     Parameters:

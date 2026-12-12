@@ -1,6 +1,6 @@
 # GraphOptions[#](#graphoptions "Link to this heading")
 
-class scikitplot.visualkeras.GraphOptions(**to\_file=None**, **color\_map=None**, **node\_size=50**, **background\_fill='white'**, **padding=10**, **layer\_spacing=250**, **node\_spacing=10**, **connector\_fill='gray'**, **connector\_width=1**, **ellipsize\_after=10**, **inout\_as\_tensor=True**, **show\_neurons=True**, **styles=None**, **image\_fit='contain'**, **circular\_crop=True**, **layered\_groups=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/options.py#L204)[#](#scikitplot.visualkeras.GraphOptions "Link to this definition")
+class scikitplot.visualkeras.GraphOptions(**to\_file=None**, **color\_map=None**, **node\_size=50**, **background\_fill='white'**, **padding=10**, **layer\_spacing=250**, **node\_spacing=10**, **connector\_fill='gray'**, **connector\_width=1**, **ellipsize\_after=10**, **inout\_as\_tensor=True**, **show\_neurons=True**, **styles=None**, **image\_fit='contain'**, **circular\_crop=True**, **layered\_groups=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_visualkeras/options.py#L204)[#](#scikitplot.visualkeras.GraphOptions "Link to this definition")
 :   Typed configuration bundle for `visualkeras.graph_view`.
 
     The fields correspond directly to the parameters documented on
@@ -67,7 +67,7 @@ class scikitplot.visualkeras.GraphOptions(**to\_file=None**, **color\_map=None**
 
     to\_file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.visualkeras.GraphOptions.to_file "Link to this definition")
 
-    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/options.py#L239)[#](#scikitplot.visualkeras.GraphOptions.to_kwargs "Link to this definition")
+    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_visualkeras/options.py#L239)[#](#scikitplot.visualkeras.GraphOptions.to_kwargs "Link to this definition")
     :   Return the options object as a plain keyword-argument mapping.
 
         Return type:

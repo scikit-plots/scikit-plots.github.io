@@ -1,6 +1,6 @@
 # fold\_intervals[#](#fold-intervals "Link to this heading")
 
-scikitplot.cexternals.\_astropy.stats.fold\_intervals(**intervals**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_astropy/stats/funcs.py#L1540)[#](#scikitplot.cexternals._astropy.stats.fold_intervals "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.fold\_intervals(**intervals**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1540)[#](#scikitplot.cexternals._astropy.stats.fold_intervals "Link to this definition")
 :   Fold the weighted intervals to the interval (0,1).
 
     Convert a list of intervals (ai, bi, wi) to a list of non-overlapping

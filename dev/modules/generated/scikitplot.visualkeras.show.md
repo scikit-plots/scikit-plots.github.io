@@ -1,6 +1,6 @@
 # show[#](#show "Link to this heading")
 
-scikitplot.visualkeras.show(**model**, **\***, **mode='layered'**, **preset=None**, **options=None**, **\*\*overrides**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/show.py#L64)[#](#scikitplot.visualkeras.show "Link to this definition")
+scikitplot.visualkeras.show(**model**, **\***, **mode='layered'**, **preset=None**, **options=None**, **\*\*overrides**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_visualkeras/show.py#L64)[#](#scikitplot.visualkeras.show "Link to this definition")
 :   Render a model visualization using a selected renderer.
 
     Parameters:

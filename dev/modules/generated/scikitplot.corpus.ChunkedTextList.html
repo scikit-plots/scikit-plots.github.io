@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:09:04Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:43Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.corpus.ChunkedTextList","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>ChunkedTextList<a class="headerlink" href="#chunkedtextlist" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.corpus.ChunkedTextList">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">ChunkedTextList</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pairs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">chunk_metadata_list</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.ChunkedTextList" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.corpus.</span></span><span class="sig-name descname"><span class="pre">ChunkedTextList</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pairs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">chunk_metadata_list</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.corpus.ChunkedTextList" title="Link to this definition">#</a></dt>
 <dd><p>A <code class="docutils literal notranslate"><span class="pre">list</span></code> subclass that carries per-chunk metadata alongside <code class="docutils literal notranslate"><span class="pre">(int,</span> <span class="pre">str)</span></code> pairs.</p>
 <p>Returned by every <a class="reference internal" href="scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge" title="scikitplot.corpus.ChunkerBridge"><code class="xref py py-class docutils literal notranslate"><span class="pre">ChunkerBridge</span></code></a> subclass in place of a plain
 <code class="docutils literal notranslate"><span class="pre">list</span></code>.  Behaves identically to <code class="docutils literal notranslate"><span class="pre">list</span></code> for all existing callers
@@ -2117,8 +2123,8 @@ are unaffected — they never see <code class="docutils literal notranslate"><sp
 <p>Idempotency: <code class="docutils literal notranslate"><span class="pre">ChunkedTextList</span></code> is constructed once per <code class="docutils literal notranslate"><span class="pre">chunk()</span></code>
 call and never mutated after construction.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="dd0f850b-9294-4dbb-8614-661aa39ffdf2">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('dd0f850b-9294-4dbb-8614-661aa39ffdf2','74ef0292-b768-4564-a629-a6590c52c66e','fbed14ba-82c0-4cb3-a589-7cf49d940e05','../../lite/tree/../notebooks/index.html?path=d9a4accc_9bf1_4b4b_81f9_4d98e935b7d3.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="eb110e52-80df-4bf5-8ab5-db7e1df5df94">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('eb110e52-80df-4bf5-8ab5-db7e1df5df94','21c40dd3-f5fc-41c8-b9fc-6d063695f7de','459a6c39-44c6-45ab-a3bd-7d6cc846c89d','../../lite/tree/../notebooks/index.html?path=739639c6_ac18_4d0d_aba0_cd5d5f6bd157.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">cl</span> <span class="o">=</span> <span class="n">ChunkedTextList</span><span class="p">([(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"Hello"</span><span class="p">)],</span> <span class="p">[{</span><span class="s2">"multilang"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"script"</span><span class="p">:</span> <span class="s2">"latin"</span><span class="p">}}])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">start</span><span class="p">,</span> <span class="n">text</span> <span class="ow">in</span> <span class="n">cl</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
@@ -2129,7 +2135,7 @@ call and never mutated after construction.</p>
 </div>
 </div>
 </div>
-<div id="fbed14ba-82c0-4cb3-a589-7cf49d940e05" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('dd0f850b-9294-4dbb-8614-661aa39ffdf2','fbed14ba-82c0-4cb3-a589-7cf49d940e05')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('dd0f850b-9294-4dbb-8614-661aa39ffdf2','fbed14ba-82c0-4cb3-a589-7cf49d940e05')">Open In Tab</button></div><div id="74ef0292-b768-4564-a629-a6590c52c66e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="459a6c39-44c6-45ab-a3bd-7d6cc846c89d" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('eb110e52-80df-4bf5-8ab5-db7e1df5df94','459a6c39-44c6-45ab-a3bd-7d6cc846c89d')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('eb110e52-80df-4bf5-8ab5-db7e1df5df94','459a6c39-44c6-45ab-a3bd-7d6cc846c89d')">Open In Tab</button></div><div id="21c40dd3-f5fc-41c8-b9fc-6d063695f7de" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.corpus.ChunkedTextList.append">
 <span class="sig-name descname"><span class="pre">append</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="positional-only-separator o"><abbr title="Positional-only parameter separator (PEP 570)"><span class="pre">/</span></abbr></span></em><span class="sig-paren">)</span><a class="headerlink" href="#scikitplot.corpus.ChunkedTextList.append" title="Link to this definition">#</a></dt>
 <dd><p>Append object to the end of the list.</p>
@@ -2328,7 +2334,7 @@ ascending or descending, according to their function values.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

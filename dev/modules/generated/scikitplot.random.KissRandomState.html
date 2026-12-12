@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:12:28Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:23:32Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.random.KissRandomState","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>KissRandomState<a class="headerlink" href="#kissrandomstate" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.random.</span></span><span class="sig-name descname"><span class="pre">KissRandomState</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/random/__init__.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.random.KissRandomState" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.random.</span></span><span class="sig-name descname"><span class="pre">KissRandomState</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/random/__init__.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.random.KissRandomState" title="Link to this definition">#</a></dt>
 <dd><p>NumPy RandomState-compatible interface with complete serialization.</p>
 <p>KissRandomState : Inherites from KissGenerator.
 Provides legacy numpy.random.RandomState API for backward compatibility.</p>
@@ -2126,8 +2132,8 @@ Provides legacy numpy.random.RandomState API for backward compatibility.</p>
 for users who prefer the legacy API. All serialization methods
 are inherited from KissGenerator.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="9d06abcd-65e3-4edf-9091-a9dca02849a5">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('9d06abcd-65e3-4edf-9091-a9dca02849a5','68fe86a6-9856-4c32-ae4a-7e6b877a71cc','a049e85b-5cf7-4ae9-bc2e-535620d23919','../../lite/tree/../notebooks/index.html?path=a9f1ae89_6983_41de_9e23_91381a593581.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="0c5506fa-1e09-4b4d-9aaa-389df9c45e39">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0c5506fa-1e09-4b4d-9aaa-389df9c45e39','a293c585-e641-4e62-83e0-c5253179bc5a','44056f15-b3f9-4756-a284-dffb35d66fe6','../../lite/tree/../notebooks/index.html?path=a31b57e2_1135_4ae3_bcba_bb2cbea5eb98.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span> <span class="o">=</span> <span class="n">KissRandomState</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>  <span class="c1"># Like np.random.rand</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>  <span class="c1"># Like np.random.randint</span>
@@ -2144,7 +2150,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="a049e85b-5cf7-4ae9-bc2e-535620d23919" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('9d06abcd-65e3-4edf-9091-a9dca02849a5','a049e85b-5cf7-4ae9-bc2e-535620d23919')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('9d06abcd-65e3-4edf-9091-a9dca02849a5','a049e85b-5cf7-4ae9-bc2e-535620d23919')">Open In Tab</button></div><div id="68fe86a6-9856-4c32-ae4a-7e6b877a71cc" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
+<div id="44056f15-b3f9-4756-a284-dffb35d66fe6" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0c5506fa-1e09-4b4d-9aaa-389df9c45e39','44056f15-b3f9-4756-a284-dffb35d66fe6')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0c5506fa-1e09-4b4d-9aaa-389df9c45e39','44056f15-b3f9-4756-a284-dffb35d66fe6')">Open In Tab</button></div><div id="a293c585-e641-4e62-83e0-c5253179bc5a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.bit_generator">
 <span class="sig-name descname"><span class="pre">bit_generator</span></span><a class="headerlink" href="#scikitplot.random.KissRandomState.bit_generator" title="Link to this definition">#</a></dt>
 <dd><p>Gets the bit generator instance used by the generator</p>
@@ -2157,8 +2163,8 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="d7a8ac2a-a0cb-4ceb-9e99-c74a86f1d1b8">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d7a8ac2a-a0cb-4ceb-9e99-c74a86f1d1b8','0a6a834b-7181-4edf-aa99-26b5b038b0c5','24dc69af-276f-4967-a647-552c3e8078e8','../../lite/tree/../notebooks/index.html?path=b6d7092f_de93_4871_a2c3_dca49033c3f7.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="8775df3f-962f-44e0-b6de-d526b4bd6365">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('8775df3f-962f-44e0-b6de-d526b4bd6365','296b5bc7-7fb8-4326-9f2e-fdeb9840e435','985e7d13-bdc8-42bf-add5-010793e8604f','../../lite/tree/../notebooks/index.html?path=bb3e4e30_e9a2_4c9e_a111_9de09faaed62.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">bg</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">get_bit_generator</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">bg</span><span class="p">))</span>
@@ -2167,7 +2173,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="24dc69af-276f-4967-a647-552c3e8078e8" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d7a8ac2a-a0cb-4ceb-9e99-c74a86f1d1b8','24dc69af-276f-4967-a647-552c3e8078e8')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d7a8ac2a-a0cb-4ceb-9e99-c74a86f1d1b8','24dc69af-276f-4967-a647-552c3e8078e8')">Open In Tab</button></div><div id="0a6a834b-7181-4edf-aa99-26b5b038b0c5" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="985e7d13-bdc8-42bf-add5-010793e8604f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('8775df3f-962f-44e0-b6de-d526b4bd6365','985e7d13-bdc8-42bf-add5-010793e8604f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('8775df3f-962f-44e0-b6de-d526b4bd6365','985e7d13-bdc8-42bf-add5-010793e8604f')">Open In Tab</button></div><div id="296b5bc7-7fb8-4326-9f2e-fdeb9840e435" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.choice">
@@ -2194,8 +2200,8 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="a1fbc80f-3425-4e75-9855-e9afbf00faec">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a1fbc80f-3425-4e75-9855-e9afbf00faec','1869c257-fe20-4a7d-a849-c1bb516afd77','34dea405-1671-4b54-a50e-ca92ec112345','../../lite/tree/../notebooks/index.html?path=6b852ca2_6823_4b5f_b369_46520143b897.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="6dea5834-862f-4600-88de-fe38ef32e491">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('6dea5834-862f-4600-88de-fe38ef32e491','09c2a910-7cda-4410-8578-2c920c62cec2','f7ee7e56-a33e-4485-a96e-6c74094228f8','../../lite/tree/../notebooks/index.html?path=acf9c617_5de3_431f_bce4_b271f3a24e97.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 <span class="go">array([...])</span>
@@ -2203,7 +2209,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="34dea405-1671-4b54-a50e-ca92ec112345" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a1fbc80f-3425-4e75-9855-e9afbf00faec','34dea405-1671-4b54-a50e-ca92ec112345')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a1fbc80f-3425-4e75-9855-e9afbf00faec','34dea405-1671-4b54-a50e-ca92ec112345')">Open In Tab</button></div><div id="1869c257-fe20-4a7d-a849-c1bb516afd77" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="f7ee7e56-a33e-4485-a96e-6c74094228f8" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('6dea5834-862f-4600-88de-fe38ef32e491','f7ee7e56-a33e-4485-a96e-6c74094228f8')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('6dea5834-862f-4600-88de-fe38ef32e491','f7ee7e56-a33e-4485-a96e-6c74094228f8')">Open In Tab</button></div><div id="09c2a910-7cda-4410-8578-2c920c62cec2" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.deserialize">
@@ -2234,8 +2240,8 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="bdd64700-d329-4819-9d95-e2f0a8fb6999">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('bdd64700-d329-4819-9d95-e2f0a8fb6999','f9e7ee06-62f5-4fa4-8401-fab9c0efa55f','c7b151e7-953a-4aa4-b11c-7f8ad0824d4a','../../lite/tree/../notebooks/index.html?path=0c205a33_2d01_46e6_b3a3_d48475815706.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="67cca52e-d733-4dab-bfa7-dddb10d0dc47">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('67cca52e-d733-4dab-bfa7-dddb10d0dc47','703178fc-65b8-4895-a616-8e21ebeffb19','701cd70c-4a83-4a7a-824f-55071d7ca281','../../lite/tree/../notebooks/index.html?path=b8d5d881_a39b_4f43_851e_85df5055b411.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">json_str</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">gen</span><span class="o">.</span><span class="n">serialize</span><span class="p">())</span>
@@ -2245,7 +2251,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="c7b151e7-953a-4aa4-b11c-7f8ad0824d4a" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('bdd64700-d329-4819-9d95-e2f0a8fb6999','c7b151e7-953a-4aa4-b11c-7f8ad0824d4a')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('bdd64700-d329-4819-9d95-e2f0a8fb6999','c7b151e7-953a-4aa4-b11c-7f8ad0824d4a')">Open In Tab</button></div><div id="f9e7ee06-62f5-4fa4-8401-fab9c0efa55f" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="701cd70c-4a83-4a7a-824f-55071d7ca281" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('67cca52e-d733-4dab-bfa7-dddb10d0dc47','701cd70c-4a83-4a7a-824f-55071d7ca281')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('67cca52e-d733-4dab-bfa7-dddb10d0dc47','701cd70c-4a83-4a7a-824f-55071d7ca281')">Open In Tab</button></div><div id="703178fc-65b8-4895-a616-8e21ebeffb19" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.from_dict">
@@ -2266,8 +2272,8 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="1dcbf7e4-be62-4967-9d61-f217a74a00dd">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('1dcbf7e4-be62-4967-9d61-f217a74a00dd','82c14641-d0f5-4350-ac5f-21e3b9ef8df7','35151786-fb56-4aeb-aef4-2fa51850e9e5','../../lite/tree/../notebooks/index.html?path=ee25239e_0476_4688_b39f_c66fceeaae26.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="4bc61926-4a1e-4f7d-8113-cfd7850fa84e">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('4bc61926-4a1e-4f7d-8113-cfd7850fa84e','cb8c6a60-5d16-46fb-8d45-4031cee18023','e74d8d6f-3449-4792-bafe-f76957ef48ea','../../lite/tree/../notebooks/index.html?path=18456aa6_bb4b_4f0f_a555_f41fcd51ece2.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">bg</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">get_bit_generator</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">bg</span><span class="p">))</span>
@@ -2276,7 +2282,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="35151786-fb56-4aeb-aef4-2fa51850e9e5" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('1dcbf7e4-be62-4967-9d61-f217a74a00dd','35151786-fb56-4aeb-aef4-2fa51850e9e5')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('1dcbf7e4-be62-4967-9d61-f217a74a00dd','35151786-fb56-4aeb-aef4-2fa51850e9e5')">Open In Tab</button></div><div id="82c14641-d0f5-4350-ac5f-21e3b9ef8df7" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="e74d8d6f-3449-4792-bafe-f76957ef48ea" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('4bc61926-4a1e-4f7d-8113-cfd7850fa84e','e74d8d6f-3449-4792-bafe-f76957ef48ea')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('4bc61926-4a1e-4f7d-8113-cfd7850fa84e','e74d8d6f-3449-4792-bafe-f76957ef48ea')">Open In Tab</button></div><div id="cb8c6a60-5d16-46fb-8d45-4031cee18023" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.get_params">
@@ -2297,15 +2303,15 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="c676fa8e-161d-4868-9a7a-6bc6596b385a">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('c676fa8e-161d-4868-9a7a-6bc6596b385a','e896f07c-07f6-43a4-934e-c66c07a7a9e0','9cb5e324-0ff6-472b-907e-d234f722a5ef','../../lite/tree/../notebooks/index.html?path=7086db8f_3511_47cf_b4a8_f22bb54a2cda.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="0bdc408a-b3f4-4653-8eaa-5b654b8cf7cf">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0bdc408a-b3f4-4653-8eaa-5b654b8cf7cf','120eddaf-7808-49e6-989f-7b5e400bf0f0','c5857a66-5878-4fe9-8a1c-b1a0e44b061f','../../lite/tree/../notebooks/index.html?path=7287fe64_61d1_42c8_a991_0ffe36d7176b.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">params</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">get_params</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="9cb5e324-0ff6-472b-907e-d234f722a5ef" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('c676fa8e-161d-4868-9a7a-6bc6596b385a','9cb5e324-0ff6-472b-907e-d234f722a5ef')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('c676fa8e-161d-4868-9a7a-6bc6596b385a','9cb5e324-0ff6-472b-907e-d234f722a5ef')">Open In Tab</button></div><div id="e896f07c-07f6-43a4-934e-c66c07a7a9e0" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="c5857a66-5878-4fe9-8a1c-b1a0e44b061f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0bdc408a-b3f4-4653-8eaa-5b654b8cf7cf','c5857a66-5878-4fe9-8a1c-b1a0e44b061f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0bdc408a-b3f4-4653-8eaa-5b654b8cf7cf','c5857a66-5878-4fe9-8a1c-b1a0e44b061f')">Open In Tab</button></div><div id="120eddaf-7808-49e6-989f-7b5e400bf0f0" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.get_state">
@@ -2320,8 +2326,8 @@ are inherited from KissGenerator.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="8f9c9adb-3828-4be6-8b8c-7f57ea865c9b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('8f9c9adb-3828-4be6-8b8c-7f57ea865c9b','fddfeeaf-20af-426f-b3cf-0502c34c5bbd','fb66332e-cdf0-48f3-902e-2845f310ec3e','../../lite/tree/../notebooks/index.html?path=3da02a36_b9df_4a4b_8c6b_a35c9a84d02c.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f73318cc-4b32-459c-adf6-87000da60121">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f73318cc-4b32-459c-adf6-87000da60121','540cddb6-60d4-4061-b965-ea947bf42b74','a850fd86-72f7-45a2-bea4-2671dc01cf8f','../../lite/tree/../notebooks/index.html?path=ee3b7c7b_c18f_472f_a84f_996c1da83294.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">state</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">get_state</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s2">"bit_generator_state"</span> <span class="ow">in</span> <span class="n">state</span><span class="p">)</span>
@@ -2330,7 +2336,7 @@ are inherited from KissGenerator.</p>
 </div>
 </div>
 </div>
-<div id="fb66332e-cdf0-48f3-902e-2845f310ec3e" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('8f9c9adb-3828-4be6-8b8c-7f57ea865c9b','fb66332e-cdf0-48f3-902e-2845f310ec3e')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('8f9c9adb-3828-4be6-8b8c-7f57ea865c9b','fb66332e-cdf0-48f3-902e-2845f310ec3e')">Open In Tab</button></div><div id="fddfeeaf-20af-426f-b3cf-0502c34c5bbd" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="a850fd86-72f7-45a2-bea4-2671dc01cf8f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f73318cc-4b32-459c-adf6-87000da60121','a850fd86-72f7-45a2-bea4-2671dc01cf8f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f73318cc-4b32-459c-adf6-87000da60121','a850fd86-72f7-45a2-bea4-2671dc01cf8f')">Open In Tab</button></div><div id="540cddb6-60d4-4061-b965-ea947bf42b74" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.integers">
@@ -2374,8 +2380,8 @@ rejected before the modulo. A seeded stream equals the plain modulo’s
 until the first rejection (probability below <code class="docutils literal notranslate"><span class="pre">(high</span> <span class="pre">-</span> <span class="pre">low)</span> <span class="pre">/</span> <span class="pre">2**64</span></code>
 per draw); every later output is then shifted by one draw.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="ae9b4c51-ba28-4357-9c25-e2d1cdcf2507">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ae9b4c51-ba28-4357-9c25-e2d1cdcf2507','9636b2f0-e2c8-482b-ae13-ae1cf4c7be35','2d18bc0d-23f2-4fb5-bc6f-4d7f4e57e090','../../lite/tree/../notebooks/index.html?path=94f0e39b_a984_4c81_a79a_4666e9a46bfc.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="b0d2ee78-2a19-4c00-8ac2-225424b1a960">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('b0d2ee78-2a19-4c00-8ac2-225424b1a960','34086507-97fb-4113-9eef-feeace847ef6','e3fb6fda-ea0a-4ea4-8e72-b6a5e4992041','../../lite/tree/../notebooks/index.html?path=7f330d8c_c1e0_4ad4_a8dc_5cd21445bd8c.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 <span class="go">array([...])</span>
@@ -2383,7 +2389,7 @@ per draw); every later output is then shifted by one draw.</p>
 </div>
 </div>
 </div>
-<div id="2d18bc0d-23f2-4fb5-bc6f-4d7f4e57e090" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ae9b4c51-ba28-4357-9c25-e2d1cdcf2507','2d18bc0d-23f2-4fb5-bc6f-4d7f4e57e090')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ae9b4c51-ba28-4357-9c25-e2d1cdcf2507','2d18bc0d-23f2-4fb5-bc6f-4d7f4e57e090')">Open In Tab</button></div><div id="9636b2f0-e2c8-482b-ae13-ae1cf4c7be35" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="e3fb6fda-ea0a-4ea4-8e72-b6a5e4992041" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('b0d2ee78-2a19-4c00-8ac2-225424b1a960','e3fb6fda-ea0a-4ea4-8e72-b6a5e4992041')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('b0d2ee78-2a19-4c00-8ac2-225424b1a960','e3fb6fda-ea0a-4ea4-8e72-b6a5e4992041')">Open In Tab</button></div><div id="34086507-97fb-4113-9eef-feeace847ef6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.normal">
@@ -2421,8 +2427,8 @@ No Python list or scalar boxing is performed, which avoids the
 GCC -Wstringop-overflow false positives triggered by Python 3.13t’s
 free-threaded Py_INCREF atomic operations.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="7297f3d5-5030-4b63-a225-a4bf8f5bc4d1">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('7297f3d5-5030-4b63-a225-a4bf8f5bc4d1','b94527f4-c384-4796-a582-9fc901cdf612','7e827653-39dd-408a-a29f-1ab6d4380b7c','../../lite/tree/../notebooks/index.html?path=00a727bf_620c_498d_b924_48da55f20532.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="5624fb4f-ac4c-465e-9166-5b0abae398d3">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('5624fb4f-ac4c-465e-9166-5b0abae398d3','a63a3218-5ed3-477c-9833-5f2da6ae243e','acba7386-aaaa-49b8-8767-96bf28d2f4d9','../../lite/tree/../notebooks/index.html?path=3b7ca496_c1a1_4caa_bf80_1fec001108f3.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
 <span class="go">array([...])</span>
@@ -2430,7 +2436,7 @@ free-threaded Py_INCREF atomic operations.</p>
 </div>
 </div>
 </div>
-<div id="7e827653-39dd-408a-a29f-1ab6d4380b7c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('7297f3d5-5030-4b63-a225-a4bf8f5bc4d1','7e827653-39dd-408a-a29f-1ab6d4380b7c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('7297f3d5-5030-4b63-a225-a4bf8f5bc4d1','7e827653-39dd-408a-a29f-1ab6d4380b7c')">Open In Tab</button></div><div id="b94527f4-c384-4796-a582-9fc901cdf612" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="acba7386-aaaa-49b8-8767-96bf28d2f4d9" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('5624fb4f-ac4c-465e-9166-5b0abae398d3','acba7386-aaaa-49b8-8767-96bf28d2f4d9')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('5624fb4f-ac4c-465e-9166-5b0abae398d3','acba7386-aaaa-49b8-8767-96bf28d2f4d9')">Open In Tab</button></div><div id="a63a3218-5ed3-477c-9833-5f2da6ae243e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.permutation">
@@ -2466,8 +2472,8 @@ If array-like, permute copy of array.</p>
 <p>Unlike shuffle(), this returns a permuted copy without
 modifying the input.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="7a0b07ba-cb88-4840-89f9-8d88fcdaa46e">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('7a0b07ba-cb88-4840-89f9-8d88fcdaa46e','fed58742-6158-4e04-9ad7-f0a17fa46366','a92da9fd-9ae5-48e2-a4dc-712f2ff53745','../../lite/tree/../notebooks/index.html?path=6562f77d_8a17_4360_960c_7ce420032594.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="fce6de56-8396-4a0d-9ef5-f26e6e89f61e">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('fce6de56-8396-4a0d-9ef5-f26e6e89f61e','c252f88f-3e91-40ff-95b3-951015e7ed1f','7a591862-4767-444e-a9a0-c83052abd3f3','../../lite/tree/../notebooks/index.html?path=5a3dc1d6_5b3e_48fa_9bfd_698aeb817ae5.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">permutation</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>  <span class="c1"># Permuted [0, 1, ..., 9]</span>
 <span class="go">array([3, 7, 1, 9, 2, 5, 8, 0, 6, 4])</span>
@@ -2482,7 +2488,7 @@ modifying the input.</p>
 </div>
 </div>
 </div>
-<div id="a92da9fd-9ae5-48e2-a4dc-712f2ff53745" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('7a0b07ba-cb88-4840-89f9-8d88fcdaa46e','a92da9fd-9ae5-48e2-a4dc-712f2ff53745')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('7a0b07ba-cb88-4840-89f9-8d88fcdaa46e','a92da9fd-9ae5-48e2-a4dc-712f2ff53745')">Open In Tab</button></div><div id="fed58742-6158-4e04-9ad7-f0a17fa46366" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="7a591862-4767-444e-a9a0-c83052abd3f3" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('fce6de56-8396-4a0d-9ef5-f26e6e89f61e','7a591862-4767-444e-a9a0-c83052abd3f3')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('fce6de56-8396-4a0d-9ef5-f26e6e89f61e','7a591862-4767-444e-a9a0-c83052abd3f3')">Open In Tab</button></div><div id="c252f88f-3e91-40ff-95b3-951015e7ed1f" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.rand">
@@ -2503,15 +2509,15 @@ modifying the input.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="da5b8a18-e0c3-49f8-b26e-6fb528c6555b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('da5b8a18-e0c3-49f8-b26e-6fb528c6555b','64a56232-8bf2-4f93-8e80-0b34eb3d1b22','3bdf3b2c-91f8-4338-a566-d1e4ba8b19c7','../../lite/tree/../notebooks/index.html?path=8243fce4_929a_4726_9f3f_a3ee0e1e5c0e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="b5c582f2-ce1e-4af7-bbcb-615f3fc468b4">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('b5c582f2-ce1e-4af7-bbcb-615f3fc468b4','6e8f177a-0b93-4e4f-a82b-2acea4bf86c5','aaf2f9cd-b52a-4301-8c95-9bb9bac08ad7','../../lite/tree/../notebooks/index.html?path=f074827c_1fcf_467e_b295_e1ed69183953.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span> <span class="o">=</span> <span class="n">KissRandomState</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">rand</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>  <span class="c1"># 3x4 array</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="3bdf3b2c-91f8-4338-a566-d1e4ba8b19c7" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('da5b8a18-e0c3-49f8-b26e-6fb528c6555b','3bdf3b2c-91f8-4338-a566-d1e4ba8b19c7')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('da5b8a18-e0c3-49f8-b26e-6fb528c6555b','3bdf3b2c-91f8-4338-a566-d1e4ba8b19c7')">Open In Tab</button></div><div id="64a56232-8bf2-4f93-8e80-0b34eb3d1b22" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="aaf2f9cd-b52a-4301-8c95-9bb9bac08ad7" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('b5c582f2-ce1e-4af7-bbcb-615f3fc468b4','aaf2f9cd-b52a-4301-8c95-9bb9bac08ad7')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('b5c582f2-ce1e-4af7-bbcb-615f3fc468b4','aaf2f9cd-b52a-4301-8c95-9bb9bac08ad7')">Open In Tab</button></div><div id="6e8f177a-0b93-4e4f-a82b-2acea4bf86c5" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.randint">
@@ -2547,15 +2553,15 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="d78a6817-b846-489b-b532-81254347c8f2">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d78a6817-b846-489b-b532-81254347c8f2','0744ee0d-c4b2-4f51-bda0-7b3a67174069','a0c90915-6466-4a13-b51a-ca2cb4201d4d','../../lite/tree/../notebooks/index.html?path=059e0e0e_6d60_41be_9ed8_bff13988157d.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="4a8368c3-f803-4a37-a2d1-c52bacdebba6">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('4a8368c3-f803-4a37-a2d1-c52bacdebba6','802735e1-dc86-44d4-96f8-bfedf579e247','81870eaf-6f01-4583-92df-89e42e24aa3b','../../lite/tree/../notebooks/index.html?path=c14e9a0f_875d_4650_9d10_33138949e1d4.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span> <span class="o">=</span> <span class="n">KissRandomState</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="a0c90915-6466-4a13-b51a-ca2cb4201d4d" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d78a6817-b846-489b-b532-81254347c8f2','a0c90915-6466-4a13-b51a-ca2cb4201d4d')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d78a6817-b846-489b-b532-81254347c8f2','a0c90915-6466-4a13-b51a-ca2cb4201d4d')">Open In Tab</button></div><div id="0744ee0d-c4b2-4f51-bda0-7b3a67174069" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="81870eaf-6f01-4583-92df-89e42e24aa3b" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('4a8368c3-f803-4a37-a2d1-c52bacdebba6','81870eaf-6f01-4583-92df-89e42e24aa3b')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('4a8368c3-f803-4a37-a2d1-c52bacdebba6','81870eaf-6f01-4583-92df-89e42e24aa3b')">Open In Tab</button></div><div id="802735e1-dc86-44d4-96f8-bfedf579e247" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.randn">
@@ -2576,15 +2582,15 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="52869c94-55f8-4cb0-9eb3-9c13cced5009">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('52869c94-55f8-4cb0-9eb3-9c13cced5009','76a168b0-5e7c-4dde-8191-5b55360364c7','6d39e535-4e1e-4fa2-b3de-9577d1c03444','../../lite/tree/../notebooks/index.html?path=79b22e03_8d13_4ab7_8354_60927aad0a98.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="96e213a1-c66a-44d9-8fc5-4a263cad41d4">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('96e213a1-c66a-44d9-8fc5-4a263cad41d4','649eb4e0-b533-43d5-b83e-797b7f75e568','9bf56112-2063-4e11-a285-6d84b85b1220','../../lite/tree/../notebooks/index.html?path=cf89a21b_f4de_4795_9605_ea6934bd4dd7.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span> <span class="o">=</span> <span class="n">KissRandomState</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">randn</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>  <span class="c1"># 3x4 array</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="6d39e535-4e1e-4fa2-b3de-9577d1c03444" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('52869c94-55f8-4cb0-9eb3-9c13cced5009','6d39e535-4e1e-4fa2-b3de-9577d1c03444')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('52869c94-55f8-4cb0-9eb3-9c13cced5009','6d39e535-4e1e-4fa2-b3de-9577d1c03444')">Open In Tab</button></div><div id="76a168b0-5e7c-4dde-8191-5b55360364c7" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="9bf56112-2063-4e11-a285-6d84b85b1220" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('96e213a1-c66a-44d9-8fc5-4a263cad41d4','9bf56112-2063-4e11-a285-6d84b85b1220')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('96e213a1-c66a-44d9-8fc5-4a263cad41d4','9bf56112-2063-4e11-a285-6d84b85b1220')">Open In Tab</button></div><div id="649eb4e0-b533-43d5-b83e-797b7f75e568" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.random">
@@ -2609,8 +2615,8 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="15059b78-f374-427b-bdb8-4cda7efd256f">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('15059b78-f374-427b-bdb8-4cda7efd256f','10cfc237-1b3d-4076-9908-f8ea8e5735ca','1b73ccfb-3f22-45d5-b1c8-aaf136efaf4e','../../lite/tree/../notebooks/index.html?path=fefd764a_f104_4dd5_8316_bb3a063e3f7b.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f551d5b0-693e-4a15-8389-3c1f7584b38f">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f551d5b0-693e-4a15-8389-3c1f7584b38f','9b76d1b0-bed9-4c6f-afae-d7711e9407b2','8e9c713e-6859-4876-80f9-4dc50bceed17','../../lite/tree/../notebooks/index.html?path=f826b8a7_aa23_48bd_af97_294cec6b9a59.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
 <span class="go">array([...])</span>
@@ -2618,7 +2624,7 @@ not supported.</p>
 </div>
 </div>
 </div>
-<div id="1b73ccfb-3f22-45d5-b1c8-aaf136efaf4e" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('15059b78-f374-427b-bdb8-4cda7efd256f','1b73ccfb-3f22-45d5-b1c8-aaf136efaf4e')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('15059b78-f374-427b-bdb8-4cda7efd256f','1b73ccfb-3f22-45d5-b1c8-aaf136efaf4e')">Open In Tab</button></div><div id="10cfc237-1b3d-4076-9908-f8ea8e5735ca" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="8e9c713e-6859-4876-80f9-4dc50bceed17" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f551d5b0-693e-4a15-8389-3c1f7584b38f','8e9c713e-6859-4876-80f9-4dc50bceed17')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f551d5b0-693e-4a15-8389-3c1f7584b38f','8e9c713e-6859-4876-80f9-4dc50bceed17')">Open In Tab</button></div><div id="9b76d1b0-bed9-4c6f-afae-d7711e9407b2" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.random_sample">
@@ -2639,15 +2645,15 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="a8a4f947-29bd-46ae-ab34-b5cd784b46bf">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a8a4f947-29bd-46ae-ab34-b5cd784b46bf','dcf8c799-e18b-4def-91bf-ddbf3ebe85f9','03b81fd2-09c7-4941-8c3a-ae05f075566f','../../lite/tree/../notebooks/index.html?path=98bb3e2f_6d2f_47c8_8f65_20c9b2a36475.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="ebfaf5c1-1bc6-4093-a2fc-00aa523cb33f">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ebfaf5c1-1bc6-4093-a2fc-00aa523cb33f','90436c95-9757-424e-aa48-1dd07d89a14f','59bcd403-6b1b-46b5-80e3-75f829483111','../../lite/tree/../notebooks/index.html?path=d8dcc49a_8708_4cbc_8eb5_fb50738ea540.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span> <span class="o">=</span> <span class="n">KissRandomState</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">rs</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">123</span><span class="p">)</span>  <span class="c1"># Re-seed</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="03b81fd2-09c7-4941-8c3a-ae05f075566f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a8a4f947-29bd-46ae-ab34-b5cd784b46bf','03b81fd2-09c7-4941-8c3a-ae05f075566f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a8a4f947-29bd-46ae-ab34-b5cd784b46bf','03b81fd2-09c7-4941-8c3a-ae05f075566f')">Open In Tab</button></div><div id="dcf8c799-e18b-4def-91bf-ddbf3ebe85f9" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="59bcd403-6b1b-46b5-80e3-75f829483111" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ebfaf5c1-1bc6-4093-a2fc-00aa523cb33f','59bcd403-6b1b-46b5-80e3-75f829483111')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ebfaf5c1-1bc6-4093-a2fc-00aa523cb33f','59bcd403-6b1b-46b5-80e3-75f829483111')">Open In Tab</button></div><div id="90436c95-9757-424e-aa48-1dd07d89a14f" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.serialize">
@@ -2662,8 +2668,8 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="4c1851ed-7d87-46c7-817a-f6ef38941db7">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('4c1851ed-7d87-46c7-817a-f6ef38941db7','ec8ab71a-ec21-4083-aa39-2ff2cff6fe1e','3cb29e49-363a-4a9e-8370-82efba120949','../../lite/tree/../notebooks/index.html?path=30a401f2_d1f5_4b44_99cf_10239299353e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="98391513-90ba-41ca-9570-c16e8ab2ef46">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('98391513-90ba-41ca-9570-c16e8ab2ef46','5f49541b-81fa-4ee9-af58-18c9be11f74a','793b4d84-4725-463c-a335-05c7f68e72d1','../../lite/tree/../notebooks/index.html?path=d11447c0_5d6e_400e_ba2c_7f5b03e3b411.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">data</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">serialize</span><span class="p">()</span>
@@ -2672,7 +2678,7 @@ not supported.</p>
 </div>
 </div>
 </div>
-<div id="3cb29e49-363a-4a9e-8370-82efba120949" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('4c1851ed-7d87-46c7-817a-f6ef38941db7','3cb29e49-363a-4a9e-8370-82efba120949')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('4c1851ed-7d87-46c7-817a-f6ef38941db7','3cb29e49-363a-4a9e-8370-82efba120949')">Open In Tab</button></div><div id="ec8ab71a-ec21-4083-aa39-2ff2cff6fe1e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="793b4d84-4725-463c-a335-05c7f68e72d1" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('98391513-90ba-41ca-9570-c16e8ab2ef46','793b4d84-4725-463c-a335-05c7f68e72d1')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('98391513-90ba-41ca-9570-c16e8ab2ef46','793b4d84-4725-463c-a335-05c7f68e72d1')">Open In Tab</button></div><div id="5f49541b-81fa-4ee9-af58-18c9be11f74a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.set_bit_generator">
@@ -2693,8 +2699,8 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="14d59f35-a1f6-4908-90da-f4b078b1d70f">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('14d59f35-a1f6-4908-90da-f4b078b1d70f','3b212659-c716-4c66-af0a-ffb4384678f5','4dca097d-d6ee-4e83-9cde-a959aa1be9ba','../../lite/tree/../notebooks/index.html?path=f4a55fae_5c20_4818_a671_7397c0cfe4a9.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="70ab7b2b-9e11-431d-8b3c-3a105d2ceade">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('70ab7b2b-9e11-431d-8b3c-3a105d2ceade','e190b942-ba4f-4b0a-9d26-e2d935e67e3e','8c4a9cfa-0380-4093-9b43-26e883ebb9c5','../../lite/tree/../notebooks/index.html?path=e5bd68c6_5fb5_4512_a493_5658e998176e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">new_bg</span> <span class="o">=</span> <span class="n">KissBitGenerator</span><span class="p">(</span><span class="mi">123</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">set_bit_generator</span><span class="p">(</span><span class="n">new_bg</span><span class="p">)</span>
@@ -2702,7 +2708,7 @@ not supported.</p>
 </div>
 </div>
 </div>
-<div id="4dca097d-d6ee-4e83-9cde-a959aa1be9ba" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('14d59f35-a1f6-4908-90da-f4b078b1d70f','4dca097d-d6ee-4e83-9cde-a959aa1be9ba')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('14d59f35-a1f6-4908-90da-f4b078b1d70f','4dca097d-d6ee-4e83-9cde-a959aa1be9ba')">Open In Tab</button></div><div id="3b212659-c716-4c66-af0a-ffb4384678f5" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="8c4a9cfa-0380-4093-9b43-26e883ebb9c5" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('70ab7b2b-9e11-431d-8b3c-3a105d2ceade','8c4a9cfa-0380-4093-9b43-26e883ebb9c5')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('70ab7b2b-9e11-431d-8b3c-3a105d2ceade','8c4a9cfa-0380-4093-9b43-26e883ebb9c5')">Open In Tab</button></div><div id="e190b942-ba4f-4b0a-9d26-e2d935e67e3e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.set_params">
@@ -2722,15 +2728,15 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="0c908ab1-498a-4599-a384-7bc3e390efb4">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0c908ab1-498a-4599-a384-7bc3e390efb4','3c12e083-0e53-4700-bef2-ded57aae19b1','1ed01638-e877-4041-b424-552674484604','../../lite/tree/../notebooks/index.html?path=aa9c0c16_a278_4125_99b5_a2505971d461.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="89032395-bdfb-4390-aa6a-410db4334de5">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('89032395-bdfb-4390-aa6a-410db4334de5','95a7eea7-5d42-4920-aba8-2d3bef584476','f648f172-8db0-443a-9ba8-5754d8da0bb9','../../lite/tree/../notebooks/index.html?path=4c1c3638_0dd5_4f17_bd7c_06e9c4856291.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">set_params</span><span class="p">(</span><span class="n">bit_generator</span><span class="o">=</span><span class="p">{</span><span class="s2">"seed"</span><span class="p">:</span> <span class="mi">123</span><span class="p">})</span>
 </pre></div>
 </div>
 </div>
 </div>
-<div id="1ed01638-e877-4041-b424-552674484604" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0c908ab1-498a-4599-a384-7bc3e390efb4','1ed01638-e877-4041-b424-552674484604')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0c908ab1-498a-4599-a384-7bc3e390efb4','1ed01638-e877-4041-b424-552674484604')">Open In Tab</button></div><div id="3c12e083-0e53-4700-bef2-ded57aae19b1" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="f648f172-8db0-443a-9ba8-5754d8da0bb9" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('89032395-bdfb-4390-aa6a-410db4334de5','f648f172-8db0-443a-9ba8-5754d8da0bb9')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('89032395-bdfb-4390-aa6a-410db4334de5','f648f172-8db0-443a-9ba8-5754d8da0bb9')">Open In Tab</button></div><div id="95a7eea7-5d42-4920-aba8-2d3bef584476" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.set_state">
@@ -2745,8 +2751,8 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="ff647143-575e-4789-a6cf-dbdf8c56e4f6">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ff647143-575e-4789-a6cf-dbdf8c56e4f6','8891bc6c-517f-495e-8bec-4bacfc6c8c54','0f13cc1f-74d1-4e1b-a948-bf26fbf7dc80','../../lite/tree/../notebooks/index.html?path=a864ec39_ad02_48f3_a9b3_9c9f173f7232.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="ad7cce21-412a-4903-bb4a-2b0d07154ee4">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ad7cce21-412a-4903-bb4a-2b0d07154ee4','049f353b-643c-4a67-8cfa-9f89cfee4083','174b92c0-c302-4675-b34f-c6dbc722753f','../../lite/tree/../notebooks/index.html?path=661b9582_3e69_45b2_9d91_225367b3e84d.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen1</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">state</span> <span class="o">=</span> <span class="n">gen1</span><span class="o">.</span><span class="n">get_state</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen2</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
@@ -2755,7 +2761,7 @@ not supported.</p>
 </div>
 </div>
 </div>
-<div id="0f13cc1f-74d1-4e1b-a948-bf26fbf7dc80" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ff647143-575e-4789-a6cf-dbdf8c56e4f6','0f13cc1f-74d1-4e1b-a948-bf26fbf7dc80')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ff647143-575e-4789-a6cf-dbdf8c56e4f6','0f13cc1f-74d1-4e1b-a948-bf26fbf7dc80')">Open In Tab</button></div><div id="8891bc6c-517f-495e-8bec-4bacfc6c8c54" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="174b92c0-c302-4675-b34f-c6dbc722753f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ad7cce21-412a-4903-bb4a-2b0d07154ee4','174b92c0-c302-4675-b34f-c6dbc722753f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ad7cce21-412a-4903-bb4a-2b0d07154ee4','174b92c0-c302-4675-b34f-c6dbc722753f')">Open In Tab</button></div><div id="049f353b-643c-4a67-8cfa-9f89cfee4083" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.shuffle">
@@ -2770,8 +2776,8 @@ not supported.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="5c60312a-0ec4-4ce1-a3b1-90559632f292">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('5c60312a-0ec4-4ce1-a3b1-90559632f292','a2f27a32-d719-4ab9-a5cd-57c3f9e3c875','94e4a343-2c2c-4ce6-a9f1-f6467bd85f09','../../lite/tree/../notebooks/index.html?path=818409ed_3b63_4f20_ab6f_9fbf5842ed7e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="23b73b6e-3a67-4423-b942-652688b51274">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('23b73b6e-3a67-4423-b942-652688b51274','6ff47ff1-dc81-468a-bcfa-8d992221e00f','61c91959-a092-40e2-a115-22d43d6fd63c','../../lite/tree/../notebooks/index.html?path=a06783e0_87f4_4340_8ead_742500d53a6c.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">shuffle</span><span class="p">(</span><span class="n">arr</span><span class="p">)</span>
@@ -2780,7 +2786,7 @@ not supported.</p>
 </div>
 </div>
 </div>
-<div id="94e4a343-2c2c-4ce6-a9f1-f6467bd85f09" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('5c60312a-0ec4-4ce1-a3b1-90559632f292','94e4a343-2c2c-4ce6-a9f1-f6467bd85f09')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('5c60312a-0ec4-4ce1-a3b1-90559632f292','94e4a343-2c2c-4ce6-a9f1-f6467bd85f09')">Open In Tab</button></div><div id="a2f27a32-d719-4ab9-a5cd-57c3f9e3c875" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="61c91959-a092-40e2-a115-22d43d6fd63c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('23b73b6e-3a67-4423-b942-652688b51274','61c91959-a092-40e2-a115-22d43d6fd63c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('23b73b6e-3a67-4423-b942-652688b51274','61c91959-a092-40e2-a115-22d43d6fd63c')">Open In Tab</button></div><div id="6ff47ff1-dc81-468a-bcfa-8d992221e00f" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.spawn">
@@ -2819,8 +2825,8 @@ Each child generator has its own independent random stream.</p>
 <p>Useful for parallel computation where each worker needs an
 independent RNG.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="80ad853c-dff4-4e46-a9e8-1246cc1c2495">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('80ad853c-dff4-4e46-a9e8-1246cc1c2495','ffd13e72-c628-4694-bac6-d8cebefa5135','2b77fcdc-4fab-4d02-93ee-808994ec33ef','../../lite/tree/../notebooks/index.html?path=9771b403_7208_4329_96ca_6db4303cd222.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="af37a753-514c-4d86-b1eb-5bf7d823e3d8">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('af37a753-514c-4d86-b1eb-5bf7d823e3d8','9d3b9ae2-a851-4a01-976f-dc40939ca88e','505dc10a-c08f-4224-bc8d-4e826f7ae764','../../lite/tree/../notebooks/index.html?path=9fa9b220_eb2a_4817_b473_933caa99627e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">children</span> <span class="o">=</span> <span class="n">gen</span><span class="o">.</span><span class="n">spawn</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">children</span><span class="p">))</span>
@@ -2838,7 +2844,7 @@ independent RNG.</p>
 </div>
 </div>
 </div>
-<div id="2b77fcdc-4fab-4d02-93ee-808994ec33ef" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('80ad853c-dff4-4e46-a9e8-1246cc1c2495','2b77fcdc-4fab-4d02-93ee-808994ec33ef')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('80ad853c-dff4-4e46-a9e8-1246cc1c2495','2b77fcdc-4fab-4d02-93ee-808994ec33ef')">Open In Tab</button></div><div id="ffd13e72-c628-4694-bac6-d8cebefa5135" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="505dc10a-c08f-4224-bc8d-4e826f7ae764" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('af37a753-514c-4d86-b1eb-5bf7d823e3d8','505dc10a-c08f-4224-bc8d-4e826f7ae764')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('af37a753-514c-4d86-b1eb-5bf7d823e3d8','505dc10a-c08f-4224-bc8d-4e826f7ae764')">Open In Tab</button></div><div id="9d3b9ae2-a851-4a01-976f-dc40939ca88e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.random.KissRandomState.to_dict">
@@ -2869,8 +2875,8 @@ independent RNG.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="aa53ee0a-1ebb-40bb-86ac-c28f5dfe28b7">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('aa53ee0a-1ebb-40bb-86ac-c28f5dfe28b7','03c5da64-efa6-4554-b66c-60051d280c16','c505d462-924a-4eb7-af85-01932a040d6f','../../lite/tree/../notebooks/index.html?path=3060aa60_a3d5_46ae_98ff_76968fc429d2.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f3ff0f93-3bd3-4599-b1a1-23dfa8738ed1">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f3ff0f93-3bd3-4599-b1a1-23dfa8738ed1','e018944a-bc79-4059-a597-632b6ba487ce','2bed6364-4a9a-4bb2-a191-3c75f824af55','../../lite/tree/../notebooks/index.html?path=c95c3ace_efc4_4a8c_a05c_d198e4c9f1b3.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span> <span class="o">=</span> <span class="n">KissGenerator</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">gen</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
 <span class="go">array([...])</span>
@@ -2878,7 +2884,7 @@ independent RNG.</p>
 </div>
 </div>
 </div>
-<div id="c505d462-924a-4eb7-af85-01932a040d6f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('aa53ee0a-1ebb-40bb-86ac-c28f5dfe28b7','c505d462-924a-4eb7-af85-01932a040d6f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('aa53ee0a-1ebb-40bb-86ac-c28f5dfe28b7','c505d462-924a-4eb7-af85-01932a040d6f')">Open In Tab</button></div><div id="03c5da64-efa6-4554-b66c-60051d280c16" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="2bed6364-4a9a-4bb2-a191-3c75f824af55" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f3ff0f93-3bd3-4599-b1a1-23dfa8738ed1','2bed6364-4a9a-4bb2-a191-3c75f824af55')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f3ff0f93-3bd3-4599-b1a1-23dfa8738ed1','2bed6364-4a9a-4bb2-a191-3c75f824af55')">Open In Tab</button></div><div id="e018944a-bc79-4059-a597-632b6ba487ce" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 </dd></dl>
 
@@ -3018,7 +3024,7 @@ independent RNG.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

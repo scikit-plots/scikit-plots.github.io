@@ -1,6 +1,6 @@
 # session\_from\_file[#](#session-from-file "Link to this heading")
 
-scikitplot.mlflow.session\_from\_file(**config\_path**, **\***, **profile='local'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mlflow/_session.py#L547)[#](#scikitplot.mlflow.session_from_file "Link to this definition")
+scikitplot.mlflow.session\_from\_file(**config\_path**, **\***, **profile='local'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_session.py#L547)[#](#scikitplot.mlflow.session_from_file "Link to this definition")
 :   Create an MLflow session using a shared project config file (TOML or YAML).
 
     Parameters:

@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:06:57Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:19:00Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"apis/scikitplot.mlflow","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1624,7 +1624,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2083,8 +2089,8 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 (e.g., <code class="docutils literal notranslate"><span class="pre">train.py</span></code>, <code class="docutils literal notranslate"><span class="pre">hpo.py</span></code>, <code class="docutils literal notranslate"><span class="pre">predict.py</span></code>) share the exact same MLflow settings,
 regardless of current working directory.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="4a901ae3-5630-41d3-8424-79bf786357f5">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('4a901ae3-5630-41d3-8424-79bf786357f5','1faa2a6b-f38c-484b-909f-a0e400853e62','f63919df-82f6-4736-910d-c2a50fec1a1e','../lite/tree/../notebooks/index.html?path=c1a11562_e028_40df_becb_a8645cc1dcaa.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="d86e1925-e6ab-4f52-ba60-ed6cb1ce553a">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d86e1925-e6ab-4f52-ba60-ed6cb1ce553a','ea9aa8ed-fd38-4b20-840c-053bdcc9edb6','79aa261f-14a9-4c1e-b685-82b7c1e06411','../lite/tree/../notebooks/index.html?path=61cc9279_86ff_4913_ad99_f54198618e0a.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <p>Quiskstart Template: Beginner workflow demo</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">scikitplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sp</span>
@@ -2112,7 +2118,7 @@ python<span class="w"> </span>-m<span class="w"> </span>scikitplot.mlflow<span c
 </div>
 </div>
 </div>
-<div id="f63919df-82f6-4736-910d-c2a50fec1a1e" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('4a901ae3-5630-41d3-8424-79bf786357f5','f63919df-82f6-4736-910d-c2a50fec1a1e')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('4a901ae3-5630-41d3-8424-79bf786357f5','f63919df-82f6-4736-910d-c2a50fec1a1e')">Open In Tab</button></div><div id="1faa2a6b-f38c-484b-909f-a0e400853e62" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script></section>
+<div id="79aa261f-14a9-4c1e-b685-82b7c1e06411" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d86e1925-e6ab-4f52-ba60-ed6cb1ce553a','79aa261f-14a9-4c1e-b685-82b7c1e06411')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d86e1925-e6ab-4f52-ba60-ed6cb1ce553a','79aa261f-14a9-4c1e-b685-82b7c1e06411')">Open In Tab</button></div><div id="ea9aa8ed-fd38-4b20-840c-053bdcc9edb6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script></section>
 <p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/mlflow/index.html#mlflow-index"><span class="std std-ref">MLflow project integration</span></a> section for further details.</p>
 <section id="cli-helper">
 <span id="mlflow-ref-cli-helper"></span><h2>Cli Helper<a class="headerlink" href="#cli-helper" title="Link to this heading">#</a></h2>
@@ -2267,8 +2273,8 @@ the underlying mutable default private. Users should prefer:
 - Environment override via <code class="docutils literal notranslate"><span class="pre">SCIKITPLOT_PROJECT_MARKERS</span></code> (strict JSON list of strings)
 - Config override via a TOML file containing <code class="docutils literal notranslate"><span class="pre">[project].markers</span> <span class="pre">=</span> <span class="pre">[...]</span></code></p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="679172a3-e648-42b9-ac7b-ddf6708f497e">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('679172a3-e648-42b9-ac7b-ddf6708f497e','34391386-4e9d-417c-9fd3-d3506ad78d97','aff55042-559f-48c1-8576-80cae714ded2','../lite/tree/../notebooks/index.html?path=ecc27343_ca13_4b46_86dc_07ec47b75073.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="51dacf3d-9644-4b5e-a25d-f460ff73ef68">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('51dacf3d-9644-4b5e-a25d-f460ff73ef68','0018c0a5-38a1-447f-8685-1fc9c3c9b331','9edc4b78-bb06-4d14-8cca-0c7b6def60c1','../lite/tree/../notebooks/index.html?path=8b495f67_0c3d_435a_89ea_3687b2a96615.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <p>Option A — temporary (best for automation pipelines)</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.mlflow._project</span><span class="w"> </span><span class="kn">import</span> <span class="n">project_markers</span><span class="p">,</span> <span class="n">find_project_root</span>
 <span class="gp">&gt;&gt;&gt;</span>
@@ -2294,7 +2300,7 @@ the underlying mutable default private. Users should prefer:
 </div>
 </div>
 </div>
-<div id="aff55042-559f-48c1-8576-80cae714ded2" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('679172a3-e648-42b9-ac7b-ddf6708f497e','aff55042-559f-48c1-8576-80cae714ded2')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('679172a3-e648-42b9-ac7b-ddf6708f497e','aff55042-559f-48c1-8576-80cae714ded2')">Open In Tab</button></div><div id="34391386-4e9d-417c-9fd3-d3506ad78d97" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script><p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/mlflow/index.html#mlflow-index"><span class="std std-ref">MLflow project integration</span></a> section for further details.</p>
+<div id="9edc4b78-bb06-4d14-8cca-0c7b6def60c1" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('51dacf3d-9644-4b5e-a25d-f460ff73ef68','9edc4b78-bb06-4d14-8cca-0c7b6def60c1')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('51dacf3d-9644-4b5e-a25d-f460ff73ef68','9edc4b78-bb06-4d14-8cca-0c7b6def60c1')">Open In Tab</button></div><div id="0018c0a5-38a1-447f-8685-1fc9c3c9b331" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script><p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/mlflow/index.html#mlflow-index"><span class="std std-ref">MLflow project integration</span></a> section for further details.</p>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="../modules/generated/scikitplot.mlflow.DEFAULT_PROJECT_MARKERS.html#scikitplot.mlflow.DEFAULT_PROJECT_MARKERS" title="scikitplot.mlflow.DEFAULT_PROJECT_MARKERS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DEFAULT_PROJECT_MARKERS</span></code></a></p></td>
@@ -2527,7 +2533,7 @@ the underlying mutable default private. Users should prefer:
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

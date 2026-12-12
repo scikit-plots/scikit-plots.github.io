@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:00Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:19:51Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.agent.check_plan_change","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>check_plan_change<a class="headerlink" href="#check-plan-change" title="Link to this heading">#</a></h1>
 <dl class="py function">
 <dt class="sig sig-object py" id="scikitplot.agent.check_plan_change">
-<span class="sig-prename descclassname"><span class="pre">scikitplot.agent.</span></span><span class="sig-name descname"><span class="pre">check_plan_change</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">current</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">proposed</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/agent/_plan.py#L158"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.check_plan_change" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">scikitplot.agent.</span></span><span class="sig-name descname"><span class="pre">check_plan_change</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">current</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">proposed</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_plan.py#L158"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.check_plan_change" title="Link to this definition">#</a></dt>
 <dd><p>Refuse a plan change that would hide or rewrite progress.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2113,8 +2119,8 @@ or <code class="docutils literal notranslate"><span class="pre">dropped</span></
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="96b3eae7-b8db-4ba9-ae52-c101eb384443">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('96b3eae7-b8db-4ba9-ae52-c101eb384443','ac98a6ac-b438-47ee-90f3-ac68db1b4e78','b09bdb40-fea9-44d4-8aff-bb6545b23e5c','../../lite/tree/../notebooks/index.html?path=7da23406_780c_46b6_a6ec_e430f77c3236.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f6b7d631-ba58-4e7a-885d-28cb875bcfea">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f6b7d631-ba58-4e7a-885d-28cb875bcfea','9ceec96d-08e7-482e-ab94-768ca6eadbcc','b8dc874f-a4dc-4206-b0ef-4e95dcdbf04b','../../lite/tree/../notebooks/index.html?path=78b39f0d_c14a_486a_b8d1_5901637a7333.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">old</span> <span class="o">=</span> <span class="p">[</span><span class="n">PlanItem</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"done"</span><span class="p">)]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">check_plan_change</span><span class="p">(</span><span class="n">old</span><span class="p">,</span> <span class="p">[</span><span class="n">PlanItem</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="s2">"read"</span><span class="p">,</span> <span class="s2">"done"</span><span class="p">),</span> <span class="n">PlanItem</span><span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">)])</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">check_plan_change</span><span class="p">(</span><span class="n">old</span><span class="p">,</span> <span class="p">[</span><span class="n">PlanItem</span><span class="p">(</span><span class="s2">"b"</span><span class="p">,</span> <span class="s2">"write"</span><span class="p">)])</span>
@@ -2125,7 +2131,7 @@ or <code class="docutils literal notranslate"><span class="pre">dropped</span></
 </div>
 </div>
 </div>
-<div id="b09bdb40-fea9-44d4-8aff-bb6545b23e5c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('96b3eae7-b8db-4ba9-ae52-c101eb384443','b09bdb40-fea9-44d4-8aff-bb6545b23e5c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('96b3eae7-b8db-4ba9-ae52-c101eb384443','b09bdb40-fea9-44d4-8aff-bb6545b23e5c')">Open In Tab</button></div><div id="ac98a6ac-b438-47ee-90f3-ac68db1b4e78" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="b8dc874f-a4dc-4206-b0ef-4e95dcdbf04b" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f6b7d631-ba58-4e7a-885d-28cb875bcfea','b8dc874f-a4dc-4206-b0ef-4e95dcdbf04b')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f6b7d631-ba58-4e7a-885d-28cb875bcfea','b8dc874f-a4dc-4206-b0ef-4e95dcdbf04b')">Open In Tab</button></div><div id="9ceec96d-08e7-482e-ab94-768ca6eadbcc" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 </section>
 
@@ -2237,7 +2243,7 @@ or <code class="docutils literal notranslate"><span class="pre">dropped</span></
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

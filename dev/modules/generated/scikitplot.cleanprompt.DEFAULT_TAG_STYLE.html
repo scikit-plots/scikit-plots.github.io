@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:26Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:12Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.cleanprompt.DEFAULT_TAG_STYLE","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>DEFAULT_TAG_STYLE<a class="headerlink" href="#default-tag-style" title="Link to this heading">#</a></h1>
 <dl class="py data">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.DEFAULT_TAG_STYLE">
-<span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">DEFAULT_TAG_STYLE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">TagStyle(prefix='[',</span> <span class="pre">suffix=']',</span> <span class="pre">separator='-',</span> <span class="pre">uppercase_kind=True,</span> <span class="pre">style='placeholder',</span> <span class="pre">surrogates=None)</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.DEFAULT_TAG_STYLE" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">DEFAULT_TAG_STYLE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">TagStyle(prefix='[',</span> <span class="pre">suffix=']',</span> <span class="pre">separator='-',</span> <span class="pre">uppercase_kind=True,</span> <span class="pre">style='placeholder',</span> <span class="pre">surrogates=None)</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.DEFAULT_TAG_STYLE" title="Link to this definition">#</a></dt>
 <dd><p>The placeholder grammar.</p>
 <dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2134,8 +2140,8 @@ upstream project happened to be safe here; making the suffix mandatory turns
 that accident into a guarantee, and
 <code class="docutils literal notranslate"><span class="pre">test__engine.py::test_ordinal_ten_does_not_collide</span></code> keeps it honest.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="e638d200-2573-46c3-8460-d68f96dfaa14">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('e638d200-2573-46c3-8460-d68f96dfaa14','9f814852-cb5b-47d5-ae1b-013580aaa642','c130ea32-92ca-4d09-8447-589a60e946bd','../../lite/tree/../notebooks/index.html?path=00d6d8d9_0968_4ca3_af45_d61edc916e90.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="dd137d2a-8f37-44a5-9991-96a9fcb1c900">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('dd137d2a-8f37-44a5-9991-96a9fcb1c900','9d82ed88-1bf2-403c-9f32-ec2f579f2c48','6f27de13-8498-4a30-a2d9-48233da06450','../../lite/tree/../notebooks/index.html?path=62c137f6_3b9e_4bfc_97a2_d1e0413111b4.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="s2">"email"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="go">'[EMAIL-3]'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">(</span><span class="n">prefix</span><span class="o">=</span><span class="s2">"&lt;&lt;"</span><span class="p">,</span> <span class="n">suffix</span><span class="o">=</span><span class="s2">"&gt;&gt;"</span><span class="p">,</span> <span class="n">separator</span><span class="o">=</span><span class="s2">"_"</span><span class="p">)</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="s2">"email"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
@@ -2144,7 +2150,7 @@ that accident into a guarantee, and
 </div>
 </div>
 </div>
-<div id="c130ea32-92ca-4d09-8447-589a60e946bd" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('e638d200-2573-46c3-8460-d68f96dfaa14','c130ea32-92ca-4d09-8447-589a60e946bd')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('e638d200-2573-46c3-8460-d68f96dfaa14','c130ea32-92ca-4d09-8447-589a60e946bd')">Open In Tab</button></div><div id="9f814852-cb5b-47d5-ae1b-013580aaa642" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="6f27de13-8498-4a30-a2d9-48233da06450" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('dd137d2a-8f37-44a5-9991-96a9fcb1c900','6f27de13-8498-4a30-a2d9-48233da06450')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('dd137d2a-8f37-44a5-9991-96a9fcb1c900','6f27de13-8498-4a30-a2d9-48233da06450')">Open In Tab</button></div><div id="9d82ed88-1bf2-403c-9f32-ec2f579f2c48" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 </section>
 
@@ -2256,7 +2262,7 @@ that accident into a guarantee, and
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

@@ -1,6 +1,6 @@
 # RestorationError[#](#restorationerror "Link to this heading")
 
-exception scikitplot.cleanprompt.RestorationError(**message**, **labels**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_exceptions.py#L177)[#](#scikitplot.cleanprompt.RestorationError "Link to this definition")
+exception scikitplot.cleanprompt.RestorationError(**message**, **labels**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L177)[#](#scikitplot.cleanprompt.RestorationError "Link to this definition")
 :   A placeholder in the text cannot be restored from the supplied vault.
 
     Parameters:

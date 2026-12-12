@@ -1,6 +1,6 @@
 # capability\_snapshot[#](#capability-snapshot "Link to this heading")
 
-scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **load=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_capabilities.py#L303)[#](#scikitplot.corpus.capability_snapshot "Link to this definition")
+scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **load=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_capabilities.py#L303)[#](#scikitplot.corpus.capability_snapshot "Link to this definition")
 :   Return a read-only snapshot of the runtime corpus capabilities.
 
     Parameters:

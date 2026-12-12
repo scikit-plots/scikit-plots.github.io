@@ -1,6 +1,6 @@
 # get\_provider[#](#get-provider "Link to this heading")
 
-scikitplot.mlflow.get\_provider()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mlflow/_custom.py#L81)[#](#scikitplot.mlflow.get_provider "Link to this definition")
+scikitplot.mlflow.get\_provider()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_custom.py#L81)[#](#scikitplot.mlflow.get_provider "Link to this definition")
 :   Retrieve the currently active MLflow provider.
 
     Return type:

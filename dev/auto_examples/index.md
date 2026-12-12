@@ -1,6 +1,6 @@
 🤓 Scikit-plots Examples & Tutorials
   
- 0.5.dev0+git.20261211.f11d295 - December 11, 2026 15:57 UTC
+ 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
 
 # Examples[#](#examples "Link to this heading")
 
@@ -1120,7 +1120,7 @@ Profile a Notebook Cell with %%scikitplot\_profile
 
 # Lean[#](#lean "Link to this heading")
 
-Evidence on Lean projects, read from source text with `LeanIndex`:
+Evidence on Lean projects, read from source text with [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"):
 what a theorem claims, what its proof rests on, and whether any of that is
 `sorry`, an axiom or code that adds declarations at build time. Every
 item names its file and lines. The examples write their own projects: no

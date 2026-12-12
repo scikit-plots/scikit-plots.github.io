@@ -1,6 +1,6 @@
 # decode[#](#decode "Link to this heading")
 
-scikitplot.cleanprompt.decode(**reply**, **handle**, **\***, **strict=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_api.py#L480)[#](#scikitplot.cleanprompt.decode "Link to this definition")
+scikitplot.cleanprompt.decode(**reply**, **handle**, **\***, **strict=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L480)[#](#scikitplot.cleanprompt.decode "Link to this definition")
 :   Put the original values back into a model’s reply.
 
     Parameters:

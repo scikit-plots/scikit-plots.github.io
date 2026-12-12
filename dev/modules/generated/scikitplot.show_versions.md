@@ -1,6 +1,6 @@
 # show\_versions[#](#show-versions "Link to this heading")
 
-scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/utils/_show_versions.py#L298)[#](#scikitplot.show_versions "Link to this definition")
+scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_show_versions.py#L298)[#](#scikitplot.show_versions "Link to this definition")
 :   Print or return debugging information about the system, Python, dependencies, and hardware.
 
     Parameters:
@@ -47,7 +47,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                    executable: /home/circleci/.pyenv/versions/3.12.16/bin/python
         python_implementation: CPython
                      libc_ver: ('glibc', '2.35')
-                           OS: Linux-7.0.0-1017-aws-x86_64-with-glibc2.35
+                           OS: Linux-7.0.0-1021-aws-x86_64-with-glibc2.35
                  architecture: x86_64
                           CPU: x86_64
                         cores: 36
@@ -56,7 +56,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261211.f11d295
+                   scikitplot: 0.5.dev0+git.20261212.a49dcf8
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
@@ -106,14 +106,14 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
       'executable': '/home/circleci/.pyenv/versions/3.12.16/bin/python',
       'python_implementation': 'CPython',
       'libc_ver': ('glibc', '2.35'),
-      'OS': 'Linux-7.0.0-1017-aws-x86_64-with-glibc2.35',
+      'OS': 'Linux-7.0.0-1021-aws-x86_64-with-glibc2.35',
       'architecture': 'x86_64',
       'CPU': 'x86_64',
       'cores': 36,
       'is_free_threaded_build': False,
       'is_running_no_gil': False,
       'is_gil_enabled': True},
-     'dependencies': {'scikitplot': '0.5.dev0+git.20261211.f11d295',
+     'dependencies': {'scikitplot': '0.5.dev0+git.20261212.a49dcf8',
       'pip': '26.3.1',
       'setuptools': '84.2.1',
       'cython': '3.3.2',
@@ -154,7 +154,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                    executable: /home/circleci/.pyenv/versions/3.12.16/bin/python
         python_implementation: CPython
                      libc_ver: ('glibc', '2.35')
-                           OS: Linux-7.0.0-1017-aws-x86_64-with-glibc2.35
+                           OS: Linux-7.0.0-1021-aws-x86_64-with-glibc2.35
                  architecture: x86_64
                           CPU: x86_64
                         cores: 36
@@ -163,7 +163,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261211.f11d295
+                   scikitplot: 0.5.dev0+git.20261212.a49dcf8
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2

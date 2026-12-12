@@ -1,6 +1,6 @@
 # SessionStore[#](#sessionstore "Link to this heading")
 
-class scikitplot.cleanprompt.SessionStore(**ttl\_seconds=3600**, **max\_sessions=256**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_app.py#L81)[#](#scikitplot.cleanprompt.SessionStore "Link to this definition")
+class scikitplot.cleanprompt.SessionStore(**ttl\_seconds=3600**, **max\_sessions=256**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_app.py#L81)[#](#scikitplot.cleanprompt.SessionStore "Link to this definition")
 :   Bounded, expiring, server-side store of vaults.
 
     Parameters:
@@ -48,7 +48,7 @@ class scikitplot.cleanprompt.SessionStore(**ttl\_seconds=3600**, **max\_sessions
     ```
     Go BackOpen In Tab
 
-    drop(**token**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_app.py#L196)[#](#scikitplot.cleanprompt.SessionStore.drop "Link to this definition")
+    drop(**token**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_app.py#L196)[#](#scikitplot.cleanprompt.SessionStore.drop "Link to this definition")
     :   Remove and clear the vault for `token`, if present.
 
         Parameters:
@@ -57,7 +57,7 @@ class scikitplot.cleanprompt.SessionStore(**ttl\_seconds=3600**, **max\_sessions
         Return type:
         :   None
 
-    get(**token**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_app.py#L172)[#](#scikitplot.cleanprompt.SessionStore.get "Link to this definition")
+    get(**token**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_app.py#L172)[#](#scikitplot.cleanprompt.SessionStore.get "Link to this definition")
     :   Return the vault for `token`, refreshing its expiry.
 
         Parameters:
@@ -74,7 +74,7 @@ class scikitplot.cleanprompt.SessionStore(**ttl\_seconds=3600**, **max\_sessions
         Return type:
         :   [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") | None
 
-    put(**vault**, **token=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_app.py#L143)[#](#scikitplot.cleanprompt.SessionStore.put "Link to this definition")
+    put(**vault**, **token=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_app.py#L143)[#](#scikitplot.cleanprompt.SessionStore.put "Link to this definition")
     :   Store `vault` and return its token.
 
         Parameters:

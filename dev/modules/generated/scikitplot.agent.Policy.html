@@ -18,7 +18,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:07:55Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:19:47Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.agent.Policy","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1627,7 +1627,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2084,7 +2090,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>Policy<a class="headerlink" href="#policy" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.agent.Policy">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.agent.</span></span><span class="sig-name descname"><span class="pre">Policy</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">allow_effects</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({ToolEffect.READ})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">granted_scopes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deny_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">approval_effects</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({ToolEffect.EXTERNAL,</span> <span class="pre">ToolEffect.WRITE})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">approval_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/agent/_policy.py#L79"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.agent.</span></span><span class="sig-name descname"><span class="pre">Policy</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">allow_effects</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({ToolEffect.READ})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">granted_scopes</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">deny_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">approval_effects</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({ToolEffect.EXTERNAL,</span> <span class="pre">ToolEffect.WRITE})</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">approval_tools</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">frozenset({})</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L79"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy" title="Link to this definition">#</a></dt>
 <dd><p>What an agent may do: least privilege unless stated otherwise.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2122,8 +2128,8 @@ the other rules allow.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="e8570684-1430-49e4-9cf9-191c31871e91">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('e8570684-1430-49e4-9cf9-191c31871e91','39531cb7-230d-48eb-bc0d-e85feed11c97','00f6c450-ab66-43ed-bbee-e3a68ea3fec2','../../lite/tree/../notebooks/index.html?path=9ab33589_8ccd_4d29_8208_fc8e1c8d7ac2.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f47a0f06-5ee8-4ddd-b78c-805d83c2c26b">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f47a0f06-5ee8-4ddd-b78c-805d83c2c26b','130fd455-1db0-4a5b-acd9-35a83b45fe00','f807fb93-0ec8-4aae-86e9-226d46d247f3','../../lite/tree/../notebooks/index.html?path=0fe7a4c2_55e1_45cc_9805_665846853ba1.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.agent</span><span class="w"> </span><span class="kn">import</span> <span class="n">Policy</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Policy</span><span class="p">()</span><span class="o">.</span><span class="n">allows_effect</span><span class="p">(</span><span class="s2">"write"</span><span class="p">)</span>
 <span class="go">False</span>
@@ -2133,7 +2139,7 @@ the other rules allow.</p>
 </div>
 </div>
 </div>
-<div id="00f6c450-ab66-43ed-bbee-e3a68ea3fec2" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('e8570684-1430-49e4-9cf9-191c31871e91','00f6c450-ab66-43ed-bbee-e3a68ea3fec2')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('e8570684-1430-49e4-9cf9-191c31871e91','00f6c450-ab66-43ed-bbee-e3a68ea3fec2')">Open In Tab</button></div><div id="39531cb7-230d-48eb-bc0d-e85feed11c97" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
+<div id="f807fb93-0ec8-4aae-86e9-226d46d247f3" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f47a0f06-5ee8-4ddd-b78c-805d83c2c26b','f807fb93-0ec8-4aae-86e9-226d46d247f3')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f47a0f06-5ee8-4ddd-b78c-805d83c2c26b','f807fb93-0ec8-4aae-86e9-226d46d247f3')">Open In Tab</button></div><div id="130fd455-1db0-4a5b-acd9-35a83b45fe00" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.agent.Policy.allow_effects">
 <span class="sig-name descname"><span class="pre">allow_effects</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#frozenset" title="(in Python v3.15)"><span class="pre">frozenset</span></a><span class="p"><span class="pre">[</span></span><a class="reference internal" href="scikitplot.agent.ToolEffect.html#scikitplot.agent.ToolEffect" title="scikitplot.agent._tools.ToolEffect"><span class="pre">ToolEffect</span></a><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">frozenset({ToolEffect.READ})</span></span><a class="headerlink" href="#scikitplot.agent.Policy.allow_effects" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
@@ -2145,7 +2151,7 @@ the other rules allow.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.agent.Policy.allows_effect">
-<span class="sig-name descname"><span class="pre">allows_effect</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">effect</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/agent/_policy.py#L141"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.allows_effect" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">allows_effect</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">effect</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L141"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.allows_effect" title="Link to this definition">#</a></dt>
 <dd><p>Whether the policy allows <code class="docutils literal notranslate"><span class="pre">effect</span></code>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2179,7 +2185,7 @@ the other rules allow.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.agent.Policy.needs_approval_for">
-<span class="sig-name descname"><span class="pre">needs_approval_for</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">effect</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/agent/_policy.py#L145"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.needs_approval_for" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">needs_approval_for</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">effect</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L145"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.needs_approval_for" title="Link to this definition">#</a></dt>
 <dd><p>Whether a call with <code class="docutils literal notranslate"><span class="pre">effect</span></code> needs approval.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2193,7 +2199,7 @@ the other rules allow.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.agent.Policy.to_dict">
-<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/agent/_policy.py#L149"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.to_dict" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L149"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.agent.Policy.to_dict" title="Link to this definition">#</a></dt>
 <dd><p>Return a JSON-compatible mapping, every set sorted.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
@@ -2325,7 +2331,7 @@ the other rules allow.</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

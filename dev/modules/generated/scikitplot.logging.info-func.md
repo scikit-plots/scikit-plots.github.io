@@ -1,6 +1,6 @@
 # info[#](#info "Link to this heading")
 
-scikitplot.logging.info(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/logging/_logging.py#L1598)[#](#scikitplot.logging.info "Link to this definition")
+scikitplot.logging.info(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1598)[#](#scikitplot.logging.info "Link to this definition")
 :   Log a message at the INFO log level.
 
     Parameters:

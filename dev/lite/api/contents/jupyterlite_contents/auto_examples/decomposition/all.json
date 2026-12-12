@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-11T16:22:56.433200Z",
+      "created": "2026-12-12T10:32:53.484304Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-11T16:13:07.124024Z",
+      "last_modified": "2026-12-12T10:24:05.222068Z",
       "mimetype": null,
       "name": "plot_pca_2d_projection_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/decomposition/plot_pca_2d_projection_script.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2026-12-11T16:22:56.433586Z",
+      "created": "2026-12-12T10:32:53.484691Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-11T16:13:07.124568Z",
+      "last_modified": "2026-12-12T10:24:05.222533Z",
       "mimetype": null,
       "name": "plot_pca_component_variance_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/decomposition/plot_pca_component_variance_script.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-11T16:22:56.433200Z",
+  "created": "2026-12-12T10:32:53.484691Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-11T16:22:56.433200Z",
+  "last_modified": "2026-12-12T10:32:53.484691Z",
   "mimetype": null,
   "name": "decomposition",
   "path": "jupyterlite_contents/auto_examples/decomposition",

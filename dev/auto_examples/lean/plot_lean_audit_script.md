@@ -126,7 +126,7 @@ honest_claim -> pass
 
 ```
 
-Across the project, `LeanIndex.discover` lists every vacuous
+Across the project, [`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") lists every vacuous
 predicate, most used first, with its reason. Two rules decide it: a body
 of `True`, `False` and connectives only, or a body that uses none of
 the definition’s parameters.

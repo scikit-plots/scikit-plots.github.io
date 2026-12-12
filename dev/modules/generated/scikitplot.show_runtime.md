@@ -1,6 +1,6 @@
 # show\_runtime[#](#show-runtime "Link to this heading")
 
-scikitplot.show\_runtime(**mode='stdout'**, **modules=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/utils/_show_runtime.py#L59)[#](#scikitplot.show_runtime "Link to this definition")
+scikitplot.show\_runtime(**mode='stdout'**, **modules=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_show_runtime.py#L59)[#](#scikitplot.show_runtime "Link to this definition")
 :   Print or return the CPU features and kernels used on this machine.
 
     Parameters:

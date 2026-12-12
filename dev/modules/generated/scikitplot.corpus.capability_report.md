@@ -1,6 +1,6 @@
 # capability\_report[#](#capability-report "Link to this heading")
 
-scikitplot.corpus.capability\_report(**name**, **\***, **selected=False**, **active=False**, **registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_capabilities.py#L896)[#](#scikitplot.corpus.capability_report "Link to this definition")
+scikitplot.corpus.capability\_report(**name**, **\***, **selected=False**, **active=False**, **registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_capabilities.py#L896)[#](#scikitplot.corpus.capability_report "Link to this definition")
 :   Probe one registered component capability.
 
     Parameters:

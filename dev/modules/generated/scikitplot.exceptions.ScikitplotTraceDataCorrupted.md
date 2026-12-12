@@ -1,6 +1,6 @@
 # ScikitplotTraceDataCorrupted[#](#scikitplottracedatacorrupted "Link to this heading")
 
-exception scikitplot.exceptions.ScikitplotTraceDataCorrupted(**request\_id=None**, **artifact\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/exceptions.py#L635)[#](#scikitplot.exceptions.ScikitplotTraceDataCorrupted "Link to this definition")
+exception scikitplot.exceptions.ScikitplotTraceDataCorrupted(**request\_id=None**, **artifact\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L635)[#](#scikitplot.exceptions.ScikitplotTraceDataCorrupted "Link to this definition")
 :   Exception thrown when trace data is corrupted.
 
     Parameters:

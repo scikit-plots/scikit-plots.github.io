@@ -1,6 +1,6 @@
 # log[#](#log "Link to this heading")
 
-scikitplot.logging.log(**level**, **msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/logging/_logging.py#L1630)[#](#scikitplot.logging.log "Link to this definition")
+scikitplot.logging.log(**level**, **msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1630)[#](#scikitplot.logging.log "Link to this definition")
 :   Log a message at the specified log level.
 
     Parameters:

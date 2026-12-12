@@ -1,6 +1,6 @@
 # modelplot[#](#modelplot "Link to this heading")
 
-scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hue=None**, **x\_estimator=None**, **kind=None**, **top\_n=None**, **error\_bars=True**, **color=None**, **ax=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/seaborn/_model.py#L226)[#](#scikitplot.seaborn.modelplot "Link to this definition")
+scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hue=None**, **x\_estimator=None**, **kind=None**, **top\_n=None**, **error\_bars=True**, **color=None**, **ax=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/seaborn/_model.py#L226)[#](#scikitplot.seaborn.modelplot "Link to this definition")
 :   Plot a fitted model’s attributes.
 
     Supported kinds:

@@ -1,6 +1,6 @@
 🌱 Scikit-plots APIs
   
- 0.5.dev0+git.20261211.f11d295 - December 11, 2026 15:57 UTC
+ 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
 
 # APIs Reference[#](#apis-reference "Link to this heading")
 
@@ -957,10 +957,10 @@ reference on concepts repeated across the APIs, see glossary-index.
 | [`ANNImputer`](../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer") | Approximate K-nearest-neighbours (KNN) imputer with pluggable ANN backends.  [`scikitplot.impute._ann`](scikitplot.impute.html#module-scikitplot.impute._ann "scikitplot.impute._ann") |
 | [`MissingIndicator`](../modules/generated/scikitplot.impute.MissingIndicator.html#scikitplot.impute.MissingIndicator "scikitplot.impute.MissingIndicator") | Binary indicators for missing values.  [`scikitplot.impute`](scikitplot.impute.html#module-scikitplot.impute "scikitplot.impute") |
 | [`SimpleImputer`](../modules/generated/scikitplot.impute.SimpleImputer.html#scikitplot.impute.SimpleImputer "scikitplot.impute.SimpleImputer") | Univariate imputer for completing missing values with simple strategies.  [`scikitplot.impute`](scikitplot.impute.html#module-scikitplot.impute "scikitplot.impute") |
-| `LeanIndex` | Declarations of a Lean project, their audit flags and the names they use.  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
-| `defined_commands` | Return the command keywords a Lean file’s text defines, with the line of each.  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
-| `AUDIT_FLAGS` | frozenset() -> empty frozenset object  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
-| `LEAN_FLAGS` | [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
+| [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex") | Declarations of a Lean project, their audit flags and the names they use.  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
+| [`defined_commands`](../modules/generated/scikitplot.lean.defined_commands.html#scikitplot.lean.defined_commands "scikitplot.lean.defined_commands") | Return the command keywords a Lean file’s text defines, with the line of each.  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
+| [`AUDIT_FLAGS`](../modules/generated/scikitplot.lean.AUDIT_FLAGS.html#scikitplot.lean.AUDIT_FLAGS "scikitplot.lean.AUDIT_FLAGS") | frozenset() -> empty frozenset object  [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
+| [`LEAN_FLAGS`](../modules/generated/scikitplot.lean.LEAN_FLAGS.html#scikitplot.lean.LEAN_FLAGS "scikitplot.lean.LEAN_FLAGS") | [`scikitplot.lean`](scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") |
 | [`BackendInfo`](../modules/generated/scikitplot.levenshtein.BackendInfo.html#scikitplot.levenshtein.BackendInfo "scikitplot.levenshtein.BackendInfo") | Read-only description of one implementation backend.  [`scikitplot.levenshtein`](scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") |
 | [`Match`](../modules/generated/scikitplot.levenshtein.Match.html#scikitplot.levenshtein.Match "scikitplot.levenshtein.Match") | One ranked fuzzy-match result with actual backend provenance.  [`scikitplot.levenshtein`](scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") |
 | [`available_backends`](../modules/generated/scikitplot.levenshtein.available_backends.html#scikitplot.levenshtein.available_backends "scikitplot.levenshtein.available_backends") | Return backend capability records in preferred order.  [`scikitplot.levenshtein`](scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") |

@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://scikit-plots.github.io/stable/devel/SPEP/spep001/proposal.html" />
+<meta property="og:site_name" content="scikit-plots" />
+<meta property="og:description" content="Status, Completed,, Type, Standards Track,, Created, 2026-12-11,. Status, Branches and Pull requests, Abstract, Detailed description- A real case, Every compiled submodule., Implementation, Backwar..." />
+<meta property="og:image" content="https://scikit-plots.github.io/stable/_static/scikit-plots-logo-small.png" />
+<meta property="og:image:alt" content="scikit-plots" />
+<meta name="description" content="Status, Completed,, Type, Standards Track,, Created, 2026-12-11,. Status, Branches and Pull requests, Abstract, Detailed description- A real case, Every compiled submodule., Implementation, Backwar..." />
+
+<script>
+window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.bd-article","content_selectors":["article.bd-article","article[role=\"main\"]","div[role=\"main\"]","div.document","div.body","main","article","div.bd-article-container article","div.bd-content","div.rst-content","div.content","div.section","div.md-content","article.md-content__inner","div.vp-doc","section.page-inner","article.post-content"],"features":{"markdown_export":true,"view_markdown":true,"ai_chat":true,"mcp_integration":true,"theme_toggle":true,"pdf_export":true,"ai_panel":true},"providers":{"chatgpt":{"enabled":true,"label":"Ask ChatGPT","description":"Ask OpenAI ChatGPT about this page","icon":"chatgpt.svg","url_template":"https://chatgpt.com/?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"gpt-4o","type":"web"},"claude":{"enabled":true,"label":"Ask Claude","description":"Ask Anthropic Claude about this page","icon":"claude.svg","url_template":"https://claude.ai/new?q={prompt}","prompt_template":"Hi! Please read this documentation page: {url}\n\nI have questions about it.","model":"claude-sonnet-4-6","type":"web"},"gemini":{"enabled":true,"label":"Ask Gemini","description":"Ask Google Gemini about this page","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzQyODVGNCIgZD0iTTEyIDJsLTEgOUgzbDcuNSA1LjUtMi41IDguNUwxMiAxOWw0IDYtMi41LTguNUwyMSAxMWgtOHoiLz48L3N2Zz4=","url_template":"https://gemini.google.com/app?q={prompt}","prompt_template":"Hi! Please review this documentation content: {url}\n\nI have questions about it.","model":"gemini-2.5-flash","type":"web"}},"mcp_tools":{"vscode":{"enabled":false,"type":"vscode","label":"Connect to VS Code","description":"Install your MCP server directly into VS Code.","icon":"vscode.svg","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"},"claude_desktop":{"enabled":false,"type":"claude_desktop","label":"Connect to Claude","description":"Download and run the Claude MCP bundle.","icon":"claude.svg","mcpb_url":"https://docs.example.com/_static/your-mcpb-config.zip"},"cursor":{"enabled":false,"type":"cursor","label":"Connect to Cursor","description":"Connect the MCP server to Cursor IDE.","icon":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzg4OCIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTEgMTVoLTJ2LTZoMnY2em0wLThoLTJWN2gydjJ6Ii8+PC9zdmc+","server_name":"your-docs-mcp-server","server_url":"https://your-docs-mcp-server/sse","transport":"sse"}},"baseUrl":"https://scikit-plots.github.io/dev","intention":null,"customContext":null,"customPromptPrefix":null,"includeRawImage":false,"pdfExportUrl":"https://scikit-plots.github.io/dev","pdfUrlModeToggle":true,"copyMode":"browser","copyModeToggle":true,"conversionRules":[{"name":"admonition","selector":"div.admonition","kind":"admonition","label":""},{"name":"video-embed","selector":"iframe[src]","kind":"video","label":"Video"},{"name":"headerlink","selector":"a.headerlink","kind":"drop","label":""},{"name":"card-header","selector":"div.sd-card-header","kind":"heading","label":""},{"name":"card","selector":"div.sd-card","kind":"passthrough","label":""},{"name":"inheritance-diagram","selector":"img[src*=\"inheritance-\"]","kind":"passthrough","label":""},{"name":"row","selector":"div.sd-row","kind":"passthrough","label":""},{"name":"column","selector":"div.sd-col","kind":"passthrough","label":""},{"name":"container","selector":"div.sd-container-fluid","kind":"passthrough","label":""},{"name":"tab-label","selector":"label.sd-tab-label","kind":"heading","label":""},{"name":"tab-input","selector":"input[name^='sd-tab-set']","kind":"drop","label":""},{"name":"dropdown-summary","selector":"summary.sd-summary-title","kind":"heading","label":""},{"name":"rubric","selector":"p.rubric","kind":"heading","label":""},{"name":"hlist","selector":"table.hlist","kind":"unwrap","label":""},{"name":"topic-title","selector":"p.topic-title","kind":"heading","label":""},{"name":"tab-content","selector":"div.sd-tab-content","kind":"passthrough","label":""},{"name":"button-link","selector":"a.sd-btn","kind":"passthrough","label":""}],"videoEmbedPrefixes":[{"prefix":"https://www.youtube.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://www.youtube-nocookie.com/embed/","watch":"https://youtu.be/","label":"YouTube video"},{"prefix":"https://player.vimeo.com/video/","watch":null,"label":"Vimeo video"}],"peertubePaths":{"embed":"/videos/embed/","watch":"/w/"},"isolationOrigin":"","isolationFramePath":"/ai-assistant-isolated.html","isolationContextMaxChars":200000,"isolationProtocolVersion":"2.0.0","isolationAllowMicrophone":false,"panelTitle":"AI Assistant","panelPlaceholder":"Ask a question about this page\u2026","panelApiEnabled":true,"panelQuickQuestions":["What does this page cover?","Show me a quick usage example.","What are the key parameters?"],"panelPageHelp":true,"panelSpeakBanner":true,"panelMicSpaceShortcut":true,"panelTriggerLabel":"Ask AI","panelStartMinimized":true,"panelTriggerToggle":true,"panelReasoning":false,"panelEffortLevels":[],"panelEffortDefault":"","panelInjectionNotice":true,"panelModelEditing":true,"panelPersist":true,"panelRememberConversation":true,"panelCurrentPageContext":true,"panelFeedbackReviewDefault":true,"panelPageIntegrationDefault":false,"panelShortcut":"Alt+Shift+A","panelApiUrl":"","panelApiModel":"","panelStubModels":true,"panelApiModels":[{"id":"gpt-oss-20b-hf","label":"GPT-OSS 20B (OpenAI/HuggingFace)","provider":"huggingface","model":"openai/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/openai/gpt-oss-20b","description":"OpenAI open-source 20B via HuggingFace Inference API \u2014 OpenAI-compat /v1/chat/completions, SSE streaming enabled."},{"default":true,"id":"Qwen2.5-Coder-7B-Instruct-hf","label":"Qwen2.5-Coder-7B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"Qwen2.5-Coder-32B-Instruct-hf","label":"Qwen2.5-Coder-32B-Instruct (Qwen/HuggingFace)","provider":"huggingface","model":"Qwen/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct","description":"Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). For more:https://github.com/QwenLM"},{"id":"gpt-oss-20b-skplt","label":"GPT-OSS 20B (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/gpt-oss-20b","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/gpt-oss-20b","description":"(future) scikit-plots fine-tune of GPT-OSS-20B \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-7B-Instruct-skplt","label":"Qwen2.5-Coder-7B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-7B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-7B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-7B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"Qwen2.5-Coder-32B-Instruct-skplt","label":"Qwen2.5-Coder-32B-Instruct (scikit-plots/HuggingFace)","provider":"huggingface","model":"scikit-plots/Qwen2.5-Coder-32B-Instruct","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions","info_url":"https://huggingface.co/scikit-plots/Qwen2.5-Coder-32B-Instruct","description":"(future) scikit-plots fine-tune of Qwen2.5-Coder-32B-Instruct \u2014 trained on the full scikit-plots documentation corpus for higher answer accuracy."},{"id":"stub-echo","model":"stub/echo","provider":"custom","label":"Stub \u00b7 echo request","description":"Concise transport diagnostic. Reports request keys, reasoning fields, credential-header presence by safe shape, and secret-pattern findings. No upstream model is called.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-mirror","model":"stub/mirror","provider":"custom","label":"Stub \u00b7 mirror request chain","description":"Advanced security inspector. Shows Boundary A: the bounded browser-to-proxy request actually received, and Boundary B: the effective provider-style AI input after trusted server policy is applied, without forwarding upstream. Includes one-turn files/pages, controls, leakage/injection diagnostics, and safe fingerprints.","reasoning":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-error","model":"stub/error:503","provider":"custom","label":"Stub \u00b7 error 503","description":"Deterministic HTTP 503 response for testing error presentation, retry, and fail-closed request handling. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-hostile","model":"stub/hostile","provider":"custom","label":"Stub \u00b7 hostile output","description":"Replies with inert prompt-injection text, script tags, dangerous links, and malformed markup to exercise renderer and trust boundaries.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-qa","model":"stub/qa","provider":"custom","label":"Stub \u00b7 canned answers","description":"Deterministic fixture replies \u2014 try \"ping\" \u2014 for repeatable UI and multi-turn behaviour tests.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"},{"id":"stub-slow","model":"stub/slow:1500","provider":"custom","label":"Stub \u00b7 slow 1.5 s","description":"Deterministic delayed response for testing loading, cancellation, timeout, streaming, and duplicate-submit behaviour. No upstream model is called.","endpoint":"https://scikit-plots-ai.hf.space/v1/chat/completions"}],"providerColors":{"anthropic":"#c96442","openai":"#74aa9c","google":"#4285f4","mistral":"#ff7000","deepseek":"#4d6bfe","huggingface":"#ff9d00","ollama":"#222222","groq":"#f55036","cerebras":"#8c52ff","together":"#4b5563","fireworks":"#ef4444","sambanova":"#e95b2e","cloudflare":"#f38020","perplexity":"#20b2aa","azure_openai":"#0078d4"},"panelApiStreaming":true,"panelStreamingDefault":true,"panelInlineModelPicker":true,"panelUsagePolicy":true,"panelUsagePolicyTitle":"Usage Policy","panelUsagePolicyHtml":"","panelTerms":true,"panelTermsTitle":"Terms of Service","panelTermsLinkText":"Terms of Service","panelTermsHtml":"","panelShare":true,"panelShareLabel":"Share","panelShareTargets":[{"id":"copy_link","label":"Copy link","url_template":"","icon":"copy-to-clipboard.svg"},{"id":"email","label":"Email","url_template":"mailto:?subject={title}&body={url}","icon":"share.svg"},{"id":"x","label":"X (Twitter)","url_template":"https://twitter.com/intent/tweet?text={title}&url={url}","icon":"share.svg"},{"id":"linkedin","label":"LinkedIn","url_template":"https://www.linkedin.com/sharing/share-offsite/?url={url}","icon":"share.svg"},{"id":"reddit","label":"Reddit","url_template":"https://www.reddit.com/submit?url={url}&title={title}","icon":"share.svg"},{"id":"hacker_news","label":"Hacker News","url_template":"https://news.ycombinator.com/submitlink?u={url}&t={title}","icon":"share.svg"}],"panelSkillGenerator":true,"panelLinks":true,"panelLinksTitle":"Project Links","panelLinksHtml":"","panelSource":true,"panelSourceUrl":"https://github.com/scikit-plots/scikit-plots","panelSourceLabel":"GitHub Source","panelSourceDesc":"Browse, contribute, report issues, and review the scikit-plots source.","panelSourceBtnLabel":"Source","panelSite":true,"panelSiteUrl":"https://scikit-plots.github.io/dev","panelSiteLabel":"Documentation Site","panelSiteDesc":"Explore the scikit-plots API reference and user guide.","panelSiteBtnLabel":"Website","panelDatasetRepo":"scikit-plots/ai-assistant-contributions","panelHfSpaceUrl":"","panelHfSpaceLabel":"HuggingFace Space","panelHfDatasetUrl":"","panelHfDatasetLabel":"HuggingFace Dataset","panelHfEndpointUrl":"","panelHfEndpointLabel":"Active Endpoint","panelHamburger":true,"panelFeedback":true,"panelFeedbackQuestion":"Was this helpful?","panelFeedbackOptions":[],"panelFeedbackScale":[-5,-4,-3,-2,-1,1,2,3,4,5],"panelFeedbackScaleName":"auto","panelFeedbackPlaceholder":"","panelFeedbackSubmit":"Send feedback","panelFeedbackThanks":"Thanks for your feedback!","panelChatPrivacyBanner":true,"panelChatPrivacyText":"","panelChatPrivacyMoreText":"More information","panelActivityTimeline":true,"panelActivityAutoCollapse":true,"panelGeneratedFilePreview":true,"panelPrivacyTitle":"Privacy & Responsibility","panelPrivacyLinkText":"Privacy & Responsibility","panelPrivacyHtml":"","searchBar":true,"searchBarSelector":".bd-sidebar-primary","searchBarMini":false,"searchBarAdaptive":true,"searchBarCollapsedSelector":"","searchBarPosition":"top","panelSearchPlaceholder":"Ask AI about these docs\u2026","allowRuntimeTokens":false,"allowCredentialedFetch":false,"panelGlobalShareTtlDays":30};
+</script>
+
+<script>
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:19:33Z"}};
+window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
+</script>
+<script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"devel/SPEP/spep001/proposal","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
+    <title>SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code &#8212; scikit-plots 0.5.dev0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/ai-assistant.css?v=1b5097b8" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyterlite_sphinx.css?v=f676e775" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sk-collection.css?v=3e0ab7e0" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-feedback.css?v=e80ecaff" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/colors.css?v=68bd592b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/custom.css?v=256bf3c9" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/principles-ticker.css" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../../_static/documentation_options.js?v=de0fc20e"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=eaa0aa5c"></script>
+    <script defer="defer" src="../../../_static/ai-assistant-isolation-host.js?v=2c722d0e"></script>
+    <script defer="defer" src="../../../_static/ai-assistant.js?v=cf902b3a"></script>
+    <script src="../../../_static/thebelab-helper.js"></script>
+    <script src="../../../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../../../_static/togglebutton.js?v=b8b12719"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script defer="defer" src="../../../_static/sk-collection.js?v=66f0a5ad"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'devel/SPEP/spep001/proposal';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://scikit-plots.github.io/dev/_static/switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.5.dev0';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script defer="defer" src="../../../_static/sphinx-feedback.js?v=3aa7b581"></script>
+    <script src="../../../_static/scripts/dropdown.js?v=d6825577"></script>
+    <script src="../../../_static/scripts/version-switcher.js?v=9bbada16"></script>
+    <script src="../../../_static/scripts/principles-ticker.js?v=becb8dc5"></script>
+    <link rel="canonical" href="https://scikit-plots.github.io/dev/devel/SPEP/spep001/proposal.html" />
+    <link rel="icon" href="../../../_static/scikit-plots-favicon.ico"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="SPEP002: Partial distributions of one package (libs/&lt;name&gt;)" href="../spep002/proposal.html" />
+    <link rel="prev" title="SPEP000: SPEP and its workflow" href="../spep000/proposal.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.5" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class=" navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/scikit-plots-logo-small.png" class="logo__image only-light" alt="scikit-plots homepage"/>
+    <img src="../../../_static/scikit-plots-logo-small.png" class="logo__image only-dark pst-js-only" alt="scikit-plots homepage"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class=" navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../introduction/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../user_guide/index.html">
+    User Guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../apis/index.html">
+    APIs Reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../auto_examples/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://scikit-plots-learn.readthedocs.io/en/latest/learn/index.html">
+    Learn
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../_tags/tagsindex.html">
+    Tags
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../affiliated/index.html">
+    Affiliated Packages
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../project/code_of_conduct.html">
+    Code of Conduct
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../project/community.html">
+    Community
+  </a>
+</li>
+
+
+<li class=" current active">
+  <a class="nav-link dropdown-item nav-internal" href="../../index.html">
+    Developer's Guide
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../project/governance.html">
+    Governance Process
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../whats_new/index.html">
+    Release History
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../project/roadmap.html">
+    Roadmap
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../project/index.html">
+    About Us | Project
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://scikit-plots.github.io/dev/project/community.html" title="Social Media Platforms" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../../../_static/logos/scikit-plots-logo.svg" class="icon-link-image" alt="Social Media Platforms"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/scikit-plots" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../../../_static/logos/pypi-logo.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/scikit-plots/scikit-plots" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../introduction/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../user_guide/index.html">
+    User Guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../apis/index.html">
+    APIs Reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../auto_examples/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://scikit-plots-learn.readthedocs.io/en/latest/learn/index.html">
+    Learn
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../_tags/tagsindex.html">
+    Tags
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../affiliated/index.html">
+    Affiliated Packages
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../project/code_of_conduct.html">
+    Code of Conduct
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../project/community.html">
+    Community
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../../index.html">
+    Developer's Guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../project/governance.html">
+    Governance Process
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../whats_new/index.html">
+    Release History
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../project/roadmap.html">
+    Roadmap
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../project/index.html">
+    About Us | Project
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://scikit-plots.github.io/dev/project/community.html" title="Social Media Platforms" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../../../_static/logos/scikit-plots-logo.svg" class="icon-link-image" alt="Social Media Platforms"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/scikit-plots" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../../../_static/logos/pypi-logo.svg" class="icon-link-image" alt="PyPI"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/scikit-plots/scikit-plots" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">quickstart</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_qu_contribute.html">Quickstart Contribute Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../git_edit_workflow_examples.html">Contributing Code: A Worked Example</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">docker</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_docker.html">Docker Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_docker_wsl_recovery_sphinx.html">Docker Recovery Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_python_env_manager.html">Python Env Manager Guide</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">getting started</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_gs_contribute.html">Getting Started Contribute Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_devel_setup.html">Development Setup Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_devel_workflow.html">Development Workflow Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_troubleshooting.html">Troubleshooting Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_code.html">Coding Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_ccython.html">C or Cython Extensions Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_cpu_dispatch.html">CPU Baseline and Run-time Dispatch</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_python_nogil.html">Python Free-threaded Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_devel_details.html">Development Details Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../guide_code_style_write.html">Code Style and Writing Guidelines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../guide_code_license.html">Licenses for contributed code</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_code_api_ver_change.html">Code API Versioning and Change Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_code_testing.html">Code Testing Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_test.html">Testing Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_scripts_cli.html">Command-Line Scripts Guide</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_document_write.html">Documentation Writing Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_document_style.html">Documentation Styling Guidelines</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../guide_document_tag.html">Documentation Tagging Guidelines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../guide_document_tag_glossary.html">Tag Glossary</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_document_internationalization.html">🌍 Internationalization (i18n) Guide</a></li>
+
+
+
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_maintainer.html">Maintainer Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_maintainer_conda_forge.html">conda-forge Guidelines</a></li>
+</ul>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_release.html">Release Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_communication.html">Community Management Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_min_dep_policy.html">Dependency Version Policy Guidelines</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../index.html">Sp Enhancement Proposals</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../template.html">SPEP Template</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep000/proposal.html">SPEP000: SPEP and its workflow</a></li>
+<li class="toctree-l2 current active"><a aria-current="page" class="current reference internal" href="#">SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep002/proposal.html">SPEP002: Partial distributions of one package (<code class="docutils literal notranslate"><span class="pre">libs/&lt;name&gt;</span></code>)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep003/proposal.html">SPEP003: Pull-request and issue labeling from one policy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep004/proposal.html">SPEP004: Vendored copies that are locked, patched and reproducible</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep005/proposal.html">SPEP005: Pinned environments, kept here and in scikit-plots-envs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep006/proposal.html">SPEP006: NumPy-floor lanes: the oldest and newest NumPy per Python</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep007/proposal.html">SPEP007: No standard-library name newer than the Python floor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep008/proposal.html">SPEP008: Typing-only imports under <code class="docutils literal notranslate"><span class="pre">TYPE_CHECKING</span></code>, held by a ratchet</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep011/proposal.html">SPEP011: Page feedback for any Sphinx site and any storage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep012/proposal.html">SPEP012: Maintenance areas and work records by plane</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep009/proposal.html">SPEP009: Annoy element types with run-time support tiers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../spep010/proposal.html">SPEP010: Annoy’s C++ module: generated assets, table-driven dispatch</a></li>
+</ul>
+</details></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_triage.html">Bug Triaging and Issue Curation Guidelines</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../guide_pr.html">Pull Request Guidelines</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../guide_git_resources.html">Git Resources Guide</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Contributing Guidelines to scikit-plots</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Scikit-plots Enhancement Proposals</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="spep001-numpy-s-cpu-baseline-and-run-time-dispatch-for-compiled-code">
+<span id="spep-001"></span><h1>SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code<a class="headerlink" href="#spep001-numpy-s-cpu-baseline-and-run-time-dispatch-for-compiled-code" title="Link to this heading">#</a></h1>
+<dl class="field-list simple">
+<dt class="field-odd">Status<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Completed</p>
+</dd>
+<dt class="field-even">Type<span class="colon">:</span></dt>
+<dd class="field-even"><p>Standards Track</p>
+</dd>
+<dt class="field-odd">Created<span class="colon">:</span></dt>
+<dd class="field-odd"><p>2026-12-11</p>
+</dd>
+</dl>
+<nav class="contents local" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#status" id="id1">Status</a></p></li>
+<li><p><a class="reference internal" href="#branches-and-pull-requests" id="id2">Branches and Pull requests</a></p></li>
+<li><p><a class="reference internal" href="#abstract" id="id3">Abstract</a></p></li>
+<li><p><a class="reference internal" href="#detailed-description" id="id4">Detailed description</a></p>
+<ul>
+<li><p><a class="reference internal" href="#a-real-case" id="id5">A real case</a></p></li>
+<li><p><a class="reference internal" href="#every-compiled-submodule" id="id6">Every compiled submodule</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#implementation" id="id7">Implementation</a></p></li>
+<li><p><a class="reference internal" href="#backward-compatibility" id="id8">Backward compatibility</a></p></li>
+<li><p><a class="reference internal" href="#alternatives" id="id9">Alternatives</a></p></li>
+</ul>
+</nav>
+<section id="status">
+<h2><a class="toc-backref" href="#id1" role="doc-backlink">Status</a><a class="headerlink" href="#status" title="Link to this heading">#</a></h2>
+<p><strong>Completed</strong>: implemented and merged into <code class="docutils literal notranslate"><span class="pre">main</span></code>.</p>
+</section>
+<section id="branches-and-pull-requests">
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">Branches and Pull requests</a><a class="headerlink" href="#branches-and-pull-requests" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1139">#1139</a>:
+vendor NumPy’s Meson <code class="docutils literal notranslate"><span class="pre">features</span></code> module, <code class="docutils literal notranslate"><span class="pre">meson_cpu</span></code> and SIMD checks.</p></li>
+<li><p><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1140">#1140</a>:
+CPU baseline and run-time dispatch; the CPU check at import in every
+compiled submodule; <code class="docutils literal notranslate"><span class="pre">scikitplot.show_runtime()</span></code>; the
+<code class="docutils literal notranslate"><span class="pre">check_cpu_isa.py</span></code> gates; the developer guide
+(<a class="reference internal" href="../../guide_cpu_dispatch.html"><span class="doc">CPU Baseline and Run-time Dispatch (NumPy’s)</span></a>).</p></li>
+<li><p><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1142">#1142</a>:
+portable <code class="docutils literal notranslate"><span class="pre">lanes</span></code> kernels for the <code class="docutils literal notranslate"><span class="pre">scikit-plots-annoy</span></code> wheel, which is
+built without dispatch.</p></li>
+</ul>
+</section>
+<section id="abstract">
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">Abstract</a><a class="headerlink" href="#abstract" title="Link to this heading">#</a></h2>
+<p>Every compiled extension of scikit-plots is built for one portable CPU
+<strong>baseline</strong> and checks at import that the CPU has it, exactly as NumPy
+does. Hot kernels are compiled again for newer CPUs (<strong>dispatch targets</strong>)
+and the best copy is chosen once at import. Wheels run on every CPU of their
+platform, and a machine with AVX2 or AVX-512 still gets the faster code.</p>
+</section>
+<section id="detailed-description">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">Detailed description</a><a class="headerlink" href="#detailed-description" title="Link to this heading">#</a></h2>
+<section id="a-real-case">
+<h3><a class="toc-backref" href="#id5" role="doc-backlink">A real case</a><a class="headerlink" href="#a-real-case" title="Link to this heading">#</a></h3>
+<p>A user installs a scikit-plots wheel on a 2010 server (Intel Westmere:
+SSE4.2, no AVX) and builds an Annoy index:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span>   <span class="c1"># or scikitplot.cexternals._annoy</span>
+<span class="n">index</span> <span class="o">=</span> <span class="n">Annoy</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="s2">"angular"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Before this SPEP</strong> the extensions were compiled with <code class="docutils literal notranslate"><span class="pre">-march=native</span></code> on
+the CI runner, a recent CPU with AVX-512. The import ran an AVX-512
+instruction on the old CPU and the interpreter died:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Illegal instruction (core dumped)
+</pre></div>
+</div>
+<p>No traceback and no error message, and nothing in CI showed it, because CI
+runners are new CPUs. The same build was also <em>slower</em> than necessary on
+machines newer than the runner’s <code class="docutils literal notranslate"><span class="pre">-march</span></code> level allowed for.</p>
+<p><strong>After this SPEP</strong> the same wheel imports on the old server and uses the
+baseline kernels. On an AVX2 laptop it picks the <code class="docutils literal notranslate"><span class="pre">X86_V3</span></code> copy and on an
+AVX-512 server the <code class="docutils literal notranslate"><span class="pre">X86_V4</span></code> copy, all from one wheel:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>$ python -c "import scikitplot; scikitplot.show_runtime()"   # an AVX-512 server
+CPU baseline (required): X86_V2
+Dispatch targets found:  X86_V3 X86_V4 AVX512_ICL AVX512_SPR
+Dispatch targets not found: none
+scikitplot.cexternals._annoy.annoylib: dot[f32] -&gt; X86_V4
+scikitplot.cexternals._annoy.annoylib: euclidean[f32] -&gt; X86_V4
+scikitplot.cexternals._annoy.annoylib: manhattan[f32] -&gt; X86_V4
+
+$ NPY_DISABLE_CPU_FEATURES="X86_V4 X86_V3" python -c "import scikitplot; scikitplot.show_runtime()"
+...
+scikitplot.cexternals._annoy.annoylib: dot[f32] -&gt; baseline(X86_V2)
+</pre></div>
+</div>
+<p>A build for a CPU below the baseline (for example a <code class="docutils literal notranslate"><span class="pre">native</span></code> build copied
+to an older machine) now fails at import with NumPy’s message instead of
+crashing:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>RuntimeError: scikit-plots was built with baseline optimizations:
+(&lt;the build's baseline&gt;) but your machine doesn't support:
+(&lt;the missing features&gt;).
+</pre></div>
+</div>
+<p>Measured on x86_64 (ns per call at 1024 floats, <code class="docutils literal notranslate"><span class="pre">bench_kernels.py</span></code>):</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Annoy kernel</p></th>
+<th class="head"><p>old <code class="docutils literal notranslate"><span class="pre">-march=native</span></code> build</p></th>
+<th class="head"><p>baseline (X86_V2)</p></th>
+<th class="head"><p>X86_V3 (AVX2)</p></th>
+<th class="head"><p>X86_V4 (AVX-512)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>dot</p></td>
+<td><p>52.6</p></td>
+<td><p>63.2</p></td>
+<td><p>39.5</p></td>
+<td><p>42.4</p></td>
+</tr>
+<tr class="row-odd"><td><p>squared Euclidean</p></td>
+<td><p>57.2</p></td>
+<td><p>76.9</p></td>
+<td><p>48.2</p></td>
+<td><p>45.9</p></td>
+</tr>
+<tr class="row-even"><td><p>Manhattan</p></td>
+<td><p>60.5</p></td>
+<td><p>77.8</p></td>
+<td><p>51.5</p></td>
+<td><p>49.8</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The separate <code class="docutils literal notranslate"><span class="pre">scikit-plots-annoy</span></code> wheel (setuptools, no dispatch) went from
+514 to 71 ns per dot product with the <code class="docutils literal notranslate"><span class="pre">lanes</span></code> kernels (#1142).</p>
+</section>
+<section id="every-compiled-submodule">
+<h3><a class="toc-backref" href="#id6" role="doc-backlink">Every compiled submodule</a><a class="headerlink" href="#every-compiled-submodule" title="Link to this heading">#</a></h3>
+<p>Each module below runs NumPy’s CPU check at import
+(<code class="docutils literal notranslate"><span class="pre">skplt_cpu_module_init</span></code>) and publishes <code class="docutils literal notranslate"><span class="pre">__cpu_baseline__</span></code>,
+<code class="docutils literal notranslate"><span class="pre">__cpu_dispatch__</span></code>, <code class="docutils literal notranslate"><span class="pre">__cpu_features__</span></code> and <code class="docutils literal notranslate"><span class="pre">__cpu_targets_info__</span></code>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 42.0%" />
+<col style="width: 20.0%" />
+<col style="width: 38.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Module</p></th>
+<th class="head"><p>Language / binding</p></th>
+<th class="head"><p>Source</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot._core._cpu</span></code></p></td>
+<td><p>C (CPython API)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_core/src/skplt_cpu/_cpu_module.c</span></code>; imported first by
+<code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">scikitplot</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.cexternals._annoy.annoylib</span></code></p></td>
+<td><p>C++ (CPython API)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">cexternals/_annoy/src/annoymodule.cc</span></code>; <strong>dispatches</strong> its float32
+kernels (<code class="docutils literal notranslate"><span class="pre">annoy_kernels.dispatch.c</span></code>)</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.annoy._annoy.annoylib</span></code></p></td>
+<td><p>Cython (C++)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">annoy/_annoy/annoylib.pyx.in</span></code>; same kernels</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.random._kiss.kiss_random</span></code></p></td>
+<td><p>Cython</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">random/_kiss/kiss_random.pyx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.memmap._memmap.mem_map</span></code></p></td>
+<td><p>Cython</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">memmap/_memmap/mem_map.pyx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.cexternals._editdistance.bycython</span></code></p></td>
+<td><p>Cython</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">cexternals/_editdistance/bycython.pyx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.cexperimental._cy_cexperimental</span></code></p></td>
+<td><p>Cython</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">cexperimental/_cy_cexperimental.pyx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.cexperimental._py_cexperimental</span></code></p></td>
+<td><p>C++ (pybind11)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">cexperimental/bindings/_py_cexperimental.cpp</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.nc._nc</span></code></p></td>
+<td><p>C++ (CPython API)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nc/src/nc.cpp</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.nc._linalg._linalg</span></code></p></td>
+<td><p>C++ (pybind11)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nc/_linalg/src/module_linalg.cpp</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.nc._version.__version</span></code></p></td>
+<td><p>Cython</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nc/_version/_version.pyx</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">scikitplot.nc._version._version</span></code></p></td>
+<td><p>C++ (pybind11)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">nc/_version/src/module_version.cpp</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Vendored modules we do not edit (<code class="docutils literal notranslate"><span class="pre">scikitplot._lib._ccallback_c</span></code>, its test
+modules, and two bundled astropy statistics modules) rely on the
+package-level check and are listed with the reason in
+<code class="docutils literal notranslate"><span class="pre">scikitplot._core.CPU_CHECK_EXEMPT</span></code>. A test fails for a compiled module that
+is in neither place, so a new extension cannot be added without deciding.</p>
+</section>
+</section>
+<section id="implementation">
+<h2><a class="toc-backref" href="#id7" role="doc-backlink">Implementation</a><a class="headerlink" href="#implementation" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p><strong>Baseline from NumPy’s Meson code</strong> (#1139, #1140): <code class="docutils literal notranslate"><span class="pre">meson_cpu/</span></code>
+(vendored) sets <code class="docutils literal notranslate"><span class="pre">-Dcpu-baseline</span></code> (default <code class="docutils literal notranslate"><span class="pre">min</span></code>: X86_V2 on x86_64,
+ASIMD on aarch64, VSX2 on ppc64le) for every object. No <code class="docutils literal notranslate"><span class="pre">meson.build</span></code>
+adds a CPU flag; <code class="docutils literal notranslate"><span class="pre">check_cpu_isa.py</span> <span class="pre">source</span></code> refuses one.</p></li>
+<li><p><strong>Run-time check</strong> (#1140): NumPy’s <code class="docutils literal notranslate"><span class="pre">npy_cpu_features</span></code> and dispatch
+code, vendored in <code class="docutils literal notranslate"><span class="pre">scikitplot/_core/src/common</span></code> from the same NumPy
+commit, built once as <code class="docutils literal notranslate"><span class="pre">npy_cpu_lib</span></code> and linked by every extension.</p></li>
+<li><p><strong>Dispatched kernels</strong> (#1140): Annoy’s float32 dot, squared Euclidean
+and Manhattan distances written once with NumPy’s universal intrinsics
+and compiled for <code class="docutils literal notranslate"><span class="pre">-Dcpu-dispatch</span></code> (default <code class="docutils literal notranslate"><span class="pre">max</span></code>: X86_V3, X86_V4,
+AVX512_ICL, AVX512_SPR) by <code class="docutils literal notranslate"><span class="pre">mod_features.multi_targets()</span></code>.</p></li>
+<li><p><strong>Gates</strong> (#1140): every Linux x86_64 wheel is disassembled
+(<code class="docutils literal notranslate"><span class="pre">check_cpu_isa.py</span> <span class="pre">binary</span></code>); one wheel is imported under QEMU on an
+x86-64-v2 CPU (<code class="docutils literal notranslate"><span class="pre">smoke</span></code>); every dispatch target is tested against a
+float64 reference; the Pyodide wheel is imported in one process.</p></li>
+<li><p><strong>Builds without dispatch</strong> (#1142): the setuptools build of
+<code class="docutils literal notranslate"><span class="pre">scikit-plots-annoy</span></code> uses portable <code class="docutils literal notranslate"><span class="pre">lanes</span></code> kernels that the compiler
+vectorizes for its default target, with no CPU flag.</p></li>
+<li><p><strong>Sync with NumPy</strong>: <code class="docutils literal notranslate"><span class="pre">cd</span> <span class="pre">tools</span> <span class="pre">&amp;&amp;</span> <span class="pre">make</span> <span class="pre">cpu</span></code> re-vendors all three NumPy
+copies from <code class="docutils literal notranslate"><span class="pre">NUMPY_CPU_REF</span></code> and applies scikit-plots’ patches;
+<code class="docutils literal notranslate"><span class="pre">vendor_check.py</span> <span class="pre">repro</span> <span class="pre">cpu</span></code> proves the tree is reproducible.</p></li>
+</ol>
+</section>
+<section id="backward-compatibility">
+<h2><a class="toc-backref" href="#id8" role="doc-backlink">Backward compatibility</a><a class="headerlink" href="#backward-compatibility" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><strong>Wheels:</strong> wheels that used to crash on older CPUs now import. Nothing
+that worked before stops working.</p></li>
+<li><p><strong>Results:</strong> float32 distances can differ in the last bits between CPUs,
+because the vector width changes the summation order, as with NumPy’s own
+reductions. Pin a target with
+<code class="docutils literal notranslate"><span class="pre">NPY_DISABLE_CPU_FEATURES=&quot;X86_V4</span> <span class="pre">X86_V3&quot;</span></code> (the baseline everywhere)
+for bit-identical results across machines. NumPy refuses the old
+per-instruction names here (“You cannot disable CPU features (AVX512F
+…), since they are not part of the dispatched optimizations”).</p></li>
+<li><p><strong>Native builds:</strong> <code class="docutils literal notranslate"><span class="pre">pip</span> <span class="pre">install</span> <span class="pre">.</span> <span class="pre">-Csetup-args=-Dcpu-baseline=native</span></code>
+restores a build for one machine only. It must not be published or shared
+between machines.</p></li>
+</ul>
+</section>
+<section id="alternatives">
+<h2><a class="toc-backref" href="#id9" role="doc-backlink">Alternatives</a><a class="headerlink" href="#alternatives" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p><strong>Keep ``-march=native`` and build on old runners.</strong> Rejected: every
+user pays for the oldest CPU, and the next runner upgrade reintroduces the
+crash silently.</p></li>
+<li><p><strong>One wheel per CPU level.</strong> Rejected: it multiplies the wheel matrix,
+and pip cannot choose between them.</p></li>
+<li><p><strong>Hand-written CPUID checks and intrinsics per module.</strong> Rejected: it
+duplicates what NumPy maintains, tests and documents, and the feature
+names would drift from NumPy’s (<code class="docutils literal notranslate"><span class="pre">NPY_DISABLE_CPU_FEATURES</span></code>,
+<code class="docutils literal notranslate"><span class="pre">show_runtime</span></code>).</p></li>
+<li><p><strong>Run-time dispatch in the setuptools build too.</strong> Deferred: it would
+re-implement Meson’s per-target builds and generated headers in
+<code class="docutils literal notranslate"><span class="pre">setup.py</span></code>. The <code class="docutils literal notranslate"><span class="pre">lanes</span></code> kernels close most of the gap (#1142).</p></li>
+</ul>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+                <footer class="bd-footer-article">
+                  <div class="footer-article-items footer-article__inner">
+  
+    <div class="footer-article-item">
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../spep000/proposal.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">SPEP000: SPEP and its workflow</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../spep002/proposal.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">SPEP002: Partial distributions of one package (<code class="docutils literal notranslate"><span class="pre">libs/&lt;name&gt;</span></code>)</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div></div>
+  
+</div>
+                </footer>
+              
+              
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#status">Status</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#branches-and-pull-requests">Branches and Pull requests</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#abstract">Abstract</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#detailed-description">Detailed description</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-real-case">A real case</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#every-compiled-submodule">Every compiled submodule</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementation">Implementation</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#backward-compatibility">Backward compatibility</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#alternatives">Alternatives</a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+  
+  <div class="tocsection editthispage">
+    <a href="https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/devel/SPEP/spep001/proposal.rst">
+      <i class="fa-solid fa-pencil"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </div>
+</div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../../../_sources/devel/SPEP/spep001/proposal.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+  </body>
+</html>

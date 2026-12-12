@@ -1,6 +1,6 @@
 # graph\_view[#](#graph-view "Link to this heading")
 
-scikitplot.visualkeras.graph\_view(**model**, **to\_file=None**, **color\_map=None**, **node\_size=50**, **background\_fill='white'**, **padding=10**, **layer\_spacing=250**, **node\_spacing=10**, **connector\_fill='gray'**, **connector\_width=1**, **ellipsize\_after=10**, **inout\_as\_tensor=True**, **show\_neurons=True**, **styles=None**, **image\_fit='contain'**, **circular\_crop=True**, **layered\_groups=None**, **\***, **options=None**, **preset=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/externals/_visualkeras/graph.py#L63)[#](#scikitplot.visualkeras.graph_view "Link to this definition")
+scikitplot.visualkeras.graph\_view(**model**, **to\_file=None**, **color\_map=None**, **node\_size=50**, **background\_fill='white'**, **padding=10**, **layer\_spacing=250**, **node\_spacing=10**, **connector\_fill='gray'**, **connector\_width=1**, **ellipsize\_after=10**, **inout\_as\_tensor=True**, **show\_neurons=True**, **styles=None**, **image\_fit='contain'**, **circular\_crop=True**, **layered\_groups=None**, **\***, **options=None**, **preset=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_visualkeras/graph.py#L63)[#](#scikitplot.visualkeras.graph_view "Link to this definition")
 :   Render a Keras model as a graph-style architecture diagram.
 
     This renderer emphasizes connectivity rather than tensor volume. It is a

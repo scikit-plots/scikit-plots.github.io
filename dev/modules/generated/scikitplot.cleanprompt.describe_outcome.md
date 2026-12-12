@@ -1,6 +1,6 @@
 # describe\_outcome[#](#describe-outcome "Link to this heading")
 
-scikitplot.cleanprompt.describe\_outcome(**result**, **diagnosis**, **suggestions=()**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_diagnostics.py#L636)[#](#scikitplot.cleanprompt.describe_outcome "Link to this definition")
+scikitplot.cleanprompt.describe\_outcome(**result**, **diagnosis**, **suggestions=()**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_diagnostics.py#L636)[#](#scikitplot.cleanprompt.describe_outcome "Link to this definition")
 :   Explain a redaction outcome, especially an empty one.
 
     Parameters:

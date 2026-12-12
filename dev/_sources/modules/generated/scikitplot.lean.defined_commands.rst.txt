@@ -1,0 +1,12 @@
+﻿defined\_commands
+=================
+
+.. function
+
+.. currentmodule:: scikitplot.lean
+
+.. autofunction:: defined_commands
+
+.. minigallery:: scikitplot.lean.defined_commands
+   :add-heading: Gallery examples
+   :heading-level: -

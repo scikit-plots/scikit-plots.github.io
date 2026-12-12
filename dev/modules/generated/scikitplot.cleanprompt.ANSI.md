@@ -1,6 +1,6 @@
 # ANSI[#](#ansi "Link to this heading")
 
-class scikitplot.cleanprompt.ANSI[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_render.py#L42)[#](#scikitplot.cleanprompt.ANSI "Link to this definition")
+class scikitplot.cleanprompt.ANSI[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_render.py#L42)[#](#scikitplot.cleanprompt.ANSI "Link to this definition")
 :   Terminal escape sequences used by [`highlight_placeholders`](scikitplot.cleanprompt.highlight_placeholders.html#scikitplot.cleanprompt.highlight_placeholders "scikitplot.cleanprompt.highlight_placeholders").
 
     Attributes:

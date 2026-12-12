@@ -1,6 +1,6 @@
 # require\_index[#](#require-index "Link to this heading")
 
-scikitplot.rank\_bm25.require\_index(**value**, **count**, **\***, **name='index'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/rank_bm25/_validation.py#L86)[#](#scikitplot.rank_bm25.require_index "Link to this definition")
+scikitplot.rank\_bm25.require\_index(**value**, **count**, **\***, **name='index'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_validation.py#L86)[#](#scikitplot.rank_bm25.require_index "Link to this definition")
 :   Return `value` as a position valid in `[0, count)`.
 
     Parameters:

@@ -1,6 +1,6 @@
 # ScikitplotDeprecationWarning[#](#scikitplotdeprecationwarning "Link to this heading")
 
-exception scikitplot.exceptions.ScikitplotDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/exceptions.py#L343)[#](#scikitplot.exceptions.ScikitplotDeprecationWarning "Link to this definition")
+exception scikitplot.exceptions.ScikitplotDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L343)[#](#scikitplot.exceptions.ScikitplotDeprecationWarning "Link to this definition")
 :   A warning class to indicate a deprecated feature.
 
     Annotation:

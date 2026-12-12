@@ -1,6 +1,6 @@
 # ensure\_local\_store\_layout[#](#ensure-local-store-layout "Link to this heading")
 
-scikitplot.mlflow.ensure\_local\_store\_layout(**\***, **backend\_store\_uri**, **default\_artifact\_root**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/mlflow/_project.py#L473)[#](#scikitplot.mlflow.ensure_local_store_layout "Link to this definition")
+scikitplot.mlflow.ensure\_local\_store\_layout(**\***, **backend\_store\_uri**, **default\_artifact\_root**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_project.py#L473)[#](#scikitplot.mlflow.ensure_local_store_layout "Link to this definition")
 :   Ensure local backend/artifact directories exist.
 
     Parameters:

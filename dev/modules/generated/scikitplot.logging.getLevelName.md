@@ -1,6 +1,6 @@
 # getLevelName[#](#getlevelname "Link to this heading")
 
-scikitplot.logging.getLevelName(**level**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/../../logging/__init__.py#L129)[#](#scikitplot.logging.getLevelName "Link to this definition")
+scikitplot.logging.getLevelName(**level**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L129)[#](#scikitplot.logging.getLevelName "Link to this definition")
 :   Return the textual or numeric representation of logging level ‘level’.
 
     If the level is one of the predefined levels (CRITICAL, ERROR, WARNING,

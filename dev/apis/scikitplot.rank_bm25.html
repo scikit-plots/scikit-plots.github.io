@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:06:58Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:19:00Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"apis/scikitplot.rank_bm25","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1624,7 +1624,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../modules/generated/scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2098,8 +2104,8 @@ The most common use case for these algorithms is, as you might have guessed, to 
 </ul>
 </div>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="58386f21-3897-4a9e-b244-951ce0947251">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('58386f21-3897-4a9e-b244-951ce0947251','60978652-0ad1-43b0-9b1f-11ea4518f5f5','2f117f98-9ae7-4a9f-98c9-49fdb2fa8495','../lite/tree/../notebooks/index.html?path=8728cf92_73d7_48d1_8de6_893994f7fb7e.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="48749b9d-f924-4889-8223-e3eaeb81676b">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('48749b9d-f924-4889-8223-e3eaeb81676b','4f750423-0468-4052-84b4-48abdc0488d6','4bc4ad1c-ca67-46f7-8b76-804e74d0b629','../lite/tree/../notebooks/index.html?path=77d88813_a15f_4406_960e_be7aa2463965.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <p>Build an index over tokenised documents:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.rank_bm25</span><span class="w"> </span><span class="kn">import</span> <span class="n">BM25Okapi</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">corpus</span> <span class="o">=</span> <span class="p">[</span>
@@ -2150,7 +2156,7 @@ from the collection:</p>
 </div>
 </div>
 </div>
-<div id="2f117f98-9ae7-4a9f-98c9-49fdb2fa8495" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('58386f21-3897-4a9e-b244-951ce0947251','2f117f98-9ae7-4a9f-98c9-49fdb2fa8495')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('58386f21-3897-4a9e-b244-951ce0947251','2f117f98-9ae7-4a9f-98c9-49fdb2fa8495')">Open In Tab</button></div><div id="60978652-0ad1-43b0-9b1f-11ea4518f5f5" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script><p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/rank_bm25/index.html#id1"><span class="std std-ref">BM25 lexical ranking</span></a> section for further details.</p>
+<div id="4bc4ad1c-ca67-46f7-8b76-804e74d0b629" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('48749b9d-f924-4889-8223-e3eaeb81676b','4bc4ad1c-ca67-46f7-8b76-804e74d0b629')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('48749b9d-f924-4889-8223-e3eaeb81676b','4bc4ad1c-ca67-46f7-8b76-804e74d0b629')">Open In Tab</button></div><div id="4f750423-0468-4052-84b4-48abdc0488d6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../try_examples.json");});</script><p><strong>User guide.</strong> See the <a class="reference internal" href="../user_guide/rank_bm25/index.html#id1"><span class="std std-ref">BM25 lexical ranking</span></a> section for further details.</p>
 <section id="rank-bm25-ref-identities-for-a-lexical-build">
 <span id="identities-for-a-lexical-build"></span><h2>Identities for a lexical build<a class="headerlink" href="#rank-bm25-ref-identities-for-a-lexical-build" title="Link to this heading">#</a></h2>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
@@ -2301,7 +2307,7 @@ from the collection:</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

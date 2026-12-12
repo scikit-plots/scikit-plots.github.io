@@ -1,0 +1,12 @@
+﻿AUDIT\_FLAGS
+============
+
+.. data
+
+.. currentmodule:: scikitplot.lean
+
+.. autodata:: AUDIT_FLAGS 
+
+.. minigallery:: scikitplot.lean.AUDIT_FLAGS
+   :add-heading: Gallery examples
+   :heading-level: -

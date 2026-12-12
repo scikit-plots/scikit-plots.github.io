@@ -1,6 +1,6 @@
 # NormalizationPipeline[#](#normalizationpipeline "Link to this heading")
 
-class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L759)[#](#scikitplot.corpus.NormalizationPipeline "Link to this definition")
+class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L759)[#](#scikitplot.corpus.NormalizationPipeline "Link to this definition")
 :   Apply a sequence of normalisers in order.
 
     Each normaliser in the pipeline receives the output of the previous
@@ -37,7 +37,7 @@ class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://githu
     ```
     Go BackOpen In Tab
 
-    normalize\_batch(**docs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L832)[#](#scikitplot.corpus.NormalizationPipeline.normalize_batch "Link to this definition")
+    normalize\_batch(**docs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L832)[#](#scikitplot.corpus.NormalizationPipeline.normalize_batch "Link to this definition")
     :   Apply the pipeline to a list of documents.
 
         Parameters:
@@ -52,7 +52,7 @@ class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://githu
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")]
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/corpus/_normalizers/_normalizer.py#L803)[#](#scikitplot.corpus.NormalizationPipeline.normalize_doc "Link to this definition")
+    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L803)[#](#scikitplot.corpus.NormalizationPipeline.normalize_doc "Link to this definition")
     :   Apply all normalisers in order.
 
         Parameters:

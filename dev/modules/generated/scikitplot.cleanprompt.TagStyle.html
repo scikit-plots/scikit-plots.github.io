@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:38Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:22Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.cleanprompt.TagStyle","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1629,7 +1629,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2086,7 +2092,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>TagStyle<a class="headerlink" href="#tagstyle" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">TagStyle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'['</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">suffix</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">']'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">separator</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'-'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">uppercase_kind</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">style</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'placeholder'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surrogates</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surrogate_set</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L198"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cleanprompt.</span></span><span class="sig-name descname"><span class="pre">TagStyle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'['</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">suffix</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">']'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">separator</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'-'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">uppercase_kind</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">style</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'placeholder'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surrogates</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surrogate_set</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L198"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle" title="Link to this definition">#</a></dt>
 <dd><p>The placeholder grammar.</p>
 <dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2147,8 +2153,8 @@ upstream project happened to be safe here; making the suffix mandatory turns
 that accident into a guarantee, and
 <code class="docutils literal notranslate"><span class="pre">test__engine.py::test_ordinal_ten_does_not_collide</span></code> keeps it honest.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="ab4b291c-576f-49cc-befc-3e7fc9c43749">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('ab4b291c-576f-49cc-befc-3e7fc9c43749','a6263dad-3bac-4e27-abf7-9490bb22100a','7220eb94-45cc-4f6f-b20d-b04f29aa5d10','../../lite/tree/../notebooks/index.html?path=c235029b_3165_40ae_8d54_5023b1457f99.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="c729e701-0071-402b-ab9e-247c49f149dc">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('c729e701-0071-402b-ab9e-247c49f149dc','bd4fbdc2-59ff-4d48-bc2f-ac2660bf566b','c2d29922-391a-46ac-9df7-13d3012110a2','../../lite/tree/../notebooks/index.html?path=688248cb_710f_4cc9_883d_73e8ca24c241.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="s2">"email"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
 <span class="go">'[EMAIL-3]'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">(</span><span class="n">prefix</span><span class="o">=</span><span class="s2">"&lt;&lt;"</span><span class="p">,</span> <span class="n">suffix</span><span class="o">=</span><span class="s2">"&gt;&gt;"</span><span class="p">,</span> <span class="n">separator</span><span class="o">=</span><span class="s2">"_"</span><span class="p">)</span><span class="o">.</span><span class="n">render</span><span class="p">(</span><span class="s2">"email"</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
@@ -2157,9 +2163,9 @@ that accident into a guarantee, and
 </div>
 </div>
 </div>
-<div id="7220eb94-45cc-4f6f-b20d-b04f29aa5d10" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('ab4b291c-576f-49cc-befc-3e7fc9c43749','7220eb94-45cc-4f6f-b20d-b04f29aa5d10')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('ab4b291c-576f-49cc-befc-3e7fc9c43749','7220eb94-45cc-4f6f-b20d-b04f29aa5d10')">Open In Tab</button></div><div id="a6263dad-3bac-4e27-abf7-9490bb22100a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="c2d29922-391a-46ac-9df7-13d3012110a2" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('c729e701-0071-402b-ab9e-247c49f149dc','c2d29922-391a-46ac-9df7-13d3012110a2')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('c729e701-0071-402b-ab9e-247c49f149dc','c2d29922-391a-46ac-9df7-13d3012110a2')">Open In Tab</button></div><div id="bd4fbdc2-59ff-4d48-bc2f-ac2660bf566b" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle.as_dict">
-<span class="sig-name descname"><span class="pre">as_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L517"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.as_dict" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">as_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L517"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.as_dict" title="Link to this definition">#</a></dt>
 <dd><p>Return a JSON-safe dictionary of this style.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2201,7 +2207,7 @@ its own purpose: reproducing a pass exactly.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle.lenient_pattern">
-<span class="sig-name descname"><span class="pre">lenient_pattern</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L383"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.lenient_pattern" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">lenient_pattern</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L383"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.lenient_pattern" title="Link to this definition">#</a></dt>
 <dd><p>Return a recogniser that also matches labels a model has rewritten.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2259,8 +2265,8 @@ letter, so a footnote marker like <code class="docutils literal notranslate"><sp
 the label it normalises to is in the vault, and the caller reports every
 one it acted on; see <a class="reference internal" href="scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore" title="scikitplot.cleanprompt.restore"><code class="xref py py-func docutils literal notranslate"><span class="pre">restore</span></code></a>.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="184cafc6-b012-4a11-9667-d797420ff513">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('184cafc6-b012-4a11-9667-d797420ff513','1a6dfbe1-f593-4c7e-8a17-a1f9eaa30d2c','9e34af90-9157-4c13-b475-e7448f622644','../../lite/tree/../notebooks/index.html?path=a3dabf06_e8c3_4f18_a604_3ba1cf07c828.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="dd8fccfd-e1ce-4b42-bcbb-8aed20ef6c6c">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('dd8fccfd-e1ce-4b42-bcbb-8aed20ef6c6c','772be6c5-2c56-46b7-84a9-1cf0f67ff807','d8d5c5b9-c6f0-451c-99ba-ab9c39c220d4','../../lite/tree/../notebooks/index.html?path=e2a88b52_a2c6_4aef_99e1_15b9e2855ac4.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">style</span> <span class="o">=</span> <span class="n">TagStyle</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">bool</span><span class="p">(</span><span class="n">style</span><span class="o">.</span><span class="n">lenient_pattern</span><span class="p">()</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="s2">"see [email_1] there"</span><span class="p">))</span>
 <span class="go">True</span>
@@ -2274,11 +2280,11 @@ one it acted on; see <a class="reference internal" href="scikitplot.cleanprompt.
 </div>
 </div>
 </div>
-<div id="9e34af90-9157-4c13-b475-e7448f622644" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('184cafc6-b012-4a11-9667-d797420ff513','9e34af90-9157-4c13-b475-e7448f622644')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('184cafc6-b012-4a11-9667-d797420ff513','9e34af90-9157-4c13-b475-e7448f622644')">Open In Tab</button></div><div id="1a6dfbe1-f593-4c7e-8a17-a1f9eaa30d2c" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="d8d5c5b9-c6f0-451c-99ba-ab9c39c220d4" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('dd8fccfd-e1ce-4b42-bcbb-8aed20ef6c6c','d8d5c5b9-c6f0-451c-99ba-ab9c39c220d4')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('dd8fccfd-e1ce-4b42-bcbb-8aed20ef6c6c','d8d5c5b9-c6f0-451c-99ba-ab9c39c220d4')">Open In Tab</button></div><div id="772be6c5-2c56-46b7-84a9-1cf0f67ff807" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle.normalize">
-<span class="sig-name descname"><span class="pre">normalize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">candidate</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L480"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.normalize" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">normalize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">candidate</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L480"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.normalize" title="Link to this definition">#</a></dt>
 <dd><p>Return the canonical label that a rewritten one was meant to be.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2308,8 +2314,8 @@ model did to the separator and the delimiters cannot reach the result.
 That is why admitting a new rewrite shape to
 <a class="reference internal" href="#scikitplot.cleanprompt.TagStyle.lenient_pattern" title="scikitplot.cleanprompt.TagStyle.lenient_pattern"><code class="xref py py-meth docutils literal notranslate"><span class="pre">lenient_pattern</span></code></a> needs no change here.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="23425a13-6f33-4eca-8f2d-e37a1fa498a5">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('23425a13-6f33-4eca-8f2d-e37a1fa498a5','faac92eb-5144-4f7c-bade-c9ae24c794ec','95e1f6a8-86fe-48ba-9de7-ad04d4de638c','../../lite/tree/../notebooks/index.html?path=170ce4ed_24ac_4d5d_89dc_1766efa094d2.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="a15c144d-eaf3-44f3-ad14-8470fae8f10c">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a15c144d-eaf3-44f3-ad14-8470fae8f10c','8c7fdb05-db5f-41bf-93b9-8be664cee818','8e2b6224-f47a-4a36-955e-9a32115837e1','../../lite/tree/../notebooks/index.html?path=e0514e02_1aa6_4ec9_a48d_0188e3141ab1.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">()</span><span class="o">.</span><span class="n">normalize</span><span class="p">(</span><span class="s2">"[email_1]"</span><span class="p">)</span>
 <span class="go">'[EMAIL-1]'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">TagStyle</span><span class="p">()</span><span class="o">.</span><span class="n">normalize</span><span class="p">(</span><span class="sa">r</span><span class="s2">"[email\_1]"</span><span class="p">)</span>
@@ -2320,11 +2326,11 @@ That is why admitting a new rewrite shape to
 </div>
 </div>
 </div>
-<div id="95e1f6a8-86fe-48ba-9de7-ad04d4de638c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('23425a13-6f33-4eca-8f2d-e37a1fa498a5','95e1f6a8-86fe-48ba-9de7-ad04d4de638c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('23425a13-6f33-4eca-8f2d-e37a1fa498a5','95e1f6a8-86fe-48ba-9de7-ad04d4de638c')">Open In Tab</button></div><div id="faac92eb-5144-4f7c-bade-c9ae24c794ec" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="8e2b6224-f47a-4a36-955e-9a32115837e1" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a15c144d-eaf3-44f3-ad14-8470fae8f10c','8e2b6224-f47a-4a36-955e-9a32115837e1')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a15c144d-eaf3-44f3-ad14-8470fae8f10c','8e2b6224-f47a-4a36-955e-9a32115837e1')">Open In Tab</button></div><div id="8c7fdb05-db5f-41bf-93b9-8be664cee818" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle.pattern">
-<span class="sig-name descname"><span class="pre">pattern</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L361"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.pattern" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">pattern</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L361"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.pattern" title="Link to this definition">#</a></dt>
 <dd><p>Return the compiled recogniser for labels of this grammar.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
@@ -2353,7 +2359,7 @@ replacement text be re-matched as another label.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cleanprompt.TagStyle.render">
-<span class="sig-name descname"><span class="pre">render</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">kind</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ordinal</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_policy.py#L321"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.render" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">render</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">kind</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ordinal</span></span></em><span class="sig-paren">)</span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L321"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cleanprompt.TagStyle.render" title="Link to this definition">#</a></dt>
 <dd><p>Render one placeholder label.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2559,7 +2565,7 @@ placeholder grammar, or <code class="docutils literal notranslate"><span class="
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

@@ -1,6 +1,6 @@
 # builtin\_catalog[#](#builtin-catalog "Link to this heading")
 
-scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_catalog.py#L851)[#](#scikitplot.cleanprompt.builtin_catalog "Link to this definition")
+scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_catalog.py#L851)[#](#scikitplot.cleanprompt.builtin_catalog "Link to this definition")
 :   Return the built-in catalog, read from the compiled JSON.
 
     Returns:

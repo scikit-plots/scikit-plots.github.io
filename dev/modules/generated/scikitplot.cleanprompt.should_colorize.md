@@ -1,6 +1,6 @@
 # should\_colorize[#](#should-colorize "Link to this heading")
 
-scikitplot.cleanprompt.should\_colorize(**stream=None**, **color=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cleanprompt/_render.py#L59)[#](#scikitplot.cleanprompt.should_colorize "Link to this definition")
+scikitplot.cleanprompt.should\_colorize(**stream=None**, **color=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_render.py#L59)[#](#scikitplot.cleanprompt.should_colorize "Link to this definition")
 :   Decide whether to emit terminal colour.
 
     Parameters:

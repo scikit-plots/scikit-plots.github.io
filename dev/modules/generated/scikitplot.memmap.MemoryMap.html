@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:12:16Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:23:23Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.memmap.MemoryMap","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1629,7 +1629,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2147,8 +2153,8 @@ the last export. What the threads write into the mapped bytes is
 theirs to order, as for any shared memory.</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="21509c46-d340-49bf-81ba-b48cfe583565">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('21509c46-d340-49bf-81ba-b48cfe583565','90d4d527-237b-4019-8995-f4add3487606','1316f03e-428e-44e1-ab04-f580afbd33ff','../../lite/tree/../notebooks/index.html?path=d0a83a85_4cbe_40b5_8bfe_cbfb97ee7e4b.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="6367d0fb-bf16-4a82-8077-4ad2a1493cf0">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('6367d0fb-bf16-4a82-8077-4ad2a1493cf0','559649d3-a54d-45eb-86ee-71f149a6ab1e','00fe2944-c39e-417f-b56d-cadaf42f2440','../../lite/tree/../notebooks/index.html?path=9aac1efd_a06c_441a_8cd1_05decf2845ed.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_READ</span> <span class="o">|</span> <span class="n">PROT_WRITE</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"test"</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">data</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
@@ -2156,7 +2162,7 @@ theirs to order, as for any shared memory.</p></li>
 </div>
 </div>
 </div>
-<div id="1316f03e-428e-44e1-ab04-f580afbd33ff" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('21509c46-d340-49bf-81ba-b48cfe583565','1316f03e-428e-44e1-ab04-f580afbd33ff')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('21509c46-d340-49bf-81ba-b48cfe583565','1316f03e-428e-44e1-ab04-f580afbd33ff')">Open In Tab</button></div><div id="90d4d527-237b-4019-8995-f4add3487606" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
+<div id="00fe2944-c39e-417f-b56d-cadaf42f2440" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('6367d0fb-bf16-4a82-8077-4ad2a1493cf0','00fe2944-c39e-417f-b56d-cadaf42f2440')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('6367d0fb-bf16-4a82-8077-4ad2a1493cf0','00fe2944-c39e-417f-b56d-cadaf42f2440')">Open In Tab</button></div><div id="559649d3-a54d-45eb-86ee-71f149a6ab1e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.addr">
 <span class="sig-name descname"><span class="pre">addr</span></span><a class="headerlink" href="#scikitplot.memmap.MemoryMap.addr" title="Link to this definition">#</a></dt>
 <dd><p>int</p>
@@ -2225,8 +2231,8 @@ alive but not the region, because <code class="docutils literal notranslate"><sp
 block) unmapped it regardless, and touching the array afterwards
 dereferenced unmapped memory (SIGSEGV).</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="19b6053c-bb87-469b-9a4c-b5bb569a4143">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('19b6053c-bb87-469b-9a4c-b5bb569a4143','2d0a8a75-36b5-43cc-82e5-5dd71d89d6c9','4126377e-1a6c-4bf5-9822-38cba60d6ad8','../../lite/tree/../notebooks/index.html?path=cc30ef1c_5b1d_4d0a_a14b_b61bd3eab43f.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="eab5f601-7b39-465a-8b85-09f935e82143">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('eab5f601-7b39-465a-8b85-09f935e82143','2619714f-7d4b-4d98-924a-7dcfda7674e8','4455ef84-4440-4b9e-a72f-4f2be7be1d99','../../lite/tree/../notebooks/index.html?path=a087b86e_4c6c_499b_80c6_ef593f1fa206.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">arr</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">as_numpy_array</span><span class="p">()</span>          <span class="c1"># uint8 view</span>
@@ -2245,7 +2251,7 @@ dereferenced unmapped memory (SIGSEGV).</p>
 </div>
 </div>
 </div>
-<div id="4126377e-1a6c-4bf5-9822-38cba60d6ad8" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('19b6053c-bb87-469b-9a4c-b5bb569a4143','4126377e-1a6c-4bf5-9822-38cba60d6ad8')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('19b6053c-bb87-469b-9a4c-b5bb569a4143','4126377e-1a6c-4bf5-9822-38cba60d6ad8')">Open In Tab</button></div><div id="2d0a8a75-36b5-43cc-82e5-5dd71d89d6c9" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="4455ef84-4440-4b9e-a72f-4f2be7be1d99" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('eab5f601-7b39-465a-8b85-09f935e82143','4455ef84-4440-4b9e-a72f-4f2be7be1d99')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('eab5f601-7b39-465a-8b85-09f935e82143','4455ef84-4440-4b9e-a72f-4f2be7be1d99')">Open In Tab</button></div><div id="2619714f-7d4b-4d98-924a-7dcfda7674e8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.close">
@@ -2279,8 +2285,8 @@ Until then other threads see it closed: their exports and methods
 are refused, and a second <code class="docutils literal notranslate"><span class="pre">close()</span></code> returns at once.</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="61deb737-dee3-4b86-bac5-1ed35bbe6cd7">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('61deb737-dee3-4b86-bac5-1ed35bbe6cd7','c99829dc-a657-4eef-a1af-f2672c87ddb8','1d62ac28-d87f-48ac-9f7c-99f89db73329','../../lite/tree/../notebooks/index.html?path=1613b6a4_1f52_495c_973e_7352d102f1d6.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="a987e26d-1a69-458f-bd6f-a4d8a740aba6">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a987e26d-1a69-458f-bd6f-a4d8a740aba6','f2541051-d728-4d67-be6b-5a5fa96c53ed','098ba59c-3b73-4901-8f64-5ce70e220a06','../../lite/tree/../notebooks/index.html?path=9e4e3249_c533_4b0d_a8fc_10bf10a63d67.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">is_valid</span>
@@ -2289,7 +2295,7 @@ are refused, and a second <code class="docutils literal notranslate"><span class
 </div>
 </div>
 </div>
-<div id="1d62ac28-d87f-48ac-9f7c-99f89db73329" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('61deb737-dee3-4b86-bac5-1ed35bbe6cd7','1d62ac28-d87f-48ac-9f7c-99f89db73329')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('61deb737-dee3-4b86-bac5-1ed35bbe6cd7','1d62ac28-d87f-48ac-9f7c-99f89db73329')">Open In Tab</button></div><div id="c99829dc-a657-4eef-a1af-f2672c87ddb8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="098ba59c-3b73-4901-8f64-5ce70e220a06" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a987e26d-1a69-458f-bd6f-a4d8a740aba6','098ba59c-3b73-4901-8f64-5ce70e220a06')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a987e26d-1a69-458f-bd6f-a4d8a740aba6','098ba59c-3b73-4901-8f64-5ce70e220a06')">Open In Tab</button></div><div id="f2541051-d728-4d67-be6b-5a5fa96c53ed" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.create_anonymous">
@@ -2340,8 +2346,8 @@ Default: MAP_PRIVATE</p>
 <li><p>Useful for inter-process communication with MAP_SHARED</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="4d9029ed-a691-4993-9cde-05e51cf50d0b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('4d9029ed-a691-4993-9cde-05e51cf50d0b','55985940-0291-42ca-bce1-302ce91a8b13','1b7cbf39-2d0c-47fb-9d89-178e1055966f','../../lite/tree/../notebooks/index.html?path=ee4bf0bd_61d3_4101_9673_2629126e7e47.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="a94356c7-0128-4b18-822a-fe7d9c5b1d5e">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a94356c7-0128-4b18-822a-fe7d9c5b1d5e','82cdae03-2aab-4c3e-8035-7a4f57cce179','02d7319e-3be4-4cde-842c-f5979ccd0fed','../../lite/tree/../notebooks/index.html?path=0f35b5e8_0fcc_4132_83c0_056baa0c2636.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">m</span> <span class="o">=</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_READ</span> <span class="o">|</span> <span class="n">PROT_WRITE</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Hello"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">m</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
@@ -2354,7 +2360,7 @@ Default: MAP_PRIVATE</p>
 </div>
 </div>
 </div>
-<div id="1b7cbf39-2d0c-47fb-9d89-178e1055966f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('4d9029ed-a691-4993-9cde-05e51cf50d0b','1b7cbf39-2d0c-47fb-9d89-178e1055966f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('4d9029ed-a691-4993-9cde-05e51cf50d0b','1b7cbf39-2d0c-47fb-9d89-178e1055966f')">Open In Tab</button></div><div id="55985940-0291-42ca-bce1-302ce91a8b13" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="02d7319e-3be4-4cde-842c-f5979ccd0fed" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a94356c7-0128-4b18-822a-fe7d9c5b1d5e','02d7319e-3be4-4cde-842c-f5979ccd0fed')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a94356c7-0128-4b18-822a-fe7d9c5b1d5e','02d7319e-3be4-4cde-842c-f5979ccd0fed')">Open In Tab</button></div><div id="82cdae03-2aab-4c3e-8035-7a4f57cce179" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.create_file_mapping">
@@ -2412,8 +2418,8 @@ Default: MAP_PRIVATE</p>
 <li><p>MAP_PRIVATE creates copy-on-write mapping</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="cd34ac60-7d69-49c3-867a-b8a41652f701">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('cd34ac60-7d69-49c3-867a-b8a41652f701','fb5f753f-f626-4f1b-af9d-70cb0dbe398a','55f02a93-e928-492c-a500-73e298e84812','../../lite/tree/../notebooks/index.html?path=3af9e408_0f80_4781_af20_1e62ece20175.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="a1583d11-29bc-4dde-bb7f-1e5778b9a80d">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('a1583d11-29bc-4dde-bb7f-1e5778b9a80d','1acc5de4-34bf-4dfa-92f6-eb7fb525b4c8','f21ef026-ffe5-48c7-8c73-79f298692e77','../../lite/tree/../notebooks/index.html?path=8d738647_2b42_44e7_8aaf_ca9fd37c39e4.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data.bin"</span><span class="p">,</span> <span class="s2">"r+b"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span> <span class="o">=</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_file_mapping</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">fileno</span><span class="p">(),</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_READ</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">data</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
@@ -2422,7 +2428,7 @@ Default: MAP_PRIVATE</p>
 </div>
 </div>
 </div>
-<div id="55f02a93-e928-492c-a500-73e298e84812" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('cd34ac60-7d69-49c3-867a-b8a41652f701','55f02a93-e928-492c-a500-73e298e84812')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('cd34ac60-7d69-49c3-867a-b8a41652f701','55f02a93-e928-492c-a500-73e298e84812')">Open In Tab</button></div><div id="fb5f753f-f626-4f1b-af9d-70cb0dbe398a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="f21ef026-ffe5-48c7-8c73-79f298692e77" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('a1583d11-29bc-4dde-bb7f-1e5778b9a80d','f21ef026-ffe5-48c7-8c73-79f298692e77')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('a1583d11-29bc-4dde-bb7f-1e5778b9a80d','f21ef026-ffe5-48c7-8c73-79f298692e77')">Open In Tab</button></div><div id="1acc5de4-34bf-4dfa-92f6-eb7fb525b4c8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.is_valid">
@@ -2471,8 +2477,8 @@ Remember to call <a class="reference internal" href="#scikitplot.memmap.MemoryMa
 longer needed; otherwise the locked pages count against the
 process resource limit for the lifetime of the mapping.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="efa7e57e-b81a-407d-98ad-fbd6247fe8ef">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('efa7e57e-b81a-407d-98ad-fbd6247fe8ef','472373b1-4e73-463f-b70f-7ae547295a02','21c8d19b-f453-4d59-b3dc-342fe6cd2080','../../lite/tree/../notebooks/index.html?path=0fa495b8_0030_453a_8460_e000ecc52217.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="f106139c-3283-4182-9fea-1e74befae77a">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('f106139c-3283-4182-9fea-1e74befae77a','38c5a9bf-1730-46a5-b32f-c221984ae4f8','d72af115-4aca-4b5f-8430-434014e6bbbf','../../lite/tree/../notebooks/index.html?path=ec261de2_0be5_4ea7_a06c_4d74ed86bfad.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">mlock</span><span class="p">()</span>       <span class="c1"># pages will not be swapped out</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"latency-critical data"</span><span class="p">)</span>
@@ -2481,7 +2487,7 @@ process resource limit for the lifetime of the mapping.</p>
 </div>
 </div>
 </div>
-<div id="21c8d19b-f453-4d59-b3dc-342fe6cd2080" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('efa7e57e-b81a-407d-98ad-fbd6247fe8ef','21c8d19b-f453-4d59-b3dc-342fe6cd2080')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('efa7e57e-b81a-407d-98ad-fbd6247fe8ef','21c8d19b-f453-4d59-b3dc-342fe6cd2080')">Open In Tab</button></div><div id="472373b1-4e73-463f-b70f-7ae547295a02" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="d72af115-4aca-4b5f-8430-434014e6bbbf" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('f106139c-3283-4182-9fea-1e74befae77a','d72af115-4aca-4b5f-8430-434014e6bbbf')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('f106139c-3283-4182-9fea-1e74befae77a','d72af115-4aca-4b5f-8430-434014e6bbbf')">Open In Tab</button></div><div id="38c5a9bf-1730-46a5-b32f-c221984ae4f8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.mprotect">
@@ -2517,8 +2523,8 @@ next access. Adding bits is always allowed.</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="0b725d78-0993-43dd-a824-d0a3c07ab143">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0b725d78-0993-43dd-a824-d0a3c07ab143','0117a366-6070-4f09-bdbe-2376682bb4f8','63f409a2-71f9-45b9-a7ed-d9165810ead8','../../lite/tree/../notebooks/index.html?path=7240b5f3_749f_49c3_89a7_66466ffecd3d.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="cc890b1d-059b-4780-8e13-c690eeae82a8">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('cc890b1d-059b-4780-8e13-c690eeae82a8','5605e5c6-90e2-4a5d-8df8-6fe32d6b000a','bf98f217-0161-4512-8439-5463924ed46a','../../lite/tree/../notebooks/index.html?path=64a04c93_d42e_46dc_af0a_da57c14b457b.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_READ</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">mprotect</span><span class="p">(</span><span class="n">PROT_READ</span> <span class="o">|</span> <span class="n">PROT_WRITE</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Now writable!"</span><span class="p">)</span>
@@ -2526,7 +2532,7 @@ next access. Adding bits is always allowed.</p>
 </div>
 </div>
 </div>
-<div id="63f409a2-71f9-45b9-a7ed-d9165810ead8" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0b725d78-0993-43dd-a824-d0a3c07ab143','63f409a2-71f9-45b9-a7ed-d9165810ead8')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0b725d78-0993-43dd-a824-d0a3c07ab143','63f409a2-71f9-45b9-a7ed-d9165810ead8')">Open In Tab</button></div><div id="0117a366-6070-4f09-bdbe-2376682bb4f8" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="bf98f217-0161-4512-8439-5463924ed46a" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('cc890b1d-059b-4780-8e13-c690eeae82a8','bf98f217-0161-4512-8439-5463924ed46a')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('cc890b1d-059b-4780-8e13-c690eeae82a8','bf98f217-0161-4512-8439-5463924ed46a')">Open In Tab</button></div><div id="5605e5c6-90e2-4a5d-8df8-6fe32d6b000a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.msync">
@@ -2562,8 +2568,8 @@ Default: MS_SYNC</p>
 <li><p>MS_ASYNC returns immediately</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="d7f68f01-adac-4c4f-89cb-394aa37a6f1f">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d7f68f01-adac-4c4f-89cb-394aa37a6f1f','28168c17-315b-4046-9059-cb3dc0edfacb','d2a0e51e-3473-4f95-980f-169b60ec0d2d','../../lite/tree/../notebooks/index.html?path=2c80fb07_58c8_4877_ab5f_57939ec3779f.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="d3379519-8c21-46c8-914e-0d7092fa71b4">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('d3379519-8c21-46c8-914e-0d7092fa71b4','c393defc-6043-4bb1-806f-5ef19f167845','813af60b-a25e-4c09-832e-cbad2f2c3e09','../../lite/tree/../notebooks/index.html?path=5010581a_7c25_4c94_be2c_beb926ab8c45.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_file_mapping</span><span class="p">(</span><span class="n">fd</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_WRITE</span><span class="p">,</span> <span class="n">MAP_SHARED</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Data"</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">msync</span><span class="p">(</span><span class="n">MS_SYNC</span><span class="p">)</span>  <span class="c1"># Ensure written to disk</span>
@@ -2571,7 +2577,7 @@ Default: MS_SYNC</p>
 </div>
 </div>
 </div>
-<div id="d2a0e51e-3473-4f95-980f-169b60ec0d2d" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d7f68f01-adac-4c4f-89cb-394aa37a6f1f','d2a0e51e-3473-4f95-980f-169b60ec0d2d')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d7f68f01-adac-4c4f-89cb-394aa37a6f1f','d2a0e51e-3473-4f95-980f-169b60ec0d2d')">Open In Tab</button></div><div id="28168c17-315b-4046-9059-cb3dc0edfacb" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="813af60b-a25e-4c09-832e-cbad2f2c3e09" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('d3379519-8c21-46c8-914e-0d7092fa71b4','813af60b-a25e-4c09-832e-cbad2f2c3e09')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('d3379519-8c21-46c8-914e-0d7092fa71b4','813af60b-a25e-4c09-832e-cbad2f2c3e09')">Open In Tab</button></div><div id="c393defc-6043-4bb1-806f-5ef19f167845" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.munlock">
@@ -2595,8 +2601,8 @@ Default: MS_SYNC</p>
 on pages that were never locked is a no-op on most platforms
 but the behaviour is technically undefined by POSIX; avoid it.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="28d0cc95-efd4-4f21-b9b1-4d36af52e89b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('28d0cc95-efd4-4f21-b9b1-4d36af52e89b','8c4197b8-4d48-4312-a283-ec4bf0aa5cdb','cee23ddd-9c5d-4134-99dc-a2a3f9832104','../../lite/tree/../notebooks/index.html?path=6b4ce457_42b9_4d85_a905_f607a5396ca7.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="357cda34-bf6b-438e-8019-9d872382210a">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('357cda34-bf6b-438e-8019-9d872382210a','05edd0ea-d9de-4e31-9b5b-103650e668c4','db885627-1cd6-4ccd-a337-e47f24268477','../../lite/tree/../notebooks/index.html?path=c2ef3c3b_0270_4918_94f9_be1d676f9381.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">m</span><span class="o">.</span><span class="n">mlock</span><span class="p">()</span>
 <span class="gp">... </span>    <span class="c1"># … do latency-critical work …</span>
@@ -2605,7 +2611,7 @@ but the behaviour is technically undefined by POSIX; avoid it.</p>
 </div>
 </div>
 </div>
-<div id="cee23ddd-9c5d-4134-99dc-a2a3f9832104" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('28d0cc95-efd4-4f21-b9b1-4d36af52e89b','cee23ddd-9c5d-4134-99dc-a2a3f9832104')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('28d0cc95-efd4-4f21-b9b1-4d36af52e89b','cee23ddd-9c5d-4134-99dc-a2a3f9832104')">Open In Tab</button></div><div id="8c4197b8-4d48-4312-a283-ec4bf0aa5cdb" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="db885627-1cd6-4ccd-a337-e47f24268477" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('357cda34-bf6b-438e-8019-9d872382210a','db885627-1cd6-4ccd-a337-e47f24268477')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('357cda34-bf6b-438e-8019-9d872382210a','db885627-1cd6-4ccd-a337-e47f24268477')">Open In Tab</button></div><div id="05edd0ea-d9de-4e31-9b5b-103650e668c4" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.page_size">
@@ -2669,8 +2675,8 @@ multiples of this value.  Use it for manual alignment:</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="95e2717d-6acb-482d-b687-1925c2453fed">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('95e2717d-6acb-482d-b687-1925c2453fed','3ef8474d-d576-4e98-a9fd-fb8b29b7e1cc','aa7a5a59-6b36-4c1c-bc48-b6870448f7e7','../../lite/tree/../notebooks/index.html?path=52cd4ec9_d03b_406c_b55c_4d5961f105a9.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="77615389-62f0-4812-81eb-064fcc65456f">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('77615389-62f0-4812-81eb-064fcc65456f','8540432e-6a57-4f2e-ba84-4c2470644566','9ebd5d39-eafe-4658-a177-0fd04e3b66ba','../../lite/tree/../notebooks/index.html?path=797b531f_adf4_4497_bfba_c798df700f17.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">_</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Hello"</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="n">data</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">read</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
@@ -2680,7 +2686,7 @@ multiples of this value.  Use it for manual alignment:</p>
 </div>
 </div>
 </div>
-<div id="aa7a5a59-6b36-4c1c-bc48-b6870448f7e7" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('95e2717d-6acb-482d-b687-1925c2453fed','aa7a5a59-6b36-4c1c-bc48-b6870448f7e7')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('95e2717d-6acb-482d-b687-1925c2453fed','aa7a5a59-6b36-4c1c-bc48-b6870448f7e7')">Open In Tab</button></div><div id="3ef8474d-d576-4e98-a9fd-fb8b29b7e1cc" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="9ebd5d39-eafe-4658-a177-0fd04e3b66ba" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('77615389-62f0-4812-81eb-064fcc65456f','9ebd5d39-eafe-4658-a177-0fd04e3b66ba')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('77615389-62f0-4812-81eb-064fcc65456f','9ebd5d39-eafe-4658-a177-0fd04e3b66ba')">Open In Tab</button></div><div id="8540432e-6a57-4f2e-ba84-4c2470644566" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="scikitplot.memmap.MemoryMap.size">
@@ -2744,8 +2750,8 @@ multiples of this value.  Use it for manual alignment:</p>
 </dd>
 </dl>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="1f606d86-68c2-4192-ad4b-2bcf9d8fd8be">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('1f606d86-68c2-4192-ad4b-2bcf9d8fd8be','9454992a-2a38-4ec0-8e20-567a1b92de82','e9236165-cbc7-4773-8fc0-0603456ef003','../../lite/tree/../notebooks/index.html?path=3aafc70d_6338_40e3_a317_8b1b83e730db.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="b42d682e-04b9-4b58-bcaa-eee30cf96b61">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('b42d682e-04b9-4b58-bcaa-eee30cf96b61','4f74b892-e38c-4b44-b585-13a490f28600','a61bb438-db0a-411e-9fe5-ff8fcb2b0c33','../../lite/tree/../notebooks/index.html?path=3cc1c2cb_39da_4cf3_9e0b_0e9a6cb63cdf.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">with</span> <span class="n">MemoryMap</span><span class="o">.</span><span class="n">create_anonymous</span><span class="p">(</span><span class="mi">4096</span><span class="p">,</span> <span class="n">PROT_WRITE</span><span class="p">)</span> <span class="k">as</span> <span class="n">m</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="n">n</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="sa">b</span><span class="s2">"Hello, World!"</span><span class="p">)</span>
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
@@ -2754,7 +2760,7 @@ multiples of this value.  Use it for manual alignment:</p>
 </div>
 </div>
 </div>
-<div id="e9236165-cbc7-4773-8fc0-0603456ef003" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('1f606d86-68c2-4192-ad4b-2bcf9d8fd8be','e9236165-cbc7-4773-8fc0-0603456ef003')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('1f606d86-68c2-4192-ad4b-2bcf9d8fd8be','e9236165-cbc7-4773-8fc0-0603456ef003')">Open In Tab</button></div><div id="9454992a-2a38-4ec0-8e20-567a1b92de82" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="a61bb438-db0a-411e-9fe5-ff8fcb2b0c33" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('b42d682e-04b9-4b58-bcaa-eee30cf96b61','a61bb438-db0a-411e-9fe5-ff8fcb2b0c33')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('b42d682e-04b9-4b58-bcaa-eee30cf96b61','a61bb438-db0a-411e-9fe5-ff8fcb2b0c33')">Open In Tab</button></div><div id="4f74b892-e38c-4b44-b585-13a490f28600" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 </dd></dl>
 
@@ -2891,7 +2897,7 @@ multiples of this value.  Use it for manual alignment:</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>

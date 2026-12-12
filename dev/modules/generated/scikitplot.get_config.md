@@ -1,6 +1,6 @@
 # get\_config[#](#get-config "Link to this heading")
 
-scikitplot.get\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/config/_config.py#L116)[#](#scikitplot.get_config "Link to this definition")
+scikitplot.get\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/config/_config.py#L116)[#](#scikitplot.get_config "Link to this definition")
 :   Retrieve current values for configuration set by [`set_config`](scikitplot.set_config.html#scikitplot.set_config "scikitplot.set_config").
 
     Returns:

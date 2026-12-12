@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-11T16:08:12Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-12T10:20:01Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"comment_enabled":true,"contract":"page.feedback-config.v1","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"modules/generated/scikitplot.cexternals._annoy.Annoy","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -1629,7 +1629,13 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.impute.SimpleImputer.html">SimpleImputer</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.lean.html">scikitplot.lean</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LeanIndex.html">LeanIndex</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.defined_commands.html">defined_commands</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.AUDIT_FLAGS.html">AUDIT_FLAGS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scikitplot.lean.LEAN_FLAGS.html">LEAN_FLAGS</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../apis/scikitplot.levenshtein.html">scikitplot.levenshtein</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.BackendInfo.html">BackendInfo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scikitplot.levenshtein.Match.html">Match</a></li>
@@ -2086,7 +2092,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 <h1>Annoy<a class="headerlink" href="#annoy" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cexternals._annoy.</span></span><span class="sig-name descname"><span class="pre">Annoy</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/f11d2956/scikitplot/cexternals/_annoy/__init__.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cexternals._annoy.Annoy" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">scikitplot.cexternals._annoy.</span></span><span class="sig-name descname"><span class="pre">Annoy</span></span><a class="reference external" href="https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_annoy/__init__.py#L"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#scikitplot.cexternals._annoy.Annoy" title="Link to this definition">#</a></dt>
 <dd><p>Compiled with GCC/Clang. Not using AVX instructions.</p>
 <p>Approximate Nearest Neighbors index (Annoy) with a small, lazy C-extension wrapper.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Annoy</span><span class="p">(</span>
@@ -2267,8 +2273,8 @@ C++ index exists and applies it deterministically upon construction.</p></li>
 </li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="2c254dd4-147e-4d61-aa6c-e34058126701">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('2c254dd4-147e-4d61-aa6c-e34058126701','a2a76719-f1d4-41b6-82d5-650bf9323c6a','d8a0e00f-1eb5-424f-96ce-0ae2b45e514e','../../lite/tree/../notebooks/index.html?path=6be51188_eef6_4ec6_8151_c45b9e4c76f7.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="0280c720-971e-47bd-b451-9b2a636c2f85">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0280c720-971e-47bd-b451-9b2a636c2f85','2a508a38-017e-45c6-92b2-8301bf64990d','0a723b28-47d9-40bc-8dba-450312521ced','../../lite/tree/../notebooks/index.html?path=070d8b3e_47ba_47cd_b863_57c99d9e7a09.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span><span class="p">,</span> <span class="n">AnnoyIndex</span>
 </pre></div>
 </div>
@@ -2357,7 +2363,7 @@ query, save, load and serialize it.</p>
 current forest with <a class="reference internal" href="#scikitplot.cexternals._annoy.Annoy.unbuild" title="scikitplot.cexternals._annoy.Annoy.unbuild"><code class="xref py py-meth docutils literal notranslate"><span class="pre">unbuild</span></code></a>.</p>
 </div>
 </div>
-<div id="d8a0e00f-1eb5-424f-96ce-0ae2b45e514e" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('2c254dd4-147e-4d61-aa6c-e34058126701','d8a0e00f-1eb5-424f-96ce-0ae2b45e514e')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('2c254dd4-147e-4d61-aa6c-e34058126701','d8a0e00f-1eb5-424f-96ce-0ae2b45e514e')">Open In Tab</button></div><div id="a2a76719-f1d4-41b6-82d5-650bf9323c6a" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
+<div id="0a723b28-47d9-40bc-8dba-450312521ced" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0280c720-971e-47bd-b451-9b2a636c2f85','0a723b28-47d9-40bc-8dba-450312521ced')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0280c720-971e-47bd-b451-9b2a636c2f85','0a723b28-47d9-40bc-8dba-450312521ced')">Open In Tab</button></div><div id="2a508a38-017e-45c6-92b2-8301bf64990d" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script><dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.add_item">
 <span class="sig-name descname"><span class="pre">add_item</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">i</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vector</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#scikitplot.cexternals._annoy.Annoy.add_item" title="Link to this definition">#</a></dt>
 <dd><p>Add a single embedding vector to the index.</p>
@@ -2395,8 +2401,8 @@ If <code class="docutils literal notranslate"><span class="pre">f</span> <span c
 <p>Items must be added <em>before</em> calling <a class="reference internal" href="#scikitplot.cexternals._annoy.Annoy.build" title="scikitplot.cexternals._annoy.Annoy.build"><code class="xref py py-meth docutils literal notranslate"><span class="pre">build</span></code></a>. After building
 the forest, further calls to <a class="reference internal" href="#scikitplot.cexternals._annoy.Annoy.add_item" title="scikitplot.cexternals._annoy.Annoy.add_item"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add_item</span></code></a> are not supported.</p>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="20789072-5ab3-4d3c-9823-47a3de77ad48">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('20789072-5ab3-4d3c-9823-47a3de77ad48','ef8587a1-8578-4168-990f-4be159e8c017','4a97af10-9fc0-48e9-a32a-aee3d37e727b','../../lite/tree/../notebooks/index.html?path=50c6f3dc_df5f_4547_8339_e018fef71fe9.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="728a8c54-b91e-4d1f-ae3f-c8b8adaf555a">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('728a8c54-b91e-4d1f-ae3f-c8b8adaf555a','418ee1a4-bfc7-45db-b838-9e23b97dede6','ee64ba65-e62b-49f0-9b0e-1f8ca6fcda6c','../../lite/tree/../notebooks/index.html?path=3f76a3c7_8678_4cbe_b9ce_6592fb0125d2.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cexternals._annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span><span class="p">,</span> <span class="n">AnnoyIndex</span>
 <span class="gp">...</span>
@@ -2411,7 +2417,7 @@ the forest, further calls to <a class="reference internal" href="#scikitplot.cex
 </div>
 </div>
 </div>
-<div id="4a97af10-9fc0-48e9-a32a-aee3d37e727b" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('20789072-5ab3-4d3c-9823-47a3de77ad48','4a97af10-9fc0-48e9-a32a-aee3d37e727b')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('20789072-5ab3-4d3c-9823-47a3de77ad48','4a97af10-9fc0-48e9-a32a-aee3d37e727b')">Open In Tab</button></div><div id="ef8587a1-8578-4168-990f-4be159e8c017" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="ee64ba65-e62b-49f0-9b0e-1f8ca6fcda6c" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('728a8c54-b91e-4d1f-ae3f-c8b8adaf555a','ee64ba65-e62b-49f0-9b0e-1f8ca6fcda6c')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('728a8c54-b91e-4d1f-ae3f-c8b8adaf555a','ee64ba65-e62b-49f0-9b0e-1f8ca6fcda6c')">Open In Tab</button></div><div id="418ee1a4-bfc7-45db-b838-9e23b97dede6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.build">
@@ -2474,8 +2480,8 @@ To add more items, call <a class="reference internal" href="#scikitplot.cexterna
 </div>
 </div>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="0d5bceb2-5813-4188-8b8c-1722a50be624">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0d5bceb2-5813-4188-8b8c-1722a50be624','6d324402-3b6b-47c9-986f-d39d38deef14','e1b25a4c-bb7f-4e69-ae35-c5316ae2a103','../../lite/tree/../notebooks/index.html?path=9064eb67_830b_4aa0_958d_a9728639f99b.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="134cfafa-b442-47ac-8eab-fe6864be2630">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('134cfafa-b442-47ac-8eab-fe6864be2630','796925e2-736a-4222-8e25-d4e4d1e640c4','6cabd413-46fd-4909-a4c3-56375d6b4524','../../lite/tree/../notebooks/index.html?path=9f7d2d39_450a_4ca1_bf21_913f1cce8665.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cexternals._annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span><span class="p">,</span> <span class="n">AnnoyIndex</span>
 <span class="gp">...</span>
@@ -2491,7 +2497,7 @@ To add more items, call <a class="reference internal" href="#scikitplot.cexterna
 </div>
 </div>
 </div>
-<div id="e1b25a4c-bb7f-4e69-ae35-c5316ae2a103" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0d5bceb2-5813-4188-8b8c-1722a50be624','e1b25a4c-bb7f-4e69-ae35-c5316ae2a103')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0d5bceb2-5813-4188-8b8c-1722a50be624','e1b25a4c-bb7f-4e69-ae35-c5316ae2a103')">Open In Tab</button></div><div id="6d324402-3b6b-47c9-986f-d39d38deef14" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="6cabd413-46fd-4909-a4c3-56375d6b4524" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('134cfafa-b442-47ac-8eab-fe6864be2630','6cabd413-46fd-4909-a4c3-56375d6b4524')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('134cfafa-b442-47ac-8eab-fe6864be2630','6cabd413-46fd-4909-a4c3-56375d6b4524')">Open In Tab</button></div><div id="796925e2-736a-4222-8e25-d4e4d1e640c4" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.deserialize">
@@ -2645,8 +2651,8 @@ otherwise uses current n_items when reset=False.</p>
 </dl>
 </div>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="fd9a6373-7d5a-4cd9-a947-58a5b2d94d05">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('fd9a6373-7d5a-4cd9-a947-58a5b2d94d05','44761b34-4946-4379-b3ec-7df5f91a7ea0','36fe434b-1d59-4126-b01f-14d947da9e47','../../lite/tree/../notebooks/index.html?path=0b494f6b_5cd2_4980_bb8b_1af7110c4efe.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="91862d52-570f-4572-b9c7-101a0dee507f">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('91862d52-570f-4572-b9c7-101a0dee507f','a05c22e2-fafa-4bce-8935-3eac5c01046d','02bb7288-c2fe-436c-a863-92884784cb84','../../lite/tree/../notebooks/index.html?path=f9ed44e6_3f8f_45bf_a855_1b90cc2c96fa.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cexternals._annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span><span class="p">,</span> <span class="n">AnnoyIndex</span>
 <span class="gp">...</span>
@@ -2666,7 +2672,7 @@ otherwise uses current n_items when reset=False.</p>
 </div>
 </div>
 </div>
-<div id="36fe434b-1d59-4126-b01f-14d947da9e47" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('fd9a6373-7d5a-4cd9-a947-58a5b2d94d05','36fe434b-1d59-4126-b01f-14d947da9e47')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('fd9a6373-7d5a-4cd9-a947-58a5b2d94d05','36fe434b-1d59-4126-b01f-14d947da9e47')">Open In Tab</button></div><div id="44761b34-4946-4379-b3ec-7df5f91a7ea0" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="02bb7288-c2fe-436c-a863-92884784cb84" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('91862d52-570f-4572-b9c7-101a0dee507f','02bb7288-c2fe-436c-a863-92884784cb84')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('91862d52-570f-4572-b9c7-101a0dee507f','02bb7288-c2fe-436c-a863-92884784cb84')">Open In Tab</button></div><div id="a05c22e2-fafa-4bce-8935-3eac5c01046d" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.fit_transform">
@@ -2712,8 +2718,8 @@ of <code class="docutils literal notranslate"><span class="pre">y</span></code> 
 </dl>
 </div>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="439c9e1b-2904-4503-82d5-3b48f70427a3">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('439c9e1b-2904-4503-82d5-3b48f70427a3','af5b1405-a440-49ac-9a5a-450ac9dba4b7','c2d95298-5ed3-4a35-b64a-d56fdbb559f3','../../lite/tree/../notebooks/index.html?path=f5a06b45_c252_4722_af06_ff5bad270873.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="757663be-16dc-476d-9589-b68abd685cd8">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('757663be-16dc-476d-9589-b68abd685cd8','75226c27-54bd-4b49-a133-c867d073d00b','d5c65d67-36cb-49a2-be47-4721fdeba471','../../lite/tree/../notebooks/index.html?path=2f2340ff_f514_48f4_ad11_2b55d7b9c10f.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">scikitplot.cexternals._annoy</span><span class="w"> </span><span class="kn">import</span> <span class="n">Annoy</span><span class="p">,</span> <span class="n">AnnoyIndex</span>
 <span class="gp">...</span>
@@ -2727,7 +2733,7 @@ of <code class="docutils literal notranslate"><span class="pre">y</span></code> 
 </div>
 </div>
 </div>
-<div id="c2d95298-5ed3-4a35-b64a-d56fdbb559f3" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('439c9e1b-2904-4503-82d5-3b48f70427a3','c2d95298-5ed3-4a35-b64a-d56fdbb559f3')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('439c9e1b-2904-4503-82d5-3b48f70427a3','c2d95298-5ed3-4a35-b64a-d56fdbb559f3')">Open In Tab</button></div><div id="af5b1405-a440-49ac-9a5a-450ac9dba4b7" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="d5c65d67-36cb-49a2-be47-4721fdeba471" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('757663be-16dc-476d-9589-b68abd685cd8','d5c65d67-36cb-49a2-be47-4721fdeba471')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('757663be-16dc-476d-9589-b68abd685cd8','d5c65d67-36cb-49a2-be47-4721fdeba471')">Open In Tab</button></div><div id="75226c27-54bd-4b49-a133-c867d073d00b" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.get_distance">
@@ -3098,8 +3104,8 @@ Logging level inspired by gradient-boosting libraries:</p>
 </li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="0a4ab6f3-3593-4422-973c-08847422c75b">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('0a4ab6f3-3593-4422-973c-08847422c75b','9892f009-065b-46b8-a665-bf93da5a19d6','13761c47-331d-4748-a187-802672223c75','../../lite/tree/../notebooks/index.html?path=5a5ae970_c436_4b22_8402_a5c7945e08db.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="260dc1af-c46a-478b-b39a-9a9cd584ee42">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('260dc1af-c46a-478b-b39a-9a9cd584ee42','5896e444-e692-4cba-9339-545f600a5709','8b73b86d-a9eb-473c-9d8f-47f0540e2130','../../lite/tree/../notebooks/index.html?path=43b87a26_a65d_46d6_8a57_b0caa7c60b72.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">info</span> <span class="o">=</span> <span class="n">idx</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">info</span><span class="p">[</span><span class="s1">'f'</span><span class="p">]</span>
 <span class="go">100</span>
@@ -3109,7 +3115,7 @@ Logging level inspired by gradient-boosting libraries:</p>
 </div>
 </div>
 </div>
-<div id="13761c47-331d-4748-a187-802672223c75" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('0a4ab6f3-3593-4422-973c-08847422c75b','13761c47-331d-4748-a187-802672223c75')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('0a4ab6f3-3593-4422-973c-08847422c75b','13761c47-331d-4748-a187-802672223c75')">Open In Tab</button></div><div id="9892f009-065b-46b8-a665-bf93da5a19d6" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="8b73b86d-a9eb-473c-9d8f-47f0540e2130" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('260dc1af-c46a-478b-b39a-9a9cd584ee42','8b73b86d-a9eb-473c-9d8f-47f0540e2130')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('260dc1af-c46a-478b-b39a-9a9cd584ee42','8b73b86d-a9eb-473c-9d8f-47f0540e2130')">Open In Tab</button></div><div id="5896e444-e692-4cba-9339-545f600a5709" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.load">
@@ -3766,8 +3772,8 @@ missing keys / None values in dict rows). If None, missing entries raise.</p>
 <li><p>If exclusions prevent returning exactly <code class="docutils literal notranslate"><span class="pre">n_neighbors</span></code> results, this method raises ValueError.</p></li>
 </ul>
 <p class="rubric">Examples</p>
-<div class="try_examples_outer_container docutils container" id="06c8f457-8200-49e6-ab7c-4dce70004c65">
-<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('06c8f457-8200-49e6-ab7c-4dce70004c65','143ac641-24ba-49ad-b9ac-379d8248358e','8fd2cc37-e392-4724-906c-1d6863ca653f','../../lite/tree/../notebooks/index.html?path=9133dcc2_0c50_47ca_92ac_dbf62e501aab.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
+<div class="try_examples_outer_container docutils container" id="2e3e5b3c-3978-4869-aa57-a9e149b5d286">
+<div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesShowIframe('2e3e5b3c-3978-4869-aa57-a9e149b5d286','5eea3fb6-a848-4133-a8cd-56874a976d17','255acc2d-5f6a-4988-9f81-a223def2f773','../../lite/tree/../notebooks/index.html?path=8490a4b8_a2fb_4488_b3c0_4a71974cca5a.ipynb','None')">Try it in your browser!</button></div><div class="try_examples_content docutils container">
 <p>Item queries (exclude the query id itself):</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">idx</span><span class="o">.</span><span class="n">transform</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">20</span><span class="p">],</span> <span class="n">input_type</span><span class="o">=</span><span class="s1">'item'</span><span class="p">,</span> <span class="n">output_type</span><span class="o">=</span><span class="s1">'item'</span><span class="p">,</span> <span class="n">n_neighbors</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">exclude_self</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </pre></div>
@@ -3782,7 +3788,7 @@ missing keys / None values in dict rows). If None, missing entries raise.</p>
 </div>
 </div>
 </div>
-<div id="8fd2cc37-e392-4724-906c-1d6863ca653f" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('06c8f457-8200-49e6-ab7c-4dce70004c65','8fd2cc37-e392-4724-906c-1d6863ca653f')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('06c8f457-8200-49e6-ab7c-4dce70004c65','8fd2cc37-e392-4724-906c-1d6863ca653f')">Open In Tab</button></div><div id="143ac641-24ba-49ad-b9ac-379d8248358e" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
+<div id="255acc2d-5f6a-4988-9f81-a223def2f773" class="try_examples_outer_iframe  hidden"><div class="try_examples_button_container"><button class="try_examples_button" onclick="window.tryExamplesHideIframe('2e3e5b3c-3978-4869-aa57-a9e149b5d286','255acc2d-5f6a-4988-9f81-a223def2f773')">Go Back</button><button class="try_examples_button" onclick="window.openInNewTab('2e3e5b3c-3978-4869-aa57-a9e149b5d286','255acc2d-5f6a-4988-9f81-a223def2f773')">Open In Tab</button></div><div id="5eea3fb6-a848-4133-a8cd-56874a976d17" class="jupyterlite_sphinx_iframe_container"></div></div><script>document.addEventListener("DOMContentLoaded", function() {window.loadTryExamplesConfig("../../try_examples.json");});</script></dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="scikitplot.cexternals._annoy.Annoy.unbuild">
@@ -4111,7 +4117,7 @@ become <code class="docutils literal notranslate"><span class="pre">None</span><
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261211.f11d295 2026-12-11T15:57Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261212.a49dcf8 2026-12-12T10:12Z.
       <br/>
     
   </p>
