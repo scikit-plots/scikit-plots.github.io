@@ -1,11 +1,11 @@
-# Sphinx YouTube Gallery[#](#sphinx-youtube-gallery "Link to this heading")
+# Sphinx YouTube Gallery
 
 `_sphinx_youtube_gallery` provides the `youtube-gallery` directive for
 reviewed local YouTube video/channel catalogs. It is a typed adapter: YouTube
 records are normalized and queried by this package, then card layout and reader
 controls are delegated to the generic gallery/collection stack.
 
-## Enable it[#](#enable-it "Link to this heading")
+## Enable it
 
 ```
 extensions += [
@@ -18,7 +18,7 @@ Required sibling extensions are loaded by `setup()`. Use one namespace
 (`scikitplot...` or standalone `_sphinx_ext...`) consistently within a
 Sphinx application.
 
-## Inline video catalog[#](#inline-video-catalog "Link to this heading")
+## Inline video catalog
 
 ```
 .. youtube-gallery::
@@ -35,7 +35,7 @@ Sphinx application.
 A bare YAML list of videos is also accepted. A directive invocation is
 homogeneous: use video records or channel records, not both.
 
-## File-backed catalog[#](#file-backed-catalog "Link to this heading")
+## File-backed catalog
 
 ```
 .. youtube-gallery:: ./_data/youtube.yaml
@@ -52,7 +52,7 @@ directive does not silently merge multiple catalogs.
 The package uses the same bounded YAML and source-tree path confinement as the
 generic gallery stack.
 
-## Channel views[#](#channel-views "Link to this heading")
+## Channel views
 
 A native `channels:` catalog renders channel cards. A video catalog can also
 be projected offline into a deduplicated channel view:
@@ -69,16 +69,16 @@ be projected offline into a deduplicated channel view:
 The projection is deterministic and does not query YouTube during the Sphinx
 build.
 
-## Build-time query versus browser controls[#](#build-time-query-versus-browser-controls "Link to this heading")
+## Build-time query versus browser controls
 
 Build-time options include channel/playlist/tag/match/date predicates, sorting,
 grouping, offset and limit. `:interactive:`/`:searchable:` add the shared
-local browser controls ****after**** the build-time record set has been selected.
+local browser controls **after** the build-time record set has been selected.
 
 The browser UI is progressive enhancement: a complete static gallery remains
 readable when JavaScript is unavailable.
 
-## Player customization[#](#player-customization "Link to this heading")
+## Player customization
 
 `video-*` options use the validators from
 [Sphinx YouTube core](../_sphinx_youtube_core/index.html). For example, gallery-wide player width,
@@ -89,7 +89,7 @@ the leaf video directive without maintaining a second option grammar.
 `youtube_catalog_path` supplies a default catalog when a directive does not
 provide one explicitly.
 
-## Network boundary[#](#network-boundary "Link to this heading")
+## Network boundary
 
 Rendering an existing local catalog does not require a YouTube API request.
 Catalog synchronization/fetch helpers are separate operations. Keep provider

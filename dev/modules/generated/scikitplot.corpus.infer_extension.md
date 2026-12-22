@@ -1,6 +1,6 @@
-# infer\_extension[#](#infer-extension "Link to this heading")
+# infer\_extension
 
-scikitplot.corpus.infer\_extension(**headers**, **url**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_url_handler.py#L1450)[#](#scikitplot.corpus.infer_extension "Link to this definition")
+scikitplot.corpus.infer\_extension(*headers*, *url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L1450)
 :   Infer a file extension from HTTP response headers and URL path.
 
     Public wrapper around `_infer_extension_from_headers`. Call
@@ -18,10 +18,10 @@ scikitplot.corpus.infer\_extension(**headers**, **url**)[[source]](https://githu
     6. `".bin"` when nothing can be inferred.
 
     Parameters:
-    :   ****headers****dict-like or http.client.HTTPMessage
+    :   **headers**dict-like or http.client.HTTPMessage
         :   HTTP response headers that support `.get(key, default)`.
 
-        ****url****str
+        **url**str
         :   Original request URL. Used for path-based extension lookup
             and as a logging label.
 
@@ -31,15 +31,14 @@ scikitplot.corpus.infer\_extension(**headers**, **url**)[[source]](https://githu
             Returns `".bin"` if nothing can be inferred.
 
     Parameters:
-    :   * ****headers**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **headers** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> infer_extension({"Content-Type": "audio/mpeg"}, "https://host/dl")
     '.mp3'
@@ -52,4 +51,3 @@ scikitplot.corpus.infer\_extension(**headers**, **url**)[[source]](https://githu
     '.pdf'
 
     ```
-    Go BackOpen In Tab

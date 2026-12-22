@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-ipymagic-plot-ipymagic-scikit-plots-profiler-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Profile a Notebook Cell with `%%scikitplot_profile`[#](#profile-a-notebook-cell-with-scikitplot-profile "Link to this heading")
+# Profile a Notebook Cell with `%%scikitplot_profile`
 
 `%scikitplot_profile` (a line) and `%%scikitplot_profile` (a cell) run
 code under `cProfile` and show the functions that took the time, as a
@@ -21,7 +21,7 @@ table that is also data. The steps:
 
 ```
 
-## Some code worth profiling[#](#some-code-worth-profiling "Link to this heading")
+## Some code worth profiling
 
 A small, deterministic workload: a slow pure-Python function and a fast
 built-in doing the same job.
@@ -63,7 +63,7 @@ namespace = {
 
 ```
 
-## Profile a line[#](#profile-a-line "Link to this heading")
+## Profile a line
 
 ```
 %scikitplot_profile slow_sum_of_squares(200_000)
@@ -90,7 +90,7 @@ assert error is None
 
 ```
 
-## Profile a cell, sorted by call count[#](#profile-a-cell-sorted-by-call-count "Link to this heading")
+## Profile a cell, sorted by call count
 
 ```
 %%scikitplot_profile -s ncalls -l 4
@@ -135,7 +135,7 @@ as a dict: ['functions', 'limit', 'rows', 'sort', 'stats_file', 'total_calls', '
 
 ```
 
-## Save the statistics[#](#save-the-statistics "Link to this heading")
+## Save the statistics
 
 ```
 %%scikitplot_profile -D run.prof
@@ -176,7 +176,7 @@ Sun Nov  8 15:22:19 2026    /tmp/skplt-profile-6bkwh36t/my run.prof
 
 ```
 
-## Code that raises[#](#code-that-raises "Link to this heading")
+## Code that raises
 
 The profile is kept up to the error; the magic shows the table, then
 raises the error as the cell’s own:
@@ -191,7 +191,7 @@ raised: ZeroDivisionError | calls profiled: 3
 
 ```
 
-## One profiler per process[#](#one-profiler-per-process "Link to this heading")
+## One profiler per process
 
 Python allows one profiler at a time. When another one records the
 process (`python -m cProfile`, an IDE profiler, an outer profile), the
@@ -214,7 +214,7 @@ ProfilerBusyError [profiler_busy]: cannot profile: the sys.monitoring profiler s
 
 ```
 
-## The interactive viewer (opt in)[#](#the-interactive-viewer-opt-in "Link to this heading")
+## The interactive viewer (opt in)
 
 ```
 %%scikitplot_profile --snakeviz
@@ -257,7 +257,7 @@ SKIP: set SCIKITPLOT_GALLERY_RUN_SNAKEVIZ=1 to start snakeviz
 
 Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html)
 
-****Total running time of the script:**** (0 minutes 0.084 seconds)
+**Total running time of the script:** (0 minutes 0.084 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo12.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/ipymagic/plot_ipymagic_scikit-plots_profiler.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo12.svg)](../../lite/lab/index.html?path=auto_examples/ipymagic/plot_ipymagic_scikit-plots_profiler.ipynb)
 
@@ -267,7 +267,7 @@ Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [plot
 
 [`Download zipped: plot_ipymagic_scikit-plots_profiler.zip`](../../_downloads/555bd0f5080862124fd5c661dcfadf87/plot_ipymagic_scikit-plots_profiler.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_thumb.png)
 

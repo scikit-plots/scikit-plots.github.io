@@ -1,6 +1,6 @@
-# get\_include[#](#get-include "Link to this heading")
+# get\_include
 
-scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/nc/__init__.py#L53)[#](#scikitplot.nc.get_include "Link to this definition")
+scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/nc/__init__.py#L53)
 :   Return the absolute path to the NumCpp C++ headers include directory.
 
     Returns:
@@ -10,7 +10,7 @@ scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-pl
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     When using `setuptools`, for example in `setup.py`:
 
@@ -23,9 +23,8 @@ scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-pl
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot.nc as nc
     >>> nc.get_include()
@@ -41,4 +40,3 @@ scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-pl
     ... )
 
     ```
-    Go BackOpen In Tab

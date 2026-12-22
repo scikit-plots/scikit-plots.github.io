@@ -1,4 +1,4 @@
-# Persistence and reproducibility[#](#persistence-and-reproducibility "Link to this heading")
+# Persistence and reproducibility
 
 `save(directory)` publishes a candidate generation and then updates
 `current.json` only after the candidate can be reloaded. `load` accepts the
@@ -9,13 +9,13 @@ document lengths, parameters and optional `doc_ids`. Derived does not mean
 non-sensitive; vocabulary and document identities can reveal source content.
 
 `index.identity` hashes the scoring recipe, declared analyzer and parameters.
-It describes ****how**** an index was built, not ****which corpus**** it contains. Equal
+It describes **how** an index was built, not **which corpus** it contains. Equal
 identities do not imply equal documents.
 
 A bare callable tokenizer has no durable analyzer identity and therefore cannot
 be safely persisted as a reproducible declaration.
 
-## Generation format[#](#generation-format "Link to this heading")
+## Generation format
 
 A generation written by this version (schema `bm25-index/2`) holds
 `index.json` and three arrays: `indptr.npy`, `rows.npy` and `tfs.npy`,
@@ -35,7 +35,7 @@ load and answer a first query; `bm25-index/2` took 82 MB and 0.6 s.
 Generations of `bm25-index/1` are not read: each was written with an earlier
 recipe version, so rebuild them from their corpus.
 
-## What `load` verifies[#](#what-load-verifies "Link to this heading")
+## What `load` verifies
 
 Before it rebuilds anything, `load` checks the generation against the class
 it is called on, and refuses with a `ValueError` that names the cause:

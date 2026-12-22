@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-annoy-cython-api-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Index (cython) python-api with examples[#](#index-cython-python-api-with-examples "Link to this heading")
+# Index (cython) python-api with examples
 
 An example showing the [`Index`](../../modules/generated/scikitplot.annoy._annoy.Index.html#scikitplot.annoy._annoy.Index "scikitplot.annoy._annoy.Index") class.
 
@@ -295,19 +295,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -319,19 +319,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -344,19 +344,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -368,19 +368,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 10 |
-| 🗗 Copy | metric | '.' |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 10 |
+|  | metric | '.' |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -392,19 +392,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 10 |
-| 🗗 Copy | metric | 'l1' |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 10 |
+|  | metric | 'l1' |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -416,19 +416,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 10 |
-| 🗗 Copy | metric | 'l2' |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 10 |
+|  | metric | 'l2' |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -440,19 +440,19 @@ Annoy[⍰](https://scikit-plots.github.io/dev/modules/generated/scikitplot.annoy
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 10 |
-| 🗗 Copy | metric | 'hamming' |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | dtype | 'float32' |
-| 🗗 Copy | index\_dtype | 'int32' |
-| 🗗 Copy | wrapper\_dtype | 'uint64' |
-| 🗗 Copy | random\_dtype | 'uint64' |
-| 🗗 Copy | n\_jobs | 1 |
+|  | f | 10 |
+|  | metric | 'hamming' |
+|  | n\_neighbors | 5 |
+|  | seed | None |
+|  | verbose | None |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | schema\_version | 0 |
+|  | dtype | 'float32' |
+|  | index\_dtype | 'int32' |
+|  | wrapper\_dtype | 'uint64' |
+|  | random\_dtype | 'uint64' |
+|  | n\_jobs | 1 |
 
   
   
@@ -518,7 +518,7 @@ with index.clone() as idx:
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.120 seconds)
+**Total running time of the script:** (0 minutes 0.120 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_annoy_cython_api.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_annoy_cython_api.ipynb)
 
@@ -528,7 +528,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [le
 
 [`Download zipped: plot_annoy_cython_api.zip`](../../_downloads/a736e5dc3e8edd1b94377cbc5f6ae2b1/plot_annoy_cython_api.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_Annoy_legacy_c_api_thumb.png)
 

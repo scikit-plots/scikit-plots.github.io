@@ -1,6 +1,6 @@
-# DEFAULT\_LANGUAGE[#](#default-language "Link to this heading")
+# DEFAULT\_LANGUAGE
 
-scikitplot.cleanprompt.DEFAULT\_LANGUAGE = 'en'[#](#scikitplot.cleanprompt.DEFAULT_LANGUAGE "Link to this definition")
+scikitplot.cleanprompt.DEFAULT\_LANGUAGE = 'en'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

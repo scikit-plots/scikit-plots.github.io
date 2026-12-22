@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decile-plot-lift-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_lift with examples[#](#plot-lift-with-examples "Link to this heading")
+# plot\_lift with examples
 
 An example showing the [`plot_lift`](../../modules/generated/scikitplot.decile.kds.plot_lift.html#scikitplot.decile.kds.plot_lift "scikitplot.decile.kds.plot_lift") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -53,7 +53,7 @@ ax = sp.kds.plot_lift(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [domain: statistics](../../_tags/domain-statistics.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 2.315 seconds)
+**Total running time of the script:** (0 minutes 2.315 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_lift_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_lift_script.ipynb)
 
@@ -63,7 +63,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_lift_script.zip`](../../_downloads/ae6e5b50db39d4aeab7ed672b2f1c5d3/plot_lift_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lift_script_thumb.png)
 

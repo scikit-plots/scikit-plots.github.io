@@ -1,4 +1,4 @@
-# scikitplot[#](#module-scikitplot "Link to this heading")
+# scikitplot
 
 An intuitive library that seamlessly adds plotting capabilities and functionality
 to any model objects or outputs, compatible with tools like scikit-learn,
@@ -7,7 +7,7 @@ XGBoost, TensorFlow, and more.
 Documentation is available in the docstrings and online at
 <https://scikit-plots.github.io>.
 
-## Version Tracking[#](#version-tracking "Link to this heading")
+## Version Tracking
 
 |  |  |
 | --- | --- |
@@ -15,7 +15,7 @@ Documentation is available in the docstrings and online at
 | [`__version_iso_8601__`](../modules/generated/scikitplot.__version_iso_8601__.html#scikitplot.__version_iso_8601__ "scikitplot.__version_iso_8601__") | str(object='') -> str str(bytes\_or\_buffer[, encoding[, errors]]) -> str |
 | [`online_help`](../modules/generated/scikitplot.online_help.html#scikitplot.online_help "scikitplot.online_help") | Open the online documentation search page in the default web browser. |
 
-## Configure global settings and get information about the working environment.[#](#configure-global-settings-and-get-information-about-the-working-environment "Link to this heading")
+## Configure global settings and get information about the working environment.
 
 |  |  |
 | --- | --- |
@@ -26,7 +26,7 @@ Documentation is available in the docstrings and online at
 | [`show_runtime`](../modules/generated/scikitplot.show_runtime.html#scikitplot.show_runtime "scikitplot.show_runtime") | Print or return the CPU features and kernels used on this machine. |
 | [`show_versions`](../modules/generated/scikitplot.show_versions.html#scikitplot.show_versions "scikitplot.show_versions") | Print or return debugging information about the system, Python, dependencies, and hardware. |
 
-## Module-Level Globals[#](#module-level-globals "Link to this heading")
+## Module-Level Globals
 
 |  |  |
 | --- | --- |

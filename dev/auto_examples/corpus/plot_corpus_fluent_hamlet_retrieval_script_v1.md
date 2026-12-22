@@ -2,10 +2,10 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-fluent-hamlet-retrieval-script-v1-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build and Search a Real Hamlet Corpus with FluentCorpus[#](#build-and-search-a-real-hamlet-corpus-with-fluentcorpus "Link to this heading")
+# Build and Search a Real Hamlet Corpus with FluentCorpus
 
 This example takes a real public-domain text excerpt from William
-Shakespeare’s **Hamlet** and restructures a traditional hand-written retrieval
+Shakespeare’s *Hamlet* and restructures a traditional hand-written retrieval
 workflow around [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus").
 
 The old mental model is often a sequence of unrelated helper functions:
@@ -38,7 +38,7 @@ source
 ```
 
 The current [`FluentCorpus.build`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus.build "scikitplot.corpus.FluentCorpus.build") validates and returns a
-[`CorpusPlan`](../../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan"); it does ****not yet materialize or execute**** concrete
+[`CorpusPlan`](../../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan"); it does **not yet materialize or execute** concrete
 components. To keep this example truthful, a small gallery-local
 `materialize_plan` helper translates the validated plan into the existing
 runtime APIs.
@@ -61,7 +61,7 @@ available, without changing the rest of the corpus configuration.
 
 ```
 
-## Imports[#](#imports "Link to this heading")
+## Imports
 
 All gallery-facing components come from the public `scikitplot.corpus`
 namespace. NumPy is used by the small deterministic custom embedder.
@@ -96,9 +96,9 @@ from scikitplot.corpus import (
 
 ```
 
-## 1. Use real public-domain text[#](#use-real-public-domain-text "Link to this heading")
+## 1. Use real public-domain text
 
-This deterministic excerpt is adapted from the Project Gutenberg **Hamlet**
+This deterministic excerpt is adapted from the Project Gutenberg *Hamlet*
 text used in the original retrieval prototype. Keeping the executed example
 local avoids making Sphinx-Gallery or offline CI depend on network access.
 
@@ -208,7 +208,7 @@ The readiness is all.
 
 ```
 
-## 2. Create a temporary real source file[#](#create-a-temporary-real-source-file "Link to this heading")
+## 2. Create a temporary real source file
 
 `CorpusPipeline` operates on the same file-oriented reader layer used by
 normal applications. A temporary directory keeps the gallery self-contained
@@ -232,7 +232,7 @@ Characters: 3819
 
 ```
 
-## 3. Define a deterministic local embedder[#](#define-a-deterministic-local-embedder "Link to this heading")
+## 3. Define a deterministic local embedder
 
 A real retrieval example needs vectors, but a gallery build should not need
 to download a transformer model. This function creates a small signed
@@ -243,7 +243,7 @@ hashing bag-of-words vector:
 * no model files or network access are required,
 * cosine similarity remains meaningful enough for this teaching example.
 
-This is a ****demonstration embedding****, not a replacement for a trained
+This is a **demonstration embedding**, not a replacement for a trained
 sentence embedding model in production.
 
 ```
@@ -280,7 +280,7 @@ def hash_bow_embeddings(
 
 ```
 
-## 4. Keep embedder configuration stable inside the plan[#](#keep-embedder-configuration-stable-inside-the-plan "Link to this heading")
+## 4. Keep embedder configuration stable inside the plan
 
 `FluentCorpus` accepts arbitrary configuration fragments. A small frozen
 dataclass records the semantic identity of this demo embedder without putting
@@ -346,11 +346,11 @@ class SimpleFrequencyEnricher:
 
 ```
 
-## 5. Build one real FluentCorpus configuration[#](#build-one-real-fluentcorpus-configuration "Link to this heading")
+## 5. Build one real FluentCorpus configuration
 
 The plan now contains concrete configuration for every important stage.
 
-Notice that these calls describe ****which**** components/settings should be
+Notice that these calls describe **which** components/settings should be
 used. Their fluent call order does not become pipeline execution order.
 
 ```
@@ -409,7 +409,7 @@ Configured domains: ['source', 'reader', 'normalizer', 'chunker', 'enricher', 'e
 
 ```
 
-## 6. Validate and compile the FluentCorpus plan[#](#validate-and-compile-the-fluentcorpus-plan "Link to this heading")
+## 6. Validate and compile the FluentCorpus plan
 
 `build()` is currently the validation boundary. It returns the canonical
 `CorpusPlan` and performs no I/O or model loading.
@@ -431,7 +431,7 @@ Stages: ('read', 'normalize', 'chunk', 'enrich', 'embed', 'store', 'retrieve')
 
 ```
 
-## 7. Materialize the current plan into runtime components[#](#materialize-the-current-plan-into-runtime-components "Link to this heading")
+## 7. Materialize the current plan into runtime components
 
 `FluentCorpus` does not yet contain a built-in execution compiler.
 This helper is deliberately local to the example and uses only public Corpus
@@ -512,7 +512,7 @@ Index backend requested: bruteforce
 
 ```
 
-## 8. Execute the real Corpus pipeline[#](#execute-the-real-corpus-pipeline "Link to this heading")
+## 8. Execute the real Corpus pipeline
 
 The text reader loads the file, the paragraph chunker creates speech-sized
 passages, normalization/enrichment populate document fields, and the custom
@@ -544,7 +544,7 @@ Has embeddings: True
 
 ```
 
-## 9. Persist the documents through the configured storage[#](#persist-the-documents-through-the-configured-storage "Link to this heading")
+## 9. Persist the documents through the configured storage
 
 `InMemoryStorage` is appropriate for a gallery because it has no external
 service and disappears with the process. The important part is that the
@@ -573,7 +573,7 @@ Filter support: {'full_text': <FilterSupport.EMULATED: 'emulated'>}
 
 ```
 
-## 10. Build the configured retrieval index[#](#build-the-configured-retrieval-index "Link to this heading")
+## 10. Build the configured retrieval index
 
 The same documents already carry dense vectors, so `RetrievalIndex` builds
 both its lexical BM25 leg and the configured exact dense vector backend.
@@ -593,10 +593,10 @@ Dense backend: bruteforce
 
 ```
 
-## 11. Run a real hybrid query[#](#run-a-real-hybrid-query "Link to this heading")
+## 11. Run a real hybrid query
 
 Hybrid retrieval needs the query in both lexical and vector form. The query
-uses the ****same embedding function**** that embedded the corpus, so both sides
+uses the **same embedding function** that embedded the corpus, so both sides
 share one vector space.
 
 ```
@@ -642,7 +642,7 @@ HAMLET. O that this too too solid flesh would melt, Thaw, and resolve itself int
 
 ```
 
-## 12. Inspect lexical and semantic behavior separately[#](#inspect-lexical-and-semantic-behavior-separately "Link to this heading")
+## 12. Inspect lexical and semantic behavior separately
 
 One benefit of the current retrieval API is that the same built index can be
 queried under different matching policies without rebuilding it.
@@ -696,7 +696,7 @@ And by opposing end them. To die- to sle
 
 ```
 
-## 13. Export using the format selected by FluentCorpus[#](#export-using-the-format-selected-by-fluentcorpus "Link to this heading")
+## 13. Export using the format selected by FluentCorpus
 
 Export remains a separate runtime operation today. The selected format is
 nevertheless carried by the same plan, so configuration stays centralized.
@@ -723,7 +723,7 @@ First JSONL row:
 
 ```
 
-## 14. Branch the same real corpus plan to Annoy[#](#branch-the-same-real-corpus-plan-to-annoy "Link to this heading")
+## 14. Branch the same real corpus plan to Annoy
 
 Because `FluentCorpus` is immutable, selecting Annoy does not require
 rebuilding all the preceding configuration by hand.
@@ -758,7 +758,7 @@ Annoy plan validation: []
 
 ```
 
-## 15. Compare the old and new structure[#](#compare-the-old-and-new-structure "Link to this heading")
+## 15. Compare the old and new structure
 
 The data processing itself is still performed by the mature Corpus runtime
 components. `FluentCorpus` removes duplicated configuration and provides
@@ -802,7 +802,7 @@ FluentCorpus()
 
 ```
 
-## 16. Cleanup[#](#cleanup "Link to this heading")
+## 16. Cleanup
 
 The example created only temporary files, so no gallery-source or repository
 directories are modified.
@@ -820,7 +820,7 @@ Temporary workspace cleaned.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.053 seconds)
+**Total running time of the script:** (0 minutes 0.053 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v1.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v1.ipynb)
 
@@ -830,7 +830,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_fluent_hamlet_retrieval_script_v1.zip`](../../_downloads/57391e29aea91c20a983468eeff801b1/plot_corpus_fluent_hamlet_retrieval_script_v1.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v2_thumb.png)
 

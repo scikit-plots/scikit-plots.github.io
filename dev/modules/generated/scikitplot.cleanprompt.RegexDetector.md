@@ -1,27 +1,27 @@
-# RegexDetector[#](#regexdetector "Link to this heading")
+# RegexDetector
 
-class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L142)[#](#scikitplot.cleanprompt.RegexDetector "Link to this definition")
+class scikitplot.cleanprompt.RegexDetector(*spec*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L142)
 :   Detector backed by one entry of the pattern library.
 
     Parameters:
-    :   ****spec****PatternSpec
+    :   **spec**PatternSpec
         :   The pattern specification. Its `kind`, `priority` and `confidence`
             become the detector’s.
 
     Parameters:
-    :   ****spec**** ([**PatternSpec**](scikitplot.cleanprompt.PatternSpec.html#scikitplot.cleanprompt.PatternSpec "scikitplot.cleanprompt.PatternSpec"))
+    :   **spec** ([*PatternSpec*](scikitplot.cleanprompt.PatternSpec.html#scikitplot.cleanprompt.PatternSpec "scikitplot.cleanprompt.PatternSpec"))
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** A zero-width match cannot produce a
+    **Developer notes.** A zero-width match cannot produce a
     [`Span`](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt._types.Span"), which requires `end > start`.
     Rather than let a pattern that can match empty silently produce nothing,
     such matches are skipped explicitly and the scan advances, so a pattern
     author sees “no detections” rather than an infinite loop.
 
-    ****Validated patterns are not scanned with**** [`re.Pattern.finditer`](https://docs.python.org/3/library/re.html#re.Pattern.finditer "(in Python v3.15)").
+    **Validated patterns are not scanned with** [`re.Pattern.finditer`](https://docs.python.org/3/library/re.html#re.Pattern.finditer "(in Python v3.15)").
     `finditer` consumes each match before the caller sees it and resumes from
-    its end, so a match the validator later **rejects** has already swallowed the
+    its end, so a match the validator later *rejects* has already swallowed the
     text it covered. Every shorter or later candidate beginning inside that
     span is then never tried.
 
@@ -34,7 +34,7 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
 
     So a validated pattern is scanned with [`re.Pattern.search`](https://docs.python.org/3/library/re.html#re.Pattern.search "(in Python v3.15)") from an
     explicit cursor, and at each start position the scanner looks for the
-    longest match the validator **accepts**, not merely the longest match. When
+    longest match the validator *accepts*, not merely the longest match. When
     the greedy match is rejected, the window is shortened and the attempt is
     repeated at the same start before the start is advanced.
 
@@ -46,7 +46,7 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
     in the clear. Retrying shorter windows at the earliest start finds the
     intended number instead.
 
-    ****Window boundaries are re-verified.**** Limiting a match with `endpos`
+    **Window boundaries are re-verified.** Limiting a match with `endpos`
     makes the engine treat that offset as the end of the string, so a trailing
     `\b` or `(?!\w)` succeeds there even when the real text continues with
     a word character. Accepting such a match would cut a number in half and
@@ -60,9 +60,8 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
     Unvalidated patterns keep the cheaper `finditer`, since nothing can
     reject their matches.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from ._patterns import get_pattern
     >>> from ._policy import DEFAULT_POLICY
@@ -71,19 +70,18 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
     ['a@b.co']
 
     ```
-    Go BackOpen In Tab
 
-    confidence[#](#scikitplot.cleanprompt.RegexDetector.confidence "Link to this definition")
+    confidence
     :   !! processed by numpydoc !!
 
-    detect(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L224)[#](#scikitplot.cleanprompt.RegexDetector.detect "Link to this definition")
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L224)
     :   Yield one span per accepted match.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The original text.
 
-            ****policy****RedactionPolicy
+            **policy**RedactionPolicy
             :   The active policy. Unused; present for protocol conformance.
 
         Yields:
@@ -91,31 +89,31 @@ class scikitplot.cleanprompt.RegexDetector(**spec**)[[source]](https://github.co
             :   Accepted matches, in ascending start order.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
 
         Return type:
         :   Iterator[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span")]
 
-    kind[#](#scikitplot.cleanprompt.RegexDetector.kind "Link to this definition")
+    kind
     :   !! processed by numpydoc !!
 
-    name[#](#scikitplot.cleanprompt.RegexDetector.name "Link to this definition")
+    name
     :   !! processed by numpydoc !!
 
-    priority[#](#scikitplot.cleanprompt.RegexDetector.priority "Link to this definition")
+    priority
     :   !! processed by numpydoc !!
 
-    reads\_view = True[#](#scikitplot.cleanprompt.RegexDetector.reads_view "Link to this definition")
+    reads\_view = True
     :   may read the detection view.
 
         Type:
         :   Offsets index the text given to `detect`
 
-    spec[#](#scikitplot.cleanprompt.RegexDetector.spec "Link to this definition")
+    spec
     :   !! processed by numpydoc !!
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_python_api_script_thumb.png)
 

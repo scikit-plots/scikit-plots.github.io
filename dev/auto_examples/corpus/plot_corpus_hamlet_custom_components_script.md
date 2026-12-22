@@ -2,21 +2,21 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-hamlet-custom-components-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Write Your Own Corpus Components: a Hamlet Walkthrough[#](#write-your-own-corpus-components-a-hamlet-walkthrough "Link to this heading")
+# Write Your Own Corpus Components: a Hamlet Walkthrough
 
 [Build and Search a Hamlet Corpus, Step by Step](plot_corpus_fluent_hamlet_retrieval_script.html) builds a searchable
-**Hamlet** corpus from built-in parts. This example builds it by hand and
+*Hamlet* corpus from built-in parts. This example builds it by hand and
 replaces each part with one written here, to show the contract every part
 must meet and where a part of your own plugs in:
 
-1. a ****reader**** for a new file type (`.play`: one record per speech, with
+1. a **reader** for a new file type (`.play`: one record per speech, with
    the speaker kept as metadata);
-2. a ****filter****, the quality policy (which speeches enter the corpus);
-3. an ****enricher**** (tokens and keywords from the text);
-4. an ****embedding generator**** (any function from texts to vectors);
-5. the ****manual pipeline****: run, store, index, search, export, each step
+2. a **filter**, the quality policy (which speeches enter the corpus);
+3. an **enricher** (tokens and keywords from the text);
+4. an **embedding generator** (any function from texts to vectors);
+5. the **manual pipeline**: run, store, index, search, export, each step
    by hand;
-6. the ****same parts in FluentCorpus**** (`.filter(...)` included), so one
+6. the **same parts in FluentCorpus** (`.filter(...)` included), so one
    plan reproduces the manual run, with a policy that forbids network
    access.
 
@@ -29,7 +29,7 @@ output is the same on every run. Replace any one of them with your own.
 
 ```
 
-## Imports and the source file[#](#imports-and-the-source-file "Link to this heading")
+## Imports and the source file
 
 The public sample [`HAMLET_TEXT`](../../modules/generated/scikitplot.corpus.HAMLET_TEXT.html#scikitplot.corpus.HAMLET_TEXT "scikitplot.corpus.HAMLET_TEXT") is written with a new extension,
 `.play`, that no built-in reader handles: step 1 adds one.
@@ -78,7 +78,7 @@ Source: hamlet.play
 
 ```
 
-## 1. A reader for a new file type[#](#a-reader-for-a-new-file-type "Link to this heading")
+## 1. A reader for a new file type
 
 A reader subclasses [`DocumentReader`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus.DocumentReader"), names its extension in
 `file_type` and implements one method, `get_raw_chunks`, which yields
@@ -126,10 +126,10 @@ Speakers: ['Ghost', 'Hamlet', 'Horatio', 'King', 'Ophelia', 'Polonius']
 
 ```
 
-## 2. A filter: the quality policy[#](#a-filter-the-quality-policy "Link to this heading")
+## 2. A filter: the quality policy
 
 A filter implements `include(doc) -> bool`. It is the place for rules
-about **which** documents enter the corpus: here, speeches of at least
+about *which* documents enter the corpus: here, speeches of at least
 `min_words` words, optionally only from some speakers. Make the rule a
 parameter, not a constant, so one class serves several policies.
 
@@ -157,7 +157,7 @@ Policy keeps 11 of 12 speeches
 
 ```
 
-## 3. An enricher[#](#an-enricher "Link to this heading")
+## 3. An enricher
 
 An enricher implements `enrich_documents(documents, *, overwrite=False)`
 and returns new documents: [`CorpusDocument`](../../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") is immutable, so
@@ -197,7 +197,7 @@ class KeywordEnricher:
 
 ```
 
-## 4. An embedding generator[#](#an-embedding-generator "Link to this heading")
+## 4. An embedding generator
 
 Any callable `texts -> 2-D array` can embed a corpus: a hashing trick
 here, a model or a remote service in practice. A frozen dataclass gives
@@ -237,7 +237,7 @@ Vector shape for two texts: (2, 512)
 
 ```
 
-## 5. The manual pipeline[#](#the-manual-pipeline "Link to this heading")
+## 5. The manual pipeline
 
 Each stage by hand: the pipeline reads (step 1), filters (step 2),
 enriches (step 3) and embeds (step 4); then storage, index and search are
@@ -301,7 +301,7 @@ plt.show()
 ```
 ![SpeechPolicy(min_words=8)](../../_images/sphx_glr_plot_corpus_hamlet_custom_components_script_001.png)
 
-## 6. The same parts in FluentCorpus[#](#the-same-parts-in-fluentcorpus "Link to this heading")
+## 6. The same parts in FluentCorpus
 
 The parts written above plug into the plan unchanged: the reader is found
 by the `.play` extension, and the filter, enricher and embedding
@@ -341,7 +341,7 @@ Plan top hit: Hamlet
 
 ```
 
-## Where to go next[#](#where-to-go-next "Link to this heading")
+## Where to go next
 
 * Register a reader for an existing extension with
   `registry.register_reader`; a chunker with `registry.register_chunker`.
@@ -357,7 +357,7 @@ _WORKSPACE.cleanup()
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: advanced](../../_tags/level-advanced.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.170 seconds)
+**Total running time of the script:** (0 minutes 0.170 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_hamlet_custom_components_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_hamlet_custom_components_script.ipynb)
 
@@ -367,7 +367,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_hamlet_custom_components_script.zip`](../../_downloads/227de504b65234db0c88d94aeacc9c0c/plot_corpus_hamlet_custom_components_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v1_thumb.png)
 

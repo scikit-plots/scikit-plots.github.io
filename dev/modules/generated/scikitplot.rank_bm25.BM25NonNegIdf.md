@@ -1,6 +1,4 @@
-# BM25NonNegIdf[#](#bm25nonnegidf "Link to this heading")
+# BM25NonNegIdf
 
-scikitplot.rank\_bm25.BM25NonNegIdf[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_rank_bm25.py#L1842)[#](#scikitplot.rank_bm25.BM25NonNegIdf "Link to this definition")
+scikitplot.rank\_bm25.BM25NonNegIdf[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1842)
 :   alias of [`BM25Atire`](scikitplot.rank_bm25.BM25Atire.html#scikitplot.rank_bm25.BM25Atire "scikitplot.rank_bm25._rank_bm25.BM25Atire")
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.rst)[Show Source](../../_sources/modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.rst.txt)

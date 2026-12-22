@@ -1,4 +1,4 @@
-# The Python API[#](#the-python-api "Link to this heading")
+# The Python API
 
 Three levels, from the smallest boundary to full control. Pick the highest one
 that does the job.
@@ -9,7 +9,7 @@ that does the job.
 | [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session") | a conversation: the same value keeps the same label across turns |
 | [`Redactor`](../../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor") / [`restore`](../../modules/generated/scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore "scikitplot.cleanprompt.restore") | you choose the policy, the detectors and the overlap rule yourself |
 
-## One exchange: `encode` and `decode`[#](#one-exchange-encode-and-decode "Link to this heading")
+## One exchange: `encode` and `decode`
 
 Use [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") when you want the smallest safe boundary around one prompt:
 
@@ -41,7 +41,7 @@ decode(model_reply, encoded.handle)
 
 `EncodedPrompt.handle`
 :   The local restoration authority. It owns a [`Vault`](../../modules/generated/scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") containing the
-    removed values and ****must not be sent with the prompt****.
+    removed values and **must not be sent with the prompt**.
 
 `EncodedPrompt.report`
 :   Local diagnostics describing what happened and which detection surfaces
@@ -64,23 +64,23 @@ you would a password.
 `decode(reply, handle, strict=True)` refuses a reply that contains a
 placeholder the handle never issued, instead of leaving it in place.
 
-### What `encode` can be told[#](#what-encode-can-be-told "Link to this heading")
+### What `encode` can be told
 
 `profile=`
 :   `"minimal"`, `"balanced"` (the default) or `"strict"` — see
-    **Profiles** below.
+    *Profiles* below.
 
 `hide=`
 :   Exact additional values that must be replaced, for example a project code
     name. `word_boundary=True` matches them only as whole words.
 
 `allow=`
-:   Values that must ****not**** be replaced even when a detector finds them.
+:   Values that must **not** be replaced even when a detector finds them.
 
 `kinds=`
 :   Restrict the structural pattern categories considered. Narrow with care:
     switching `CREDIT_CARD` off does not leave a card alone, it lets a
-    shorter pattern match a **fragment** of it. Prefer `allow=` for a
+    shorter pattern match a *fragment* of it. Prefer `allow=` for a
     specific surface.
 
 `ignore_case=`
@@ -101,7 +101,7 @@ placeholder the handle never issued, instead of leaving it in place.
     the text and is listed in `reported`, and `block` raises
     [`BlockedError`](../../modules/generated/scikitplot.cleanprompt.BlockedError.html#scikitplot.cleanprompt.BlockedError "scikitplot.cleanprompt.BlockedError").
 
-### Profiles[#](#profiles "Link to this heading")
+### Profiles
 
 | Profile | Intended starting point | Trade-off |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ placeholder the handle never issued, instead of leaving it in place.
 | `balanced` | the default high-precision structural patterns | normal general-purpose starting point |
 | `strict` | the default set plus title-case detection, with case folding | broader coverage and more false positives |
 
-## A conversation: `Session`[#](#a-conversation-session "Link to this heading")
+## A conversation: `Session`
 
 A conversation needs one vault across turns so that the same value keeps the
 same label. [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session") owns that lifetime deliberately:
@@ -153,7 +153,7 @@ returning a string works, which is why no provider needs to be known here.
 [`Session.turns`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session.turns "scikitplot.cleanprompt.Session.turns") and [`Session.report`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session.report "scikitplot.cleanprompt.Session.report") describe the conversation so
 far without showing a value.
 
-## Full control: `Redactor` and `restore`[#](#full-control-redactor-and-restore "Link to this heading")
+## Full control: `Redactor` and `restore`
 
 Use [`Redactor`](../../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor") when you need explicit detector or overlap control:
 
@@ -183,7 +183,7 @@ its entries explicitly: `redactor.redact(text, seed=previous.entries)`.
 `text`, the labels it restored, the rewritten spellings it `repaired`, the
 `unknown` placeholders it could not resolve, and vault entries left unused.
 
-### A policy is data[#](#a-policy-is-data "Link to this heading")
+### A policy is data
 
 [`RedactionPolicy`](../../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy") is a frozen dataclass; [`RedactionPolicy.evolve`](../../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy.evolve "scikitplot.cleanprompt.RedactionPolicy.evolve")
 returns a new one. Two policies with the same fields have the same
@@ -215,7 +215,7 @@ style), `overlap` (an [`OverlapStrategy`](../../modules/generated/scikitplot.cle
 span and term bounds; exceeding one raises), `case_insensitive`,
 `min_confidence` and `preserve_placeholders`.
 
-### Your own detector[#](#your-own-detector "Link to this heading")
+### Your own detector
 
 A detector is an object with a `name`, a `kind`, a `priority` and a
 `detect(text, policy)` method yielding [`Span`](../../modules/generated/scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span") objects over the text it
@@ -237,7 +237,7 @@ character inside it is still found. A detector of your own reads it only if
 it sets the class attribute `reads_view = True` — which is correct only when
 every offset it yields indexes the string passed to `detect`.
 
-## Diagnosis in Python[#](#diagnosis-in-python "Link to this heading")
+## Diagnosis in Python
 
 [`diagnose`](../../modules/generated/scikitplot.cleanprompt.diagnose.html#scikitplot.cleanprompt.diagnose "scikitplot.cleanprompt.diagnose") reports what a policy and registry can and cannot see —
 active kinds, inactive kinds, tier status and blind spots — without importing
@@ -253,5 +253,5 @@ report.healthy, report.headline()
 
 An empty redaction result is not evidence that the text contains no sensitive
 information: it can also mean that a relevant detector is disabled or
-unavailable. That is why every surface reports the result **together with** what
+unavailable. That is why every surface reports the result *together with* what
 was looking.

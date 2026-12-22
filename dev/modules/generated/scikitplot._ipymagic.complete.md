@@ -1,10 +1,10 @@
-# complete[#](#complete "Link to this heading")
+# complete
 
-scikitplot.\_ipymagic.complete(**line**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_completion.py#L58)[#](#scikitplot._ipymagic.complete "Link to this definition")
+scikitplot.\_ipymagic.complete(*line*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_completion.py#L58)
 :   Return the completions of the last word of a `%scikitplot` line.
 
     Parameters:
-    :   ****line****str
+    :   **line**str
         :   The line typed so far, magic name included or not.
 
     Returns:
@@ -12,14 +12,13 @@ scikitplot.\_ipymagic.complete(**line**)[[source]](https://github.com/scikit-plo
         :   Sorted candidates that start with the word being typed.
 
     Parameters:
-    :   ****line**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **line** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot._ipymagic import complete
     >>> "env" in complete("%scikitplot e")
@@ -28,9 +27,8 @@ scikitplot.\_ipymagic.complete(**line**)[[source]](https://github.com/scikit-plo
     ['json', 'text', 'toml', 'yaml']
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_thumb.png)
 

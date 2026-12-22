@@ -1,4 +1,4 @@
-# SPEP009: Annoy element types with run-time support tiers[#](#spep009-annoy-element-types-with-run-time-support-tiers "Link to this heading")
+# SPEP009: Annoy element types with run-time support tiers
 
 Status:
 :   Progress
@@ -9,32 +9,32 @@ Type:
 Created:
 :   2026-12-03
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Progress****: float16 run-time dispatch, float80 and `supported_dtypes()` are
+**Progress**: float16 run-time dispatch, float80 and `supported_dtypes()` are
 merged; the multiprecision backend (256/512 bits) and a widened I/O bridge are
 designed and deferred. Records: `maintenances/annoy/_maintenance/history/`
 `FLOAT_TYPE_ANALYSIS_AND_DESIGN.md`, `FLOAT80_DTYPE.md`,
 `RUN25_FLOAT16_RUNTIME_DISPATCH.md`, `DEFERRED_FUTURE_WORK.md`.
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 Annoy’s element types (float16, float32, float64, float80, float128, and
-integers) declare a ****support tier**** that is queryable at run time: native,
+integers) declare a **support tier** that is queryable at run time: native,
 accelerated (a hardware path chosen after a CPU probe), emulated, or
 unavailable. No tier is chosen by a compile-time CPU macro that the running CPU
 may not honour.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Real case.**** `float16_t` chose its implementation at compile time
+**Real case.** `float16_t` chose its implementation at compile time
 (`#if defined(__F16C__)`). With `cpu-dispatch=max`, F16C and AVX-512
 intrinsics were compiled into dispatch variants, and on a host that reports
 but does not fully honour those features the whole `_annoy` suite died with
 “Illegal instruction” (the float128 and extended-dtype tests both convert
 through float16).
 
-****Design.****
+**Design.**
 
 * float16 on x86 GCC/Clang compiles both converters (portable scalar, and F16C
   through `__attribute__((target("f16c")))`) and picks one per call from a
@@ -46,19 +46,19 @@ through float16).
 * Public I/O stays `double` (the `_w` bridge); wider types help internal
   distance arithmetic only. A widened bridge is part of the deferred work.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 Done: float16 run-time dispatch (`_annoy` suite from “Illegal instruction” to
 434 passed), float80, `supported_dtypes()`. Open: (A) a multiprecision
 backend for 96/256/512 bits; (B) widened input/output.
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 Existing dtypes keep their results (proven bit-identical for float16).
 Unavailable tiers raise a clear error instead of building.
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **Disable F16C entirely**: loses the fast path on CPUs that have it.
-* **Lower** `cpu-dispatch`: hides the defect instead of removing it; see
+* *Disable F16C entirely*: loses the fast path on CPUs that have it.
+* *Lower* `cpu-dispatch`: hides the defect instead of removing it; see
   [SPEP001: NumPy’s CPU baseline and run-time dispatch for compiled code](../spep001/proposal.html#spep-001) for the dispatch policy now in place.

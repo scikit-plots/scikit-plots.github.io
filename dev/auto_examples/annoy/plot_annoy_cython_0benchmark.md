@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-annoy-cython-0benchmark-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Index (cython) python-api benchmark with examples[#](#index-cython-python-api-benchmark-with-examples "Link to this heading")
+# Index (cython) python-api benchmark with examples
 
 An example showing the [`Index`](../../modules/generated/scikitplot.annoy._annoy.Index.html#scikitplot.annoy._annoy.Index "scikitplot.annoy._annoy.Index") class.
 
@@ -94,7 +94,7 @@ E   ImportError: cannot import name '_ccallback_c' from partially initialized mo
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 6.419 seconds)
+**Total running time of the script:** (0 minutes 6.419 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_annoy_cython_0benchmark.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_annoy_cython_0benchmark.ipynb)
 
@@ -104,7 +104,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [le
 
 [`Download zipped: plot_annoy_cython_0benchmark.zip`](../../_downloads/d5fe6609f0456ed793ebea547d90473a/plot_annoy_cython_0benchmark.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_annoy_cython_api_thumb.png)
 

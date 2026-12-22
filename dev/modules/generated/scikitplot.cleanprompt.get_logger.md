@@ -1,10 +1,10 @@
-# get\_logger[#](#get-logger "Link to this heading")
+# get\_logger
 
-scikitplot.cleanprompt.get\_logger(**name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_logging.py#L136)[#](#scikitplot.cleanprompt.get_logger "Link to this definition")
+scikitplot.cleanprompt.get\_logger(*name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L136)
 :   Return a logger under this submodule’s namespace.
 
     Parameters:
-    :   ****name****str, optional
+    :   **name**str, optional
         :   A module’s `__name__`. The submodule prefix is stripped so that
             `scikitplot.cleanprompt._engine` logs under `…cleanprompt._engine`
             rather than being nested twice.
@@ -14,14 +14,13 @@ scikitplot.cleanprompt.get\_logger(**name=None**)[[source]](https://github.com/s
         :   The logger.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Logger**](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger")
+    :   [*Logger*](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> get_logger("scikitplot.cleanprompt._engine").name
     'scikitplot.cleanprompt._engine'
@@ -29,9 +28,8 @@ scikitplot.cleanprompt.get\_logger(**name=None**)[[source]](https://github.com/s
     'scikitplot.cleanprompt'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_guard_agents_script_thumb.png)
 

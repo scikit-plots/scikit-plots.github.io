@@ -1,6 +1,6 @@
-# Troubleshooting[#](#troubleshooting "Link to this heading")
+# Troubleshooting
 
-## An explicit backend is unavailable[#](#an-explicit-backend-is-unavailable "Link to this heading")
+## An explicit backend is unavailable
 
 Inspect it first:
 
@@ -14,7 +14,7 @@ print(backend_info("rapidfuzz").to_dict())
 For a hard requirement, use `strict=True` so absence cannot silently select
 another implementation.
 
-## The internal backend is unavailable in a source checkout[#](#the-internal-backend-is-unavailable-in-a-source-checkout "Link to this heading")
+## The internal backend is unavailable in a source checkout
 
 A source tree may not contain the compiled `bycython` extension.
 
@@ -26,7 +26,7 @@ That is not fatal:
 A built wheel/install should provide the bundled compiled backend according to
 the normal Scikit-Plots build.
 
-## I installed `python-Levenshtein` but auto does not use it[#](#i-installed-python-levenshtein-but-auto-does-not-use-it "Link to this heading")
+## I installed `python-Levenshtein` but auto does not use it
 
 This is intentional.
 
@@ -40,7 +40,7 @@ distance("kitten", "sitting", backend="levenshtein")
 
 ```
 
-## A warning appears during a large rank[#](#a-warning-appears-during-a-large-rank "Link to this heading")
+## A warning appears during a large rank
 
 One `rank()` call emits at most one warning for an unavailable requested
 backend and at most one per backend that fails at runtime; each match still
@@ -49,12 +49,12 @@ calls mean the backend is unavailable or failing in every call: pass a backend
 that [`available_backends`](../../modules/generated/scikitplot.levenshtein.available_backends.html#scikitplot.levenshtein.available_backends "scikitplot.levenshtein.available_backends") reports as available. (Before `LV-002` was
 resolved, one call could warn once per choice.)
 
-## My strings look the same but distance is non-zero[#](#my-strings-look-the-same-but-distance-is-non-zero "Link to this heading")
+## My strings look the same but distance is non-zero
 
 Check Unicode normalization, invisible characters, case and whitespace.
 The facade intentionally compares exactly what it receives.
 
-## Corpus returns fewer than `top_k` hits[#](#corpus-returns-fewer-than-top-k-hits "Link to this heading")
+## Corpus returns fewer than `top_k` hits
 
 If the scorer has `score_cutoff` configured, candidates below the threshold
 are removed. `top_k` is a maximum, not a minimum.

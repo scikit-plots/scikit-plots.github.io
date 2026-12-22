@@ -1,6 +1,6 @@
-# plot\_cumulative\_gain[#](#plot-cumulative-gain "Link to this heading")
+# plot\_cumulative\_gain
 
-scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, **pos\_label=None**, **class\_index=1**, **title='Cumulative Gain Plot'**, **title\_fontsize='large'**, **text\_fontsize='medium'**, **data=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/kds/_kds.py#L624)[#](#scikitplot.decile.kds.plot_cumulative_gain "Link to this definition")
+scikitplot.decile.kds.plot\_cumulative\_gain(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Cumulative Gain Plot'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L624)
 :   Generate the Decile-wise Lift Plot from labels and probabilities.
 
     The lift curve is used to determine the effectiveness of a
@@ -9,28 +9,28 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
     The implementation here works only for binary classification.
 
     Parameters:
-    :   ****y\_true****array-like of shape (n\_samples,)
+    :   **y\_true**array-like of shape (n\_samples,)
         :   Ground truth (correct) target values.
 
-        ****y\_score****array-like of shape (n\_samples,) or (n\_samples, n\_classes)
+        **y\_score**array-like of shape (n\_samples,) or (n\_samples, n\_classes)
         :   Predicted probabilities for each class or only target class probabilities.
             If 1D, it is treated as probabilities for the positive class in binary
             or multiclass classification with the `class_index`.
 
-        ****class\_index****int, optional, default=1
+        **class\_index**int, optional, default=1
         :   Index of the class of interest for multi-class classification. Ignored for
             binary classification.
 
-        ****title****str, optional, default=’Cumulative Gain Curves’
+        **title**str, optional, default=’Cumulative Gain Curves’
         :   Title of the generated plot.
 
-        ****title\_fontsize****str or int, optional, default=’large’
+        **title\_fontsize**str or int, optional, default=’large’
         :   Font size for the plot title.
 
-        ****text\_fontsize****str or int, optional, default=’medium’
+        **text\_fontsize**str or int, optional, default=’medium’
         :   Font size for the text in the plot.
 
-        ****\*\*kwargs****dict, optional
+        **\*\*kwargs**dict, optional
         :   Generic keyword arguments.
 
     Returns:
@@ -38,35 +38,35 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
         :   The axes with the plotted cumulative gain curves.
 
     Other Parameters:
-    :   ****ax****matplotlib.axes.Axes, optional, default=None
+    :   **ax**matplotlib.axes.Axes, optional, default=None
         :   The axis to plot the figure on. If None is passed in the current axes
             will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****fig****matplotlib.pyplot.figure, optional, default: None
+        **fig**matplotlib.pyplot.figure, optional, default: None
         :   The figure to plot the Visualizer on. If None is passed in the current
             plot will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****figsize****tuple, optional, default=None
+        **figsize**tuple, optional, default=None
         :   Width, height in inches.
             Tuple denoting figure size of the plot e.g. (12, 5)
 
             Added in version 0.4.0.
 
-        ****nrows****int, optional, default=1
+        **nrows**int, optional, default=1
         :   Number of rows in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****ncols****int, optional, default=1
+        **ncols**int, optional, default=1
         :   Number of columns in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****plot\_style****str, optional, default=None
+        **plot\_style**str, optional, default=None
         :   Check available styles with “plt.style.available”. Examples include:
             [‘ggplot’, ‘seaborn’, ‘bmh’, ‘classic’, ‘dark\_background’, ‘fivethirtyeight’,
             ‘grayscale’, ‘seaborn-bright’, ‘seaborn-colorblind’, ‘seaborn-dark’,
@@ -74,18 +74,18 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
 
             Added in version 0.4.0.
 
-        ****show\_fig****bool, default=True
+        **show\_fig**bool, default=True
         :   Show the plot.
 
             Added in version 0.4.0.
 
-        ****save\_fig****bool, default=False
+        **save\_fig**bool, default=False
         :   Save the plot.
             Used by `save_plot_decorator`.
 
             Added in version 0.4.0.
 
-        ****save\_fig\_filename****str, optional, default=’’
+        **save\_fig\_filename**str, optional, default=’’
         :   Specify the path and filetype to save the plot.
             If nothing specified, the plot will be saved as png
             inside `result_images` under to the current working directory.
@@ -94,18 +94,18 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
 
             Added in version 0.4.0.
 
-        ****overwrite****bool, optional, default=True
+        **overwrite**bool, optional, default=True
         :   If False and a file exists, auto-increments the filename to avoid overwriting.
 
             Added in version 0.4.0.
 
-        ****add\_timestamp****bool, optional, default=False
+        **add\_timestamp**bool, optional, default=False
         :   Whether to append a timestamp to the filename.
             Default is False.
 
             Added in version 0.4.0.
 
-        ****verbose****bool, optional
+        **verbose**bool, optional
         :   If True, enables verbose output with informative messages during execution.
             Useful for debugging or understanding internal operations such as backend selection,
             font loading, and file saving status. If False, runs silently unless errors occur.
@@ -133,17 +133,16 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
     [`plot_ks_statistic`](scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic "scikitplot.decile.kds.plot_ks_statistic")
     :   Generates the Kolmogorov-Smirnov (KS) Statistic Plot from labels and probabilities.
 
-    Notes
+    **Notes**
 
     The implementation is specific to binary classification.
 
-    References
+    **References**
 
     [1] [tensorbored/kds](https://github.com/tensorbored/kds/blob/master/kds/metrics.py#L382)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.datasets import load_iris as data_3_classes
     >>> from sklearn.model_selection import train_test_split
@@ -168,9 +167,8 @@ scikitplot.decile.kds.plot\_cumulative\_gain(**y\_true**, **y\_score**, **\***, 
     ([`Source code`](../../_downloads/bad1c63e9afd7f2aefe644e6ba6c55bf/scikitplot-decile-kds-plot_cumulative_gain-1.py), [`png`](../../_downloads/9c1b47bfd4789104d61e6145f1f095f3/scikitplot-decile-kds-plot_cumulative_gain-1.png))
 
     ![Cumulative Gain Curves](../../_images/scikitplot-decile-kds-plot_cumulative_gain-1.png)
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cumulative_gain_script_thumb.png)
 

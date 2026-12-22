@@ -1,22 +1,22 @@
-# Kiss32Random[#](#kiss32random "Link to this heading")
+# Kiss32Random
 
-class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/random/__init__.py#L)[#](#scikitplot.random.Kiss32Random "Link to this definition")
+class scikitplot.random.Kiss32Random(*int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
 :   32-bit KISS RNG with complete serialization support.
 
     Period: ~2^121 (suitable for <16M data points)
 
     Parameters:
-    :   ****seed****int or None, optional
+    :   **seed**int or None, optional
         :   Random seed. If None, uses default seed.
 
     Attributes:
-    :   ****default\_seed****int
+    :   **default\_seed**int
         :   Default seed value (123456789)
 
         [`seed`](#scikitplot.random.Kiss32Random.seed "scikitplot.random.Kiss32Random.seed")int
         :   Kiss32Random.seed: int
 
-        ****lock****threading.RLock
+        **lock**threading.RLock
         :   Thread lock (for shared access)
 
     > **See also**
@@ -41,7 +41,7 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
     [`default_rng`](scikitplot.random.default_rng.html#scikitplot.random.default_rng "scikitplot.random.default_rng")
     :   Convenience function to create generator
 
-    Notes
+    **Notes**
 
     * Period: approximately 2^121
     * Not cryptographically secure
@@ -56,15 +56,14 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
     - Xorshift generator
     - Multiply-With-Carry (MWC) generator
 
-    References
+    **References**
 
     [1]
 
     Marsaglia, G. (1999). “Random Number Generators.”
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> rng = Kiss32Random(42)
     >>> rng.kiss()  # Random uint32
@@ -78,24 +77,22 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
     >>> restored = pickle.loads(pickle.dumps(rng))
 
     ```
-    Go BackOpen In Tab
 
-    default\_seed = 123456789[#](#scikitplot.random.Kiss32Random.default_seed "Link to this definition")
+    default\_seed = 123456789
 
-    classmethod deserialize(**cls**, **data**)[#](#scikitplot.random.Kiss32Random.deserialize "Link to this definition")
+    classmethod deserialize(*cls*, *data*)
     :   Deserialize from dict.
 
         Parameters:
-        :   ****data****dict
+        :   **data**dict
             :   Serialized state
 
         Returns:
         :   Kiss32Random
             :   Restored instance
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> rng = Kiss32Random(42)
@@ -104,18 +101,16 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         >>> restored = Kiss32Random.deserialize(data)
 
         ```
-        Go BackOpen In Tab
 
-    flip(**self**) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.flip "Link to this definition")
+    flip(*self*) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Generate random binary value (0 or 1).
 
         Returns:
         :   int
             :   Either 0 or 1 with equal probability
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> rng.flip() in {0, 1}
@@ -132,12 +127,11 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         True
 
         ```
-        Go BackOpen In Tab
 
-    classmethod from\_dict(**cls**, **data**)[#](#scikitplot.random.Kiss32Random.from_dict "Link to this definition")
+    classmethod from\_dict(*cls*, *data*)
     :   Alias for deserialize().
 
-    static get\_default\_seed() → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.get_default_seed "Link to this definition")
+    static get\_default\_seed() → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Get default seed value.
 
         Returns:
@@ -147,30 +141,27 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> Kiss32Random.get_default_seed()
         123456789
 
         ```
-        Go BackOpen In Tab
 
-    get\_params(**self**, **deep=True**)[#](#scikitplot.random.Kiss32Random.get_params "Link to this definition")
+    get\_params(*self*, *deep=True*)
     :   Get parameters (sklearn-style).
 
         Parameters:
-        :   ****deep****bool, default=True
+        :   **deep**bool, default=True
             :   Unused, for sklearn compatibility
 
         Returns:
         :   dict
             :   Constructor parameters
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> params = rng.get_params()
@@ -178,18 +169,16 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         {'seed': 42}
 
         ```
-        Go BackOpen In Tab
 
-    get\_state(**self**)[#](#scikitplot.random.Kiss32Random.get_state "Link to this definition")
+    get\_state(*self*)
     :   Get state dictionary.
 
         Returns:
         :   dict
             :   Complete state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> state = rng.get_state()
@@ -197,13 +186,12 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         42
 
         ```
-        Go BackOpen In Tab
 
-    index(**self**, **n**) → size\_t[#](#scikitplot.random.Kiss32Random.index "Link to this definition")
+    index(*self*, *n*) → size\_t
     :   Generate random index in range [0, n-1].
 
         Parameters:
-        :   ****n****int
+        :   **n**int
             :   Upper bound (exclusive). Must be >= 0.
 
         Returns:
@@ -220,7 +208,7 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
             OverflowError
             :   If n is larger than the platform’s `size_t`
 
-        Notes
+        **Notes**
 
         * Handles n==0 gracefully (returns 0)
         * Unbiased: a draw below `2**32 mod n` is rejected before the
@@ -233,9 +221,8 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
           one, which drew once.
         * `n` is any integer except `bool`.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> idx = rng.index(100)
@@ -253,22 +240,20 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         >>> random_element = arr[rng.index(len(arr))]
 
         ```
-        Go BackOpen In Tab
 
-    kiss(**self**) → uint32\_t[#](#scikitplot.random.Kiss32Random.kiss "Link to this definition")
+    kiss(*self*) → uint32\_t
     :   Generate next random 32-bit unsigned integer.
 
         Returns:
         :   int
             :   Random value in [0, 2^32-1]
 
-        Notes
+        **Notes**
 
         This is the core RNG method. Other methods (flip, index) build on it.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> value = rng.kiss()
@@ -276,16 +261,15 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         True
 
         ```
-        Go BackOpen In Tab
 
-    lock[#](#scikitplot.random.Kiss32Random.lock "Link to this definition")
+    lock
     :   !! processed by numpydoc !!
 
-    static normalize\_seed(**int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.normalize_seed "Link to this definition")
+    static normalize\_seed(*int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Normalize seed to valid non-zero value.
 
         Parameters:
-        :   ****seed****int
+        :   **seed**int
             :   User-provided seed
 
         Returns:
@@ -293,18 +277,17 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
             :   Normalized seed (original if non-zero, else default\_seed)
 
         Parameters:
-        :   ****seed**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **seed** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         Maps seed==0 to default\_seed to avoid degenerate RNG states.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> Kiss32Random.normalize_seed(42)
         42
@@ -312,13 +295,12 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         123456789
 
         ```
-        Go BackOpen In Tab
 
-    reset(**self**, **int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.reset "Link to this definition")
+    reset(*self*, *int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Reset RNG state with new seed.
 
         Parameters:
-        :   ****seed****int
+        :   **seed**int
             :   New seed value
 
         Raises:
@@ -326,18 +308,17 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
             :   If seed out of range
 
         Parameters:
-        :   ****seed**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **seed** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Fully resets all internal state variables.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> values1 = [rng.kiss() for _ in range(5)]
@@ -347,16 +328,14 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         True
 
         ```
-        Go BackOpen In Tab
 
-    reset\_default(**self**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.reset_default "Link to this definition")
+    reset\_default(*self*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Reset to default seed.
 
         Equivalent to reset(default\_seed).
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random()
         >>> rng.reset_default()
@@ -364,12 +343,11 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         True
 
         ```
-        Go BackOpen In Tab
 
         Return type:
         :   None
 
-    seed[#](#scikitplot.random.Kiss32Random.seed "Link to this definition")
+    seed
     :   int
 
         Get current seed value.
@@ -378,30 +356,27 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         :   int
             :   Current seed
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> rng.seed
         42
 
         ```
-        Go BackOpen In Tab
 
         Type:
         :   [Kiss32Random.seed](#scikitplot.random.Kiss32Random.seed "scikitplot.random.Kiss32Random.seed")
 
-    serialize(**self**)[#](#scikitplot.random.Kiss32Random.serialize "Link to this definition")
+    serialize(*self*)
     :   Serialize to JSON-compatible dict.
 
         Returns:
         :   dict
             :   JSON-serializable state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> rng = Kiss32Random(42)
@@ -409,22 +384,20 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         >>> json_str = json.dumps(data)
 
         ```
-        Go BackOpen In Tab
 
-    set\_params(**self**, **\*\*params**)[#](#scikitplot.random.Kiss32Random.set_params "Link to this definition")
+    set\_params(*self*, *\*\*params*)
     :   Set parameters (sklearn-style).
 
         Parameters:
-        :   ****\*\*params****dict
+        :   **\*\*params**dict
             :   Parameters to set
 
         Returns:
         :   self
             :   For chaining
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random(42)
         >>> rng.set_params(seed=123)
@@ -432,41 +405,37 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         123
 
         ```
-        Go BackOpen In Tab
 
-    set\_seed(**self**, **int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.random.Kiss32Random.set_seed "Link to this definition")
+    set\_seed(*self*, *int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Set new seed (alias for reset).
 
         Parameters:
-        :   ****seed****int
+        :   **seed**int
             :   New seed value
 
         Parameters:
-        :   ****seed**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **seed** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng = Kiss32Random()
         >>> rng.set_seed(42)
 
         ```
-        Go BackOpen In Tab
 
-    set\_state(**self**, **state**)[#](#scikitplot.random.Kiss32Random.set_state "Link to this definition")
+    set\_state(*self*, *state*)
     :   Set state from dictionary.
 
         Parameters:
-        :   ****state****dict
+        :   **state**dict
             :   State from get\_state()
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> rng1 = Kiss32Random(42)
         >>> state = rng1.get_state()
@@ -474,12 +443,11 @@ class scikitplot.random.Kiss32Random(**int seed: [int](https://docs.python.org/3
         >>> rng2.set_state(state)
 
         ```
-        Go BackOpen In Tab
 
-    to\_dict(**self**)[#](#scikitplot.random.Kiss32Random.to_dict "Link to this definition")
+    to\_dict(*self*)
     :   Alias for serialize().
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

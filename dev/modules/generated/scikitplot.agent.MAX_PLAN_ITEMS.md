@@ -1,6 +1,6 @@
-# MAX\_PLAN\_ITEMS[#](#max-plan-items "Link to this heading")
+# MAX\_PLAN\_ITEMS
 
-scikitplot.agent.MAX\_PLAN\_ITEMS = 64[#](#scikitplot.agent.MAX_PLAN_ITEMS "Link to this definition")
+scikitplot.agent.MAX\_PLAN\_ITEMS = 64
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

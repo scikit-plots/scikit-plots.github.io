@@ -1,21 +1,21 @@
-# run\_command[#](#run-command "Link to this heading")
+# run\_command
 
-scikitplot.\_ipymagic.run\_command(**args**, **\***, **stdin=None**, **settings=None**, **out=None**, **err=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_bridge.py#L605)[#](#scikitplot._ipymagic.run_command "Link to this definition")
+scikitplot.\_ipymagic.run\_command(*args*, *\**, *stdin=None*, *settings=None*, *out=None*, *err=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L605)
 :   Run one `scikitplot` command and return its result.
 
     Parameters:
-    :   ****args****str or sequence of str
+    :   **args**str or sequence of str
         :   The command line after `scikitplot` (`"env plan -n demo"`) or its
             arguments.
 
-        ****stdin****str or None, default=None
+        **stdin**str or None, default=None
         :   Text given to the command on standard input (the cell of
             `%%scikitplot`); the command then runs in a subprocess.
 
-        ****settings****MagicSettings or None, default=None
+        **settings**MagicSettings or None, default=None
         :   Timeout, isolation, streaming, raising; defaults when None.
 
-        ****out, err****text stream or None, default=None
+        **out, err**text stream or None, default=None
         :   Where the output is shown; [`sys.stdout`](https://docs.python.org/3/library/sys.html#sys.stdout "(in Python v3.15)") /
             [`sys.stderr`](https://docs.python.org/3/library/sys.html#sys.stderr "(in Python v3.15)") at call time when None.
 
@@ -35,18 +35,17 @@ scikitplot.\_ipymagic.run\_command(**args**, **\***, **stdin=None**, **settings=
         :   After stopping the command, when interrupted.
 
     Parameters:
-    :   * ****args**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****stdin**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****settings**** ([**MagicSettings**](scikitplot._ipymagic.MagicSettings.html#scikitplot._ipymagic.MagicSettings "scikitplot._ipymagic._settings.MagicSettings") **|** **None**)
-        * ****out**** ([**IO**](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****err**** ([**IO**](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+    :   * **args** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **stdin** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **settings** ([*MagicSettings*](scikitplot._ipymagic.MagicSettings.html#scikitplot._ipymagic.MagicSettings "scikitplot._ipymagic._settings.MagicSettings") *|* *None*)
+        * **out** ([*IO*](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **err** ([*IO*](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
     Return type:
-    :   [**CommandResult**](scikitplot._ipymagic.CommandResult.html#scikitplot._ipymagic.CommandResult "scikitplot._ipymagic._results.CommandResult")
+    :   [*CommandResult*](scikitplot._ipymagic.CommandResult.html#scikitplot._ipymagic.CommandResult "scikitplot._ipymagic._results.CommandResult")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import io
     >>> from scikitplot._ipymagic import run_command
@@ -55,9 +54,8 @@ scikitplot.\_ipymagic.run\_command(**args**, **\***, **stdin=None**, **settings=
     (True, ['platform', 'python', 'scikitplot'])
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_thumb.png)
 

@@ -1,4 +1,4 @@
-# Styling and spacing[#](#styling-and-spacing "Link to this heading")
+# Styling and spacing
 
 `color_map` gives each layer class a fill and outline: the quick, coarse
 option, matched by exact class. `styles` is the fine-grained one: rules keyed

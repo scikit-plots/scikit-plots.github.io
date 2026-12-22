@@ -2,10 +2,10 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-packs-formats-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt Packs and Formats: Records, Configs and Whole Folders[#](#cleanprompt-packs-and-formats-records-configs-and-whole-folders "Link to this heading")
+# Cleanprompt Packs and Formats: Records, Configs and Whole Folders
 
-Patterns find values by their **shape**: an address looks like an address. A
-record says what its values are in its **keys**, and a pattern cannot read a key:
+Patterns find values by their *shape*: an address looks like an address. A
+record says what its values are in its *keys*, and a pattern cannot read a key:
 
 ```
 {"mrn": "00412345"}          an eight-digit number, to a pattern
@@ -14,10 +14,10 @@ member_id,M-00412            nothing at all, to a pattern
 
 ```
 
-Packs close that gap. A ****pack**** is a validated YAML definition of what to hide
+Packs close that gap. A **pack** is a validated YAML definition of what to hide
 in one domain — `personal`, `addressbook`, `patient`, `finance`,
 `secrets`, `records`, `email`, `cloud`, `vehicle`, `de`, and
-`pandas`/`numpy`/`sklearn` for code. A ****format**** says how a kind of
+`pandas`/`numpy`/`sklearn` for code. A **format** says how a kind of
 file is read — CSV by its header, JSON by its keys, `.env` by
 `KEY=value`, a Word file by extracting its text — and which packs suit it.
 [`FluentCleanPrompt`](../../modules/generated/scikitplot.cleanprompt.FluentCleanPrompt.html#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt.FluentCleanPrompt") combines them into one immutable plan, and
@@ -69,7 +69,7 @@ def show(label: str, text: str) -> None:
 
 ```
 
-## 1. The leak packs exist to close[#](#the-leak-packs-exist-to-close "Link to this heading")
+## 1. The leak packs exist to close
 
 A patient record through the pattern engine alone. Nothing in it has the
 shape of an address, a card or a telephone number, so nothing is hidden.
@@ -145,7 +145,7 @@ VIN [VIN-1] rattles; the loan car is VIN: [VIN-2]. Part ABCDEFGHJK1234567 is on 
 
 ```
 
-## 2. What is available[#](#what-is-available "Link to this heading")
+## 2. What is available
 
 Everything is data, compiled into a JSON file the standard library reads, so
 listing it needs nothing installed.
@@ -192,7 +192,7 @@ format archive   .zip             round trip=True  auto packs=finance,patient,pe
 
 ```
 
-## 3. Three ways to choose[#](#three-ways-to-choose "Link to this heading")
+## 3. Three ways to choose
 
 `all` for everything, one pack for one domain, or any combination. A pack’s
 requirements come with it: `addressbook` needs `personal`.
@@ -217,7 +217,7 @@ personal + finance     packs=['personal', 'finance']
 
 ```
 
-## 4. A plan is immutable, validated and fingerprinted[#](#a-plan-is-immutable-validated-and-fingerprinted "Link to this heading")
+## 4. A plan is immutable, validated and fingerprinted
 
 Each setter returns a new builder. Setting one domain twice is refused unless
 you say what you meant, and a broken plan reports every problem at once.
@@ -251,13 +251,13 @@ same plan, any order: c63c7e3e49f2e48f
 
 ```
 
-## 5. Your own pack, from a JSON file[#](#your-own-pack-from-a-json-file "Link to this heading")
+## 5. Your own pack, from a JSON file
 
 A custom definition is validated exactly like a built-in: unknown keys are
 errors, and every pattern’s examples are executed before it is used. JSON
 needs nothing installed; YAML needs PyYAML and says so when it is missing.
 
-****A pack file is trusted configuration, like code.**** Its regular expressions
+**A pack file is trusted configuration, like code.** Its regular expressions
 run on every document you encode with it. Validation checks that they mean
 what their examples say; it cannot prove that one finishes quickly on every
 input. Python’s `re` backtracks, so a pattern such as `^(a+)+$` takes
@@ -318,10 +318,10 @@ YAML loads the same: True
 
 ```
 
-****A pattern that could stall a run is reported when it loads.**** This ticket
+**A pattern that could stall a run is reported when it loads.** This ticket
 pattern repeats `[A-Z]+` inside a repeated group with nothing required
 between repetitions, so a near-miss such as `AAAA...A!` can be split in
-exponentially many ways. The default is to **warn**: the pack loads, and the
+exponentially many ways. The default is to *warn*: the pack loads, and the
 warning names the pack and pattern, suggests rewrites, and lists the ways to
 proceed. `pattern_risk="refuse"` (`--pattern-risk refuse`) stops instead,
 and `risk: accepted` with a `risk_reason` in the pack accepts one
@@ -371,7 +371,7 @@ a rewrite for plain ids such as ABC-12 is clean: True
 
 ```
 
-## 6. A whole folder[#](#a-whole-folder "Link to this heading")
+## 6. A whole folder
 
 Every file a selected format reads is encoded into a mirror folder under one
 vault. A file no format reads is skipped, one that cannot be read safely is
@@ -447,7 +447,7 @@ restored byte for byte: contacts.csv, patient.json, config/.env
 
 ```
 
-## 7. A zip archive[#](#a-zip-archive "Link to this heading")
+## 7. A zip archive
 
 Members are handled like files. A member whose name climbs out of the archive
 is refused, a nested archive is not opened, and the output is deterministic.
@@ -472,7 +472,7 @@ written: ['contacts.csv', 'records/patient.json']
 
 ```
 
-## 8. With the corpus submodule[#](#with-the-corpus-submodule "Link to this heading")
+## 8. With the corpus submodule
 
 [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") reads documents; cleanprompt makes them safe before
 they are embedded, indexed or prompted. Either works without the other.
@@ -500,7 +500,7 @@ Seen today. MRN: [MRN-1]. {'patient_name': '[PERSON-1]'}
 
 ```
 
-## 9. The same from the command line[#](#the-same-from-the-command-line "Link to this heading")
+## 9. The same from the command line
 
 `packs` lists and checks definitions; `batch` encodes a folder or a zip
 and writes the vault that `batch --decode` and `decode` read.
@@ -558,7 +558,7 @@ $ cleanprompt batch <workspace>/cli-safe --decode --out <workspace>/cli-back
 
 ```
 
-## 10. Cleanup[#](#cleanup "Link to this heading")
+## 10. Cleanup
 
 ```
 os.environ.pop("CLEANPROMPT_VAULT", None)
@@ -573,7 +573,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 2.011 seconds)
+**Total running time of the script:** (0 minutes 2.011 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_packs_formats_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_packs_formats_script.ipynb)
 
@@ -583,7 +583,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_packs_formats_script.zip`](../../_downloads/3f8d27b2810219ac91719e58edcf09e2/plot_cleanprompt_packs_formats_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_guard_agents_script_thumb.png)
 

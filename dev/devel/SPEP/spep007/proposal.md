@@ -1,4 +1,4 @@
-# SPEP007: No standard-library name newer than the Python floor[#](#spep007-no-standard-library-name-newer-than-the-python-floor "Link to this heading")
+# SPEP007: No standard-library name newer than the Python floor
 
 Status:
 :   Completed
@@ -9,12 +9,12 @@ Type:
 Created:
 :   2026-12-05
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Completed****. Records: `maintenances/_repo/_maintenance/history/floor_stdlib_names.md`;
+**Completed**. Records: `maintenances/_repo/_maintenance/history/floor_stdlib_names.md`;
 PR 1090.
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 A module must import on every Python its distribution declares. Names the
 standard library gained later (`typing.Self` in 3.11, `tomllib` in 3.11,
@@ -22,9 +22,9 @@ standard library gained later (`typing.Self` in 3.11, `tomllib` in 3.11,
 `TYPE_CHECKING`, in a `try` that catches `ImportError`, inside a
 function, or behind a `sys.version_info` gate.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Real case.**** On Python 3.10, `scikitplot.utils` did not import:
+**Real case.** On Python 3.10, `scikitplot.utils` did not import:
 `utils/_time.py` imported `typing.Self` (3.11) at module level. Every module
 that imported `scikitplot.utils` failed with it, although no test on the
 project’s newest Python could see the problem.
@@ -38,26 +38,26 @@ if TYPE_CHECKING:            # never executed at run time
 
 ```
 
-****Design.**** `tools/maint_tools/sweep_static.py` category
+**Design.** `tools/maint_tools/sweep_static.py` category
 `floor-stdlib-name`: a table `STDLIB_SINCE` (module -> name -> version),
 extendable with `--stdlib-since FILE.json`; the guards above are recognised,
 so a correct import is never a finding. CI runs it with `--floor 3.10
 --fail-on floor-stdlib-name`.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 The category and its tests (3.8 and 3.13; 7 of 7 mutations caught); the seven
 places it found, fixed; imports of the fixed modules verified on 3.8, 3.9 and
 3.10.
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 None. Distributions that need a newer Python declare it
 (`Requires-Python`); the gate uses the floor CI enforces.
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **Only test on old Pythons**: needed too ([SPEP006: NumPy-floor lanes: the oldest and newest NumPy per Python](../spep006/proposal.html#spep-006)), but the static
+* *Only test on old Pythons*: needed too ([SPEP006: NumPy-floor lanes: the oldest and newest NumPy per Python](../spep006/proposal.html#spep-006)), but the static
   gate catches a new name in a pull request before any lane runs.
-* **Raise the floor**: a decision per distribution, not a fix for an accidental
+* *Raise the floor*: a decision per distribution, not a fix for an accidental
   import.

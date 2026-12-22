@@ -26,7 +26,7 @@
     },
     "grep": {
       "wasm": true,
-      "build_string": "h84152e7_1",
+      "build_string": "h84152e7_2",
       "platform": "emscripten-wasm32",
       "version": "3.12",
       "channel": "https://prefix.dev/emscripten-forge/6x",
@@ -50,7 +50,7 @@
     },
     "sed": {
       "wasm": true,
-      "build_string": "hbf2ed24_1",
+      "build_string": "hbf2ed24_2",
       "platform": "emscripten-wasm32",
       "version": "4.10",
       "channel": "https://prefix.dev/emscripten-forge/6x",

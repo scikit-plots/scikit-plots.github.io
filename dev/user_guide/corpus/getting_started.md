@@ -1,6 +1,6 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
-## Installation philosophy[#](#installation-philosophy "Link to this heading")
+## Installation philosophy
 
 The core Corpus import does not need every media, NLP, OCR, ASR or vector
 backend. Install only the capabilities needed by your workload. Optional
@@ -24,7 +24,7 @@ result = builder.build("notes.txt")
 `filter_kwargs` is applied by the builder’s central filter factory and is
 shared by the readers it creates.
 
-## Immutable configuration[#](#immutable-configuration "Link to this heading")
+## Immutable configuration
 
 Use [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") when configuration should be reusable before any
 source is opened:
@@ -45,7 +45,7 @@ print(base.diff(strict))
 `FluentCorpus` does not make call order into execution order. The plan remains
 data until it is materialized and run.
 
-## Capability preflight[#](#capability-preflight "Link to this heading")
+## Capability preflight
 
 Package presence is only the first question for optional backends. A wrapper can
 be installed while a model, NLTK corpus, executable or other asset is absent.

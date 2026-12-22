@@ -1,4 +1,4 @@
-# My tags: level: beginner[#](#my-tags-level-beginner "Link to this heading")
+# My tags: level: beginner
 
 With this tag
 

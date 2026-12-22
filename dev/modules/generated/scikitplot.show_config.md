@@ -1,27 +1,26 @@
-# show\_config[#](#show-config "Link to this heading")
+# show\_config
 
-scikitplot.show\_config(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/config/__config__.py#L189)[#](#scikitplot.show_config "Link to this definition")
+scikitplot.show\_config(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/config/__config__.py#L189)
 :   Show libraries and system information on which SciPy was built
     and is being used
 
     Parameters:
-    :   ****mode****{`'stdout'`, `'dicts'`}, optional.
+    :   **mode**{`'stdout'`, `'dicts'`}, optional.
         :   Indicates how to display the config information.
             `'stdout'` prints to console, `'dicts'` returns a dictionary
             of the configuration.
 
     Returns:
-    :   ****out****{`dict`, `None`}
+    :   **out**{`dict`, `None`}
         :   If mode is `'dicts'`, a dict is returned, else None
 
-    Notes
+    **Notes**
 
     1. The `'stdout'` mode will give more readable
        output if `pyyaml` is installed
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot
     >>> scikitplot.show_config()
@@ -94,6 +93,3 @@ scikitplot.show\_config(**mode='stdout'**)[[source]](https://github.com/scikit-p
 
 
     ```
-    Go BackOpen In Tab
-
-Make live

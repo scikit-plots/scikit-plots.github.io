@@ -1,6 +1,6 @@
-# FATAL[#](#fatal "Link to this heading")
+# FATAL
 
-scikitplot.logging.FATAL = 50[#](#scikitplot.logging.FATAL "Link to this definition")
+scikitplot.logging.FATAL = 50
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

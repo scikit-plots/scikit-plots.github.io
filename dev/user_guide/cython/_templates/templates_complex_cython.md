@@ -1,6 +1,6 @@
-# complex\_cython[#](#complex-cython "Link to this heading")
+# complex\_cython
 
-## Complex: C++ vector[#](#complex-c-vector "Link to this heading")
+## Complex: C++ vector
 
 C++ std::vector integration.
 
@@ -29,7 +29,7 @@ def sum_ints(list xs):
 
 ```
 
-## In-place clip[#](#in-place-clip "Link to this heading")
+## In-place clip
 
 Fast clip on a memoryview with boundscheck disabled.
 
@@ -50,7 +50,7 @@ def clip_inplace(double[:] x, double lo, double hi):
 
 ```
 
-## nogil sum of squares[#](#nogil-sum-of-squares "Link to this heading")
+## nogil sum of squares
 
 ```
 # cython: language_level=3
@@ -67,7 +67,7 @@ cpdef double sum_squares(int n):
 
 ```
 
-## nogil sum of squares[#](#id1 "Link to this heading")
+## nogil sum of squares
 
 ```
 # cython: language_level=3
@@ -84,7 +84,7 @@ cpdef double sum_squares(int n):
 
 ```
 
-## nogil sum of squares[#](#id2 "Link to this heading")
+## nogil sum of squares
 
 ```
 # cython: language_level=3
@@ -101,7 +101,7 @@ cpdef double sum_squares(int n):
 
 ```
 
-## Popcount uint64[#](#popcount-uint64 "Link to this heading")
+## Popcount uint64
 
 ```
 # cython: language_level=3

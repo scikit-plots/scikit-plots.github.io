@@ -1,6 +1,6 @@
-# basic\_python[#](#basic-python "Link to this heading")
+# basic\_python
 
-## Basic: square[#](#basic-square "Link to this heading")
+## Basic: square
 
 Pure Python function example.
 
@@ -19,7 +19,7 @@ def square(n: int) -> int:
 
 ```
 
-## Add floats (Python)[#](#add-floats-python "Link to this heading")
+## Add floats (Python)
 
 ```
 """Add two floats (pure Python)."""
@@ -30,7 +30,7 @@ def add(a: float, b: float) -> float:
 
 ```
 
-## Toggle bool (Python)[#](#toggle-bool-python "Link to this heading")
+## Toggle bool (Python)
 
 ```
 """Toggle a boolean (pure Python)."""
@@ -41,7 +41,7 @@ def toggle(flag: bool) -> bool:
 
 ```
 
-## Repeat string (Python)[#](#repeat-string-python "Link to this heading")
+## Repeat string (Python)
 
 ```
 """Repeat a string (pure Python)."""
@@ -54,7 +54,7 @@ def repeat(s: str, n: int) -> str:
 
 ```
 
-## Dot product on sequences (Python)[#](#dot-product-on-sequences-python "Link to this heading")
+## Dot product on sequences (Python)
 
 ```
 """Dot product on sequences (pure Python)."""

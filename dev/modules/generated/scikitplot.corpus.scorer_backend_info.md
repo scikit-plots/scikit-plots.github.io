@@ -1,20 +1,18 @@
-# scorer\_backend\_info[#](#scorer-backend-info "Link to this heading")
+# scorer\_backend\_info
 
-scikitplot.corpus.scorer\_backend\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_scorer.py#L391)[#](#scikitplot.corpus.scorer_backend_info "Link to this definition")
+scikitplot.corpus.scorer\_backend\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L391)
 :   Report which base class corpus scorers use in this process.
 
     Returns:
     :   ScorerBackendInfo
 
     Return type:
-    :   [**ScorerBackendInfo**](scikitplot.corpus.ScorerBackendInfo.html#scikitplot.corpus.ScorerBackendInfo "scikitplot.corpus._metrics._scorer.ScorerBackendInfo")
+    :   [*ScorerBackendInfo*](scikitplot.corpus.ScorerBackendInfo.html#scikitplot.corpus.ScorerBackendInfo "scikitplot.corpus._metrics._scorer.ScorerBackendInfo")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> scorer_backend_info().base in {"sklearn", "vendored"}
     True
 
     ```
-    Go BackOpen In Tab

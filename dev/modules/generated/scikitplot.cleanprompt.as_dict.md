@@ -1,10 +1,10 @@
-# as\_dict[#](#as-dict "Link to this heading")
+# as\_dict
 
-scikitplot.cleanprompt.as\_dict(**obj**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_types.py#L329)[#](#scikitplot.cleanprompt.as_dict "Link to this definition")
+scikitplot.cleanprompt.as\_dict(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L329)
 :   Return a JSON-safe, secret-free dictionary for a result object.
 
     Parameters:
-    :   ****obj****RedactionResult or RestorationResult or Stats
+    :   **obj**RedactionResult or RestorationResult or Stats
         :   The value to describe.
 
     Returns:
@@ -17,19 +17,19 @@ scikitplot.cleanprompt.as\_dict(**obj**)[[source]](https://github.com/scikit-plo
         :   If `obj` is not one of the supported result types.
 
     Parameters:
-    :   ****obj**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   **obj** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** This is the only sanctioned serializer for results.
+    **Developer notes.** This is the only sanctioned serializer for results.
     [`dataclasses.asdict`](https://docs.python.org/3/library/dataclasses.html#dataclasses.asdict "(in Python v3.15)") would walk into [`Entry.original`](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry.original "scikitplot.cleanprompt.Entry.original") and emit
     the secrets, which is exactly the mistake that made the upstream web tier
     ship personal data to the browser.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_python_api_script_thumb.png)
 

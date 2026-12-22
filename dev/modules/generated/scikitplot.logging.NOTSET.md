@@ -1,6 +1,6 @@
-# NOTSET[#](#notset "Link to this heading")
+# NOTSET
 
-scikitplot.logging.NOTSET = 0[#](#scikitplot.logging.NOTSET "Link to this definition")
+scikitplot.logging.NOTSET = 0
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

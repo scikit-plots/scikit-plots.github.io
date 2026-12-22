@@ -1,6 +1,6 @@
-# FitnessFunc[#](#fitnessfunc "Link to this heading")
+# FitnessFunc
 
-class scikitplot.stats.FitnessFunc(**p0=0.05**, **gamma=None**, **ncp\_prior=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L193)[#](#scikitplot.stats.FitnessFunc "Link to this definition")
+class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L193)
 :   Base class for bayesian blocks fitness functions.
 
     Derived classes should overload the following method:
@@ -31,7 +31,7 @@ class scikitplot.stats.FitnessFunc(**p0=0.05**, **gamma=None**, **ncp\_prior=Non
     For examples of implemented fitness functions, see [`Events`](scikitplot.stats.Events.html#scikitplot.stats.Events "scikitplot.stats.Events"),
     [`RegularEvents`](scikitplot.stats.RegularEvents.html#scikitplot.stats.RegularEvents "scikitplot.stats.RegularEvents"), and [`PointMeasures`](scikitplot.stats.PointMeasures.html#scikitplot.stats.PointMeasures "scikitplot.stats.PointMeasures").
 
-    References
+    **References**
 
     [1]
     ([1](#id1),[2](#id2))
@@ -40,48 +40,48 @@ class scikitplot.stats.FitnessFunc(**p0=0.05**, **gamma=None**, **ncp\_prior=Non
     [https://ui.adsabs.harvard.edu/abs/2013ApJ…764..167S](https://ui.adsabs.harvard.edu/abs/2013ApJ...764..167S)
 
     Parameters:
-    :   * ****p0**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****gamma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****ncp\_prior**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **p0** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **gamma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **ncp\_prior** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
-    compute\_ncp\_prior(**N**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)[#](#scikitplot.stats.FitnessFunc.compute_ncp_prior "Link to this definition")
+    compute\_ncp\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)
     :   If `ncp_prior` is not explicitly defined, compute it from `gamma`
         or `p0`.
 
         Parameters:
-        :   ****N**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **N** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    fit(**t**, **x=None**, **sigma=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)[#](#scikitplot.stats.FitnessFunc.fit "Link to this definition")
+    fit(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)
     :   Fit the Bayesian Blocks model given the specified fitness function.
 
         Parameters:
-        :   ****t****array-like
+        :   **t**array-like
             :   data times (one dimensional, length N)
 
-            ****x****array-like, optional
+            **x**array-like, optional
             :   data values
 
-            ****sigma****array-like or float, optional
+            **sigma**array-like or float, optional
             :   data errors
 
         Returns:
-        :   ****edges****ndarray
+        :   **edges**ndarray
             :   array containing the (M+1) edges defining the M optimal bins
 
         Parameters:
-        :   * ****t**** (**ArrayLike**)
-            * ****x**** (**ArrayLike** **|** **None**)
-            * ****sigma**** (**ArrayLike** **|** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+        :   * **t** (*ArrayLike*)
+            * **x** (*ArrayLike* *|* *None*)
+            * **sigma** (*ArrayLike* *|* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    fitness(**\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L311)[#](#scikitplot.stats.FitnessFunc.fitness "Link to this definition")
+    fitness(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L311)
 
-    p0\_prior(**N**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)[#](#scikitplot.stats.FitnessFunc.p0_prior "Link to this definition")
+    p0\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)
     :   Empirical prior, parametrized by the false alarm probability `p0`.
 
         See eq. 21 in Scargle (2013).
@@ -91,32 +91,32 @@ class scikitplot.stats.FitnessFunc(**p0=0.05**, **gamma=None**, **ncp\_prior=Non
         from <https://arxiv.org/abs/1304.2818>
 
         Parameters:
-        :   ****N**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **N** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    validate\_input(**t**, **x=None**, **sigma=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L240)[#](#scikitplot.stats.FitnessFunc.validate_input "Link to this definition")
+    validate\_input(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L240)
     :   Validate inputs to the model.
 
         Parameters:
-        :   ****t****array-like
+        :   **t**array-like
             :   times of observations
 
-            ****x****array-like, optional
+            **x**array-like, optional
             :   values observed at each time
 
-            ****sigma****float or array-like, optional
+            **sigma**float or array-like, optional
             :   errors in values x
 
         Returns:
-        :   ****t, x, sigma****array-like, float
+        :   **t, x, sigma**array-like, float
             :   validated and perhaps modified versions of inputs
 
         Parameters:
-        :   * ****t**** (**ArrayLike**)
-            * ****x**** (**ArrayLike** **|** **None**)
-            * ****sigma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **ArrayLike** **|** **None**)
+        :   * **t** (*ArrayLike*)
+            * **x** (*ArrayLike* *|* *None*)
+            * **sigma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *ArrayLike* *|* *None*)
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")], NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")], NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]]

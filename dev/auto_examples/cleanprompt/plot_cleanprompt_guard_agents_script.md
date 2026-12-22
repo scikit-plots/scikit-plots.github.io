@@ -2,12 +2,12 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-guard-agents-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt as a Gate: Any Model, Any Agent, Nothing Private Leaves[#](#cleanprompt-as-a-gate-any-model-any-agent-nothing-private-leaves "Link to this heading")
+# Cleanprompt as a Gate: Any Model, Any Agent, Nothing Private Leaves
 
 Whatever model you use — a hosted chat API, a local model, an agent framework,
-a command-line client — the privacy question is the same: **what text leaves
-this machine?** [`Guard`](../../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") answers it in one place. Everything outgoing is
-encoded and then ****checked****; everything incoming is decoded, including
+a command-line client — the privacy question is the same: *what text leaves
+this machine?* [`Guard`](../../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") answers it in one place. Everything outgoing is
+encoded and then **checked**; everything incoming is decoded, including
 streamed replies and the arguments of tool calls.
 
 ```
@@ -57,7 +57,7 @@ def fake_model(prompt: str) -> str:
 
 ```
 
-## 1. One prompt, one function[#](#one-prompt-one-function "Link to this heading")
+## 1. One prompt, one function
 
 `ask` encodes, checks, calls your function with the safe text, and decodes
 the answer. The model saw placeholders; you read the real values.
@@ -77,7 +77,7 @@ you read  : Drafted a reply to ann@example.com.
 
 ```
 
-## 2. A value hidden once stays hidden[#](#a-value-hidden-once-stays-hidden "Link to this heading")
+## 2. A value hidden once stays hidden
 
 A name found in a record’s `name` column has no pattern of its own. With
 `remember` (on by default) it is hidden wherever it recurs — here in a
@@ -96,7 +96,7 @@ Is [PERSON-1] the caller on [PHONE-1]?
 
 The check before sending is independent of encoding: it searches the finished
 text for the removed values themselves. Turn `remember` off and the same
-question is **refused** — before any function is called.
+question is *refused* — before any function is called.
 
 ```
 strict = FluentCleanPrompt().remember(False).guard()
@@ -115,7 +115,7 @@ refused: refused to send: 1 removed value(s) of kind PERSON still occur in the o
 
 ```
 
-## 3. Chat messages[#](#chat-messages "Link to this heading")
+## 3. Chat messages
 
 Every message is guarded — the system prompt and earlier turns included —
 and a content part that cannot be inspected (an image) is refused rather than
@@ -146,7 +146,7 @@ you read  : Summary sent to ann@example.com
 
 ```
 
-## 4. An agent calling tools, with least privilege[#](#an-agent-calling-tools-with-least-privilege "Link to this heading")
+## 4. An agent calling tools, with least privilege
 
 The model writes tool arguments with placeholders; you decode them locally,
 run the tool with the real values, and hide its result again before the
@@ -193,7 +193,7 @@ refused: refused a tool call: its arguments name 1 value(s) of kind CREDIT_CARD,
 
 ```
 
-## 5. Streaming replies[#](#streaming-replies "Link to this heading")
+## 5. Streaming replies
 
 A label can arrive split across chunks (`[EMA` | `IL-1]`). The stream
 decoder emits only what is certain and holds back a possible label, so what
@@ -214,7 +214,7 @@ chunks out: ['Sen', 't t', 'o ', '', '', 'ann@example.com ', 'and', ' ', '', '',
 
 ```
 
-## 6. Any command-line model[#](#any-command-line-model "Link to this heading")
+## 6. Any command-line model
 
 `ask --via` pipes the guarded prompt to a command’s standard input and
 decodes its output as it streams — `ollama run llama3`, `llm -m ...` or
@@ -240,7 +240,7 @@ Got: Call ann@example.com
 
 ```
 
-## 7. Logs record what left, never what was removed[#](#logs-record-what-left-never-what-was-removed "Link to this heading")
+## 7. Logs record what left, never what was removed
 
 Audit events carry counts, kinds, the plan’s fingerprint and a digest of the
 output. And while a guard holds values, any record from this submodule that
@@ -269,7 +269,7 @@ configure_logging("warning", stream=io.StringIO())
 
 ```
 
-## 8. The same rules, for an AI assistant[#](#the-same-rules-for-an-ai-assistant "Link to this heading")
+## 8. The same rules, for an AI assistant
 
 `skill` prints an instruction file an agent can load: encode before anything
 leaves, decode what comes back, stop on a refusal. `--write DIR` installs it.
@@ -287,10 +287,10 @@ description: Keep personal data, secrets and identifiers on this machine. Use be
 
 ```
 
-## 9. Any MCP agent, without code[#](#any-mcp-agent-without-code "Link to this heading")
+## 9. Any MCP agent, without code
 
 `cleanprompt mcp` is a standard-library MCP server. The agent reads files
-**through** it and gets encoded text; it writes with placeholders and the
+*through* it and gets encoded text; it writes with placeholders and the
 values are restored on disk. No tool returns a value, because in MCP every
 tool result goes to the model. Here the “agent” is two JSON-RPC lines.
 
@@ -325,7 +325,7 @@ on disk        : Dear Marion Holt, we wrote to ann@example.com.
 
 ```
 
-## 10. A plan the team pins[#](#a-plan-the-team-pins "Link to this heading")
+## 10. A plan the team pins
 
 `plan --write` saves the packs and rules with a fingerprint of what they
 resolve to; every `--plan` run is refused if a pack changed since.
@@ -351,7 +351,7 @@ status: ok
 
 ```
 
-## 11. Look at a folder before any of it leaves[#](#look-at-a-folder-before-any-of-it-leaves "Link to this heading")
+## 11. Look at a folder before any of it leaves
 
 `batch --dry-run` runs the real folder walk with nowhere to write: per
 file, the status `batch` would give it and how many values of each kind it
@@ -379,7 +379,7 @@ kinds: {'EMAIL': 2, 'PERSON': 2} | exit status: 0
 
 ```
 
-## 12. Asynchronous clients, and threads[#](#asynchronous-clients-and-threads "Link to this heading")
+## 12. Asynchronous clients, and threads
 
 Most current SDKs and agent frameworks are `async`. `aask`, `achat` and
 `adecode_stream` are the same gate for them, and a guard can be shared by
@@ -424,7 +424,7 @@ streamed back: Contact user2@example.com
 
 ```
 
-## 13. Cleanup[#](#cleanup "Link to this heading")
+## 13. Cleanup
 
 ```
 os.environ.pop("CLEANPROMPT_VAULT", None)
@@ -439,7 +439,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 3.039 seconds)
+**Total running time of the script:** (0 minutes 3.039 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_guard_agents_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_guard_agents_script.ipynb)
 
@@ -449,7 +449,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_guard_agents_script.zip`](../../_downloads/5cef299d867445a1e03e96db5bba198e/plot_cleanprompt_guard_agents_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_basics_script_thumb.png)
 

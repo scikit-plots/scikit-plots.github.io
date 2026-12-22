@@ -2,21 +2,21 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-notebooks-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data[#](#cleanprompt-for-notebooks-sending-an-analysis-without-sending-the-data "Link to this heading")
+# Cleanprompt for Notebooks: Sending an Analysis Without Sending the Data
 
 A notebook is not prose, and what leaks out of one is not what leaks out of a
 paragraph. Three classes run through every stage of a project — exploration,
 analytics, modelling, model analysis — and none is reachable by matching
 patterns in text:
 
-****Identifiers, not values.**** `customer_ssn` contains no social-security
+**Identifiers, not values.** `customer_ssn` contains no social-security
 number. It discloses that the dataset does, which is often the more sensitive
 fact.
 
-****Structure, not content.**** `/home/marion.holt/work/acme-churn/` names a
+**Structure, not content.** `/home/marion.holt/work/acme-churn/` names a
 person and a client project in nine tokens, none of which any pattern matches.
 
-****Rendered data.**** The code can be spotless while the **output** beneath it holds
+**Rendered data.** The code can be spotless while the *output* beneath it holds
 two hundred real rows. This is the leak people are least aware of, because they
 are reading the code.
 
@@ -33,7 +33,7 @@ df['customer_ssn']      →  an identifier, not a feature at all
 
 Replace those four with `[COLUMN-1..4]` and the information the advice depends
 on is exactly the information that was removed. So the stand-in keeps the
-****role**** and discards the name — `id_1`, `amount_1`, `date_1`,
+**role** and discards the name — `id_1`, `amount_1`, `date_1`,
 `category_1` — and “drop `id_1`, log-transform `amount_1`, one-hot
 `category_1`” decodes back into your own column names.
 
@@ -95,7 +95,7 @@ def run(*arguments: str, limit: int = 0):
 
 ```
 
-## 1. A notebook with the leaks that actually occur[#](#a-notebook-with-the-leaks-that-actually-occur "Link to this heading")
+## 1. A notebook with the leaks that actually occur
 
 Built here rather than shipped, so you can see exactly what goes in: a
 markdown cell naming the client, a load from a production path, a rendered
@@ -207,7 +207,7 @@ notebook written: churn.ipynb - 2485 bytes
 
 ```
 
-## 2. What the prose pipeline alone would find[#](#what-the-prose-pipeline-alone-would-find "Link to this heading")
+## 2. What the prose pipeline alone would find
 
 Worth seeing before the fix, because the failure is not that it finds
 nothing — it finds three things and reports success.
@@ -232,7 +232,7 @@ The two real values in the rendered table are caught, and an address. The
 column names, the production path, the analyst’s home directory, the segment
 names and the figure all go to the model, and nothing says so.
 
-## 3. Reading it as a notebook instead[#](#reading-it-as-a-notebook-instead "Link to this heading")
+## 3. Reading it as a notebook instead
 
 `--as` is inferred from the suffix, so in practice you type neither of
 these. `--infer-roles` is the one worth typing: without it a column becomes
@@ -283,7 +283,7 @@ that matter:
 * anything beginning `NOT hidden` or `NOT read` — the two places where a
   column can exist and not be protected.
 
-## 4. What the model receives[#](#what-the-model-receives "Link to this heading")
+## 4. What the model receives
 
 ```
 redacted = json.loads(clean.read_text(encoding="utf-8"))
@@ -324,24 +324,24 @@ plt.title('Acme drivers — score_1 dominates')
 
 Four things in that output are worth naming.
 
-The ****code still reads as code****. `df[['id_1', 'amount_1', 'date_1',
+The **code still reads as code**. `df[['id_1', 'amount_1', 'date_1',
 'category_1', 'score_1', 'flag_1']]` is something a model can work with.
 
 `X.acct_balance` became `X.amount_…` even though attribute access is
-deliberately **not** used to discover a column. Discovery is conservative and
+deliberately *not* used to discover a column. Discovery is conservative and
 works only from unambiguous positions; rewriting, once the name is known,
 covers every occurrence. Collapsing the two would either miss columns or
 corrupt code.
 
-The ****rendered outputs are gone****, not filtered. An output is not a
-description of the data, it **is** the data, and parsing inside a pandas repr
+The **rendered outputs are gone**, not filtered. An output is not a
+description of the data, it *is* the data, and parsing inside a pandas repr
 means a silent leak every time the repr changes. The figure is gone for the
 same reason: a chart of real data shows real axis labels.
 
-The ****structure survived****. `output_type`, `execution_count` and the cell
+The **structure survived**. `output_type`, `execution_count` and the cell
 ids are byte-identical, so the file still opens.
 
-## 5. The payoff: a reply, decoded[#](#the-payoff-a-reply-decoded "Link to this heading")
+## 5. The payoff: a reply, decoded
 
 Paste the clean notebook into any chat. The answer comes back in stand-ins,
 and `decode` turns it into your own schema — including code the model wrote
@@ -383,7 +383,7 @@ That is the property the whole design is for. The advice is specific and
 correct, the code is pasteable, and the model never saw a column name, a
 path, a row or a figure.
 
-## 6. Everything is restorable, exactly[#](#everything-is-restorable-exactly "Link to this heading")
+## 6. Everything is restorable, exactly
 
 The notebook itself round-trips byte for byte, which is what makes it safe to
 work on the redacted copy and put the values back at the end.
@@ -408,7 +408,7 @@ notebook round trip exact: True
 
 ```
 
-## 7. What is still not hidden, and why[#](#what-is-still-not-hidden-and-why "Link to this heading")
+## 7. What is still not hidden, and why
 
 One thing survives on purpose, and the report says so every time.
 
@@ -465,7 +465,7 @@ with --hide Acme, 'Acme' survives: False
 
 ```
 
-## 8. Declaring what inference cannot know[#](#declaring-what-inference-cannot-know "Link to this heading")
+## 8. Declaring what inference cannot know
 
 `--infer-roles` reads names, and a name is not evidence of a type. Where it
 matters, say so: a declared role always wins and is reported as `declared`
@@ -498,7 +498,7 @@ target column reads as: True
 
 ```
 
-## 9. A module, and any other stage[#](#a-module-and-any-other-stage "Link to this heading")
+## 9. A module, and any other stage
 
 The same pipeline reads a `.py` file, so a feature builder, a training
 script or a scoring job goes through unchanged.
@@ -557,7 +557,7 @@ it was bound to — possibly several cells earlier. Without that, a module
 written the way careful people write them would leak every column it
 declared at the top.
 
-## 10. Cleanup[#](#cleanup "Link to this heading")
+## 10. Cleanup
 
 ```
 run("forget", "--force")
@@ -580,7 +580,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 5.373 seconds)
+**Total running time of the script:** (0 minutes 5.373 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_notebooks_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_notebooks_script.ipynb)
 
@@ -590,7 +590,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_notebooks_script.zip`](../../_downloads/f947abe994a04d345cbd157011a369a1/plot_cleanprompt_notebooks_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_cli_usage_script_thumb.png)
 

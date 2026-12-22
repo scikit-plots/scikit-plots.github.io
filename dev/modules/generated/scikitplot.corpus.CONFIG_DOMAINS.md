@@ -1,6 +1,6 @@
-# CONFIG\_DOMAINS[#](#config-domains "Link to this heading")
+# CONFIG\_DOMAINS
 
-scikitplot.corpus.CONFIG\_DOMAINS = ('source', 'reader', 'identity', 'normalizer', 'chunker', 'filter', 'enricher', 'embedder', 'storage', 'index', 'retrieval', 'export')[#](#scikitplot.corpus.CONFIG_DOMAINS "Link to this definition")
+scikitplot.corpus.CONFIG\_DOMAINS = ('source', 'reader', 'identity', 'normalizer', 'chunker', 'filter', 'enricher', 'embedder', 'storage', 'index', 'retrieval', 'export')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.
@@ -8,7 +8,7 @@ scikitplot.corpus.CONFIG\_DOMAINS = ('source', 'reader', 'identity', 'normalizer
 
     If the argument is a tuple, the return value is the same object.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_corpus_script_thumb.png)
 

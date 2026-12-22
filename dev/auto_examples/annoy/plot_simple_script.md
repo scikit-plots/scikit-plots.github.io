@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-simple-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Simple annoy.AnnoyIndex with examples[#](#simple-annoy-annoyindex-with-examples "Link to this heading")
+# Simple annoy.AnnoyIndex with examples
 
 An example showing the [`AnnoyIndex`](../../modules/generated/scikitplot.annoy.AnnoyIndex.html#scikitplot.annoy.AnnoyIndex "scikitplot.annoy.AnnoyIndex") class.
 
@@ -69,7 +69,7 @@ plot(idx)
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.050 seconds)
+**Total running time of the script:** (0 minutes 0.050 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_simple_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_simple_script.ipynb)
 
@@ -79,7 +79,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [pl
 
 [`Download zipped: plot_simple_script.zip`](../../_downloads/0ef812ca29113f7330ebeb16c3ad7a4e/plot_simple_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_mmap_script_thumb.png)
 

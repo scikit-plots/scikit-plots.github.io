@@ -1,9 +1,9 @@
-# [Development Workflow Guidelines](#id2)[#](#development-workflow-guidelines "Link to this heading")
+# [Development Workflow Guidelines](#id2)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 
-## [Workflow summary](#id3)[#](#workflow-summary "Link to this heading")
+## [Workflow summary](#id3)
 
 To keep your work well organized, with readable history, and in turn make it
 easier for project maintainers (that might be you) to see what you’ve done, and
@@ -11,7 +11,7 @@ why you did it, we recommend the following:
 
 * Don’t make changes in your local `main` branch!
 * Before starting a new set of changes, fetch all changes from
-  `upstream/main`, and start a new **feature branch** from that.
+  `upstream/main`, and start a new *feature branch* from that.
 * Make a new branch for each feature or bug fix — “one task, one branch”.
 * Name your branch for the purpose of the changes - e.g.
   `bugfix-for-issue-14` or `refactor-database-code`.
@@ -21,7 +21,7 @@ why you did it, we recommend the following:
   scikit-plots developers can give feedback and eventually include your suggested
   code into the `main` branch.
 
-### Overview[#](#overview "Link to this heading")
+### Overview
 
 After [setting up a development environment](guide_devel_setup.html#installing-for-devs), the typical
 workflow is:
@@ -32,7 +32,7 @@ workflow is:
    git fetch upstream/main
 
    ```
-2. Start a new **feature branch** from `upstream/main`:
+2. Start a new *feature branch* from `upstream/main`:
 
    ```
    git checkout -b my-feature upstream/main
@@ -52,7 +52,7 @@ workflow is:
 
    ```
 
-## [Update the `main` branch](#id4)[#](#update-the-main-branch "Link to this heading")
+## [Update the `main` branch](#id4)
 
 First make sure you have followed [Development Setup Guidelines](guide_devel_setup.html#installing-for-devs).
 
@@ -66,7 +66,7 @@ git fetch upstream
 This will pull down any commits you don’t have, and set the remote branches to
 point to the right commit.
 
-## [Make a new feature branch](#id5)[#](#make-a-new-feature-branch "Link to this heading")
+## [Make a new feature branch](#id5)
 
 When you are ready to make some changes to the code, you should start a new
 branch. Branches that are for a collection of related edits are often called
@@ -107,7 +107,7 @@ git push origin my-new-feature
 
 ```
 
-## [The editing workflow](#id6)[#](#the-editing-workflow "Link to this heading")
+## [The editing workflow](#id6)
 
 1. Make some changes
 2. Save the changes
@@ -131,7 +131,7 @@ git push origin my-new-feature
    ```
 4. Check what the actual changes are with `git diff`.
 5. Add any new files to version control `git add new_file_name`.
-6. To commit ****all**** modified files into the local copy of your repo, type:
+6. To commit **all** modified files into the local copy of your repo, type:
 
    ```
    git commit -am 'A commit message'
@@ -146,7 +146,7 @@ git push origin my-new-feature
 7. To push the changes up to your forked repo on GitHub, do a `git
    push`.
 
-## [Verify your changes](#id7)[#](#verify-your-changes "Link to this heading")
+## [Verify your changes](#id7)
 
 Check that your change does what you intend. For code changes:
 
@@ -163,12 +163,12 @@ it renders how you intended and that any new links work correctly. See
 This is also a good time to look through the [Summary for pull request authors](guide_pr.html#pr-author-guidelines) and
 address as many of the relevant points as you can.
 
-## [Open a pull request](#id8)[#](#open-a-pull-request "Link to this heading")
+## [Open a pull request](#id8)
 
 When you are ready to ask for someone to review your code and consider a merge,
 [submit your Pull Request (PR)](https://docs.github.com/pull-requests).
 
-Go to the web page of **your fork** of the scikit-plots repo, and click
+Go to the web page of *your fork* of the scikit-plots repo, and click
 `Compare & pull request` to send your changes to the maintainers for review.
 The base repository is `scikit-plots/scikit-plots` and the base branch is
 generally `main`.
@@ -184,7 +184,7 @@ getting some preliminary code review.
 For more guidance on the mechanics of making a pull request, see GitHub’s
 [pull request tutorial](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork).
 
-## [Update a pull request](#id9)[#](#update-a-pull-request "Link to this heading")
+## [Update a pull request](#id9)
 
 When updating your pull request after making revisions, instead of adding new
 commits, please consider amending your initial commit(s) to keep the commit
@@ -214,9 +214,9 @@ git push
 
 ```
 
-## [Manage commit history](#id10)[#](#manage-commit-history "Link to this heading")
+## [Manage commit history](#id10)
 
-### Explore your repository[#](#explore-your-repository "Link to this heading")
+### Explore your repository
 
 To see a graphical representation of the repository branches and
 commits:
@@ -233,7 +233,7 @@ git log
 
 ```
 
-### Recover from mistakes[#](#recover-from-mistakes "Link to this heading")
+### Recover from mistakes
 
 Sometimes, you mess up merges or rebases. Luckily, in git it is
 relatively straightforward to recover from such mistakes.
@@ -269,7 +269,7 @@ git reset --hard cool-feature@{2}
 
 ```
 
-### Rewrite commit history[#](#rewrite-commit-history "Link to this heading")
+### Rewrite commit history
 
 > **Note**
 > Do this only for your own feature branches.
@@ -277,7 +277,7 @@ git reset --hard cool-feature@{2}
 Is there an embarrassing typo in a commit you made? Or perhaps you
 made several false starts you don’t want posterity to see.
 
-This can be done via **interactive rebasing**.
+This can be done via *interactive rebasing*.
 
 Suppose that the commit history looks like this:
 
@@ -370,10 +370,10 @@ and now, the history looks like this:
 If it went wrong, recovery is again possible as explained [above](#recovering-from-mess-up) or [Recovering from mess-ups](guide_git_resources.html#recovering-from-mess-up-git).
 
 If you have not yet pushed this branch to github, you can carry on as normal,
-however if you **have** already pushed this commit see [Push with force](#force-push) for how
+however if you *have* already pushed this commit see [Push with force](#force-push) for how
 to replace your already published commits with the new ones.
 
-### Rebase onto `upstream/main`[#](#rebase-onto-upstream-main "Link to this heading")
+### Rebase onto `upstream/main`
 
 Let’s say you thought of some work you’d like to do. You
 [Update the main branch](#update-mirror-main) and [Make a new feature branch](#make-feature-branch) called
@@ -448,10 +448,10 @@ page for some instructions at the end of the “Description” section. There is
 some related help on merging in the git user manual - see [resolving a merge](https://schacon.github.io/git/user-manual.html#resolving-a-merge).
 
 If you have not yet pushed this branch to github, you can carry on as normal,
-however if you **have** already pushed this commit see [Push with force](#force-push) for how
+however if you *have* already pushed this commit see [Push with force](#force-push) for how
 to replace your already published commits with the new ones.
 
-### Push with force[#](#push-with-force "Link to this heading")
+### Push with force
 
 If you have in some way re-written already pushed history (e.g. via
 [Rewrite commit history](#rewriting-commit-history) or [Rebase onto upstream/main](#rebase-on-main)) leaving you with
@@ -465,8 +465,8 @@ D---A---B---C origin/cool-feature
 ```
 
 where you have pushed the commits `A,B,C` to your fork on GitHub (under the
-remote name **origin**) but now have the commits `A'` and `E` on your local
-branch **cool-feature**. If you try to push the new commits to GitHub, it will
+remote name *origin*) but now have the commits `A'` and `E` on your local
+branch *cool-feature*. If you try to push the new commits to GitHub, it will
 fail and show an error that looks like
 
 ```
@@ -496,7 +496,7 @@ GitHub also adds the helpful suggestion to pull the remote changes and then try
 pushing again. In some cases, such as if you and a colleague are both
 committing and pushing to the same branch, this is a correct course of action.
 
-However, in the case of having intentionally re-written history, we **want** to
+However, in the case of having intentionally re-written history, we *want* to
 discard the commits on the remote and replace them with the new-and-improved
 versions from our local branch. In this case, what we want to do is
 
@@ -515,7 +515,7 @@ Be judicious with force-pushing. It is effectively re-writing published
 history, and if anyone has fetched the old commits, it will have a different view
 of history which can cause confusion.
 
-## [Automated tests](#id11)[#](#automated-tests "Link to this heading")
+## [Automated tests](#id11)
 
 Whenever a pull request is created or updated, various automated test tools
 will run on all supported platforms and versions of Python.
@@ -534,9 +534,9 @@ pull request.
 | Linting | [code style](guide_code.html#code-style) or [PEP8, as enforced by flake8](guide_code_style_write.html#code-style-write) | Errors are displayed as annotations on the pull request diff. |
 | MypyStubtest | [static type hints](guide_code_style_write.html#type-hints) | Errors are displayed as annotations on the pull request diff. |
 | CircleCI | [documentation build](guide_document_write.html#writing-rest-pages) | Search the CircleCI log for `WARNING`. |
-| GitHub ActionsAppVeyorAzure pipelines | [tests](https://docs.xarray.dev/en/stable/user-guide/testing.html#testing "(in xarray v2026.12.0)") | Search the log for `FAILURES`. Subsequent section should contain information on failed tests. On Azure, find the images as **artifacts** of the Azure job:1. Click **Details** on the check on the GitHub PR page.2. Click **View more details on Azure Pipelines** to go to Azure.3. On the overview page **artifacts** are listed in the section **Related**. |
+| GitHub ActionsAppVeyorAzure pipelines | [tests](https://docs.xarray.dev/en/stable/user-guide/testing.html#testing "(in xarray v2026.12.0)") | Search the log for `FAILURES`. Subsequent section should contain information on failed tests. On Azure, find the images as *artifacts* of the Azure job:1. Click *Details* on the check on the GitHub PR page.2. Click *View more details on Azure Pipelines* to go to Azure.3. On the overview page *artifacts* are listed in the section *Related*. |
 
-### Skip CI checks[#](#skip-ci-checks "Link to this heading")
+### Skip CI checks
 
 If you know only a subset of CI checks need to be run, you can skip unneeded CI checks
 on individual commits by including the following strings in the commit message:

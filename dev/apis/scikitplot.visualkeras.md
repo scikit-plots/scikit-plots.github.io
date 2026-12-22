@@ -1,4 +1,4 @@
-# scikitplot.visualkeras[#](#module-scikitplot.visualkeras "Link to this heading")
+# scikitplot.visualkeras
 
 Architecture diagrams of Keras models.
 
@@ -16,13 +16,13 @@ Each view takes an options object ([`LayeredOptions`](../modules/generated/sciki
 a named preset, and `to_file` saves the image. [`SpacingDummyLayer`](../modules/generated/scikitplot.visualkeras.SpacingDummyLayer.html#scikitplot.visualkeras.SpacingDummyLayer "scikitplot.visualkeras.SpacingDummyLayer")
 adds a visual gap between layers.
 
-Notes
+**Notes**
 
-****User notes.**** Pillow, NumPy and aggdraw are required; a Keras model needs
+**User notes.** Pillow, NumPy and aggdraw are required; a Keras model needs
 Keras or TensorFlow. Display the returned image with `image.show()`, or in
 Matplotlib with `plt.imshow(image)`.
 
-****Developer notes.**** The drawing code is upstream visualkeras, vendored
+**Developer notes.** The drawing code is upstream visualkeras, vendored
 unchanged apart from package-relative imports, `from __future__ import
 annotations`, the repository’s text rules and the patches under
 `tools/submodules/patches/visualkeras/` (one per upstream file, or a
@@ -30,9 +30,9 @@ folder of numbered parts for a large one). Refresh it with `make
 visualkeras` in `tools/`; `scikitplot/externals/_visualkeras/
 vendor.lock.json` records the commit. This module only re-exports it.
 
-****User guide.**** See the [Keras architecture visualization](../user_guide/visualkeras/index.html#visualkeras-index) section for further details.
+**User guide.** See the [Keras architecture visualization](../user_guide/visualkeras/index.html#visualkeras-index) section for further details.
 
-## Views[#](#views "Link to this heading")
+## Views
 
 |  |  |
 | --- | --- |
@@ -42,7 +42,7 @@ vendor.lock.json` records the commit. This module only re-exports it.
 | [`lenet_view`](../modules/generated/scikitplot.visualkeras.lenet_view.html#scikitplot.visualkeras.lenet_view "scikitplot.visualkeras.lenet_view") | Render a Keras model using a LeNet-style feature-map diagram. |
 | [`show`](../modules/generated/scikitplot.visualkeras.show.html#scikitplot.visualkeras.show "scikitplot.visualkeras.show") | Render a model visualization using a selected renderer. |
 
-## Options[#](#options "Link to this heading")
+## Options
 
 |  |  |
 | --- | --- |
@@ -51,7 +51,7 @@ vendor.lock.json` records the commit. This module only re-exports it.
 | [`FunctionalOptions`](../modules/generated/scikitplot.visualkeras.FunctionalOptions.html#scikitplot.visualkeras.FunctionalOptions "scikitplot.visualkeras.FunctionalOptions") | Typed configuration bundle for `visualkeras.functional_view`. |
 | [`LenetOptions`](../modules/generated/scikitplot.visualkeras.LenetOptions.html#scikitplot.visualkeras.LenetOptions "scikitplot.visualkeras.LenetOptions") | Typed configuration bundle for `visualkeras.lenet_view`. |
 
-## Presets[#](#presets "Link to this heading")
+## Presets
 
 |  |  |
 | --- | --- |
@@ -61,7 +61,7 @@ vendor.lock.json` records the commit. This module only re-exports it.
 | [`LENET_PRESETS`](../modules/generated/scikitplot.visualkeras.LENET_PRESETS.html#scikitplot.visualkeras.LENET_PRESETS "scikitplot.visualkeras.LENET_PRESETS") |  |
 | [`LAYERED_TEXT_CALLABLES`](../modules/generated/scikitplot.visualkeras.LAYERED_TEXT_CALLABLES.html#scikitplot.visualkeras.LAYERED_TEXT_CALLABLES "scikitplot.visualkeras.LAYERED_TEXT_CALLABLES") |  |
 
-## Visualization Helper[#](#visualization-helper "Link to this heading")
+## Visualization Helper
 
 |  |  |
 | --- | --- |

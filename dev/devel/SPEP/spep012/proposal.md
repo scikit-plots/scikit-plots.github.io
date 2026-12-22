@@ -1,4 +1,4 @@
-# SPEP012: Maintenance areas and work records by plane[#](#spep012-maintenance-areas-and-work-records-by-plane "Link to this heading")
+# SPEP012: Maintenance areas and work records by plane
 
 Status:
 :   Completed
@@ -9,13 +9,13 @@ Type:
 Created:
 :   2026-10-17
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Completed**** (increment 4R). Records: `maintenances/_repo/todo/todo.md`
+**Completed** (increment 4R). Records: `maintenances/_repo/todo/todo.md`
 (increment 4R), `maintenances/_repo/MAINTAINING.md`,
 `maintenances/MAINTAINING.md`.
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 Work records live with the part of the repository they concern. Each
 maintenance area `maintenances/<area>/` keeps its active tasks
@@ -24,13 +24,13 @@ maintenance area `maintenances/<area>/` keeps its active tasks
 digest of the code) and its tracker. Engineering rules live in one indexed
 skill. Checkers in CI hold all of it.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Real case.**** `tasks/todo.md` had grown to 197 KB (2,989 lines, 31
+**Real case.** `tasks/todo.md` had grown to 197 KB (2,989 lines, 31
 sections) and `tasks/lessons.md` to 108 KB (123 rules). Every work session
 read both whole, and most of it was history or concerned one area.
 
-****Design.****
+**Design.**
 
 * Move each record to the area owning most of what it changed; archive
   completed rounds verbatim. `tasks/` first kept only a router README and
@@ -45,22 +45,22 @@ read both whole, and most of it was history or concerned one area.
   current for its code; `refresh` re-binds it after a reviewed change, never
   by editing hashes by hand.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 Two commits: a pure move proved lossless (`check_records.py --prove`
 rebuilds the three source files byte for byte), then routing, edits and the
 checker; two independent reviews (13 and 6 findings, each fixed with a test).
 The area checkers’ output was byte-identical before and after.
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 None for users. Contributors find records under `maintenances/`;
 instructions that still name `tasks/todo.md` or `tasks/lessons.md` mean
 the owning area’s `todo/todo.md` and the engineering rules
 (`maintenances/README.md`).
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **One growing file**: the starting point.
-* **An external tracker only**: evidence and records must travel with the code
+* *One growing file*: the starting point.
+* *An external tracker only*: evidence and records must travel with the code
   they describe, and be checked in CI with it.

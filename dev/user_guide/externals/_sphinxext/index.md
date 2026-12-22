@@ -1,6 +1,6 @@
-# Matplotlib Sphinx extensions for embedded plots (experimental)[#](#matplotlib-sphinx-extensions-for-embedded-plots-experimental "Link to this heading")
+# Matplotlib Sphinx extensions for embedded plots (experimental)
 
-## Sphinx extensions for embedded plots, math and more[#](#sphinx-extensions-for-embedded-plots-math-and-more "Link to this heading")
+## Sphinx extensions for embedded plots, math and more
 
 This module contains functions related to [`_sphinxext`](../../../apis/scikitplot.externals.html#module-scikitplot.externals._sphinxext "scikitplot.externals._sphinxext").
 

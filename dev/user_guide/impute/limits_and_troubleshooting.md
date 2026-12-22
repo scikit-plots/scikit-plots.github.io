@@ -1,4 +1,4 @@
-# Limits and troubleshooting[#](#limits-and-troubleshooting "Link to this heading")
+# Limits and troubleshooting
 
 Optional backend missing
 :   Install/build the selected Annoy or Voyager capability; do not silently

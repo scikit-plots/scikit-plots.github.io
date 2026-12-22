@@ -1,6 +1,6 @@
-# ERROR[#](#error "Link to this heading")
+# ERROR
 
-scikitplot.logging.ERROR = 40[#](#scikitplot.logging.ERROR "Link to this definition")
+scikitplot.logging.ERROR = 40
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

@@ -1,4 +1,4 @@
-# [Code API Versioning and Change Guidelines](#id5)[#](#code-api-versioning-and-change-guidelines "Link to this heading")
+# [Code API Versioning and Change Guidelines](#id5)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
@@ -12,7 +12,7 @@ visualization the user sees; therefore, the appearance of the figure is part of
 the API and any changes, either semantic or aesthetic, are backwards-incompatible
 API changes.
 
-## [Add new API and features](#id6)[#](#add-new-api-and-features "Link to this heading")
+## [Add new API and features](#id6)
 
 Every new function, parameter and attribute that is not explicitly marked as
 private (i.e., starts with an underscore) becomes part of scikit-plots’s public
@@ -27,7 +27,7 @@ take particular care when adding new API:
 * Consider making as many arguments keyword-only as possible. See also
   [API Evolution the Right Way – Add Parameters Compatibly](https://emptysqua.re/blog/api-evolution-the-right-way/#adding-parameters).
 
-## [Add or change colormaps, color sequences, and styles](#id7)[#](#add-or-change-colormaps-color-sequences-and-styles "Link to this heading")
+## [Add or change colormaps, color sequences, and styles](#id7)
 
 Visual changes are considered an API break. Therefore, we generally do not modify
 existing colormaps, color sequences, or styles.
@@ -44,19 +44,19 @@ them. While the decision is case-by-case, evaluation criteria include:
 * open license: colormaps, sequences, and styles must have a BSD compatible license
   (see [Licenses for contributed code](guide_code_style_write.html#license-discussion))
 
-## [Deprecate API](#id8)[#](#deprecate-api "Link to this heading")
+## [Deprecate API](#id8)
 
 API changes in scikit-plots have to be performed following the deprecation process
 below, except in very rare circumstances as deemed necessary by the development
 team. Generally API deprecation happens in two stages:
 
-* ****introduce:**** warn users that the API **will** change
-* ****expire:**** API **is** changed as described in the introduction period
+* **introduce:** warn users that the API *will* change
+* **expire:** API *is* changed as described in the introduction period
 
 This ensures that users are notified before the change will take effect and thus
 prevents unexpected breaking of code.
 
-### Rules[#](#rules "Link to this heading")
+### Rules
 
 * Deprecations are targeted at the next [meso release](guide_pr.html#pr-milestones) (e.g. 3.x)
 * Deprecated API is generally removed (expired) two point-releases after introduction
@@ -68,7 +68,7 @@ prevents unexpected breaking of code.
 * If in doubt, decisions about API changes are finally made by the
   [API consistency lead](https://matplotlib.org/governance/people.html) developer.
 
-### Introduce deprecation[#](#introduce-deprecation "Link to this heading")
+### Introduce deprecation
 
 1. Create [deprecation notice](#api-whats-new)
 2. If possible, issue a `~matplotlib.MatplotlibDeprecationWarning` when the
@@ -83,10 +83,10 @@ prevents unexpected breaking of code.
      `@_api.delete_parameter`, `@_api.rename_parameter`, and
      `@_api.make_keyword_only`
 
-   All these helpers take a first parameter **since**, which should be set to
+   All these helpers take a first parameter *since*, which should be set to
    the next point release, e.g. “3.x”.
 
-   You can use standard rst cross references in **alternative**.
+   You can use standard rst cross references in *alternative*.
 3. Make appropriate changes to the type hints in the associated `.pyi` file.
    The general guideline is to match runtime reported behavior.
 
@@ -94,13 +94,13 @@ prevents unexpected breaking of code.
      are generally kept during the expiry period, and thus no changes are needed on
      introduction.
    * Items decorated with `@_api.rename_parameter` or `@_api.make_keyword_only`
-     report the **new** (post deprecation) signature at runtime, and thus **should** be
+     report the *new* (post deprecation) signature at runtime, and thus *should* be
      updated on introduction.
    * Items decorated with `@_api.delete_parameter` should include a default value hint
      for the deleted parameter, even if it did not previously have one (e.g.
      `param: <type> = ...`).
 
-### Expire deprecation[#](#expire-deprecation "Link to this heading")
+### Expire deprecation
 
 1. Create [deprecation announcement](#api-whats-new). For the content,
    you can usually copy the deprecation notice and adapt it slightly.
@@ -119,7 +119,7 @@ prevents unexpected breaking of code.
      instead. For removed items that were not in the stub file, only deleting from the
      allowlist is required.
 
-## [Announce new and deprecated API](#id9)[#](#announce-new-and-deprecated-api "Link to this heading")
+## [Announce new and deprecated API](#id9)
 
 When adding or changing the API in a backward in-compatible way, please add the
 appropriate [versioning directive](#versioning-directives) and document it
@@ -131,7 +131,7 @@ When deprecating API, please add a notice as described in the
 Generally the introduction notices can be repurposed for the expiration notice as they
 are expected to be describing the same API changes and removals.
 
-### Versioning directives[#](#versioning-directives "Link to this heading")
+### Versioning directives
 
 When making a backward incompatible change, please add a versioning directive in
 the docstring. The directives should be placed at the end of a description block.
@@ -171,21 +171,21 @@ class Foo:
 ```
 
 For classes and functions, the directive should be placed before the
-**Parameters** section. For parameters, the directive should be placed at the
+*Parameters* section. For parameters, the directive should be placed at the
 end of the parameter description. The micro release version is omitted and
 the directive should not be added to entire modules.
 
-### Release notes[#](#release-notes "Link to this heading")
+### Release notes
 
 For both change notes and what’s new, please avoid using cross-references in section
 titles as it causes links to be confusing in the table of contents. Instead, ensure that
 a cross-reference is included in the descriptive text.
 
-#### API change notes[#](#api-change-notes "Link to this heading")
+#### API change notes
 
-#### What’s new notes[#](#what-s-new-notes "Link to this heading")
+#### What’s new notes
 
-## [Discourage API](#id10)[#](#discourage-api "Link to this heading")
+## [Discourage API](#id10)
 
 We have API that we do not recommend anymore for new code, but that cannot be
 deprecated because its removal would be breaking backward-compatibility and too
@@ -207,4 +207,4 @@ You find several examples for good descriptions if you search the codebase for
 Additionally, if a whole function is discouraged, prefix the summary line with
 `[*Discouraged*]` so that it renders in the API overview like this
 
-> [**Discouraged**] Return the XAxis instance.
+> [*Discouraged*] Return the XAxis instance.

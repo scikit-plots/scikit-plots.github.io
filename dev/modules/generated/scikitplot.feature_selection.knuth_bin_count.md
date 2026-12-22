@@ -1,13 +1,13 @@
-# knuth\_bin\_count[#](#knuth-bin-count "Link to this heading")
+# knuth\_bin\_count
 
-scikitplot.feature\_selection.knuth\_bin\_count(**values**, **min\_bins=1**, **max\_bins=100**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_binning.py#L187)[#](#scikitplot.feature_selection.knuth_bin_count "Link to this definition")
+scikitplot.feature\_selection.knuth\_bin\_count(*values*, *min\_bins=1*, *max\_bins=100*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L187)
 :   Return the equal-width bin count that maximises Knuth’s posterior.
 
     Parameters:
-    :   ****values****array-like of float
+    :   **values**array-like of float
         :   Finite sample values.
 
-        ****min\_bins, max\_bins****int, default=1, 100
+        **min\_bins, max\_bins**int, default=1, 100
         :   Inclusive search range.
 
     Returns:
@@ -20,14 +20,14 @@ scikitplot.feature\_selection.knuth\_bin\_count(**values**, **min\_bins=1**, **m
         :   For an empty sample, non-finite values or an invalid range.
 
     Parameters:
-    :   * ****values**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****min\_bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****max\_bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **values** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **min\_bins** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **max\_bins** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     The log posterior of `M` equal-width bins with counts `n_k` over `N`
     values is (Knuth 2006, eq. 31):
@@ -38,9 +38,8 @@ scikitplot.feature\_selection.knuth\_bin\_count(**values**, **min\_bins=1**, **m
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from scikitplot.feature_selection import knuth_bin_count
@@ -48,4 +47,3 @@ scikitplot.feature\_selection.knuth\_bin\_count(**values**, **min\_bins=1**, **m
     9
 
     ```
-    Go BackOpen In Tab

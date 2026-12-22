@@ -1,6 +1,6 @@
-# decile\_table[#](#decile-table "Link to this heading")
+# decile\_table
 
-scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=None**, **class\_index=1**, **pos\_label=None**, **change\_deciles=10**, **digits=6**, **feature\_infos=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/kds/_kds.py#L134)[#](#scikitplot.decile.kds.decile_table "Link to this definition")
+scikitplot.decile.kds.decile\_table(*y\_true*, *y\_score*, *\**, *labels=None*, *class\_index=1*, *pos\_label=None*, *change\_deciles=10*, *digits=6*, *feature\_infos=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L134)
 :   Generate the Decile Table from labels and probabilities.
 
     The Decile Table is creared by first sorting the customers by their predicted
@@ -10,44 +10,44 @@ scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=
     groups each containing 10% of the customer base.
 
     Parameters:
-    :   ****y\_true****array-like of shape (n\_samples,)
+    :   **y\_true**array-like of shape (n\_samples,)
         :   True binary labels. If labels are not either {-1, 1} or {0, 1},
             then pos\_label should be explicitly given.
 
-        ****y\_score****array-like of shape (n\_samples,)
+        **y\_score**array-like of shape (n\_samples,)
         :   Target scores, can either be probability estimates of the positive class,
             confidence values, or non-thresholded measure of decisions
             (as returned by “decision\_function” on some classifiers).
             For decision\_function scores, values greater than or equal to zero
             should indicate the positive class.
 
-        ****pos\_label****int, float, bool or str, default=None
+        **pos\_label**int, float, bool or str, default=None
         :   The label of the positive class. When pos\_label=None,
             if y\_true is in {-1, 1} or {0, 1}, pos\_label is set to 1,
             otherwise an error will be raised.
 
-        ****class\_index****int, optional
+        **class\_index**int, optional
         :   Index of the class for which to extract probabilities in multi-class case.
             If None, returns all class probabilities in the 2D case. Ignored if y\_score is 1D.
 
             Added in version 0.3.9.
 
-        ****labels****None
+        **labels**None
         :   Not used: the table is always built for the class that `pos_label`
             and `class_index` select. Passing anything else warns.
 
-        ****change\_deciles****int, optional, default=10
+        **change\_deciles**int, optional, default=10
         :   The number of partitions for creating the table. Defaults to 10 for deciles.
 
-        ****digits****int, optional, default=6
+        **digits**int, optional, default=6
         :   The decimal precision for the result.
 
             Added in version 0.3.9.
 
-        ****feature\_infos****bool, optional, default=None
+        **feature\_infos**bool, optional, default=None
         :   If True, prints a legend for the abbreviations of decile table column names.
 
-        ****\*\*kwargs****dict, optional
+        **\*\*kwargs**dict, optional
         :   Not used. A keyword this function does not know warns and is ignored:
             it is usually a misspelled option (`round_decimal` for `digits`)
             or one it does not support (`sample_weight`).
@@ -77,13 +77,12 @@ scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=
     [`plot_ks_statistic`](scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic "scikitplot.decile.kds.plot_ks_statistic")
     :   Generates the Kolmogorov-Smirnov (KS) Statistic Plot from labels and probabilities.
 
-    References
+    **References**
 
     [1] [tensorbored/kds](https://github.com/tensorbored/kds/blob/master/kds/metrics.py#L382)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.datasets import (
     ...     load_breast_cancer as data_2_classes,
@@ -120,14 +119,10 @@ scikitplot.decile.kds.decile\_table(**y\_true**, **y\_score**, **\***, **labels=
     | 8 | 9 | 0.049020 | 0.049020 | 0.049020 | 29.0 | 1.0 | 28.0 | 18.4 | 0 | 3.448276 | 257.0 | 184.0 | 184 | 73.0 | 90.175439 | 100.000000 | 100.000000 | 72.277228 | 27.722772 | 1.108949 |
     | 9 | 10 | 0.049020 | 0.049020 | 0.049020 | 28.0 | 0.0 | 28.0 | 18.4 | 0 | 0.000000 | 285.0 | 184.0 | 184 | 101.0 | 100.000000 | 100.000000 | 100.000000 | 100.000000 | 0.000000 | 1.000000 |
 
-    Go BackOpen In Tab
-
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_report_script_thumb.png)
 
 [plot\_report with examples](../../auto_examples/decile/plot_report_script.html)
 
 plot\_report with examples
-
-Make live

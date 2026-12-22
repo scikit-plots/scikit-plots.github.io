@@ -1,6 +1,6 @@
-# softmax[#](#softmax "Link to this heading")
+# softmax
 
-scikitplot.cexperimental.\_logsumexp.softmax(**x**, **axis=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexperimental/_logsumexp.py#L288)[#](#scikitplot.cexperimental._logsumexp.softmax "Link to this definition")
+scikitplot.cexperimental.\_logsumexp.softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L288)
 :   Compute the softmax function.
 
     The softmax function transforms each element of a collection by
@@ -14,19 +14,19 @@ scikitplot.cexperimental.\_logsumexp.softmax(**x**, **axis=None**)[[source]](htt
     ```
 
     Parameters:
-    :   ****x****array\_like
+    :   **x**array\_like
         :   Input array.
 
-        ****axis****int or tuple of ints, optional
+        **axis**int or tuple of ints, optional
         :   Axis to compute values along. Default is None and softmax will be
             computed over the entire array `x`.
 
     Returns:
-    :   ****s****ndarray
+    :   **s**ndarray
         :   An array the same shape as `x`. The result will sum to 1 along the
             specified axis.
 
-    Notes
+    **Notes**
 
     The formula for the softmax function \(\sigma(x)\) for a vector
     \(x = \{x\_0, x\_1, ..., x\_{n-1}\}\) is
@@ -40,7 +40,7 @@ scikitplot.cexperimental.\_logsumexp.softmax(**x**, **axis=None**)[[source]](htt
 
     Added in version 1.2.0.
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -48,9 +48,8 @@ scikitplot.cexperimental.\_logsumexp.softmax(**x**, **axis=None**)[[source]](htt
     log-sum-exp and softmax functions”, IMA Journal of Numerical Analysis,
     Vol.41(4), [DOI:10.1093/imanum/draa038](https://doi.org/10.1093/imanum/draa038).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from scipy.special import softmax
@@ -113,4 +112,3 @@ scikitplot.cexperimental.\_logsumexp.softmax(**x**, **axis=None**)[[source]](htt
     array([ 1.,  1.,  1.])
 
     ```
-    Go BackOpen In Tab

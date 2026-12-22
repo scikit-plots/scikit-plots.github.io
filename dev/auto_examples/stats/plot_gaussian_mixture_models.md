@@ -2,9 +2,9 @@
 > [Go to the end](#sphx-glr-download-auto-examples-stats-plot-gaussian-mixture-models-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Gaussian Mixture Models — AIC, AICc, and BIC Model Selection[#](#gaussian-mixture-models-aic-aicc-and-bic-model-selection "Link to this heading")
+# Gaussian Mixture Models — AIC, AICc, and BIC Model Selection
 
-## What is a Gaussian Mixture Model?[#](#what-is-a-gaussian-mixture-model "Link to this heading")
+## What is a Gaussian Mixture Model?
 
 Imagine you have a scatter plot of data and you can see a few separate
 clusters. A Gaussian Mixture Model (GMM) formalises that intuition: it
@@ -30,7 +30,7 @@ K    — number of blobs (unknown, to be selected)
 
 ```
 
-## How does sklearn fit the model? (Expectation–Maximisation, EM)[#](#how-does-sklearn-fit-the-model-expectationmaximisation-em "Link to this heading")
+## How does sklearn fit the model? (Expectation–Maximisation, EM)
 
 EM is an iterative two-step algorithm:
 
@@ -45,14 +45,14 @@ M-step  Update α, μ, Σ so that the model better explains those
 EM repeats until the improvement per iteration falls below a threshold
 (`tol` in sklearn, default 1e-3).
 
-## The trouble with just maximising log-likelihood[#](#the-trouble-with-just-maximising-log-likelihood "Link to this heading")
+## The trouble with just maximising log-likelihood
 
-Adding more blobs always makes the model fit the **training** data better —
+Adding more blobs always makes the model fit the *training* data better —
 it can memorise every point if K is large enough. We need a way to
 penalise models that are more complex than the data actually warrants.
 That is what AIC, AICc, and BIC do.
 
-## The three criteria[#](#the-three-criteria "Link to this heading")
+## The three criteria
 
 All three are computed from the same two ingredients:
 
@@ -73,7 +73,7 @@ BIC  = -2 ln L*  +  p · ln N
 
 ```
 
-All three are ****lower-is-better****. The -2 ln L\* term rewards a good fit;
+All three are **lower-is-better**. The -2 ln L\* term rewards a good fit;
 the second term penalises complexity. The penalties differ:
 
 ```
@@ -86,16 +86,16 @@ BIC   penalises each parameter by ln N, which is > 2 for N > 7.
 
 ```
 
-## When should I use each?[#](#when-should-i-use-each "Link to this heading")
+## When should I use each?
 
-* AIC — your goal is **prediction**. You are building a generative model
+* AIC — your goal is *prediction*. You are building a generative model
   :   and you want the best out-of-sample log-likelihood. AIC’s
       softer penalty lets you keep richer structure when the data
       support it.
 * AICc — same goal as AIC but your dataset is small or the number of
   :   parameters p is large relative to N. Use AICc by default if
       you are unsure; for large N it converges to AIC anyway.
-* BIC — your goal is **structure recovery**: you want to know the true
+* BIC — your goal is *structure recovery*: you want to know the true
   :   number of clusters, not just predict well. BIC’s stronger
       penalty makes it more likely to land on the right K when one
       exists. This example uses BIC to pick the final model.
@@ -104,7 +104,7 @@ BIC   penalises each parameter by ln N, which is > 2 for N > 7.
   be confident. If they disagree, the difference is usually just ±1 and
   you can inspect both models visually.
 
-## How to read the AIC / AICc / BIC curves[#](#how-to-read-the-aic-aicc-bic-curves "Link to this heading")
+## How to read the AIC / AICc / BIC curves
 
 1. Plot score (y-axis) vs K (x-axis).
 2. The best K is at the minimum of the curve.
@@ -114,7 +114,7 @@ BIC   penalises each parameter by ln N, which is > 2 for N > 7.
 5. BIC minimum ≤ AIC minimum — BIC always penalises more,
    so its minimum shifts left. This is expected, not a bug.
 
-## Free parameter count for a full-covariance GMM on d-dimensional data[#](#free-parameter-count-for-a-full-covariance-gmm-on-d-dimensional-data "Link to this heading")
+## Free parameter count for a full-covariance GMM on d-dimensional data
 
 ```
 means      :  K × d
@@ -128,7 +128,7 @@ For K=5:                 p = 29
 
 ```
 
-## This example[#](#this-example "Link to this heading")
+## This example
 
 We generate a 2-D dataset from K\_true = 5 known Gaussian blobs. Having
 a ground truth lets us check whether the criteria recover the right K.
@@ -150,7 +150,7 @@ Steps:
 
 Dependencies: NumPy, matplotlib, scikit-learn. Nothing else.
 
-## References[#](#references "Link to this heading")
+## References
 
 [[1](#id1)]
 
@@ -181,12 +181,12 @@ Wiley-Interscience.
 scikit-learn GaussianMixture docs:
 <https://scikit-learn.org/stable/modules/mixture.html>
 
-## See Also[#](#see-also "Link to this heading")
+## See Also
 
 sklearn.mixture.GaussianMixture
 sklearn.datasets.make\_blobs
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 Run as a standalone script:
 
@@ -207,7 +207,7 @@ from plot_gaussian_mixture_models import fit_gmm_range, draw_ellipse
 
 ```
 
-### Section 1 — Imports[#](#section-1-imports "Link to this heading")
+### Section 1 — Imports
 
 ```
 import numpy as np
@@ -223,7 +223,7 @@ RANDOM_STATE = 42
 
 ```
 
-### Section 2 — Utility functions[#](#section-2-utility-functions "Link to this heading")
+### Section 2 — Utility functions
 
 ```
 def _gmm_n_params(k, d, covariance_type="full"):
@@ -591,7 +591,7 @@ def plot_density_panel(ax, image, extent, label, xlabel="Feature 1",
 
 ```
 
-### Section 3 — Generate synthetic 2-D data[#](#section-3-generate-synthetic-2-d-data "Link to this heading")
+### Section 3 — Generate synthetic 2-D data
 
 Five blobs with deliberately different spreads (cluster\_std). Varying
 the spreads makes the problem slightly harder and more realistic than
@@ -614,7 +614,7 @@ X, y_true = make_blobs(
 
 ```
 
-### Section 4 — Fit GMMs for K = 1 … 13; collect AIC, AICc, BIC[#](#section-4-fit-gmms-for-k-1-13-collect-aic-aicc-bic "Link to this heading")
+### Section 4 — Fit GMMs for K = 1 … 13; collect AIC, AICc, BIC
 
 We fit all models upfront so Sections 5–10 are just reads — no recomputation.
 max\_iter=300 is generous for a 2-D problem; lower values are fine too.
@@ -632,7 +632,7 @@ models, AIC, AICC, BIC = fit_gmm_range(
 
 ```
 
-### Section 5 — Pick the best model (minimum BIC)[#](#section-5-pick-the-best-model-minimum-bic "Link to this heading")
+### Section 5 — Pick the best model (minimum BIC)
 
 BIC is preferred here because our goal is recovering the true K, not
 maximising predictive accuracy. AICc is printed for comparison.
@@ -677,7 +677,7 @@ N / p = 2000 / 29 = 69.0
 
 ```
 
-### Section 6 — Build observed density (histogram) and GMM density grid[#](#section-6-build-observed-density-histogram-and-gmm-density-grid "Link to this heading")
+### Section 6 — Build observed density (histogram) and GMM density grid
 
 ```
 x1_flat = X[:, 0]
@@ -698,7 +698,7 @@ extent = [x1_edges[0], x1_edges[-1], x2_edges[0], x2_edges[-1]]
 
 ```
 
-### Section 7 — Plot: raw observed density (what the data look like)[#](#section-7-plot-raw-observed-density-what-the-data-look-like "Link to this heading")
+### Section 7 — Plot: raw observed density (what the data look like)
 
 This is the “before” panel — purely the data, no model involved.
 
@@ -719,7 +719,7 @@ plt.show()
 ```
 ![plot gaussian mixture models](../../_images/sphx_glr_plot_gaussian_mixture_models_001.png)
 
-### Section 8 — Plot: AIC, AICc, and BIC curves[#](#section-8-plot-aic-aicc-and-bic-curves "Link to this heading")
+### Section 8 — Plot: AIC, AICc, and BIC curves
 
 Reading guide (printed in the title too):
 :   * All three curves are lower-is-better.
@@ -766,7 +766,7 @@ plt.show()
 ```
 ![AIC / AICc / BIC — which K fits best without overfitting? Each dashed vertical line marks that criterion's minimum.](../../_images/sphx_glr_plot_gaussian_mixture_models_002.png)
 
-### Section 9 — Plot: best-fit GMM density + component ellipses[#](#section-9-plot-best-fit-gmm-density-component-ellipses "Link to this heading")
+### Section 9 — Plot: best-fit GMM density + component ellipses
 
 Each red dot is a component mean.
 Each white ellipse is the ±1.5σ confidence region of one component —
@@ -802,7 +802,7 @@ plt.show()
 ```
 ![plot gaussian mixture models](../../_images/sphx_glr_plot_gaussian_mixture_models_003.png)
 
-### Section 10 — Side-by-side: observed density vs. recovered density[#](#section-10-side-by-side-observed-density-vs-recovered-density "Link to this heading")
+### Section 10 — Side-by-side: observed density vs. recovered density
 
 Left panel: the raw data histogram — what we measured.
 Right panel: the GMM density — what the model learned.
@@ -851,9 +851,9 @@ plt.show()
 
 Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-workflow: model-selection](../../_tags/model-workflow-model-selection.html) [plot-type: density](../../_tags/plot-type-density.html) [plot-type: line](../../_tags/plot-type-line.html) [domain: statistics](../../_tags/domain-statistics.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.743 seconds)
+**Total running time of the script:** (0 minutes 1.743 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo24.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/stats/plot_gaussian_mixture_models.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo24.svg)](../../lite/lab/index.html?path=auto_examples/stats/plot_gaussian_mixture_models.ipynb)
+[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/stats/plot_gaussian_mixture_models.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/stats/plot_gaussian_mixture_models.ipynb)
 
 [`Download Jupyter notebook: plot_gaussian_mixture_models.ipynb`](../../_downloads/45b8334103b88d9f720f54e424f7a464/plot_gaussian_mixture_models.ipynb)
 
@@ -861,7 +861,7 @@ Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-wo
 
 [`Download zipped: plot_gaussian_mixture_models.zip`](../../_downloads/6c363c9faaf83ac453430a747e8cadab/plot_gaussian_mixture_models.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_mman_thumb.png)
 

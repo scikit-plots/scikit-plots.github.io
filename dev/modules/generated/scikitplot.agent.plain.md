@@ -1,14 +1,14 @@
-# plain[#](#plain "Link to this heading")
+# plain
 
-scikitplot.agent.plain(**value**, **\***, **what='value'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_canonical.py#L47)[#](#scikitplot.agent.plain "Link to this definition")
+scikitplot.agent.plain(*value*, *\**, *what='value'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_canonical.py#L47)
 :   Return `value` as a plain JSON value, or raise.
 
     Parameters:
-    :   ****value****object
+    :   **value**object
         :   `None`, `bool`, `int`, `float`, `str`, or a `list`,
             `tuple`, or `dict` of them (`dict` keys must be `str`).
 
-        ****what****str, default=”value”
+        **what**str, default=”value”
         :   Names the value in an error message.
 
     Returns:
@@ -27,19 +27,17 @@ scikitplot.agent.plain(**value**, **\***, **what='value'**)[[source]](https://gi
             than `MAX_DEPTH`.
 
     Parameters:
-    :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****what**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **what** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+    :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.agent._canonical import plain
     >>> plain({"a": (1, 2.5, None)})
     {'a': [1, 2.5, None]}
 
     ```
-    Go BackOpen In Tab

@@ -1,18 +1,18 @@
-# ChunkerConfig[#](#chunkerconfig "Link to this heading")
+# ChunkerConfig
 
-class scikitplot.corpus.ChunkerConfig[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_types.py#L482)[#](#scikitplot.corpus.ChunkerConfig "Link to this definition")
+class scikitplot.corpus.ChunkerConfig[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L482)
 :   Abstract base configuration for all chunker implementations.
 
     Concrete subclasses (e.g. `SentenceChunkerConfig`) must inherit
     from this class. No fields are defined here; this exists purely
     as a type-safe base for `isinstance` checks and registry typing.
 
-    Notes
+    **Notes**
 
     All concrete configs must remain `frozen=True` dataclasses.
     Mutable config objects create non-deterministic pipeline behaviour.
 
-    ****Enum fields (R3-2).**** A field whose default is an [`Enum`](https://docs.python.org/3/library/enum.html#enum.Enum "(in Python v3.15)")
+    **Enum fields (R3-2).** A field whose default is an [`Enum`](https://docs.python.org/3/library/enum.html#enum.Enum "(in Python v3.15)")
     member accepts that member or its value (`backend="regex"`) and holds
     the member after construction; any other value raises `ValueError`
     listing the valid values. It used to construct and then fail inside

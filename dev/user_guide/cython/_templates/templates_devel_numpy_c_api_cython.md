@@ -1,6 +1,6 @@
-# devel\_numpy\_c\_api\_cython[#](#devel-numpy-c-api-cython "Link to this heading")
+# devel\_numpy\_c\_api\_cython
 
-## NumPy ndarray sum (Cython)[#](#numpy-ndarray-sum-cython "Link to this heading")
+## NumPy ndarray sum (Cython)
 
 Typed NumPy ndarray access.
 
@@ -26,7 +26,7 @@ def sum_ndarray(object arr):
 
 ```
 
-## Devel NumPy: typed ndarray[#](#devel-numpy-typed-ndarray "Link to this heading")
+## Devel NumPy: typed ndarray
 
 cimport numpy example.
 
@@ -50,7 +50,7 @@ def sum_float64(cnp.ndarray[cnp.float64_t, ndim=1] x):
 
 ```
 
-## Sum NumPy 1D array[#](#sum-numpy-1d-array "Link to this heading")
+## Sum NumPy 1D array
 
 ```
 # cython: language_level=3
@@ -74,7 +74,7 @@ cpdef double sum1d(cnp.ndarray[cnp.double_t, ndim=1] x):
 
 ```
 
-## Sum NumPy 1D array[#](#id1 "Link to this heading")
+## Sum NumPy 1D array
 
 ```
 # cython: language_level=3
@@ -96,7 +96,7 @@ cpdef double sum1d(cnp.ndarray[cnp.double_t, ndim=1] x):
 
 ```
 
-## Sum NumPy 1D array[#](#id2 "Link to this heading")
+## Sum NumPy 1D array
 
 ```
 # cython: language_level=3

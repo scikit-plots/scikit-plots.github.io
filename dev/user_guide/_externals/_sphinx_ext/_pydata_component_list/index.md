@@ -1,4 +1,4 @@
-# PyData component list[#](#pydata-component-list "Link to this heading")
+# PyData component list
 
 `_pydata_component_list` provides one directive, `component-list`, for
 building an inventory of the component templates installed with
@@ -6,7 +6,7 @@ building an inventory of the component templates installed with
 engine because it reads PyData Sphinx Theme package resources and links each
 component to its upstream source file.
 
-## Enable it[#](#enable-it "Link to this heading")
+## Enable it
 
 ```
 extensions += [
@@ -22,14 +22,14 @@ Then use the directive without arguments or options:
 
 ```
 
-## What the directive reads[#](#what-the-directive-reads "Link to this heading")
+## What the directive reads
 
 The directive discovers `*.html` component templates through Python package
 resources under the installed `pydata_sphinx_theme` distribution. For each
 template it uses the first Jinja comment as the description when one is
 available and emits a link to the corresponding upstream component file.
 
-## Failure behavior[#](#failure-behavior "Link to this heading")
+## Failure behavior
 
 The directive reports a located documentation error instead of fabricating an
 empty inventory when:
@@ -40,4 +40,4 @@ empty inventory when:
 * a component template cannot be read as UTF-8.
 
 There is no file-system fallback to a particular PyData Sphinx Theme checkout,
-so the result represents the ****installed**** theme package used by the build.
+so the result represents the **installed** theme package used by the build.

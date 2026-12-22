@@ -1,13 +1,13 @@
-# parse\_verdict[#](#parse-verdict "Link to this heading")
+# parse\_verdict
 
-scikitplot.corpus.parse\_verdict(**text**, **schema**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L317)[#](#scikitplot.corpus.parse_verdict "Link to this definition")
+scikitplot.corpus.parse\_verdict(*text*, *schema*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L317)
 :   Parse a judge response strictly.
 
     Parameters:
-    :   ****text****str
+    :   **text**str
         :   The response.
 
-        ****schema****mapping
+        **schema**mapping
         :   Required fields: name to spec, where a spec is `("bool",)`,
             `("str",)`, `("int", low, high)`, `("enum", values)`,
             `("list", item_spec)` or `("obj", {name: spec})`.
@@ -27,18 +27,16 @@ scikitplot.corpus.parse\_verdict(**text**, **schema**)[[source]](https://github.
             string with a lone surrogate.
 
     Parameters:
-    :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****schema**** ([**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+    :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **schema** ([*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> parse_verdict('{"score": 4, "reason": "ok"}', {"score": ("int", 1, 5)})
     {'score': 4}
 
     ```
-    Go BackOpen In Tab

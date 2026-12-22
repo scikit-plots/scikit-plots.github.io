@@ -1,16 +1,14 @@
-# scikitplot.mlflow[#](#module-scikitplot.mlflow "Link to this heading")
+# scikitplot.mlflow
 
-## scikitplot.mlflow[#](#id1 "Link to this heading")
+## scikitplot.mlflow
 
 `MLflow UI | SERVER` share the exact same settings.
 
-Adds a ****project-level configuration**** mechanism so multiple scripts
+Adds a **project-level configuration** mechanism so multiple scripts
 (e.g., `train.py`, `hpo.py`, `predict.py`) share the exact same MLflow settings,
 regardless of current working directory.
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 Quiskstart Template: Beginner workflow demo
 
@@ -42,11 +40,10 @@ CLI (a shell command, not Python):
 python -m scikitplot.mlflow --profile local --open-ui-seconds 5
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
+**User guide.** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
 
-## Cli Helper[#](#cli-helper "Link to this heading")
+## Cli Helper
 
 |  |  |
 | --- | --- |
@@ -55,31 +52,31 @@ Go BackOpen In Tab
 | [`ensure_flags_supported`](../modules/generated/scikitplot.mlflow.ensure_flags_supported.html#scikitplot.mlflow.ensure_flags_supported "scikitplot.mlflow.ensure_flags_supported") | Validate that all long-form CLI flags in `args` are supported. |
 | [`get_mlflow_server_cli_caps`](../modules/generated/scikitplot.mlflow.get_mlflow_server_cli_caps.html#scikitplot.mlflow.get_mlflow_server_cli_caps "scikitplot.mlflow.get_mlflow_server_cli_caps") | Get supported `mlflow server` flags for the installed MLflow version. |
 
-## Compat Helper[#](#compat-helper "Link to this heading")
+## Compat Helper
 
 |  |  |
 | --- | --- |
 | [`import_mlflow`](../modules/generated/scikitplot.mlflow.import_mlflow.html#scikitplot.mlflow.import_mlflow "scikitplot.mlflow.import_mlflow") | Import MLflow lazily with a user-friendly error. |
 | [`resolve_download_artifacts`](../modules/generated/scikitplot.mlflow.resolve_download_artifacts.html#scikitplot.mlflow.resolve_download_artifacts "scikitplot.mlflow.resolve_download_artifacts") | Resolve a canonical artifact download function across MLflow versions. |
 
-## Config Helper[#](#module-scikitplot.mlflow._config "Link to this heading")
+## Config Helper
 
 \_config.
 
-****User guide.**** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
+**User guide.** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
 
 |  |  |
 | --- | --- |
 | [`ServerConfig`](../modules/generated/scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig") | Configuration that maps directly to `mlflow server` CLI flags. |
 | [`SessionConfig`](../modules/generated/scikitplot.mlflow.SessionConfig.html#scikitplot.mlflow.SessionConfig "scikitplot.mlflow.SessionConfig") | Session-level configuration for `scikitplot.mlflow.session`. |
 
-## Container Helper[#](#container-helper "Link to this heading")
+## Container Helper
 
 |  |  |
 | --- | --- |
 | [`running_in_docker`](../modules/generated/scikitplot.mlflow.running_in_docker.html#scikitplot.mlflow.running_in_docker "scikitplot.mlflow.running_in_docker") | Detect whether the current process is running in a Docker container. |
 
-## Customization Helper[#](#customization-helper "Link to this heading")
+## Customization Helper
 
 |  |  |
 | --- | --- |
@@ -88,7 +85,7 @@ Go BackOpen In Tab
 | [`set_provider`](../modules/generated/scikitplot.mlflow.set_provider.html#scikitplot.mlflow.set_provider "scikitplot.mlflow.set_provider") | Set the active MLflow provider globally. |
 | [`use_provider`](../modules/generated/scikitplot.mlflow.use_provider.html#scikitplot.mlflow.use_provider "scikitplot.mlflow.use_provider") | Temporarily set the MLflow provider for a context block. |
 
-## Env Helper[#](#env-helper "Link to this heading")
+## Env Helper
 
 |  |  |
 | --- | --- |
@@ -96,7 +93,7 @@ Go BackOpen In Tab
 | [`apply_env`](../modules/generated/scikitplot.mlflow.apply_env.html#scikitplot.mlflow.apply_env "scikitplot.mlflow.apply_env") | Apply `.env` and explicit overrides to `os.environ`. |
 | [`parse_dotenv`](../modules/generated/scikitplot.mlflow.parse_dotenv.html#scikitplot.mlflow.parse_dotenv "scikitplot.mlflow.parse_dotenv") | Parse a minimal `.env` file containing KEY=VALUE assignments. |
 
-## Error Helper[#](#error-helper "Link to this heading")
+## Error Helper
 
 |  |  |
 | --- | --- |
@@ -106,26 +103,26 @@ Go BackOpen In Tab
 | [`MlflowServerStartError`](../modules/generated/scikitplot.mlflow.MlflowServerStartError.html#scikitplot.mlflow.MlflowServerStartError "scikitplot.mlflow.MlflowServerStartError") | Raised when the managed MLflow server fails to start or exits prematurely. |
 | [`SecurityPolicyViolationError`](../modules/generated/scikitplot.mlflow.SecurityPolicyViolationError.html#scikitplot.mlflow.SecurityPolicyViolationError "scikitplot.mlflow.SecurityPolicyViolationError") | Raised when an operation is rejected by the active [`SecurityPolicy`](../modules/generated/scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy"). |
 
-## Facade Helper[#](#facade-helper "Link to this heading")
+## Facade Helper
 
 |  |  |
 | --- | --- |
 | [`ArtifactsFacade`](../modules/generated/scikitplot.mlflow.ArtifactsFacade.html#scikitplot.mlflow.ArtifactsFacade "scikitplot.mlflow.ArtifactsFacade") | Artifact helper facade bound to a specific MLflow client/URI. |
 | [`ModelsFacade`](../modules/generated/scikitplot.mlflow.ModelsFacade.html#scikitplot.mlflow.ModelsFacade "scikitplot.mlflow.ModelsFacade") | Model helper facade bound to a session-bound MLflow client. |
 
-## Project Helper[#](#module-scikitplot.mlflow._project "Link to this heading")
+## Project Helper
 
 Project configuration helpers for [`mlflow`](#module-scikitplot.mlflow "scikitplot.mlflow").
 
 This module provides two distinct, deterministic responsibilities:
 
-1. ****Project root discovery**** via marker files/directories (e.g., `pyproject.toml` or `.git`).
-2. ****Project-level MLflow config I/O**** (TOML/YAML) that normalizes local paths so that
+1. **Project root discovery** via marker files/directories (e.g., `pyproject.toml` or `.git`).
+2. **Project-level MLflow config I/O** (TOML/YAML) that normalizes local paths so that
    multiple scripts (train/hpo/predict) behave consistently regardless of current working directory.
 
-Notes
+**Notes**
 
-This module intentionally exposes a **small** public surface for marker customization, while keeping
+This module intentionally exposes a *small* public surface for marker customization, while keeping
 the underlying mutable default private. Users should prefer:
 - `get_project_markers`
 - `set_project_markers`
@@ -133,9 +130,7 @@ the underlying mutable default private. Users should prefer:
 - Environment override via `SCIKITPLOT_PROJECT_MARKERS` (strict JSON list of strings)
 - Config override via a TOML file containing `[project].markers = [...]`
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 Option A — temporary (best for automation pipelines)
 
@@ -168,9 +163,8 @@ Option C — config-driven (best for teams)
 >>> markers = ["pyproject.toml", ".git", "configs/mlflow.toml"]
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
+**User guide.** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
 
 |  |  |
 | --- | --- |
@@ -187,13 +181,13 @@ Go BackOpen In Tab
 | [`project_markers`](../modules/generated/scikitplot.mlflow.project_markers.html#scikitplot.mlflow.project_markers "scikitplot.mlflow.project_markers") | Temporarily override module default markers for a block. |
 | [`set_project_markers`](../modules/generated/scikitplot.mlflow.set_project_markers.html#scikitplot.mlflow.set_project_markers "scikitplot.mlflow.set_project_markers") | Set the module default markers. |
 
-## Readiness Helper[#](#readiness-helper "Link to this heading")
+## Readiness Helper
 
 |  |  |
 | --- | --- |
 | [`wait_tracking_ready`](../modules/generated/scikitplot.mlflow.wait_tracking_ready.html#scikitplot.mlflow.wait_tracking_ready "scikitplot.mlflow.wait_tracking_ready") | Wait until the MLflow tracking REST API responds. |
 
-## Security Helper[#](#security-helper "Link to this heading")
+## Security Helper
 
 |  |  |
 | --- | --- |
@@ -204,17 +198,17 @@ Go BackOpen In Tab
 | [`security_policy`](../modules/generated/scikitplot.mlflow.security_policy.html#scikitplot.mlflow.security_policy "scikitplot.mlflow.security_policy") | Temporarily activate a [`SecurityPolicy`](../modules/generated/scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy") for a context block. |
 | [`set_security_policy`](../modules/generated/scikitplot.mlflow.set_security_policy.html#scikitplot.mlflow.set_security_policy "scikitplot.mlflow.set_security_policy") | Set the active [`SecurityPolicy`](../modules/generated/scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy") globally. |
 
-## Server Helper[#](#server-helper "Link to this heading")
+## Server Helper
 
 |  |  |
 | --- | --- |
 | [`SpawnedServer`](../modules/generated/scikitplot.mlflow.SpawnedServer.html#scikitplot.mlflow.SpawnedServer "scikitplot.mlflow.SpawnedServer") | Spawned MLflow server process state. |
 | [`build_server_args`](../modules/generated/scikitplot.mlflow.build_server_args.html#scikitplot.mlflow.build_server_args "scikitplot.mlflow.build_server_args") | Build the CLI args for `mlflow server` from a ServerConfig. |
 | [`build_server_command`](../modules/generated/scikitplot.mlflow.build_server_command.html#scikitplot.mlflow.build_server_command "scikitplot.mlflow.build_server_command") | Build a deterministic `mlflow server` command. |
-| [`interpreter_scripts_env`](../modules/generated/scikitplot.mlflow.interpreter_scripts_env.html#scikitplot.mlflow.interpreter_scripts_env "scikitplot.mlflow.interpreter_scripts_env") | Return a copy of **env** with this interpreter's scripts folder first on `PATH`. |
+| [`interpreter_scripts_env`](../modules/generated/scikitplot.mlflow.interpreter_scripts_env.html#scikitplot.mlflow.interpreter_scripts_env "scikitplot.mlflow.interpreter_scripts_env") | Return a copy of *env* with this interpreter's scripts folder first on `PATH`. |
 | [`spawn_server`](../modules/generated/scikitplot.mlflow.spawn_server.html#scikitplot.mlflow.spawn_server "scikitplot.mlflow.spawn_server") | Spawn an MLflow server subprocess. |
 
-## Session Helper[#](#session-helper "Link to this heading")
+## Session Helper
 
 |  |  |
 | --- | --- |
@@ -223,7 +217,7 @@ Go BackOpen In Tab
 | [`session_from_file`](../modules/generated/scikitplot.mlflow.session_from_file.html#scikitplot.mlflow.session_from_file "scikitplot.mlflow.session_from_file") | Create an MLflow session using a shared project config file (TOML or YAML). |
 | [`session_from_toml`](../modules/generated/scikitplot.mlflow.session_from_toml.html#scikitplot.mlflow.session_from_toml "scikitplot.mlflow.session_from_toml") | Create an MLflow session using a shared project TOML config. |
 
-## Helper[#](#helper "Link to this heading")
+## Helper
 
 |  |  |
 | --- | --- |
@@ -231,7 +225,7 @@ Go BackOpen In Tab
 | [`is_mlflow_installed`](../modules/generated/scikitplot.mlflow.is_mlflow_installed.html#scikitplot.mlflow.is_mlflow_installed "scikitplot.mlflow.is_mlflow_installed") | Check whether MLflow is installed in the current Python environment. |
 | [`mlflow_version`](../modules/generated/scikitplot.mlflow.mlflow_version.html#scikitplot.mlflow.mlflow_version "scikitplot.mlflow.mlflow_version") | Retrieve the installed MLflow version (if available). |
 
-## Workflow Helper[#](#workflow-helper "Link to this heading")
+## Workflow Helper
 
 |  |  |
 | --- | --- |

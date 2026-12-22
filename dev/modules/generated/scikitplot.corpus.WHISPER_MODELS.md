@@ -1,6 +1,6 @@
-# WHISPER\_MODELS[#](#whisper-models "Link to this heading")
+# WHISPER\_MODELS
 
-scikitplot.corpus.WHISPER\_MODELS = ('tiny', 'base', 'small', 'medium', 'large', 'large-v2', 'large-v3')[#](#scikitplot.corpus.WHISPER_MODELS "Link to this definition")
+scikitplot.corpus.WHISPER\_MODELS = ('tiny', 'base', 'small', 'medium', 'large', 'large-v2', 'large-v3')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

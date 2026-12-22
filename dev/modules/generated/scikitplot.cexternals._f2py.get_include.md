@@ -1,6 +1,6 @@
-# get\_include[#](#get-include "Link to this heading")
+# get\_include
 
-scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_f2py/__init__.py#L33)[#](#scikitplot.cexternals._f2py.get_include "Link to this definition")
+scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_f2py/__init__.py#L33)
 :   Return the directory that contains the `fortranobject.c` and `.h` files.
 
     > **Note**
@@ -14,7 +14,7 @@ scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-
     both of these files.
 
     Returns:
-    :   ****include\_path****str
+    :   **include\_path**str
         :   Absolute path to the directory containing `fortranobject.c` and
             `fortranobject.h`.
 
@@ -22,7 +22,7 @@ scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-
     > [`numpy.get_include`](https://numpy.org/devdocs/reference/generated/numpy.get_include.html#numpy.get_include "(in NumPy v2.7.dev0)")
     :   function that returns the numpy include directory
 
-    Notes
+    **Notes**
 
     Added in version 1.21.1.
 

@@ -1,6 +1,6 @@
-# log\_softmax[#](#log-softmax "Link to this heading")
+# log\_softmax
 
-scikitplot.cexperimental.\_logsumexp.log\_softmax(**x**, **axis=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexperimental/_logsumexp.py#L383)[#](#scikitplot.cexperimental._logsumexp.log_softmax "Link to this definition")
+scikitplot.cexperimental.\_logsumexp.log\_softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L383)
 :   Compute the logarithm of the softmax function.
 
     In principle:
@@ -13,29 +13,28 @@ scikitplot.cexperimental.\_logsumexp.log\_softmax(**x**, **axis=None**)[[source]
     but using a more accurate implementation.
 
     Parameters:
-    :   ****x****array\_like
+    :   **x**array\_like
         :   Input array.
 
-        ****axis****int or tuple of ints, optional
+        **axis**int or tuple of ints, optional
         :   Axis to compute values along. Default is None and softmax will be
             computed over the entire array `x`.
 
     Returns:
-    :   ****s****ndarray or scalar
+    :   **s**ndarray or scalar
         :   An array with the same shape as `x`. Exponential of the result will
             sum to 1 along the specified axis. If `x` is a scalar, a scalar is
             returned.
 
-    Notes
+    **Notes**
 
     `log_softmax` is more accurate than `np.log(softmax(x))` with inputs that
     make `softmax` saturate (see examples below).
 
     Added in version 1.5.0.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from scipy.special import log_softmax
@@ -60,4 +59,3 @@ scikitplot.cexperimental.\_logsumexp.log\_softmax(**x**, **axis=None**)[[source]
     array([  0., -inf])
 
     ```
-    Go BackOpen In Tab

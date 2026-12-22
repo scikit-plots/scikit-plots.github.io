@@ -1,4 +1,4 @@
-# scikitplot.lean[#](#module-scikitplot.lean "Link to this heading")
+# scikitplot.lean
 
 Evidence on a Lean project, read from its source text.
 
@@ -23,24 +23,24 @@ decides proofs (`lake build`, `#print axioms`, a replay).
 From the shell: `python -m scikitplot.lean FOLDER [--target NAME]
 [--fail-on sorry]`.
 
-## Modules[#](#modules "Link to this heading")
+## Modules
 
 * `_syntax`: the Lean language core (lexer, command splitter,
   [`LEAN_FLAGS`](../modules/generated/scikitplot.lean.LEAN_FLAGS.html#scikitplot.lean.LEAN_FLAGS "scikitplot.lean.LEAN_FLAGS")), shared with [`scikitplot.corpus.LeanReader`](../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader").
 * `_index`: [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex") and the command line.
 * `_discovery`: discovery and the helper documents, loaded on first use.
 
-Notes
+**Notes**
 
-****Developer.**** Standard library only; nothing is imported from
+**Developer.** Standard library only; nothing is imported from
 [`scikitplot.corpus`](scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") (the corpus reader depends on this package, never
 the reverse).
 
-****User guide.**** See the [Evidence on Lean projects](../user_guide/lean/index.html#lean-index) section for further details.
+**User guide.** See the [Evidence on Lean projects](../user_guide/lean/index.html#lean-index) section for further details.
 
-## Index and evidence[#](#index-and-evidence "Link to this heading")
+## Index and evidence
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of LeanIndex](../_images/inheritance-1ab18801a43379412bfefc1aed2fcb86205ed684.png)
 
@@ -50,13 +50,13 @@ Class inheritance
 | --- | --- |
 | [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex") | Declarations of a Lean project, their audit flags and the names they use. |
 
-## Reading files one at a time[#](#reading-files-one-at-a-time "Link to this heading")
+## Reading files one at a time
 
 |  |  |
 | --- | --- |
 | [`defined_commands`](../modules/generated/scikitplot.lean.defined_commands.html#scikitplot.lean.defined_commands "scikitplot.lean.defined_commands") | Return the command keywords a Lean file's text defines, with the line of each. |
 
-## Audit flags[#](#audit-flags "Link to this heading")
+## Audit flags
 
 |  |  |
 | --- | --- |

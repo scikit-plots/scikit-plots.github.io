@@ -1,4 +1,4 @@
-# Citing `scikit-plots` Guidelines[#](#citing-scikit-plots-guidelines "Link to this heading")
+# Citing `scikit-plots` Guidelines
 
 If scikit-plots contributes to a project that leads to a scientific publication,
 please acknowledge this fact by citing:
@@ -49,7 +49,7 @@ please acknowledge this fact by citing:
 * [`Download BibTeX bibliography file: CITATION.bib`](../_downloads/15f6ae951beb29f64b318c647a36dd71/CITATION.bib)
 * [`Download Citation File Format file: CITATION.cff`](../_downloads/0dcbf0db80e48c87f932b8744e5940c1/CITATION.cff)
 
-## Which entry to cite[#](#which-entry-to-cite "Link to this heading")
+## Which entry to cite
 
 `CITATION.bib` holds two entries:
 
@@ -72,7 +72,7 @@ please acknowledge this fact by citing:
 
     ```
 
-The files record the commit they were **generated from**; a file cannot name
+The files record the commit they were *generated from*; a file cannot name
 the commit that contains it. `CITATION.cff` carries the same facts in the
 [Citation File Format](https://citation-file-format.github.io) (GitHub’s
 “Cite this repository” reads it).
@@ -90,9 +90,9 @@ print(scikitplot.config.citation("build"))
 
 ```
 
-## DOIs[#](#dois "Link to this heading")
+## DOIs
 
-The following DOI represents **all** scikit-plots versions. Please select a more
+The following DOI represents *all* scikit-plots versions. Please select a more
 specific DOI from the list below, referring to the version used for your publication.
 
 Cite all versions?
@@ -101,12 +101,12 @@ You can cite all versions by using the DOI [10.5281/zenodo.13367000](https://doi
 This DOI represents all versions, and will always resolve to the latest one.
 [Read more about doi](https://zenodo.org/help/versioning).
 
-### ✍️ Citation Style APA:[#](#citation-style-apa "Link to this heading")
+### ✍️ Citation Style APA:
 
 * [çelik, muhammed. (2025). “scikit-plots-0.4.0.tar.gz (0.4.0)”. Zenodo. doi:10.5281/zenodo.13367095](https://doi.org/10.5281/zenodo.13367095)
 * [scikit-plots. (2024). “scikit-plots: v0.3.8dev0 (0.3.8dev0)”. Zenodo. doi:10.5281/zenodo.13367001](https://doi.org/10.5281/zenodo.13367001)
 
-### ✍️ Please cite this library using the following DOI by version:[#](#please-cite-this-library-using-the-following-doi-by-version "Link to this heading")
+### ✍️ Please cite this library using the following DOI by version:
 
 all versions
 :   [![https://zenodo.org/badge/DOI/10.5281/zenodo.13367000.svg](https://zenodo.org/badge/DOI/10.5281/zenodo.13367000.svg)](https://doi.org/10.5281/zenodo.13367000)

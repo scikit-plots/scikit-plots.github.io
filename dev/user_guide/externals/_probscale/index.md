@@ -1,6 +1,6 @@
-# Probability Plots (experimental)[#](#probability-plots-experimental "Link to this heading")
+# Probability Plots (experimental)
 
-## Probscale[#](#probscale "Link to this heading")
+## Probscale
 
 This module contains functions related to [`_probscale`](../../../apis/scikitplot.externals.html#module-scikitplot.externals._probscale "scikitplot.externals._probscale").
 

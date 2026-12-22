@@ -1,9 +1,9 @@
-# Judging answers with language models[#](#judging-answers-with-language-models "Link to this heading")
+# Judging answers with language models
 
 Retrieval metrics ([Evaluating retrieval and answers](evaluation.html#corpus-evaluation)) say whether the right context was
 found. They cannot say whether a generated answer stays true to that context,
 answers the question, or beats another model’s answer. For that a model reads
-the answer and gives a verdict: an **LLM judge**.
+the answer and gives a verdict: an *LLM judge*.
 
 Here the judge labels and a fixed formula scores. The judge says which claims
 are supported, which contexts are relevant, or which answer is better, as
@@ -14,7 +14,7 @@ Run the deterministic metrics first. A judge’s scores vary between runs and
 between judges, and a regression in retrieval should not hide behind that
 variance.
 
-## Connect a model[#](#connect-a-model "Link to this heading")
+## Connect a model
 
 [`make_llm`](../../modules/generated/scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm") puts every provider behind one call,
 `llm.complete(prompt, system=...)`:
@@ -63,7 +63,7 @@ gemini = make_llm("gemini", "your-gemini-model", max_tokens=1024)
   with `n_jobs > 1`. Its failure raises [`CacheError`](../../modules/generated/scikitplot.corpus.CacheError.html#scikitplot.corpus.CacheError "scikitplot.corpus.CacheError"), and is not
   mistaken for a model failure.
 
-## Judge one answer[#](#judge-one-answer "Link to this heading")
+## Judge one answer
 
 The examples on this page use a stand-in judge, so they run without an API
 key. Swap in a model from [`make_llm`](../../modules/generated/scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm") for real use:
@@ -121,7 +121,7 @@ no claim has no faithfulness, for example. Contexts may be strings, search
 hits (`hit.doc.text`), documents (`doc.text`) or mappings with `"text"`
 ([`context_texts`](../../modules/generated/scikitplot.corpus.context_texts.html#scikitplot.corpus.context_texts "scikitplot.corpus.context_texts")).
 
-## Evaluate a system[#](#evaluate-a-system "Link to this heading")
+## Evaluate a system
 
 [`evaluate_answers`](../../modules/generated/scikitplot.corpus.evaluate_answers.html#scikitplot.corpus.evaluate_answers "scikitplot.corpus.evaluate_answers") asks your system every question of a dataset and
 scores every answer in two ways: with the deterministic text metrics against
@@ -192,7 +192,7 @@ comparison = report.compare(again)
 
 ```
 
-## Head to head[#](#head-to-head "Link to this heading")
+## Head to head
 
 [`evaluate_preference`](../../modules/generated/scikitplot.corpus.evaluate_preference.html#scikitplot.corpus.evaluate_preference "scikitplot.corpus.evaluate_preference") asks each judge which of two answers is better,
 once in each order. Some models prefer whichever option comes first. A judge
@@ -212,7 +212,7 @@ duel.summary["biased"]["ties"]                   # 2
 
 ```
 
-## Agreement statistics[#](#agreement-statistics "Link to this heading")
+## Agreement statistics
 
 The agreement functions work on any ratings, from models or from people:
 
@@ -232,16 +232,16 @@ round(krippendorff_alpha([[1, 2, 3, None], [1, 2, 2, 4]], level="interval"), 3) 
 
 ```
 
-## Limits[#](#limits "Link to this heading")
+## Limits
 
-* ****Prompt injection.**** A judge reads untrusted text. Answers and contexts are
+* **Prompt injection.** A judge reads untrusted text. Answers and contexts are
   placed in tags, any closing tag inside them is escaped, and the system
   instruction says that tagged text is data. This lowers the risk; it does
   not remove it.
-* ****Bias.**** A judge may favour longer answers, or answers from its own model
+* **Bias.** A judge may favour longer answers, or answers from its own model
   family. Use judges from several providers, read the agreement, and check a
   sample of verdicts (`keep_verdicts=True` keeps them in the report).
-* ****Cost.**** Each judge metric makes one call per item and judge, and
+* **Cost.** Each judge metric makes one call per item and judge, and
   preference makes two. `report.usage` counts responses and tokens, and
   `cache=` avoids paying twice for the same request.
 

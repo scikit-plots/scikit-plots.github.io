@@ -1,12 +1,12 @@
-# scikitplot.preprocessing[#](#module-scikitplot.preprocessing "Link to this heading")
+# scikitplot.preprocessing
 
 Methods for scaling, centering, normalization, binarization, and more.
 
-****User guide.**** See the [Categorical preprocessing](../user_guide/preprocessing/index.html#preprocessing-index) section for further details.
+**User guide.** See the [Categorical preprocessing](../user_guide/preprocessing/index.html#preprocessing-index) section for further details.
 
-## Extended sklearn feature preprocessing.[#](#extended-sklearn-feature-preprocessing "Link to this heading")
+## Extended sklearn feature preprocessing.
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of DummyCodeEncoder, GetDummies](../_images/inheritance-684d587075e791eb7cb12be32b681c57b14cba95.png)
 

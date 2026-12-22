@@ -1,14 +1,14 @@
-# fatal[#](#fatal "Link to this heading")
+# fatal
 
-scikitplot.logging.fatal(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1481)[#](#scikitplot.logging.fatal "Link to this definition")
+scikitplot.logging.fatal(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1481)
 :   Log a message at the FATAL -> CRITICAL log level.
 
     Parameters:
-    :   ****msg****str
+    :   **msg**str
         :   The log message to be logged.
 
-        ****args****any
+        **args**any
         :   Arguments for string formatting in the message.
 
-        ****kwargs****any
+        **kwargs**any
         :   Additional keyword arguments for logging.

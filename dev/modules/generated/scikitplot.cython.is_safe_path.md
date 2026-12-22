@@ -1,13 +1,13 @@
-# is\_safe\_path[#](#is-safe-path "Link to this heading")
+# is\_safe\_path
 
-scikitplot.cython.is\_safe\_path(**path**, **\***, **allow\_absolute=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_security.py#L384)[#](#scikitplot.cython.is_safe_path "Link to this definition")
+scikitplot.cython.is\_safe\_path(*path*, *\**, *allow\_absolute=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L384)
 :   Return `True` when a filesystem path does not contain traversal sequences.
 
     Parameters:
-    :   ****path****str or os.PathLike
+    :   **path**str or os.PathLike
         :   Path to validate.
 
-        ****allow\_absolute****bool, default=False
+        **allow\_absolute**bool, default=False
         :   If `False`, absolute paths are considered unsafe.
 
     Returns:
@@ -15,20 +15,19 @@ scikitplot.cython.is\_safe\_path(**path**, **\***, **allow\_absolute=False**)[[s
         :   `True` if the path passes all checks, `False` otherwise.
 
     Parameters:
-    :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****allow\_absolute**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **allow\_absolute** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     Path-traversal sequences (`../`, `..\\`, `~`) are always
     rejected regardless of `allow_absolute`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> is_safe_path("include/mylib")
     True
@@ -40,4 +39,3 @@ scikitplot.cython.is\_safe\_path(**path**, **\***, **allow\_absolute=False**)[[s
     False
 
     ```
-    Go BackOpen In Tab

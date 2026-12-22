@@ -1,4 +1,4 @@
-# My tags: model-workflow: vector-db[#](#my-tags-model-workflow-vector-db "Link to this heading")
+# My tags: model-workflow: vector-db
 
 With this tag
 

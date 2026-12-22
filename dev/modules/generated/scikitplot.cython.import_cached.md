@@ -1,16 +1,16 @@
-# import\_cached[#](#import-cached "Link to this heading")
+# import\_cached
 
-scikitplot.cython.import\_cached(**key**, **\***, **cache\_dir=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_public.py#L745)[#](#scikitplot.cython.import_cached "Link to this definition")
-:   Import a cached **module** entry and return the loaded module.
+scikitplot.cython.import\_cached(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L745)
+:   Import a cached *module* entry and return the loaded module.
 
     Parameters:
-    :   * ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   * **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**ModuleType**](https://docs.python.org/3/library/types.html#types.ModuleType "(in Python v3.15)")
+    :   [*ModuleType*](https://docs.python.org/3/library/types.html#types.ModuleType "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

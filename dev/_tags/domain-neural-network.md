@@ -1,4 +1,4 @@
-# My tags: domain: neural network[#](#my-tags-domain-neural-network "Link to this heading")
+# My tags: domain: neural network
 
 With this tag
 

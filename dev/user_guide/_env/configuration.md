@@ -1,6 +1,6 @@
-# Requests and configuration[#](#requests-and-configuration "Link to this heading")
+# Requests and configuration
 
-A request says **what** to build. It can come from arguments, from a file, or
+A request says *what* to build. It can come from arguments, from a file, or
 both (arguments win). With neither `--config` nor `-n`/`-p`, the builder
 looks for `scikitplot-env.toml` (`.json`, `.yaml`, `.yml`) or a
 `pyproject.toml` with `[tool.scikitplot.env]` from the working directory
@@ -33,7 +33,7 @@ The same content as JSON or YAML gives the same request and the same
 digest. Unknown keys are refused, so a typo is an error, not a silently
 ignored setting.
 
-## Dependency sources[#](#dependency-sources "Link to this heading")
+## Dependency sources
 
 | Source | What is read |
 | --- | --- |
@@ -52,7 +52,7 @@ the same file gives the same environment whichever backend builds it; keys
 no backend can apply the same way (`variables`, pip options other than
 `-r`/`-e`) are refused with a hint instead of being dropped.
 
-## Presets[#](#presets "Link to this heading")
+## Presets
 
 `profile` applies a preset below the file and the arguments:
 
@@ -66,7 +66,7 @@ no backend can apply the same way (`variables`, pip options other than
 `scikitplot env validate --format json` shows the request and, under
 `origins`, which layer (default, preset, file, invocation) set each value.
 
-## Policies and approvals[#](#policies-and-approvals "Link to this heading")
+## Policies and approvals
 
 Policies say how the builder may behave; approvals say what it may change
 outside the environment itself. Three things need an approval: installing a
@@ -85,7 +85,7 @@ asks (a missing approval is an error); `always` asks at a terminal for
 every approval that was not given beforehand, also in CI, and is an error
 without a terminal (piped input is not an answer).
 
-## Credentials[#](#credentials "Link to this heading")
+## Credentials
 
 A URL with user info (`user:password@` or a bare `token@`) or an
 anaconda.org `/t/<token>/` part is refused in every request field

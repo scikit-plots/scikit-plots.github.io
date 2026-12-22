@@ -1,15 +1,15 @@
-# component\_catalog[#](#component-catalog "Link to this heading")
+# component\_catalog
 
-scikitplot.corpus.component\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_catalog.py#L360)[#](#scikitplot.corpus.component_catalog "Link to this definition")
+scikitplot.corpus.component\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L360)
 :   Build a snapshot of every registered component.
 
     Returns:
     :   ComponentCatalog
 
     Return type:
-    :   [**ComponentCatalog**](scikitplot.corpus.ComponentCatalog.html#scikitplot.corpus.ComponentCatalog "scikitplot.corpus._catalog.ComponentCatalog")
+    :   [*ComponentCatalog*](scikitplot.corpus.ComponentCatalog.html#scikitplot.corpus.ComponentCatalog "scikitplot.corpus._catalog.ComponentCatalog")
 
-    Notes
+    **Notes**
 
     Never raises. A registry that cannot be imported contributes nothing rather
     than failing the whole catalog, so a partially-installed environment can
@@ -17,13 +17,11 @@ scikitplot.corpus.component\_catalog()[[source]](https://github.com/scikit-plots
     and [`ComponentCatalog.discovery_failures`](scikitplot.corpus.ComponentCatalog.html#scikitplot.corpus.ComponentCatalog.discovery_failures "scikitplot.corpus.ComponentCatalog.discovery_failures") returns it. A source that
     could not be consulted is not an answer about components.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> catalog = component_catalog()
     >>> "index" in catalog.categories()
     True
 
     ```
-    Go BackOpen In Tab

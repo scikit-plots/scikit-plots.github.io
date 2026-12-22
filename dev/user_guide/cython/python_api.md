@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 The public surface is intentionally large, so use the stability registry rather
 than assuming every exported helper has the same compatibility promise.

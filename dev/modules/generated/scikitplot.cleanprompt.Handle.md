@@ -1,45 +1,45 @@
-# Handle[#](#handle "Link to this heading")
+# Handle
 
-class scikitplot.cleanprompt.Handle(**vault**, **policy**, **entries=()**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L151)[#](#scikitplot.cleanprompt.Handle "Link to this definition")
-:   Everything needed to decode a reply. ****Holds the removed values****.
+class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)
+:   Everything needed to decode a reply. **Holds the removed values**.
 
     Parameters:
-    :   ****vault****Vault
+    :   **vault**Vault
         :   Label-to-value mapping.
 
-        ****policy****RedactionPolicy
+        **policy**RedactionPolicy
         :   The policy that produced the labels; supplies the placeholder grammar.
 
-        ****entries****tuple of Entry
+        **entries**tuple of Entry
         :   Ordered record of what was replaced, used to seed a following turn.
 
     Parameters:
-    :   * ****vault**** ([**Vault**](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault"))
-        * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
-        * ****entries**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**Entry**](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt.Entry")**,** **...****]**)
+    :   * **vault** ([*Vault*](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault"))
+        * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
+        * **entries** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*Entry*](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt.Entry")*,* *...**]*)
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Treat a handle like a password: keep it on the machine that
+    **User notes.** Treat a handle like a password: keep it on the machine that
     created it and let it go out of scope when you are done. Printing or
     logging it discloses nothing — its representation reports counts, not
     values.
 
-    ****Developer notes.**** Deliberately **not** a plain tuple with the safe text.
+    **Developer notes.** Deliberately *not* a plain tuple with the safe text.
     Keeping the safe half and the unsafe half in different objects means a
     caller who serializes “the result” cannot accidentally serialize the
     secrets, which is the mistake the upstream web tier made by putting the
     mapping in a cookie.
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L266)[#](#scikitplot.cleanprompt.Handle.clear "Link to this definition")
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L266)
     :   Drop every value this handle holds.
 
         Return type:
         :   None
 
-    entries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Entry](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt.Entry"), ...] = ()[#](#scikitplot.cleanprompt.Handle.entries "Link to this definition")
+    entries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Entry](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt.Entry"), ...] = ()
 
-    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L194)[#](#scikitplot.cleanprompt.Handle.export "Link to this definition")
+    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L194)
     :   Return a JSON-safe document containing the values.
 
         Returns:
@@ -51,29 +51,29 @@ class scikitplot.cleanprompt.Handle(**vault**, **policy**, **entries=()**)[[sour
             :   If the vault has been cleared.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****User notes.**** This is the deliberate, named way to move a handle
+        **User notes.** This is the deliberate, named way to move a handle
         across a process boundary — a web request, a queue, a subprocess. It
         contains the removed values in clear text. Nothing in this submodule
         calls it implicitly.
 
-    property labels: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][#](#scikitplot.cleanprompt.Handle.labels "Link to this definition")
+    property labels: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]
     :   Every placeholder issued. Labels are not secrets.
 
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod load(**document**, **policy=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L221)[#](#scikitplot.cleanprompt.Handle.load "Link to this definition")
+    classmethod load(*document*, *policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L221)
     :   Rebuild a handle from [`export`](#scikitplot.cleanprompt.Handle.export "scikitplot.cleanprompt.Handle.export") output.
 
         Parameters:
-        :   ****document****mapping
+        :   **document**mapping
             :   The exported document.
 
-            ****policy****RedactionPolicy, optional
+            **policy**RedactionPolicy, optional
             :   Policy to decode under. Defaults to
                 `DEFAULT_POLICY`.
 
@@ -88,12 +88,12 @@ class scikitplot.cleanprompt.Handle(**vault**, **policy**, **entries=()**)[[sour
                 `policy`.
 
         Parameters:
-        :   * ****document**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") **|** **None**)
+        :   * **document** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+            * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") *|* *None*)
 
         Return type:
-        :   [**Handle**](#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")
+        :   [*Handle*](#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")
 
-    policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L151)[#](#scikitplot.cleanprompt.Handle.policy "Link to this definition")
+    policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)
 
-    vault: [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L151)[#](#scikitplot.cleanprompt.Handle.vault "Link to this definition")
+    vault: [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)

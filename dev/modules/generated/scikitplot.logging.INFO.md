@@ -1,6 +1,6 @@
-# INFO[#](#info "Link to this heading")
+# INFO
 
-scikitplot.logging.INFO = 20[#](#scikitplot.logging.INFO "Link to this definition")
+scikitplot.logging.INFO = 20
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

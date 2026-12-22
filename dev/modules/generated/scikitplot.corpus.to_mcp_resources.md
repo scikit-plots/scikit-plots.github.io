@@ -1,13 +1,13 @@
-# to\_mcp\_resources[#](#to-mcp-resources "Link to this heading")
+# to\_mcp\_resources
 
-scikitplot.corpus.to\_mcp\_resources(**documents**, **\***, **uri\_prefix='corpus://'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L271)[#](#scikitplot.corpus.to_mcp_resources "Link to this definition")
+scikitplot.corpus.to\_mcp\_resources(*documents*, *\**, *uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L271)
 :   Convert documents to MCP `resources/read` response format.
 
     Parameters:
-    :   ****documents****Sequence[CorpusDocument]
+    :   **documents**Sequence[CorpusDocument]
         :   Source documents.
 
-        ****uri\_prefix****str, optional
+        **uri\_prefix**str, optional
         :   URI prefix for resource identifiers.
 
     Returns:
@@ -16,26 +16,26 @@ scikitplot.corpus.to\_mcp\_resources(**documents**, **\***, **uri\_prefix='corpu
             `mimeType`, `text`, and `metadata` keys.
 
     Parameters:
-    :   * ****documents**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****uri\_prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **documents** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **uri\_prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    Notes
+    **Notes**
 
-    ****User note:**** These resources can be served by any MCP server
+    **User note:** These resources can be served by any MCP server
     implementation. The URI scheme `corpus://{doc_id}` provides
     unique addressability for each chunk.
 
-    References
+    **References**
 
     [1]
 
     Model Context Protocol specification,
     <https://modelcontextprotocol.io/>
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

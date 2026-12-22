@@ -1,9 +1,9 @@
-# Retrieval and similarity[#](#retrieval-and-similarity "Link to this heading")
+# Retrieval and similarity
 
 Corpus supports its existing lexical/vector/hybrid retrieval stack and can also
 consume user scorers through [`CustomRetrievalIndex`](../../modules/generated/scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex").
 
-## Hybrid fusion[#](#hybrid-fusion "Link to this heading")
+## Hybrid fusion
 
 Every hybrid path fuses ranks by one rule, [`FusionPolicy`](../../modules/generated/scikitplot.corpus.FusionPolicy.html#scikitplot.corpus.FusionPolicy "scikitplot.corpus.FusionPolicy") (weighted
 reciprocal rank fusion): [`RetrievalIndex.search`](../../modules/generated/scikitplot.corpus.RetrievalIndex.html#scikitplot.corpus.RetrievalIndex.search "scikitplot.corpus.RetrievalIndex.search") with
@@ -33,13 +33,13 @@ dict(FusionPolicy.from_alpha(1.0).weights)         # {'lexical': 0.0, 'dense': 1
 
 ```
 
-## Probability fusion[#](#probability-fusion "Link to this heading")
+## Probability fusion
 
 When every leg has a fitted calibrator (for example
 [`scikitplot.rank_bm25.ScoreCalibrator`](../../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html#scikitplot.rank_bm25.ScoreCalibrator "scikitplot.rank_bm25.ScoreCalibrator") for BM25 scores and another for
 dense scores), [`LogOddsFusion`](../../modules/generated/scikitplot.corpus.LogOddsFusion.html#scikitplot.corpus.LogOddsFusion "scikitplot.corpus.LogOddsFusion") combines the legs as evidence and returns
 probabilities of relevance instead of rank scores. Each leg passes its raw
-`(doc_id, score)` hits **and** its calibrator, so an uncalibrated score cannot
+`(doc_id, score)` hits *and* its calibrator, so an uncalibrated score cannot
 enter; an unfitted calibrator is refused.
 
 A document’s log-odds is `logit(base_rate)` plus, for every leg that listed
@@ -66,7 +66,7 @@ Lexical and dense legs are rarely independent, and correlated legs make the
 fused probability over-confident. That cannot be measured without labels:
 check the fused probabilities with [`calibration_report`](../../modules/generated/scikitplot.corpus.calibration_report.html#scikitplot.corpus.calibration_report "scikitplot.corpus.calibration_report") on held-out
 labelled queries, and lower the weight of a correlated leg when they are
-over-confident. `evidence_correlation` is the **marginal** correlation of each
+over-confident. `evidence_correlation` is the *marginal* correlation of each
 pair of legs’ evidence over the documents both listed. It is positive whenever
 both legs are informative, so it does not test independence; a value near 1
 means two legs are nearly duplicates. Rank fusion ([`FusionPolicy`](../../modules/generated/scikitplot.corpus.FusionPolicy.html#scikitplot.corpus.FusionPolicy "scikitplot.corpus.FusionPolicy"))
@@ -111,7 +111,7 @@ hits[0].native_metric  # "logodds_probability"
   on a scoped index, and the reverse. Cosine similarity does not depend on the
   scope, so a dense-only fusion (lexical weight 0) runs under any scope.
 
-## Cutting a ranked list[#](#cutting-a-ranked-list "Link to this heading")
+## Cutting a ranked list
 
 [`CutPolicy`](../../modules/generated/scikitplot.corpus.CutPolicy.html#scikitplot.corpus.CutPolicy "scikitplot.corpus.CutPolicy") decides how many of a ranked list to keep instead of always
 `top_k`: `"fixed"` keeps `max_k`; `"threshold"` keeps every hit scoring
@@ -133,7 +133,7 @@ mean something different for each query. Use it on calibrated probabilities,
 such as probability-fusion hits. A large gap marks a ranking boundary; it does
 not show that the hits above it answer the question.
 
-## Caching searches[#](#caching-searches "Link to this heading")
+## Caching searches
 
 [`CachedSearch`](../../modules/generated/scikitplot.corpus.CachedSearch.html#scikitplot.corpus.CachedSearch "scikitplot.corpus.CachedSearch") wraps one index and returns a stored response when every
 input that decides it is unchanged: the index’s content generation (a rebuild
@@ -156,7 +156,7 @@ time. Each hit returns a fresh copy of the hits list, and the cache is safe to
 share between threads. It is an exact cache: a similar query is a different
 question and is not served from it.
 
-## Filtering a search[#](#filtering-a-search "Link to this heading")
+## Filtering a search
 
 [`RetrievalIndex.search`](../../modules/generated/scikitplot.corpus.RetrievalIndex.html#scikitplot.corpus.RetrievalIndex.search "scikitplot.corpus.RetrievalIndex.search") takes `filter=`: a [`Filter`](../../modules/generated/scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus.Filter") expression
 of the nine operators (`Eq`, `NotEq`, `In`, `NotIn`, `Range`,
@@ -198,7 +198,7 @@ filter_to_dict(And(Eq("collection_id", "public"), query_filter))["op"]  # 'and'
 
 ```
 
-## Levenshtein facade[#](#levenshtein-facade "Link to this heading")
+## Levenshtein facade
 
 [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") is intentionally independent from Corpus and is
 always importable. The automatic backend preference is:
@@ -252,14 +252,14 @@ does not change the filtering contract. `top_k` is therefore an upper bound:
 a cutoff can intentionally return fewer hits when the remaining candidates are
 too dissimilar.
 
-## Choosing a metric[#](#choosing-a-metric "Link to this heading")
+## Choosing a metric
 
 Levenshtein distance is a character/sequence edit metric, not a semantic
 embedding model. It is useful for spelling variants, OCR noise, identifiers,
 near-duplicate labels and fuzzy lexical matching. Do not present edit-distance
 similarity as semantic equivalence.
 
-## Embedding cache[#](#embedding-cache "Link to this heading")
+## Embedding cache
 
 [`EmbeddingEngine`](../../modules/generated/scikitplot.corpus.EmbeddingEngine.html#scikitplot.corpus.EmbeddingEngine "scikitplot.corpus.EmbeddingEngine") caches vectors on disk under a key that names the
 texts, the model and its revision, the backend, the provider and the output
@@ -309,7 +309,7 @@ modification time. Its image and audio models have no revision, so it caches
 only with `CachePolicy(unpinned="allow")`; a custom backend or projection is
 never cached.
 
-## Retrieval execution plan[#](#retrieval-execution-plan "Link to this heading")
+## Retrieval execution plan
 
 [`RetrievalExecutionPlan`](../../modules/generated/scikitplot.corpus.RetrievalExecutionPlan.html#scikitplot.corpus.RetrievalExecutionPlan "scikitplot.corpus.RetrievalExecutionPlan") runs a query through typed stages, always in
 this order: `transform` (the query to one or more queries), `retrieve`
@@ -382,11 +382,11 @@ context held the sentence for 0.94 of the queries, against 0.95 whose ten hits
 held it: a budget drops the evidence that ranks too low to fit. No stage is a
 default.
 
-## Routing by query shape[#](#routing-by-query-shape "Link to this heading")
+## Routing by query shape
 
 [`route`](../../modules/generated/scikitplot.corpus.route.html#scikitplot.corpus.route "scikitplot.corpus.route") chooses the evidence paths of a query by rule, never by a model.
 A plain query gets lexical and dense (and graph, when the index has one). A
-query whose words show a **shape** also gets the paths that shape needs, when
+query whose words show a *shape* also gets the paths that shape needs, when
 the index has them; [`DEFAULT_ROUTING_POLICY`](../../modules/generated/scikitplot.corpus.DEFAULT_ROUTING_POLICY.html#scikitplot.corpus.DEFAULT_ROUTING_POLICY "scikitplot.corpus.DEFAULT_ROUTING_POLICY") knows five, in English:
 
 | Shape | Typical words | Adds |
@@ -420,7 +420,7 @@ of it. A quoted phrase still routes lexical only. The labelled routing set
 `scikitplot/corpus/tests/data/routing_set.json` pins the default policy’s
 behaviour, near misses (`notebook`, `knot`, `sectional`) included.
 
-## Corrective retrieval[#](#corrective-retrieval "Link to this heading")
+## Corrective retrieval
 
 [`CorrectiveRetrieval`](../../modules/generated/scikitplot.corpus.CorrectiveRetrieval.html#scikitplot.corpus.CorrectiveRetrieval "scikitplot.corpus.CorrectiveRetrieval") grades what a search returned and decides what to
 do with it: `correct` evidence is `accepted` (`corrected` when a later

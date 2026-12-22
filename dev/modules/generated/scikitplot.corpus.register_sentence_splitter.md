@@ -1,29 +1,27 @@
-# register\_sentence\_splitter[#](#register-sentence-splitter "Link to this heading")
+# register\_sentence\_splitter
 
-scikitplot.corpus.register\_sentence\_splitter(**name**, **splitter**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L822)[#](#scikitplot.corpus.register_sentence_splitter "Link to this definition")
+scikitplot.corpus.register\_sentence\_splitter(*name*, *splitter*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L822)
 :   Register a named [`SentenceSplitterProtocol`](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus.SentenceSplitterProtocol") implementation.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Registry key.
 
-        ****splitter****SentenceSplitterProtocol
+        **splitter**SentenceSplitterProtocol
         :   Sentence splitter instance.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****splitter**** ([**SentenceSplitterProtocol**](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus._chunkers._custom_tokenizer.SentenceSplitterProtocol"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **splitter** ([*SentenceSplitterProtocol*](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus._chunkers._custom_tokenizer.SentenceSplitterProtocol"))
 
     Return type:
     :   None
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> register_sentence_splitter(
     ...     "pysbd_en", FunctionSentenceSplitter(lambda t: t.split(". "))
     ... )
 
     ```
-    Go BackOpen In Tab

@@ -1,4 +1,4 @@
-# [Git Resources Guidelines](#id2)[#](#git-resources-guidelines "Link to this heading")
+# [Git Resources Guidelines](#id2)
 
 Git is central to astropy development. While Git is undeniably complex and at times
 inscrutable, in practice there is only a very small subset of commands that you will
@@ -8,7 +8,7 @@ guidance to using Git along with a list of resources for learning more about Git
 If you have never used git or have limited experience with it, take a few
 minutes to look at Git Basics, part of a much longer [git book](https://git-scm.com/book/).
 
-## Essential [git](https://git-scm.com/) commands[#](#essential-git-commands "Link to this heading")
+## Essential [git](https://git-scm.com/) commands
 
 Here are a few `git` commands you are likely to encounter in contributing
 to Astropy. In general if you google “git <command>” you will get the appropriate documentation page from [git-scm.com](https://git-scm.com/docs).
@@ -31,14 +31,14 @@ You may also consider using an Interactive Development
 Environment (IDE) like [PyCharm](https://www.jetbrains.com/pycharm/) or [Visual Studio Code](https://code.visualstudio.com/). Both of these IDEs have
 built-in Git support.
 
-## [If something goes wrong](#id4)[#](#if-something-goes-wrong "Link to this heading")
+## [If something goes wrong](#id4)
 
 [git](https://git-scm.com/) provides a number of ways to recover from errors. If you end up making a
 [git](https://git-scm.com/) mistake, do not hesitate to ask for help. An additional resource that
 walks you through recovering from [git](https://git-scm.com/) mistakes is the
 [git choose-your-own-adventure](http://sethrobertson.github.io/GitFixUm/fixup.html).
 
-## [Tutorials and summaries](#id5)[#](#tutorials-and-summaries "Link to this heading")
+## [Tutorials and summaries](#id5)
 
 * [GitHub Help](https://help.github.com/) has an excellent series of how-to guides.
 * [learn.github](https://services.github.com/) has an excellent series of tutorials
@@ -53,18 +53,18 @@ walks you through recovering from [git](https://git-scm.com/) mistakes is the
 * Fernando Perez’s [ipython notebook on using git in science](https://nbviewer.jupyter.org/github/fperez/reprosw/blob/master/Version%20Control.ipynb)
 * A good but technical page on [git concepts](https://www.sbf5.com/~cduan/technical/git/)
 
-## [Additional Tips and Tricks](#id6)[#](#additional-tips-and-tricks "Link to this heading")
+## [Additional Tips and Tricks](#id6)
 
-### About Names in [git](https://git-scm.com/)[#](#about-names-in-git "Link to this heading")
+### About Names in [git](https://git-scm.com/)
 
 > **Important**
 > tl;dr: Never work in your main branch, always work in a feature branch.
 
-[git](https://git-scm.com/) is a **distributed** version control system. Each clone of
+[git](https://git-scm.com/) is a *distributed* version control system. Each clone of
 a repository is, itself, a repository. That can lead to some confusion,
 especially for the branch called `main`. If you list all of the branches
 your clone of git knows about with `git branch -a` you will see there are
-**three** different branches called `main`:
+*three* different branches called `main`:
 
 ```
 * main                              # this is main in your local repo
@@ -81,11 +81,11 @@ This duplication of names can get very confusing when working with pull
 requests, especially when the official main branch, `upstream/main`,
 changes due to other contributions before your contributions are merged in.
 
-### Delete a branch on GitHub[#](#delete-a-branch-on-github "Link to this heading")
+### Delete a branch on GitHub
 
 [git](https://git-scm.com/) strongly encourages making a new branch each time you make a change in the
 code. At some point you will need to clean up the branches you no longer need–
-that point is **after** your changes have been accepted if you made a pull request
+that point is *after* your changes have been accepted if you made a pull request
 for those changes.
 
 There are two places to delete the branch: in your local repo and on GitHub.
@@ -116,7 +116,7 @@ git push origin :my-unwanted-branch
 deleting a branch](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository)
 if you want to delete the GitHub copy through GitHub.
 
-### Several people sharing a single repository[#](#several-people-sharing-a-single-repository "Link to this heading")
+### Several people sharing a single repository
 
 If you want to work on some stuff with other people, where you are all
 committing into the same repository, or even the same branch, then just
@@ -151,7 +151,7 @@ git push origin main # pushes directly into your repo
 
 ```
 
-### Explore your repository[#](#explore-your-repository "Link to this heading")
+### Explore your repository
 
 To see a graphical representation of the repository branches and
 commits:
@@ -171,7 +171,7 @@ git log
 You can also look at the [network graph visualizer](https://github.blog/2008-04-10-say-hello-to-the-network-graph-visualizer/) for your GitHub
 repo.
 
-### Rebasing on main[#](#rebasing-on-main "Link to this heading")
+### Rebasing on main
 
 Let’s say you thought of some work you’d like to do. You
 `git fetch upstream --tags` and [Make a new feature branch](guide_devel_workflow.html#make-feature-branch) called
@@ -264,7 +264,7 @@ ways you can actually lose commits with git. Also note that it is never allowed
 to force push to the main astropy repo (typically called `upstream`), because
 this would re-write commit history and thus cause problems for all others.
 
-### Recovering from mess-ups[#](#recovering-from-mess-ups "Link to this heading")
+### Recovering from mess-ups
 
 Sometimes, you mess up merges or rebases. Luckily, in git it is relatively
 straightforward to recover from such mistakes.
@@ -300,7 +300,7 @@ git reset --hard cool-feature@{2}
 
 ```
 
-### Rewriting commit history[#](#rewriting-commit-history "Link to this heading")
+### Rewriting commit history
 
 > **Note**
 > Do this only for your own feature branches.
@@ -308,7 +308,7 @@ git reset --hard cool-feature@{2}
 There’s an embarrassing typo in a commit you made? Or perhaps the you
 made several false starts you would like the posterity not to see.
 
-This can be done via **interactive rebasing**.
+This can be done via *interactive rebasing*.
 
 Suppose that the commit history looks like this:
 
@@ -400,7 +400,7 @@ and the history looks now like this:
 
 If it went wrong, recovery is again possible as explained [above](guide_devel_workflow.html#recovering-from-mess-up) or [Recovering from mess-ups](#recovering-from-mess-up-git).
 
-### Merge commits and cherry picks[#](#merge-commits-and-cherry-picks "Link to this heading")
+### Merge commits and cherry picks
 
 Let’s say that you have a fork (origin) on GitHub of the main Astropy
 repository (upstream). Your fork is up to date with upstream’s main branch
@@ -503,7 +503,7 @@ any merge that has conflicts–you can resolve any conflicts manually and then
 commit. As long as the fix being merged is reasonably self-contained this
 usually requires little effort.
 
-### Git mailmap[#](#git-mailmap "Link to this heading")
+### Git mailmap
 
 If you need to edit [.mailmap](https://git-scm.com/docs/gitmailmap) and know how to do
 it then you can open a pull request for that. Please run [git shortlog -es](https://git-scm.com/docs/git-shortlog) locally first with your changes to make sure

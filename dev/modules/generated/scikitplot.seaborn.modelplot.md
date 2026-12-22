@@ -1,6 +1,6 @@
-# modelplot[#](#modelplot "Link to this heading")
+# modelplot
 
-scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hue=None**, **x\_estimator=None**, **kind=None**, **top\_n=None**, **error\_bars=True**, **color=None**, **ax=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/seaborn/_model.py#L226)[#](#scikitplot.seaborn.modelplot "Link to this definition")
+scikitplot.seaborn.modelplot(*data=None*, *\**, *x=None*, *y=None*, *hue=None*, *x\_estimator=None*, *kind=None*, *top\_n=None*, *error\_bars=True*, *color=None*, *ax=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/seaborn/_model.py#L226)
 :   Plot a fitted model’s attributes.
 
     Supported kinds:
@@ -12,35 +12,35 @@ scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hu
       deviation across members.
 
     Parameters:
-    :   ****data, x, y, hue****None
+    :   **data, x, y, hue**None
         :   Not used: the plotted values come from `x_estimator`. Passing any of
             them raises [`ValueError`](https://docs.python.org/3/builtins/exceptions.html#ValueError "(in Python v3.15)"); for a confusion matrix of labels and
             predictions use [`evalplot`](scikitplot.seaborn.evalplot.html#scikitplot.seaborn.evalplot "scikitplot.seaborn.evalplot").
 
-        ****x\_estimator****estimator
+        **x\_estimator**estimator
         :   Fitted estimator with `feature_importances_` (for example a random
             forest or gradient boosting model). For a
             [`Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)"), pass `pipeline[-1]`.
 
-        ****kind****{‘feature\_importances’} or None, default=None
+        **kind**{‘feature\_importances’} or None, default=None
         :   Kind of plot; `None` means `'feature_importances'`. Matching is
             case-insensitive.
 
-        ****top\_n****int or None, default=None
+        **top\_n**int or None, default=None
         :   Show only the `top_n` most important features. Ties keep the input
             feature order.
 
-        ****error\_bars****bool, default=True
+        **error\_bars**bool, default=True
         :   Draw the spread across ensemble members when it is available.
 
-        ****color****color or None, default=None
+        **color**color or None, default=None
         :   Bar color; `None` uses the Axes’ property cycle.
 
-        ****ax****matplotlib.axes.Axes or None, default=None
-        :   Axes to draw on; `None` uses [`matplotlib.pyplot.gca`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.pyplot.gca.html#matplotlib.pyplot.gca "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+        **ax**matplotlib.axes.Axes or None, default=None
+        :   Axes to draw on; `None` uses [`matplotlib.pyplot.gca`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.pyplot.gca.html#matplotlib.pyplot.gca "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-        ****\*\*kwargs****
-        :   Passed to [`matplotlib.axes.Axes.barh`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.barh.html#matplotlib.axes.Axes.barh "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") (for example `alpha`,
+        **\*\*kwargs**
+        :   Passed to [`matplotlib.axes.Axes.barh`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.barh.html#matplotlib.axes.Axes.barh "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") (for example `alpha`,
             `edgecolor`, `xerr` to override the error bars).
 
     Returns:
@@ -60,13 +60,13 @@ scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hu
         :   If `x_estimator` is not fitted.
 
     Parameters:
-    :   * ****kind**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'feature\_importances'****]** **|** **None**)
-        * ****top\_n**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****error\_bars**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****ax**** ([**Axes**](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") **|** **None**)
+    :   * **kind** ([*Literal*](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")*[**'feature\_importances'**]* *|* *None*)
+        * **top\_n** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **error\_bars** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **ax** ([*Axes*](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") *|* *None*)
 
     Return type:
-    :   [**Axes**](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+    :   [*Axes*](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
     > **See also**
     > [`evalplot`](scikitplot.seaborn.evalplot.html#scikitplot.seaborn.evalplot "scikitplot.seaborn.evalplot")
@@ -75,7 +75,7 @@ scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hu
     [`sklearn.inspection.permutation_importance`](https://scikit-learn.org/dev/modules/generated/sklearn.inspection.permutation_importance.html#sklearn.inspection.permutation_importance "(in scikit-learn v1.11)")
     :   Model-agnostic importances.
 
-    Notes
+    **Notes**
 
     User note: impurity-based importances (trees) are computed on the training
     data and favour high-cardinality features; prefer
@@ -86,9 +86,8 @@ scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hu
     and drew a confusion matrix from `x`/`y` whatever `kind` said;
     those arguments now raise instead of being silently reinterpreted.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.datasets import load_iris
     >>> from sklearn.ensemble import RandomForestClassifier
@@ -102,6 +101,4 @@ scikitplot.seaborn.modelplot(**data=None**, **\***, **x=None**, **y=None**, **hu
     <Axes: title={'center': 'Feature importances'}, xlabel='Importance'>
 
     ```
-    ![../../_images/scikitplot.seaborn.modelplot_0_1.png](../../_images/scikitplot.seaborn.modelplot_0_1.png)Go BackOpen In Tab
-
-Make live
+    ![../../_images/scikitplot.seaborn.modelplot_0_1.png](../../_images/scikitplot.seaborn.modelplot_0_1.png)

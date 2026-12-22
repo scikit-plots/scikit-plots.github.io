@@ -1,10 +1,10 @@
-# CustomNormalizer[#](#customnormalizer "Link to this heading")
+# CustomNormalizer
 
-class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_mode=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L396)[#](#scikitplot.corpus.CustomNormalizer "Link to this definition")
+class scikitplot.corpus.CustomNormalizer(*fn*, *\**, *name=None*, *text\_mode=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L396)
 :   Wrap any callable as a `NormalizerBase`.
 
     Parameters:
-    :   ****fn****callable
+    :   **fn**callable
         :   Normalizer callable. One of two signatures accepted:
 
             `(doc: CorpusDocument) -> CorpusDocument`
@@ -16,10 +16,10 @@ class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_
                 `doc.replace(normalized_text=result)` automatically.
                 Detected by inspecting whether the return value is a `str`.
 
-        ****name****str, optional
+        **name**str, optional
         :   Human-readable label used in `__repr__`.
 
-        ****text\_mode****bool, optional
+        **text\_mode**bool, optional
         :   When `True`, treat `fn` as a `str → str` transform and wrap
             automatically. When `False` (default), treat `fn` as a full
             `CorpusDocument → CorpusDocument` transform. Pass `True` for
@@ -31,9 +31,9 @@ class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_
         :   If `fn` is not callable.
 
     Parameters:
-    :   * ****fn**** (**Callable****[****...****,** **Any****]**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****text\_mode**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **fn** (*Callable**[**...**,* *Any**]*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **text\_mode** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     > **See also**
     > `scikitplot.corpus._normalizers.NormalizationPipeline`
@@ -42,14 +42,12 @@ class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_
     `scikitplot.corpus._normalizers.NormalizerBase`
     :   Abstract base class.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Combine with `NormalizationPipeline`
+    **User note:** Combine with `NormalizationPipeline`
     to slot a custom step anywhere in the normalisation sequence.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Strip citation markers `[1]`, `[2]` from academic text:
 
@@ -73,13 +71,12 @@ class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_
     norm = CustomNormalizer(tag_language)
 
     ```
-    Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L493)[#](#scikitplot.corpus.CustomNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L493)
     :   Apply the user-supplied callable to `doc`.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Corpus Document.
 
         Returns:
@@ -91,7 +88,7 @@ class scikitplot.corpus.CustomNormalizer(**fn**, **\***, **name=None**, **text\_
             :   If the callable raises an unexpected exception.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
-        :   [**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
+        :   [*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")

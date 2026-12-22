@@ -1,4 +1,4 @@
-# Tags overview[#](#tags-overview "Link to this heading")
+# Tags overview
 
 Tags
 

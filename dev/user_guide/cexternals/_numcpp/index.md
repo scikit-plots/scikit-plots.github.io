@@ -1,4 +1,4 @@
-# NumCpp Header Only C++ (experimental)[#](#numcpp-header-only-c-experimental "Link to this heading")
+# NumCpp Header Only C++ (experimental)
 
 This module contains some functions related to [`nc`](../../../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc"), [`_numcpp`](../../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals._numcpp "scikitplot.cexternals._numcpp") under [`cexternals`](../../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals "scikitplot.cexternals").
 
@@ -25,7 +25,7 @@ interface for numerical computing. It features an `NdArray` class with full
 support for slicing, broadcasting, random generation, vectorization, and
 linear algebra, closely mirroring Python’s NumPy API.
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 This library is header-only and requires no separate compilation. It is
 designed for high-performance numerical computing in C++ with a familiar

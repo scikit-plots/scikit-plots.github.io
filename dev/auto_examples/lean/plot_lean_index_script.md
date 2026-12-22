@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-lean-plot-lean-index-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Gather the Evidence on a Lean Proof with LeanIndex[#](#gather-the-evidence-on-a-lean-proof-with-leanindex "Link to this heading")
+# Gather the Evidence on a Lean Proof with LeanIndex
 
 A reviewer of a formal proof asks three questions first: what does the
 theorem claim, what does its proof rest on, and does any of that rest on
@@ -66,7 +66,7 @@ def where(item):
 
 ```
 
-## 1. A project summary[#](#a-project-summary "Link to this heading")
+## 1. A project summary
 
 Three files: definitions that state a claim, lemmas (one of them left
 `sorry`), and the main results. [`LeanIndex.summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary") covers the
@@ -111,10 +111,10 @@ missing project modules: 0
 
 ```
 
-## 2. A dossier[#](#a-dossier "Link to this heading")
+## 2. A dossier
 
 [`LeanIndex.dossier`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier") quotes the statement and the project
-definitions it unfolds to (what the claim **means**), follows the proof
+definitions it unfolds to (what the claim *means*), follows the proof
 through every declaration it names, and gives the path to each flag. The
 verdict never claims more than the text shows.
 
@@ -193,7 +193,7 @@ From dependencies: none.
 
 ```
 
-## 3. What a proof can see[#](#what-a-proof-can-see "Link to this heading")
+## 3. What a proof can see
 
 A name links only into the proof’s own file and the files it imports, as
 Lean sees them. Here `helper` is declared twice: once in an imported
@@ -220,7 +220,7 @@ imports: flags []
 
 ```
 
-## 4. What a proof could use without naming it[#](#what-a-proof-could-use-without-naming-it "Link to this heading")
+## 4. What a proof could use without naming it
 
 Lean finds instances, `@[simp]` lemmas and notation without their names
 in the proof. A dossier lists the flagged ones in the proof’s environment
@@ -246,7 +246,7 @@ no lexical red flags; kernel check pending
 
 ```
 
-## 5. Code that adds declarations[#](#code-that-adds-declarations "Link to this heading")
+## 5. Code that adds declarations
 
 A command the project defines (here `copy_all`) can run code that adds
 declarations when Lean builds the file: their source is nowhere. Commands
@@ -277,7 +277,7 @@ copy_all at G/Use.lean:2 runs mkCopies at G/Meta.lean:2
 
 ```
 
-## 6. An incomplete index hides nothing[#](#an-incomplete-index-hides-nothing "Link to this heading")
+## 6. An incomplete index hides nothing
 
 `main` names `stale`, a `sorry` in a file it does not import: from
 the project root, that is no dependency. Indexed from the subfolder
@@ -306,7 +306,7 @@ from S/: flags ['sorry'], imported modules: fail
 
 ```
 
-## 7. Discovery[#](#discovery "Link to this heading")
+## 7. Discovery
 
 [`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") lists candidates, each by a stated rule:
 results named from many files (rules), theorems of one statement shape
@@ -331,7 +331,7 @@ headline results: ['main', 'main_shaky']
 
 ```
 
-## 8. Helper documents, exported twice[#](#helper-documents-exported-twice "Link to this heading")
+## 8. Helper documents, exported twice
 
 [`LeanIndex.export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") writes the summary, discovery, a dossier per
 headline result (and per target) as Markdown and JSON, and one JSON
@@ -353,7 +353,7 @@ print({k: record[k] for k in ("section", "title", "file", "line_start")})
 
 ```
 
-## 9. A pipeline check[#](#a-pipeline-check "Link to this heading")
+## 9. A pipeline check
 
 `python -m scikitplot.lean FOLDER --target NAME --fail-on sorry` (or
 `scikitplot lean ...`) exits 1 when the flag is found. A misspelled flag
@@ -374,7 +374,7 @@ main_shaky: exit 1
 
 ```
 
-## 10. A generated project[#](#a-generated-project "Link to this heading")
+## 10. A generated project
 
 A chain of 300 modules of 20 theorems each, one `sorry` near the start.
 Indexing is linear in the text; a dossier at the far end follows the
@@ -410,9 +410,9 @@ lexical red flags: named_dependencies - 299 declarations reached
 
 Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.744 seconds)
+**Total running time of the script:** (0 minutes 0.744 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_index_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_index_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_index_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_index_script.ipynb)
 
 [`Download Jupyter notebook: plot_lean_index_script.ipynb`](../../_downloads/b0a277dce413459eafa6f2e782290425/plot_lean_index_script.ipynb)
 
@@ -420,7 +420,7 @@ Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: t
 
 [`Download zipped: plot_lean_index_script.zip`](../../_downloads/cd8f47b2cce25264892627585c6ed9c6/plot_lean_index_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lean_audit_script_thumb.png)
 

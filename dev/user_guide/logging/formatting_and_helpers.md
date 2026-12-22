@@ -1,4 +1,4 @@
-# Formatting and helpers[#](#formatting-and-helpers "Link to this heading")
+# Formatting and helpers
 
 `GoogleLogFormatter` produces a compact prefix with severity, logger,
 thread/process and call-site information. `AlwaysStdErrHandler` is the

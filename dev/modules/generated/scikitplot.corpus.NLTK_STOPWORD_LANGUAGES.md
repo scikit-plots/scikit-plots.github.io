@@ -1,6 +1,6 @@
-# NLTK\_STOPWORD\_LANGUAGES[#](#nltk-stopword-languages "Link to this heading")
+# NLTK\_STOPWORD\_LANGUAGES
 
-scikitplot.corpus.NLTK\_STOPWORD\_LANGUAGES = frozenset({'arabic', 'azerbaijani', 'basque', 'bengali', 'catalan', 'chinese', 'danish', 'dutch', 'english', 'finnish', 'french', 'german', 'greek', 'hebrew', 'hungarian', 'indonesian', 'italian', 'kazakh', 'nepali', 'norwegian', 'portuguese', 'romanian', 'russian', 'slovenian', 'spanish', 'swedish', 'tajik', 'turkish'})[#](#scikitplot.corpus.NLTK_STOPWORD_LANGUAGES "Link to this definition")
+scikitplot.corpus.NLTK\_STOPWORD\_LANGUAGES = frozenset({'arabic', 'azerbaijani', 'basque', 'bengali', 'catalan', 'chinese', 'danish', 'dutch', 'english', 'finnish', 'french', 'german', 'greek', 'hebrew', 'hungarian', 'indonesian', 'italian', 'kazakh', 'nepali', 'norwegian', 'portuguese', 'romanian', 'russian', 'slovenian', 'spanish', 'swedish', 'tajik', 'turkish'})
 :   frozenset() -> empty frozenset object
     frozenset(iterable) -> frozenset object
 

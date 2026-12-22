@@ -1,16 +1,16 @@
-# MemoryMap[#](#memorymap "Link to this heading")
+# MemoryMap
 
-class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this definition")
+class scikitplot.memmap.MemoryMap
 :   Memory-mapped region with automatic resource management.
 
     This class wraps a memory-mapped region and provides a Pythonic interface
     with context manager support for automatic cleanup.
 
     Parameters:
-    :   ****addr****int
+    :   **addr**int
         :   Memory address returned from mmap()
 
-        ****size****int
+        **size**int
         :   Size of the mapping in bytes
 
     Attributes:
@@ -23,7 +23,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         [`is_valid`](#scikitplot.memmap.MemoryMap.is_valid "scikitplot.memmap.MemoryMap.is_valid")bool (property, read-only)
         :   MemoryMap.is\_valid: bool
 
-    Notes
+    **Notes**
 
     * Always use factory methods (create\_\*) to create instances
     * Use as context manager for automatic cleanup
@@ -59,18 +59,16 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
       the last export. What the threads write into the mapped bytes is
       theirs to order, as for any shared memory.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> with MemoryMap.create_anonymous(4096, PROT_READ | PROT_WRITE) as m:
     ...     m.write(b"test")
     ...     data = m.read(4)
 
     ```
-    Go BackOpen In Tab
 
-    addr[#](#scikitplot.memmap.MemoryMap.addr "Link to this definition")
+    addr
     :   int
 
         Get memory address of mapped region.
@@ -86,7 +84,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Type:
         :   [MemoryMap.addr](#scikitplot.memmap.MemoryMap.addr "scikitplot.memmap.MemoryMap.addr")
 
-    as\_numpy\_array(**self**, **dtype=None**)[#](#scikitplot.memmap.MemoryMap.as_numpy_array "Link to this definition")
+    as\_numpy\_array(*self*, *dtype=None*)
     :   Return a NumPy array that shares memory with this mapping.
 
         No data is copied. The array holds a buffer export of this mapping,
@@ -94,8 +92,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         it) does, even after [`close`](#scikitplot.memmap.MemoryMap.close "scikitplot.memmap.MemoryMap.close").
 
         Parameters:
-        :   ****dtype****numpy.dtype or None, optional
-            :   Desired element type of the output array. When **None**
+        :   **dtype**numpy.dtype or None, optional
+            :   Desired element type of the output array. When *None*
                 (default) the raw view is returned as `numpy.uint8`.
                 Any dtype whose `itemsize` evenly divides `self.size`
                 is accepted.
@@ -113,9 +111,9 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             ImportError
             :   If NumPy is not installed.
 
-        Notes
+        **Notes**
 
-        ****Developer.**** The array is built with `numpy.frombuffer` over this
+        **Developer.** The array is built with `numpy.frombuffer` over this
         object’s buffer protocol, which counts exports; `close` defers the
         `munmap` while any export is alive. The previous implementation
         wrapped the raw address in a `ctypes` buffer: that kept this object
@@ -123,9 +121,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         block) unmapped it regardless, and touching the array afterwards
         dereferenced unmapped memory (SIGSEGV).
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import numpy as np
         >>> with MemoryMap.create_anonymous(4096) as m:
@@ -146,9 +143,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         ...     arr[0] = 3.14
 
         ```
-        Go BackOpen In Tab
 
-    close(**self**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.close "Link to this definition")
+    close(*self*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Close the memory mapping.
 
         Unmaps the region and releases resources.
@@ -160,7 +156,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         * After closing, the mapping cannot be used
         * Called automatically by \_\_dealloc\_\_ or context manager
@@ -175,9 +171,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
           Until then other threads see it closed: their exports and methods
           are refused, and a second `close()` returns at once.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> m = MemoryMap.create_anonymous(4096)
         >>> m.close()
@@ -185,20 +180,19 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         False
 
         ```
-        Go BackOpen In Tab
 
-    static create\_anonymous(**int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0x3**, **int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2**) → [MemoryMap](#scikitplot.memmap.MemoryMap "scikitplot.memmap.MemoryMap")[#](#scikitplot.memmap.MemoryMap.create_anonymous "Link to this definition")
+    static create\_anonymous(*int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0x3*, *int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2*) → [MemoryMap](#scikitplot.memmap.MemoryMap "scikitplot.memmap.MemoryMap")
     :   Create anonymous memory mapping (not backed by file).
 
         Parameters:
-        :   ****size****int
+        :   **size**int
             :   Size of the mapping in bytes. Must be > 0.
 
-            ****prot****int, optional
+            **prot**int, optional
             :   Memory protection flags (PROT\_READ, PROT\_WRITE, etc.).
                 Default: PROT\_READ | PROT\_WRITE
 
-            ****flags****int, optional
+            **flags**int, optional
             :   Mapping flags (should include MAP\_PRIVATE or MAP\_SHARED).
                 Default: MAP\_PRIVATE
 
@@ -214,22 +208,21 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mapping allocation fails
 
         Parameters:
-        :   * ****size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****prot**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****flags**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **prot** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **flags** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [**MemoryMap**](#scikitplot.memmap.MemoryMap "scikitplot.memmap._memmap.mem_map.MemoryMap")
+        :   [*MemoryMap*](#scikitplot.memmap.MemoryMap "scikitplot.memmap._memmap.mem_map.MemoryMap")
 
-        Notes
+        **Notes**
 
         * Memory is initially zero-filled
         * Anonymous mappings are not backed by any file
         * Useful for inter-process communication with MAP\_SHARED
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> m = MemoryMap.create_anonymous(4096, PROT_READ | PROT_WRITE)
         >>> m.write(b"Hello")
@@ -244,26 +237,25 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         ...     m.write(b"Hello, World!")
 
         ```
-        Go BackOpen In Tab
 
-    static create\_file\_mapping(**int fd: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1**, **int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2**) → [MemoryMap](#scikitplot.memmap.MemoryMap "scikitplot.memmap.MemoryMap")[#](#scikitplot.memmap.MemoryMap.create_file_mapping "Link to this definition")
+    static create\_file\_mapping(*int fd: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1*, *int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2*) → [MemoryMap](#scikitplot.memmap.MemoryMap "scikitplot.memmap.MemoryMap")
     :   Create file-backed memory mapping.
 
         Parameters:
-        :   ****fd****int
+        :   **fd**int
             :   File descriptor of open file
 
-            ****offset****int
+            **offset**int
             :   Offset in file to start mapping (must be page-aligned)
 
-            ****size****int
+            **size**int
             :   Size of the mapping in bytes. Must be > 0.
 
-            ****prot****int, optional
+            **prot**int, optional
             :   Memory protection flags.
                 Default: PROT\_READ
 
-            ****flags****int, optional
+            **flags**int, optional
             :   Mapping flags.
                 Default: MAP\_PRIVATE
 
@@ -279,25 +271,24 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mapping allocation fails
 
         Parameters:
-        :   * ****fd**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****offset**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****prot**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****flags**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **fd** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **offset** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **prot** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **flags** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [**MemoryMap**](#scikitplot.memmap.MemoryMap "scikitplot.memmap._memmap.mem_map.MemoryMap")
+        :   [*MemoryMap*](#scikitplot.memmap.MemoryMap "scikitplot.memmap._memmap.mem_map.MemoryMap")
 
-        Notes
+        **Notes**
 
         * File must be opened with appropriate permissions
         * offset must be page-aligned (typically 4096 bytes)
         * MAP\_SHARED changes are written back to file
         * MAP\_PRIVATE creates copy-on-write mapping
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with open("data.bin", "r+b") as f:
         ...     m = MemoryMap.create_file_mapping(f.fileno(), 0, 4096, PROT_READ)
@@ -305,9 +296,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         ...     m.close()
 
         ```
-        Go BackOpen In Tab
 
-    is\_valid[#](#scikitplot.memmap.MemoryMap.is_valid "Link to this definition")
+    is\_valid
     :   bool
 
         Check if mapping is still valid.
@@ -319,7 +309,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Type:
         :   [MemoryMap.is\_valid](#scikitplot.memmap.MemoryMap.is_valid "scikitplot.memmap.MemoryMap.is_valid")
 
-    mlock(**self**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.mlock "Link to this definition")
+    mlock(*self*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Lock mapped pages in physical memory (prevent swapping).
 
         Raises:
@@ -335,7 +325,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Locking pages is useful for latency-sensitive code (e.g.
         real-time signal processing) that cannot tolerate page faults.
@@ -343,9 +333,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         longer needed; otherwise the locked pages count against the
         process resource limit for the lifetime of the mapping.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_anonymous(4096) as m:
         ...     m.mlock()       # pages will not be swapped out
@@ -353,13 +342,12 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         ...     m.munlock()     # release the lock
 
         ```
-        Go BackOpen In Tab
 
-    mprotect(**self**, **int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.mprotect "Link to this definition")
+    mprotect(*self*, *int prot: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Change memory protection of mapped region.
 
         Parameters:
-        :   ****prot****int
+        :   **prot**int
             :   New protection flags
 
         Raises:
@@ -367,7 +355,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mapping is closed or flags invalid
 
             BufferError
-            :   If **prot** removes a protection bit while views of the mapping
+            :   If *prot* removes a protection bit while views of the mapping
                 (`memoryview`, [`as_numpy_array`](#scikitplot.memmap.MemoryMap.as_numpy_array "scikitplot.memmap.MemoryMap.as_numpy_array")) are alive, or while
                 another thread runs [`read`](#scikitplot.memmap.MemoryMap.read "scikitplot.memmap.MemoryMap.read"), [`write`](#scikitplot.memmap.MemoryMap.write "scikitplot.memmap.MemoryMap.write"), [`msync`](#scikitplot.memmap.MemoryMap.msync "scikitplot.memmap.MemoryMap.msync"),
                 [`mlock`](#scikitplot.memmap.MemoryMap.mlock "scikitplot.memmap.MemoryMap.mlock") or [`munlock`](#scikitplot.memmap.MemoryMap.munlock "scikitplot.memmap.MemoryMap.munlock") on it: a view exported as writable
@@ -378,27 +366,25 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mprotect() fails
 
         Parameters:
-        :   ****prot**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **prot** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_anonymous(4096, PROT_READ) as m:
         ...     m.mprotect(PROT_READ | PROT_WRITE)
         ...     m.write(b"Now writable!")
 
         ```
-        Go BackOpen In Tab
 
-    msync(**self**, **int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.msync "Link to this definition")
+    msync(*self*, *int flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Synchronize mapped region with backing storage.
 
         Parameters:
-        :   ****flags****int, optional
+        :   **flags**int, optional
             :   Sync flags (MS\_ASYNC, MS\_SYNC, MS\_INVALIDATE).
                 Default: MS\_SYNC
 
@@ -410,29 +396,27 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If msync() fails
 
         Parameters:
-        :   ****flags**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **flags** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         * Only meaningful for file-backed mappings
         * MS\_SYNC blocks until sync complete
         * MS\_ASYNC returns immediately
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_file_mapping(fd, 0, 4096, PROT_WRITE, MAP_SHARED) as m:
         ...     m.write(b"Data")
         ...     m.msync(MS_SYNC)  # Ensure written to disk
 
         ```
-        Go BackOpen In Tab
 
-    munlock(**self**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.munlock "Link to this definition")
+    munlock(*self*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Unlock mapped pages (allow the kernel to swap them out again).
 
         Raises:
@@ -445,15 +429,14 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         This is the inverse of [`mlock`](#scikitplot.memmap.MemoryMap.mlock "scikitplot.memmap.MemoryMap.mlock"). Calling `munlock`
         on pages that were never locked is a no-op on most platforms
         but the behaviour is technically undefined by POSIX; avoid it.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_anonymous(4096) as m:
         ...     m.mlock()
@@ -461,9 +444,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         ...     m.munlock()
 
         ```
-        Go BackOpen In Tab
 
-    page\_size[#](#scikitplot.memmap.MemoryMap.page_size "Link to this definition")
+    page\_size
     :   int
 
         System page size in bytes.
@@ -472,7 +454,7 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         :   int
             :   Page size as reported by the kernel (e.g. 4096 or 16384).
 
-        Notes
+        **Notes**
 
         File-mapping offsets passed to `create_file_mapping` must be
         multiples of this value. Use it for manual alignment:
@@ -485,14 +467,14 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Type:
         :   [MemoryMap.page\_size](#scikitplot.memmap.MemoryMap.page_size "scikitplot.memmap.MemoryMap.page_size")
 
-    read(**self**, **int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0**) → [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.read "Link to this definition")
+    read(*self*, *int size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0*) → [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)")
     :   Read bytes from mapped region.
 
         Parameters:
-        :   ****size****int
+        :   **size**int
             :   Number of bytes to read
 
-            ****offset****int, optional
+            **offset**int, optional
             :   Offset from start of mapping. Default: 0
 
         Returns:
@@ -504,15 +486,14 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mapping is closed, not readable, or parameters are invalid
 
         Parameters:
-        :   * ****size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****offset**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **offset** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_anonymous(4096) as m:
         ...     _ = m.write(b"Hello")
@@ -521,9 +502,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         b'Hello'
 
         ```
-        Go BackOpen In Tab
 
-    size[#](#scikitplot.memmap.MemoryMap.size "Link to this definition")
+    size
     :   int
 
         Get size of mapped region.
@@ -539,14 +519,14 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         Type:
         :   [MemoryMap.size](#scikitplot.memmap.MemoryMap.size "scikitplot.memmap.MemoryMap.size")
 
-    write(**self**, **bytes data: [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)")**, **int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0**) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.memmap.MemoryMap.write "Link to this definition")
+    write(*self*, *bytes data: [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)")*, *int offset: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0*) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Write bytes to mapped region.
 
         Parameters:
-        :   ****data****bytes
+        :   **data**bytes
             :   Data to write
 
-            ****offset****int, optional
+            **offset**int, optional
             :   Offset from start of mapping. Default: 0
 
         Returns:
@@ -558,15 +538,14 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
             :   If mapping is closed, not writable, or parameters invalid
 
         Parameters:
-        :   * ****data**** ([**bytes**](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)"))
-            * ****offset**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **data** ([*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)"))
+            * **offset** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with MemoryMap.create_anonymous(4096, PROT_WRITE) as m:
         ...     n = m.write(b"Hello, World!")
@@ -574,9 +553,8 @@ class scikitplot.memmap.MemoryMap[#](#scikitplot.memmap.MemoryMap "Link to this 
         13
 
         ```
-        Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_mman_thumb.png)
 

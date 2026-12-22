@@ -1,6 +1,6 @@
-# IncompatibleSchemaError[#](#incompatibleschemaerror "Link to this heading")
+# IncompatibleSchemaError
 
-exception scikitplot.feature\_selection.IncompatibleSchemaError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_errors.py#L49)[#](#scikitplot.feature_selection.IncompatibleSchemaError "Link to this definition")
+exception scikitplot.feature\_selection.IncompatibleSchemaError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_errors.py#L49)
 :   A persisted artefact was written by another, unsupported schema generation.
 
     Annotation:

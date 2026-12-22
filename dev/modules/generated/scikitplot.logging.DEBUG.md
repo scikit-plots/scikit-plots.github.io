@@ -1,6 +1,6 @@
-# DEBUG[#](#debug "Link to this heading")
+# DEBUG
 
-scikitplot.logging.DEBUG = 10[#](#scikitplot.logging.DEBUG "Link to this definition")
+scikitplot.logging.DEBUG = 10
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

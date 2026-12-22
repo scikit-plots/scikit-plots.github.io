@@ -1,4 +1,4 @@
-# Protection, sync, and locking[#](#protection-sync-and-locking "Link to this heading")
+# Protection, sync, and locking
 
 The module exposes native-style protection and synchronization operations
 through a Python wrapper.

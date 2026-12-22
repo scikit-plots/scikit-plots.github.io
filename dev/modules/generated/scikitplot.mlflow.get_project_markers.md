@@ -1,6 +1,6 @@
-# get\_project\_markers[#](#get-project-markers "Link to this heading")
+# get\_project\_markers
 
-scikitplot.mlflow.get\_project\_markers(**\***, **config\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_project.py#L211)[#](#scikitplot.mlflow.get_project_markers "Link to this definition")
+scikitplot.mlflow.get\_project\_markers(*\**, *config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L211)
 :   Resolve project markers deterministically.
 
     Resolution order:
@@ -10,7 +10,7 @@ scikitplot.mlflow.get\_project\_markers(**\***, **config\_path=None**)[[source]]
     3. Else use current module default set via [`set_project_markers`](scikitplot.mlflow.set_project_markers.html#scikitplot.mlflow.set_project_markers "scikitplot.mlflow.set_project_markers") (or built-in default).
 
     Parameters:
-    :   ****config\_path****pathlib.Path or None, default=None
+    :   **config\_path**pathlib.Path or None, default=None
         :   Optional TOML file to read `[project].markers` from.
 
     Returns:
@@ -18,7 +18,7 @@ scikitplot.mlflow.get\_project\_markers(**\***, **config\_path=None**)[[source]]
         :   Effective marker tuple.
 
     Parameters:
-    :   ****config\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   **config\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]

@@ -1,51 +1,51 @@
-# RELAXED\_SECURITY\_POLICY[#](#relaxed-security-policy "Link to this heading")
+# RELAXED\_SECURITY\_POLICY
 
-scikitplot.mlflow.RELAXED\_SECURITY\_POLICY = SecurityPolicy(allowed\_tracking\_uri\_schemes=frozenset({'mssql+pyodbc', 'https', 'sqlite', 'mysql', 'http', 'postgresql', 'file', 'mssql', 'postgresql+psycopg2', 'mysql+pymysql'}), block\_cloud\_metadata\_hosts=False, allow\_spawn\_server=True, allow\_dev\_mode=True, allow\_disable\_security\_middleware=True, allow\_cors\_wildcard=True, blocked\_env\_key\_prefixes=frozenset(), max\_env\_value\_length=1048576, max\_env\_pairs=1024, block\_path\_traversal=False, block\_shell\_metacharacters\_in\_args=False, block\_header\_injection=False)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_security.py#L)[#](#scikitplot.mlflow.RELAXED_SECURITY_POLICY "Link to this definition")
+scikitplot.mlflow.RELAXED\_SECURITY\_POLICY = SecurityPolicy(allowed\_tracking\_uri\_schemes=frozenset({'mysql', 'file', 'sqlite', 'mssql', 'mysql+pymysql', 'mssql+pyodbc', 'http', 'postgresql', 'postgresql+psycopg2', 'https'}), block\_cloud\_metadata\_hosts=False, allow\_spawn\_server=True, allow\_dev\_mode=True, allow\_disable\_security\_middleware=True, allow\_cors\_wildcard=True, blocked\_env\_key\_prefixes=frozenset(), max\_env\_value\_length=1048576, max\_env\_pairs=1024, block\_path\_traversal=False, block\_shell\_metacharacters\_in\_args=False, block\_header\_injection=False)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L)
 :   Declarative security policy for [`scikitplot.mlflow`](../../apis/scikitplot.mlflow.html#module-scikitplot.mlflow "scikitplot.mlflow") operations.
 
     Parameters:
-    :   ****allowed\_tracking\_uri\_schemes****frozenset[str]
+    :   **allowed\_tracking\_uri\_schemes**frozenset[str]
         :   URI schemes accepted for tracking / registry URIs.
             Empty frozenset disables scheme enforcement.
             Default: `{"http", "https", "file", "sqlite"}`.
 
-        ****block\_cloud\_metadata\_hosts****bool, default=True
+        **block\_cloud\_metadata\_hosts**bool, default=True
         :   Reject HTTP(S) URIs whose hostname resolves to a cloud metadata endpoint
             (e.g., `169.254.169.254`). Prevents SSRF attacks.
 
-        ****allow\_spawn\_server****bool, default=True
+        **allow\_spawn\_server**bool, default=True
         :   Allow spawning a managed MLflow server subprocess.
             Set False in environments where process spawning is prohibited.
 
-        ****allow\_dev\_mode****bool, default=False
+        **allow\_dev\_mode**bool, default=False
         :   Allow `ServerConfig(dev=True)`.
             Dev mode disables production hardening and must not be used in shared
             environments.
 
-        ****allow\_disable\_security\_middleware****bool, default=False
+        **allow\_disable\_security\_middleware**bool, default=False
         :   Allow `ServerConfig(disable_security_middleware=True)`.
 
-        ****allow\_cors\_wildcard****bool, default=False
+        **allow\_cors\_wildcard**bool, default=False
         :   Allow `ServerConfig(cors_allowed_origins="*")`.
             Wildcard CORS grants any origin access to the server.
 
-        ****blocked\_env\_key\_prefixes****frozenset[str]
+        **blocked\_env\_key\_prefixes**frozenset[str]
         :   Env key prefixes unconditionally rejected in `extra_env`.
             Default: `{"LD_"}` blocks `LD_PRELOAD`, `LD_LIBRARY_PATH`, etc.
 
-        ****max\_env\_value\_length****int, default=65536
+        **max\_env\_value\_length**int, default=65536
         :   Maximum byte-length of any single env value (64 KiB).
 
-        ****max\_env\_pairs****int, default=256
+        **max\_env\_pairs**int, default=256
         :   Maximum key-value pairs in `extra_env`.
 
-        ****block\_path\_traversal****bool, default=True
+        **block\_path\_traversal**bool, default=True
         :   Reject paths containing `..` traversal components.
 
-        ****block\_shell\_metacharacters\_in\_args****bool, default=True
+        **block\_shell\_metacharacters\_in\_args**bool, default=True
         :   Reject CLI option values containing shell metacharacters.
 
-        ****block\_header\_injection****bool, default=True
+        **block\_header\_injection**bool, default=True
         :   Reject header-like values containing CR or LF.
 
     Raises:

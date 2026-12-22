@@ -1,35 +1,34 @@
-# ColumnRule[#](#columnrule "Link to this heading")
+# ColumnRule
 
-class scikitplot.feature\_selection.ColumnRule(**columns=()**, **patterns=()**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_policy.py#L255)[#](#scikitplot.feature_selection.ColumnRule "Link to this definition")
+class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L255)
 :   Select columns by exact name and/or shell-style pattern.
 
     Parameters:
-    :   ****columns****str or sequence of str, default=()
+    :   **columns**str or sequence of str, default=()
         :   Exact column names.
 
-        ****patterns****str or sequence of str, default=()
+        **patterns**str or sequence of str, default=()
         :   [`fnmatch.fnmatchcase`](https://docs.python.org/3/library/fnmatch.html#fnmatch.fnmatchcase "(in Python v3.15)") patterns (`"cat_*"`, `"x_[0-9]"`).
             Matching is case-sensitive on every platform.
 
     Parameters:
-    :   * ****columns**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]**)
-        * ****patterns**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]**)
+    :   * **columns** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
+        * **patterns** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
 
     > **See also**
     > [`FeaturePolicy`](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection.FeaturePolicy")
     :   Uses column rules for roles and tags.
 
-    Notes
+    **Notes**
 
-    ****User note.**** A list is shorthand for `columns`; `ColumnRule(["a"])`
+    **User note.** A list is shorthand for `columns`; `ColumnRule(["a"])`
     and `{"columns": ["a"]}` in a config file are the same rule.
 
-    ****Developer note.**** Patterns use `fnmatchcase` (not `fnmatch`), so a
+    **Developer note.** Patterns use `fnmatchcase` (not `fnmatch`), so a
     rule selects the same columns on Windows and POSIX.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.feature_selection import ColumnRule
     >>> ColumnRule(columns=["age"], patterns=["cat_*"]).resolve(
@@ -38,18 +37,17 @@ class scikitplot.feature\_selection.ColumnRule(**columns=()**, **patterns=()**)[
     ('age', 'cat_a', 'cat_b')
 
     ```
-    Go BackOpen In Tab
 
-    columns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()[#](#scikitplot.feature_selection.ColumnRule.columns "Link to this definition")
+    columns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    classmethod from\_value(**value**, **\***, **field='rule'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_policy.py#L296)[#](#scikitplot.feature_selection.ColumnRule.from_value "Link to this definition")
+    classmethod from\_value(*value*, *\**, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L296)
     :   Build a rule from its config form: a string, a list, a mapping or a rule.
 
         Parameters:
-        :   ****value****str, list of str, mapping or ColumnRule
+        :   **value**str, list of str, mapping or ColumnRule
             :   `{"columns": [...], "patterns": [...]}` or the list shorthand.
 
-            ****field****str, default=”rule”
+            **field**str, default=”rule”
             :   Name used in error messages.
 
         Returns:
@@ -61,31 +59,31 @@ class scikitplot.feature\_selection.ColumnRule(**columns=()**, **patterns=()**)[
             :   If the value is off contract.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****field**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **field** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**ColumnRule**](#scikitplot.feature_selection.ColumnRule "scikitplot.feature_selection._policy.ColumnRule")
+        :   [*ColumnRule*](#scikitplot.feature_selection.ColumnRule "scikitplot.feature_selection._policy.ColumnRule")
 
-    property is\_empty: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.feature_selection.ColumnRule.is_empty "Link to this definition")
+    property is\_empty: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   True when the rule names no column and no pattern.
 
         Type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    patterns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()[#](#scikitplot.feature_selection.ColumnRule.patterns "Link to this definition")
+    patterns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    resolve(**names**, **\***, **on\_missing='raise'**, **field='rule'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_policy.py#L334)[#](#scikitplot.feature_selection.ColumnRule.resolve "Link to this definition")
+    resolve(*names*, *\**, *on\_missing='raise'*, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L334)
     :   Return the names this rule selects, in the order of `names`.
 
         Parameters:
-        :   ****names****sequence of str
+        :   **names**sequence of str
             :   Available column names.
 
-            ****on\_missing****{“raise”, “ignore”}, default=”raise”
+            **on\_missing**{“raise”, “ignore”}, default=”raise”
             :   What to do with an exact name that is not in `names`.
 
-            ****field****str, default=”rule”
+            **field**str, default=”rule”
             :   Name used in error messages.
 
         Returns:
@@ -97,14 +95,14 @@ class scikitplot.feature\_selection.ColumnRule(**columns=()**, **patterns=()**)[
             :   If `on_missing="raise"` and an exact name is absent.
 
         Parameters:
-        :   * ****names**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****on\_missing**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****field**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **names** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **on\_missing** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **field** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_policy.py#L374)[#](#scikitplot.feature_selection.ColumnRule.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L374)
     :   Return the config form `{"columns": [...], "patterns": [...]}`.
 
         Return type:

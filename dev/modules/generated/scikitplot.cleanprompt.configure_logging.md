@@ -1,16 +1,16 @@
-# configure\_logging[#](#configure-logging "Link to this heading")
+# configure\_logging
 
-scikitplot.cleanprompt.configure\_logging(**level='warning'**, **fmt='text'**, **stream=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_logging.py#L366)[#](#scikitplot.cleanprompt.configure_logging "Link to this definition")
+scikitplot.cleanprompt.configure\_logging(*level='warning'*, *fmt='text'*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L366)
 :   Attach a handler to this submodule’s logger.
 
     Parameters:
-    :   ****level****str, default=’warning’
+    :   **level**str, default=’warning’
         :   One of `critical`, `error`, `warning`, `info`, `debug`.
 
-        ****fmt****str, default=’text’
+        **fmt**str, default=’text’
         :   `"text"` or `"json"`.
 
-        ****stream****file-like, optional
+        **stream**file-like, optional
         :   Destination. Defaults to [`sys.stderr`](https://docs.python.org/3/library/sys.html#sys.stderr "(in Python v3.15)"), because standard output
             carries results and a log line in a pipe would corrupt them.
 
@@ -23,16 +23,16 @@ scikitplot.cleanprompt.configure\_logging(**level='warning'**, **fmt='text'**, *
         :   If `level` or `fmt` is unknown.
 
     Parameters:
-    :   * ****level**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****fmt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****stream**** ([**IO**](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+    :   * **level** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **fmt** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **stream** ([*IO*](https://docs.python.org/3/library/typing.html#typing.IO "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
     Return type:
-    :   [**Logger**](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger")
+    :   [*Logger*](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger")
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Replaces any handler this function previously
+    **Developer notes.** Replaces any handler this function previously
     attached, and leaves handlers the application attached alone. Calling it
     twice therefore does not double every line — the duplicate-handler defect
     that makes library logging notorious.
@@ -40,10 +40,10 @@ scikitplot.cleanprompt.configure\_logging(**level='warning'**, **fmt='text'**, *
     `propagate` is left `True` so an application that configured root
     logging still receives these records; the handler attached here is
     additional, not exclusive. That does mean an application which has
-    configured root logging **and** calls this will see records twice, which is
+    configured root logging *and* calls this will see records twice, which is
     why this function exists only as an explicit opt-in.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_guard_agents_script_thumb.png)
 

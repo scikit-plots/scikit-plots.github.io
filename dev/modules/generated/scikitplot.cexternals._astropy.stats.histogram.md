@@ -1,6 +1,6 @@
-# histogram[#](#histogram "Link to this heading")
+# histogram
 
-scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None**, **weights=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/histogram.py#L114)[#](#scikitplot.cexternals._astropy.stats.histogram "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.histogram(*a*, *bins=10*, *range=None*, *weights=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L114)
 :   Enhanced histogram function, providing adaptive binnings.
 
     This is a histogram function that enables the use of more sophisticated
@@ -9,10 +9,10 @@ scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None
     as `numpy.histogram`.
 
     Parameters:
-    :   ****a****array-like
+    :   **a**array-like
         :   array of data to be histogrammed
 
-        ****bins****int, list, or str, optional
+        **bins**int, list, or str, optional
         :   If bins is a string, then it must be one of:
 
             * ‘blocks’ : use bayesian blocks for dynamic bin widths
@@ -20,32 +20,32 @@ scikitplot.cexternals.\_astropy.stats.histogram(**a**, **bins=10**, **range=None
             * ‘scott’ : use Scott’s rule to determine bins
             * ‘freedman’ : use the Freedman-Diaconis rule to determine bins
 
-        ****range****tuple or None, optional
+        **range**tuple or None, optional
         :   the minimum and maximum range for the histogram. If not specified,
             it will be (x.min(), x.max())
 
-        ****weights****array-like, optional
+        **weights**array-like, optional
         :   An array the same shape as `a`. If given, the histogram accumulates
             the value of the weight corresponding to `a` instead of returning the
             count of values. This argument does not affect determination of bin
             edges.
 
-        ****\*\*kwargs****dict, optional
+        **\*\*kwargs**dict, optional
         :   Extra arguments are described in `numpy.histogram`.
 
     Returns:
-    :   ****hist****array
+    :   **hist**array
         :   The values of the histogram. See `density` and `weights` for a
             description of the possible semantics.
 
-        ****bin\_edges****array of dtype float
+        **bin\_edges**array of dtype float
         :   Return the bin edges `(length(hist)+1)`.
 
     Parameters:
-    :   * ****a**** (**ArrayLike**)
-        * ****bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **Literal****[****'blocks'****,** **'knuth'****,** **'scott'****,** **'freedman'****]** **|** **None**)
-        * ****range**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
-        * ****weights**** (**ArrayLike** **|** **None**)
+    :   * **a** (*ArrayLike*)
+        * **bins** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *Literal**[**'blocks'**,* *'knuth'**,* *'scott'**,* *'freedman'**]* *|* *None*)
+        * **range** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *None*)
+        * **weights** (*ArrayLike* *|* *None*)
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray, NDArray]

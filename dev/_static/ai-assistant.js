@@ -354,7 +354,7 @@
     var _DIAGNOSTIC_MAX_CHARS = 320;
     var _DIAGNOSTIC_MAX_ARRAY = 32;
     var _DIAGNOSTIC_MAX_KEYS = 64;
-    var _SAFE_PROXY_ERROR_CODE_RE = /^(?:PROXY_(?:ORIGIN_NOT_ALLOWED|CHAT_CONTRACT_INVALID|MODEL_NOT_ALLOWED|USER_MESSAGE_INVALID|CONTEXT_INVALID|REASONING_INVALID)|UPSTREAM_(?:AUTH_OR_ACCESS_REJECTED|MODEL_OR_ROUTE_NOT_FOUND|RATE_LIMITED|SERVICE_ERROR|REQUEST_REJECTED))$/;
+    var _SAFE_PROXY_ERROR_CODE_RE = /^(?:PROXY_(?:ORIGIN_NOT_ALLOWED|CHAT_CONTRACT_INVALID|MODEL_NOT_ALLOWED|USER_MESSAGE_INVALID|CONTEXT_INVALID|REASONING_INVALID)|UPSTREAM_(?:AUTH_OR_ACCESS_REJECTED|OUT_OF_CREDIT|MODEL_NOT_AVAILABLE|RATE_LIMITED|SERVICE_ERROR|REQUEST_REJECTED))$/;
 
     /**
      * Sanitize diagnostic text before it reaches DevTools.
@@ -372,15 +372,15 @@
         maxChars = Math.max(32, Math.min(1024,
             Math.floor(Number(maxChars) || _DIAGNOSTIC_MAX_CHARS)));
         text = text
-            .replace(/-----BEGIN [^-\r\n]{1,80} PRIVATE KEY-----[\s\S]*?-----END [^-\r\n]{1,80} PRIVATE KEY-----/gi,
+            .replace(/-----BEGIN (?:[A-Z0-9 ]{1,40} )?PRIVATE KEY(?: BLOCK)?-----(?:(?:(?!-----BEGIN)[\s\S]){0,16384}?-----END (?:[A-Z0-9 ]{1,40} )?PRIVATE KEY(?: BLOCK)?-----|(?:(?:\\[rn]|\s)*[A-Za-z0-9+/=]{16,})*)/gi,
                 '<private-key-redacted>')
             .replace(/\bBearer\s+[^\s,;]+/gi, 'Bearer <credential-redacted>')
             .replace(/\bhf_[A-Za-z0-9]{4,}\b/g, '<credential-redacted>')
             .replace(/\bsk-[A-Za-z0-9._-]{12,}\b/g, '<credential-redacted>')
             .replace(/\bgithub_pat_[A-Za-z0-9_]{8,}\b/gi, '<credential-redacted>')
-            .replace(/\bgh[pousr]_[A-Za-z0-9]{20,}\b/gi, '<credential-redacted>')
-            .replace(/\bAKIA[0-9A-Z]{16}\b/g, '<credential-redacted>')
-            .replace(/\bAIza[0-9A-Za-z_-]{20,}\b/g, '<credential-redacted>')
+            .replace(/\bgh[pousr]_[A-Za-z0-9][A-Za-z0-9_.\-]{19,}/gi, '<credential-redacted>')
+            .replace(/\b(?:(?:AKIA|ASIA)[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{20,}|xox[a-z]-[A-Za-z0-9-]{8,}|xapp-[A-Za-z0-9-]{8,}|gl(?:pat|dt|rt|ptt|cbt|soat|oas|ft|imt|agent)-[A-Za-z0-9_-]{16,}|(?:sk|rk)_(?:live|test)_[A-Za-z0-9]{8,}|npm_[A-Za-z0-9]{20,}|pypi-AgE[A-Za-z0-9_-]{12,}|GOCSPX-[A-Za-z0-9_-]{8,})/g,
+                '<credential-redacted>')
             .replace(/\beyJ[A-Za-z0-9_-]{6,}\.[A-Za-z0-9_-]{6,}\.[A-Za-z0-9_-]{6,}\b/g,
                 '<credential-redacted>')
             .replace(/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi, '<email-redacted>')
@@ -492,7 +492,7 @@
             return 'This model points directly at an AI provider. Static documentation must use a server-side proxy; update Endpoint Configuration and keep provider tokens server-side.';
         }
         if (d.code === 'PROXY_MODEL_NOT_ALLOWED') {
-            return 'The selected model is not allowed by this AI proxy (HTTP 400). Add it to ALLOWED_MODELS / ALLOWED_MODEL_NAMESPACES on the proxy, or choose an allowed model.';
+            return 'This model is not available on this site (HTTP 400). Choose another model. Site owner: the provider may have retired it; otherwise add it to ALLOWED_MODELS on the proxy.';
         }
         if (d.code === 'PROXY_CHAT_CONTRACT_INVALID') {
             return 'The browser and AI proxy disagree on the chat request contract (HTTP 400). Deploy matching client/proxy versions.';
@@ -518,20 +518,23 @@
         if (d.code === 'PROXY_ORIGIN_NOT_ALLOWED') {
             return 'This documentation origin is not allowed by the AI proxy (HTTP 403). Add the exact site origin to ALLOWED_ORIGINS on the proxy.';
         }
-        if (d.code === 'UPSTREAM_AUTH_OR_ACCESS_REJECTED') {
-            return 'The upstream AI provider rejected the proxy credential or model access (HTTP ' + (d.status || 403) + '). Check the server-side HF_TOKEN/provider permissions and model access.';
+        if (d.code === 'UPSTREAM_OUT_OF_CREDIT') {
+            return 'This model’s provider account has no credit left (HTTP 402). Choose another model, or try again later. Site owner: top up the provider account.';
         }
-        if (d.code === 'UPSTREAM_MODEL_OR_ROUTE_NOT_FOUND') {
-            return 'The upstream AI provider could not resolve the selected model or route (HTTP 404). Verify the model has an active inference provider.';
+        if (d.code === 'UPSTREAM_MODEL_NOT_AVAILABLE') {
+            return 'This model is no longer served by its provider (HTTP ' + (d.status || 404) + '). Choose another model. Site owner: replace it in the site’s model list.';
+        }
+        if (d.code === 'UPSTREAM_AUTH_OR_ACCESS_REJECTED') {
+            return 'The AI provider did not accept this site’s key for this model (HTTP ' + (d.status || 403) + '). Choose another model. Site owner: check the provider key and its access.';
         }
         if (d.code === 'UPSTREAM_RATE_LIMITED') {
-            return 'The upstream AI provider is rate-limited (HTTP 429). Please retry later or check provider quota.';
+            return 'The AI provider is busy (HTTP 429). Wait a moment and try again, or choose another model.';
         }
         if (d.code === 'UPSTREAM_SERVICE_ERROR') {
-            return 'The upstream AI provider is currently failing (HTTP ' + (d.status || '5xx') + '). Please retry later.';
+            return 'The AI provider has a problem right now (HTTP ' + (d.status || '5xx') + '). Try again later, or choose another model.';
         }
         if (d.code === 'UPSTREAM_REQUEST_REJECTED') {
-            return 'The upstream AI provider rejected the server-side request (HTTP ' + (d.status || 400) + '). Check model/provider compatibility on the proxy.';
+            return 'The AI provider could not process this request (HTTP ' + (d.status || 400) + '). Shorten the question or its context, or choose another model.';
         }
         if (d.code === 'AI_HTTP_ERROR') {
             if (d.status === 401 || d.status === 403) {
@@ -1515,16 +1518,7 @@
     function _panelUnlockComposerAfterCancel() {
         var input = document.getElementById('ai-assistant-panel-input');
         var sendBtn = document.getElementById('ai-assistant-panel-send');
-        // Boundary defaults to the transcript, but a caller may widen it.
-        //
-        // The transcript is right for a menu that has room in it. On a short
-        // panel it is not: the menu was clamped to whatever height the body
-        // happened to have -- 181px in one report -- and its lower rows became
-        // unreachable. A menu with items you cannot see is worse than one that
-        // overlaps the composer.
-        var body = (opts && opts.boundarySelector)
-            ? document.querySelector(opts.boundarySelector)
-            : document.getElementById('ai-assistant-panel-body');
+        var body = document.getElementById('ai-assistant-panel-body');
         if (body) _hideTypingIndicator(body);
         if (input) input.disabled = false;
         if (sendBtn) sendBtn.disabled = _attachmentStagePending > 0;
@@ -2042,6 +2036,9 @@
      */
     function _isSafeHref(url) {
         if (typeof url !== 'string' || !url) return false;
+        // Browsers read ``\`` as ``/`` and drop tabs and line breaks, so
+        // ``/\evil.example`` and ``/<tab>/evil.example`` leave the site.
+        if (/[\\\x00-\x1f\x7f]/.test(url)) return false;
         // Check the scheme prefix (up to first 10 chars covers all dangerous
         // schemes including 'javascript:' at 11 chars — lowercase the slice only).
         var prefix = url.slice(0, 11).toLowerCase();
@@ -4776,6 +4773,7 @@
      */
     function _scanInjection(text) {
         if (typeof text !== 'string' || !text) return { kinds: [], flagged: false };
+        text = _withoutEscapes(text).plain;
         var kinds = [];
         for (var i = 0; i < _INJECTION_PATTERNS.length; i++) {
             var spec = _INJECTION_PATTERNS[i];
@@ -4851,7 +4849,7 @@
     //     so the model can say "a credential was removed from this page"
     //     rather than answering as if the text were complete.
     //
-    // These patterns are duplicated in _hf_spaces_proxy/_utils/_stub_model.py, which
+    // These patterns are duplicated in _hf_spaces_proxy/_space/_utils/_stub_model.py, which
     // scans the same text server-side. Two languages, one list — kept in step
     // by a cross-language parity test rather than by memory.
 
@@ -4865,15 +4863,23 @@
      * @type {Array<{name: string, re: RegExp}>}
      */
     var _SECRET_PATTERNS = [
-        { name: 'aws_access_key_id',  re: /\bAKIA[0-9A-Z]{16}\b/g },
-        { name: 'openai_key',         re: /\bsk-[A-Za-z0-9]{20,}\b/g },
-        { name: 'anthropic_key',      re: /\bsk-ant-[A-Za-z0-9\-_]{20,}\b/g },
-        { name: 'github_token',       re: /\bgh[pousr]_[A-Za-z0-9]{20,}\b/g },
-        { name: 'huggingface_token',  re: /\bhf_[A-Za-z0-9]{20,}\b/g },
-        { name: 'slack_token',        re: /\bxox[abprs]-[A-Za-z0-9\-]{10,}\b/g },
-        { name: 'google_api_key',     re: /\bAIza[0-9A-Za-z\-_]{35}\b/g },
-        { name: 'jwt',                re: /\beyJ[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}\b/g },
-        { name: 'private_key_block',  re: /-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----/g }
+        { name: 'aws_access_key_id', re: /\b(?:AKIA|ASIA)[0-9A-Z]{16}\b/g },
+        // Explicit prefixes: a looser ``sk-`` rule would fire on ``sk-learn-...`` page names.
+        { name: 'openai_key', re: /\bsk-(?:(?:proj|svcacct|admin|or-v1)-[A-Za-z0-9_\-]{20,}|[A-Za-z0-9]{20,}\b)/g },
+        { name: 'anthropic_key', re: /\bsk-ant-[A-Za-z0-9\-_]{20,}\b/g },
+        // Opaque: classic 36-char tokens and stateless ``ghs_<app id>_<JWT>`` alike.
+        { name: 'github_token', re: /\b(?:gh[pousr]_[A-Za-z0-9][A-Za-z0-9_.\-]{19,}|github_pat_[A-Za-z0-9_]{20,})/g },
+        { name: 'gitlab_token', re: /\bgl(?:pat|dt|rt|ptt|cbt|soat|oas|ft|imt|agent)-[A-Za-z0-9_\-.]{20,}/g },
+        { name: 'huggingface_token', re: /\bhf_[A-Za-z0-9]{20,}\b/g },
+        { name: 'slack_token', re: /\b(?:xox[a-z]-[A-Za-z0-9\-]{10,}|xapp-[A-Za-z0-9\-]{10,})/g },
+        { name: 'google_api_key', re: /\bAIza[0-9A-Za-z\-_]{35}\b/g },
+        { name: 'google_oauth_secret', re: /\bGOCSPX-[A-Za-z0-9_\-]{20,}/g },
+        { name: 'stripe_key', re: /\b(?:sk|rk)_(?:live|test)_[A-Za-z0-9]{16,}\b/g },
+        { name: 'npm_token', re: /\bnpm_[A-Za-z0-9]{36}\b/g },
+        { name: 'pypi_token', re: /\bpypi-AgE[A-Za-z0-9_\-]{40,}/g },
+        { name: 'jwt', re: /\beyJ[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}\b/g },
+        // The whole key, also cut off (no END line) or with ``\n`` as text (JSON, .env).
+        { name: 'private_key_block', re: /-----BEGIN (?:[A-Z0-9 ]{1,40} )?PRIVATE KEY(?: BLOCK)?-----(?:(?:(?!-----BEGIN)[\s\S]){0,16384}?-----END (?:[A-Z0-9 ]{1,40} )?PRIVATE KEY(?: BLOCK)?-----|(?:(?:\\[rn]|\s)*[A-Za-z0-9+/=]{16,})*)/g }
     ];
 
     /**
@@ -4889,29 +4895,67 @@
     function _redactSecrets(text) {
         if (typeof text !== 'string' || !text) return { text: '', findings: [] };
 
-        var out = text;
+        var view = _withoutEscapes(text);
+        var ranges = [];
         var findings = [];
-        for (var i = 0; i < _SECRET_PATTERNS.length; i++) {
-            var spec = _SECRET_PATTERNS[i];
-            var count = 0;
-            // A fresh RegExp per call.
-            //
-            // NOT because String.replace would misbehave otherwise — replace
-            // with a /g pattern always starts at 0 and resets lastIndex, so
-            // reusing the literal here is in fact safe today. The isolation is
-            // for the next edit: the moment anyone reaches for .test() or
-            // .exec() on these same shared literals, lastIndex carries between
-            // calls and matches are silently skipped. Paying one allocation to
-            // make a shared-mutable-state bug unreachable is the right trade;
-            // claiming it fixes a live bug would not be true.
+        _SECRET_PATTERNS.forEach(function (spec) {
+            // A fresh RegExp per call: a shared /g literal would keep its
+            // lastIndex between calls and skip matches.
             var rx = new RegExp(spec.re.source, 'g');
-            out = out.replace(rx, function () {
+            var count = 0;
+            var match;
+            while ((match = rx.exec(view.plain)) !== null) {
                 count++;
-                return '[redacted:' + spec.name + ']';
-            });
+                ranges.push({ start: match.index, end: rx.lastIndex, name: spec.name });
+            }
             if (count) findings.push({ pattern: spec.name, count: count });
+        });
+        if (!ranges.length) return { text: text, findings: findings };
+
+        // Two rules can match parts of one secret: remove their union, so that
+        // no end of it stays behind.
+        ranges.sort(function (x, y) { return x.start - y.start || y.end - x.end; });
+        var joined = [];
+        ranges.forEach(function (range) {
+            var last = joined[joined.length - 1];
+            if (last && range.start < last.end) last.end = Math.max(last.end, range.end);
+            else joined.push(range);
+        });
+        var out = [], from = 0, seen = 0;
+        // Positions in the plain view, moved back to the text as it came.
+        function original(position) {
+            while (seen < view.removed.length && view.removed[seen] < position) seen++;
+            return position + seen;
         }
-        return { text: out, findings: findings };
+        joined.forEach(function (range) {
+            var start = original(range.start);
+            out.push(text.slice(from, start));
+            out.push('[redacted:' + range.name + ']');
+            from = original(range.end);
+        });
+        out.push(text.slice(from));
+        return { text: out.join(''), findings: findings };
+    }
+
+    /**
+     * Look at Markdown text without its backslash escapes.
+     *
+     * The page is converted to Markdown first, and ``ghp_...`` in a paragraph
+     * becomes ``ghp\\_...``: a rule for the real token would not see it.
+     *
+     * @param {string} text
+     * @returns {{plain: string, removed: Array<number>}}
+     *     ``removed`` holds, in positions of ``plain``, where a backslash was.
+     */
+    function _withoutEscapes(text) {
+        var removed = [];
+        if (text.indexOf('\\') < 0) return { plain: text, removed: removed };
+        // A backslash before any ASCII punctuation mark.
+        var plain = text.replace(/\\([\x21-\x2f\x3a-\x40\x5b-\x60\x7b-\x7e])/g, function (_pair, mark, position) {
+            removed.push(position - removed.length);
+            return mark;
+        });
+        return { plain: plain, removed: removed };
     }
 
     /**
@@ -4953,6 +4997,28 @@
         body.scrollTop = body.scrollHeight;
     }
 
+    /** What the reader is told when a page hides text from them; '' for none. */
+    function _hiddenTextSummary(count) {
+        count = Math.max(0, Math.floor(Number(count) || 0));
+        if (!count) return '';
+        return 'This page hides text from you: ' + count + (count === 1 ? ' invisible character that'
+            : ' invisible characters that') + ' AI systems can read. '
+            + (count === 1 ? 'It was' : 'They were') + ' removed before sending.';
+    }
+
+    /** Tell the reader that text hidden from them was removed. */
+    function _announceHiddenText(count) {
+        var summary = _hiddenTextSummary(count);
+        var body = summary && document.getElementById('ai-assistant-panel-body');
+        if (!body) return;
+        var note = document.createElement('div');
+        note.className = 'ai-assistant-panel-redaction-notice';
+        note.setAttribute('role', 'status');
+        note.textContent = summary;
+        body.appendChild(note);
+        body.scrollTop = body.scrollHeight;
+    }
+
     /**
      * Characters removed from untrusted text before it is sent.
      *
@@ -4961,14 +5027,23 @@
      * the classic carrier for hidden instructions. Documentation has no
      * legitimate use for them, so removal is lossless rather than a trade-off.
      *
-     *   U+200B-200F  zero-width space/joiners, LTR/RTL marks
-     *   U+202A-202E  bidi embedding and override
-     *   U+2060-2064  word joiner and invisible operators
-     *   U+2066-2069  bidi isolates
-     *   U+FEFF       zero-width no-break space (BOM)
+     *   U+034F, U+180E           combining joiner, Mongolian separator
+     *   U+061C, U+200B-200F      zero-width space/joiners, direction marks
+     *   U+202A-202E              bidi embedding and override
+     *   U+2060-206F              word joiner, invisible operators, isolates
+     *   U+FE00-FE0D              variation selectors (FE0E/FE0F choose text or
+     *                            emoji style and stay)
+     *   U+FEFF, U+FFF9-FFFB      BOM, interlinear annotation
+     *   U+E0000-E007F            tags: an invisible copy of ASCII. A whole
+     *                            sentence for the model fits behind one letter.
+     *   U+E0100-E01EF            supplementary variation selectors, used to
+     *                            carry arbitrary bytes the same way
      */
     var _INVISIBLE_CHARS_RE =
-        /[\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/g;
+        /[\u034F\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFE00-\uFE0D\uFEFF\uFFF9-\uFFFB\u{E0000}-\u{E007F}\u{E0100}-\u{E01EF}]/gu;
+
+    /** Of these, the ones nobody types by accident: they can only hide text. */
+    var _HIDDEN_TEXT_RE = /[\u{E0000}-\u{E007F}\u{E0100}-\u{E01EF}]/gu;
 
     // ── Local privacy preflight ─────────────────────────────────────────────
     //
@@ -5017,7 +5092,10 @@
         {
             name: 'ipv4_address',
             label: 'IP address',
-            re: /\b(?:(?:25[0-5]|2[0-4][0-9]|1?[0-9]{1,2})\.){3}(?:25[0-5]|2[0-4][0-9]|1?[0-9]{1,2})\b/g
+            // Not this computer, "every address", a netmask or an address
+            // reserved for examples (RFC 5737): they name nobody, and
+            // documentation is full of them.
+            re: /\b(?!(?:0|127|255)\.|192\.0\.2\.|198\.51\.100\.|203\.0\.113\.)(?:(?:25[0-5]|2[0-4][0-9]|1?[0-9]{1,2})\.){3}(?:25[0-5]|2[0-4][0-9]|1?[0-9]{1,2})\b/g
         }
     ];
 
@@ -5078,7 +5156,8 @@
         '2067': 'Right-to-left isolate',
         '2068': 'First strong isolate',
         '2069': 'Pop directional isolate',
-        'FEFF': 'Zero width no-break space'
+        'FEFF': 'Zero width no-break space',
+        'E0000': 'Hidden text that only AI systems can read'
     };
 
     function _privacyFreshRegex(re) {
@@ -5115,6 +5194,8 @@
         while ((match = rx.exec(text)) !== null) {
             var cp = match[0].codePointAt(0).toString(16).toUpperCase();
             while (cp.length < 4) cp = '0' + cp;
+            // One line for a hidden sentence, not one per letter.
+            if (match[0].length === 2) cp = 'E0000';
             counts[cp] = (counts[cp] || 0) + 1;
         }
         return Object.keys(counts).sort().map(function (cp) {
@@ -5161,6 +5242,7 @@
         function visit(v) {
             if (typeof v === 'string') {
                 result.strings_scanned++;
+                v = _withoutEscapes(v).plain;
                 var secretSpecs = _SECRET_PATTERNS.map(function (spec) {
                     return {
                         name: spec.name,
@@ -5240,7 +5322,8 @@
         return {
             text: _redacted.text,
             redactionFindings: _redacted.findings,
-            invisibleRemoved: _cleaned.removed
+            invisibleRemoved: _cleaned.removed,
+            hiddenRemoved: _cleaned.hidden
         };
     }
 
@@ -5517,14 +5600,18 @@
      * Strip invisible codepoints from a string.
      *
      * @param {string} text
-     * @returns {{text: string, removed: number}}
+     * @returns {{text: string, removed: number, hidden: number}}
+     *     ``hidden`` counts the removed characters that can only carry text a
+     *     reader cannot see.
      */
     function _stripInvisibleChars(text) {
-        if (typeof text !== 'string' || !text) return { text: '', removed: 0 };
+        if (typeof text !== 'string' || !text) return { text: '', removed: 0, hidden: 0 };
         var matches = text.match(_INVISIBLE_CHARS_RE);
+        var hidden = text.match(_HIDDEN_TEXT_RE);
         return {
             text: text.replace(_INVISIBLE_CHARS_RE, ''),
-            removed: matches ? matches.length : 0
+            removed: matches ? matches.length : 0,
+            hidden: hidden ? hidden.length : 0
         };
     }
 
@@ -5618,10 +5705,38 @@
         return Promise.resolve(_convertContentElementToMarkdown(content));
     }
 
+    /**
+     * Write one ``<pre>`` as a fenced code block, character for character.
+     *
+     * Turndown hands a rule the *escaped* content (``plot\\_roc``). Sphinx
+     * writes ``<div class="highlight-python"><pre><span>``, without ``<code>``,
+     * so taking that content put backslashes into every copied example and hid
+     * ``sk\\-...`` keys from the secret rules.
+     *
+     * @param {Element} node The ``<pre>`` element.
+     * @returns {string}
+     */
+    function _codeBlockMarkdown(node) {
+        var code = node.querySelector('code') || node;
+        var named = /(?:^|\s)language-([\w+#-]+)/.exec(code.className + ' ' + node.className);
+        if (!named) {
+            var wrapper = node.closest('[class*="highlight-"]');
+            named = wrapper && /(?:^|\s)highlight-(?!default\b|none\b|text\b)([\w+#-]+)/.exec(wrapper.className);
+        }
+        var text = code.textContent.replace(/\n$/, '');
+        var fence = '```';
+        (text.match(/^`{3,}/gm) || []).forEach(function (run) {
+            if (run.length >= fence.length) fence = run + '`';
+        });
+        return '\n\n' + fence + (named ? named[1] : '') + '\n' + text + '\n' + fence + '\n\n';
+    }
+
     function _convertContentElementToMarkdown(content) {
         var cloned = content.cloneNode(true);
         _stripModelOnlyLiveNodes(content, cloned);
-        ['.headerlink', '.ai-assistant-container', 'script', 'style', '.sidebar', 'nav'].forEach(function (sel) {
+        // Controls and line numbers are around the content, not part of it.
+        ['.headerlink', '.ai-assistant-container', '.sphinx-feedback-mount', '.sk-collection-controls',
+            'button.copybtn', '.linenos', 'script', 'style', '.sidebar', 'nav'].forEach(function (sel) {
             cloned.querySelectorAll(sel).forEach(function (el) { el.remove(); });
         });
 
@@ -5635,14 +5750,7 @@
         _applyConfiguredRules(ts);
         ts.addRule('preserveCodeBlocks', {
             filter: ['pre'],
-            replacement: function (content, node) {
-                var code = node.querySelector('code');
-                if (code) {
-                    var langMatch = code.className.match(/language-(\w+)/);
-                    return '\n\n```' + (langMatch ? langMatch[1] : '') + '\n' + code.textContent + '\n```\n\n';
-                }
-                return '\n\n```\n' + content + '\n```\n\n';
-            },
+            replacement: function (_escaped, node) { return _codeBlockMarkdown(node); },
         });
 
         return ts.turndown(cloned.innerHTML);
@@ -10278,7 +10386,8 @@
                 loading: false,
                 localOnly: false,
                 redactionFindings: prepared && Array.isArray(prepared.redactionFindings) ? prepared.redactionFindings : [],
-                invisibleRemoved: prepared && Number(prepared.invisibleRemoved) || 0
+                invisibleRemoved: prepared && Number(prepared.invisibleRemoved) || 0,
+                hiddenRemoved: prepared && Number(prepared.hiddenRemoved) || 0
             };
             _currentPageContextCache = item;
             return item;
@@ -10411,6 +10520,7 @@
         var sources = [];
         var redactionFindings = [];
         var invisibleRemoved = 0;
+        var hiddenRemoved = 0;
         var currentUrl = _currentContextPageUrl();
         var currentActive = _currentPageContextActive();
         if (currentActive && !_pageContextConsumed(currentUrl)) {
@@ -10420,6 +10530,7 @@
                     sources.push(current);
                     redactionFindings = current.redactionFindings || [];
                     invisibleRemoved = current.invisibleRemoved || 0;
+                    hiddenRemoved = current.hiddenRemoved || 0;
                 }
             } catch (_e) {
                 _log('debug', 'current-page context preparation failed', _e);
@@ -10436,7 +10547,8 @@
             text: _assembleDocumentationContextSources(sources, _effectivePanelContextLimit(cfg || _cfg())),
             sources: sources,
             redactionFindings: redactionFindings,
-            invisibleRemoved: invisibleRemoved
+            invisibleRemoved: invisibleRemoved,
+            hiddenRemoved: hiddenRemoved
         };
     }
 
@@ -14276,6 +14388,7 @@
         rows.forEach(function (entry) {
             var eligibility = _zipEditEntryEligibility(entry, st.resourceCaps, st.target && st.target.model);
             var binarySpec=_zipEditBinaryReplacementSpec(entry);
+            var providerGenerator=_zipEditProviderGeneratorForEntry(entry);
             var existingLocal=st.localReplacements.find(function(row){return row&&row.path===entry.relativePath;});
             var row = document.createElement('div'); row.className = 'ai-assistant-panel-zip-edit-row'; row.setAttribute('data-disabled', (eligibility.ok||binarySpec) ? 'false' : 'true'); row.setAttribute('data-lane', existingLocal?(existingLocal.lane||'binary-local'):(eligibility.lane || (binarySpec?'binary-local':'blocked')));
             var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = entry.zipEditSelected === true; cb.disabled = st.busy || !eligibility.ok;
@@ -19826,7 +19939,7 @@
         // boundary-aware answer menu, not a second floating popup.  It exposes
         // a compact subset of the canonical runtime model list and delegates
         // full editing/search to Model Configuration.
-        var quickModels = _quickModelCandidates(_cfg());
+        var quickMenu = _quickModelMenu(_cfg()), quickModels = quickMenu.models;
         if (quickModels.length) {
             menu.classList.add('ai-assistant-panel-bubble-action-more-menu--has-models');
             var modelListId = 'ai-assistant-panel-bubble-model-list-' +
@@ -19866,8 +19979,9 @@
             modelHeading.textContent = 'Try a different model';
             modelList.appendChild(modelHeading);
 
-            var activeQuickId = _getActiveModelId(quickModels);
-            // Every configured model, active one first.
+            var activeQuickId = quickMenu.active;
+            // Every configured model, active one first, then a few of each
+            // provider; the last entry says how many there are in all.
             //
             // This kept the first six and dropped the rest in silence. With a
             // twelve-model configuration the reader saw six and had no way to
@@ -19908,7 +20022,7 @@
                 modelTitle.textContent = m.label || m.id;
                 var modelMeta = document.createElement('small');
                 var modelWire = String(m.model || m.id || '');
-                var providerLabel = _quickModelProviderLabel(m.provider || '');
+                var providerLabel = _modelHint(m);
                 modelMeta.textContent = providerLabel && modelWire
                     ? providerLabel + ' · ' + modelWire
                     : (providerLabel || modelWire);
@@ -19946,8 +20060,8 @@
             var configCopy = document.createElement('span');
             configCopy.className = 'ai-assistant-panel-bubble-model-copy';
             var configTitle = document.createElement('strong');
-            configTitle.textContent = quickModels.length > 6
-                ? 'View all ' + quickModels.length + ' models…'
+            configTitle.textContent = quickMenu.total > 6
+                ? 'View all ' + quickMenu.total + ' models…'
                 : 'Model configuration…';
             var configMeta = document.createElement('small');
             configMeta.textContent = 'Search, edit, or add models';
@@ -20141,7 +20255,7 @@
             e.stopPropagation();
             var next = bookmarkMenuBtn.getAttribute('aria-pressed') !== 'true';
             if (!_setAnswerBookmarked(bookmarkId, next)) {
-                _notify('Bookmark could not be saved in this browser.', 'warning');
+                showNotification('Bookmark could not be saved in this browser.', true);
                 return;
             }
             bookmarkMenuBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
@@ -20215,7 +20329,7 @@
                 handled = _dispatchAssistantEvent(homeEvent) === false;
             } catch (_) {}
             if (!handled) {
-                _notify('Home workspace is not configured yet.', 'info');
+                showNotification('Home workspace is not configured yet.', false);
             }
         });
         secondaryBody.appendChild(homeMenuBtn);
@@ -21002,7 +21116,16 @@
         var activeValue = options.activeValue || 'true';
         if (activeAttr && popup.getAttribute(activeAttr) !== activeValue) return;
 
-        var body = document.getElementById('ai-assistant-panel-body');
+        // Boundary defaults to the transcript, but a caller may widen it.
+        //
+        // The transcript is right for a menu that has room in it. On a short
+        // panel it is not: the menu was clamped to whatever height the body
+        // happened to have -- 181px in one report -- and its lower rows became
+        // unreachable. A menu with items you cannot see is worse than one that
+        // overlaps the composer.
+        var body = (options && options.boundarySelector)
+            ? document.querySelector(options.boundarySelector)
+            : document.getElementById('ai-assistant-panel-body');
         var wrapperSelector = options.wrapperSelector || '';
         var wrapper = wrapperSelector && popup.closest ? popup.closest(wrapperSelector) : null;
         if (!body || !wrapper || typeof body.getBoundingClientRect !== 'function' ||
@@ -21566,7 +21689,7 @@
                 // FORMAT differ by ratingMode — a composite string for quick,
                 // a plain UUID for panel (see the `sid` computation in the
                 // panel submit handler below) — even though
-                // DATASET_COLLECTION_GUIDANCE.md §6 documents feedbackId as a
+                // _hf_spaces_proxy/_dataset/storage.md (section 15) documents feedbackId as a
                 // plain "per-rating event UUID".  A bare UUID is globally
                 // unique on its own, so it satisfies the original "unique on
                 // every click, including edits" requirement without the
@@ -22530,8 +22653,7 @@
             if (_unsubscribe) { _unsubscribe(); _unsubscribe = null; }
             _cancelConnectionRun(true);
             _cancelIndividualHealthProbes();
-            if (typeof _closeSheet === 'function') { _closeSheet(sheet); }
-            else { sheet.setAttribute('data-open', 'false'); }
+            sheet.setAttribute('data-open', 'false');
         });
         // Hamburger — left of title, mirrors main panel header placement.
         // closeExtra forwards the _unsubscribe teardown so the observer is
@@ -26579,6 +26701,8 @@
     // is persistence, not correctness: blocked/private storage must never let
     // the header show one model while the request silently uses another.
     var _activeModelIdMemory = null;
+    /** A model the reader chose although its provider had just refused. */
+    var _refusedModelChosen = '';
 
     /**
      * Return the active model id (sessionStorage → cfg default → first valid).
@@ -26597,6 +26721,16 @@
         var ids = {};
         models.forEach(function (m) { ids[m.id] = m; });
 
+        // A model that cannot answer now is never used, as long as another can.
+        // One whose provider just refused is used only when the reader asks for it.
+        var usable = models.filter(function (m) {
+            return !m.disabled && (!m._refused || m.id === _refusedModelChosen);
+        });
+        if (!usable.length) usable = models.filter(function (m) { return !m.disabled; });
+        if (!usable.length) usable = models;
+        ids = {};
+        usable.forEach(function (m) { ids[m.id] = m; });
+
         // The most recent explicit click is the live runtime authority. This
         // prevents a failed sessionStorage write from creating a split-brain UI
         // where the picker says Mirror but the request falls back to Echo.
@@ -26611,14 +26745,19 @@
             return stored;
         }
 
-        for (var i = 0; i < models.length; i++) {
-            if (models[i].default === true) {
-                _activeModelIdMemory = models[i].id;
-                return models[i].id;
-            }
+        // Test models never replace a real one by themselves: the reader would
+        // take sample text for an answer. The failure says why instead.
+        if (usable.every(_isBuiltInStubModel) &&
+                models.some(function (m) { return (m._heldBack || m._refused) && !_isBuiltInStubModel(m); })) {
+            usable = models;
         }
-        _activeModelIdMemory = models[0].id;
-        return models[0].id;
+        var preferred = usable.filter(function (m) { return m.default === true; })[0] ||
+            // The site's own order first, then the proxy's.
+            usable.filter(function (m) { return !m._fromProxy && !_isBuiltInStubModel(m); })[0] ||
+            usable.filter(function (m) { return m._preferred; })[0] ||
+            usable.filter(function (m) { return !_isBuiltInStubModel(m); })[0] || usable[0];
+        _activeModelIdMemory = preferred.id;
+        return preferred.id;
     }
 
     /**
@@ -26631,6 +26770,8 @@
     function _setActiveModelId(id) {
         if (typeof id !== 'string' || !id) return;
         _activeModelIdMemory = id;
+        var chosen = _findModel(_cfg().panelApiModels, id);
+        _refusedModelChosen = chosen && chosen._refused ? id : '';
         try { sessionStorage.setItem(_PANEL_MODEL_KEY, id); } catch (_) {}
     }
 
@@ -26646,6 +26787,401 @@
             if (models[i].id === id) return models[i];
         }
         return null;
+    }
+
+    // ── Which models can answer now ──────────────────────────────────────────
+    //
+    // conf.py names the models; only the proxy knows which of them work. A model
+    // is retired by its provider, an account runs out of credit, a provider is
+    // added on the server: the page was built before any of that. So the panel
+    // asks the proxy's catalog, once per page and again after a refusal.
+    //
+    //   * a configured model keeps its place. Any provider of the site may
+    //     answer it, in the site's order;
+    //   * every other model of every provider follows. When a site has several
+    //     providers each is named, and choosing "model \u00b7 provider" means
+    //     that provider or nobody;
+    //   * a model whose provider refuses (no credit, wrong key) stays visible
+    //     with the reason. The reader may try it; it is never used by itself;
+    //   * a configured model nobody offers says "not available now";
+    //   * without an answer the configured list is used as it is.
+
+    var _MODEL_CATALOG_CONTRACT = 'scikitplot-generation-catalog-v1';
+    var _MODEL_CATALOG_KEY = 'ai-assistant-model-catalog:v2:';
+    var _MODEL_CATALOG_TTL_MS = 5 * 60 * 1000;
+    /** Added models of one provider; the list has a search, pages and a provider filter. */
+    var _MODEL_CATALOG_MAX_ADDED = 64;
+    /** Models of one provider in the short menus; the full list is one step away. */
+    var _MODEL_MENU_MAX_ADDED = 5;
+    var _MODEL_CATALOG_ID_RE = /^[\w.@/*:+-]{1,256}$/;
+    /** reason -> [for a chip, for a sentence] */
+    var _MODEL_CATALOG_REASONS = {
+        'provider-out-of-credit': ['no credit left', 'The provider account of this site has no credit left.'],
+        'provider-key-rejected': ['key not accepted', 'The provider did not accept the key of this site.'],
+        'provider-key-missing': ['not set up', 'The provider is not set up for this site yet.'],
+        'model-not-served': ['no longer served', 'The provider no longer serves it.']
+    };
+
+    function _modelReason(reason, sentence) {
+        var texts = Object.prototype.hasOwnProperty.call(_MODEL_CATALOG_REASONS, reason) ? _MODEL_CATALOG_REASONS[reason] : null;
+        return texts ? texts[sentence ? 1 : 0] : (sentence ? 'Not available now.' : 'not available now');
+    }
+
+    var _modelCatalogs = Object.create(null);
+    var _modelCatalogPending = null;
+    /** origin -> when it last did not answer; not asked again at once. */
+    var _modelCatalogSilent = Object.create(null);
+    var _MODEL_CATALOG_RETRY_MS = 30 * 1000;
+    var _modelsConfigured = null;
+    var _modelsMerged = null;
+
+    /**
+     * Read what a proxy's catalog says about text models.
+     *
+     * @param {*} doc Answer of ``GET /health``.
+     * @returns {{reason: string, preferred: string, fallback: boolean, backends: Array, providers: Array}|null}
+     *     null for a proxy without a (valid) catalog. ``providers`` is empty
+     *     when the site does not let readers choose, or the proxy is older.
+     */
+    function _parseModelCatalog(doc) {
+        var catalog = doc && doc.capabilities && doc.capabilities.generation_catalog;
+        if (!catalog || catalog.contract !== _MODEL_CATALOG_CONTRACT || !Array.isArray(catalog.modalities)) return null;
+        var row = catalog.modalities.filter(function (m) { return m && m.modality === 'text'; })[0];
+        if (!row || !Array.isArray(row.backends)) return null;
+        function named(list) {
+            return (Array.isArray(list) ? list : []).filter(function (item) {
+                return item && typeof item.id === 'string' && _MODEL_CATALOG_ID_RE.test(item.id);
+            }).slice(0, 1000);
+        }
+        function text(value, max) { return typeof value === 'string' ? value.slice(0, max) : ''; }
+        var choice = catalog.text_choice && typeof catalog.text_choice === 'object' ? catalog.text_choice : {};
+        return {
+            reason: text(row.reason, 80),
+            preferred: text(choice.default, 300) || text(row.preferred, 300),
+            // May a question that was refused for free go somewhere else?
+            fallback: choice.fallback !== false,
+            backends: named(row.backends).map(function (b) {
+                return { id: b.id, provider: text(b.provider, 40), live: b.execution === 'live' };
+            }),
+            // Nobody can answer from a provider without a key: that is for the site owner, not the reader.
+            providers: named(choice.providers).filter(function (p) { return p.state !== 'not-configured'; }).map(function (p) {
+                var refused = p.state === 'refused' ? text(p.reason, 80) || 'refused' : '';
+                return {
+                    id: p.id, name: text(p.name, 40) || p.id, reason: refused,
+                    models: named(p.models).map(function (m) { return { id: m.id, reason: refused || text(m.reason, 80) }; })
+                };
+            })
+        };
+    }
+
+    /**
+     * Everything a catalog offers, one entry for each model of each provider.
+     *
+     * @returns {Array<{model: string, route: string, provider: string, name: string, reason: string}>}
+     *     ``route`` is what the proxy is asked for. It names the provider only
+     *     when there is more than one.
+     */
+    function _catalogOffers(catalog) {
+        if (!catalog.providers.length) {
+            return catalog.backends.filter(function (b) { return b.live && b.id.indexOf('*') < 0; }).map(function (b) {
+                return { model: b.id, route: b.id, provider: b.provider, name: _quickModelProviderLabel(b.provider), reason: '' };
+            });
+        }
+        var several = catalog.providers.length > 1, out = [];
+        catalog.providers.forEach(function (p) {
+            p.models.forEach(function (m) {
+                if (m.id.indexOf('*') >= 0) return;
+                out.push({
+                    model: m.id, route: several ? m.id + '@' + p.id : m.id,
+                    provider: p.id, name: p.name, reason: m.reason
+                });
+            });
+        });
+        return out;
+    }
+
+    /** ``stub/error:503`` and ``org/model:provider`` carry an argument after the id. */
+    function _catalogServes(catalog, name) {
+        name = String(name || '');
+        var base = name.split(':')[0];
+        return catalog.backends.some(function (b) {
+            return b.id === name || b.id === base ||
+                (b.id.slice(-1) === '*' && name.indexOf(b.id.slice(0, -1)) === 0);
+        });
+    }
+
+    /** The address a model's requests go to; the same order as the request itself. */
+    function _modelEndpoint(model, cfg) {
+        return String((model && model.endpoint) || '').trim() ||
+            (_EP.hasProfiles() && _EP.resolveEndpoint ? String(_EP.resolveEndpoint('chat') || '') : '') ||
+            (typeof cfg.panelApiUrl === 'string' ? cfg.panelApiUrl.trim() : '');
+    }
+
+    /** A stable id for a model that only the proxy named; the model store keeps 64 characters. */
+    function _offeredModelId(route) {
+        var name = route.replace(/[^A-Za-z0-9_-]+/g, '--');
+        return 'proxy--' + (name.length > 56 ? name.slice(0, 46) + '--' + _strHash(route) : name);
+    }
+
+    /**
+     * Combine the configured models with what the catalogs say.
+     *
+     * @param {Array<object>} configured
+     * @param {object} catalogs origin -> parsed catalog, or false
+     * @param {function(object): string} endpointOf
+     * @returns {Array<object>} New list; configured entries are never changed.
+     */
+    function _mergeModelCatalogs(configured, catalogs, endpointOf) {
+        var named = {}, endpoints = {}, order = [], offers = {};
+        var out = configured.map(function (model) {
+            if (!model || typeof model !== 'object') return model;
+            var endpoint = endpointOf(model), origin = _capsOrigin(endpoint), catalog = catalogs[origin];
+            var name = model.model || model.id;
+            if (!catalog) return model;
+            if (!endpoints[origin]) {
+                endpoints[origin] = endpoint; order.push(origin); offers[origin] = _catalogOffers(catalog);
+            }
+            var from = offers[origin].filter(function (o) { return o.model === name || o.route === name; });
+            // The same model at a second provider is a choice of its own.
+            if (from.length === 1) named[origin + ' ' + from[0].route] = true;
+            if (model.disabled) return model;
+            var ready = from.filter(function (o) { return !o.reason; });
+            if (ready.length || (!from.length && _catalogServes(catalog, name))) {
+                return from.length && catalog.providers.length ? Object.assign({}, model, { _offeredBy: from }) : model;
+            }
+            var reason = from.length ? from[0].reason : catalog.reason;
+            return Object.assign({}, model, from.length
+                ? { _offeredBy: from, _refused: reason } : { disabled: true, _heldBack: true },
+            { description: _modelReason(reason, true) + (model.description ? ' ' + model.description : '') });
+        });
+        order.forEach(function (origin) {
+            var catalog = catalogs[origin], several = catalog.providers.length > 1, count = {};
+            function rank(o) {
+                return (o.reason ? 2 : 0) + (o.route === catalog.preferred || o.model === catalog.preferred ? 0 : 1);
+            }
+            offers[origin].filter(function (o) { return !named[origin + ' ' + o.route]; }).map(function (o, i) {
+                return { o: o, i: i };
+            }).sort(function (a, b) {
+                return rank(a.o) - rank(b.o) || a.i - b.i;
+            }).forEach(function (entry) {
+                var o = entry.o;
+                count[o.provider] = (count[o.provider] || 0) + 1;
+                if (count[o.provider] > _MODEL_CATALOG_MAX_ADDED) return;
+                var row = {
+                    id: _offeredModelId(o.route), model: o.route,
+                    label: o.model.split('/').pop() + (several ? ' \u00b7 ' + o.name : ''),
+                    provider: 'custom', endpoint: endpoints[origin], _fromProxy: true, _offeredBy: [o],
+                    _preferred: !o.reason && rank(o) === 0,
+                    description: (o.reason ? _modelReason(o.reason, true) + ' ' : '') +
+                        'Offered by this site\u2019s AI service' + (o.name ? ' (' + o.name + ').' : '.')
+                };
+                if (o.reason) row._refused = o.reason;
+                out.push(row);
+            });
+        });
+        return out;
+    }
+
+    /** The providers a reader can choose between, in the site's order: ``{id, name, reason}``. */
+    function _providersOf(models) {
+        var out = [], seen = {};
+        Object.keys(_modelCatalogs).forEach(function (origin) {
+            ((_modelCatalogs[origin] || {}).providers || []).forEach(function (p) {
+                if (seen[p.id] || !models.some(function (m) { return _isOfferedBy(m, p.id); })) return;
+                seen[p.id] = true;
+                out.push(p);
+            });
+        });
+        return out;
+    }
+
+    function _isOfferedBy(model, provider) {
+        return !!(model && model._offeredBy || []).some(function (o) { return o.provider === provider; });
+    }
+
+    /** What to call the provider behind an answer; the proxy sends its id. */
+    function _providerNameOf(id) {
+        var name = '';
+        Object.keys(_modelCatalogs).forEach(function (origin) {
+            ((_modelCatalogs[origin] || {}).providers || []).forEach(function (p) { if (p.id === id) name = p.name; });
+        });
+        return name || _quickModelProviderLabel(id);
+    }
+
+    /** Use what is known about the catalogs, and bring every visible list up to date. */
+    function _applyModelCatalogs() {
+        var cfg = _cfg();
+        // Someone else replaced the list (a page script, a test): start from theirs.
+        if (cfg.panelApiModels !== _modelsMerged) _modelsConfigured = cfg.panelApiModels;
+        if (!Array.isArray(_modelsConfigured) || !_modelsConfigured.length) return;
+        var before = _getActiveModel(cfg);
+        var old = cfg.panelApiModels;
+        _modelsMerged = _mergeModelCatalogs(_modelsConfigured, _modelCatalogs, function (model) {
+            return _modelEndpoint(model, cfg);
+        });
+        var same = old.length === _modelsMerged.length && old.every(function (m, i) {
+            var now = _modelsMerged[i];
+            return m && now && m.id === now.id && !!m.disabled === !!now.disabled &&
+                m._refused === now._refused && m.description === now.description &&
+                (m._offeredBy || []).length === (now._offeredBy || []).length;
+        });
+        if (same) { _modelsMerged = old; return; }
+        cfg.panelApiModels = _modelsMerged;
+
+        var sheet = document.getElementById('ai-assistant-panel-model-sheet');
+        var list = sheet && sheet.querySelector('.ai-assistant-panel-model-list');
+        if (list && list._refreshModelRow) {
+            var present = {};
+            _modelsMerged.forEach(function (m) { if (m) { present[m.id] = true; list._refreshModelRow(m.id, true); } });
+            old.forEach(function (m) {
+                if (!m || present[m.id]) return;
+                var row = list.querySelector('.ai-assistant-panel-model-row[data-id="' + m.id + '"]');
+                if (row) row.remove();
+            });
+            // New rows were added at the end; without groups the list has one order.
+            if (!list.querySelector('.ai-assistant-panel-model-group-hdr')) {
+                _modelsMerged.forEach(function (m) {
+                    var row = m && list.querySelector('.ai-assistant-panel-model-row[data-id="' + m.id + '"]');
+                    if (row) list.appendChild(row);
+                });
+            }
+            if (list._filterReindex) list._filterReindex();
+        }
+        _showActiveModel(before);
+    }
+
+    /** Bring every surface to the model that is used now, and say so when it is another one. */
+    function _showActiveModel(before) {
+        var active = _getActiveModel(_cfg());
+        if (!active) return;
+        _syncInlinePickers(active.id);
+        _syncModelSheet(active.id);
+        try {
+            _dispatchAssistantEvent(new CustomEvent('ai-assistant-model-change',
+                { detail: { id: active.id, provider: active.provider, model: active.model } }));
+        } catch (_) {}
+        if (before && before.id !== active.id) _announceModelChange(before, active);
+    }
+
+    /** Say it when another model is used than the one shown before, and why. */
+    function _announceModelChange(before, active) {
+        var body = document.getElementById('ai-assistant-panel-body');
+        if (!body) return;
+        var note = document.createElement('div');
+        note.className = 'ai-assistant-panel-redaction-notice ai-assistant-panel-model-notice';
+        note.setAttribute('role', 'status');
+        var gone = _findModel(_cfg().panelApiModels, before.id) || {};
+        note.textContent = (before.label || before.id) + ' is not available now' +
+            (gone._refused ? ' (' + _modelReason(gone._refused) + ')' : '') + '. ' +
+            (active.label || active.id) + ' is used instead.';
+        var last = body.querySelector('.ai-assistant-panel-model-notice:last-child');
+        if (last) last.remove();
+        body.appendChild(note);
+        body.scrollTop = body.scrollHeight;
+    }
+
+    async function _fetchModelCatalog(origin) {
+        var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+        var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, _CAPS_TIMEOUT_MS) : null;
+        try {
+            var response = await _fetch(origin + '/health', {
+                method: 'GET', credentials: 'omit', cache: 'no-store', signal: ctrl ? ctrl.signal : undefined
+            });
+            if (!response || !response.ok) return null;
+            var text = await _readResponseTextBounded(response, _CAPS_MAX_BYTES);
+            if (typeof text !== 'string') return null;
+            var catalog = _parseModelCatalog(JSON.parse(text)) || false;
+            _ssSet(_MODEL_CATALOG_KEY + origin, JSON.stringify({ t: Date.now(), v: catalog }));
+            return catalog;
+        } catch (_) {
+            return null;
+        } finally {
+            if (timer) clearTimeout(timer);
+        }
+    }
+
+    function _cachedModelCatalog(origin) {
+        try {
+            var record = JSON.parse(_ssGet(_MODEL_CATALOG_KEY + origin) || 'null');
+            if (record && Date.now() - record.t <= _MODEL_CATALOG_TTL_MS && record.t <= Date.now()) return record.v;
+        } catch (_) {}
+        return null;
+    }
+
+    /**
+     * Learn which models can answer, and use it.
+     *
+     * An answer from the last minutes is used at once, before this returns.
+     *
+     * @param {boolean} [again] Ask even when a recent answer is known.
+     * @returns {Promise<void>} Never rejects; settles within the discovery timeout.
+     */
+    function _refreshModelCatalog(again) {
+        var cfg = _cfg();
+        if (cfg.panelModelDiscovery === false || !cfg.panelApiEnabled) return Promise.resolve();
+        if (_modelCatalogPending && !again) return _modelCatalogPending;
+        var configured = cfg.panelApiModels === _modelsMerged ? _modelsConfigured : cfg.panelApiModels;
+        var origins = {}, missing = [];
+        (Array.isArray(configured) ? configured : []).forEach(function (model) {
+            var endpoint = _modelEndpoint(model, cfg);
+            if (/\/v1\/chat\/completions\/?$/.test(endpoint) && !_isDirectProviderEndpoint(endpoint, model.provider)) {
+                origins[_capsOrigin(endpoint)] = true;
+            }
+        });
+        Object.keys(origins).forEach(function (origin) {
+            if (!origin) return;
+            var known = again ? null : _cachedModelCatalog(origin);
+            if (known !== null && known !== undefined) _modelCatalogs[origin] = known;
+            else if (again || !(Date.now() - _modelCatalogSilent[origin] < _MODEL_CATALOG_RETRY_MS)) missing.push(origin);
+        });
+        _applyModelCatalogs();
+        if (!missing.length) return Promise.resolve();
+        var asked = Promise.all(missing.map(function (origin) {
+            return _fetchModelCatalog(origin).then(function (catalog) {
+                if (catalog !== null) _modelCatalogs[origin] = catalog;
+                else _modelCatalogSilent[origin] = Date.now();
+            });
+        })).then(_applyModelCatalogs).catch(function (error) {
+            _log('warn', '[ai-assistant][models] The list of available models could not be used.', error);
+        }).then(function () { if (_modelCatalogPending === asked) _modelCatalogPending = null; });
+        _modelCatalogPending = asked;
+        return asked;
+    }
+
+    /** Refusals that cost nothing: the question reached no model. */
+    var _FREE_REFUSAL_RE = /^(?:PROXY_MODEL_NOT_ALLOWED|UPSTREAM_(?:OUT_OF_CREDIT|MODEL_NOT_AVAILABLE|AUTH_OR_ACCESS_REJECTED))$/;
+
+    /**
+     * Find another model for a question that was refused for free.
+     *
+     * The proxy knows more after a refusal than before, so its catalog is read
+     * again. Another model is returned only when the reader did not ask for
+     * this very provider (who receives a text is the reader's decision), when
+     * the site allows it, and when that model was not tried for this question.
+     *
+     * @param {*} error What the request ended with.
+     * @param {object|null} refused The model that was asked.
+     * @param {object} tried Ids already asked for this question; extended here.
+     * @returns {Promise<object|null>} The model that is active now, or null.
+     */
+    async function _nextModelAfterRefusal(error, refused, tried) {
+        var found = _safeErrorDiagnostic(error);
+        if (!found || !_FREE_REFUSAL_RE.test(found.code)) return null;
+        await _refreshModelCatalog(true);
+        if (_refusedModelChosen) {
+            // The reader insisted on it, and it was refused again.
+            var insisted = _getActiveModel(_cfg());
+            _refusedModelChosen = '';
+            _showActiveModel(insisted);
+        }
+        if (!refused) return null;
+        tried[refused.id] = true;
+        var cfg = _cfg(), next = _getActiveModel(cfg);
+        var asked = _capsOrigin(_modelEndpoint(refused, cfg)), catalog = _modelCatalogs[asked];
+        if (!next || tried[next.id] || next.disabled || next._refused || _isBuiltInStubModel(next)) return null;
+        if (!catalog || !catalog.fallback || _capsOrigin(_modelEndpoint(next, cfg)) !== asked) return null;
+        if (catalog.providers.length > 1 && /@[^@/]+$/.test(String(refused.model || ''))) return null;
+        return next;
     }
 
     /** Return the canonical runtime model list used by quick switching. */
@@ -26666,9 +27202,36 @@
         var known = {
             openai: 'OpenAI', anthropic: 'Anthropic', huggingface: 'Hugging Face',
             google: 'Google', gemini: 'Google', mistral: 'Mistral',
-            groq: 'Groq', cerebras: 'Cerebras', custom: 'Custom'
+            groq: 'Groq', cerebras: 'Cerebras', nebius: 'Nebius', custom: 'Custom'
         };
         return known[p.toLowerCase()] || p;
+    }
+
+    /**
+     * The models of the short menus: the site's own, the active one and the
+     * first few of every provider. ``total`` says how many there are in all.
+     */
+    function _quickModelMenu(cfg) {
+        var all = _quickModelCandidates(cfg), active = _getActiveModelId(all), count = {};
+        var shown = all.filter(function (m) {
+            if (!m._fromProxy || m.id === active) return true;
+            var provider = ((m._offeredBy || [])[0] || {}).provider || '';
+            count[provider] = (count[provider] || 0) + 1;
+            return count[provider] <= _MODEL_MENU_MAX_ADDED;
+        });
+        return { models: shown, active: active, total: all.length };
+    }
+
+    /** The providers that may answer a model, in the order in which they are asked. */
+    function _modelProviders(m) {
+        return (m._offeredBy || []).filter(function (o) { return m._refused || !o.reason; })
+            .map(function (o) { return o.name; }).join(', then ');
+    }
+
+    /** The second line of a model in a menu: who answers, and why not. */
+    function _modelHint(m) {
+        var who = _modelProviders(m) || _quickModelProviderLabel(m.provider || '');
+        return who + (m._refused ? ' \u2014 ' + _modelReason(m._refused) : '');
     }
 
     /**
@@ -27538,7 +28101,7 @@
     var _CAPS_TIMEOUT_MS = 3000;
 
     /** Largest discovery document accepted, in characters. */
-    var _CAPS_MAX_BYTES = 64 * 1024;
+    var _CAPS_MAX_BYTES = 256 * 1024;
 
     /**
      * Field names a discovery document may never claim.
@@ -30474,6 +31037,9 @@
                 row.style.display = 'none';
             }
             if (m.group) row.setAttribute('data-group', m.group);
+            if (m._offeredBy) {
+                row.setAttribute('data-offered-by', m._offeredBy.map(function (o) { return o.provider; }).join(' '));
+            }
 
             // Hidden radio input
             var radio = document.createElement('input');
@@ -30489,14 +31055,15 @@
             // Provider badge — HF pill OR coloured dot
             var badge = document.createElement('span');
             badge.setAttribute('aria-hidden', 'true');
-            var isHF = (m.provider === 'huggingface');
+            var providerId = m._offeredBy && m._offeredBy.length === 1 ? m._offeredBy[0].provider : m.provider || '';
+            var isHF = (providerId === 'huggingface');
             if (isHF) {
                 badge.className = 'ai-assistant-panel-model-badge ai-assistant-panel-model-hf';
                 badge.textContent = 'HF';
             } else {
                 badge.className = 'ai-assistant-panel-model-badge';
-                badge.title = m.provider || '';
-                var bColor = _providerColor(m.provider || '');
+                badge.title = providerId;
+                var bColor = _providerColor(providerId);
                 if (bColor) badge.style.background = bColor;
             }
             row.appendChild(badge);
@@ -30575,10 +31142,11 @@
             });
 
             // Coming-soon badge
-            if (m.disabled) {
+            if (m.disabled || m._refused) {
                 var soonEl = document.createElement('span');
                 soonEl.className = 'ai-assistant-panel-model-soon';
-                soonEl.textContent = 'coming soon';
+                soonEl.textContent = m._refused ? _modelReason(m._refused)
+                    : m._heldBack ? 'not available now' : 'coming soon';
                 meta.appendChild(soonEl);
             }
 
@@ -30596,7 +31164,8 @@
             } else {
                 idText = m.id;
             }
-            subEl.textContent = idText;
+            // The name of an offered model has its provider already.
+            subEl.textContent = idText + (!m._fromProxy && _modelProviders(m) ? ' \u00b7 ' + _modelProviders(m) : '');
             textWrap.appendChild(subEl);
 
             // ── Description ───────────────────────────────────────────────────
@@ -31194,6 +31763,7 @@
         var _scope = 'all';     // which field to search: 'all'|'title'|'provider'|'desc'|'id'
         var _sort  = 'default'; // sort order: 'default'|'az'|'za'|'provider'
         var _page  = 0;         // 0-indexed current page
+        var _provider = '';     // id of the chosen AI provider; '' = every provider
 
         // ── Snapshot rows from DOM once at init ───────────────────────────────
         // Rows are never added/removed by this module; only display is toggled.
@@ -31205,7 +31775,7 @@
         if (_rows.length === 0) return;
 
         // Pre-extract lowercase text per row (O(n) once; avoids repeated DOM reads).
-        var _rowData = _rows.map(function (row, i) {
+        function _readRow(row, i) {
             var titleEl  = row.querySelector('.ai-assistant-panel-model-title');
             var subEl    = row.querySelector('.ai-assistant-panel-model-sub');
             var descEl   = row.querySelector('.ai-assistant-panel-model-desc');
@@ -31234,6 +31804,7 @@
                 row:      row,
                 id:       id,
                 provider: provider,
+                offeredBy: (row.getAttribute('data-offered-by') || '').split(' '),
                 title:    title,
                 sub:      sub,
                 desc:     desc,
@@ -31244,7 +31815,8 @@
                           ' ' + tags + ' ' + provider + ' ' + customMeta,
                 origIdx:  i   // stable original order for 'Default' sort
             };
-        });
+        }
+        var _rowData = _rows.map(_readRow);
 
         // ── SVG constants (inline; no external file dependency; not user input) ─
         var _SVG_SEARCH =
@@ -31324,6 +31896,7 @@
         }
 
         function _matchesQuery(d) {
+            if (_provider && d.offeredBy.indexOf(_provider) < 0) return false;
             if (!_query) return true;
             return _getSearchField(d).indexOf(_query) !== -1;
         }
@@ -31409,8 +31982,10 @@
             _scope = 'all';
             _sort  = 'default';
             _page  = 0;
+            _provider = '';
             _input.value = '';
             _updateChips();
+            _updateProviders();
             _updateSortLabel();
             _render();
             _input.focus();
@@ -31422,6 +31997,38 @@
                 var active = chip.getAttribute('data-scope') === _scope;
                 chip.setAttribute('aria-pressed', active ? 'true' : 'false');
                 chip.classList.toggle('ai-assistant-panel-filter-chip--active', active);
+            });
+        }
+
+        // ── AI providers: one chip for each, with its state ───────────────────
+        //
+        // Only when there is a choice. Rebuilt when the catalog changes; the
+        // chosen provider stays chosen for as long as it is offered.
+        function _updateProviders() {
+            var live = _cfg().panelApiModels;
+            var providers = _providersOf(Array.isArray(live) ? live : []);
+            var focused = _providerRow.contains(document.activeElement)
+                ? document.activeElement.getAttribute('data-provider-choice') : null;
+            if (!providers.some(function (p) { return p.id === _provider; })) _provider = '';
+            _providerRow.textContent = '';
+            _providerRow.hidden = providers.length < 2;
+            if (_providerRow.hidden) return;
+            [{ id: '', name: 'All providers', reason: '' }].concat(providers).forEach(function (p) {
+                var chip = document.createElement('button');
+                var on = p.id === _provider;
+                chip.type = 'button';
+                chip.className = 'ai-assistant-panel-filter-chip' + (on ? ' ai-assistant-panel-filter-chip--active' : '');
+                chip.setAttribute('data-provider-choice', p.id);
+                chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+                chip.textContent = p.name + (p.reason ? ' \u2014 ' + _modelReason(p.reason) : '');
+                chip.addEventListener('click', function () {
+                    _provider = p.id;
+                    _page = 0;
+                    _updateProviders();
+                    _render();
+                });
+                _providerRow.appendChild(chip);
+                if (focused === p.id) chip.focus();
             });
         }
 
@@ -31583,14 +32190,14 @@
             //     without waiting for the next microtask flush.
             _syncGroupHeadersInBody(
                 bodyEl,
-                _query !== '' || _sort !== 'default'
+                _query !== '' || _provider !== '' || _sort !== 'default'
             );
         }
 
         function _updateMeta(totalFiltered, totalPages) {
             var allCount = _rowData.length;
             var text;
-            if (_query || _sort !== 'default') {
+            if (_query || _provider || _sort !== 'default') {
                 text = totalFiltered + ' of ' + allCount +
                     ' model' + (allCount !== 1 ? 's' : '');
             } else {
@@ -31858,6 +32465,13 @@
         row3.appendChild(_countEl);
         row3.appendChild(_pageInfoEl);
 
+        var _providerRow = document.createElement('div');
+        _providerRow.className = 'ai-assistant-panel-filter-chips-row ai-assistant-panel-filter-providers';
+        _providerRow.setAttribute('role', 'group');
+        _providerRow.setAttribute('aria-label', 'AI provider');
+        _updateProviders();
+
+        filterBar.appendChild(_providerRow);
         filterBar.appendChild(row1);
         filterBar.appendChild(row2);
         filterBar.appendChild(row3);
@@ -31963,39 +32577,8 @@
             });
             // Overwrite _rows and _rowData so _render() sees only live rows.
             _rows = liveRows;
-            _rowData = liveRows.map(function (row2, i) {
-                var titleEl2  = row2.querySelector('.ai-assistant-panel-model-title');
-                var subEl2    = row2.querySelector('.ai-assistant-panel-model-sub');
-                var descEl2   = row2.querySelector('.ai-assistant-panel-model-desc');
-                var tagEls2   = row2.querySelectorAll('.ai-assistant-panel-model-tag');
-                var customMetaEls2 = row2.querySelectorAll(
-                    '.ai-assistant-panel-model-custom-badge, .ai-assistant-panel-model-custom-meta-item'
-                );
-                var id2       = (row2.getAttribute('data-id')       || '').toLowerCase();
-                var provider2 = (row2.getAttribute('data-provider') || '').toLowerCase();
-                var title2    = titleEl2 ? titleEl2.textContent.toLowerCase() : '';
-                var sub2      = subEl2   ? subEl2.textContent.toLowerCase()   : '';
-                var desc2     = descEl2  ? descEl2.textContent.toLowerCase()  : '';
-                var tags2     = Array.prototype.map.call(tagEls2, function (t) {
-                    return t.textContent;
-                }).join(' ').toLowerCase();
-                var customMeta2 = Array.prototype.map.call(customMetaEls2, function (t) {
-                    return t.textContent;
-                }).join(' ').toLowerCase();
-                return {
-                    row:      row2,
-                    id:       id2,
-                    provider: provider2,
-                    title:    title2,
-                    sub:      sub2,
-                    desc:     desc2,
-                    tags:     tags2,
-                    customMeta: customMeta2,
-                    all:      title2 + ' ' + sub2 + ' ' + desc2 + ' ' + id2 +
-                              ' ' + tags2 + ' ' + provider2 + ' ' + customMeta2,
-                    origIdx:  i     // stable sort baseline reset after rebuild
-                };
-            });
+            _rowData = liveRows.map(_readRow);
+            _updateProviders();
             _render();
         };
     }
@@ -32791,7 +33374,9 @@
             revertBtn.disabled = !hasLocalChanges;
         }
 
-        function _refreshManagedRow(id) {
+        bodyEl._refreshModelRow = _refreshManagedRow;
+        /** ``more``: other rows follow, and the caller brings the filter up to date once. */
+        function _refreshManagedRow(id, more) {
             if (!id || typeof buildRowFn !== 'function') return;
             var compiled = Array.isArray(_cfg().panelApiModels)
                 ? _cfg().panelApiModels : [];
@@ -32823,7 +33408,7 @@
                 if (oldItem && oldItem.parentNode) oldItem.parentNode.removeChild(oldItem);
                 listWrap.appendChild(_buildListItem(modelNow));
             }
-            if (typeof bodyEl._filterReindex === 'function') bodyEl._filterReindex();
+            if (!more && typeof bodyEl._filterReindex === 'function') bodyEl._filterReindex();
         }
 
         function _showErr(msg) {
@@ -34075,7 +34660,7 @@
                         sheet.setAttribute('data-open', 'false');
                         try { block.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (_) {}
                     } else {
-                        _notify('Detailed feedback is available beside the original answer.', 'info');
+                        showNotification('Detailed feedback is available beside the original answer.', false);
                     }
                 });
                 qaActions.appendChild(edit);
@@ -34475,7 +35060,7 @@
                         if (res && res.status) review.status = res.status;
                         if (res && res.reviewRevision) review.reviewRevision = res.reviewRevision;
                         _refreshFeedbackWorkspace();
-                    }, function () { _notify('Feedback review status could not be refreshed.', 'error'); });
+                    }, function () { showNotification('Feedback review status could not be refreshed.', true); });
                 });
                 var withdraw = _feedbackWorkspaceButton('Withdraw feedback', '', 'danger');
                 withdraw.addEventListener('click', function () {
@@ -34483,7 +35068,7 @@
                         _clearFeedbackAfterWithdrawal(context.answerIndex, context.answerText || '', context.questionText || '');
                         _refreshFeedbackWorkspace();
                         _refreshActivityWorkspace();
-                    }, function () { _notify('Feedback could not be withdrawn.', 'error'); });
+                    }, function () { showNotification('Feedback could not be withdrawn.', true); });
                 });
                 manageActions.appendChild(check); manageActions.appendChild(withdraw);
                 lifecycle.appendChild(manageActions);
@@ -39846,6 +40431,7 @@
      * @returns {HTMLElement}
      */
     function createAIPanel() {
+        _refreshModelCatalog();
         var cfg         = _cfg();
         var title       = cfg.panelTitle       || 'AI Assistant';
         var placeholder = cfg.panelPlaceholder || 'Ask a question about this page\u2026';
@@ -41497,12 +42083,11 @@
             pickerWrap.appendChild(inlinePicker);
 
             var quickModelBtn = _buildOverflowMenu('Try a different model', function () {
-                var live = _quickModelCandidates(_cfg());
-                var currentId = _getActiveModelId(live);
-                return live.map(function (m) {
+                var live = _quickModelMenu(_cfg());
+                var items = live.models.map(function (m) {
                     return {
-                        label: (m.id === currentId ? '\u2713 ' : '') + (m.label || m.id),
-                        hint: m.id === currentId ? 'Current model' : (m.provider || ''),
+                        label: (m.id === live.active ? '\u2713 ' : '') + (m.label || m.id),
+                        hint: (m.id === live.active ? 'Current model \u00b7 ' : '') + _modelHint(m),
                         // Route through the same canonical selection transaction used
                         // by the full model sheet and the public sibling bridge.  Updating
                         // only _setActiveModelId() changes persistence/memory but skips the
@@ -41512,6 +42097,13 @@
                         run: function () { _selectQuickModel(m.id); }
                     };
                 });
+                if (live.total > live.models.length) {
+                    items.push({
+                        label: 'All ' + live.total + ' models\u2026', hint: 'Search, or choose a provider',
+                        run: function () { inlinePicker.click(); }
+                    });
+                }
+                return items;
             }, 'ai-assistant-panel-inline-picker-more', ICONS.chevronDown);
             pickerWrap.appendChild(quickModelBtn);
 
@@ -43425,6 +44017,7 @@
     /** Slide the panel in (shared by toggleAIPanel and restoreAIPanel). */
     function _openAIPanel() {
         if (!_aiPanelEl) _aiPanelEl = createAIPanel();
+        else _refreshModelCatalog();
 
         // If was minimized, hide trigger first. The panel itself is now the
         // affordance, so the pill is hidden regardless of the reader's
@@ -49566,10 +50159,10 @@
         var entry = _generatedArtifactLedger[key];
         var refs = _generatedArtifactRefs[key] || [];
         var kept = [];
+        var stateLabel = _generatedArtifactStateLabel(entry);
         refs.forEach(function (ref) {
             if (!ref || !ref.el || !document.contains(ref.el)) return;
             kept.push(ref);
-            var stateLabel = _generatedArtifactStateLabel(entry);
             if (ref.meta) ref.meta.textContent = 'Latest r' + entry.revision + ' \u00b7 ' + stateLabel;
             ref.el.toggleAttribute('data-artifact-unavailable', !_generatedArtifactIsAvailable(entry));
             ref.el.setAttribute('aria-label', 'Open latest ' + entry.path + ', revision ' + entry.revision + ', ' + stateLabel);
@@ -49890,9 +50483,14 @@
         return st;
     }
 
-    function _activityResponseStarted(st) {
+    function _activityResponseStarted(st, response) {
         if (!st || st.state !== 'running') return;
-        _activityAddStep(st, { id: 'model', kind: 'network', state: 'done', label: 'Connected to selected model' });
+        // A model may have several providers; the proxy says which one answered.
+        var by = response && response.headers ? String(response.headers.get('x-ai-answered-by') || '') : '';
+        _activityAddStep(st, {
+            id: 'model', kind: 'network', state: 'done',
+            label: /^[a-z0-9-]{1,64}$/.test(by) ? 'Answered by ' + _providerNameOf(by) : 'Connected to selected model'
+        });
         _activityAddStep(st, { id: 'response', kind: 'status', state: 'running', label: 'Receiving response' });
     }
 
@@ -50530,6 +51128,8 @@
         var rawResources = Array.isArray(attachmentPlan.resources) ? attachmentPlan.resources : [];
         if (!rawText && !attachmentText && !rawResources.length) return;
 
+        // The first question must not go to a model that is known to be gone.
+        await _refreshModelCatalog();
         var cfg = _cfg();
         var activeBeforePreflight = _getActiveModel(cfg);
         var localStubNoNetwork = _stubUsesLocalFallback(cfg, activeBeforePreflight);
@@ -50669,7 +51269,27 @@
         try {
             _panelActiveRequestController = requestController;
             if (cfg.panelApiEnabled) {
-                await _panelApiCall(requestQuestion, cfg, preparedPageContext, rawResources, turnActivity, requestController, requestToken);
+                // A refusal that cost nothing does not end the turn: the same
+                // question, with the same page and files, goes to the next
+                // model. The reader sees that and does not ask twice.
+                for (var tried = {}, asked = activityModel; ;) {
+                    try {
+                        await _panelApiCall(requestQuestion, cfg, preparedPageContext, rawResources, turnActivity, requestController, requestToken);
+                        break;
+                    } catch (refusal) {
+                        var next = await _nextModelAfterRefusal(refusal, asked, tried);
+                        _panelTurnEnsureActive(turnActivity, requestController, requestToken);
+                        if (!next) throw refusal;
+                        _activityAddStep(turnActivity, {
+                            id: 'refused-' + asked.id, kind: 'warning', state: 'done',
+                            label: (asked.label || asked.id) + ' could not answer', detail: _requestFailureDisplayText(refusal)
+                        });
+                        _activityAddStep(turnActivity, {
+                            id: 'model', kind: 'network', state: 'running', label: 'Contacting ' + (next.label || next.id)
+                        });
+                        asked = next;
+                    }
+                }
             } else {
                 _activityResponseStarted(turnActivity);
                 var localActiveModel = _getActiveModel(cfg);
@@ -50699,6 +51319,10 @@
                     _requestFailureDisplayText(err),
                     'error'
                 );
+                // No answer was given, so the page goes with the next question again.
+                ((preparedPageContext && preparedPageContext.sources) || []).forEach(function (item) {
+                    if (item && item.sourceUrl) _stagePageContextForNextTurn(item.sourceUrl);
+                });
             }
         } finally {
             var stillOwnsPanelRequest = _panelActiveRequestToken === requestToken;
@@ -50948,6 +51572,7 @@
                 ? prepared.redactionFindings : []
         };
         _announceRedaction(_redacted.findings);
+        _announceHiddenText(prepared && prepared.hiddenRemoved);
 
         // Scanned after redaction/privacy review so a removed key cannot itself
         // look like an opaque blob. Purely informational; fencing is authority.
@@ -51303,7 +51928,7 @@
             throw responseError;
         }
 
-        _activityResponseStarted(activity);
+        _activityResponseStarted(activity, response);
         var data = await _readResponseJsonBounded(response, _CHAT_RESPONSE_MAX_BYTES);
         _panelTurnEnsureActive(activity, requestController, requestToken);
         _activityIngestResponseMetadata(activity, data);
@@ -51331,7 +51956,7 @@
             _panelTurnEnsureActive(activity, requestController, requestToken);
             throw streamResponseError;
         }
-        _activityResponseStarted(activity);
+        _activityResponseStarted(activity, response);
 
         // ── Graceful fallback: proxy returned JSON instead of SSE ─────────
         // Some hosting platforms (certain PaaS providers, ZeroGPU cold-start
@@ -51851,15 +52476,7 @@
     ].join('\n\n');
 
     function _localMirrorRedact(value) {
-        var text = String(value == null ? '' : value);
-        // Mirror display is persisted as an assistant turn, so redact the whole
-        // PEM block before the ordinary structured-secret pass can replace only
-        // its BEGIN marker.
-        text = text.replace(
-            /-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----[\s\S]*?-----END (?:[A-Z ]+ )?PRIVATE KEY-----/g,
-            '[redacted:private_key_block]'
-        );
-        return _redactSecrets(text);
+        return _redactSecrets(String(value == null ? '' : value));
     }
 
     function _localMirrorSecurityLine(label, scan) {
@@ -52015,7 +52632,9 @@
             id: String(model.id || '').slice(0, 160),
             label: String(model.label || model.id || 'Model').slice(0, 200),
             provider: String(model.provider || 'custom').slice(0, 80),
-            model: String(model.model || model.id || '').slice(0, 240),
+            model: String(model.model || model.id || '').slice(0, 320),
+            // Who answers and, when nobody does now, why.
+            hint: _modelHint(model),
             description: String(model.description || '').slice(0, 600),
             info_url: (typeof model.info_url === 'string' && /^https?:\/\//i.test(model.info_url))
                 ? model.info_url.slice(0, 2048) : '',
@@ -52043,10 +52662,17 @@
             if (window.AI_ASSISTANT_MODEL_API) return;
             var bridge = {
                 listModels: function () {
+                    _refreshModelCatalog();
                     return _quickModelCandidates(_cfg()).map(_publicModelSnapshot).filter(Boolean);
                 },
-                getState: function () { return _publicModelState(); },
+                getState: function () { _refreshModelCatalog(); return _publicModelState(); },
                 selectModel: function (id) { return _selectQuickModel(String(id || '')); },
+                /** Another model for a request that model ``id`` refused with ``code``, or null. */
+                nextModel: function (id, code) {
+                    var refused = _findModel(_quickModelCandidates(_cfg()), String(id || ''));
+                    var error = Object.assign(new Error('refused'), { code: String(code || '') });
+                    return _nextModelAfterRefusal(error, refused, {}).then(_publicModelSnapshot);
+                },
                 openPicker: function (opener) {
                     try {
                         if (!_aiPanelEl) _aiPanelEl = createAIPanel();

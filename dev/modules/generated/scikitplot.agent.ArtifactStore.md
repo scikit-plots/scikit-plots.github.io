@@ -1,12 +1,12 @@
-# ArtifactStore[#](#artifactstore "Link to this heading")
+# ArtifactStore
 
-class scikitplot.agent.ArtifactStore[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_artifacts.py#L51)[#](#scikitplot.agent.ArtifactStore "Link to this definition")
+class scikitplot.agent.ArtifactStore[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L51)
 :   Keeps JSON values under the digest of their canonical form.
 
     Subclasses implement `_write` and `_read`; the digest and its
     check are done here, once.
 
-    get(**key**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_artifacts.py#L79)[#](#scikitplot.agent.ArtifactStore.get "Link to this definition")
+    get(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L79)
     :   Return the value stored under `key`.
 
         Raises:
@@ -17,25 +17,25 @@ class scikitplot.agent.ArtifactStore[[source]](https://github.com/scikit-plots/s
             :   If what is stored does not have digest `key`.
 
         Parameters:
-        :   ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+        :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    has(**key**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_artifacts.py#L99)[#](#scikitplot.agent.ArtifactStore.has "Link to this definition")
+    has(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L99)
     :   Whether a value is stored under `key`.
 
         Parameters:
-        :   ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    put(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_artifacts.py#L59)[#](#scikitplot.agent.ArtifactStore.put "Link to this definition")
+    put(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L59)
     :   Store `value` and return its digest.
 
         Parameters:
-        :   ****value****object
+        :   **value**object
             :   A JSON value (`plain`).
 
         Returns:
@@ -43,7 +43,7 @@ class scikitplot.agent.ArtifactStore[[source]](https://github.com/scikit-plots/s
             :   64 hexadecimal digits.
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")

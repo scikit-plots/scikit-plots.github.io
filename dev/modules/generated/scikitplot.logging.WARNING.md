@@ -1,6 +1,6 @@
-# WARNING[#](#warning "Link to this heading")
+# WARNING
 
-scikitplot.logging.WARNING = 30[#](#scikitplot.logging.WARNING "Link to this definition")
+scikitplot.logging.WARNING = 30
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

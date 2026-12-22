@@ -1,14 +1,13 @@
-# SentenceSplitterProtocol[#](#sentencesplitterprotocol "Link to this heading")
+# SentenceSplitterProtocol
 
-class scikitplot.corpus.SentenceSplitterProtocol(**\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L253)[#](#scikitplot.corpus.SentenceSplitterProtocol "Link to this definition")
+class scikitplot.corpus.SentenceSplitterProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L253)
 :   Structural protocol for sentence segmenters.
 
     Any object with a `split(text: str) -> list[str]` method satisfies
     this protocol.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> class MySplitter:
     ...     def split(self, text: str) -> list:
@@ -17,13 +16,12 @@ class scikitplot.corpus.SentenceSplitterProtocol(**\*args**, **\*\*kwargs**)[[so
     True
 
     ```
-    Go BackOpen In Tab
 
-    split(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L269)[#](#scikitplot.corpus.SentenceSplitterProtocol.split "Link to this definition")
-    :   Split **text** into sentences.
+    split(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L269)
+    :   Split *text* into sentences.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw document text.
 
         Returns:
@@ -31,7 +29,7 @@ class scikitplot.corpus.SentenceSplitterProtocol(**\*args**, **\*\*kwargs**)[[so
             :   Sentence strings.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

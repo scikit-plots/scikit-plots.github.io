@@ -1,6 +1,6 @@
-# pure\_python\_prereqs[#](#pure-python-prereqs "Link to this heading")
+# pure\_python\_prereqs
 
-scikitplot.cython.pure\_python\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L529)[#](#scikitplot.cython.pure_python_prereqs "Link to this definition")
+scikitplot.cython.pure\_python\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L529)
 :   Check prerequisites pure Python, setuptools only.
 
     No Cython, pybind11, or NumPy is required. Only setuptools (for
@@ -12,21 +12,19 @@ scikitplot.cython.pure\_python\_prereqs()[[source]](https://github.com/scikit-pl
             and either `version: str` or `error: str`.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Newbie user note****: if `setuptools["ok"]` is `False`, install
+    **Newbie user note**: if `setuptools["ok"]` is `False`, install
     it with `pip install setuptools`. No C compiler is needed for
     pure Python packages.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> result = pure_python_prereqs()
     >>> "setuptools" in result
     True
 
     ```
-    Go BackOpen In Tab

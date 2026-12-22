@@ -1,17 +1,17 @@
-# redact\_documents[#](#redact-documents "Link to this heading")
+# redact\_documents
 
-scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='text'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_corpus.py#L264)[#](#scikitplot.cleanprompt.redact_documents "Link to this definition")
+scikitplot.cleanprompt.redact\_documents(*documents*, *cleaner*, *format='text'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_corpus.py#L264)
 :   Return corpus documents with every text field redacted by one cleaner.
 
     Parameters:
-    :   ****documents****iterable of CorpusDocument
+    :   **documents**iterable of CorpusDocument
         :   Documents from any corpus reader or pipeline.
 
-        ****cleaner****Cleaner
+        **cleaner**Cleaner
         :   The cleaner whose vault collects what is removed; decode replies with
             it.
 
-        ****format****str, default=’text’
+        **format**str, default=’text’
         :   The format each text field is read as. It must be selected by the
             cleaner’s plan.
 
@@ -31,16 +31,15 @@ scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='t
             returned partly redacted.
 
     Parameters:
-    :   * ****documents**** (**Iterable****[****Any****]**)
-        * ****cleaner**** (**Any**)
-        * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **documents** (*Iterable**[**Any**]*)
+        * **cleaner** (*Any*)
+        * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.corpus._schema import CorpusDocument
     >>> from scikitplot.cleanprompt._plan import FluentCleanPrompt
@@ -53,9 +52,8 @@ scikitplot.cleanprompt.redact\_documents(**documents**, **cleaner**, **format='t
     'Mail [EMAIL-1]'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_packs_formats_script_thumb.png)
 

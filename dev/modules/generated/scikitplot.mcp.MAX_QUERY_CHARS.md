@@ -1,6 +1,6 @@
-# MAX\_QUERY\_CHARS[#](#max-query-chars "Link to this heading")
+# MAX\_QUERY\_CHARS
 
-scikitplot.mcp.MAX\_QUERY\_CHARS = 1024[#](#scikitplot.mcp.MAX_QUERY_CHARS "Link to this definition")
+scikitplot.mcp.MAX\_QUERY\_CHARS = 1024
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

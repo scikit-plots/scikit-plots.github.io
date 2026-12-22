@@ -1,4 +1,4 @@
-# Compatibility and limits[#](#compatibility-and-limits "Link to this heading")
+# Compatibility and limits
 
 `scikitplot.decile` currently has three user-visible surfaces: current
 ModelPlotPy, legacy `modelplotpy`, and KDS. Test the surface you deploy rather

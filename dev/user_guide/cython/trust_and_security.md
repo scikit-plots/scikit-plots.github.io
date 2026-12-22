@@ -1,4 +1,4 @@
-# Trust and security[#](#trust-and-security "Link to this heading")
+# Trust and security
 
 The trust boundary is the central concept of this submodule.
 
@@ -20,7 +20,7 @@ memory and operating-system capabilities. Run untrusted compilation in an
 external sandbox/container/VM designed for hostile code, not inside your main
 application process.
 
-## Build budgets[#](#build-budgets "Link to this heading")
+## Build budgets
 
 `BuildBudget` can bound compile wall-clock time and retained compiler
 output. This protects resource use and diagnostics size; a timeout does not

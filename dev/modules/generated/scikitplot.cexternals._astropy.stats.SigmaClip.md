@@ -1,6 +1,6 @@
-# SigmaClip[#](#sigmaclip "Link to this heading")
+# SigmaClip
 
-class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lower=None**, **sigma\_upper=None**, **maxiters=5**, **cenfunc='median'**, **stdfunc='std'**, **grow=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L41)[#](#scikitplot.cexternals._astropy.stats.SigmaClip "Link to this definition")
+class scikitplot.cexternals.\_astropy.stats.SigmaClip(*sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L41)
 :   Class to perform sigma clipping.
 
     The data will be iterated over, each time rejecting values that are
@@ -43,29 +43,29 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
     ```
 
     Parameters:
-    :   ****sigma****float, optional
+    :   **sigma**float, optional
         :   The number of standard deviations to use for both the lower
             and upper clipping limit. These limits are overridden by
             `sigma_lower` and `sigma_upper`, if input. The default is 3.
 
-        ****sigma\_lower****float or None, optional
+        **sigma\_lower**float or None, optional
         :   The number of standard deviations to use as the lower bound for
             the clipping limit. If `None` then the value of `sigma` is
             used. The default is `None`.
 
-        ****sigma\_upper****float or None, optional
+        **sigma\_upper**float or None, optional
         :   The number of standard deviations to use as the upper bound for
             the clipping limit. If `None` then the value of `sigma` is
             used. The default is `None`.
 
-        ****maxiters****int or None, optional
+        **maxiters**int or None, optional
         :   The maximum number of sigma-clipping iterations to perform or
             `None` to clip until convergence is achieved (i.e., iterate
             until the last iteration clips nothing). If convergence is
             achieved prior to `maxiters` iterations, the clipping
             iterations will stop. The default is 5.
 
-        ****cenfunc****{‘median’, ‘mean’} or callable, optional
+        **cenfunc**{‘median’, ‘mean’} or callable, optional
         :   The statistic or callable function/object used to compute
             the center value for the clipping. If using a callable
             function/object and the `axis` keyword is used, then it must
@@ -73,7 +73,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
             an `axis` keyword to return an array with axis dimension(s)
             removed. The default is `'median'`.
 
-        ****stdfunc****{‘std’, ‘mad\_std’} or callable, optional
+        **stdfunc**{‘std’, ‘mad\_std’} or callable, optional
         :   The statistic or callable function/object used to compute the
             standard deviation about the center value. If using a callable
             function/object and the `axis` keyword is used, then it must
@@ -81,7 +81,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
             an `axis` keyword to return an array with axis dimension(s)
             removed. The default is `'std'`.
 
-        ****grow****float or `False`, optional
+        **grow**float or `False`, optional
         :   Radius within which to mask the neighbouring pixels of those
             that fall outwith the clipping limits (only applied along
             `axis`, if specified). As an example, for a 2D image a value
@@ -90,18 +90,18 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
             neighbours and so on.
 
     Parameters:
-    :   * ****sigma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****sigma\_lower**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****sigma\_upper**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****maxiters**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****cenfunc**** (**Literal****[****'median'****,** **'mean'****]** **|** **Callable**)
-        * ****stdfunc**** (**Literal****[****'std'****,** **'mad\_std'****]** **|** **Callable**)
-        * ****grow**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **Literal****[****False****]** **|** **None**)
+    :   * **sigma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **sigma\_lower** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **sigma\_upper** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **maxiters** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **cenfunc** (*Literal**[**'median'**,* *'mean'**]* *|* *Callable*)
+        * **stdfunc** (*Literal**[**'std'**,* *'mad\_std'**]* *|* *Callable*)
+        * **grow** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *Literal**[**False**]* *|* *None*)
 
     > **See also**
     > [`sigma_clip`](scikitplot.cexternals._astropy.stats.sigma_clip.html#scikitplot.cexternals._astropy.stats.sigma_clip "scikitplot.cexternals._astropy.stats.sigma_clip"), [`sigma_clipped_stats`](scikitplot.cexternals._astropy.stats.sigma_clipped_stats.html#scikitplot.cexternals._astropy.stats.sigma_clipped_stats "scikitplot.cexternals._astropy.stats.sigma_clipped_stats"), [`SigmaClippedStats`](scikitplot.cexternals._astropy.stats.SigmaClippedStats.html#scikitplot.cexternals._astropy.stats.SigmaClippedStats "scikitplot.cexternals._astropy.stats.SigmaClippedStats")
 
-    Notes
+    **Notes**
 
     The best performance will typically be obtained by setting
     `cenfunc` and `stdfunc` to one of the built-in functions
@@ -110,9 +110,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
     better performance if you have the [bottleneck](https://github.com/pydata/bottleneck) package installed.
     To preserve accuracy, bottleneck is only used for float64 computations.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     This example uses a data array of random variates from a Gaussian
     distribution. We clip all points that are more than 2 sample
@@ -129,7 +127,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
     ```
 
     This example clips all points that are more than 3 sigma relative
-    to the sample **mean**, clips until convergence, returns an unmasked
+    to the sample *mean*, clips until convergence, returns an unmasked
     `~numpy.ndarray`, and modifies the data in-place:
 
     ```
@@ -157,31 +155,29 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
     Note that along the other axis, no points would be clipped, as the
     standard deviation is higher.
 
-    Go BackOpen In Tab
-
-    \_\_call\_\_(**data**, **axis=None**, **masked=True**, **return\_bounds=False**, **copy=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L558)[#](#scikitplot.cexternals._astropy.stats.SigmaClip.__call__ "Link to this definition")
+    \_\_call\_\_(*data*, *axis=None*, *masked=True*, *return\_bounds=False*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L558)
     :   Perform sigma clipping on the provided data.
 
         Parameters:
-        :   ****data****array-like or `~numpy.ma.MaskedArray`
+        :   **data**array-like or `~numpy.ma.MaskedArray`
             :   The data to be sigma clipped.
 
-            ****axis****None or int or tuple of int, optional
+            **axis**None or int or tuple of int, optional
             :   The axis or axes along which to sigma clip the data. If
                 `None`, then the flattened data will be used. `axis` is
                 passed to the `cenfunc` and `stdfunc`. The default is
                 `None`.
 
-            ****masked****bool, optional
+            **masked**bool, optional
             :   If `True`, then a `~numpy.ma.MaskedArray` is returned, where
                 the mask is `True` for clipped values. If `False`, then a
                 `~numpy.ndarray` is returned. The default is `True`.
 
-            ****return\_bounds****bool, optional
+            **return\_bounds**bool, optional
             :   If `True`, then the minimum and maximum clipping bounds are
                 also returned.
 
-            ****copy****bool, optional
+            **copy**bool, optional
             :   If `True`, then the `data` array will be copied. If
                 `False` and `masked=True`, then the returned masked array
                 data will contain the same array as the input `data` (if
@@ -190,7 +186,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
                 in-place. The default is `True`.
 
         Returns:
-        :   ****result****array-like
+        :   **result**array-like
             :   If `masked=True`, then a `~numpy.ma.MaskedArray` is
                 returned, where the mask is `True` for clipped values and
                 where the input mask was `True`.
@@ -217,11 +213,11 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(**sigma=3.0**, **sigma\_lo
                 clipping thresholds will be be `~numpy.ndarray`s.
 
         Parameters:
-        :   * ****data**** (**ArrayLike**)
-            * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-            * ****masked**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-            * ****return\_bounds**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-            * ****copy**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+        :   * **data** (*ArrayLike*)
+            * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+            * **masked** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+            * **return\_bounds** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+            * **copy** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   NDArray | np.ma.MaskedArray | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray | np.ma.MaskedArray, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")] | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray | np.ma.MaskedArray, NDArray, NDArray]

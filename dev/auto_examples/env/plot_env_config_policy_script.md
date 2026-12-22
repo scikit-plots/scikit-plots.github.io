@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-env-plot-env-config-policy-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# One Configuration File for Laptops, CI and Agents[#](#one-configuration-file-for-laptops-ci-and-agents "Link to this heading")
+# One Configuration File for Laptops, CI and Agents
 
 A committed `scikitplot-env.toml` describes the environment once; every
 machine runs the same command. This example covers what an automation (a CI
@@ -11,7 +11,7 @@ job, a container build, an AI agent) relies on:
 1. a configuration file with a dependency file and a preset;
 2. where each value came from (`origins`);
 3. offline: a plan that cannot reach the network;
-4. what a file can **not** do: grant an approval;
+4. what a file can *not* do: grant an approval;
 5. Conda packages, a bootstrap and its approval;
 6. a batch of requests, dry-run;
 7. stable error codes.
@@ -22,7 +22,7 @@ job, a container build, an AI agent) relies on:
 
 ```
 
-## A project with a configuration file[#](#a-project-with-a-configuration-file "Link to this heading")
+## A project with a configuration file
 
 ```
 import json
@@ -69,7 +69,7 @@ imports = ["six"]
 
 ```
 
-## Validate: the request, and where every value came from[#](#validate-the-request-and-where-every-value-came-from "Link to this heading")
+## Validate: the request, and where every value came from
 
 ```
 $ scikitplot env validate --format json
@@ -100,7 +100,7 @@ policy: {'interaction': 'never', 'network': 'offline', 'bootstrap': 'never', 'co
 
 ```
 
-## Offline[#](#offline "Link to this heading")
+## Offline
 
 With `network = "offline"` every step is planned without the network:
 pip gets `--no-index` (give `find_links` for a wheel folder), uv and
@@ -128,7 +128,7 @@ uses network: False
 
 ```
 
-## A file cannot grant an approval[#](#a-file-cannot-grant-an-approval "Link to this heading")
+## A file cannot grant an approval
 
 A configuration expresses intent. Approvals (bootstrap a tool, edit a
 shell profile, delete an environment) come only from the person or program
@@ -150,7 +150,7 @@ config_authority: config.policy sets ['approve']: a configuration expresses inte
 
 ```
 
-## Conda packages, a bootstrap, an approval[#](#conda-packages-a-bootstrap-an-approval "Link to this heading")
+## Conda packages, a bootstrap, an approval
 
 ```
 $ scikitplot env plan -n geo --conda-package gdal --bootstrap if-missing
@@ -159,7 +159,7 @@ $ scikitplot env plan -n geo --conda-package gdal --bootstrap if-missing
 
 Conda packages need micromamba, mamba or conda. When none is installed the
 builder can install micromamba itself (pinned, SHA-256 checked), only if
-the policy allows it **and** it is approved. The plan shows that step and its
+the policy allows it *and* it is approved. The plan shows that step and its
 approval before anything runs. What the plan says depends on this machine.
 
 ```
@@ -203,7 +203,7 @@ a Conda tool is installed here: no bootstrap, no approval needed
 
 ```
 
-## A batch of requests, dry-run[#](#a-batch-of-requests-dry-run "Link to this heading")
+## A batch of requests, dry-run
 
 ```
 $ scikitplot env --format json batch requests.jsonl --dry-run --keep-going
@@ -276,7 +276,7 @@ mixed  error  conversion_refused
 
 ```
 
-## Stable error codes[#](#stable-error-codes "Link to this heading")
+## Stable error codes
 
 Every error has a `code` and a `hint`; with `--format json` the
 command prints `{"ok": false, "error": {...}}` and exits with a fixed
@@ -302,7 +302,7 @@ else:
 
 Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html)
 
-****Total running time of the script:**** (0 minutes 0.050 seconds)
+**Total running time of the script:** (0 minutes 0.050 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo9.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/env/plot_env_config_policy_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo9.svg)](../../lite/lab/index.html?path=auto_examples/env/plot_env_config_policy_script.ipynb)
 
@@ -312,7 +312,7 @@ Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: tex
 
 [`Download zipped: plot_env_config_policy_script.zip`](../../_downloads/6674415e00cd532079af764baf4f1c64/plot_env_config_policy_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_env_plan_script_thumb.png)
 

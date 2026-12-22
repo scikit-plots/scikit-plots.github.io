@@ -1,8 +1,9 @@
-# Experimental (experimental)[#](#experimental-experimental "Link to this heading")
+# Experimental (experimental)
 
 **Pipeline**
 
 * [Pipeline](pipeline/index.html)
+
 **Do-Re-Mi**
 
 * [Do-Re-Mi](_doremi/index.html)
@@ -11,5 +12,3 @@
   * [Quick Example](_doremi/index.html#quick-example)
   * [Modules](_doremi/index.html#modules)
   * [References](_doremi/index.html#references)
-
-[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/user_guide/experimental/index.rst)[Show Source](../../_sources/user_guide/experimental/index.rst.txt)

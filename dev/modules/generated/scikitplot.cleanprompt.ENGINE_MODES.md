@@ -1,6 +1,6 @@
-# ENGINE\_MODES[#](#engine-modes "Link to this heading")
+# ENGINE\_MODES
 
-scikitplot.cleanprompt.ENGINE\_MODES = ('auto', 'spacy', 'nltk', 'both', 'none')[#](#scikitplot.cleanprompt.ENGINE_MODES "Link to this definition")
+scikitplot.cleanprompt.ENGINE\_MODES = ('auto', 'spacy', 'nltk', 'both', 'none')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

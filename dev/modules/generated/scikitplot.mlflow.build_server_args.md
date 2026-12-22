@@ -1,10 +1,10 @@
-# build\_server\_args[#](#build-server-args "Link to this heading")
+# build\_server\_args
 
-scikitplot.mlflow.build\_server\_args(**cfg**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_server.py#L179)[#](#scikitplot.mlflow.build_server_args "Link to this definition")
+scikitplot.mlflow.build\_server\_args(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L179)
 :   Build the CLI args for `mlflow server` from a ServerConfig.
 
     Parameters:
-    :   ****cfg****ServerConfig
+    :   **cfg**ServerConfig
         :   Server configuration.
 
     Returns:
@@ -16,7 +16,7 @@ scikitplot.mlflow.build\_server\_args(**cfg**)[[source]](https://github.com/scik
         :   If cfg violates generic constraints.
 
     Parameters:
-    :   ****cfg**** ([**ServerConfig**](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig"))
+    :   **cfg** ([*ServerConfig*](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

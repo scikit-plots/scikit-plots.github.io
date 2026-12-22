@@ -1,4 +1,4 @@
-# scikitplot.levenshtein[#](#module-scikitplot.levenshtein "Link to this heading")
+# scikitplot.levenshtein
 
 Levenshtein distance facade with safe optional acceleration.
 
@@ -6,9 +6,9 @@ Levenshtein distance facade with safe optional acceleration.
 bundled Cython -> RapidFuzz -> dependency-free Python. The GPL-licensed
 `Levenshtein` package is available only when explicitly requested.
 
-****User guide.**** See the [Levenshtein distance and fuzzy matching](../user_guide/levenshtein/index.html#levenshtein-index) section for further details.
+**User guide.** See the [Levenshtein distance and fuzzy matching](../user_guide/levenshtein/index.html#levenshtein-index) section for further details.
 
-## Backend-neutral Levenshtein edit distance helpers.[#](#backend-neutral-levenshtein-edit-distance-helpers "Link to this heading")
+## Backend-neutral Levenshtein edit distance helpers.
 
 |  |  |
 | --- | --- |
@@ -20,5 +20,5 @@ bundled Cython -> RapidFuzz -> dependency-free Python. The GPL-licensed
 | [`distance`](../modules/generated/scikitplot.levenshtein.distance.html#scikitplot.levenshtein.distance "scikitplot.levenshtein.distance") | Return the Levenshtein edit distance between two sequences. |
 | [`normalized_distance`](../modules/generated/scikitplot.levenshtein.normalized_distance.html#scikitplot.levenshtein.normalized_distance "scikitplot.levenshtein.normalized_distance") | Return distance normalised to `[0, 1]` by maximum sequence length. |
 | [`normalized_similarity`](../modules/generated/scikitplot.levenshtein.normalized_similarity.html#scikitplot.levenshtein.normalized_similarity "scikitplot.levenshtein.normalized_similarity") | Return normalised Levenshtein similarity in `[0, 1]`. |
-| [`rank`](../modules/generated/scikitplot.levenshtein.rank.html#scikitplot.levenshtein.rank "scikitplot.levenshtein.rank") | Rank choices from most to least similar to **query**. |
+| [`rank`](../modules/generated/scikitplot.levenshtein.rank.html#scikitplot.levenshtein.rank "scikitplot.levenshtein.rank") | Rank choices from most to least similar to *query*. |
 | [`similarity`](../modules/generated/scikitplot.levenshtein.similarity.html#scikitplot.levenshtein.similarity "scikitplot.levenshtein.similarity") | Return `max(len(a), len(b)) - distance(a, b)`. |

@@ -1,11 +1,11 @@
-# Sphinx Jinja RST renderer[#](#sphinx-jinja-rst-renderer "Link to this heading")
+# Sphinx Jinja RST renderer
 
 `_sphinx_jinja_render` combines two documentation-build helpers:
 
 * render `*.rst.template` files with Jinja2 before Sphinx reads the sources;
 * add a generated JupyterLite `repl_url` to each HTML page template context.
 
-## Enable it[#](#enable-it "Link to this heading")
+## Enable it
 
 ```
 extensions += [
@@ -21,7 +21,7 @@ index_template_kwargs = {
 The extension connects to `builder-inited` and `html-page-context`. The
 only Sphinx config value it currently registers is `index_template_kwargs`.
 
-## RST templates[#](#rst-templates "Link to this heading")
+## RST templates
 
 A source named `index.rst.template` is rendered to `index.rst` beside the
 template. Treat the template as the authoring source and the generated RST as
@@ -48,13 +48,13 @@ and strict failure behavior: with `strict=True` every template is still
 attempted and then one `RuntimeError` lists every template that failed, with
 its error; without it, a failing template is skipped and logged as a warning.
 
-## REPL URL[#](#repl-url "Link to this heading")
+## REPL URL
 
 For HTML pages the extension places `repl_url` into the page Jinja context.
 Theme/templates can then render `{{ repl_url }}` without rebuilding the URL
 logic themselves.
 
-## Reliability note[#](#reliability-note "Link to this heading")
+## Reliability note
 
 Do not hand-edit a generated `.rst` file and assume the edit will survive the
 next build. The Sphinx event hook renders strictly (fail closed): if any

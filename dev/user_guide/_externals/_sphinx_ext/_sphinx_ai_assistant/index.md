@@ -1,4 +1,4 @@
-# Sphinx AI Assistant[#](#sphinx-ai-assistant "Link to this heading")
+# Sphinx AI Assistant
 
 `_sphinx_ai_assistant` adds machine-friendly documentation artifacts and an
 optional in-page assistant experience to a Sphinx HTML site. Its build-time
@@ -9,7 +9,7 @@ and an optional assistant panel.
 The extension is designed so the static-documentation features can be used
 without deploying a model backend.
 
-## Start with the smallest deployment[#](#start-with-the-smallest-deployment "Link to this heading")
+## Start with the smallest deployment
 
 ```
 extensions += [
@@ -26,7 +26,7 @@ The defaults already enable Markdown and `llms.txt` generation. The
 assistant panel’s network/API mode is disabled by default, so enabling the
 extension alone does not require a model credential.
 
-## Deployment levels[#](#deployment-levels "Link to this heading")
+## Deployment levels
 
 A useful way to deploy the extension is incrementally:
 
@@ -47,7 +47,7 @@ A useful way to deploy the extension is incrementally:
 :   Add the separately permissioned feedback/review and dataset-contribution
     services only when the deployment has an explicit storage/review policy.
 
-## Core configuration[#](#core-configuration "Link to this heading")
+## Core configuration
 
 | Setting | Default | Purpose |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ contribution and presentation settings. Configure only the capability being
 deployed; do not copy a large configuration block without understanding its
 trust boundary.
 
-## Canonical Markdown versus browser copy[#](#canonical-markdown-versus-browser-copy "Link to this heading")
+## Canonical Markdown versus browser copy
 
 The extension intentionally has two Markdown representations:
 
@@ -82,7 +82,7 @@ Use the generated file as the canonical external retrieval target when both are
 available. A browser `blob:` or clipboard result is not a stable published
 URL.
 
-## Live model requests: keep authority server-side[#](#live-model-requests-keep-authority-server-side "Link to this heading")
+## Live model requests: keep authority server-side
 
 Do not put model-provider keys, repository-write tokens, storage credentials or
 review credentials in `conf.py`. Sphinx configuration can be serialized into
@@ -107,14 +107,14 @@ If separate-origin isolation is enabled, use a distinct HTTPS origin. The
 isolation mode is designed to fail closed rather than silently fall back to the
 same-origin assistant runtime.
 
-## Conversation persistence[#](#conversation-persistence "Link to this heading")
+## Conversation persistence
 
 When panel persistence is enabled, remembered conversation state is scoped to
 `sessionStorage` and therefore to the current browser tab. The reader can
 override the site’s initial remember setting. Invalid or oversized stored
 state is cleared rather than trusted.
 
-## Feedback ownership[#](#feedback-ownership "Link to this heading")
+## Feedback ownership
 
 Do not confuse the assistant’s reviewed Q&A workflow with generic page
 feedback:
@@ -127,18 +127,18 @@ feedback:
 The browser should never imply that a local rating has been shared unless the
 reader has entered the explicit sharing workflow.
 
-## Troubleshooting[#](#troubleshooting "Link to this heading")
+## Troubleshooting
 
-****The static extension works but live chat does not****
+**The static extension works but live chat does not**
 :   Confirm `ai_assistant_panel_api_enabled` and the proxy URL. A browser
     should not be pointed directly at a provider API that requires a secret.
 
-****The wrong page content is exported****
+**The wrong page content is exported**
 :   Adjust the theme preset or content selectors. Client-side and server-side
     selectors are distinct settings because they operate on different
     representations.
 
-****You are also enabling ``\_sphinx\_llm``****
+**You are also enabling ``\_sphinx\_llm``**
 :   Choose one owner for overlapping Markdown/`llms.txt` publication until
     the deployment has explicitly reconciled the two artifact pipelines. Do
     not rely on extension ordering to resolve two writers targeting the same

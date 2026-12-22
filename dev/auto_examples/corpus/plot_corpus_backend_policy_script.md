@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-backend-policy-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Customize Corpus backends and readiness policies[#](#customize-corpus-backends-and-readiness-policies "Link to this heading")
+# Customize Corpus backends and readiness policies
 
 Optional packages are not a single yes/no capability. A package may be
 installed while its model or system asset is missing, a policy may select a
@@ -41,7 +41,7 @@ from scikitplot.corpus import (
 
 ```
 
-## Inspect capability readiness without loading models[#](#inspect-capability-readiness-without-loading-models "Link to this heading")
+## Inspect capability readiness without loading models
 
 `installed` and `ready` deliberately mean different things. Whisper
 packages may be discoverable while model readiness is unknown until first
@@ -68,7 +68,7 @@ asr:openai-whisper {'installed': True, 'assets_ready': None, 'ready': None, 'sel
 
 ```
 
-## Locate the bundled recordings[#](#locate-the-bundled-recordings "Link to this heading")
+## Locate the bundled recordings
 
 The two MP3 files ship with the gallery under `data/`. A missing file is
 reported as `SKIP`; it never turns into a network request.
@@ -97,7 +97,7 @@ tale_of_two_cities_01_dickens_64kb.mp3: 200,966 bytes
 
 ```
 
-## Provide a user-side ASR backend[#](#provide-a-user-side-asr-backend "Link to this heading")
+## Provide a user-side ASR backend
 
 Custom backends receive one immutable [`ASRRequest`](../../modules/generated/scikitplot.corpus.ASRRequest.html#scikitplot.corpus.ASRRequest "scikitplot.corpus.ASRRequest"), keeping the
 extension signature stable as future request metadata is added. This one
@@ -128,7 +128,7 @@ custom_backend = ASRBackend(
 
 ```
 
-## Make backend order an explicit policy[#](#make-backend-order-an-explicit-policy "Link to this heading")
+## Make backend order an explicit policy
 
 `include_unlisted=False` means the two built-in Whisper implementations
 are not attempted. This is useful for deterministic tests and for projects
@@ -176,7 +176,7 @@ tale_of_two_cities_01_dickens_64kb.mp3
 
 ```
 
-## Edge case: an empty file is refused, not transcribed[#](#edge-case-an-empty-file-is-refused-not-transcribed "Link to this heading")
+## Edge case: an empty file is refused, not transcribed
 
 A 0-byte `.mp3` holds no audio. The reader refuses it before any backend
 runs, with an error naming the file, so a truncated download cannot pass
@@ -201,7 +201,7 @@ refused: AudioReader: empty.mp3 is empty (0 bytes) and holds no audio. Replace i
 
 ```
 
-## Policy presets express orchestration, not reader semantics[#](#policy-presets-express-orchestration-not-reader-semantics "Link to this heading")
+## Policy presets express orchestration, not reader semantics
 
 `offline` forbids network and download side effects rather than equating
 “may download” with “must download now”. A backend may participate when it
@@ -228,7 +228,7 @@ strict BackendPolicy(name='strict', order=(), include_unlisted=True, allow_fallb
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.012 seconds)
+**Total running time of the script:** (0 minutes 0.012 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_backend_policy_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_backend_policy_script.ipynb)
 
@@ -238,7 +238,7 @@ strict BackendPolicy(name='strict', order=(), include_unlisted=True, allow_fallb
 
 [`Download zipped: plot_corpus_backend_policy_script.zip`](../../_downloads/d378db2262838ec6881eb408ee1062a6/plot_corpus_backend_policy_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

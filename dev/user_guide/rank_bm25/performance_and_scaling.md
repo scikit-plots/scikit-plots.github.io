@@ -1,4 +1,4 @@
-# Performance and scaling[#](#performance-and-scaling "Link to this heading")
+# Performance and scaling
 
 Every query term’s contribution to every document that holds it is computed
 once per index – on the first query, or when you call `prepare()` – and
@@ -17,7 +17,7 @@ index.get_top_ids(query_tokens, n=10)
 
 ```
 
-## Backends[#](#backends "Link to this heading")
+## Backends
 
 `backend="auto"` (default)
 :   Numba when it can be imported, NumPy otherwise.
@@ -42,7 +42,7 @@ kernel takes under a second in a new process and is cached on disk after
 that; `SCIKITPLOT_RANK_BM25_DISABLE_NUMBA=1` forces NumPy. A subclass that
 overrides the scoring formula always uses the reference evaluation.
 
-## Costs[#](#costs "Link to this heading")
+## Costs
 
 Measured on a synthetic 200 000-document corpus (about 20 million stored
 document–term pairs, two CPU cores): `get_top_ids` took about 600 ms per

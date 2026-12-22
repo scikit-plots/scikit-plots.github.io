@@ -1,10 +1,10 @@
-# compute\_stats[#](#compute-stats "Link to this heading")
+# compute\_stats
 
-scikitplot.corpus.compute\_stats(**docs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metadata/_metadata.py#L359)[#](#scikitplot.corpus.compute_stats "Link to this definition")
+scikitplot.corpus.compute\_stats(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L359)
 :   Compute aggregate statistics over a document collection.
 
     Parameters:
-    :   ****docs****sequence of CorpusDocument
+    :   **docs**sequence of CorpusDocument
         :   Documents to analyse. May be empty.
 
     Returns:
@@ -12,12 +12,12 @@ scikitplot.corpus.compute\_stats(**docs**)[[source]](https://github.com/scikit-p
         :   Frozen statistics object.
 
     Parameters:
-    :   ****docs**** (**Sequence****[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]**)
+    :   **docs** (*Sequence**[*[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")*]*)
 
     Return type:
     :   [CorpusStats](scikitplot.corpus.CorpusStats.html#scikitplot.corpus.CorpusStats "scikitplot.corpus.CorpusStats")
 
-    Notes
+    **Notes**
 
     This is a pure function: same input → same output, no I/O, no
     mutation. Safe to call from multiple threads concurrently.
@@ -25,9 +25,8 @@ scikitplot.corpus.compute\_stats(**docs**)[[source]](https://github.com/scikit-p
     Median is computed without NumPy using a sort-based O(n log n)
     algorithm so that this module has zero optional dependencies.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> stats = compute_stats(docs)
     >>> print(stats.summary())
@@ -36,4 +35,3 @@ scikitplot.corpus.compute\_stats(**docs**)[[source]](https://github.com/scikit-p
       Tokens     : 42,310 total (mean 86.9, ...)
 
     ```
-    Go BackOpen In Tab

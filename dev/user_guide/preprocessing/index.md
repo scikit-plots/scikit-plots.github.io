@@ -1,4 +1,4 @@
-# Categorical preprocessing[#](#categorical-preprocessing "Link to this heading")
+# Categorical preprocessing
 
 `scikitplot.preprocessing` currently provides two categorical encoders: `GetDummies` for pandas-style dummy expansion and `DummyCodeEncoder` for a fitted scikit-learn-style transform/inverse-transform workflow.
 
@@ -30,13 +30,13 @@ Current correctness findings and validation mismatches.
 
 [Known limits and troubleshooting](known_limits_and_troubleshooting.html#preprocessing-known-limits-and-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Preprocessing](../../auto_examples/preprocessing/index.html#preprocessing-examples) for executable examples that accompany this guide.

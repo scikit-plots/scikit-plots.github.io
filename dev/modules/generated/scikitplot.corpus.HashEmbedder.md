@@ -1,37 +1,36 @@
-# HashEmbedder[#](#hashembedder "Link to this heading")
+# HashEmbedder
 
-class scikitplot.corpus.HashEmbedder(**dimension=1024**, **token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"**, **lowercase=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_hashing.py#L34)[#](#scikitplot.corpus.HashEmbedder "Link to this definition")
+class scikitplot.corpus.HashEmbedder(*dimension=1024*, *token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"*, *lowercase=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_hashing.py#L34)
 :   Embed text with deterministic signed feature hashing.
 
     Parameters:
-    :   ****dimension****int, default=1024
+    :   **dimension**int, default=1024
         :   Number of output features. Must be positive.
 
-        ****token\_pattern****str, optional
+        **token\_pattern**str, optional
         :   Regular expression used to extract tokens. The default recognizes
             Unicode words and internal straight/curly apostrophes.
 
-        ****lowercase****bool, default=True
+        **lowercase**bool, default=True
         :   Lowercase text before tokenization.
 
     Parameters:
-    :   * ****dimension**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****token\_pattern**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****lowercase**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **dimension** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **token\_pattern** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **lowercase** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
     This embedder is deliberately local and deterministic. Each token is hashed
     with BLAKE2b into one output column and assigned a deterministic sign. Rows
     are L2-normalized. The result is suitable for reproducible lexical/dense
     teaching paths, smoke tests, and offline retrieval baselines.
 
-    It does ****not**** provide learned semantic similarity and should not be
+    It does **not** provide learned semantic similarity and should not be
     presented as a substitute for sentence-transformer or API embeddings.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> embedder = HashEmbedder(dimension=32)
     >>> vectors = embedder(["ghost father", "sleep dream"])
@@ -41,13 +40,12 @@ class scikitplot.corpus.HashEmbedder(**dimension=1024**, **token\_pattern="[^\\W
     True
 
     ```
-    Go BackOpen In Tab
 
-    \_\_call\_\_(**texts**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_hashing.py#L89)[#](#scikitplot.corpus.HashEmbedder.__call__ "Link to this definition")
+    \_\_call\_\_(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_hashing.py#L89)
     :   Return a normalized `float32` matrix for `texts`.
 
         Parameters:
-        :   ****texts****iterable of str
+        :   **texts**iterable of str
             :   Input texts. The iterable is consumed exactly once.
 
         Returns:
@@ -55,18 +53,18 @@ class scikitplot.corpus.HashEmbedder(**dimension=1024**, **token\_pattern="[^\\W
             :   Array with shape `(n_texts, dimension)` and dtype `float32`.
 
         Parameters:
-        :   ****texts**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   **texts** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
-        :   **NDArray**[**float32**]
+        :   *NDArray*[*float32*]
 
-    dimension: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1024[#](#scikitplot.corpus.HashEmbedder.dimension "Link to this definition")
+    dimension: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1024
 
-    lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.corpus.HashEmbedder.lowercase "Link to this definition")
+    lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    token\_pattern: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = "[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"[#](#scikitplot.corpus.HashEmbedder.token_pattern "Link to this definition")
+    token\_pattern: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = "[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_thumb.png)
 

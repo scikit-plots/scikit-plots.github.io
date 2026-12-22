@@ -1,4 +1,4 @@
-# Levenshtein distance and fuzzy matching[#](#levenshtein-distance-and-fuzzy-matching "Link to this heading")
+# Levenshtein distance and fuzzy matching
 
 [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") provides one small, stable facade for exact
 unit-cost Levenshtein edit distance, normalized similarity, deterministic
@@ -37,15 +37,15 @@ Complexity, streaming choices and what cutoff does today.
 
 [Performance and limits](performance_and_limits.html#levenshtein-performance)
 
-## Scope[#](#scope "Link to this heading")
+## Scope
 
-The facade intentionally does ****not**** try to expose every feature from
+The facade intentionally does **not** try to expose every feature from
 RapidFuzz or the external `Levenshtein` project. It keeps one portable metric
 contract and lets optional implementations accelerate it.
 
 For transpositions, weighted operations, edit scripts, median strings or a
 broader fuzzy-matching toolbox, use a specialized library directly.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Levenshtein](../../auto_examples/levenshtein/index.html#levenshtein-examples) for executable, network-free examples.

@@ -1,10 +1,10 @@
-# filter\_to\_dict[#](#filter-to-dict "Link to this heading")
+# filter\_to\_dict
 
-scikitplot.corpus.filter\_to\_dict(**expression**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_filters.py#L588)[#](#scikitplot.corpus.filter_to_dict "Link to this definition")
+scikitplot.corpus.filter\_to\_dict(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L588)
 :   Return the JSON form of a filter expression.
 
     Parameters:
-    :   ****expression****Filter
+    :   **expression**Filter
         :   Any expression of the nine operators.
 
     Returns:
@@ -24,17 +24,15 @@ scikitplot.corpus.filter\_to\_dict(**expression**)[[source]](https://github.com/
         :   If `expression` is not one of the nine operators.
 
     Parameters:
-    :   ****expression**** ([**Filter**](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter"))
+    :   **expression** ([*Filter*](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> filter_to_dict(And(Eq("language", "en"), Not(Exists("parent_doc_id"))))
     {'op': 'and', 'args': [{'op': 'eq', 'field': 'language', 'value': 'en'}, {'op': 'not', 'arg': {'op': 'exists', 'field': 'parent_doc_id'}}]}
 
     ```
-    Go BackOpen In Tab

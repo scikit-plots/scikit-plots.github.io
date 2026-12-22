@@ -1,6 +1,6 @@
-# medium\_python[#](#medium-python "Link to this heading")
+# medium\_python
 
-## Dataclass config (Python)[#](#dataclass-config-python "Link to this heading")
+## Dataclass config (Python)
 
 Config object pattern.
 
@@ -23,7 +23,7 @@ def describe(cfg: Config) -> str:
 
 ```
 
-## Dataclass Metrics[#](#dataclass-metrics "Link to this heading")
+## Dataclass Metrics
 
 Dataclass + small numeric methods with safe zero handling.
 
@@ -53,7 +53,7 @@ class Metrics:
 
 ```
 
-## Medium: dataclass pipeline[#](#medium-dataclass-pipeline "Link to this heading")
+## Medium: dataclass pipeline
 
 Dataclass + fit/transform pattern.
 
@@ -90,7 +90,7 @@ def fit_standard_scaler(x: Iterable[float]) -> StandardScaler:
 
 ```
 
-## Moving average (Python)[#](#moving-average-python "Link to this heading")
+## Moving average (Python)
 
 ```
 """Compute a simple moving average."""
@@ -113,7 +113,7 @@ def moving_average(x: Sequence[float], window: int) -> list[float]:
 
 ```
 
-## Moving average (Python)[#](#id1 "Link to this heading")
+## Moving average (Python)
 
 ```
 """Compute a simple moving average."""

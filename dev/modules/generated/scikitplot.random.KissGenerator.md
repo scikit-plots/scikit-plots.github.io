@@ -1,6 +1,6 @@
-# KissGenerator[#](#kissgenerator "Link to this heading")
+# KissGenerator
 
-class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/random/__init__.py#L)[#](#scikitplot.random.KissGenerator "Link to this definition")
+class scikitplot.random.KissGenerator(*bit\_generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
 :   High-level random number generator using KISS algorithm.
 
     Provides NumPy-compatible interface for common distributions
@@ -8,7 +8,7 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
     For advanced distributions, wrap KissBitGenerator in numpy.random.Generator.
 
     Parameters:
-    :   ****bit\_generator****{None, int, KissBitGenerator}, optional
+    :   **bit\_generator**{None, int, KissBitGenerator}, optional
         :   BitGenerator or seed value
 
     Attributes:
@@ -40,21 +40,20 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
     [`numpy.random.Generator`](https://numpy.org/devdocs/reference/random/generator.html#numpy.random.Generator "(in NumPy v2.7.dev0)")
     :   NumPy’s Generator class
 
-    Notes
+    **Notes**
 
     This is the recommended high-level API for most users.
     Provides methods similar to numpy.random.Generator.
 
-    References
+    **References**
 
     [1]
 
     NumPy Random Generator API
     <https://numpy.org/doc/stable/reference/random/generator.html>
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> gen = KissGenerator(42)
     >>> gen.random(5)
@@ -70,18 +69,16 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
     >>> restored = pickle.loads(pickle.dumps(gen))
 
     ```
-    Go BackOpen In Tab
 
-    bit\_generator[#](#scikitplot.random.KissGenerator.bit_generator "Link to this definition")
+    bit\_generator
     :   Gets the bit generator instance used by the generator
 
         Returns:
-        :   ****bit\_generator****KissBitGenerator
+        :   **bit\_generator**KissBitGenerator
             :   The bit generator instance used by the generator
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> bg = gen.get_bit_generator()
@@ -89,44 +86,41 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         <class 'KissBitGenerator'>
 
         ```
-        Go BackOpen In Tab
 
-    choice(**self**, **a**, **size=None**, **replace=True**, **p=None**)[#](#scikitplot.random.KissGenerator.choice "Link to this definition")
+    choice(*self*, *a*, *size=None*, *replace=True*, *p=None*)
     :   Random sample from array.
 
         Parameters:
-        :   ****a****int or array\_like
+        :   **a**int or array\_like
             :   If int, random sample from np.arange(a)
 
-            ****size****int or tuple, optional
+            **size**int or tuple, optional
             :   Output shape
 
-            ****replace****bool, default=True
+            **replace**bool, default=True
             :   Whether to sample with replacement
 
-            ****p****array\_like, optional
+            **p**array\_like, optional
             :   Probabilities for each element
 
         Returns:
         :   scalar or ndarray
             :   Random samples
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.choice(10, size=5)
         array([...])
 
         ```
-        Go BackOpen In Tab
 
-    classmethod deserialize(**cls**, **data**)[#](#scikitplot.random.KissGenerator.deserialize "Link to this definition")
+    classmethod deserialize(*cls*, *data*)
     :   Deserialize a KissGenerator from a JSON-compatible dict.
 
         Parameters:
-        :   ****data****dict
+        :   **data**dict
             :   Serialized generator state.
 
         Returns:
@@ -143,9 +137,8 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
             ValueError
             :   If state is incompatible or unsupported.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> gen = KissGenerator(42)
@@ -154,21 +147,19 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         >>> restored = KissGenerator.deserialize(data)
 
         ```
-        Go BackOpen In Tab
 
-    classmethod from\_dict(**cls**, **data**)[#](#scikitplot.random.KissGenerator.from_dict "Link to this definition")
+    classmethod from\_dict(*cls*, *data*)
     :   Alias for deserialize().
 
-    get\_bit\_generator(**self**)[#](#scikitplot.random.KissGenerator.get_bit_generator "Link to this definition")
+    get\_bit\_generator(*self*)
     :   Get underlying bit generator.
 
         Returns:
         :   KissBitGenerator
             :   The bit generator
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> bg = gen.get_bit_generator()
@@ -176,39 +167,35 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         <class 'KissBitGenerator'>
 
         ```
-        Go BackOpen In Tab
 
-    get\_params(**self**, **deep=True**)[#](#scikitplot.random.KissGenerator.get_params "Link to this definition")
+    get\_params(*self*, *deep=True*)
     :   Get parameters (sklearn-style).
 
         Parameters:
-        :   ****deep****bool, default=True
+        :   **deep**bool, default=True
             :   If True, include nested params
 
         Returns:
         :   dict
             :   Parameters
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> params = gen.get_params()
 
         ```
-        Go BackOpen In Tab
 
-    get\_state(**self**)[#](#scikitplot.random.KissGenerator.get_state "Link to this definition")
+    get\_state(*self*)
     :   Get state dictionary.
 
         Returns:
         :   dict
             :   Complete state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> state = gen.get_state()
@@ -216,25 +203,24 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         True
 
         ```
-        Go BackOpen In Tab
 
-    integers(**self**, **low**, **high=None**, **size=None**, **dtype=np.int64**, **endpoint=False**)[#](#scikitplot.random.KissGenerator.integers "Link to this definition")
+    integers(*self*, *low*, *high=None*, *size=None*, *dtype=np.int64*, *endpoint=False*)
     :   Random integers in [low, high) or [low, high].
 
         Parameters:
-        :   ****low****int
+        :   **low**int
             :   Lowest value (inclusive)
 
-            ****high****int, optional
+            **high**int, optional
             :   Highest value (exclusive unless endpoint=True)
 
-            ****size****int or tuple, optional
+            **size**int or tuple, optional
             :   Output shape
 
-            ****dtype****dtype, default=np.int64
+            **dtype**dtype, default=np.int64
             :   Data type
 
-            ****endpoint****bool, default=False
+            **endpoint**bool, default=False
             :   If True, sample from [low, high] instead of [low, high)
 
         Returns:
@@ -250,42 +236,40 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
             :   If `low >= high`, or the range holds more than `2**64` values
                 (more than one 64-bit draw can reach).
 
-        Notes
+        **Notes**
 
         Unbiased (R6-1): a raw draw below `2**64 mod (high - low)` is
         rejected before the modulo. A seeded stream equals the plain modulo’s
         until the first rejection (probability below `(high - low) / 2**64`
         per draw); every later output is then shifted by one draw.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.integers(0, 10, size=5)
         array([...])
 
         ```
-        Go BackOpen In Tab
 
-    normal(**self**, **loc=0.0**, **scale=1.0**, **size=None**)[#](#scikitplot.random.KissGenerator.normal "Link to this definition")
+    normal(*self*, *loc=0.0*, *scale=1.0*, *size=None*)
     :   Normal distribution (Box-Muller transform).
 
         Parameters:
-        :   ****loc****float, default=0.0
+        :   **loc**float, default=0.0
             :   Mean
 
-            ****scale****float, default=1.0
+            **scale**float, default=1.0
             :   Standard deviation
 
-            ****size****int or tuple, optional
+            **size**int or tuple, optional
             :   Output shape
 
         Returns:
         :   float or ndarray
             :   Normal samples
 
-        Notes
+        **Notes**
 
         Uses the Box-Muller transform:
         :   z = sqrt(-2 \* log(u1)) \* cos(2 \* pi \* u2)
@@ -301,26 +285,24 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         GCC -Wstringop-overflow false positives triggered by Python 3.13t’s
         free-threaded Py\_INCREF atomic operations.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.normal(0, 1, size=1000)
         array([...])
 
         ```
-        Go BackOpen In Tab
 
-    permutation(**self**, **x**, **axis=0**)[#](#scikitplot.random.KissGenerator.permutation "Link to this definition")
+    permutation(*self*, *x*, *axis=0*)
     :   Randomly permute sequence or return permuted range.
 
         Parameters:
-        :   ****x****int or array-like
+        :   **x**int or array-like
             :   If int, permute np.arange(x).
                 If array-like, permute copy of array.
 
-            ****axis****int, default=0
+            **axis**int, default=0
             :   Axis to permute along
 
         Returns:
@@ -334,14 +316,13 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         [`choice`](scikitplot.random.choice.html#scikitplot.random.choice "scikitplot.random.choice")
         :   Random sampling
 
-        Notes
+        **Notes**
 
         Unlike shuffle(), this returns a permuted copy without
         modifying the input.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator()
         >>> gen.permutation(10)  # Permuted [0, 1, ..., 9]
@@ -355,46 +336,42 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         array([1, 2, 3, 4])
 
         ```
-        Go BackOpen In Tab
 
-    random(**self**, **size=None**, **dtype=np.float64**, **out=None**)[#](#scikitplot.random.KissGenerator.random "Link to this definition")
+    random(*self*, *size=None*, *dtype=np.float64*, *out=None*)
     :   Random floats in [0, 1).
 
         Parameters:
-        :   ****size****int or tuple, optional
+        :   **size**int or tuple, optional
             :   Output shape
 
-            ****dtype****dtype, default=np.float64
+            **dtype**dtype, default=np.float64
             :   Output data type
 
-            ****out****ndarray, optional
+            **out**ndarray, optional
             :   Output array
 
         Returns:
         :   float or ndarray
             :   Random values
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.random(5)
         array([...])
 
         ```
-        Go BackOpen In Tab
 
-    serialize(**self**)[#](#scikitplot.random.KissGenerator.serialize "Link to this definition")
+    serialize(*self*)
     :   Serialize to JSON-compatible dict.
 
         Returns:
         :   dict
             :   JSON-serializable state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> gen = KissGenerator(42)
@@ -402,60 +379,54 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         >>> json_str = json.dumps(data)
 
         ```
-        Go BackOpen In Tab
 
-    set\_bit\_generator(**self**, **bit\_generator**)[#](#scikitplot.random.KissGenerator.set_bit_generator "Link to this definition")
+    set\_bit\_generator(*self*, *bit\_generator*)
     :   Set new bit generator.
 
         Parameters:
-        :   ****bit\_generator****KissBitGenerator
+        :   **bit\_generator**KissBitGenerator
             :   New bit generator
 
         Raises:
         :   TypeError
             :   If not KissBitGenerator
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> new_bg = KissBitGenerator(123)
         >>> gen.set_bit_generator(new_bg)
 
         ```
-        Go BackOpen In Tab
 
-    set\_params(**self**, **\*\*params**)[#](#scikitplot.random.KissGenerator.set_params "Link to this definition")
+    set\_params(*self*, *\*\*params*)
     :   Set parameters (sklearn-style).
 
         Parameters:
-        :   ****\*\*params****dict
+        :   **\*\*params**dict
             :   Parameters to set
 
         Returns:
         :   self
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.set_params(bit_generator={"seed": 123})
 
         ```
-        Go BackOpen In Tab
 
-    set\_state(**self**, **state**)[#](#scikitplot.random.KissGenerator.set_state "Link to this definition")
+    set\_state(*self*, *state*)
     :   Set state from dictionary.
 
         Parameters:
-        :   ****state****dict
+        :   **state**dict
             :   State from get\_state()
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen1 = KissGenerator(42)
         >>> state = gen1.get_state()
@@ -463,18 +434,16 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         >>> gen2.set_state(state)
 
         ```
-        Go BackOpen In Tab
 
-    shuffle(**self**, **x**)[#](#scikitplot.random.KissGenerator.shuffle "Link to this definition")
+    shuffle(*self*, *x*)
     :   Shuffle array in-place (Fisher-Yates algorithm).
 
         Parameters:
-        :   ****x****ndarray
+        :   **x**ndarray
             :   Array to shuffle
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> arr = np.arange(10)
@@ -482,13 +451,12 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         >>> print(arr)  # shuffled
 
         ```
-        Go BackOpen In Tab
 
-    spawn(**self**, **n\_children**)[#](#scikitplot.random.KissGenerator.spawn "Link to this definition")
+    spawn(*self*, *n\_children*)
     :   Create independent child Generators.
 
         Parameters:
-        :   ****n\_children****int
+        :   **n\_children**int
             :   Number of children to spawn
 
         Returns:
@@ -503,7 +471,7 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         > [`KissSeedSequence.spawn`](scikitplot.random.KissSeedSequence.html#scikitplot.random.KissSeedSequence.spawn "scikitplot.random.KissSeedSequence.spawn")
         :   Low-level seed sequence spawning
 
-        Notes
+        **Notes**
 
         Uses seed sequence spawning to ensure statistical independence.
         Each child generator has its own independent random stream.
@@ -511,9 +479,8 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         Useful for parallel computation where each worker needs an
         independent RNG.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator()
         >>> children = gen.spawn(4)
@@ -533,40 +500,37 @@ class scikitplot.random.KissGenerator(**bit\_generator=None**)[[source]](https:/
         ...     results = list(executor.map(worker, children))
 
         ```
-        Go BackOpen In Tab
 
-    to\_dict(**self**)[#](#scikitplot.random.KissGenerator.to_dict "Link to this definition")
+    to\_dict(*self*)
     :   Alias for serialize().
 
-    uniform(**self**, **low=0.0**, **high=1.0**, **size=None**)[#](#scikitplot.random.KissGenerator.uniform "Link to this definition")
+    uniform(*self*, *low=0.0*, *high=1.0*, *size=None*)
     :   Uniform distribution in [low, high).
 
         Parameters:
-        :   ****low****float, default=0.0
+        :   **low**float, default=0.0
             :   Lower bound (inclusive)
 
-            ****high****float, default=1.0
+            **high**float, default=1.0
             :   Upper bound (exclusive)
 
-            ****size****int or tuple, optional
+            **size**int or tuple, optional
             :   Output shape
 
         Returns:
         :   float or ndarray
             :   Uniform samples
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> gen = KissGenerator(42)
         >>> gen.uniform(0, 10, size=5)
         array([...])
 
         ```
-        Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

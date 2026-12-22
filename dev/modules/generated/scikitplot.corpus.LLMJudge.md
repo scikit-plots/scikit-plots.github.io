@@ -1,23 +1,23 @@
-# LLMJudge[#](#llmjudge "Link to this heading")
+# LLMJudge
 
-class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L548)[#](#scikitplot.corpus.LLMJudge "Link to this definition")
+class scikitplot.corpus.LLMJudge(*llm*, *\**, *on\_error='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L548)
 :   Judge answers and contexts with a language model.
 
     Parameters:
-    :   ****llm****LLM or callable
+    :   **llm**LLM or callable
         :   An [`LLM`](scikitplot.corpus.LLM.html#scikitplot.corpus.LLM "scikitplot.corpus._metrics._llm.LLM") from `make_llm`, or
             `fn(prompt, system) -> str`, which is wrapped by
             `make_llm`.
 
-        ****on\_error****{“raise”, “record”}, default=”raise”
+        **on\_error**{“raise”, “record”}, default=”raise”
         :   What a failed judgement does: raise, or return a [`JudgeResult`](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus.JudgeResult")
             with `score=NaN` and `error` set. Applies to provider errors,
             cut-off completions and invalid verdicts; never to invalid arguments,
             which always raise.
 
     Parameters:
-    :   * ****llm**** ([**LLM**](scikitplot.corpus.LLM.html#scikitplot.corpus.LLM "scikitplot.corpus.LLM") **|** **Callable****[****...****,** **Any****]**)
-        * ****on\_error**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **llm** ([*LLM*](scikitplot.corpus.LLM.html#scikitplot.corpus.LLM "scikitplot.corpus.LLM") *|* *Callable**[**...**,* *Any**]*)
+        * **on\_error** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     > **See also**
     > [`make_llm`](scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm")
@@ -26,31 +26,29 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
     [`evaluate_answers`](scikitplot.corpus.evaluate_answers.html#scikitplot.corpus.evaluate_answers "scikitplot.corpus.evaluate_answers")
     :   Runs judges over a dataset.
 
-    Notes
+    **Notes**
 
-    ****User note.**** Each method makes one model call (`preference`: two)
+    **User note.** Each method makes one model call (`preference`: two)
     and costs tokens; [`identity`](#scikitplot.corpus.LLMJudge.identity "scikitplot.corpus.LLMJudge.identity") records the model and prompt version
     so scores from different judges are never mixed unknowingly. To judge the
     same answers with several models (a panel), pass several judges to
     [`evaluate_answers`](scikitplot.corpus.evaluate_answers.html#scikitplot.corpus.evaluate_answers "scikitplot.corpus.evaluate_answers"), which reports each judge, their mean and their
     agreement.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> judge = LLMJudge(lambda prompt, system: '{"score": 4, "reason": "direct"}')
     >>> judge.answer_relevance("Capital of France?", "Paris.").score
     0.75
 
     ```
-    Go BackOpen In Tab
 
-    answer\_correctness(**question**, **answer**, **reference**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L857)[#](#scikitplot.corpus.LLMJudge.answer_correctness "Link to this definition")
+    answer\_correctness(*question*, *answer*, *reference*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L857)
     :   Statement-level F1 of the answer against the reference.
 
         Parameters:
-        :   ****question, answer, reference****str
+        :   **question, answer, reference**str
             :   The question, the answer under evaluation and the reference answer.
 
         Returns:
@@ -59,18 +57,18 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
                 `fn`. Undefined when all three are zero.
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****reference**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **reference** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-    answer\_relevance(**question**, **answer**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L702)[#](#scikitplot.corpus.LLMJudge.answer_relevance "Link to this definition")
+    answer\_relevance(*question*, *answer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L702)
     :   How directly the answer addresses the question: `(rating - 1) / 4`.
 
         Parameters:
-        :   ****question, answer****str
+        :   **question, answer**str
             :   The question and the answer under evaluation.
 
         Returns:
@@ -78,23 +76,23 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
             :   `details`: `rating` (1-5).
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-    context\_precision(**question**, **contexts**, **reference=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L732)[#](#scikitplot.corpus.LLMJudge.context_precision "Link to this definition")
+    context\_precision(*question*, *contexts*, *reference=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L732)
     :   Average precision of the relevant contexts, in retrieval order.
 
         Parameters:
-        :   ****question****str
+        :   **question**str
             :   The question the contexts were retrieved for.
 
-            ****contexts****iterable
+            **contexts**iterable
             :   Retrieved contexts, best first (see [`context_texts`](scikitplot.corpus.context_texts.html#scikitplot.corpus.context_texts "scikitplot.corpus.context_texts")).
 
-            ****reference****str or None, default=None
+            **reference**str or None, default=None
             :   A reference answer, which helps the judge decide usefulness.
 
         Returns:
@@ -105,29 +103,29 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
                 without contexts (no call made).
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****contexts**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****reference**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **contexts** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **reference** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-        Notes
+        **Notes**
 
         The verdict must hold exactly one entry per context index (1-based);
         a missing, repeated or out-of-range index is an invalid verdict.
 
-    context\_recall(**question**, **contexts**, **reference**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L809)[#](#scikitplot.corpus.LLMJudge.context_recall "Link to this definition")
+    context\_recall(*question*, *contexts*, *reference*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L809)
     :   Fraction of the reference’s statements attributable to the contexts.
 
         Parameters:
-        :   ****question****str
+        :   **question**str
             :   The question the contexts were retrieved for.
 
-            ****contexts****iterable
+            **contexts**iterable
             :   Retrieved contexts (see [`context_texts`](scikitplot.corpus.context_texts.html#scikitplot.corpus.context_texts "scikitplot.corpus.context_texts")).
 
-            ****reference****str
+            **reference**str
             :   The reference answer.
 
         Returns:
@@ -136,30 +134,30 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
                 reference yields no statement, or without contexts (no call made).
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****contexts**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****reference**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **contexts** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **reference** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-    criteria\_score(**question**, **answer**, **criteria**, **\***, **scale=5**, **reference=None**, **contexts=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L897)[#](#scikitplot.corpus.LLMJudge.criteria_score "Link to this definition")
+    criteria\_score(*question*, *answer*, *criteria*, *\**, *scale=5*, *reference=None*, *contexts=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L897)
     :   Rate the answer against a caller’s rubric: `(rating - 1) / (scale - 1)`.
 
         Parameters:
-        :   ****question, answer****str
+        :   **question, answer**str
             :   The question and the answer under evaluation.
 
-            ****criteria****str
+            **criteria**str
             :   The rubric, in plain language (“cites a source for every number”).
 
-            ****scale****int, default=5
+            **scale**int, default=5
             :   Highest rating, at least 2.
 
-            ****reference****str or None, default=None
+            **reference**str or None, default=None
             :   Optional reference answer shown to the judge.
 
-            ****contexts****iterable or None, default=None
+            **contexts**iterable or None, default=None
             :   Optional contexts shown to the judge.
 
         Returns:
@@ -167,24 +165,24 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
             :   `details`: `rating`, `scale`.
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****criteria**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****scale**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****reference**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****contexts**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **criteria** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **scale** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **reference** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **contexts** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-    faithfulness(**question**, **answer**, **contexts**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L663)[#](#scikitplot.corpus.LLMJudge.faithfulness "Link to this definition")
+    faithfulness(*question*, *answer*, *contexts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L663)
     :   Fraction of the answer’s claims that the contexts support.
 
         Parameters:
-        :   ****question, answer****str
+        :   **question, answer**str
             :   The question and the answer under evaluation.
 
-            ****contexts****iterable
+            **contexts**iterable
             :   The contexts the answer was generated from (see
                 [`context_texts`](scikitplot.corpus.context_texts.html#scikitplot.corpus.context_texts "scikitplot.corpus.context_texts")).
 
@@ -194,30 +192,30 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
                 when the answer makes no claim, or without contexts (no call made).
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****contexts**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **contexts** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L604)[#](#scikitplot.corpus.LLMJudge.identity "Link to this definition")
+    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L604)
     :   Return the judge’s identity: the model’s, the prompt version and hash.
 
         Returns:
         :   dict
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    preference(**question**, **answer\_a**, **answer\_b**, **\***, **reference=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L964)[#](#scikitplot.corpus.LLMJudge.preference "Link to this definition")
+    preference(*question*, *answer\_a*, *answer\_b*, *\**, *reference=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L964)
     :   Which of two answers is better, asked in both orders.
 
         Parameters:
-        :   ****question, answer\_a, answer\_b****str
+        :   **question, answer\_a, answer\_b**str
             :   The question and the two answers; the score is for `answer_a`.
 
-            ****reference****str or None, default=None
+            **reference**str or None, default=None
             :   Optional reference answer shown to the judge.
 
         Returns:
@@ -228,15 +226,15 @@ class scikitplot.corpus.LLMJudge(**llm**, **\***, **on\_error='raise'**)[[source
                 winner. Two orders that disagree are a tie.
 
         Parameters:
-        :   * ****question**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer\_a**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****answer\_b**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****reference**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **question** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer\_a** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **answer\_b** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **reference** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**JudgeResult**](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
+        :   [*JudgeResult*](scikitplot.corpus.JudgeResult.html#scikitplot.corpus.JudgeResult "scikitplot.corpus._metrics._judge.JudgeResult")
 
-        Notes
+        **Notes**
 
         The first call shows A first; the second shows B first. A judge that
         always picks the first (or second) position therefore yields a tie

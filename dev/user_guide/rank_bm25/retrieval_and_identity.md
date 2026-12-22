@@ -1,4 +1,4 @@
-# Retrieval and identity[#](#retrieval-and-identity "Link to this heading")
+# Retrieval and identity
 
 `get_top_ids(query, n)`
 :   Sparse retrieval over rows containing at least one query term. Requires

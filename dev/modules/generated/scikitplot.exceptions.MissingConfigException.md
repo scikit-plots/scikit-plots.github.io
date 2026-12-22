@@ -1,6 +1,6 @@
-# MissingConfigException[#](#missingconfigexception "Link to this heading")
+# MissingConfigException
 
-exception scikitplot.exceptions.MissingConfigException(**message**, **error\_code=0**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L488)[#](#scikitplot.exceptions.MissingConfigException "Link to this definition")
+exception scikitplot.exceptions.MissingConfigException(*message*, *error\_code=0*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L488)
 :   Exception thrown when expected configuration file/directory not found.
 
     Annotation:

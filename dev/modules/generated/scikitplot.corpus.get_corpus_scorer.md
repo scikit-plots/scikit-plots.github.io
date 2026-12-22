@@ -1,24 +1,24 @@
-# get\_corpus\_scorer[#](#get-corpus-scorer "Link to this heading")
+# get\_corpus\_scorer
 
-scikitplot.corpus.get\_corpus\_scorer(**name**, **\***, **response\_method='predict'**, **id\_getter=None**, **on\_degraded='raise'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_scorer.py#L524)[#](#scikitplot.corpus.get_corpus_scorer "Link to this definition")
+scikitplot.corpus.get\_corpus\_scorer(*name*, *\**, *response\_method='predict'*, *id\_getter=None*, *on\_degraded='raise'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L524)
 :   Return a new scorer for a metric name.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   A name from [`get_corpus_scorer_names`](scikitplot.corpus.get_corpus_scorer_names.html#scikitplot.corpus.get_corpus_scorer_names "scikitplot.corpus.get_corpus_scorer_names"); ranking names take an
             optional cutoff, `"recall@10"`. A ranking name without a cutoff uses
             the whole ranking.
 
-        ****response\_method****{“predict”, “search”}, default=”predict”
+        **response\_method**{“predict”, “search”}, default=”predict”
         :   See [`make_corpus_scorer`](scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer").
 
-        ****id\_getter****callable or None, default=None
+        **id\_getter**callable or None, default=None
         :   See [`make_corpus_scorer`](scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer").
 
-        ****on\_degraded****{“raise”, “ignore”}, default=”raise”
+        **on\_degraded**{“raise”, “ignore”}, default=”raise”
         :   See [`make_corpus_scorer`](scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer").
 
-        ****\*\*kwargs****dict
+        **\*\*kwargs**dict
         :   Further arguments of the metric, such as `zero_division`.
 
     Returns:
@@ -30,21 +30,19 @@ scikitplot.corpus.get\_corpus\_scorer(**name**, **\***, **response\_method='pred
         :   For an unknown name, or `k` given both in the name and as a keyword.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****response\_method**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****id\_getter**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****on\_degraded**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **response\_method** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **id\_getter** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]**,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **on\_degraded** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+    :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> get_corpus_scorer("ndcg@10", response_method="search")
     make_corpus_scorer(ndcg_at_k, response_method='search', k=10)
 
     ```
-    Go BackOpen In Tab

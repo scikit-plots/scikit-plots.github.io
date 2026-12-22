@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-visualkeras-plot-dl-nlp-vector-index-db-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# visualkeras: Vector Index DB[#](#visualkeras-vector-index-db "Link to this heading")
+# visualkeras: Vector Index DB
 
 An example showing the [`visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") function
 used by a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model.
@@ -84,9 +84,9 @@ Examples
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.618 seconds)
+**Total running time of the script:** (0 minutes 0.618 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_nlp_vector_index_db.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_nlp_vector_index_db.ipynb)
+[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_nlp_vector_index_db.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_nlp_vector_index_db.ipynb)
 
 [`Download Jupyter notebook: plot_dl_nlp_vector_index_db.ipynb`](../../_downloads/9eb45fd77d1e9705fda01969f2f50e71/plot_dl_nlp_vector_index_db.ipynb)
 
@@ -94,7 +94,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_dl_nlp_vector_index_db.zip`](../../_downloads/23f020f6bf30aad106b88aa984993cd9/plot_dl_nlp_vector_index_db.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_dl_cnn_vgg_thumb.png)
 

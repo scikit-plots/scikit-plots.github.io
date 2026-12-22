@@ -2,11 +2,11 @@
 > [Go to the end](#sphx-glr-download-auto-examples-lean-plot-lean-layers-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Index a Lean Project over its Saved Dependencies with LeanIndex[#](#index-a-lean-project-over-its-saved-dependencies-with-leanindex "Link to this heading")
+# Index a Lean Project over its Saved Dependencies with LeanIndex
 
 A Lean project sits on dependencies far larger than itself: a few hundred
 files over mathlib’s ten thousand. Reading the dependency once, saving its
-index, and adding each project over it as a **layer** keeps the cost of a
+index, and adding each project over it as a *layer* keeps the cost of a
 review to the project’s own files, with the same reports as one index of
 everything. This example:
 
@@ -61,7 +61,7 @@ def project(name, files):
 
 ```
 
-## 1. A dependency, indexed once and saved[#](#a-dependency-indexed-once-and-saved "Link to this heading")
+## 1. A dependency, indexed once and saved
 
 [`LeanIndex.save`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save") writes the index to one file: numbers and text only,
 a checksum, the same bytes for the same files. Nothing in it runs when it
@@ -95,7 +95,7 @@ same bytes from a second build: True
 
 ```
 
-## 2. A project over the dependency[#](#a-project-over-the-dependency "Link to this heading")
+## 2. A project over the dependency
 
 [`LeanIndex.load`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load") reads the saved dependency (`root` is where its
 files are, to quote statements); [`LeanIndex.add_folder`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder") reads only
@@ -128,7 +128,7 @@ app:App/Main.lean - lexical red flags: named_dependencies
 
 ```
 
-## 3. The same as one index of both folders[#](#the-same-as-one-index-of-both-folders "Link to this heading")
+## 3. The same as one index of both folders
 
 Copy both into one folder and read it whole: once the `app:` prefix is
 set aside, the dossiers are the same.
@@ -165,7 +165,7 @@ main_shaky same: True
 
 ```
 
-## 4. Reports on one layer[#](#reports-on-one-layer "Link to this heading")
+## 4. Reports on one layer
 
 `layer=` in [`LeanIndex.summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`LeanIndex.discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") and
 [`LeanIndex.export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") describes one layer’s files (`""` is the
@@ -193,7 +193,7 @@ layer 'app': 1 file(s), 2 declarations, flags []; headline ['main', 'main_shaky'
 
 ```
 
-## 5. A module two layers provide[#](#a-module-two-layers-provide "Link to this heading")
+## 5. A module two layers provide
 
 Lean gives each module one name across all packages, and refuses a build
 where two provide it. The lower layer’s file is used; the other is listed.
@@ -255,7 +255,7 @@ print(found["pairs"]["count"], "pair(s); files not read:", found["files_not_read
 
 ```
 
-## 6. Two projects over one dependency[#](#two-projects-over-one-dependency "Link to this heading")
+## 6. Two projects over one dependency
 
 Each review loads the same saved file: one index per project, one read of
 the dependency for all of them. Loading again costs the load, not a
@@ -278,7 +278,7 @@ other - 1 declaration(s) of its own
 
 ```
 
-## 7. The command line[#](#the-command-line "Link to this heading")
+## 7. The command line
 
 `--base FILE` loads the dependency and adds `FOLDER` over it, named
 `--name` or the folder’s name; `--layer` limits the summary and
@@ -300,7 +300,7 @@ for layer in ("app", ""):
 
 ```
 
-## 8. Refresh after an edit[#](#refresh-after-an-edit "Link to this heading")
+## 8. Refresh after an edit
 
 [`LeanIndex.refresh`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") reads every file of one layer once, for its
 digest and the commands it defines, and parses only the new and changed
@@ -336,7 +336,7 @@ same bytes as a new read: True
 
 ```
 
-## 9. Read everything, or load and add[#](#read-everything-or-load-and-add "Link to this heading")
+## 9. Read everything, or load and add
 
 A generated dependency of 400 modules and a project of 5. Reading both
 grows with the dependency; loading it and adding the project grows with
@@ -378,9 +378,9 @@ mine4 reaches 400 declarations through the dependency
 
 Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.944 seconds)
+**Total running time of the script:** (0 minutes 1.944 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_layers_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_layers_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_layers_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_layers_script.ipynb)
 
 [`Download Jupyter notebook: plot_lean_layers_script.ipynb`](../../_downloads/5b998608e436704b74f50a3b1fc2336b/plot_lean_layers_script.ipynb)
 
@@ -388,7 +388,7 @@ Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: t
 
 [`Download zipped: plot_lean_layers_script.zip`](../../_downloads/9f4fd4f8440856241232481c331c12cc/plot_lean_layers_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lean_index_script_thumb.png)
 

@@ -1,10 +1,10 @@
-# CustomFilter[#](#customfilter "Link to this heading")
+# CustomFilter
 
-class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L288)[#](#scikitplot.corpus.CustomFilter "Link to this definition")
+class scikitplot.corpus.CustomFilter(*fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L288)
 :   Wrap any callable as a [`FilterBase`](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase").
 
     Parameters:
-    :   ****fn****callable
+    :   **fn**callable
         :   Filter callable. Signature:
 
             ```
@@ -14,7 +14,7 @@ class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](ht
 
             Return `True` to include the document, `False` to discard it.
 
-        ****name****str, optional
+        **name**str, optional
         :   Human-readable label used in `__repr__`.
 
     Raises:
@@ -22,8 +22,8 @@ class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](ht
         :   If `fn` is not callable.
 
     Parameters:
-    :   * ****fn**** (**Callable****[****[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]****,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")**]**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **fn** (*Callable**[**[*[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")*]**,* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     > **See also**
     > [`scikitplot.corpus._base.DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus._base.DefaultFilter")
@@ -32,14 +32,12 @@ class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](ht
     [`scikitplot.corpus._base.FilterBase`](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase")
     :   Abstract base class.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use to apply domain-specific inclusion criteria —
+    **User note:** Use to apply domain-specific inclusion criteria —
     language detection, source type gates, keyword presence checks, etc.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Keep only English documents that contain the word “treatment”:
 
@@ -55,13 +53,12 @@ class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](ht
     )
 
     ```
-    Go BackOpen In Tab
 
-    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L362)[#](#scikitplot.corpus.CustomFilter.include "Link to this definition")
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L362)
     :   Return the result of the user-supplied filter callable.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Document to evaluate.
 
         Returns:
@@ -69,7 +66,7 @@ class scikitplot.corpus.CustomFilter(**fn**, **\***, **name=None**)[[source]](ht
             :   `True` to include; `False` to discard.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")

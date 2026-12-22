@@ -1,6 +1,6 @@
-# FactoryCorpusBuilder[#](#factorycorpusbuilder "Link to this heading")
+# FactoryCorpusBuilder
 
-class scikitplot.corpus.FactoryCorpusBuilder(**config=None**, **\***, **factories=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1456)[#](#scikitplot.corpus.FactoryCorpusBuilder "Link to this definition")
+class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1456)
 :   [`CorpusBuilder`](scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus._corpus_builder.CorpusBuilder") extended with
     pluggable component factories.
 
@@ -11,31 +11,29 @@ class scikitplot.corpus.FactoryCorpusBuilder(**config=None**, **\***, **factorie
     lazy-init method.
 
     Parameters:
-    :   ****config****BuilderConfig or None, optional
+    :   **config**BuilderConfig or None, optional
         :   Pipeline configuration. `None` uses defaults.
 
-        ****factories****BuilderFactories or None, optional
+        **factories**BuilderFactories or None, optional
         :   Component factory callables. `None` disables all overrides.
 
     Parameters:
-    :   * ****config**** (**Any** **|** **None**)
-        * ****factories**** ([**BuilderFactories**](scikitplot.corpus.BuilderFactories.html#scikitplot.corpus.BuilderFactories "scikitplot.corpus.BuilderFactories") **|** **None**)
+    :   * **config** (*Any* *|* *None*)
+        * **factories** ([*BuilderFactories*](scikitplot.corpus.BuilderFactories.html#scikitplot.corpus.BuilderFactories "scikitplot.corpus.BuilderFactories") *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User note:**** New code can pass [`BuilderFactories`](scikitplot.corpus.BuilderFactories.html#scikitplot.corpus.BuilderFactories "scikitplot.corpus.BuilderFactories") directly to
+    **User note:** New code can pass [`BuilderFactories`](scikitplot.corpus.BuilderFactories.html#scikitplot.corpus.BuilderFactories "scikitplot.corpus.BuilderFactories") directly to
     [`CorpusBuilder`](scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus._corpus_builder.CorpusBuilder"). This facade is
     retained for compatibility and delegates to the same native construction
     seams; it no longer owns a second customization mechanism.
 
-    ****Developer note:**** Factory injection is owned natively by the wrapped
+    **Developer note:** Factory injection is owned natively by the wrapped
     builder’s protected construction seams (`_get_*` / `_make_*`). Reader,
     filter and downloader factories therefore affect every ingestion branch
     without monkey-patching bound methods.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Inject a custom embedding engine factory:
 
@@ -52,107 +50,106 @@ class scikitplot.corpus.FactoryCorpusBuilder(**config=None**, **\***, **factorie
     results = builder.search("attention mechanism")
 
     ```
-    Go BackOpen In Tab
 
-    add(**input\_path**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1550)[#](#scikitplot.corpus.FactoryCorpusBuilder.add "Link to this definition")
+    add(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1550)
     :   Add sources to existing corpus — delegates to inner builder.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path** **|** **Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path****]**)
-            * ****kwargs**** (**Any**)
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path* *|* *Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path**]*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    build(**input\_path**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1544)[#](#scikitplot.corpus.FactoryCorpusBuilder.build "Link to this definition")
+    build(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1544)
     :   Build corpus — delegates to inner builder with factory overrides.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path** **|** **Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path****]**)
-            * ****kwargs**** (**Any**)
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path* *|* *Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path**]*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1594)[#](#scikitplot.corpus.FactoryCorpusBuilder.close "Link to this definition")
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1594)
     :   Clean up temporary files.
 
         Return type:
         :   None
 
-    export(**path**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1590)[#](#scikitplot.corpus.FactoryCorpusBuilder.export "Link to this definition")
+    export(*path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1590)
     :   Export documents to file.
 
         Parameters:
-        :   * ****path**** (**Any**)
-            * ****kwargs**** (**Any**)
+        :   * **path** (*Any*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    search(**query**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1554)[#](#scikitplot.corpus.FactoryCorpusBuilder.search "Link to this definition")
+    search(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1554)
     :   Search corpus — delegates to inner builder.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****kwargs**** (**Any**)
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1578)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_huggingface "Link to this definition")
+    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1578)
     :   Export as HuggingFace Dataset.
 
         Return type:
         :   Any
 
-    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1586)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_jsonl "Link to this definition")
+    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1586)
     :   Export as JSONL lines.
 
         Return type:
         :   Any
 
-    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1558)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_langchain "Link to this definition")
+    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1558)
     :   Export as LangChain documents.
 
         Return type:
         :   Any
 
-    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1562)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_langchain_retriever "Link to this definition")
+    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1562)
     :   Create LangChain retriever.
 
         Return type:
         :   Any
 
-    to\_langgraph\_state(**\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1566)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_langgraph_state "Link to this definition")
+    to\_langgraph\_state(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1566)
     :   Export as LangGraph state.
 
         Parameters:
-        :   ****kwargs**** (**Any**)
+        :   **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    to\_mcp\_resources(**\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1570)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_mcp_resources "Link to this definition")
+    to\_mcp\_resources(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1570)
     :   Export as MCP resources.
 
         Parameters:
-        :   ****kwargs**** (**Any**)
+        :   **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    to\_mcp\_tool\_result(**query**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1574)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_mcp_tool_result "Link to this definition")
+    to\_mcp\_tool\_result(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1574)
     :   Search and format as MCP tool result.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****kwargs**** (**Any**)
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **kwargs** (*Any*)
 
         Return type:
         :   Any
 
-    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1582)[#](#scikitplot.corpus.FactoryCorpusBuilder.to_rag_tuples "Link to this definition")
+    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1582)
     :   Export as RAG tuples.
 
         Return type:

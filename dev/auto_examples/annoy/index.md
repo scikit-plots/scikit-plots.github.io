@@ -1,4 +1,4 @@
-# Annoy[#](#annoy "Link to this heading")
+# Annoy
 
 Examples for [`annoy`](../../apis/scikitplot.annoy.html#module-scikitplot.annoy "scikitplot.annoy") cover approximate nearest-neighbor
 index construction, querying, persistence, memory mapping, precision trade-offs,
@@ -12,9 +12,9 @@ benchmarking.
 > **See also**
 > * [Houses Prices Tree Based Models (pickling ANNImputer)](https://www.kaggle.com/code/clkmuhammed/houses-prices-tree-based-models)
 
-## Start here: ANNoy Vector Index DB[#](#start-here-annoy-vector-index-db "Link to this heading")
+## Start here: ANNoy Vector Index DB
 
-****1. Simple nearest-neighbor search****
+**1. Simple nearest-neighbor search**
 
 Start with `plot_simple_script.py`.
 
@@ -42,7 +42,7 @@ print(index.get_nns_by_vector([1.0, 0.5, 0.5], 10))
 Use this page to understand the core lifecycle before looking at persistence,
 Cython, legacy, or benchmark examples.
 
-## Recommended learning order[#](#recommended-learning-order "Link to this heading")
+## Recommended learning order
 
 | Example | Level | What to learn |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ Cython, legacy, or benchmark examples.
 | `plot_Annoy_legacy_c_api.py` | Advanced / compatibility | low-level/legacy C-extension compatibility behavior |
 | `plot_annoy_cython_0benchmark.py` | Maintainer / benchmark | subprocess-driven native dtype benchmark coverage |
 
-## Choose the right API layer[#](#choose-the-right-api-layer "Link to this heading")
+## Choose the right API layer
 
 The gallery contains three distinct layers.
 
@@ -73,7 +73,7 @@ Private/internal imports in the advanced examples are deliberate teaching or
 maintenance surfaces; they should not be copied into ordinary application code
 without understanding their compatibility implications.
 
-## Core index lifecycle[#](#core-index-lifecycle "Link to this heading")
+## Core index lifecycle
 
 The common Annoy lifecycle is:
 
@@ -99,7 +99,7 @@ optional load(...) / mmap-backed querying
 Build parameters affect index construction, while query parameters affect the
 search work performed against an already-built index.
 
-## Metrics[#](#metrics "Link to this heading")
+## Metrics
 
 Examples use several supported metric families, including:
 
@@ -123,7 +123,7 @@ Not every dtype/metric/native combination should be assumed equivalent.
 Use the public API defaults for ordinary applications and the Cython examples
 when explicitly investigating concrete type combinations.
 
-## Persistence and memory mapping[#](#persistence-and-memory-mapping "Link to this heading")
+## Persistence and memory mapping
 
 `plot_mmap_script.py` demonstrates the persistent workflow:
 
@@ -145,7 +145,7 @@ Treat bundled `.annoy` / `.tree` files in this gallery as example/test
 artifacts, not as a stable cross-version interchange format unless the relevant
 compatibility contract has been explicitly verified.
 
-## Precision and benchmark examples[#](#precision-and-benchmark-examples "Link to this heading")
+## Precision and benchmark examples
 
 The precision and benchmark pages are not beginner tutorials.
 
@@ -161,7 +161,7 @@ They may:
 Use them for engineering comparison, regression testing, or capacity planning.
 Do not infer production sizing from a single gallery benchmark.
 
-## Hamlet Cython showcase[#](#hamlet-cython-showcase "Link to this heading")
+## Hamlet Cython showcase
 
 `plot_annoy_cython_hamlet_example.py` is the broadest Annoy demonstration.
 
@@ -188,7 +188,7 @@ build-time / size / retrieval comparison
 Use it after the public Python examples. It is a showcase of the lower-level
 native implementation surface, not the minimum API required to use Annoy.
 
-## Native capability[#](#native-capability "Link to this heading")
+## Native capability
 
 Annoy in scikit-plots includes compiled/native components. A gallery or CI
 environment may therefore have the Python package available while a required
@@ -204,7 +204,7 @@ The desired gallery rule is:
 
 The same distinction applies to compiler-dependent benchmark examples.
 
-## Files and working directories[#](#files-and-working-directories "Link to this heading")
+## Files and working directories
 
 Several historical/advanced examples read or write artifacts such as:
 
@@ -223,7 +223,7 @@ example location rather than relying on the caller’s current working directory
 Gallery examples should not overwrite repository test fixtures merely to
 demonstrate persistence.
 
-## Reproducibility[#](#reproducibility "Link to this heading")
+## Reproducibility
 
 For deterministic examples:
 
@@ -237,7 +237,7 @@ For deterministic examples:
 Approximate nearest-neighbor results can depend on build/search configuration;
 benchmark pages should make those parameters visible.
 
-## Relationship to Corpus and MCP[#](#relationship-to-corpus-and-mcp "Link to this heading")
+## Relationship to Corpus and MCP
 
 Annoy can also be used as a retrieval backend by higher-level scikit-plots
 components.
@@ -272,18 +272,18 @@ Use the Corpus/MCP galleries when the goal is document ingestion or MCP
 serving. Use this Annoy gallery when the goal is understanding and validating
 the vector index itself.
 
-## CI guidance[#](#ci-guidance "Link to this heading")
+## CI guidance
 
 A practical CI split is:
 
-****Portable/public API gate****
+**Portable/public API gate**
 :   Run the small public Python examples and focused Annoy tests.
 
-****Native capability gate****
+**Native capability gate**
 :   Run Cython/native examples only on environments that intentionally provide
     the required compiled extension.
 
-****Benchmark gate****
+**Benchmark gate**
 :   Keep expensive dtype/precision/compiler benchmarks separate from the normal
     documentation build when they materially increase build time or resource
     consumption.
@@ -292,7 +292,7 @@ An unavailable optional native/compiler capability should be reported
 explicitly. Security, serialization, index-corruption, or installed-backend
 failures should remain visible.
 
-## Browser / WASM note[#](#browser-wasm-note "Link to this heading")
+## Browser / WASM note
 
 Do not assume that the native Annoy implementation, memory mapping, filesystem
 semantics, subprocesses, or C/C++ compiler examples are available in
@@ -304,7 +304,7 @@ has been explicitly built and verified for that runtime.
 The Cython, mmap, compiler, and benchmark pages should otherwise be treated as
 reference material in browser environments.
 
-## Gallery reliability rule[#](#gallery-reliability-rule "Link to this heading")
+## Gallery reliability rule
 
 Keep Annoy examples small, explicit, and honest:
 

@@ -1,6 +1,6 @@
-# MAX\_CHUNK\_CHARS[#](#max-chunk-chars "Link to this heading")
+# MAX\_CHUNK\_CHARS
 
-scikitplot.mcp.MAX\_CHUNK\_CHARS = 4000[#](#scikitplot.mcp.MAX_CHUNK_CHARS "Link to this definition")
+scikitplot.mcp.MAX\_CHUNK\_CHARS = 4000
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

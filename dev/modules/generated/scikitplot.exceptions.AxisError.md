@@ -1,6 +1,6 @@
-# AxisError[#](#axiserror "Link to this heading")
+# AxisError
 
-exception scikitplot.exceptions.AxisError(**axis**, **ndim=None**, **msg\_prefix=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L192)[#](#scikitplot.exceptions.AxisError "Link to this definition")
+exception scikitplot.exceptions.AxisError(*axis*, *ndim=None*, *msg\_prefix=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L192)
 :   Axis supplied was invalid.
 
     This is raised whenever an `axis` parameter is specified that is larger
@@ -12,36 +12,35 @@ exception scikitplot.exceptions.AxisError(**axis**, **ndim=None**, **msg\_prefix
     to catch `AxisError`.
 
     Parameters:
-    :   ****axis****int or str
+    :   **axis**int or str
         :   The out-of-bounds axis, or a custom exception message string.
             When a custom message is supplied, `ndim` must be omitted (or
             `None`) and `msg_prefix` must be `None`.
 
-        ****ndim****int, optional
+        **ndim**int, optional
         :   The number of array dimensions. Required when `axis` is an int.
 
-        ****msg\_prefix****str, optional
+        **msg\_prefix**str, optional
         :   A prefix prepended to the auto-generated message, separated by
             `": "`.
 
     Attributes:
-    :   ****axis****int or None
+    :   **axis**int or None
         :   The out-of-bounds axis, or `None` for the single-argument form.
 
-        ****ndim****int or None
+        **ndim**int or None
         :   The number of array dimensions, or `None` for the single-argument
             form.
 
-    Notes
+    **Notes**
 
     Added in version 1.22: The `axis` and `ndim` attributes.
 
     The `__slots__` declaration prevents creation of a `__dict__`,
     keeping instances lightweight.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> array_1d = np.arange(10)
@@ -78,7 +77,6 @@ exception scikitplot.exceptions.AxisError(**axis**, **ndim=None**, **msg\_prefix
     Custom error message
 
     ```
-    Go BackOpen In Tab
 
     Annotation:
     :   Unrecognized objtype: `exception`

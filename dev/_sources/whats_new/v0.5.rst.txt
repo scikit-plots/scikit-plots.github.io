@@ -26,9 +26,9 @@ Version 0.5
 
 .. towncrier release notes start
 
-.. _changes_0_5_dev0+git_20261212_a49dcf8:
+.. _changes_0_5_dev0+git_20261222_e66d794:
 
-Version 0.5.dev0+git.20261212.a49dcf8
+Version 0.5.dev0+git.20261222.e66d794
 =====================================
 
 **December 2026**
@@ -442,6 +442,23 @@ scikitplot._build_utils
   unchanged from its ``tools/Makefile`` target. The regex-based
   ``fix_submodule_import.py``, which had no remaining caller, is removed. :pr:`1121`
 
+- |Fix| The build's template scripts ``scikitplot/_build_utils/tempita.py`` and
+  ``cython_generate.py`` require Cython's Tempita and, without Cython, exit
+  with the command to install it. Their fallback to the standalone ``tempita``
+  package never worked when run as a script: it found the sibling
+  ``tempita.py`` instead, and ``cython_generate.py`` died with
+  ``AttributeError``. :pr:`1250`
+
+- |Fix| scikit-plots builds with Meson 1.13. Meson 1.13.0 replaced the decorators
+  ``noKwargs``, ``noPosargs``, ``typed_kwargs`` and ``typed_pos_args`` with one
+  ``TypedArgs``; the vendored ``features`` module imported them, so every
+  build failed at ``import('features')`` with only "This is a Meson bug". The
+  module now takes the four from a small compatibility layer: Meson's own
+  where they exist, otherwise each built on ``TypedArgs``. The supported range
+  is unchanged (``meson>=1.10.0``). The module installer also checks, before
+  copying, that the installed Meson provides what the module imports, and
+  names what is missing otherwise. :pr:`1254`
+
 scikitplot._cli
 ---------------
 
@@ -535,6 +552,480 @@ scikitplot._externals
   generated reStructuredText (a link with ``&`` came out as ``&amp;``);
   templates named ``.html``, ``.htm`` or ``.xml`` are still escaped. :pr:`909`
 
+scikitplot._externals._sphinx_ext._sphinx_ai_assistant
+------------------------------------------------------
+
+- |Feature| One documentation proxy can now use a different AI provider for each site. The
+  site-profile registry declares model endpoints (``endpoints``: address, key
+  variable ``AI_MODEL_TOKEN_*``, live or fixed model list) and each profile
+  lists the ones it uses, in order of preference; ``backend``, ``model-space``
+  and ``huggingface`` are built in. In the shipped profiles
+  sphinx-ai-learn-template uses Nebius Token Factory, then Hugging Face, and
+  the other sites use Hugging Face. ``/health``, ``/`` and
+  ``/v1/resource-capabilities`` list the calling site's models only. :pr:`1280`
+
+- |Enhancement| The AI proxy can read a Path-1 backend's live model list
+  (``BACKEND_MODEL_CATALOG=live``) instead of a fixed ``ALLOWED_MODELS``. The
+  list holds text models only, is capped and refreshed on a schedule, and the
+  proxy fails closed until the first read succeeds. ``nebius`` is a named
+  provider (``BACKEND_RESOURCE_ADAPTER=nebius``) for Nebius Token Factory text,
+  and ``/health`` reports the list's state. :pr:`1190`
+
+- |Enhancement| The AI proxy can generate images through any OpenAI-images-compatible
+  endpoint the operator names (``PROVIDER_ARTIFACT_OUTPUT_ADAPTERS=compatible``
+  with ``PROVIDER_ARTIFACT_IMAGE_URL`` and ``PROVIDER_ARTIFACT_IMAGE_MODEL``),
+  such as another hosted service or a self-deployed model, not only OpenAI. A
+  public URL must be ``https``; a local or intranet one needs
+  ``PROVIDER_ARTIFACT_IMAGE_ALLOW_PRIVATE``. The token stays on the server, a
+  ``url``-only reply is refused, and the backend appears in the generation
+  catalog. :pr:`1192`
+
+- |Enhancement| The shipped ``_sphinx_ai_assistant`` tests skip, with the package named, when
+  an optional dependency of the extension or its proxy (``fastapi``, ``httpx``,
+  ``cryptography``, ``bs4`` and the rest of the ``ai-assistant`` and ``proxy``
+  extras) is not installed, instead of failing collection.
+  ``SKPLT_AI_ASSISTANT_REQUIRE_OPTIONAL=1`` makes a missing one an error again. :pr:`1193`
+
+- |Enhancement| The AI proxy and the Cloudflare worker trust
+  ``https://sphinx-ai-learn-template.readthedocs.io`` by default, so the Learn
+  template's demo site can use the project's shared proxy. A clone of the
+  template on its own domain still runs its own proxy or adds its origin to
+  ``ALLOWED_ORIGINS``. :pr:`1194`
+
+- |Enhancement| The AI proxy has a spend guard. ``PAID_REQUESTS_PER_DAY`` caps, for the
+  whole deployment, the requests that reach a real chat, document, image,
+  audio or video backend; rotating client addresses does not split it, and
+  stub models never count. ``PAID_REQUESTS_REQUIRE_ORIGIN=true`` refuses those
+  requests when they carry no browser ``Origin``. Both are off by default;
+  ``/health`` reports them under ``capabilities.spend_guard``, and the README
+  has a threat-to-setting table for public Spaces. :pr:`1195`
+
+- |Enhancement| Billed backends of the AI proxy are closed unless the owner opens them. In
+  the new default ``PAID_ACCESS_MODE=window`` the proxy starts in standby:
+  requests that would reach a real model are refused before anything is
+  forwarded, while ``stub/...`` models keep working. The owner opens a window
+  of N minutes with ``POST /admin/paid-access`` and the ``PROXY_ADMIN_TOKEN``
+  secret; it closes when the window ends or, with ``PAID_ACCESS_IDLE_MINUTES``,
+  after a stretch without use. ``GET /admin/paid-access`` shows per-operation
+  counts and recent events. Owner attempts are rate limited per address and
+  lock after repeated failures. ``PAID_REQUESTS_REQUIRE_ORIGIN`` now defaults
+  to ``true``. Set ``PAID_ACCESS_MODE=open`` to keep the previous behaviour. :pr:`1196`
+
+- |Enhancement| Opening the AI proxy's Space in a browser now shows a status page instead
+  of raw JSON: each studio's state and whether real models are paused, plus
+  owner controls behind ``PROXY_ADMIN_TOKEN`` to open real models for 15-60
+  minutes, read a risk-coloured settings report (critical, check, note, info,
+  safe) and see usage counts and recent events. Programs still get JSON
+  (``Accept: application/json``, ``/health``, ``/?format=json``). :pr:`1200`
+
+- |Enhancement| While real models are paused, the AI proxy reads at most
+  ``STANDBY_MAX_REQUEST_BYTES`` (1 MiB by default) of a chat request, JSON or
+  multipart, before refusing it; previously a caller could make a paused Space
+  read uploads of up to the normal 1 GiB limit that only a stub could answer. :pr:`1201`
+
+- |Enhancement| The HF Spaces proxy's release gates and CI runners start through one
+  bootstrap, ``python -I _hf_spaces_proxy/gate.py security.<gate>`` (or
+  ``ci.<runner>``; ``--list`` names them). They run as modules of their
+  package and import each other relatively: no gate loads a sibling by file
+  path or edits ``sys.path`` any more, so a sibling cannot run twice under two
+  names and its own import error fails the gate. ``-I`` stays hermetic. Run
+  as a bare file, a gate now stops with an import error. :pr:`1211`
+
+- |Enhancement| The HF Spaces proxy's server is one package, ``_hf_spaces_proxy/_space/``
+  (``_server.py``, ``_utils/``, ``_providers/``, ``_page_feedback/``), started
+  by a thin root ``app.py`` (``uvicorn app:app`` as before). Every server
+  module imports its siblings relatively, so the Space and the tests run the
+  same code under one name and an import error inside a module is no longer
+  replaced by ``No module named '_utils'``. The release evidence now binds
+  every file of that package, not only ``_utils/``. A Space owner uploads
+  ``app.py`` and the whole ``_space/`` folder, removes the old top-level
+  ``_utils/``, ``_providers/`` and ``_page_feedback/`` folders, and rebuilds
+  the image once. :pr:`1213`
+
+- |Enhancement| Six HF Space release gates (``anchor_archive_health``,
+  ``archive_native_status_evidence``, ``continue_archive_merkle_authority``,
+  ``govern_release_history``, ``maintain_release_trust`` and
+  ``verify_archive_merkle_transparency``) now print their verified result as
+  one line of canonical JSON on standard output, instead of computing it and
+  dropping it; logs stay on standard error. A failure, or a result that JSON
+  cannot represent, prints nothing there and exits non-zero. :pr:`1226`
+
+- |Enhancement| The AI proxy reads a site-profile registry (``_space/site_profiles.json``,
+  contract ``proxy.site-profiles.v1``; ``SITE_PROFILES_FILE`` replaces it)
+  that says which documentation site, by its exact origins, may use which
+  capability. A site lists any combination of the features ``assistant``,
+  ``learn`` and ``feedback`` or names its capabilities one by one, and may
+  publish learn content to its own repository and branch. The proxy checks
+  the registry and assigns every route a capability class at startup, and
+  refuses to start when either is wrong; requests are not gated by it yet.
+  ``python -m _space._utils._site_profiles validate|explain|presets`` checks a
+  file before it is deployed. :pr:`1262`
+
+- |Enhancement| The AI proxy's shipped site profile for sphinx-ai-learn-template publishes
+  reviewed AI Learn drafts to that repository (target ``github-template-ai``)
+  as draft pull requests, opened by its new **AI Learn reviewed publication**
+  workflow. A draft changes nothing on the site until a maintainer marks it
+  ready and merges it. The proxy's dispatch credential needs Actions
+  read/write on that repository too. :pr:`1269`
+
+- |Enhancement| The documentation proxy names why a provider refused: no credit left
+  (``UPSTREAM_OUT_OF_CREDIT``) or a model it no longer serves
+  (``UPSTREAM_MODEL_NOT_AVAILABLE``). It remembers such a refusal for five
+  minutes, so the next reader gets the site's next provider and the model list
+  leaves out what cannot answer. The panel's messages say what the reader can
+  do first and what the site's owner can do second.
+  When GitHub refuses to start a site's publication workflow, the reader is
+  told that the draft is unchanged and what the owner must fix, and
+  ``GET /v1/learn`` answers ``ready: false`` with ``destination-refused``. :pr:`1281`
+
+- |Enhancement| A site with several AI providers lets readers choose. ``model@provider`` names
+  both, and ``GET /health`` lists every provider with its state, so one without
+  credit is shown with its reason instead of missing. When a provider refuses
+  without charging anything, the same model is asked at the next one in the same
+  request. A site profile sets the policy in ``models``: ``default``,
+  ``fallback`` and ``reader_chooses_provider``. :pr:`1295`
+
+- |Enhancement| The assistant's model list shows every AI provider of a site and lets the
+  reader choose one. A provider without credit stays in the list with its
+  reason. When a model is refused without a charge, the next model answers the
+  same question about the same page, and the reader is told; before, the
+  question had to be asked twice and the second answer did not know the page.
+  When the reader chose the provider, no other one receives the text. :pr:`1296`
+
+- |Fix| The AI Assistant's redactors (proxy and model logs, the Cloudflare worker,
+  the browser's secret filter and diagnostics) treat GitHub tokens as opaque.
+  The new stateless installation tokens (``ghs_<app id>_<JWT>``, about 520
+  characters) were not redacted, because the patterns expected letters and
+  digits only; a pasted token could reach logs or a model. :pr:`1197`
+
+- |Fix| The HF Spaces proxy's startup error for a Space with no routing path now
+  points to the Space's own ``README.md`` ("How it works - routing decision
+  tree") instead of ``FREE_PROXY_SOLUTIONS.md``, a file no Space has. It uses
+  the README's path numbers (Path 1 ``BACKEND_URL``, Path 2 the model Space,
+  Path 3 ``HF_TOKEN``) and says which values are Secrets and which are
+  Variables. Two dead links in the Space guides are fixed. :pr:`1216`
+
+- |Fix| The HF Spaces proxy's release gates now act on exactly the bytes they
+  verified. Before, 19 gate steps verified an input directory and then read
+  its documents a second time, so a process able to write that directory
+  could swap a file in between and have a gate authorize, anchor, archive or
+  checkpoint documents that were never verified. Each step now verifies and
+  reads one private copy (``security._frozen_input.frozen_copy``: no links,
+  no special files, bounded size), and a test fails if a gate reads a
+  directory again after verifying it. The recovery checkpoint's membership
+  rules now live in one validator used for both the plan and a stored
+  checkpoint. :pr:`1217`
+
+- |Fix| Two HF Spaces proxy release gates (``rebridge_archive_merkle_authority``
+  and ``govern_archive_merkle_log_authority``) import their sibling gates
+  relatively only. Before, they tried ``import <sibling>`` first: with the
+  ``security/`` folder on ``sys.path`` that started running the sibling a
+  second time under its bare name before the retry. The static sweep's
+  ``import-fallback-by-exception`` check now finds an import retried in
+  either order, so this form cannot return. :pr:`1219`
+
+- |Fix| Relative paths read from manifests, archives, patches and storage settings
+  are refused when they name a drive or a root on Windows (``"/x"``,
+  ``"\\x"``, ``"C:x"``), not only when they are absolute on the running
+  platform. This covers the AI Learn materializer and review bundle, the HF
+  Space release gates and the page-feedback storage path, so a path that one
+  machine accepts stays inside its folder on every machine. :pr:`1222`
+
+- |Fix| The HF Spaces proxy's dataset tool, ``python -m _dataset.deduplicate``, prints
+  ASCII help. Its three em dashes came out in the console code page on Windows,
+  and the test that reads the help failed there: the bytes were not the UTF-8
+  it decoded. :pr:`1241`
+
+- |Fix| The HF Spaces proxy's release gates walk folders in sorted order, so they
+  record and hash the same lists on every machine. Before,
+  ``security.seal_release_governance`` recorded its archive hashes, and several
+  gates built the input lists they hash, in the order the file system listed
+  the files. :pr:`1242`
+
+- |Fix| The AI proxy sends an AI Learn publication to the calling site's own target
+  instead of one global repository: the request's site profile names a
+  publication target (``github-learn-ai`` for scikit-plots/learn, the new
+  ``github-template-ai`` for scikit-plots/sphinx-ai-learn-template, whose pull
+  requests are drafts), optionally with its own ``repository`` and ``branch``.
+  A site whose publication is off, or a request from no configured site, is
+  refused and dispatches nothing, so a template draft can no longer open a
+  pull request in scikit-plots/learn. :pr:`1268`
+
+- |Fix| The AI proxy's shipped site profile for https://scikit-plots.github.io
+  enables only the AI Assistant and feedback, which is all that site loads. It
+  no longer enables AI Learn, so the API documentation's origin cannot send
+  AI Learn publications to scikit-plots/learn. :pr:`1270`
+
+- |Fix| Hugging Face models are checked against the provider's own live list, so a
+  retired one disappears instead of failing every request. The default models
+  are updated; ``Qwen/Qwen2.5-Coder-7B-Instruct`` is no longer served there. :pr:`1281`
+
+- |Fix| The assistant removes a whole private key from a page before sending it. It
+  removed only the ``BEGIN`` line and reported the key as removed. It also
+  recognizes current key formats of OpenAI, GitHub, GitLab, Stripe, npm, PyPI,
+  Slack, Google and AWS, removes text hidden in invisible Unicode tags and
+  tells the reader about it, and no longer treats ``/\host`` as a link inside
+  the site. The log filters of the proxy, the model Space and the Cloudflare
+  worker follow the same rules.
+  Code blocks are copied and sent exactly as written: ``plot_roc`` no longer
+  becomes ``plot\_roc``, which also hid keys from these rules. The language of
+  a block is kept, and the feedback widget is not part of a copied page. :pr:`1285`
+
+- |Fix| The chat panel asks the site's AI proxy which models can answer now. A model
+  that its provider retired is shown as "not available now" and is no longer
+  used for a new reader's first question; models that only the proxy knows are
+  offered after the configured ones. After a refusal the panel asks again and
+  says which model it uses next. ``ai_assistant_panel_model_discovery = False``
+  turns this off. :pr:`1286`
+
+- |Fix| The AI proxy says why a provider refused, in words and on every route: no
+  credit left, a key that is not accepted, a model that is no longer served, or
+  a provider that is busy. AI Learn and other clients showed "The upstream AI
+  provider rejected the resource request." for all of them. :pr:`1287`
+
+- |Fix| The Markdown file next to every page (``page.md``, listed in ``llms.txt``)
+  holds the page's content only. It had permalink marks, menus, buttons and
+  hidden data in it, bold text with four stars, and no videos, because it was
+  not made by the same rules as "Copy page". :pr:`1288`
+
+- |Fix| The Assistant no longer asks "Possible personal information: IP address" for
+  addresses that name nobody: ``127.0.0.1``, ``0.0.0.0``, netmasks and the
+  ranges reserved for examples. :pr:`1289`
+
+- |Fix| The AI proxy answers the test models "slow" and "error 503" of the chat panel.
+  It refused both as unknown, because their names carry an argument. :pr:`1290`
+
+- |Fix| "Stop" in the chat panel ends the answer again. It had failed before it could
+  end the request, so the answer ran on and was paid for. The ZIP editor with
+  pictures or sound in the archive, five messages of the feedback centre and the
+  bookmark, and the menu below an answer on a short panel failed for the same
+  reason: a name that does not exist. :pr:`1291`
+
+- |Fix| A site that lists its AI providers starts with the first one that can answer.
+  The proxy's ``DEFAULT_MODEL`` overrode that order, so readers got the slowest
+  provider although a faster one came first. It is now the default only of
+  sites without an order of their own. :pr:`1298`
+
+- |API| The HF Spaces proxy's dataset tool and its guides now live in one
+  ``dataset`` folder. Run the tool from the Space root as
+  ``python -m _dataset.deduplicate`` (it was ``deduplicate_dataset.py``; the
+  options are unchanged). It no longer runs without its record schema,
+  share-page sanitizer or log redactor: before, a missing one was skipped
+  silently, so rows went unnormalized, page URLs unsanitized and
+  credential-like strings unredacted in the log. The guides are named by
+  task, ``_dataset/storage.md`` (was ``DATASET_COLLECTION_GUIDANCE.md``),
+  ``_dataset/contributions.md`` (was ``DATASET_CONTRIBUTION_GUIDE.md``) and
+  ``_dataset/feedback-review.md`` (was ``FEEDBACK_REVIEW_GUIDE.md``), and
+  ``_dataset/README.md`` says which to read for which job. The Space image
+  copies ``_dataset/`` beside ``app.py`` and ``_space/``, and the release
+  evidence binds every file of both packages. :pr:`1233`
+
+- |API| ``GET /v1/learn`` now answers for the calling site with
+  ``learn.publication-capability.v2`` (``site_id``, ``enabled``, ``target``,
+  ``draft_pull_requests``, or ``reason`` when the site cannot publish).
+  Publication receipts keep ``learn.publication-receipt.v1`` and add
+  ``site_id``, ``target`` and ``draft_pull_requests``. The proxy variables
+  ``AI_LEARN_GITHUB_REPOSITORY``, ``AI_LEARN_GITHUB_DEFAULT_BRANCH``,
+  ``AI_LEARN_GITHUB_WORKFLOW`` and ``AI_LEARN_CANONICAL_PREFIX`` are removed;
+  if one is still set the proxy refuses to start
+  (``[AI_LEARN_DESTINATION_ENV_REMOVED]``). Set ``repository``/``branch`` in a
+  site profile's ``learn_publication`` instead. :pr:`1268`
+
+- |API| Each operation of the documentation proxy has one address. Removed, with no
+  redirect: ``POST /`` (use ``POST /v1/chat/completions``),
+  ``/v1/image-generations``, ``/v1/audio-generations``,
+  ``/v1/video-generations`` and ``/v1/document-generations`` with their
+  sub-routes (use ``/v1/image``, ``/v1/audio``, ``/v1/video`` and
+  ``/v1/document``), and ``/v1/learn-publication`` (use ``/v1/learn``).
+  ``/openapi.json`` is no longer served. The audio, video and document
+  capability sections no longer carry ``legacy_endpoint``. :pr:`1277`
+
+- |API| The proxy's ``BACKEND_URL`` is now the default for sites whose profile lists
+  no ``endpoints``. It no longer replaces the provider of the sites that do,
+  which includes the three shipped profiles. :pr:`1280`
+
+- |API| The proxy error code ``UPSTREAM_MODEL_OR_ROUTE_NOT_FOUND`` is replaced by
+  ``UPSTREAM_MODEL_NOT_AVAILABLE``. :pr:`1281`
+
+- The ``_sphinx_ai_assistant`` test helper ``SKILL_ROOT`` points at the
+  development skill's current folder in the ``scikitplot-dev`` plugin, and a
+  test checks that every repository path the helper exports exists. :pr:`1202`
+
+- The live Redis cluster test's worker processes start outside the checkout
+  and report which files they imported; the test fails when a worker ran
+  another copy of the code (an installed scikit-plots) instead of the code
+  under test. A new test checks this without Redis. :pr:`1206`
+
+- The ``_sphinx_ai_assistant`` maintenance to-do list ticks the R173T4 items
+  that checkpoints R173T7 and R173T9 completed (the v2 sender, the context
+  receipt and the retry wording); "Edit & branch" stays open on its pending
+  decision. :pr:`1207`
+
+- The HF Spaces proxy's release-gate guides (the 24 files formerly in
+  ``_hf_spaces_proxy/security/`` and ``ci/README.md``) are maintainer
+  documents and no longer ship in the wheel. They live in
+  ``maintenances/_externals/_sphinx_ext/_sphinx_ai_assistant/_hf_spaces_proxy/``,
+  where ``security/README.md`` maps every gate that ``gate.py --list`` prints
+  to its guide and holds the Run 148-170 history that both READMEs repeated.
+  The gates themselves, their policy and SBOM files are unchanged. :pr:`1214`
+
+- The HF Spaces proxy's release gates (``security/`` and ``ci/``) now find
+  the files the Space runs through the ``_space`` package, by one helper,
+  ``security/_runtime.py``, instead of each gate walking up from its own
+  file. The gates check the same folders and give the same digests as
+  before; this is the first step to keeping the release tooling out of the
+  folder the Space ships. A test fails if a gate walks up from its own path
+  again, and the supply-chain test now runs the gate the documented way,
+  ``python -I gate.py security.verify_supply_chain``. :pr:`1236`
+
+- The HF Spaces proxy's release-gate bootstrap moved out of the proxy folder
+  into the maintenance plane. Run a gate from a source checkout as
+  ``python -I maintenances/_externals/_sphinx_ext/_sphinx_ai_assistant/_hf_spaces_proxy/gate.py security.<gate>``
+  (it was ``_hf_spaces_proxy/gate.py``; gates, options, exit codes and output
+  are unchanged). It joins the runtime proxy folder and its maintenance mirror
+  into one package and refuses a module that exists in both, so the gates can
+  move out of the shipped folder one step at a time. The proxy folder no
+  longer has a ``gate.py``. :pr:`1239`
+
+- The HF Spaces proxy's release tooling no longer ships in the library or in
+  the proxy folder an operator uploads. The release gates (``security/``), the
+  live Redis chaos runner (``ci/``) and ``docker-compose.hardened.reference.yml``
+  moved to ``maintenances/_externals/_sphinx_ext/_sphinx_ai_assistant/_hf_spaces_proxy/``
+  beside their guides, and run from a source checkout as before through that
+  folder's ``gate.py``; install its ``requirements.txt`` first. Gates, options,
+  exit codes, output and the runtime digests are unchanged. The proxy folder
+  holds the deploy unit only. :pr:`1240`
+
+- The local development proxy no longer ships inside the package: the copy at
+  ``scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/dev_proxy.py`` was a
+  stale duplicate of
+  ``maintenances/_externals/_sphinx_ext/_sphinx_ai_assistant/_maintenance/tools/dev_proxy.py``,
+  which the documentation already names. That copy now also loads without
+  ``HF_TOKEN``; only starting the server needs it. :pr:`1248`
+
+- First-time Space owners have a five-step guide to owner control in the AI
+  proxy's README (make a token, add it as a Space *secret*, restart, check,
+  keep it), with a table from each ``/admin/paid-access`` answer to its fix.
+  ``_maintenance/tools/space_owner.py`` makes a token that passes the
+  proxy's own rule (``new``) and walks the same checks against a Space
+  (``check``), taking the token from the environment only and never
+  printing it. :pr:`1265`
+
+scikitplot._externals._sphinx_ext._sphinx_ai_learn
+--------------------------------------------------
+
+- |Feature| ``ai_learn_runtime = "endpoint"`` lets a site that uses AI Learn without the
+  AI Assistant send its studios' requests to one AI proxy, named by
+  ``ai_learn_endpoint = {"base": ..., "models": [...], "stub_models": True}``.
+  The studios list the site's models, or else the text models the proxy
+  advertises, plus its stub models. Provider keys stay on the proxy: the
+  build refuses a base URL with credentials or a query string, and any
+  setting named like a credential. :pr:`1187`
+
+- |Feature| The ``ai-learn-models`` directive puts a site's models and endpoints on a
+  page. At build time it lists the runtime, the proxy or endpoint profiles,
+  the models and whether stub (test) models are offered. In the browser it
+  adds the proxy's live generation catalog, with test backends marked. :pr:`1188`
+
+- |Enhancement| The AI Learn whiteboard, audio, document and video studios share one
+  capability reader: one request per proxy for the whole page instead of one
+  per studio. The image and audio renderer, and the test state of audio and
+  video, follow the proxy's generation catalog, so every studio reports the
+  same availability for the same deployment. :pr:`1189`
+
+- |Enhancement| The Topic / Source / URL / Prompt tabs of every AI Learn studio show
+  whether each is ready. A tab that is required and empty is red with a
+  "!", a URL that is not a public HTTPS address is red too, a tab that is
+  one of a group where one is needed (Topic, Source or Prompt, or a brief,
+  on a new Topic, Open Problem, Skill or Topic Prompt) has a dashed amber
+  border, and a filled-in tab is green with a check or a count. The
+  summary line names what is still needed, and screen readers hear each
+  tab's state. The record studios now check URLs with the same rule as the
+  other studios, so a site whose name starts with ``fc`` or ``fd``
+  (``fdic.gov``) is no longer refused as a private address. :pr:`1230`
+
+- |Enhancement| Publishing an AI Learn draft never duplicates a subject: a draft of a record
+  that already exists (same kind, and the same source URL or the same full
+  title, compared in any script without case or punctuation) is published as new
+  generations of that record's sections, kept beside the accepted ones;
+  ``as_new_record: true`` asks for a separate record. A draft made from an older
+  catalog is planned against the current one and fails only on a real conflict
+  (a context record that no longer exists, a taken explicit ID), so contributors
+  publishing to one subject or to different ones no longer invalidate each
+  other. The review bundle records the decision (``review``: identity, the
+  revision generated against, whether the catalog moved). :pr:`1266`
+
+- |Enhancement| AI Learn can say what changed in the catalog since a draft was generated:
+  ``_publication_drift_cli`` finds the commit whose content has the draft's
+  revision (from git objects, without a checkout) and lists the records and
+  sections added, changed or deleted since, as a pull request section or JSON.
+  An unknown revision is reported, never guessed. The new
+  ``content_revision`` gives the revision of any set of JSON files with the
+  loader's own parsing and hashing. :pr:`1271`
+
+- |Enhancement| The AI Learn studios show live status. All nine say whether they run online,
+  locally, offline, or against a service that does not answer. The Topic,
+  Source, Open Problem, Skill and Topic Prompt studios also show whether the
+  selected model can write a draft and which repository a reviewed draft goes
+  to, and whether as a draft pull request. When the AI service says the site
+  cannot publish, the publish button is disabled with the reason; before
+  sending, the question names the repository. When a provider cannot
+  answer or GitHub refuses a publication, the status says why and who can fix
+  it, and the button is not offered again. :pr:`1283`
+
+- |Enhancement| The AI Learn studios list the models of every AI provider of a site by name,
+  start with the one the proxy recommends instead of the first in the alphabet,
+  and keep a provider without credit in the list with its reason. When a model
+  is refused without a charge, the next one writes the draft and the studio
+  says so; a provider that the reader chose is never replaced. :pr:`1297`
+
+- |Fix| With the ``endpoint`` runtime and an empty ``models`` list, the Learn
+  studios now list the proxy's live models. The runtime read the generation
+  catalog from the top of the proxy's status document instead of under
+  ``capabilities``, so only the stub models were offered. :pr:`1198`
+
+- |Fix| The Learn studios' shared model picker enables when its authority's models
+  arrive. With the endpoint runtime, the proxy's models are discovered after
+  the page loads, but the picker decided once, at load time, that there was
+  nothing to choose, and both buttons stayed disabled. Without a Model
+  Configuration dialog the main button now opens the quick model menu, and
+  the status line says when no models are listed yet. :pr:`1205`
+
+- |Fix| AI Learn pages may list an external ``https://`` link in ``children`` and in
+  a design-grid card's toctree; Sphinx shows it as an external toctree entry.
+  Before, any such entry stopped materialization with "contains an unsafe
+  docname" and, with it, the whole documentation build. A link is accepted
+  only as written: ``https``, a lower-case DNS host, an optional port, no
+  user information, URL characters without whitespace, angle brackets,
+  backticks, quotes or backslashes, and at most 2048 characters, so it stays
+  one entry of the generated toctree. :pr:`1221`
+
+- |Fix| The "Advanced ... options" section of every AI Learn studio shows a
+  chevron again (right when closed, down when open). Its flex layout had
+  removed the browser's disclosure triangle, so the section did not look
+  expandable. A test now checks that every AI Learn summary whose layout
+  removes that triangle draws its own marker. :pr:`1229`
+
+- |Fix| The AI Learn studios use a URL from the published catalog or from the
+  proxy's answer only when it is ``http:`` or ``https:``: the whiteboard image,
+  the audio player, the video link and the video studio's thumbnail and
+  "Open video" link used it unchecked, so a ``javascript:`` URL would have run
+  when clicked. The explorer's "load more" resolves the links and images of a
+  fetched page the same way and drops the rest. A malformed video URL no
+  longer stops the subject from rendering. A test lists every ``href`` and
+  ``src`` assignment in the studio scripts with the reason it is safe, so a new
+  one is reviewed before it ships. :pr:`1260`
+
+- |Fix| The Whiteboard studio no longer stops at "Checking" on every page with an AI
+  endpoint, and the Video studio works with ``ai_learn_runtime = "endpoint"``.
+  The Audio, Document and Video studios no longer show generation as ready
+  when the service does not answer, and the Audio, Document and Whiteboard
+  studios no longer claim a publishing step they do not have. :pr:`1283`
+
+- |Fix| A draft or a comment that holds a key or a token is not published. The AI
+  proxy refuses it with 422, and the publication workflow and the command line
+  tools check again. :pr:`1294`
+
 scikitplot._externals._sphinx_ext._sphinx_feedback
 --------------------------------------------------
 
@@ -551,6 +1042,36 @@ scikitplot._externals._sphinx_ext._sphinx_feedback
   shape. A server whose certificate comes from a private CA is trusted through
   ``SSL_CERT_FILE``; verification is never disabled. :pr:`909`
 
+- |Feature| The page-feedback service stores each event where a route table
+  (``FEEDBACK_ROUTES_FILE``, contract ``page.feedback-routes.v1``) says for
+  its site and docs channel: a repository, branch, database or folder may use
+  ``{site_id}`` and ``{channel}``. A site or channel with no route is refused
+  with ``route_not_found`` instead of being stored somewhere by default. The
+  Scikit-Plots proxy now sends feedback on ``scikit-plots.github.io`` to
+  ``scikit-plots/scikit-plots`` and feedback on the Learn site to
+  ``scikit-plots/learn``, each under ``docs/source/_feedback/<channel>``. :pr:`1223`
+
+- |Feature| Page-feedback counters are counted at build time from the reviewed event
+  files that a storage route writes into the documentation source
+  (``feedback_events_dir``, for example ``"_feedback/{channel}"``), so a
+  merged review shows up in the next build with nothing to regenerate. An
+  incremental build rewrites the pages whose count changed. This replaces
+  ``feedback_aggregate_file`` and the ``page.feedback-aggregate.v4`` snapshot,
+  which are removed with the packaged snapshot; the ``aggregate`` command is
+  replaced by ``export``, which writes SQLite or other stores into the same
+  event-file layout. :pr:`1224`
+
+- |Fix| The page feedback widget no longer locks after a failed submission. The
+  reader can try again, choose another answer or decide not to send, also
+  after a reload, and one reader is still counted once: every answer given
+  while the outcome is unknown uses the same id. Messages are in plain words,
+  and a page without ``https``, where feedback cannot be sent, says so. :pr:`1284`
+
+- |Fix| A comment or a public credit that holds a key or a token is refused with 422
+  before it is stored, because comments become public pull requests. The reader
+  is told what kind it looks like and keeps the text. Contributed conversations
+  and reviews of answers are checked in the same way. :pr:`1294`
+
 scikitplot._externals._sphinx_ext._sphinx_gallery_grid
 ------------------------------------------------------
 
@@ -558,6 +1079,16 @@ scikitplot._externals._sphinx_ext._sphinx_gallery_grid
   ``design.card_legacy`` warning on Sphinx Design 0.8 and newer: the header
   is written as a ``card-header`` directive there, and with the ``^^^``
   separator on older versions. :pr:`928`
+
+scikitplot._externals._sphinx_ext._sphinxcontrib_youtube
+--------------------------------------------------------
+
+- |Fix| The video directive's HTML visitor ``visit_video_node_html`` now uses a
+  ``platform_url_privacy`` passed to it; the value was overwritten by the
+  node's before use (inherited from sphinxcontrib-youtube 1.4.1), so the
+  argument had no effect. ``additional_attr`` defaults to ``None`` instead of
+  a shared ``{}`` and refuses a value that is not a mapping. The built pages
+  are unchanged: no caller passes a privacy URL. :pr:`1253`
 
 scikitplot._ipymagic
 --------------------
@@ -699,6 +1230,17 @@ scikitplot.annoy
   were all ``xfail``, which hid that ``test_lastfm_angular`` builds a
   65-dimensional index from 64-dimensional rows; it is now a strict
   ``xfail`` on that ``ValueError``. :pr:`865`
+
+scikitplot.api
+--------------
+
+- |Fix| :func:`~scikitplot.api.decomposition.plot_pca_2d_projection` no longer shares
+  one ``dimensions`` list between calls: the default is ``None`` (the first two
+  components, as before) and every call builds its own list. ``dimensions`` is
+  now documented and checked up front: anything other than two integer indices
+  in range raises ``TypeError`` or ``ValueError`` before plotting, and a
+  negative index labels its axis with the component it plots (``-1`` was
+  labelled "Component 0"). :pr:`1245`
 
 scikitplot.cexternals
 ---------------------
@@ -1599,6 +2141,44 @@ scikitplot.corpus
   the partial ``scikit-plots-corpus`` test run reports a test that needs
   the absent part as skipped rather than failed. :pr:`1007`
 
+- |Fix| :class:`~scikitplot.corpus.ZipReader` extracts every member before it
+  reads any, as :class:`~scikitplot.corpus.TarReader` does, so a video or
+  audio member finds the subtitle or transcript file stored beside it
+  (``clip.mp4`` with ``clip.srt``). The same files now give the same chunks
+  from a folder, a zip or a tar. As in a tar, a zip keeps the last copy of
+  each name (letter case ignored) and counts the others as ``"duplicate"``,
+  and with ``on_text_limit="truncate"`` the members left out by the
+  extraction budget are counted as ``"over-budget"``. :pr:`1228`
+
+- |Fix| The four HTML readers, :class:`~scikitplot.corpus.HTMLReader`,
+  :class:`~scikitplot.corpus.WebReader`,
+  :class:`~scikitplot.corpus.MHTMLReader` and
+  :class:`~scikitplot.corpus.CHMReader`, now derive from one HTML page
+  family that checks ``extract_tags`` and decodes pages by one rule.
+  ``extract_tags`` used to fail silently: a single string such as
+  ``"div"`` was read letter by letter, ``["P"]`` matched nothing because
+  the parser lowercases names, ``["script"]`` matched nothing because
+  scripts are removed first, and ``[]`` meant the default set. A string or
+  a non-string item now raises ``TypeError``; an empty list, a name that is
+  not an element name, or ``script``, ``style`` or ``noscript`` raises
+  ``ValueError``; names are lowercased. Pages read as before. :pr:`1231`
+
+- |Fix| The default reader filter keeps short timed text: a subtitle cue or a
+  transcript segment such as ``Yes.`` is kept when it is not blank, as code
+  is. Before, :class:`~scikitplot.corpus.CodeAwareFilter` judged it as
+  prose and dropped every document under the minimum word count, so a
+  subtitle file of short cues gave no documents at all, also inside an
+  archive. :pr:`1251`
+
+- |Fix| :class:`~scikitplot.corpus.DefaultFilter` counts ``min_chars`` in
+  non-whitespace characters, as its parameter was documented: spaces, tabs
+  and line breaks inside the text no longer count as content. Short fragments
+  padded with whitespace are now dropped (``"p. 56, 57."`` has 8 content
+  characters, below the default 10); on the project's own documentation this
+  drops 2 of 9,844 paragraphs and 70 of 28,923 lines (fragments such as
+  ``$ git push``) and keeps nothing it dropped before. ``min_words`` and
+  ``min_chars`` must be ints: a float or a bool raises ``TypeError``. :pr:`1256`
+
 - |API| ``TextReader(encoding=...)`` is a policy, and chardet is no longer
   consulted unless asked for. ``None`` detects by fixed rules, the same on
   every machine; a codec name decodes strictly; a list of codecs takes the
@@ -1635,6 +2215,13 @@ scikitplot.corpus
 - The backend-policy gallery example reads the two MP3 recordings bundled
   under ``data/`` instead of an empty file, which the reader now refuses;
   the refusal is shown as its own edge case. :pr:`990`
+
+- The examples in the ``scikitplot.corpus`` base module's docstrings run as
+  written: they import what they use and write the small files they read,
+  and the network-only ones are marked to skip. A new test runs the examples
+  of every corpus module that passes (48 modules) so they cannot drift again;
+  the 47 modules whose examples do not run yet are listed and fixed in later
+  changes. :pr:`1258`
 
 scikitplot.datasets
 -------------------
@@ -1711,6 +2298,11 @@ scikitplot.decile
   vendored seaborn copy, and importing that copy needs the installed
   ``seaborn`` package, which only the ``core`` extra declares. The helper now
   lives in ``kds``. :pr:`1064`
+
+- |Fix| ``ModelPlotPy.plotting_scope`` no longer shares its ``select_model_label``,
+  ``select_dataset_label`` and ``select_targetclass`` list defaults between
+  calls: they default to ``None``, which, like an empty list, lets the scope
+  choose. Results are unchanged. :pr:`1247`
 
 scikitplot.externals._seaborn
 -----------------------------
@@ -2396,6 +2988,15 @@ libs/annoy
   on every CPU. ``SIMD_BACKEND`` reports ``"lanes"``. Results can differ from
   before in the last bits (a different summation order). :pr:`1142`
 
+libs/sphinx-ext
+---------------
+
+- The ``proxy`` extra of ``scikit-plots-sphinx-ext`` no longer installs
+  ``cryptography`` or ``tomli``: only the HF Spaces proxy's release tooling used
+  them, and that tooling no longer ships in the distribution. Install
+  ``maintenances/_externals/_sphinx_ext/_sphinx_ai_assistant/_hf_spaces_proxy/requirements.txt``
+  from a source checkout to run the release gates. :pr:`1240`
+
 tools (top-level)
 -----------------
 
@@ -2406,6 +3007,64 @@ tools (top-level)
   ``before`` and ``workflow`` filters. It is a dry run unless asked to
   delete, never deletes a running run or itself, and deletes nothing more
   when run again. :pr:`937`
+
+- ``tools/maint_tools/submodule_check.py standin --checkout`` links the
+  repository folders beside the package (``maintenances``, ``libs``,
+  ``plugins``, ``docs``, ``tools``) into the stand-in, so tests that read the
+  checkout run instead of skipping themselves. The folders are symlinked, not
+  copied, and a rebuild unlinks them without touching the originals. :pr:`1238`
+
+- Removed superseded copies: ``tools/cython/cython_generate_v1.py``,
+  ``_v2.py``, ``_v3.py`` and ``test_template.py`` (the generator is
+  ``scikitplot/_build_utils/cython_generate.py``, which the build and its
+  maintenance contract use), and ``tools/circle/.circleci/_backup/config.yml``
+  (CircleCI reads the repository's ``.circleci/``). Nothing referenced them; the
+  ``tools/cython`` changelog section went with the folder. :pr:`1249`
+
+tools/ci
+--------
+
+- |Fix| **CD 📚 Docs stack** can deploy the AI proxy Space again: the called Space
+  deploy workflow declares ``HF_SPACE_TOKEN`` and the docs stack passes it by
+  name, so the ``hf-space`` environment's token reaches the upload. Before, the
+  called run saw no token and stopped before uploading. :pr:`1273`
+
+- New workflow ``pr_check_meson_sweep.yml`` builds a small project that uses
+  the vendored ``features`` Meson module with Meson 1.10, 1.12 and the newest
+  release, on one Linux runner: on changes to the module, its installer, the
+  CPU-feature build files or the build requirements, and weekly, so a Meson
+  release that changes the internals the module uses fails this job before it
+  fails every build (as Meson 1.13.0 did). ``meson_features_sweep.py`` accepts
+  ``--meson latest``. :pr:`1255`
+
+- The AI proxy deploys to its Hugging Face Space in one click: the manual
+  workflow ``CD 🤗 HF Space proxy`` (``ci_hf_space_deploy.yml``), run from
+  ``main``, verifies that commit on the Space's Python with its hash-locked
+  dependencies (site profiles, a server import that runs every startup check,
+  the supply-chain gate), and builds a reproducible deploy unit. With
+  ``deploy`` set, a second job that runs no repository code uploads exactly
+  that unit from the protected ``hf-space`` environment and waits until the
+  Space serves the new build and answers ``/health``. The default is a dry run. :pr:`1263`
+
+- One workflow connects the docs stack: ``CD 📚 Docs stack``
+  (``ci_docs_stack.yml``) reports where learn, sphinx-ai-learn-template and the
+  Hugging Face Space stand against a scikit-plots commit (daily, and on
+  demand), asks learn and the template to re-vendor that commit through their
+  own one-click workflows (on demand, or on every extension change when
+  ``DOCS_STACK_AUTO_PROPOSE`` is ``true``), and deploys the Space only when
+  both already run the same extensions. ``tools/maint_tools/docs_stack_status.py``
+  prints the same table from any checkout: a target behind ``main`` still
+  counts as current when nothing it copies changed. :pr:`1264`
+
+- The coverage workflow's report job does no work after a cancelled run: it
+  still runs and fails the required check, but no longer downloads, combines
+  or analyses partial data. Failed or timed-out shards are still combined and
+  analysed, and Codecov still receives only complete, successful runs. :pr:`1274`
+
+- Removed the unused copy of scikit-plots/learn's AI Learn publication
+  workflow, its two helper scripts, and the extension tests that pinned that
+  workflow's text. Each site repository (learn, sphinx-ai-learn-template)
+  owns and tests its own publication workflow. :pr:`1275`
 
 tools/citation
 --------------
@@ -2447,6 +3106,61 @@ tools/maint_tools
   25 KB, a source and a non-future check date on every fact, no credential
   shapes), so the rules cannot drift into prose only. :pr:`945`
 
+- |Enhancement| ``tools/maint_tools/submodule_check.py`` refuses up front, naming
+  ``--python`` (or ``--run``), a ``mutate``, ``standin --run`` or ``lanes --run``
+  whose tests import ``scikitplot`` under an interpreter that has scikit-plots
+  installed in editable mode. Before, the editable import hook claimed
+  ``scikitplot`` ahead of the copy: the baseline failed with an import-path
+  mismatch, or the checkout was tested while every mutation survived. :pr:`1203`
+
+- |Enhancement| ``tools/maint_tools/submodule_check.py`` package specs take ``test_paths``
+  (relative to ``scikitplot/<package>``, default ``["tests"]``) and
+  ``standin --run`` takes ``--tests``, so a package whose tests sit deeper,
+  such as ``_externals``, can run in a stand-in. A test path missing from the
+  stand-in is an error instead of an empty or wrong run. :pr:`1204`
+
+- |Enhancement| ``tools/maint_tools/generate_pr_labeler.py`` reads ``transient_satellites``
+  from the labeler policy: satellite folders that come and go with records
+  (the ledger notes under ``upcoming_changes/``) are labelled for every owner,
+  so opening an owner's first note or closing its last no longer makes
+  ``.github/labeler-by-module.yml`` stale and fails the labeler check. :pr:`1209`
+
+- |Enhancement| New ``tools/maint_tools/check_submodule_layout.py`` (engineering Rule 178):
+  every ``scikitplot`` submodule has its ``__init__.py``, a README, a
+  ``tests/`` package with ``test___init__.py`` and one ``test_<file>.py`` per
+  source file. Today's breaks are listed in
+  ``tools/maint_tools/submodule_layout_policy.json`` and only shrink; CI fails
+  on a new one. :pr:`1212`
+
+- |Enhancement| Parallel sessions (several chats or accounts) now work from one plan and
+  one explicit claim. ``next_challenges.py`` honours a ``Claims:`` block in a
+  pull request body: it claims exactly the notes listed (``Claims: none``
+  claims nothing), so follow-ups and references elsewhere in the body no
+  longer hide a note from the other sessions; a body without the block keeps
+  the older rule. Rule 179, ``.claude/rules/parallel-sessions.md`` and
+  section 9 of ``.claude/new-chat-template.md`` describe how sessions pick,
+  claim, hand over through the tree and review each other's work. :pr:`1219`
+
+- |Enhancement| ``tools/maint_tools/submodule_check.py standin --checkout`` links the
+  repository folders beside the package (``maintenances``, ``libs``,
+  ``plugins``, ``docs``, ``tools``) into the stand-in, so tests that read the
+  checkout run instead of skipping themselves. The folders are symlinked, not
+  copied, and a rebuild unlinks them without touching the originals. :pr:`1238`
+
+- |Enhancement| ``tools/maint_tools/submodule_check.py mutate`` reports how many tests its
+  unmutated baseline skipped (``baseline_skipped`` with ``--json``), and when a
+  mutant survives while tests were skipped, it says that a survivor may be one
+  only a skipped test kills: rerun with a ``--python`` that has the suite's
+  optional dependencies before calling the test weak. :pr:`1244`
+
+- |Enhancement| ``tools/maint_tools/submodule_check.py mutate`` can mutation-test code that
+  needs compiled extensions (most of ``scikitplot``), which a checkout copy or a
+  stand-in does not have: a ``tests`` spec with ``"against": "installed"`` edits
+  the files of a regular install and runs the installed tests. Every named file
+  must first match the checkout byte for byte, or the run stops and asks for a
+  rebuild; each mutated file is restored, and no bytecode is written into the
+  install. :pr:`1246`
+
 - |Fix| ``tools/maint_tools/generate_usage_skills.py`` loads its renderer
   (``scikitplot/_api_listing.py``) from its own checkout by file path instead
   of importing an installed scikit-plots, so its golden tests run on every
@@ -2478,6 +3192,23 @@ tools/maint_tools
   two differ. The example name in each skill is now the first one with a
   call signature, so every command in every skill runs as written (before,
   eight skills named a constant or a compiled class). :pr:`943`
+
+- ``ledger_notes.py`` gains the ``ext-generic`` probe: it holds while a file
+  extension is unregistered or read only by a named generic reader (such as
+  ``CodeReader``), so a note about a missing format reader stays honest after
+  the extension is registered to the generic one. ``snapshot`` now also writes
+  ``readers.json`` (extension to reader class). The capability-review catalog
+  uses it for LaTeX and BibTeX, and two word-match probes that a CHM docstring
+  and ``NotebookReader`` set off now test for the gap itself. :pr:`1252`
+
+- New ``doctest_ratchet.py`` runs the docstring examples of every first-party
+  module, offline and each in a fresh temporary folder, and fails when a
+  module has more failing examples than ``doctest_baseline.json`` allows: a
+  regression, or a new module whose examples do not run. CI runs it in the
+  test job (pull requests: the changed submodules; main and weekly: all).
+  The baseline starts at 153 modules (755 failing examples) and only shrinks;
+  ``write`` lowers it after a fix. It replaces the corpus-only lists of
+  PR 1258. :pr:`1259`
 
 .. rubric:: Code and documentation contributors
 

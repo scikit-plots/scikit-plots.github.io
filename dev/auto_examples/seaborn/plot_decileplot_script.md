@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-seaborn-plot-decileplot-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_decileplot\_script with examples[#](#plot-decileplot-script-with-examples "Link to this heading")
+# plot\_decileplot\_script with examples
 
 An example showing the [`decileplot`](../../modules/generated/scikitplot.seaborn.decileplot.html#scikitplot.seaborn.decileplot "scikitplot.seaborn.decileplot") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -311,9 +311,9 @@ p = sp.decileplot(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 3.108 seconds)
+**Total running time of the script:** (0 minutes 3.108 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo23.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/seaborn/plot_decileplot_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo23.svg)](../../lite/lab/index.html?path=auto_examples/seaborn/plot_decileplot_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo24.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/seaborn/plot_decileplot_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo24.svg)](../../lite/lab/index.html?path=auto_examples/seaborn/plot_decileplot_script.ipynb)
 
 [`Download Jupyter notebook: plot_decileplot_script.ipynb`](../../_downloads/340d1be8e74b90f18131d89680f5492b/plot_decileplot_script.ipynb)
 
@@ -321,7 +321,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_decileplot_script.zip`](../../_downloads/281c4ce783b5e6a9c3377d77c5a606cd/plot_decileplot_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_aucplot_script_thumb.png)
 

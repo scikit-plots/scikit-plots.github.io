@@ -1,23 +1,23 @@
-# plot\_waveform[#](#plot-waveform "Link to this heading")
+# plot\_waveform
 
-scikitplot.experimental.\_doremi.plot\_waveform(**data**, **sample\_rate=None**, **normalize=False**, **title='Audio Waveform (Normalized 440Hz Tone)'**, **figsize=(10, 4)**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/experimental/_doremi/waveform_viz.py#L23)[#](#scikitplot.experimental._doremi.plot_waveform "Link to this definition")
+scikitplot.experimental.\_doremi.plot\_waveform(*data*, *sample\_rate=None*, *normalize=False*, *title='Audio Waveform (Normalized 440Hz Tone)'*, *figsize=(10, 4)*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/waveform_viz.py#L23)
 :   Plot the waveform of mono or multi-channel audio data.
 
     Parameters:
-    :   ****data****np.ndarray
+    :   **data**np.ndarray
         :   1D or 2D audio data. 1D for mono or 2D for multi-channel.
             If 2D, shape must be (samples, channels) or (channels, samples).
 
-        ****sample\_rate****int, default=44100
+        **sample\_rate**int, default=44100
         :   Sampling rate in Hz.
 
-        ****title****str, default=”Audio Waveform”
+        **title**str, default=”Audio Waveform”
         :   Title of the plot.
 
-        ****figsize****tuple, default=(10, 4)
+        **figsize**tuple, default=(10, 4)
         :   Matplotlib figure size.
 
-        ****normalize****bool, default=False
+        **normalize**bool, default=False
         :   Normalize audio to [-1, 1] range before plotting.
 
     Raises:
@@ -25,19 +25,18 @@ scikitplot.experimental.\_doremi.plot\_waveform(**data**, **sample\_rate=None**,
         :   If data is not 1D or 2D array.
 
     Parameters:
-    :   * ****data**** ([**ndarray**](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
-        * ****sample\_rate**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****normalize**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **data** ([*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
+        * **sample\_rate** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **normalize** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
     * Mono: plotted directly.
     * Stereo or more: plots each channel in the same figure.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> t = np.linspace(0, 1, 44100)
     >>> data = 0.5 * np.sin(2 * np.pi * 440 * t)
@@ -125,6 +124,3 @@ scikitplot.experimental.\_doremi.plot\_waveform(**data**, **sample\_rate=None**,
     >>> # doremi.save_waveform(music)
 
     ```
-    Go BackOpen In Tab
-
-Make live

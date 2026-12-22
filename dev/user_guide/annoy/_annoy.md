@@ -1,4 +1,4 @@
-# ANNoy Cython[#](#annoy-cython "Link to this heading")
+# ANNoy Cython
 
 | Type | Introduced | Exact Width Guaranteed | Signedness | ISO C Minimum Width | Typical Width (Modern) | Minimum (Formula) | Maximum (Formula) | Overflow Semantics | Portability Risk | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

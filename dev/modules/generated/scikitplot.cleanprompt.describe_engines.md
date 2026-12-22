@@ -1,22 +1,22 @@
-# describe\_engines[#](#describe-engines "Link to this heading")
+# describe\_engines
 
-scikitplot.cleanprompt.describe\_engines(**language='en'**, **mode='auto'**, **model=None**, **size='sm'**, **check\_assets=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_engines.py#L791)[#](#scikitplot.cleanprompt.describe_engines "Link to this definition")
+scikitplot.cleanprompt.describe\_engines(*language='en'*, *mode='auto'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L791)
 :   Report every engine’s readiness, and what `mode` would select.
 
     Parameters:
-    :   ****language****str, default=’en’
+    :   **language**str, default=’en’
         :   Language code to report against.
 
-        ****mode****str, default=’auto’
+        **mode**str, default=’auto’
         :   The mode being asked about.
 
-        ****model****str, optional
+        **model**str, optional
         :   Explicit spaCy model.
 
-        ****size****str, default=’sm’
+        **size**str, default=’sm’
         :   Preferred spaCy model size.
 
-        ****check\_assets****bool, default=False
+        **check\_assets**bool, default=False
         :   Also check NLTK’s data packages, which imports NLTK. `doctor` passes
             `True`.
 
@@ -26,25 +26,25 @@ scikitplot.cleanprompt.describe\_engines(**language='en'**, **mode='auto'**, **m
             `ready`: whether every selected engine is ready.
 
     Parameters:
-    :   * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****model**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****size**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****check\_assets**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **model** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **size** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **check\_assets** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Per engine, `installed`, `language_supported` and
+    **User notes.** Per engine, `installed`, `language_supported` and
     `assets_ready` are the three conditions, `ready` is their conjunction,
     and `remedy` is the next step. `usable` is kept as a synonym of
     `ready`. The top-level `ready` is `False` when a selected engine is
     known not to be able to run, which is the case `doctor` must not call
     healthy.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 

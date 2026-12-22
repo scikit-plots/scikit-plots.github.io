@@ -1,23 +1,23 @@
-# trace\_pipeline[#](#trace-pipeline "Link to this heading")
+# trace\_pipeline
 
-scikitplot.feature\_selection.trace\_pipeline(**estimator**, **input\_features=None**, **\***, **X=None**, **trace\_final=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_lineage.py#L778)[#](#scikitplot.feature_selection.trace_pipeline "Link to this definition")
+scikitplot.feature\_selection.trace\_pipeline(*estimator*, *input\_features=None*, *\**, *X=None*, *trace\_final=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L778)
 :   Trace the feature lineage of a fitted estimator.
 
     Parameters:
-    :   ****estimator****fitted estimator
+    :   **estimator**fitted estimator
         :   A `Pipeline`, `ColumnTransformer`, `FeatureUnion` or single
             transformer. A pipeline’s final step without `transform` (the
             model) is recorded by name and not traced.
 
-        ****input\_features****sequence of str or None, default=None
+        **input\_features**sequence of str or None, default=None
         :   Raw input names; defaults to `estimator.feature_names_in_` (set when
             it was fitted on a DataFrame), else `x0, x1, ...`.
 
-        ****X****DataFrame or array or None, default=None
+        **X**DataFrame or array or None, default=None
         :   Optional sample of training-like rows. Every stage is then run on it
             and its actual output width checked.
 
-        ****trace\_final****bool, default=False
+        **trace\_final**bool, default=False
         :   A top-level pipeline’s last step with `predict` is the model and is
             not traced, even when it also has `transform` (LDA, KMeans). True
             traces it as a transformer.
@@ -35,21 +35,20 @@ scikitplot.feature\_selection.trace\_pipeline(**estimator**, **input\_features=N
         :   If the estimator is not fitted.
 
     Parameters:
-    :   * ****estimator**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****input\_features**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****X**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****trace\_final**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **estimator** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **input\_features** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **X** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **trace\_final** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [**FeatureLineage**](scikitplot.feature_selection.FeatureLineage.html#scikitplot.feature_selection.FeatureLineage "scikitplot.feature_selection._lineage.FeatureLineage")
+    :   [*FeatureLineage*](scikitplot.feature_selection.FeatureLineage.html#scikitplot.feature_selection.FeatureLineage "scikitplot.feature_selection._lineage.FeatureLineage")
 
     > **See also**
     > [`FeatureLineage`](scikitplot.feature_selection.FeatureLineage.html#scikitplot.feature_selection.FeatureLineage "scikitplot.feature_selection.FeatureLineage")
     :   Query the result.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import pandas as pd
     >>> from sklearn.compose import ColumnTransformer
@@ -68,9 +67,8 @@ scikitplot.feature\_selection.trace\_pipeline(**estimator**, **input\_features=N
     {'age': 0.2, 'city': 0.8}
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_feature_profiling_and_lineage_thumb.png)
 

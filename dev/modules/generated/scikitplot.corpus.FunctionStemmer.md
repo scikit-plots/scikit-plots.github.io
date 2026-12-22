@@ -1,35 +1,33 @@
-# FunctionStemmer[#](#functionstemmer "Link to this heading")
+# FunctionStemmer
 
-class scikitplot.corpus.FunctionStemmer(**fn**, **name='custom'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L498)[#](#scikitplot.corpus.FunctionStemmer "Link to this definition")
+class scikitplot.corpus.FunctionStemmer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L498)
 :   Wrap any `Callable[[str], str]` as a [`StemmerProtocol`](scikitplot.corpus.StemmerProtocol.html#scikitplot.corpus.StemmerProtocol "scikitplot.corpus.StemmerProtocol").
 
     Parameters:
-    :   ****fn****Callable[[str], str]
+    :   **fn**Callable[[str], str]
         :   Stemming function; takes a single word, returns its stem.
 
-        ****name****str, optional
+        **name**str, optional
         :   Human-readable name.
 
     Parameters:
-    :   * ****fn**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **fn** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> st = FunctionStemmer(lambda w: w[:4] if len(w) > 4 else w)
     >>> st.stem("running")
     'runn'
 
     ```
-    Go BackOpen In Tab
 
-    stem(**word**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L527)[#](#scikitplot.corpus.FunctionStemmer.stem "Link to this definition")
-    :   Stem **word**.
+    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L527)
+    :   Stem *word*.
 
         Parameters:
-        :   ****word****str
+        :   **word**str
             :   Input word.
 
         Returns:
@@ -37,7 +35,7 @@ class scikitplot.corpus.FunctionStemmer(**fn**, **name='custom'**)[[source]](htt
             :   Stemmed form.
 
         Parameters:
-        :   ****word**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **word** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")

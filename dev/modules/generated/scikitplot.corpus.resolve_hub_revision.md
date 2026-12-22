@@ -1,13 +1,13 @@
-# resolve\_hub\_revision[#](#resolve-hub-revision "Link to this heading")
+# resolve\_hub\_revision
 
-scikitplot.corpus.resolve\_hub\_revision(**model\_name**, **\***, **timeout=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_cache_policy.py#L249)[#](#scikitplot.corpus.resolve_hub_revision "Link to this definition")
+scikitplot.corpus.resolve\_hub\_revision(*model\_name*, *\**, *timeout=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L249)
 :   Return the Hugging Face Hub commit a model id currently points to.
 
     Parameters:
-    :   ****model\_name****str
+    :   **model\_name**str
         :   A full Hub repository id, `"owner/name"`.
 
-        ****timeout****float or None, default=None
+        **timeout**float or None, default=None
         :   Request timeout in seconds, passed to the Hub client.
 
     Returns:
@@ -25,13 +25,13 @@ scikitplot.corpus.resolve\_hub\_revision(**model\_name**, **\***, **timeout=None
         :   If `huggingface_hub` is not installed.
 
     Parameters:
-    :   * ****model\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****timeout**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **model\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **timeout** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
-    ****User.**** The engine loads the revision this returns, so the cache key,
+    **User.** The engine loads the revision this returns, so the cache key,
     the manifest and the model agree. It needs the network once per engine.

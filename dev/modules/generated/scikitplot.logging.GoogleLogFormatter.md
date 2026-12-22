@@ -1,6 +1,6 @@
-# GoogleLogFormatter[#](#googlelogformatter "Link to this heading")
+# GoogleLogFormatter
 
-class scikitplot.logging.GoogleLogFormatter(**datefmt='%Y-%m-%d %H:%M:%S'**, **default\_time\_format='%Y-%m-%d %H:%M:%S'**, **default\_msec\_format='%s,%03d'**, **backend=None**, **use\_datetime=True**, **use\_utc=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L761)[#](#scikitplot.logging.GoogleLogFormatter "Link to this definition")
+class scikitplot.logging.GoogleLogFormatter(*datefmt='%Y-%m-%d %H:%M:%S'*, *default\_time\_format='%Y-%m-%d %H:%M:%S'*, *default\_msec\_format='%s,%03d'*, *backend=None*, *use\_datetime=True*, *use\_utc=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L761)
 :   A custom logging formatter inherited from [`Formatter`](scikitplot.logging.Formatter.html#scikitplot.logging.Formatter "logging.Formatter").
 
     That formats log messages in a Google-style format:
@@ -12,34 +12,34 @@ class scikitplot.logging.GoogleLogFormatter(**datefmt='%Y-%m-%d %H:%M:%S'**, **d
     ```
 
     Parameters:
-    :   ****datefmt****str, optional
+    :   **datefmt**str, optional
         :   Date format for `asctime`. Default is ‘%Y-%m-%d %H:%M:%S’.
 
-        ****default\_time\_format****str, optional
+        **default\_time\_format**str, optional
         :   Default time format. Default is ‘%Y-%m-%d %H:%M:%S’.
 
-        ****default\_msec\_format****str, optional
+        **default\_msec\_format**str, optional
         :   Default millisecond format. Default is ‘%s,%03d’.
 
-        ****backend****{‘json’, ‘pprint’, ‘text’}, optional
+        **backend**{‘json’, ‘pprint’, ‘text’}, optional
         :   Backend to use for formatting the log output. Default is None.
 
-        ****use\_datetime****bool, optional
+        **use\_datetime**bool, optional
         :   Whether to include microseconds in the timestamp using datetime. Default is True.
 
     Parameters:
-    :   * ****datefmt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****default\_time\_format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****default\_msec\_format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****use\_datetime**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-        * ****use\_utc**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **datefmt** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **default\_time\_format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **default\_msec\_format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **use\_datetime** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+        * **use\_utc** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     > **See also**
     > [`logging.Formatter`](scikitplot.logging.Formatter.html#scikitplot.logging.Formatter "logging.Formatter")
     :   logging Formatter.
 
-    Notes
+    **Notes**
 
     This formatter outputs logs in a structured format with the following fields if any:
 
@@ -51,15 +51,15 @@ class scikitplot.logging.GoogleLogFormatter(**datefmt='%Y-%m-%d %H:%M:%S'**, **d
     * `lineno`: The line number where the log entry was generated.
     * `message`: The log message.
 
-    default\_msec\_format = '%s,%03d'[#](#scikitplot.logging.GoogleLogFormatter.default_msec_format "Link to this definition")
+    default\_msec\_format = '%s,%03d'
 
-    default\_time\_format = '%Y-%m-%d %H:%M:%S'[#](#scikitplot.logging.GoogleLogFormatter.default_time_format "Link to this definition")
+    default\_time\_format = '%Y-%m-%d %H:%M:%S'
 
-    format(**record**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L860)[#](#scikitplot.logging.GoogleLogFormatter.format "Link to this definition")
+    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L860)
     :   Format the log record into a JSON string or a pretty-printed dictionary.
 
         Parameters:
-        :   ****record****logging.LogRecord
+        :   **record**logging.LogRecord
             :   The log record containing log information (message, level, etc.).
 
         Returns:
@@ -67,20 +67,20 @@ class scikitplot.logging.GoogleLogFormatter(**datefmt='%Y-%m-%d %H:%M:%S'**, **d
             :   The formatted log message (either in literal str, JSON or pretty-print format).
 
         Parameters:
-        :   ****record**** ([**LogRecord**](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
+        :   **record** ([*LogRecord*](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    formatException(**ei**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L649)[#](#scikitplot.logging.GoogleLogFormatter.formatException "Link to this definition")
+    formatException(*ei*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L649)
     :   Format and return the specified exception information as a string.
 
         This default implementation just uses
         traceback.print\_exception()
 
-    formatMessage(**record**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L674)[#](#scikitplot.logging.GoogleLogFormatter.formatMessage "Link to this definition")
+    formatMessage(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L674)
 
-    formatStack(**stack\_info**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L677)[#](#scikitplot.logging.GoogleLogFormatter.formatStack "Link to this definition")
+    formatStack(*stack\_info*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L677)
     :   This method is provided as an extension point for specialized
         formatting of stack information.
 
@@ -90,17 +90,17 @@ class scikitplot.logging.GoogleLogFormatter(**datefmt='%Y-%m-%d %H:%M:%S'**, **d
 
         The base implementation just returns the value passed in.
 
-    formatTime(**record**, **datefmt=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L839)[#](#scikitplot.logging.GoogleLogFormatter.formatTime "Link to this definition")
+    formatTime(*record*, *datefmt=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L839)
     :   Format time.
 
         <https://docs.python.org/3/library/logging.html#logging.Formatter.formatTime>
 
         Parameters:
-        :   * ****record**** ([**LogRecord**](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
-            * ****datefmt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **record** ([*LogRecord*](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
+            * **datefmt** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L668)[#](#scikitplot.logging.GoogleLogFormatter.usesTime "Link to this definition")
+    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L668)
     :   Check if the format uses the creation time of the record.

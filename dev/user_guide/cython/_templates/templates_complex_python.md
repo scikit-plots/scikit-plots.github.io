@@ -1,6 +1,6 @@
-# complex\_python[#](#complex-python "Link to this heading")
+# complex\_python
 
-## Protocol-based helper[#](#protocol-based-helper "Link to this heading")
+## Protocol-based helper
 
 Shows structural typing with Protocol.
 
@@ -22,7 +22,7 @@ def positive_class_probability(model: SupportsPredictProba, X) -> list[float]:
 
 ```
 
-## Protocol pipeline (Python)[#](#protocol-pipeline-python "Link to this heading")
+## Protocol pipeline (Python)
 
 Advanced typing via Protocol.
 
@@ -45,7 +45,7 @@ def apply(t: Transformer[T], xs: Iterable[T]) -> list[T]:
 
 ```
 
-## Complex: protocols[#](#complex-protocols "Link to this heading")
+## Complex: protocols
 
 Typing Protocol example.
 
@@ -70,7 +70,7 @@ def is_good(x: SupportsScore, *, threshold: float = 0.8) -> bool:
 
 ```
 
-## LRU cache fibonacci (Python)[#](#lru-cache-fibonacci-python "Link to this heading")
+## LRU cache fibonacci (Python)
 
 ```
 """LRU-cached fibonacci (stdlib caching)."""
@@ -88,7 +88,7 @@ def fib(n: int) -> int:
 
 ```
 
-## LRU cache fibonacci (Python)[#](#id1 "Link to this heading")
+## LRU cache fibonacci (Python)
 
 ```
 """LRU-cached fibonacci (stdlib caching)."""

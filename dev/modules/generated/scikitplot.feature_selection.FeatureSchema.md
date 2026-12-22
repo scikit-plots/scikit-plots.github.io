@@ -1,22 +1,22 @@
-# FeatureSchema[#](#featureschema "Link to this heading")
+# FeatureSchema
 
-class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\_rows**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L464)[#](#scikitplot.feature_selection.FeatureSchema "Link to this definition")
+class scikitplot.feature\_selection.FeatureSchema(*features*, *policy*, *n\_rows*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L464)
 :   Immutable, fitted description of a table’s columns.
 
     Parameters:
-    :   ****features****tuple of FeatureSpec
+    :   **features**tuple of FeatureSpec
         :   One spec per column, in training column order.
 
-        ****policy****FeaturePolicy
+        **policy**FeaturePolicy
         :   The policy the schema was fitted with.
 
-        ****n\_rows****int
+        **n\_rows**int
         :   Training rows.
 
     Parameters:
-    :   * ****features**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**FeatureSpec**](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")**,** **...****]**)
-        * ****policy**** ([**FeaturePolicy**](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy"))
-        * ****n\_rows**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **features** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*FeatureSpec*](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")*,* *...**]*)
+        * **policy** ([*FeaturePolicy*](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy"))
+        * **n\_rows** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     > **See also**
     > [`profile_features`](scikitplot.feature_selection.profile_features.html#scikitplot.feature_selection.profile_features "scikitplot.feature_selection.profile_features")
@@ -25,14 +25,13 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
     [`FeatureProfiler`](scikitplot.feature_selection.FeatureProfiler.html#scikitplot.feature_selection.FeatureProfiler "scikitplot.feature_selection.FeatureProfiler")
     :   Fit a schema inside a scikit-learn pipeline.
 
-    Notes
+    **Notes**
 
-    ****User note.**** A schema is fitted state: build it from training data once,
+    **User note.** A schema is fitted state: build it from training data once,
     keep it ([`save`](#scikitplot.feature_selection.FeatureSchema.save "scikitplot.feature_selection.FeatureSchema.save")), and [`audit`](#scikitplot.feature_selection.FeatureSchema.audit "scikitplot.feature_selection.FeatureSchema.audit") later data against it.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import pandas as pd
     >>> from scikitplot.feature_selection import profile_features
@@ -51,9 +50,8 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
     (True, 'target')
 
     ```
-    Go BackOpen In Tab
 
-    assessment\_table()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L744)[#](#scikitplot.feature_selection.FeatureSchema.assessment_table "Link to this definition")
+    assessment\_table()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L744)
     :   Return a features-by-assessments table of states.
 
         Returns:
@@ -61,13 +59,13 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   Index: feature names; columns: assessment names; values: state strings.
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    audit(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L781)[#](#scikitplot.feature_selection.FeatureSchema.audit "Link to this definition")
+    audit(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L781)
     :   Compare later data’s columns and dtypes with the fitted schema.
 
         Parameters:
-        :   ****X****pandas.DataFrame
+        :   **X**pandas.DataFrame
             :   Validation, test or production data.
 
         Returns:
@@ -79,17 +77,17 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
                 unchanged family (`int64` to `Int64`) is informational.
 
         Parameters:
-        :   ****X**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+        :   **X** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-        Notes
+        **Notes**
 
         The schema is not changed. Distribution changes are the job of
         [`ReferenceProfile`](scikitplot.feature_selection.ReferenceProfile.html#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection.ReferenceProfile").
 
-    binning\_plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L760)[#](#scikitplot.feature_selection.FeatureSchema.binning_plan "Link to this definition")
+    binning\_plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L760)
     :   Return the binning recommendation of every numeric feature.
 
         Returns:
@@ -98,16 +96,16 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
                 `edges`, `reasons`; indexed by feature.
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    check(**X**, **\***, **allow=('dtype\_changed',)**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L842)[#](#scikitplot.feature_selection.FeatureSchema.check "Link to this definition")
+    check(*X*, *\**, *allow=('dtype\_changed',)*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L842)
     :   Raise when [`audit`](#scikitplot.feature_selection.FeatureSchema.audit "scikitplot.feature_selection.FeatureSchema.audit") finds an issue that is not allowed.
 
         Parameters:
-        :   ****X****pandas.DataFrame
+        :   **X**pandas.DataFrame
             :   Later data.
 
-            ****allow****sequence of str, default=(“dtype\_changed”,)
+            **allow**sequence of str, default=(“dtype\_changed”,)
             :   Issue codes to tolerate.
 
         Raises:
@@ -115,17 +113,17 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   Listing every disallowed finding.
 
         Parameters:
-        :   * ****X**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
-            * ****allow**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   * **X** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+            * **allow** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
         :   None
 
-    dumps(**format='json'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L1034)[#](#scikitplot.feature_selection.FeatureSchema.dumps "Link to this definition")
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1034)
     :   Serialise the schema (verified by reading it back).
 
         Parameters:
-        :   ****format****{“json”, “yaml”, “toml”}, default=”json”
+        :   **format**{“json”, “yaml”, “toml”}, default=”json”
             :   Output format.
 
         Returns:
@@ -133,16 +131,16 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   The document.
 
         Parameters:
-        :   ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    feature(**key**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L545)[#](#scikitplot.feature_selection.FeatureSchema.feature "Link to this definition")
+    feature(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L545)
     :   Return a feature by name (or position).
 
         Parameters:
-        :   ****key****str or int
+        :   **key**str or int
             :   Column name, or position.
 
         Returns:
@@ -154,24 +152,24 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   If the name is unknown.
 
         Parameters:
-        :   ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [**FeatureSpec**](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")
+        :   [*FeatureSpec*](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")
 
-    property feature\_names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.feature_selection.FeatureSchema.feature_names "Link to this definition")
+    property feature\_names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Names of the `role="feature"` columns.
 
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureSpec](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L464)[#](#scikitplot.feature_selection.FeatureSchema.features "Link to this definition")
+    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureSpec](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L464)
 
-    classmethod from\_dict(**data**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L969)[#](#scikitplot.feature_selection.FeatureSchema.from_dict "Link to this definition")
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L969)
     :   Rebuild a schema from [`to_dict`](#scikitplot.feature_selection.FeatureSchema.to_dict "scikitplot.feature_selection.FeatureSchema.to_dict") output.
 
         Parameters:
-        :   ****data****mapping
+        :   **data**mapping
             :   Stored form.
 
         Returns:
@@ -187,21 +185,21 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
                 the stored policy.
 
         Parameters:
-        :   ****data**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   **data** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**FeatureSchema**](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
+        :   [*FeatureSchema*](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
 
-    groups(**by='kind'**, **\***, **role='feature'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L669)[#](#scikitplot.feature_selection.FeatureSchema.groups "Link to this definition")
+    groups(*by='kind'*, *\**, *role='feature'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L669)
     :   Group feature names.
 
         Parameters:
-        :   ****by****{“kind”, “family”, “role”, “tag”, “assessment”}, default=”kind”
+        :   **by**{“kind”, “family”, “role”, “tag”, “assessment”}, default=”kind”
             :   Grouping key. `"assessment"` lists, per assessment, the features
                 whose state is `"true"`; `"tag"` lists, per tag, the tagged
                 features (a feature can be in several groups).
 
-            ****role****str or sequence of str or None, default=”feature”
+            **role**str or sequence of str or None, default=”feature”
             :   Only features with these roles; None for all.
 
         Returns:
@@ -210,20 +208,20 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
                 are omitted.
 
         Parameters:
-        :   * ****by**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****role**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **by** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **role** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    classmethod load(**path**, **format=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L1092)[#](#scikitplot.feature_selection.FeatureSchema.load "Link to this definition")
+    classmethod load(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1092)
     :   Read a schema written by [`save`](#scikitplot.feature_selection.FeatureSchema.save "scikitplot.feature_selection.FeatureSchema.save").
 
         Parameters:
-        :   ****path****str or os.PathLike
+        :   **path**str or os.PathLike
             :   Source file.
 
-            ****format****str or None, default=None
+            **format**str or None, default=None
             :   Explicit format.
 
         Returns:
@@ -231,20 +229,20 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   The schema.
 
         Parameters:
-        :   * ****path**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **path** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**FeatureSchema**](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
+        :   [*FeatureSchema*](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
 
-    classmethod loads(**text**, **format='json'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L1053)[#](#scikitplot.feature_selection.FeatureSchema.loads "Link to this definition")
+    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1053)
     :   Parse a schema document.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The document.
 
-            ****format****{“json”, “yaml”, “toml”}, default=”json”
+            **format**{“json”, “yaml”, “toml”}, default=”json”
             :   Input format.
 
         Returns:
@@ -252,33 +250,33 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   The schema.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FeatureSchema**](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
+        :   [*FeatureSchema*](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
 
-    n\_rows: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L464)[#](#scikitplot.feature_selection.FeatureSchema.n_rows "Link to this definition")
+    n\_rows: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L464)
 
-    property names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.feature_selection.FeatureSchema.names "Link to this definition")
+    property names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Every column name, in training order.
 
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    policy: [FeaturePolicy](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L464)[#](#scikitplot.feature_selection.FeatureSchema.policy "Link to this definition")
+    policy: [FeaturePolicy](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L464)
 
-    property policy\_digest: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.feature_selection.FeatureSchema.policy_digest "Link to this definition")
+    property policy\_digest: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Digest of the policy the schema was fitted with.
 
         Type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    rename(**mapping**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L872)[#](#scikitplot.feature_selection.FeatureSchema.rename "Link to this definition")
+    rename(*mapping*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L872)
     :   Return a schema whose features are renamed, keeping old names as aliases.
 
         Parameters:
-        :   ****mapping****mapping of str to str
+        :   **mapping**mapping of str to str
             :   Old name to new name; unlisted features keep their names.
 
         Returns:
@@ -293,16 +291,16 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   If the result has duplicate names.
 
         Parameters:
-        :   ****mapping**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   **mapping** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**FeatureSchema**](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
+        :   [*FeatureSchema*](#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
 
-    resolve\_alias(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L923)[#](#scikitplot.feature_selection.FeatureSchema.resolve_alias "Link to this definition")
+    resolve\_alias(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L923)
     :   Return the current name of a feature known by `name` or an alias.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   Current name or any earlier name.
 
         Returns:
@@ -314,19 +312,19 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   If no feature has that name or alias.
 
         Parameters:
-        :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    save(**path**, **format=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L1072)[#](#scikitplot.feature_selection.FeatureSchema.save "Link to this definition")
+    save(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1072)
     :   Write the schema to `path` atomically.
 
         Parameters:
-        :   ****path****str or os.PathLike
+        :   **path**str or os.PathLike
             :   Target file (`.json`, `.yaml`, `.toml`).
 
-            ****format****str or None, default=None
+            **format**str or None, default=None
             :   Explicit format.
 
         Returns:
@@ -334,32 +332,32 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   The written path.
 
         Parameters:
-        :   * ****path**** (**Any**)
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **path** (*Any*)
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    select(**\***, **kind=None**, **family=None**, **role='feature'**, **tag=None**, **is\_=()**, **is\_not=()**, **names=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L590)[#](#scikitplot.feature_selection.FeatureSchema.select "Link to this definition")
+    select(*\**, *kind=None*, *family=None*, *role='feature'*, *tag=None*, *is\_=()*, *is\_not=()*, *names=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L590)
     :   Return the names of the features that satisfy every given condition.
 
         Parameters:
-        :   ****kind, family****str or sequence of str or None, default=None
+        :   **kind, family**str or sequence of str or None, default=None
             :   Accept features of any of these kinds / families.
 
-            ****role****str or sequence of str or None, default=”feature”
+            **role**str or sequence of str or None, default=”feature”
             :   Accept these roles; None accepts every role.
 
-            ****tag****str or sequence of str or None, default=None
+            **tag**str or sequence of str or None, default=None
             :   Accept features carrying at least one of these tags.
 
-            ****is\_****sequence of str, default=()
+            **is\_**sequence of str, default=()
             :   Assessments that must all be `"true"`.
 
-            ****is\_not****sequence of str, default=()
+            **is\_not**sequence of str, default=()
             :   Assessments that must not be `"true"` (`unknown` passes).
 
-            ****names****sequence of str or None, default=None
+            **names**sequence of str or None, default=None
             :   Restrict to these names.
 
         Returns:
@@ -371,20 +369,19 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   For an unknown kind, family, role or assessment name.
 
         Parameters:
-        :   * ****kind**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****family**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****role**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****tag**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****is\_**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****is\_not**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****names**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+        :   * **kind** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **family** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **role** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **tag** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **is\_** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **is\_not** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **names** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import pandas as pd
         >>> from scikitplot.feature_selection import profile_features
@@ -394,9 +391,8 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
         ['a']
 
         ```
-        Go BackOpen In Tab
 
-    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L707)[#](#scikitplot.feature_selection.FeatureSchema.summary "Link to this definition")
+    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L707)
     :   Return one row per feature with role, kind, key statistics and states.
 
         Returns:
@@ -404,9 +400,9 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   Indexed by feature name. Assessment columns hold state strings.
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L951)[#](#scikitplot.feature_selection.FeatureSchema.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L951)
     :   Return the persisted form (schema version, policy, digest, features).
 
         Returns:
@@ -414,4 +410,4 @@ class scikitplot.feature\_selection.FeatureSchema(**features**, **policy**, **n\
             :   A tree of the shared data model.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]

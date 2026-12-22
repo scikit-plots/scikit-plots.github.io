@@ -1,4 +1,4 @@
-# Calibration[#](#calibration "Link to this heading")
+# Calibration
 
 Examples related to the [`metrics`](../../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 

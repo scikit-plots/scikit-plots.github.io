@@ -1,4 +1,4 @@
-# CleanPrompt User Guide[#](#cleanprompt-user-guide "Link to this heading")
+# CleanPrompt User Guide
 
 CleanPrompt is the local privacy boundary in [`scikitplot.cleanprompt`](../../apis/scikitplot.cleanprompt.html#module-scikitplot.cleanprompt "scikitplot.cleanprompt").
 It replaces values that its active detectors identify with stable placeholders
@@ -11,8 +11,8 @@ The base package can therefore be imported and used without loading those
 third-party packages.
 
 > **Important**
-> CleanPrompt protects values that it ****detects or that you explicitly tell it
-to hide****. It is not a proof that arbitrary text contains no sensitive
+> CleanPrompt protects values that it **detects or that you explicitly tell it
+to hide**. It is not a proof that arbitrary text contains no sensitive
 information. Run `doctor` to see which detection surfaces are active and
 `inspect` when you need to review what a particular input would expose.
 [What it protects, and what it does not](security_and_limits.html#cleanprompt-security) lists what is and is not covered.
@@ -28,6 +28,7 @@ front of you.
   * [The loop, once, in the terminal](getting_started.html#the-loop-once-in-the-terminal)
   * [The loop, once, in Python](getting_started.html#the-loop-once-in-python)
   * [Where to next](getting_started.html#where-to-next)
+
 **how**
 
 * [How it works](how_it_works.html)
@@ -39,6 +40,7 @@ front of you.
   * [Placeholders or surrogates](how_it_works.html#placeholders-or-surrogates)
   * [Coverage](how_it_works.html#coverage)
   * [The guarantees, in plain words](how_it_works.html#the-guarantees-in-plain-words)
+
 **python**
 
 * [The Python API](python_api.html)
@@ -46,6 +48,7 @@ front of you.
   * [A conversation: `Session`](python_api.html#a-conversation-session)
   * [Full control: `Redactor` and `restore`](python_api.html#full-control-redactor-and-restore)
   * [Diagnosis in Python](python_api.html#diagnosis-in-python)
+
 **cli**
 
 * [The command line](command_line.html)
@@ -56,6 +59,7 @@ front of you.
   * [Reading a reply](command_line.html#reading-a-reply)
   * [Exit status](command_line.html#exit-status)
   * [A CI gate](command_line.html#a-ci-gate)
+
 **entity**
 
 * [Names, organisations and places](entity_detection.html)
@@ -64,6 +68,7 @@ front of you.
   * [Languages and model sizes](entity_detection.html#languages-and-model-sizes)
   * [When the engines disagree](entity_detection.html#when-the-engines-disagree)
   * [Behind a proxy](entity_detection.html#behind-a-proxy)
+
 **files**
 
 * [Files, records, packs and plans](files_and_packs.html)
@@ -72,6 +77,7 @@ front of you.
   * [Pinning a team’s configuration](files_and_packs.html#pinning-a-team-s-configuration)
   * [Your own pack](files_and_packs.html#your-own-pack)
   * [Before sending a record to a model](files_and_packs.html#before-sending-a-record-to-a-model)
+
 **agents**
 
 * [Models, tools and agents](agents_and_models.html)
@@ -80,6 +86,7 @@ front of you.
   * [Agents without code: MCP](agents_and_models.html#agents-without-code-mcp)
   * [Logging without leaking](agents_and_models.html#logging-without-leaking)
   * [What a guard does not do](agents_and_models.html#what-a-guard-does-not-do)
+
 **web**
 
 * [The web page and containers](web_and_containers.html)
@@ -87,12 +94,14 @@ front of you.
   * [Who can reach it](web_and_containers.html#who-can-reach-it)
   * [Container files](web_and_containers.html#container-files)
   * [The terminal session](web_and_containers.html#the-terminal-session)
+
 **security**
 
 * [What it protects, and what it does not](security_and_limits.html)
   * [What is guaranteed](security_and_limits.html#what-is-guaranteed)
   * [What is not guaranteed](security_and_limits.html#what-is-not-guaranteed)
   * [Things you are trusted with](security_and_limits.html#things-you-are-trusted-with)
+
 **troubleshooting**
 
 * [Troubleshooting and questions](troubleshooting.html)
@@ -109,7 +118,7 @@ moderate and advanced topics, recipes, packs and formats, and agents.
 * [Corpus User Guide](../corpus/index.html#corpus-index)
 * [`scikitplot.cleanprompt`](../../apis/scikitplot.cleanprompt.html#module-scikitplot.cleanprompt "scikitplot.cleanprompt")
 
-## The whole idea in one picture[#](#the-whole-idea-in-one-picture "Link to this heading")
+## The whole idea in one picture
 
 ```
 original text
@@ -130,12 +139,12 @@ detect -> assign stable labels -> rewrite
 ```
 
 Two kinds of state come out of every redaction, and they go to different
-places. The ****redacted text**** is meant to cross the model boundary. The
-****vault**** (inside a [`Handle`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle") in the high-level API) holds the removed
-values; it is the authority to restore them and ****must not be sent with the
-prompt****. Treat a [`Handle`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle") or [`Vault`](../../modules/generated/scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") like a secret.
+places. The **redacted text** is meant to cross the model boundary. The
+**vault** (inside a [`Handle`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle") in the high-level API) holds the removed
+values; it is the authority to restore them and **must not be sent with the
+prompt**. Treat a [`Handle`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle") or [`Vault`](../../modules/generated/scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") like a secret.
 
-## Thirty seconds[#](#thirty-seconds "Link to this heading")
+## Thirty seconds
 
 ```
 from scikitplot.cleanprompt import encode, decode
@@ -156,7 +165,7 @@ python -m scikitplot.cleanprompt decode "I will contact [EMAIL-1]."
 
 ```
 
-## Which surface should I use?[#](#which-surface-should-i-use "Link to this heading")
+## Which surface should I use?
 
 | Goal | Start with |
 | --- | --- |

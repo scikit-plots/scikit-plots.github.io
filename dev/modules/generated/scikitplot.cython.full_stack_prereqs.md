@@ -1,6 +1,6 @@
-# full\_stack\_prereqs[#](#full-stack-prereqs "Link to this heading")
+# full\_stack\_prereqs
 
-scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L585)[#](#scikitplot.cython.full_stack_prereqs "Link to this definition")
+scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L585)
 :   Check prerequisites full stack setuptools, Cython, pybind11, and NumPy.
 
     Validates setuptools, Cython, pybind11, and NumPy — the full set
@@ -11,11 +11,11 @@ scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plo
         :   Keys: `setuptools`, `cython`, `pybind11`, `numpy`.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Pro user note****: install the full stack with:
+    **Pro user note**: install the full stack with:
 
     ```
     pip install setuptools Cython pybind11 numpy
@@ -31,13 +31,11 @@ scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plo
 
     to install CMake-compatible headers system-wide.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> result = full_stack_prereqs()
     >>> all(k in result for k in ("setuptools", "cython", "pybind11", "numpy"))
     True
 
     ```
-    Go BackOpen In Tab

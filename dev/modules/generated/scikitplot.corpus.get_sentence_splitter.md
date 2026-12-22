@@ -1,10 +1,10 @@
-# get\_sentence\_splitter[#](#get-sentence-splitter "Link to this heading")
+# get\_sentence\_splitter
 
-scikitplot.corpus.get\_sentence\_splitter(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L841)[#](#scikitplot.corpus.get_sentence_splitter "Link to this definition")
+scikitplot.corpus.get\_sentence\_splitter(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L841)
 :   Retrieve a registered sentence splitter by name.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Registry key.
 
     Returns:
@@ -13,10 +13,10 @@ scikitplot.corpus.get\_sentence\_splitter(**name**)[[source]](https://github.com
 
     Raises:
     :   KeyError
-        :   If **name** has not been registered.
+        :   If *name* has not been registered.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**SentenceSplitterProtocol**](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus._chunkers._custom_tokenizer.SentenceSplitterProtocol")
+    :   [*SentenceSplitterProtocol*](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus._chunkers._custom_tokenizer.SentenceSplitterProtocol")

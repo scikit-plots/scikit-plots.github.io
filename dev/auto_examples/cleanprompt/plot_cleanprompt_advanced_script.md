@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-advanced-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt Advanced: Invariants, Encryption, and the Lossy Model Hop[#](#cleanprompt-advanced-invariants-encryption-and-the-lossy-model-hop "Link to this heading")
+# Cleanprompt Advanced: Invariants, Encryption, and the Lossy Model Hop
 
 Everything in the two earlier examples is a consequence of a small number of
 properties that the pipeline is built to hold. This example measures them
@@ -96,7 +96,7 @@ def run(*arguments: str, limit: int = 0, env: dict | None = None):
 
 ```
 
-## 1. The invariants, measured[#](#the-invariants-measured "Link to this heading")
+## 1. The invariants, measured
 
 Nine core runtime invariants carry the design (`I1` to `I9` in the
 maintainers’ design notes; the later `I10` to `I14` govern packs,
@@ -144,7 +144,7 @@ documents: 60
 
 ```
 
-****I1 — round trip.**** Restoring the redacted text returns the original,
+**I1 — round trip.** Restoring the redacted text returns the original,
 byte for byte.
 
 ```
@@ -159,7 +159,7 @@ I1 round trip          failures: 0
 
 ```
 
-****I2 — no leakage.**** No value that was removed appears anywhere in the
+**I2 — no leakage.** No value that was removed appears anywhere in the
 redacted text. This is the property the whole submodule exists for.
 
 ```
@@ -178,7 +178,7 @@ I2 no leakage          failures: 0
 
 ```
 
-****I3 — determinism.**** The same input and the same policy give the same
+**I3 — determinism.** The same input and the same policy give the same
 output, including the labels, in this process and in the next one. Nothing
 depends on [`hash`](https://docs.python.org/3/builtins/functions.html#hash "(in Python v3.15)"), which Python randomises per process.
 
@@ -197,7 +197,7 @@ I3 determinism         failures: 0
 
 ```
 
-****I5 — disjointness.**** The spans that survive overlap arbitration never
+**I5 — disjointness.** The spans that survive overlap arbitration never
 overlap each other. This is what lets the rewrite be a single pass over the
 original text, which in turn is what makes the offsets meaningful: a pass
 that rewrote as it went would invalidate every span after the first.
@@ -222,7 +222,7 @@ I5 disjointness        failures: 0
 
 ```
 
-****I8 — spans index the original text.**** Every surviving span, sliced out of
+**I8 — spans index the original text.** Every surviving span, sliced out of
 the text it was found in, is the value the vault holds. An implementation
 that recovered offsets by searching would collapse every repeat of a value
 onto the first occurrence; this asserts that none does.
@@ -243,7 +243,7 @@ I8 offset alignment    failures: 0
 
 ```
 
-****I6 — idempotence.**** Running the pipeline on its own output changes
+**I6 — idempotence.** Running the pipeline on its own output changes
 nothing. Without it, a placeholder would be detected as a value and wrapped
 again, and the vault would stop describing the text.
 
@@ -263,7 +263,7 @@ I6 idempotence         failures: 0
 
 ```
 
-****I9 — value identity.**** One distinct value gets exactly one label, however
+**I9 — value identity.** One distinct value gets exactly one label, however
 many times it occurs, and two distinct values never share one.
 
 ```
@@ -283,10 +283,10 @@ I9 value identity      failures: 0
 
 ```
 
-## 2. Overlap arbitration, chosen rather than inherited[#](#overlap-arbitration-chosen-rather-than-inherited "Link to this heading")
+## 2. Overlap arbitration, chosen rather than inherited
 
 When two detectors claim characters, one has to win, and the choice is a
-policy field rather than registration order. There is deliberately ****no****
+policy field rather than registration order. There is deliberately **no**
 “first wins” strategy: that would make the result depend on the order
 detectors happened to be added, which is exactly the hidden coupling that
 makes a redaction unreproducible.
@@ -314,17 +314,17 @@ STRICT         refused: overlapping detections under STRICT policy: 'EMAIL' at [
 
 `LONGEST_WINS` is the default and the safe direction: covering more of the
 text cannot disclose more than covering less. `STRICT` belongs in a
-pipeline that must **prove** its detector set is disjoint — it turns a silent
+pipeline that must *prove* its detector set is disjoint — it turns a silent
 arbitration into a failed build.
 
-## 3. Encrypting the vault, without a compiled dependency[#](#encrypting-the-vault-without-a-compiled-dependency "Link to this heading")
+## 3. Encrypting the vault, without a compiled dependency
 
 `forget --force` unlinks the vault, and on a journalling filesystem or an
 SSD that is not the same as destroying it. For values that must not be
 recoverable, encrypt the vault with a passphrase you hold: the file on disk
 is then useless without it, whatever the filesystem did with the blocks.
 
-The default cipher needs ****nothing installed****. A vault that could only be
+The default cipher needs **nothing installed**. A vault that could only be
 opened where a compiled dependency happens to be present would have traded
 one risk for another, so the portable construction is built from the standard
 library alone:
@@ -338,7 +338,7 @@ passphrase
 
 ```
 
-Encrypt-then-MAC, with the ****label bound into the tag****, so a token cannot be
+Encrypt-then-MAC, with the **label bound into the tag**, so a token cannot be
 moved from one placeholder to another.
 
 ```
@@ -449,7 +449,7 @@ truncated token                refused: vault entry [EMAIL-1] is truncated
 
 ```
 
-What this does ****not**** claim is that the construction is secure; no example
+What this does **not** claim is that the construction is secure; no example
 could establish that. What is shown is that it behaves as described and
 fails closed when it is interfered with.
 
@@ -517,7 +517,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 that tier is installed. It is not the default, because the default has to
 work everywhere.
 
-The two ciphers do ****not**** share a key format, and this is worth seeing
+The two ciphers do **not** share a key format, and this is worth seeing
 rather than reading: a portable passphrase is a human-readable string of any
 length, while a Fernet key is exactly 32 bytes in url-safe base64. Handing
 one to the other is refused with the command that generates the right kind.
@@ -598,7 +598,7 @@ $ cleanprompt decode "I wrote to [EMAIL-1]."
 
 ```
 
-## 4. The hop that is not controlled[#](#the-hop-that-is-not-controlled "Link to this heading")
+## 4. The hop that is not controlled
 
 Every invariant above holds across parts this submodule owns. Restoration is
 the exception: between `encode` and `decode` the text passes through a
@@ -652,7 +652,7 @@ in a code span                   restored=True   repaired=False
 ```
 
 The leniency is bounded, and what bounds it is not the pattern. A lenient
-match is acted on ****only**** when it resolves to a label the vault actually
+match is acted on **only** when it resolves to a label the vault actually
 holds, so ordinary prose comes back byte-identical and is not reported as an
 unknown placeholder.
 
@@ -711,15 +711,15 @@ restored 0 placeholder(s); 1 vault entr(y/ies) unused
 
 ```
 
-## 5. Values written to slip past a pattern[#](#values-written-to-slip-past-a-pattern "Link to this heading")
+## 5. Values written to slip past a pattern
 
 A value can be written so that it reads the same — to a person and to a
 model — while a regular expression no longer matches it: an invisible
 zero-width space inside an address, full-width letters, a non-breaking space
 or hyphen inside a telephone number.
 
-The pipeline does not rewrite your text to catch these. It **reads** it a
-second time, through a ****detection view****: invisible format characters
+The pipeline does not rewrite your text to catch these. It *reads* it a
+second time, through a **detection view**: invisible format characters
 removed and compatibility forms folded, with a map from every view position
 back to the original. A value found in the view is redacted in the
 original, invisible characters included, so the vault keeps exactly what you
@@ -751,13 +751,13 @@ for text in HIDDEN:
 
 ```
 
-What this does ****not**** cover is worth knowing. A value spelled with
+What this does **not** cover is worth knowing. A value spelled with
 look-alike letters from another script (Cyrillic `U+0430` in place of
 Latin `a`) is a different string, not a compatibility form of the same one, and
 is not folded; nor is a value broken up with ordinary spaces or reworded.
 Those are the cases for `hide=` or for entity detection.
 
-## 6. Preventing the rewrite rather than repairing it[#](#preventing-the-rewrite-rather-than-repairing-it "Link to this heading")
+## 6. Preventing the rewrite rather than repairing it
 
 Repair is the mitigation. The prevention is to stop issuing tokens that
 invite rewriting: `--style surrogate` puts an ordinary-looking value where
@@ -783,7 +783,7 @@ credential kinds keep their placeholder: True
 
 ```
 
-## 7. Cleanup[#](#cleanup "Link to this heading")
+## 7. Cleanup
 
 ```
 run("forget", "--force")
@@ -807,7 +807,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: advanced](../../_tags/level-advanced.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 5.598 seconds)
+**Total running time of the script:** (0 minutes 5.598 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_advanced_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_advanced_script.ipynb)
 
@@ -817,7 +817,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_advanced_script.zip`](../../_downloads/1244867a5150ed3dbd0f0c3ca93bc197/plot_cleanprompt_advanced_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_python_api_script_thumb.png)
 

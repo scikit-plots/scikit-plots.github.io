@@ -1,11 +1,11 @@
-# FluentCorpus[#](#fluentcorpus "Link to this heading")
+# FluentCorpus
 
-class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L411)[#](#scikitplot.corpus.FluentCorpus "Link to this definition")
+class scikitplot.corpus.FluentCorpus(*plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L411)
 :   Immutable fluent builder over a [`CorpusPlan`](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan").
 
-    Notes
+    **Notes**
 
-    Every method returns a ****new**** instance, so a partially-configured builder is
+    Every method returns a **new** instance, so a partially-configured builder is
     safely reusable as a template:
 
     ```
@@ -14,9 +14,8 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> a = FluentCorpus().embedder("E").storage("S")
     >>> b = FluentCorpus().storage("S").embedder("E")
@@ -24,12 +23,11 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
     True
 
     ```
-    Go BackOpen In Tab
 
     Parameters:
-    :   ****plan**** ([**CorpusPlan**](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan") **|** **None**)
+    :   **plan** ([*CorpusPlan*](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan") *|* *None*)
 
-    build()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L687)[#](#scikitplot.corpus.FluentCorpus.build "Link to this definition")
+    build()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L687)
     :   Validate and return the plan, raising on any problem.
 
         Raises:
@@ -37,23 +35,23 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
             :   Naming every validation problem found.
 
         Return type:
-        :   [**CorpusPlan**](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
+        :   [*CorpusPlan*](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
 
-        Notes
+        **Notes**
 
-        ****Developer.**** `build()` remains the validated-plan boundary for
+        **Developer.** `build()` remains the validated-plan boundary for
         backward compatibility. Runtime component construction is explicit via
         [`materialize`](#scikitplot.corpus.FluentCorpus.materialize "scikitplot.corpus.FluentCorpus.materialize"), so a caller can still inspect, compare and serialise
         a plan without constructing operational state.
 
-    chunker(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.chunker "Link to this definition")
+    chunker(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the chunker.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the chunker domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the chunker is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -68,24 +66,24 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    config(**domain**, **value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L616)[#](#scikitplot.corpus.FluentCorpus.config "Link to this definition")
+    config(*domain*, *value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L616)
     :   Set one configuration domain by name.
 
         Parameters:
-        :   * ****domain**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **domain** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    configure(**config=None**, **\***, **conflict='error'**, **\*\*fragments**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L469)[#](#scikitplot.corpus.FluentCorpus.configure "Link to this definition")
+    configure(*config=None*, *\**, *conflict='error'*, *\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L469)
     :   Set several domains atomically using the normal conflict contract.
 
         Domains are applied in canonical [`CONFIG_DOMAINS`](scikitplot.corpus.CONFIG_DOMAINS.html#scikitplot.corpus.CONFIG_DOMAINS "scikitplot.corpus.CONFIG_DOMAINS") order, never in
@@ -93,30 +91,30 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         declarative and order-independent.
 
         Parameters:
-        :   * ****config**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****fragments**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **config** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **fragments** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    diff(**other**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L656)[#](#scikitplot.corpus.FluentCorpus.diff "Link to this definition")
+    diff(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L656)
     :   Describe domain/stage differences without constructing components.
 
         Parameters:
-        :   ****other**** ([**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus") **|** [**CorpusPlan**](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan"))
+        :   **other** ([*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus") *|* [*CorpusPlan*](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    embedder(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.embedder "Link to this definition")
+    embedder(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the embedder.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the embedder domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the embedder is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -131,20 +129,20 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    enricher(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.enricher "Link to this definition")
+    enricher(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the enricher.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the enricher domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the enricher is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -159,26 +157,26 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L646)[#](#scikitplot.corpus.FluentCorpus.explain "Link to this definition")
+    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L646)
     :   Return a JSON-compatible explanation of configuration and validity.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    export(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.export "Link to this definition")
+    export(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the export.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the export domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the export is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -193,20 +191,20 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    filter(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.filter "Link to this definition")
+    filter(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the filter.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the filter domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the filter is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -221,13 +219,13 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    classmethod from\_config(**config=None**, **\***, **stages=None**, **\*\*fragments**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L437)[#](#scikitplot.corpus.FluentCorpus.from_config "Link to this definition")
+    classmethod from\_config(*config=None*, *\**, *stages=None*, *\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L437)
     :   Generate a fluent plan from a user mapping plus keyword fragments.
 
         This is the data-driven counterpart to chained setters. It is useful for
@@ -235,21 +233,21 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         preserving the same canonical conflict/validation rules.
 
         Parameters:
-        :   * ****config**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-            * ****stages**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]** **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****fragments**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **config** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+            * **stages** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]* *|* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **fragments** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    identity(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.identity "Link to this definition")
+    identity(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the identity.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the identity domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the identity is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -264,20 +262,20 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    index(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.index "Link to this definition")
+    index(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the index.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the index domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the index is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -292,28 +290,28 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    iter\_variants(**\***, **max\_variants=256**, **\*\*choices**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L559)[#](#scikitplot.corpus.FluentCorpus.iter_variants "Link to this definition")
+    iter\_variants(*\**, *max\_variants=256*, *\*\*choices*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L559)
     :   Lazily generate a deterministic bounded configuration grid.
 
-        The full Cartesian size is validated **before** the first value is
+        The full Cartesian size is validated *before* the first value is
         yielded. This preserves the existing safety bound while letting
         callers stream variants into CI/tuning loops without materializing
         every [`FluentCorpus`](#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") instance at once.
 
         Parameters:
-        :   * ****max\_variants**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****choices**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   * **max\_variants** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **choices** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")[[**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")]
+        :   [*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")[[*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")]
 
-    materialize(**\***, **policy=None**, **registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L708)[#](#scikitplot.corpus.FluentCorpus.materialize "Link to this definition")
+    materialize(*\**, *policy=None*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L708)
     :   Validate this plan and construct a [`RuntimeCorpus`](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus").
 
         Unlike the fluent setters, materialization is an operational boundary:
@@ -322,20 +320,20 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         [`RuntimeCorpus.run`](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus.run "scikitplot.corpus.RuntimeCorpus.run") or [`RuntimeCorpus.add`](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus.add "scikitplot.corpus.RuntimeCorpus.add") is called.
 
         Parameters:
-        :   * ****policy**** ([**RuntimePolicy**](scikitplot.corpus.RuntimePolicy.html#scikitplot.corpus.RuntimePolicy "scikitplot.corpus.RuntimePolicy") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Mapping****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
-            * ****registry**** ([**ComponentRegistry**](scikitplot.corpus.ComponentRegistry.html#scikitplot.corpus.ComponentRegistry "scikitplot.corpus.ComponentRegistry") **|** **None**)
+        :   * **policy** ([*RuntimePolicy*](scikitplot.corpus.RuntimePolicy.html#scikitplot.corpus.RuntimePolicy "scikitplot.corpus.RuntimePolicy") *|* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Mapping**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]* *|* *None*)
+            * **registry** ([*ComponentRegistry*](scikitplot.corpus.ComponentRegistry.html#scikitplot.corpus.ComponentRegistry "scikitplot.corpus.ComponentRegistry") *|* *None*)
 
         Return type:
         :   [RuntimeCorpus](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus")
 
-    normalizer(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.normalizer "Link to this definition")
+    normalizer(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the normalizer.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the normalizer domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the normalizer is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -350,26 +348,26 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L638)[#](#scikitplot.corpus.FluentCorpus.plan "Link to this definition")
+    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L638)
     :   Return the canonical plan this builder describes.
 
         Return type:
-        :   [**CorpusPlan**](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
+        :   [*CorpusPlan*](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
 
-    reader(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.reader "Link to this definition")
+    reader(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the reader.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the reader domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the reader is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -384,13 +382,13 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_chunker(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_chunker "Link to this definition")
+    replace\_chunker(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the chunker, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -400,12 +398,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_embedder(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_embedder "Link to this definition")
+    replace\_embedder(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the embedder, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -415,12 +413,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_enricher(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_enricher "Link to this definition")
+    replace\_enricher(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the enricher, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -430,12 +428,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_export(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_export "Link to this definition")
+    replace\_export(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the export, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -445,12 +443,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_filter(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_filter "Link to this definition")
+    replace\_filter(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the filter, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -460,12 +458,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_identity(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_identity "Link to this definition")
+    replace\_identity(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the identity, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -475,12 +473,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_index(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_index "Link to this definition")
+    replace\_index(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the index, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -490,12 +488,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_normalizer(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_normalizer "Link to this definition")
+    replace\_normalizer(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the normalizer, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -505,12 +503,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_reader(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_reader "Link to this definition")
+    replace\_reader(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the reader, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -520,12 +518,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_retrieval(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_retrieval "Link to this definition")
+    replace\_retrieval(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the retrieval, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -535,12 +533,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_source(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_source "Link to this definition")
+    replace\_source(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the source, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -550,12 +548,12 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    replace\_storage(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L765)[#](#scikitplot.corpus.FluentCorpus.replace_storage "Link to this definition")
+    replace\_storage(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L765)
     :   Replace the storage, whether or not one is already configured.
 
         The explicit counterpart to the error-by-default rule: the
@@ -565,19 +563,19 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
         :   FluentCorpus
 
         Parameters:
-        :   ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    retrieval(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.retrieval "Link to this definition")
+    retrieval(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the retrieval.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the retrieval domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the retrieval is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -592,20 +590,20 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    source(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.source "Link to this definition")
+    source(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the source.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the source domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the source is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -620,36 +618,36 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    stages(**\*stages**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L622)[#](#scikitplot.corpus.FluentCorpus.stages "Link to this definition")
+    stages(*\*stages*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L622)
     :   Set an explicit pipeline stage order.
 
-        Notes
+        **Notes**
 
-        ****Developer.**** This is the **only** way to express execution order.
+        **Developer.** This is the *only* way to express execution order.
         Chained configuration calls deliberately do not, because a chain whose
         order silently changed the pipeline would be a second execution engine
         defined by call order.
 
         Parameters:
-        :   ****stages**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **stages** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    storage(**value**, **\***, **conflict='error'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L734)[#](#scikitplot.corpus.FluentCorpus.storage "Link to this definition")
+    storage(*value*, *\**, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L734)
     :   Configure the storage.
 
         Parameters:
-        :   ****value****Any
+        :   **value**Any
             :   Configuration fragment or component for the storage domain.
 
-            ****conflict****{{‘error’, ‘replace’}}, optional
+            **conflict**{{‘error’, ‘replace’}}, optional
             :   What to do if the storage is already configured. Default
                 `'error'`: silently discarding the previous value would be
                 a configuration that looks applied but was overwritten.
@@ -664,51 +662,51 @@ class scikitplot.corpus.FluentCorpus(**plan=None**)[[source]](https://github.com
                 `'error'`.
 
         Parameters:
-        :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L642)[#](#scikitplot.corpus.FluentCorpus.validate "Link to this definition")
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L642)
     :   Return cross-fragment problems, empty when coherent.
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**ErrorRecord**](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*ErrorRecord*](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord")]
 
-    variants(**\***, **max\_variants=256**, **\*\*choices**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L582)[#](#scikitplot.corpus.FluentCorpus.variants "Link to this definition")
+    variants(*\**, *max\_variants=256*, *\*\*choices*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L582)
     :   Materialize [`iter_variants`](#scikitplot.corpus.FluentCorpus.iter_variants "scikitplot.corpus.FluentCorpus.iter_variants") as a convenience tuple.
 
         Use [`iter_variants`](#scikitplot.corpus.FluentCorpus.iter_variants "scikitplot.corpus.FluentCorpus.iter_variants") when the consumer itself is streaming or when
         constructing every variant object at once is unnecessary.
 
         Parameters:
-        :   * ****max\_variants**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****choices**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   * **max\_variants** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **choices** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus"), …]
+        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus"), …]
 
-    with\_overrides(**config=None**, **\*\*fragments**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L501)[#](#scikitplot.corpus.FluentCorpus.with_overrides "Link to this definition")
+    with\_overrides(*config=None*, *\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L501)
     :   Return a copy with explicit multi-domain replacements.
 
         Parameters:
-        :   * ****config**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-            * ****fragments**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **config** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+            * **fragments** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-    without(**\*domains**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L509)[#](#scikitplot.corpus.FluentCorpus.without "Link to this definition")
+    without(*\*domains*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L509)
     :   Return a copy with selected configuration domains removed.
 
         Parameters:
-        :   ****domains**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **domains** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**FluentCorpus**](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
+        :   [*FluentCorpus*](#scikitplot.corpus.FluentCorpus "scikitplot.corpus._plan.FluentCorpus")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_corpus_script_thumb.png)
 

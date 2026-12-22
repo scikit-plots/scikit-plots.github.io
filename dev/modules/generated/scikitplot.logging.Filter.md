@@ -1,6 +1,6 @@
-# Filter[#](#filter "Link to this heading")
+# Filter
 
-class scikitplot.logging.Filter(**name=''**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L769)[#](#scikitplot.logging.Filter "Link to this definition")
+class scikitplot.logging.Filter(*name=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L769)
 :   Filter instances are used to perform arbitrary filtering of LogRecords.
 
     Loggers and Handlers can optionally use Filter instances to filter
@@ -10,7 +10,7 @@ class scikitplot.logging.Filter(**name=''**)[[source]](https://github.com/scikit
     “A.B.C”, “A.B.C.D”, “A.B.D” etc. but not “A.BB”, “B.A.B” etc. If
     initialized with the empty string, all events are passed.
 
-    filter(**record**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L791)[#](#scikitplot.logging.Filter.filter "Link to this definition")
+    filter(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L791)
     :   Determine if the specified record is to be logged.
 
         Returns True if the record should be logged, or False otherwise.

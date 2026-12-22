@@ -1,8 +1,8 @@
 Scikit-plots Contributing
   
- 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
+ 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
 
-# [Contributing Guidelines to scikit-plots](#id1)[#](#contributing-guidelines-to-scikit-plots "Link to this heading")
+# [Contributing Guidelines to scikit-plots](#id1)
 
 Thank you for your interest in helping to improve scikit-plots!
 
@@ -24,7 +24,7 @@ reporting and fixing bugs, requesting and implementing new features…
 [scikit-learn developer documentation](https://scikit-learn.org/dev/developers/index.html)
 Scikit-plots is grateful to the these teams for their documentation efforts.
 
-## [Quickstart Contribute Guide](#id2)[#](#quickstart-contribute-guide "Link to this heading")
+## [Quickstart Contribute Guide](#id2)
 
 Here you’ll find all the guidance and resources you need to quickly start contributing to this project.
 
@@ -53,6 +53,7 @@ quickstart
   * [Propose your changes as a pull request](git_edit_workflow_examples.html#propose-your-changes-as-a-pull-request)
   * [Edit the changelog](git_edit_workflow_examples.html#edit-the-changelog)
   * [Revise and push as necessary](git_edit_workflow_examples.html#revise-and-push-as-necessary)
+
 **Docker Desktop or Github Codespaces**
 
 Fast launch by `pre-installed` Docker Env:
@@ -91,7 +92,7 @@ docker
   * [📦 Conda/Anaconda Environment Guidelines](guide_python_env_manager.html#conda-anaconda-environment-guidelines)
   * [📦 Pipenv Environment Guidelines](guide_python_env_manager.html#pipenv-environment-guidelines)
 
-## [GitHub issue tracker](#id3)[#](#github-issue-tracker "Link to this heading")
+## [GitHub issue tracker](#id3)
 
 The [issue tracker](https://github.com/scikit-plots/scikit-plots/issues) serves as the
 centralized location for making feature requests, reporting bugs, identifying major
@@ -117,7 +118,7 @@ Since scikit-plots is an open source project with limited resources, we encourag
 to also [participate](guide_gs_contribute.html#contribute-code) in fixing bugs and implementing new
 features.
 
-## [Getting Started Contribute Guide](#id4)[#](#getting-started-contribute-guide "Link to this heading")
+## [Getting Started Contribute Guide](#id4)
 
 We welcome you to get more involved with the scikit-plots project! If you are new
 to contributing, we recommend that you first read our
@@ -147,7 +148,7 @@ Build community
 
 [How do I start a pull request?](guide_gs_contribute.html#how-to-pull-request)
 
-## [Development Workflow Guide](#id5)[#](#development-workflow-guide "Link to this heading")
+## [Development Workflow Guide](#id5)
 
 If you are contributing code or documentation, please follow our guide for setting up
 and managing a development environment and workflow:
@@ -162,6 +163,7 @@ and managing a development environment and workflow:
   * [Install scikit-plots in editable mode](guide_devel_setup.html#install-scikit-plots-in-editable-mode)
   * [Verify the Installation](guide_devel_setup.html#verify-the-installation)
   * [Install pre-commit hooks](guide_devel_setup.html#install-pre-commit-hooks)
+
 **Workflow Guide**
 
 * [Development Workflow Guide](guide_devel_workflow.html)
@@ -174,12 +176,14 @@ and managing a development environment and workflow:
   * [Update a pull request](guide_devel_workflow.html#update-a-pull-request)
   * [Manage commit history](guide_devel_workflow.html#manage-commit-history)
   * [Automated tests](guide_devel_workflow.html#automated-tests)
+
 **Troubleshooting Guide**
 
 * [Troubleshooting Guide](guide_troubleshooting.html)
   * [Problems with git](guide_troubleshooting.html#problems-with-git)
   * [Unlink of file `*/_c_internal_utils.cp311-win_amd64.pyd` failed](guide_troubleshooting.html#unlink-of-file-c-internal-utils-cp311-win-amd64-pyd-failed)
   * [Windows compilation errors](guide_troubleshooting.html#windows-compilation-errors)
+
 **Coding Guide**
 
 * [Coding Guide](guide_code.html)
@@ -192,6 +196,7 @@ and managing a development environment and workflow:
   * [Including C Code](guide_code.html#including-c-code)
   * [Requirements Specific to Affiliated Packages](guide_code.html#requirements-specific-to-affiliated-packages)
   * [Examples](guide_code.html#examples)
+
 **C or Cython Extensions Guide**
 
 * [C or Cython Extensions Guide](guide_ccython.html)
@@ -209,6 +214,7 @@ and managing a development environment and workflow:
   * [Performance](guide_cpu_dispatch.html#performance)
   * [CI and wheels](guide_cpu_dispatch.html#ci-and-wheels)
   * [Review checklist](guide_cpu_dispatch.html#review-checklist)
+
 **Python Free-threaded (No-GIL) Guide**
 
 * [Python Free-threaded Guide](guide_python_nogil.html)
@@ -221,6 +227,7 @@ and managing a development environment and workflow:
   * [Risks vs Benefits Matrix](guide_python_nogil.html#risks-vs-benefits-matrix)
   * [Migration Checklist](guide_python_nogil.html#migration-checklist)
   * [Who Should Not Use Free-Threaded Python Yet](guide_python_nogil.html#who-should-not-use-free-threaded-python-yet)
+
 **Development Details Guide**
 
 * [Development Details Guide](guide_devel_details.html)
@@ -235,7 +242,7 @@ and managing a development environment and workflow:
   * [Troubleshooting the build](guide_devel_details.html#troubleshooting-the-build)
   * [External C Libraries](guide_devel_details.html#external-c-libraries)
 
-## [Policies and Guidelines for Consistent Maintenance and Workflow Management](#id6)[#](#policies-and-guidelines-for-consistent-maintenance-and-workflow-management "Link to this heading")
+## [Policies and Guidelines for Consistent Maintenance and Workflow Management](#id6)
 
 These policies and guidelines help us maintain consistency in the various types
 of maintenance work. If you are writing code or documentation, following these policies
@@ -249,6 +256,7 @@ manage, or release manage, these guidelines describe how our current process wor
 * [Code Testing Guidelines](guide_code_testing.html)
 * [Testing Guidelines](guide_test.html)
 * [Command-Line Scripts Guide](guide_scripts_cli.html)
+
 **Documentation Guide**
 
 * [Documentation Writing Guidelines](guide_document_write.html)
@@ -258,24 +266,26 @@ manage, or release manage, these guidelines describe how our current process wor
 * [🌍 Internationalization (i18n) Guide](guide_document_internationalization.html#id1)
 * [Further Reading](guide_document_internationalization.html#further-reading)
 * [Review Recommendations](guide_document_internationalization.html#review-recommendations)
+
 **Maintainer Guide**
 
 This section is about preparing a major/minor release, a release candidate (RC), or a bug-fix release.
 
 * [Maintainer Guidelines](guide_maintainer.html)
 * [conda-forge Guidelines](guide_maintainer_conda_forge.html)
+
 **Maintenance Guide**
 
 * [Release Guidelines](guide_release.html)
 * [Community Management Guidelines](guide_communication.html)
 * [Dependency Version Policy Guidelines](guide_min_dep_policy.html)
 * [Sp Enhancement Proposals](SPEP/index.html)
+
 **Triage And Review Guide**
 
 * [Bug Triaging and Issue Curation Guidelines](guide_triage.html)
 * [Pull Request Guidelines](guide_pr.html)
+
 **Git Resources Guide**
 
 * [Git Resources Guide](guide_git_resources.html)
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/devel/index.rst)[Show Source](../_sources/devel/index.rst.txt)

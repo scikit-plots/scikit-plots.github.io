@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-a-tale-of-two-cities-mp3-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Process an MP3 with Corpus[#](#process-an-mp3-with-corpus "Link to this heading")
+# Process an MP3 with Corpus
 
 This example shows the audio ingestion path without making a documentation
 build depend on a speech model download.
@@ -22,7 +22,7 @@ The example demonstrates:
 * optional NLTK enrichment when local NLTK resources are present,
 * optional real Whisper ASR only when the gallery is explicitly opted in.
 
-## Optional capability rule[#](#optional-capability-rule "Link to this heading")
+## Optional capability rule
 
 Missing optional packages or local data resources are reported as `SKIP`.
 Unexpected failures after a capability has been explicitly enabled are not
@@ -72,7 +72,7 @@ _SCIKITPLOT_CORPUS_ALLOW_DOWNLOADS = os.getenv("SCIKITPLOT_CORPUS_ALLOW_DOWNLOAD
 
 ```
 
-## Resolve the bundled audio asset[#](#resolve-the-bundled-audio-asset "Link to this heading")
+## Resolve the bundled audio asset
 
 The local asset is the reproducible execution path. If a documentation
 packaging step omitted it, the example reports a bounded skip rather than
@@ -93,7 +93,7 @@ _AUDIO_PATH = _DATA_DIR / "tale_of_two_cities_01_dickens_64kb.mp3"
 
 ```
 
-## Optional-capability preflight helpers[#](#optional-capability-preflight-helpers "Link to this heading")
+## Optional-capability preflight helpers
 
 These checks do not install packages, download NLTK resources, or fetch
 Whisper model weights.
@@ -131,7 +131,7 @@ def _probe_whisper_backend() -> tuple[bool, str]:
 
 ```
 
-## Prepare a deterministic companion transcript[#](#prepare-a-deterministic-companion-transcript "Link to this heading")
+## Prepare a deterministic companion transcript
 
 `AudioReader` searches for a same-stem companion in this order:
 
@@ -187,7 +187,7 @@ Companion: /tmp/scikitplot-audio-gallery-0p69aqm_/tale_of_two_cities_01_dickens_
 
 ```
 
-## Process the MP3 through CorpusPipeline[#](#process-the-mp3-through-corpuspipeline "Link to this heading")
+## Process the MP3 through CorpusPipeline
 
 `transcribe=True` is intentional here. Because the SRT companion exists,
 [`AudioReader`](../../modules/generated/scikitplot.corpus.AudioReader.html#scikitplot.corpus.AudioReader "scikitplot.corpus.AudioReader") consumes it first and never initializes Whisper. In this
@@ -230,7 +230,7 @@ Documents produced: 5
 
 ```
 
-## Inspect audio-specific evidence[#](#inspect-audio-specific-evidence "Link to this heading")
+## Inspect audio-specific evidence
 
 Companion SRT cues carry start/end timecodes. The sentence chunker preserves
 those source timecodes when one cue produces multiple sentence chunks.
@@ -273,7 +273,7 @@ for i, doc in enumerate(core_documents[:5]):
 
 ```
 
-## Dependency-free NLP enrichment[#](#dependency-free-nlp-enrichment "Link to this heading")
+## Dependency-free NLP enrichment
 
 SIMPLE tokenization and frequency keywords do not need NLTK when stopword
 removal is disabled. This gives the beginner example a real enrichment
@@ -306,7 +306,7 @@ Portable keywords: ['this', 'is', 'librivox', 'recording']
 
 ```
 
-## Optional richer NLTK enrichment[#](#optional-richer-nltk-enrichment "Link to this heading")
+## Optional richer NLTK enrichment
 
 The original showcase used NLTK tokenization, WordNet lemmatization, and a
 Snowball stemmer. That scenario is preserved, but it runs only when NLTK and
@@ -354,7 +354,7 @@ NLTK stems: ['this', 'is', 'librivox', 'record']
 
 ```
 
-## Optional real Whisper ASR[#](#optional-real-whisper-asr "Link to this heading")
+## Optional real Whisper ASR
 
 A companion transcript is usually the best reproducible docs/CI path.
 Real ASR is intentionally opt-in because Whisper may need large model files.
@@ -433,7 +433,7 @@ Whisper documents: 4
 
 ```
 
-## Remote MP3 ingestion — code-only[#](#remote-mp3-ingestion-code-only "Link to this heading")
+## Remote MP3 ingestion — code-only
 
 `CorpusPipeline.run` and `run_url` can also accept a remote media URL.
 The network path is not executed during a normal gallery build.
@@ -449,7 +449,7 @@ result = pipeline.run_url(
 For reproducible documentation or batch processing, prefer local audio plus a
 pre-generated companion transcript when practical.
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 The most reproducible audio workflow is:
 
@@ -459,7 +459,7 @@ Whisper remains available as an opt-in fallback when no companion is present.
 Optional NLP resources can enrich the resulting documents, but they should
 not be prerequisites for basic media ingestion.
 
-## Cleanup[#](#cleanup "Link to this heading")
+## Cleanup
 
 Only temporary copies of the MP3 and generated companion transcript were
 created by this example.
@@ -477,7 +477,7 @@ Temporary audio workspace cleaned.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 7.353 seconds)
+**Total running time of the script:** (0 minutes 7.353 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_a_tale_of_two_cities_mp3_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_a_tale_of_two_cities_mp3_script.ipynb)
 
@@ -487,7 +487,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_a_tale_of_two_cities_mp3_script.zip`](../../_downloads/d95b4519d0b92da5d7e7839f1bd017e6/plot_corpus_a_tale_of_two_cities_mp3_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_backend_policy_script_thumb.png)
 

@@ -1,4 +1,4 @@
-# Rank-BM25[#](#rank-bm25 "Link to this heading")
+# Rank-BM25
 
 Examples for [`rank_bm25`](../../apis/scikitplot.rank_bm25.html#module-scikitplot.rank_bm25 "scikitplot.rank_bm25") are arranged as a learning path for
 lexical retrieval rather than as isolated API demonstrations. They use only
@@ -9,7 +9,7 @@ The examples intentionally avoid inventing a plotting layer for a text-ranking
 API. Sphinx-Gallery still uses `plot_*.py` filenames, but these examples
 render their useful output as code and text.
 
-## Install[#](#install "Link to this heading")
+## Install
 
 The full Scikit-Plots distribution already includes Rank-BM25:
 
@@ -36,23 +36,23 @@ they own overlapping `scikitplot` package files. See
 [Scikit-Plots Partial Distributions](../../affiliated/index.html#affiliated-packages-index) for the partial-distribution
 model.
 
-## Start here[#](#start-here "Link to this heading")
+## Start here
 
-1. ****Quick start and stable identities**** — build a [`BM25Okapi`](../../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi") index,
+1. **Quick start and stable identities** — build a [`BM25Okapi`](../../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi") index,
    retrieve by document ID, see deterministic tie ordering, and verify that an
    out-of-vocabulary query returns no sparse hits.
-2. ****Choose a recipe**** — run the same corpus through [`BM25Okapi`](../../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"),
+2. **Choose a recipe** — run the same corpus through [`BM25Okapi`](../../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"),
    [`BM25L`](../../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L"), and [`BM25Plus`](../../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus"); inspect the versioned recipe identity
    and compare rankings without treating one score scale as interchangeable
    with another.
-3. ****Sparse retrieval versus dense diagnostics**** — use
+3. **Sparse retrieval versus dense diagnostics** — use
    [`BM25.candidate_count`](../../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.candidate_count "scikitplot.rank_bm25.BM25.candidate_count"), [`BM25.get_top_ids`](../../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.get_top_ids "scikitplot.rank_bm25.BM25.get_top_ids"), and
    [`BM25.get_scores`](../../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.get_scores "scikitplot.rank_bm25.BM25.get_scores") for the jobs they actually perform.
-4. ****Save and reload an index**** — publish a pre-tokenized index to a temporary
+4. **Save and reload an index** — publish a pre-tokenized index to a temporary
    directory, reload it, and verify that identities and retrieval survive the
    round trip.
 
-## Which example should I use?[#](#which-example-should-i-use "Link to this heading")
+## Which example should I use?
 
 | Goal | Example |
 | --- | --- |
@@ -61,7 +61,7 @@ model.
 | Understand candidate filtering and whole-corpus scores | [Sparse Retrieval and Dense BM25 Diagnostics](plot_rank_bm25_sparse_dense_script.html#sphx-glr-auto-examples-rank-bm25-plot-rank-bm25-sparse-dense-script-py) |
 | Persist an index across process starts | [Persist and Reload a Rank-BM25 Index](plot_rank_bm25_persistence_script.html#sphx-glr-auto-examples-rank-bm25-plot-rank-bm25-persistence-script-py) |
 
-## What the gallery treats as the contract[#](#what-the-gallery-treats-as-the-contract "Link to this heading")
+## What the gallery treats as the contract
 
 The examples follow the current public behavior rather than assumptions from
 other BM25 libraries:

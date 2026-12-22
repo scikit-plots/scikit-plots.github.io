@@ -1,4 +1,4 @@
-# MemMap[#](#memmap "Link to this heading")
+# MemMap
 
 Examples related to the [`memmap`](../../apis/scikitplot.memmap.html#module-scikitplot.memmap "scikitplot.memmap") submodule.
 

@@ -1,6 +1,6 @@
-# easy\_cython[#](#easy-cython "Link to this heading")
+# easy\_cython
 
-## Easy: memoryview sum[#](#easy-memoryview-sum "Link to this heading")
+## Easy: memoryview sum
 
 Typed memoryview summation loop.
 
@@ -23,7 +23,7 @@ def sum_doubles(double[:] x):
 
 ```
 
-## Sum memoryview (Cython)[#](#sum-memoryview-cython "Link to this heading")
+## Sum memoryview (Cython)
 
 Typed memoryview loop.
 
@@ -46,7 +46,7 @@ def sum1d(double[:] x):
 
 ```
 
-## Sum 1D memoryview[#](#sum-1d-memoryview "Link to this heading")
+## Sum 1D memoryview
 
 Summation over a typed memoryview; works with any buffer provider.
 
@@ -72,7 +72,7 @@ def sum_int64(long[:] x):
 
 ```
 
-## Dot product on Python sequences[#](#dot-product-on-python-sequences "Link to this heading")
+## Dot product on Python sequences
 
 ```
 # cython: language_level=3
@@ -120,7 +120,7 @@ cpdef double dot_list(object x, object y):
 
 ```
 
-## Scale vector with double[:] memoryview[#](#scale-vector-with-double-memoryview "Link to this heading")
+## Scale vector with double[:] memoryview
 
 ```
 # cython: language_level=3
@@ -152,7 +152,7 @@ cpdef void scale(double[:] x, double alpha):
 
 ```
 
-## L2 norm with memoryview[#](#l2-norm-with-memoryview "Link to this heading")
+## L2 norm with memoryview
 
 ```
 # cython: language_level=3
@@ -172,7 +172,7 @@ cpdef double norm2(double[:] x):
 
 ```
 
-## Vector add on sequences (returns list)[#](#vector-add-on-sequences-returns-list "Link to this heading")
+## Vector add on sequences (returns list)
 
 ```
 # cython: language_level=3
@@ -198,7 +198,7 @@ cpdef list add_list(object x, object y):
 
 ```
 
-## Parse unsigned int from ASCII bytes[#](#parse-unsigned-int-from-ascii-bytes "Link to this heading")
+## Parse unsigned int from ASCII bytes
 
 ```
 # cython: language_level=3

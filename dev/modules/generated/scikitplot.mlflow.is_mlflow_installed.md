@@ -1,6 +1,6 @@
-# is\_mlflow\_installed[#](#is-mlflow-installed "Link to this heading")
+# is\_mlflow\_installed
 
-scikitplot.mlflow.is\_mlflow\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_utils.py#L62)[#](#scikitplot.mlflow.is_mlflow_installed "Link to this definition")
+scikitplot.mlflow.is\_mlflow\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_utils.py#L62)
 :   Check whether MLflow is installed in the current Python environment.
 
     Returns:
@@ -10,6 +10,6 @@ scikitplot.mlflow.is\_mlflow\_installed()[[source]](https://github.com/scikit-pl
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     This does not import MLflow; it checks import metadata only.

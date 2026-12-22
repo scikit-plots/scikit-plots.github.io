@@ -1,10 +1,10 @@
-# DetectorRegistry[#](#detectorregistry "Link to this heading")
+# DetectorRegistry
 
-class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L487)[#](#scikitplot.cleanprompt.DetectorRegistry "Link to this definition")
+class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L487)
 :   An ordered, immutable-by-convention collection of detectors.
 
     Parameters:
-    :   ****detectors****iterable of Detector, optional
+    :   **detectors**iterable of Detector, optional
         :   Initial detectors.
 
     Raises:
@@ -12,21 +12,21 @@ class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](http
         :   If two detectors share a name.
 
     Parameters:
-    :   ****detectors**** (**Iterable****[**[**Detector**](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt.Detector")**]** **|** **None**)
+    :   **detectors** (*Iterable**[*[*Detector*](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt.Detector")*]* *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** `add` returns `self` for chaining but mutates, so a
+    **Developer notes.** `add` returns `self` for chaining but mutates, so a
     registry is a builder, not a value. The engine never mutates one; it reads
     the registry once per pass. Names must be unique because arbitration uses
     the detector name as its final, deterministic tie-break — two detectors
     sharing a name would make the outcome depend on insertion order.
 
-    add(**detector**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L517)[#](#scikitplot.cleanprompt.DetectorRegistry.add "Link to this definition")
+    add(*detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L517)
     :   Append a detector.
 
         Parameters:
-        :   ****detector****Detector
+        :   **detector**Detector
             :   The detector to add.
 
         Returns:
@@ -38,23 +38,23 @@ class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](http
             :   If a detector of the same name is already registered.
 
         Parameters:
-        :   ****detector**** ([**Detector**](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt._detectors.Detector"))
+        :   **detector** ([*Detector*](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt._detectors.Detector"))
 
         Return type:
-        :   [**DetectorRegistry**](#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt._detectors.DetectorRegistry")
+        :   [*DetectorRegistry*](#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt._detectors.DetectorRegistry")
 
-    detect\_all(**text**, **policy**, **detectors=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L571)[#](#scikitplot.cleanprompt.DetectorRegistry.detect_all "Link to this definition")
+    detect\_all(*text*, *policy*, *detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L571)
     :   Run detectors and collect every span.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The original text.
 
-            ****policy****RedactionPolicy
+            **policy**RedactionPolicy
             :   The active policy; supplies [`Limits.max_spans`](scikitplot.cleanprompt.Limits.html#scikitplot.cleanprompt.Limits.max_spans "scikitplot.cleanprompt.Limits.max_spans") and
                 [`RedactionPolicy.min_confidence`](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy.min_confidence "scikitplot.cleanprompt.RedactionPolicy.min_confidence").
 
-            ****detectors****sequence of Detector, optional
+            **detectors**sequence of Detector, optional
             :   Override the registry’s own detectors.
 
         Returns:
@@ -69,20 +69,20 @@ class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](http
             :   If more than [`Limits.max_spans`](scikitplot.cleanprompt.Limits.html#scikitplot.cleanprompt.Limits.max_spans "scikitplot.cleanprompt.Limits.max_spans") spans are produced.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
-            * ****detectors**** (**Sequence****[**[**Detector**](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt.Detector")**]** **|** **None**)
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
+            * **detectors** (*Sequence**[*[*Detector*](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt.Detector")*]* *|* *None*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span")]
 
-        Notes
+        **Notes**
 
-        ****Developer notes.**** The span cap is checked while collecting, not
+        **Developer notes.** The span cap is checked while collecting, not
         afterwards, so a pathological detector cannot exhaust memory before the
         bound is noticed.
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L543)[#](#scikitplot.cleanprompt.DetectorRegistry.kinds "Link to this definition")
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L543)
     :   Return every kind this registry can produce.
 
         Returns:
@@ -92,11 +92,11 @@ class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](http
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    select(**kinds**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L554)[#](#scikitplot.cleanprompt.DetectorRegistry.select "Link to this definition")
+    select(*kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L554)
     :   Return the detectors whose kind is in `kinds`.
 
         Parameters:
-        :   ****kinds****iterable of str
+        :   **kinds**iterable of str
             :   Kinds to keep.
 
         Returns:
@@ -104,7 +104,7 @@ class scikitplot.cleanprompt.DetectorRegistry(**detectors=None**)[[source]](http
             :   In registration order.
 
         Parameters:
-        :   ****kinds**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   **kinds** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
-        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**Detector**](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt._detectors.Detector"), …]
+        :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*Detector*](scikitplot.cleanprompt.Detector.html#scikitplot.cleanprompt.Detector "scikitplot.cleanprompt._detectors.Detector"), …]

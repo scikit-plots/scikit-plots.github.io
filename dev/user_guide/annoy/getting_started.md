@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 Use `Index` for the high-level Scikit-Plots facade. `AnnoyIndex` and
 `Annoy` expose the lower-level compiled API.
@@ -21,7 +21,7 @@ high-level `Index` also supports lazy dimensionality when constructed
 with `0` or `None` and the first added vector can establish the dimension.
 Do not mix vector lengths in one index.
 
-## Build and query are different phases[#](#build-and-query-are-different-phases "Link to this heading")
+## Build and query are different phases
 
 Annoy is fundamentally build-oriented:
 
@@ -34,7 +34,7 @@ Plan mutations before `build`. If your application needs continuous online
 insertion or deletion, choose a backend designed for mutable indexes rather than
 forcing Annoy to behave like one.
 
-## Metric choice[#](#metric-choice "Link to this heading")
+## Metric choice
 
 The facade accepts the backend’s metric vocabulary and common aliases. Metric
 selection changes the geometry of nearest-neighbor search and must be consistent

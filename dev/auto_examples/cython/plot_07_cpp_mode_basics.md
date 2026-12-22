@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-07-cpp-mode-basics-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# C++ mode basics: cppclass and libcpp containers[#](#c-mode-basics-cppclass-and-libcpp-containers "Link to this heading")
+# C++ mode basics: cppclass and libcpp containers
 
 This example demonstrates a minimal C++-mode build using:
 
@@ -12,7 +12,7 @@ This example demonstrates a minimal C++-mode build using:
 
 No external `.cpp` sources are required (header-only usage).
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 * `noexcept` is intentionally not used in Cython signatures for maximum compatibility.
 * Some compilers may require an explicit C++ standard flag; see the comment near
@@ -30,7 +30,7 @@ from scikitplot import cython
 
 ```
 
-## Generate `python` Module from `cython`[#](#generate-python-module-from-cython "Link to this heading")
+## Generate `python` Module from `cython`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -132,7 +132,7 @@ accumulate_demo() = 30 (expected 30)
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.128 seconds)
+**Total running time of the script:** (0 minutes 1.128 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_07_cpp_mode_basics.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_07_cpp_mode_basics.ipynb)
 
@@ -142,7 +142,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_07_cpp_mode_basics.zip`](../../_downloads/b3d6f8e82886a130ed9c66f50821139e/plot_07_cpp_mode_basics.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_06_multifile_support_files_thumb.png)
 

@@ -1,4 +1,4 @@
-# Index access and privacy[#](#index-access-and-privacy "Link to this heading")
+# Index access and privacy
 
 `ANNImputer` supports different index-access/ownership modes. The distinction
 matters because a nearest-neighbor index is derived from training data and may

@@ -1,6 +1,6 @@
-# CRITICAL[#](#critical "Link to this heading")
+# CRITICAL
 
-scikitplot.logging.CRITICAL = 50[#](#scikitplot.logging.CRITICAL "Link to this definition")
+scikitplot.logging.CRITICAL = 50
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

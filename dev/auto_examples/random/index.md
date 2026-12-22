@@ -1,4 +1,4 @@
-# Random[#](#random "Link to this heading")
+# Random
 
 Examples related to the [`random`](../../apis/scikitplot.random.html#module-scikitplot.random "scikitplot.random") submodule.
 

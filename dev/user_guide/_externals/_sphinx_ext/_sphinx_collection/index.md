@@ -1,16 +1,16 @@
-# Sphinx collection engine[#](#sphinx-collection-engine "Link to this heading")
+# Sphinx collection engine
 
 `_sphinx_collection` is the shared support library behind collection-style
 Sphinx directives. It owns domain-agnostic filtering, sorting, grouping,
 bounded YAML loading, browser metadata, result/status controls and generated
 collection assets.
 
-It is ****not**** a standalone Sphinx extension: there is no package-level
+It is **not** a standalone Sphinx extension: there is no package-level
 `setup(app)` entry point to add to `extensions`. Use a consuming extension
 such as [Sphinx Gallery Grid](../_sphinx_gallery_grid/index.html) or
 [Sphinx YouTube Gallery](../_sphinx_youtube_gallery/index.html).
 
-## Why it exists[#](#why-it-exists "Link to this heading")
+## Why it exists
 
 Keeping collection behavior in one package prevents `gallery-grid` and typed
 adapters from drifting on search/filter/sort behavior. The intended ownership
@@ -23,7 +23,7 @@ is:
 This means a YouTube-specific module should not implement a second search UI,
 and the leaf video player should never paginate gallery cards.
 
-## Programmatic use[#](#programmatic-use "Link to this heading")
+## Programmatic use
 
 The package lazily exposes selection and grouping helpers such as
 `parse_filter`, `parse_sort`, `apply_selection` and `group_records`.
@@ -33,9 +33,9 @@ extensions.
 The package initializer intentionally avoids eager imports so data-only helpers
 remain usable in code paths that do not have Sphinx/docutils installed.
 
-## Bounded YAML contract[#](#bounded-yaml-contract "Link to this heading")
+## Bounded YAML contract
 
-The shared YAML loader uses `yaml.safe_load` ****and**** deterministic resource
+The shared YAML loader uses `yaml.safe_load` **and** deterministic resource
 limits. Current limits are:
 
 | Resource | Limit |
@@ -51,7 +51,7 @@ Recursive aliases and inputs that exceed a bound raise `BoundedYAMLError`.
 These limits exist because safe YAML object construction alone does not prevent
 resource-exhaustion input.
 
-## Generated browser assets[#](#generated-browser-assets "Link to this heading")
+## Generated browser assets
 
 Consuming extensions register a digest of the shared CSS/JavaScript as an HTML
 rebuild dependency. The assets are written atomically and verified again at
@@ -59,7 +59,7 @@ rebuild dependency. The assets are written atomically and verified again at
 document-owned status marker so a mixed old/new incremental build fails instead
 of publishing a structurally inconsistent UI.
 
-## Progressive enhancement[#](#progressive-enhancement "Link to this heading")
+## Progressive enhancement
 
 The static collection remains readable without JavaScript. Browser controls
 may hide, reorder or add local cards after load, but they do not own the

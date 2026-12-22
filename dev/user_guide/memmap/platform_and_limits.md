@@ -1,4 +1,4 @@
-# Platform and limits[#](#platform-and-limits "Link to this heading")
+# Platform and limits
 
 The public API is cross-platform, but native memory mapping is necessarily
 platform-sensitive.

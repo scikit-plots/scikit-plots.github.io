@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 The base `BM25` owns corpus statistics, validation, sparse candidate
 state, persistence and identity. Instantiate a concrete scorer for normal use.

@@ -1,4 +1,4 @@
-# Corpus[#](#corpus "Link to this heading")
+# Corpus
 
 Examples for [`corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") are ordered as a learning path rather
 than by implementation detail.
@@ -20,41 +20,41 @@ pip install scikit-plots[corpus]
 * [semantica-agi/semantica](https://github.com/semantica-agi/semantica)
 * <https://docs.getsemantica.ai/guides/distance-intelligence/#common-pitfalls>
 
-## Start here[#](#start-here "Link to this heading")
+## Start here
 
-1. ****Configure Corpus declaratively**** — learn `FluentCorpus`, immutable
+1. **Configure Corpus declaratively** — learn `FluentCorpus`, immutable
    plans, validation, branching, fingerprints, bounded lazy configuration
    variants, and the `materialize()` boundary.
-2. ****Compose policy families explicitly**** — use `CorpusPolicyBundle`
+2. **Compose policy families explicitly** — use `CorpusPolicyBundle`
    for reusable local/strict/networked/docs presets without collapsing runtime,
    backend, downloader, and per-document error semantics.
-3. ****Customize optional backends safely**** — preflight the exact reader chain,
+3. **Customize optional backends safely** — preflight the exact reader chain,
    inspect readiness, order backends with `BackendPolicy`, and plug in a
    user-side `ASRBackend` without model downloads.
-4. ****Use lexical edit distance**** — use [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") directly
+4. **Use lexical edit distance** — use [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") directly
    and as a deterministic Corpus retrieval scorer.
-5. ****Build and search a real Hamlet corpus**** — use
+5. **Build and search a real Hamlet corpus** — use
    `RuntimeCorpus` end to end: `run()`, `add()`, storage, retrieval,
    export, and lifecycle.
-6. ****Compare chunking strategies**** — compare sentence, word, fixed-window, and
+6. **Compare chunking strategies** — compare sentence, word, fixed-window, and
    morphological semantic chunking on the same OCR text.
-7. ****Process an MP3**** — learn audio provenance and companion-transcript
+7. **Process an MP3** — learn audio provenance and companion-transcript
    precedence without requiring Whisper in the normal gallery path.
-8. ****Process a mixed-media ZIP**** — inspect archive-member routing,
+8. **Process a mixed-media ZIP** — inspect archive-member routing,
    `archive.zip/member.ext` provenance, and per-extension reader settings.
-9. ****Process a YouTube transcript**** — execute a deterministic local proxy,
+9. **Process a YouTube transcript** — execute a deterministic local proxy,
    configure the real YouTube reader, and keep the live transcript request
    explicit and optional.
-10. ****Build a multi-source WHO corpus**** — see the explicit stage-by-stage
+10. **Build a multi-source WHO corpus** — see the explicit stage-by-stage
     integration path, partial source success, keyword retrieval, adapters, and
     where `CorpusBuilder` fits.
-11. ****Read source code**** — `CodeReader` from one file to a folder of
+11. **Read source code** — `CodeReader` from one file to a folder of
     languages, custom extensions, awkward encodings and a line-coverage check.
-12. ****Read Lean proofs**** — `LeanReader`: one chunk per command, proofs
+12. **Read Lean proofs** — `LeanReader`: one chunk per command, proofs
     kept or dropped, audit flags (`sorry`, `native_decide`, `axiom`,
     `#exit`), references, long proofs in parts, Lean 3 and hostile input.
 
-## Which API should I use?[#](#which-api-should-i-use "Link to this heading")
+## Which API should I use?
 
 | Goal | Start with |
 | --- | --- |
@@ -64,7 +64,7 @@ pip install scikit-plots[corpus]
 | Execute a Fluent plan and manage runtime state/lifecycle | `RuntimeCorpus` |
 | Extend vector indexing/retrieval directly | `RetrievalIndex` / `VectorIndexBackend` |
 
-## Capability matrix[#](#capability-matrix "Link to this heading")
+## Capability matrix
 
 The normal gallery path prefers deterministic local execution. Optional
 capabilities are either preflighted and skipped when unavailable, or shown as
@@ -83,7 +83,7 @@ configuration-only examples.
 | YouTube transcript | local synthetic proxy | youtube-transcript-api + network, NLTK | live/optional sections `SKIP` |
 | WHO multi-source integration | local sidecars only | PDF/OCR/Whisper | each unavailable source reports `SKIP`; successful evidence remains |
 
-## Gallery reliability rule[#](#gallery-reliability-rule "Link to this heading")
+## Gallery reliability rule
 
 The examples distinguish optional capability absence from real defects:
 
@@ -103,7 +103,7 @@ The examples distinguish optional capability absence from real defects:
 
 A missing local sidecar never silently enables public-network access.
 
-## Install only what you need[#](#install-only-what-you-need "Link to this heading")
+## Install only what you need
 
 The core text/runtime examples use the normal Corpus installation. Media and
 NLP examples may additionally use packages such as NLTK, an OCR backend,
@@ -113,7 +113,7 @@ be required for the corresponding optional path.
 Do not install every optional dependency merely to read the gallery. The
 portable path is designed to remain useful when those capabilities are absent.
 
-## Browser / WASM note[#](#browser-wasm-note "Link to this heading")
+## Browser / WASM note
 
 Declarative configuration, local text processing, and portable brute-force
 retrieval are the strongest browser/WASM candidates. OCR, Whisper, native ANN

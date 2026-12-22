@@ -1,13 +1,11 @@
-# Embedder[#](#embedder "Link to this heading")
+# Embedder
 
-class scikitplot.mcp.Embedder(**\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_corpus_annoy.py#L66)[#](#scikitplot.mcp.Embedder "Link to this definition")
+class scikitplot.mcp.Embedder(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L66)
 :   Anything that turns a query string into a vector (e.g. corpus `EmbeddingEngine`).
 
-    embed(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_corpus_annoy.py#L69)[#](#scikitplot.mcp.Embedder.embed "Link to this definition")
+    embed(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L69)
     :   Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.mcp.Embedder.rst)[Show Source](../../_sources/modules/generated/scikitplot.mcp.Embedder.rst.txt)
+        :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")

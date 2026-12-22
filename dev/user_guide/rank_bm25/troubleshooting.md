@@ -1,4 +1,4 @@
-# Troubleshooting[#](#troubleshooting "Link to this heading")
+# Troubleshooting
 
 No results
 :   Inspect tokenization and `candidate_count`. If no query token exists in the

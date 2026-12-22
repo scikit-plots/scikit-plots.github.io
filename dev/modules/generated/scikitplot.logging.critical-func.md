@@ -1,14 +1,14 @@
-# critical[#](#critical "Link to this heading")
+# critical
 
-scikitplot.logging.critical(**msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1465)[#](#scikitplot.logging.critical "Link to this definition")
+scikitplot.logging.critical(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1465)
 :   Log a message at the CRITICAL log level.
 
     Parameters:
-    :   ****msg****str
+    :   **msg**str
         :   The log message to be logged.
 
-        ****args****any
+        **args**any
         :   Arguments for string formatting in the message.
 
-        ****kwargs****any
+        **kwargs**any
         :   Additional keyword arguments for logging.

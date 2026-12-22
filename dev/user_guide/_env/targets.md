@@ -1,4 +1,4 @@
-# Targets: host, other platforms, browser, mobile[#](#targets-host-other-platforms-browser-mobile "Link to this heading")
+# Targets: host, other platforms, browser, mobile
 
 `target` says where the environment will run, which decides how it can be
 built.
@@ -13,7 +13,7 @@ built.
 | `pyodide` | plan only: the plan’s artifact `micropip.py` installs the PyPI packages inside Pyodide |
 | `android`, `ios` | refused, with the reason below |
 
-## Cross-building[#](#cross-building "Link to this heading")
+## Cross-building
 
 ```
 $ scikitplot env create -p /opt/envs/arm --target linux-aarch64 \
@@ -25,7 +25,7 @@ The files keep the build prefix, so the environment works when copied to the
 same path on an `aarch64` machine. Imports cannot be verified here; the
 plan says so in a note.
 
-## Browser[#](#browser "Link to this heading")
+## Browser
 
 For JupyterLite with a Xeus kernel, build with `--target
 emscripten-wasm32` (default channels `https://prefix.dev/emscripten-forge-4x`
@@ -42,7 +42,7 @@ assert "await micropip.install(['six', 'attrs'])" in script
 
 ```
 
-## Phones and tablets[#](#phones-and-tablets "Link to this heading")
+## Phones and tablets
 
 An Android or iOS app embeds its own Python, built together with the app by
 a mobile packaging toolchain, so there is no environment to create on a host

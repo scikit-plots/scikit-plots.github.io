@@ -1,16 +1,16 @@
-# plot\_residuals\_distribution[#](#plot-residuals-distribution "Link to this heading")
+# plot\_residuals\_distribution
 
-scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, **\***, **dist\_type='normal'**, **var\_power=1.5**, **title='Precision-Recall AUC Curves'**, **title\_fontsize='large'**, **text\_fontsize='medium'**, **cmap=None**, **show\_labels=True**, **digits=4**, **figsize=(10, 5)**, **nrows=1**, **ncols=3**, **index=3**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/api/metrics/_regression/_residuals.py#L55)[#](#scikitplot.api.metrics.plot_residuals_distribution "Link to this definition")
+scikitplot.api.metrics.plot\_residuals\_distribution(*y\_true*, *y\_pred*, *\**, *dist\_type='normal'*, *var\_power=1.5*, *title='Precision-Recall AUC Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *cmap=None*, *show\_labels=True*, *digits=4*, *figsize=(10, 5)*, *nrows=1*, *ncols=3*, *index=3*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/metrics/_regression/_residuals.py#L55)
 :   Plot residuals and fit various distributions to assess their goodness of fit.
 
     Parameters:
-    :   ****y\_true****array-like, shape (n\_samples,)
+    :   **y\_true**array-like, shape (n\_samples,)
         :   Ground truth (correct) target values.
 
-        ****y\_pred****array-like, shape (n\_samples,)
+        **y\_pred**array-like, shape (n\_samples,)
         :   Estimated targets as returned by a classifier.
 
-        ****dist\_type****str, optional, default=’normal’
+        **dist\_type**str, optional, default=’normal’
         :   Type of distribution to fit to the residuals. Options are:
 
             * ‘normal’: For symmetrically distributed residuals (mean μ, std σ).
@@ -32,21 +32,21 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
             * var\_power = 2: Gamma distribution (shape k, scale θ)
             * var\_power = 3: Inverse Gaussian distribution (mean μ, scale λ)
 
-        ****var\_power****float or None
+        **var\_power**float or None
         :   The variance power for the Tweedie distribution, applicable if `dist_type='tweedie'`.
             :   * Default is 1.5, which means Tweedie-specific plotting.
                 * Example values: 1.5 for Compound Poisson-Gamma distribution, 2 for Gamma distribution.
 
-        ****title****str, optional, default=’Precision-Recall AUC Curves’
+        **title**str, optional, default=’Precision-Recall AUC Curves’
         :   Title of the generated plot.
 
-        ****title\_fontsize****str or int, optional, default=’large’
+        **title\_fontsize**str or int, optional, default=’large’
         :   Font size for the plot title.
 
-        ****text\_fontsize****str or int, optional, default=’medium’
+        **text\_fontsize**str or int, optional, default=’medium’
         :   Font size for the text in the plot.
 
-        ****cmap****None, str or matplotlib.colors.Colormap, optional, default=None
+        **cmap**None, str or matplotlib.colors.Colormap, optional, default=None
         :   Colormap used for plotting.
             Options include ‘viridis’, ‘PiYG’, ‘plasma’, ‘inferno’, ‘nipy\_spectral’, etc.
             See Matplotlib Colormap documentation for available choices.
@@ -55,51 +55,51 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
             * plt.colormaps()
             * plt.get\_cmap() # None == ‘viridis’
 
-        ****show\_labels****bool, optional, default=True
+        **show\_labels**bool, optional, default=True
         :   Whether to display the legend labels.
 
-        ****digits****int, optional, default=3
+        **digits**int, optional, default=3
         :   Number of digits for formatting PR AUC values in the plot.
 
             Added in version 0.3.9.
 
-        ****\*\*kwargs: dict****
+        **\*\*kwargs: dict**
         :   Generic keyword arguments.
 
     Returns:
-    :   ****ax****matplotlib.axes.Axes
+    :   **ax**matplotlib.axes.Axes
         :   The axes on which the plot was drawn.
 
     Other Parameters:
-    :   ****ax****matplotlib.axes.Axes, optional, default=None
+    :   **ax**matplotlib.axes.Axes, optional, default=None
         :   The axis to plot the figure on. If None is passed in the current axes
             will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****fig****matplotlib.pyplot.figure, optional, default: None
+        **fig**matplotlib.pyplot.figure, optional, default: None
         :   The figure to plot the Visualizer on. If None is passed in the current
             plot will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****figsize****tuple, optional, default=None
+        **figsize**tuple, optional, default=None
         :   Width, height in inches.
             Tuple denoting figure size of the plot e.g. (12, 5)
 
             Added in version 0.4.0.
 
-        ****nrows****int, optional, default=1
+        **nrows**int, optional, default=1
         :   Number of rows in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****ncols****int, optional, default=1
+        **ncols**int, optional, default=1
         :   Number of columns in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****plot\_style****str, optional, default=None
+        **plot\_style**str, optional, default=None
         :   Check available styles with “plt.style.available”. Examples include:
             [‘ggplot’, ‘seaborn’, ‘bmh’, ‘classic’, ‘dark\_background’, ‘fivethirtyeight’,
             ‘grayscale’, ‘seaborn-bright’, ‘seaborn-colorblind’, ‘seaborn-dark’,
@@ -107,18 +107,18 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
 
             Added in version 0.4.0.
 
-        ****show\_fig****bool, default=True
+        **show\_fig**bool, default=True
         :   Show the plot.
 
             Added in version 0.4.0.
 
-        ****save\_fig****bool, default=False
+        **save\_fig**bool, default=False
         :   Save the plot.
             Used by `save_plot_decorator`.
 
             Added in version 0.4.0.
 
-        ****save\_fig\_filename****str, optional, default=’’
+        **save\_fig\_filename**str, optional, default=’’
         :   Specify the path and filetype to save the plot.
             If nothing specified, the plot will be saved as png
             inside `result_images` under to the current working directory.
@@ -127,18 +127,18 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
 
             Added in version 0.4.0.
 
-        ****overwrite****bool, optional, default=True
+        **overwrite**bool, optional, default=True
         :   If False and a file exists, auto-increments the filename to avoid overwriting.
 
             Added in version 0.4.0.
 
-        ****add\_timestamp****bool, optional, default=False
+        **add\_timestamp**bool, optional, default=False
         :   Whether to append a timestamp to the filename.
             Default is False.
 
             Added in version 0.4.0.
 
-        ****verbose****bool, optional
+        **verbose**bool, optional
         :   If True, enables verbose output with informative messages during execution.
             Useful for debugging or understanding internal operations such as backend selection,
             font loading, and file saving status. If False, runs silently unless errors occur.
@@ -150,9 +150,8 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
     Raises:
     :   ValueError: If an unsupported distribution type is provided or if `var_power` is invalid.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     ...
@@ -179,4 +178,3 @@ scikitplot.api.metrics.plot\_residuals\_distribution(**y\_true**, **y\_pred**, *
     ([`Source code`](../../_downloads/101ce8038012a37ee49a373ab7be5635/scikitplot-api-metrics-plot_residuals_distribution-1.py), [`png`](../../_downloads/19182d6929a39bd8d2a18ef785f3408e/scikitplot-api-metrics-plot_residuals_distribution-1.png))
 
     ![Residuals Distribution](../../_images/scikitplot-api-metrics-plot_residuals_distribution-1.png)
-    Go BackOpen In Tab

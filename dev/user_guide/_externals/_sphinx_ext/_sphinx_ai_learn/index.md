@@ -1,4 +1,4 @@
-# Sphinx AI Learn[#](#sphinx-ai-learn "Link to this heading")
+# Sphinx AI Learn
 
 `_sphinx_ai_learn` is the JSON-first materializer used by the Scikit-Plots
 Learn documentation. Canonical repository content is validated JSON; the
@@ -14,7 +14,7 @@ canonical JSON  ->  generated RST  ->  Sphinx output
 
 Edit the JSON authority, not generated RST.
 
-## Enable it[#](#enable-it "Link to this heading")
+## Enable it
 
 ```
 extensions += [
@@ -32,7 +32,7 @@ ai_learn_media = False
 enabled, the extension also loads the local gallery/player dependencies. When
 `ai_learn_runtime = "assistant"`, it loads the sibling AI Assistant extension.
 
-## Build-time guarantees[#](#build-time-guarantees "Link to this heading")
+## Build-time guarantees
 
 Materialization is deliberately local and deterministic. The build-time
 materializer performs no model calls, network fetches, Git operations,
@@ -43,7 +43,7 @@ extension-owned RST, and prunes stale RST only when that file is recognized as
 extension-owned. Publication is a separate lifecycle and must not be confused
 with documentation compilation.
 
-## Important configuration[#](#important-configuration "Link to this heading")
+## Important configuration
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ with documentation compilation.
 | `ai_learn_youtube_subscribe_url` | `""` | Optional YouTube subscription destination used by Learn pages. |
 | `ai_learn_buttons_ratings` | left/right balanced mapping | Controls reviewed-count placement in the compact Learn feedback buttons. |
 
-## Canonical content contracts[#](#canonical-content-contracts "Link to this heading")
+## Canonical content contracts
 
 The current materializer recognizes typed JSON contracts for structural pages,
 records, record-owned sections, reusable topic prompts and reusable skills.
@@ -66,7 +66,7 @@ Record/section bodies remain data. Where structural page layout is needed, a
 bounded typed design-grid contract is used instead of accepting arbitrary raw
 RST directives from JSON.
 
-## Generated directives[#](#generated-directives "Link to this heading")
+## Generated directives
 
 The extension registers `ai-learn` plus the page/record directives used by
 materialized RST, including topic, media, prompt, skill, explorer and generation
@@ -74,7 +74,7 @@ surfaces. Normal content authors should not treat those directives as the
 canonical authoring format: they are an implementation target of the JSON
 materializer.
 
-## Include versus toctree composition[#](#include-versus-toctree-composition "Link to this heading")
+## Include versus toctree composition
 
 Record JSON can choose between two derived-document layouts:
 
@@ -85,7 +85,7 @@ Record JSON can choose between two derived-document layouts:
 Both modes derive from the same JSON contracts. Changing navigation policy
 should not require duplicating content authority.
 
-## Validation failures[#](#validation-failures "Link to this heading")
+## Validation failures
 
 Unknown fields, unsafe document targets, invalid runtime values and unsupported
 layout values fail validation instead of being silently ignored. This is

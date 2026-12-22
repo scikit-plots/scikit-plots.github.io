@@ -1,8 +1,8 @@
-# [Logo API](#id1)[#](#logo-api "Link to this heading")
+# [Logo API](#id1)
 
 Scikit-plots includes a small brand helper that generates the official
-logo using ****pure Matplotlib primitives****.
-The default output is deterministic and requires ****no image assets****.
+logo using **pure Matplotlib primitives**.
+The default output is deterministic and requires **no image assets**.
 
 This makes the logo easy to:
 
@@ -18,7 +18,7 @@ The internal implementation may live in `_logo`.
 If you are developing inside the repository you may see examples using
 `sp._brand._logo`; user code should prefer `sp._brand._logo` when available.
 
-Examples
+**Examples**
 
 ```
 import scikitplot as sp
@@ -37,14 +37,14 @@ sp._brand._logo.save(
 
 ```
 
-## [Variants](#id2)[#](#variants "Link to this heading")
+## [Variants](#id2)
 
 Scikit-plots provides several icon variants tuned for different contexts:
 
-* ****primary****: full brand mark for docs, README, websites.
-* ****small****: simplified icon for tiny sizes.
-* ****metrics****: highlights classic ML evaluation concepts.
-* ****knn****: subtle nod to Annoy/KNN features.
+* **primary**: full brand mark for docs, README, websites.
+* **small**: simplified icon for tiny sizes.
+* **metrics**: highlights classic ML evaluation concepts.
+* **knn**: subtle nod to Annoy/KNN features.
 
 ```
 sp._brand._logo.list_variants()
@@ -55,7 +55,7 @@ sp._brand._logo.save("assets/scikit-plots.svg", variants=sp._brand._logo.list_va
 
 ```
 
-## [Themes & Monochrome](#id3)[#](#themes-monochrome "Link to this heading")
+## [Themes & Monochrome](#id3)
 
 Use themes for dark backgrounds and monochrome for badges or watermarks.
 
@@ -68,7 +68,7 @@ sp._brand._logo.save("assets/scikit-plots-mono.svg", mono=True)
 
 ```
 
-## [Decorative Dots](#id4)[#](#decorative-dots "Link to this heading")
+## [Decorative Dots](#id4)
 
 The primary mark supports a small dot field.
 For brand-stable output, keep `dots="fixed"` (the default).
@@ -85,7 +85,7 @@ sp._brand._logo.save("assets/scikit-plots-random.svg", dots="random", seed=42)
 
 ```
 
-## [Presets](#id5)[#](#presets "Link to this heading")
+## [Presets](#id5)
 
 Presets provide convenient defaults for common contexts such as favicons,
 avatars, and documentation hero images.
@@ -105,7 +105,7 @@ sp._brand._logo.save("assets/hero.svg", preset="docs-hero")
 
 ```
 
-## [Wordmark](#id6)[#](#wordmark "Link to this heading")
+## [Wordmark](#id6)
 
 The wordmark combines the icon with a text lockup.
 This is useful for website headers, slides, and banners.
@@ -119,7 +119,7 @@ sp._brand._logo.wordmark.save("assets/scikit-plots-lockup.svg")
 
 ```
 
-## [Saving Behavior](#id7)[#](#saving-behavior "Link to this heading")
+## [Saving Behavior](#id7)
 
 The save API follows Matplotlib-style conventions:
 
@@ -143,7 +143,7 @@ sp._brand._logo.save(
 
 ```
 
-## [Command Line](#id8)[#](#command-line "Link to this heading")
+## [Command Line](#id8)
 
 A lightweight CLI is available for batch generation.
 
@@ -161,19 +161,19 @@ python -m scikitplot._brand._logo --wordmark --out assets --format png
 
 ```
 
-## [Developing & Testing Logos](#id9)[#](#developing-testing-logos "Link to this heading")
+## [Developing & Testing Logos](#id9)
 
 When extending or adjusting the brand system:
 
-* Prefer testing ****artist-level determinism**** rather than raw SVG bytes.
+* Prefer testing **artist-level determinism** rather than raw SVG bytes.
 * Keep `dots="fixed"` for official outputs.
 * Add new variants by composing existing primitives (bars, wedges, lines).
 
 If you need a backend-stability check for SVG serialization,
-compare ****normalized**** SVG output rather than byte-for-byte equality.
+compare **normalized** SVG output rather than byte-for-byte equality.
 
 > **See also**
-> * [`matplotlib.figure.Figure.savefig`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.figure.Figure.savefig.html#matplotlib.figure.Figure.savefig "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+> * [`matplotlib.figure.Figure.savefig`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.figure.Figure.savefig.html#matplotlib.figure.Figure.savefig "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 * `scikitplot._brand._logo.create`
 * `scikitplot._brand._logo.save`
 * `scikitplot._brand._logo.list_variants`

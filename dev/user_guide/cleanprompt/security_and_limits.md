@@ -1,9 +1,9 @@
-# What it protects, and what it does not[#](#what-it-protects-and-what-it-does-not "Link to this heading")
+# What it protects, and what it does not
 
-CleanPrompt is a boundary for ****detected values****. This page says exactly what
+CleanPrompt is a boundary for **detected values**. This page says exactly what
 that covers, so you can decide what else your situation needs.
 
-## What is guaranteed[#](#what-is-guaranteed "Link to this heading")
+## What is guaranteed
 
 For every value an active detector finds, or that you name with `hide`:
 
@@ -19,9 +19,9 @@ For every value an active detector finds, or that you name with `hide`:
   you asked for: an entity engine that is not ready, a tier that is missing, a
   limit that is exceeded.
 
-## What is not guaranteed[#](#what-is-not-guaranteed "Link to this heading")
+## What is not guaranteed
 
-****Values no active detector recognises.**** A zero-result inspection is not
+**Values no active detector recognises.** A zero-result inspection is not
 proof that no sensitive information exists. It can mean a relevant detector is
 disabled or not installed. Run `doctor` to see the blind spots, `inspect`
 to see what one input would expose, and use `hide` / `--hide` for values
@@ -29,12 +29,12 @@ you know about — the suggested terms derived from the input that `inspect`
 offers are candidates for exactly that, chosen by you, never redacted
 automatically.
 
-****Names without an entity engine.**** No regular expression recognises a
+**Names without an entity engine.** No regular expression recognises a
 person’s name. Without a ready engine, names, organisations and places are a
 reported blind spot ([Names, organisations and places](entity_detection.html#cleanprompt-entity-detection)). With one, recall is
 statistical: an engine can miss a name.
 
-****Disguises other than compatibility forms.**** The detection view finds values
+**Disguises other than compatibility forms.** The detection view finds values
 written with invisible format characters, full-width or other single-character
 compatibility forms, Unicode spaces and dashes, and field names written that
 way in CSV/TSV headers, JSON keys and email headers. An invisible character
@@ -50,7 +50,7 @@ not misread. Look-alikes that need more than one character (`rn` for
 `m`), look-alike punctuation, a value broken up with ordinary spaces, and a
 value reworded are not covered.
 
-****Address shapes outside the patterns’ intent.**** Each structural pattern
+**Address shapes outside the patterns’ intent.** Each structural pattern
 states what it accepts. The `EMAIL` pattern follows the RFC 5322 dot-atom
 local part and a label-based domain, with letters, digits and combining marks
 of any script, as internationalised addresses (RFC 6531) and domains allow:
@@ -66,36 +66,36 @@ groupings. Year ranges (`2019-2024`) and dates written as day, month and
 year are left as they are; two groups of four digits (`1234-5678`) are
 hidden, because many local numbers are written that way.
 
-****Meaning carried by what remains.**** Redaction removes values; it does not
+**Meaning carried by what remains.** Redaction removes values; it does not
 anonymise. The surrounding text, the placeholders’ categories and the
 structure of a document can still identify someone to a reader who knows the
 context. Reversible pseudonymisation is not anonymisation.
 
-****Prompt injection.**** Keeping values out of a model’s input does not make the
+**Prompt injection.** Keeping values out of a model’s input does not make the
 model’s instructions safe. CleanPrompt does not detect or neutralise
 instructions hidden in text you send, and it does not judge what a model does.
 Tool calls are restricted to the value kinds you allow
 ([Models, tools and agents](agents_and_models.html#cleanprompt-agents)), which limits what an injected instruction can
 extract, not whether it is obeyed.
 
-## Things you are trusted with[#](#things-you-are-trusted-with "Link to this heading")
+## Things you are trusted with
 
-****The**** `report` ****action.**** It leaves values in the text on purpose. A run
+**The** `report` **action.** It leaves values in the text on purpose. A run
 says so with an `ALERT` and `doctor` lists the kinds, and the guard and the
 MCP server refuse to send such text, but an output written by `batch` or
 `redact` holds the values ([One action per kind](how_it_works.html#cleanprompt-actions)).
 
-****The vault.**** It holds the removed values. On the command line its default
+**The vault.** It holds the removed values. On the command line its default
 location is outside the working directory, created `0700`/`0600` on POSIX
 systems. Encrypt it (`--encrypt`) when the values must not rest in clear
 text, and delete it (`forget --force`) when a conversation is over.
 Deleting a file is not physical erasure on journalling filesystems, SSDs or
 backups.
 
-****Exported handles.**** [`Handle.export`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle.export "scikitplot.cleanprompt.Handle.export") output contains the values. Store
+**Exported handles.** [`Handle.export`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle.export "scikitplot.cleanprompt.Handle.export") output contains the values. Store
 it as you would a password.
 
-****Pack files.**** A custom pattern runs on every document; validation cannot
+**Pack files.** A custom pattern runs on every document; validation cannot
 prove it finishes quickly, and a pattern with nested repetition can
 backtrack catastrophically. Such shapes are reported when a pack loads (a
 warning by default; `--pattern-risk refuse` makes it a gate), but the check
@@ -105,17 +105,17 @@ that runs past it fails uncleaned ([A time limit for custom patterns](files_and_
 it, nothing interrupts a slow pattern. Load pack files only from people you
 would accept code from ([A pack file is trusted like code](files_and_packs.html#cleanprompt-pack-trust)).
 
-****Surrogate sets.**** A custom set changes only which invented **names** are
+**Surrogate sets.** A custom set changes only which invented *names* are
 used. It cannot give a surrogate to a credential or identifier, and it cannot
 change the reserved forms of e-mail addresses, telephone numbers and links
 ([Your own invented names](how_it_works.html#cleanprompt-surrogate-sets)).
 
-****The web page.**** It has no authentication. It binds loopback by default,
+**The web page.** It has no authentication. It binds loopback by default,
 refuses other addresses unless acknowledged, and refuses debug mode off
 loopback; a shared deployment needs authentication, TLS and a production
 server in front of it ([The web page and containers](web_and_containers.html#cleanprompt-web-and-containers)).
 
-****The portable cipher.**** It is a standard composition built from the Python
+**The portable cipher.** It is a standard composition built from the Python
 standard library, written out step by step so it can be reviewed. Its tests
 prove that it refuses a wrong passphrase, a flipped bit, a swapped label and a
 truncated token; no test suite proves a construction secure. Fernet

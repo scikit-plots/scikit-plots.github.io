@@ -1,13 +1,13 @@
-# encrypt\_mapping[#](#encrypt-mapping "Link to this heading")
+# encrypt\_mapping
 
-scikitplot.cleanprompt.encrypt\_mapping(**mapping**, **key**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_crypto.py#L114)[#](#scikitplot.cleanprompt.encrypt_mapping "Link to this definition")
+scikitplot.cleanprompt.encrypt\_mapping(*mapping*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_crypto.py#L114)
 :   Encrypt every value of `mapping`, leaving the labels in the clear.
 
     Parameters:
-    :   ****mapping****mapping of str to str
+    :   **mapping**mapping of str to str
         :   Label-to-secret pairs.
 
-        ****key****bytes
+        **key**bytes
         :   A Fernet key.
 
     Returns:
@@ -22,15 +22,14 @@ scikitplot.cleanprompt.encrypt\_mapping(**mapping**, **key**)[[source]](https://
         :   If the key is malformed.
 
     Parameters:
-    :   * ****mapping**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****key**** ([**bytes**](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)"))
+    :   * **mapping** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **key** ([*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)"))
 
     Return type:
     :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> key = new_key().encode()
     >>> box = encrypt_mapping({"[EMAIL-1]": "a@b.co"}, key)
@@ -38,4 +37,3 @@ scikitplot.cleanprompt.encrypt\_mapping(**mapping**, **key**)[[source]](https://
     {'[EMAIL-1]': 'a@b.co'}
 
     ```
-    Go BackOpen In Tab

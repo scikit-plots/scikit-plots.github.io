@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-visualkeras-plot-dl-cnn-custom-vgg16-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# visualkeras: custom vgg16 example[#](#visualkeras-custom-vgg16-example "Link to this heading")
+# visualkeras: custom vgg16 example
 
 An example showing the [`visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") function
 used by a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model.
@@ -233,9 +233,9 @@ _show(img_vgg16_scaling)
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 17.800 seconds)
+**Total running time of the script:** (0 minutes 17.800 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)
+[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_custom_vgg16.ipynb)
 
 [`Download Jupyter notebook: plot_dl_cnn_custom_vgg16.ipynb`](../../_downloads/e481ecb67894fdb6a75bbb1312a1c096/plot_dl_cnn_custom_vgg16.ipynb)
 
@@ -243,7 +243,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_dl_cnn_custom_vgg16.zip`](../../_downloads/98f385db7b0e0cbd4a829aecfe9b683d/plot_dl_cnn_custom_vgg16.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_dl_cnn_custom_vgg16_show_dimension_thumb.png)
 

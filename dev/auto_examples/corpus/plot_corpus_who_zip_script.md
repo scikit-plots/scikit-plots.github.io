@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-who-zip-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Process a Mixed-Media ZIP Archive with Corpus[#](#process-a-mixed-media-zip-archive-with-corpus "Link to this heading")
+# Process a Mixed-Media ZIP Archive with Corpus
 
 A ZIP archive can contain different source types. [`ZipReader`](../../modules/generated/scikitplot.corpus.ZipReader.html#scikitplot.corpus.ZipReader "scikitplot.corpus.ZipReader") applies
 the Corpus archive-safety boundary, extracts supported members into temporary
@@ -18,20 +18,20 @@ This example focuses on that routing behavior:
 * show generic per-extension reader configuration,
 * keep ASR/model-heavy execution explicitly opt-in.
 
-The primary gallery path does ****not**** enable Whisper and does not export CSV.
+The primary gallery path does **not** enable Whisper and does not export CSV.
 An MP3 without a companion transcript therefore contributes no text unless ASR
 is intentionally enabled. OCR/PDF member capabilities are allowed to fail
 softly at the member boundary according to [`ZipReader`](../../modules/generated/scikitplot.corpus.ZipReader.html#scikitplot.corpus.ZipReader "scikitplot.corpus.ZipReader") semantics; other
 successfully readable members remain available.
 
-## Archive security[#](#archive-security "Link to this heading")
+## Archive security
 
 `ZipReader` enforces file-count and expanded-byte limits, rejects path
 traversal and symlink-like unsafe members, filters hidden/system entries, and
 caps nested archive depth. Security-limit failures are not converted into
 gallery skips.
 
-## Optional capability rule[#](#optional-capability-rule "Link to this heading")
+## Optional capability rule
 
 Missing optional reader capabilities may cause an individual archive member to
 produce no documents, but they do not invalidate documents already produced by
@@ -69,7 +69,7 @@ _RUN_ASR = os.environ.get("SCIKITPLOT_GALLERY_RUN_ASR", "").strip().lower() in {
 
 ```
 
-## Resolve the bundled ZIP asset[#](#resolve-the-bundled-zip-asset "Link to this heading")
+## Resolve the bundled ZIP asset
 
 Missing gallery assets are reported as a local skip. The example never
 turns a missing sidecar into an automatic network request.
@@ -89,7 +89,7 @@ _ZIP_PATH = _DATA_DIR / "WHO-EURO-2025-12555-52329-80560-eng.zip"
 
 ```
 
-## Inspect the archive manifest[#](#inspect-the-archive-manifest "Link to this heading")
+## Inspect the archive manifest
 
 Python’s stdlib `zipfile` is used only to list member names and declared
 uncompressed sizes. `ZipReader` remains responsible for secure extraction
@@ -123,9 +123,9 @@ Members: 3
 
 ```
 
-## Configure the portable archive pipeline[#](#configure-the-portable-archive-pipeline "Link to this heading")
+## Configure the portable archive pipeline
 
-The primary path uses the REGEX sentence chunker and ****no**** media-specific
+The primary path uses the REGEX sentence chunker and **no** media-specific
 reader kwargs.
 
 Consequences:
@@ -164,7 +164,7 @@ Documents produced: 112
 
 ```
 
-## Summarize documents by archive member[#](#summarize-documents-by-archive-member "Link to this heading")
+## Summarize documents by archive member
 
 `CorpusDocument.input_path` now preserves the logical archive member path,
 for example:
@@ -214,7 +214,7 @@ member                                                           source type    
 
 ```
 
-## Compare manifest members with corpus output[#](#compare-manifest-members-with-corpus-output "Link to this heading")
+## Compare manifest members with corpus output
 
 A member can legitimately produce zero text documents. In this archive the
 MP3 does so in the portable path because `transcribe=False` by default.
@@ -258,7 +258,7 @@ Member outcome
 
 ```
 
-## Inspect bounded member examples[#](#inspect-bounded-member-examples "Link to this heading")
+## Inspect bounded member examples
 
 Show one document per contributing member rather than a large dataframe dump.
 
@@ -291,7 +291,7 @@ text: '= re\ncan people afford\ntopay for health care?'
 
 ```
 
-## Per-extension reader configuration[#](#per-extension-reader-configuration "Link to this heading")
+## Per-extension reader configuration
 
 `ZipReader.reader_kwargs` is a mapping from extension to constructor kwargs
 for that member’s reader.
@@ -338,9 +338,9 @@ Normalized per-extension configuration:
 
 ```
 
-## Equivalent nested CorpusPipeline configuration[#](#equivalent-nested-corpuspipeline-configuration "Link to this heading")
+## Equivalent nested CorpusPipeline configuration
 
-`CorpusPipeline.reader_kwargs` configures the ****outer**** reader. Because
+`CorpusPipeline.reader_kwargs` configures the **outer** reader. Because
 the selected outer reader is ZipReader, its own per-extension mapping is
 nested one level deeper under `"reader_kwargs"`.
 
@@ -379,7 +379,7 @@ Advanced pipeline configured (not executed by default).
 
 ```
 
-## Optional real ASR for the MP3 member[#](#optional-real-asr-for-the-mp3-member "Link to this heading")
+## Optional real ASR for the MP3 member
 
 To execute the model-backed archive path manually:
 
@@ -460,7 +460,7 @@ Audio documents: 5
 
 ```
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 A practical archive workflow is:
 
@@ -472,7 +472,7 @@ not erase evidence successfully extracted from other members.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 17.405 seconds)
+**Total running time of the script:** (0 minutes 17.405 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_who_zip_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_who_zip_script.ipynb)
 
@@ -482,7 +482,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_who_zip_script.zip`](../../_downloads/772aad89379fb773388039d57b46e4c9/plot_corpus_who_zip_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

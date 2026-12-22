@@ -1,4 +1,4 @@
-# Corpus User Guide[#](#corpus-user-guide "Link to this heading")
+# Corpus User Guide
 
 [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") turns local files, URLs, archives and media into
 canonical [`CorpusDocument`](../../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") evidence, then lets you normalize, enrich,
@@ -26,12 +26,14 @@ front of you.
   * [Installation philosophy](getting_started.html#installation-philosophy)
   * [Immutable configuration](getting_started.html#immutable-configuration)
   * [Capability preflight](getting_started.html#capability-preflight)
+
 **architect**
 
 * [Architecture](architecture.html)
   * [The central seams](architecture.html#the-central-seams)
   * [Why there is no mega fallback manager](architecture.html#why-there-is-no-mega-fallback-manager)
   * [Policy scopes stay orthogonal](architecture.html#policy-scopes-stay-orthogonal)
+
 **reader**
 
 * [Readers, backends, and readiness](readers_and_backends.html)
@@ -45,6 +47,7 @@ front of you.
   * [Backend policies](readers_and_backends.html#backend-policies)
   * [Custom ASR](readers_and_backends.html#custom-asr)
   * [OCR is explicit, not an automatic cascade](readers_and_backends.html#ocr-is-explicit-not-an-automatic-cascade)
+
 **fluent**
 
 * [Fluent configuration and policies](fluent_and_policies.html)
@@ -53,6 +56,7 @@ front of you.
   * [Explain and compare](fluent_and_policies.html#explain-and-compare)
   * [Policy layers are separate](fluent_and_policies.html#policy-layers-are-separate)
   * [Compose without collapsing policy dimensions](fluent_and_policies.html#compose-without-collapsing-policy-dimensions)
+
 **customize**
 
 * [Customization](customization.html)
@@ -64,6 +68,7 @@ front of you.
   * [Custom downloader](customization.html#custom-downloader)
   * [Custom retrieval](customization.html#custom-retrieval)
   * [Custom registries](customization.html#custom-registries)
+
 **download**
 
 * [Downloads and network boundaries](downloads_and_network.html)
@@ -73,6 +78,7 @@ front of you.
   * [Security defaults](downloads_and_network.html#security-defaults)
   * [Runtime plans](downloads_and_network.html#runtime-plans)
   * [Policy/legacy configuration ambiguity](downloads_and_network.html#policy-legacy-configuration-ambiguity)
+
 **retrieval**
 
 * [Retrieval and similarity](retrieval_and_similarity.html)
@@ -87,6 +93,7 @@ front of you.
   * [Retrieval execution plan](retrieval_and_similarity.html#retrieval-execution-plan)
   * [Routing by query shape](retrieval_and_similarity.html#routing-by-query-shape)
   * [Corrective retrieval](retrieval_and_similarity.html#corrective-retrieval)
+
 **evaluate**
 
 * [Evaluating retrieval and answers](evaluation.html)
@@ -106,6 +113,7 @@ front of you.
   * [Head to head](llm_evaluation.html#head-to-head)
   * [Agreement statistics](llm_evaluation.html#agreement-statistics)
   * [Limits](llm_evaluation.html#limits)
+
 **format**
 
 * [Formats, structured evidence, and export](formats_and_export.html)
@@ -113,6 +121,7 @@ front of you.
   * [Archives](formats_and_export.html#archives)
   * [Export and adapters](formats_and_export.html#export-and-adapters)
   * [Export and load back](formats_and_export.html#export-and-load-back)
+
 **security**
 
 * [Security and limits](security_and_limits.html)
@@ -122,6 +131,7 @@ front of you.
   * [User code](security_and_limits.html#user-code)
   * [Resource exhaustion](security_and_limits.html#resource-exhaustion)
   * [Levenshtein limits](security_and_limits.html#levenshtein-limits)
+
 **troubleshoot**
 
 * [Troubleshooting](troubleshooting.html)
@@ -144,7 +154,7 @@ marked.
 * [CleanPrompt User Guide](../cleanprompt/index.html#cleanprompt-index)
 * [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus")
 
-## The whole idea in one picture[#](#the-whole-idea-in-one-picture "Link to this heading")
+## The whole idea in one picture
 
 ```
 source
@@ -176,7 +186,7 @@ There are three complementary configuration levels:
 :   Immutable declarative plans that can be generated, branched, compared and
     materialized explicitly.
 
-## Thirty seconds[#](#thirty-seconds "Link to this heading")
+## Thirty seconds
 
 ```
 from scikitplot.corpus import FluentCorpus
@@ -201,7 +211,7 @@ status["asr:faster-whisper"]["installed"]
 
 ```
 
-## Which surface should I use?[#](#which-surface-should-i-use "Link to this heading")
+## Which surface should I use?
 
 | Goal | Start with |
 | --- | --- |

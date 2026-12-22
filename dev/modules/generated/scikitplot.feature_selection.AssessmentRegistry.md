@@ -1,15 +1,15 @@
-# AssessmentRegistry[#](#assessmentregistry "Link to this heading")
+# AssessmentRegistry
 
-class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L419)[#](#scikitplot.feature_selection.AssessmentRegistry "Link to this definition")
+class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L419)
 :   Name table of assessment providers.
 
-    Notes
+    **Notes**
 
-    ****Developer note.**** Thread-safe. [`register`](#scikitplot.feature_selection.AssessmentRegistry.register "scikitplot.feature_selection.AssessmentRegistry.register") refuses to replace an
+    **Developer note.** Thread-safe. [`register`](#scikitplot.feature_selection.AssessmentRegistry.register "scikitplot.feature_selection.AssessmentRegistry.register") refuses to replace an
     existing name unless `replace=True`; `_register_builtin` inserts
     only absent names.
 
-    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L492)[#](#scikitplot.feature_selection.AssessmentRegistry.copy "Link to this definition")
+    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L492)
     :   Return an independent registry with the same providers.
 
         Returns:
@@ -17,11 +17,10 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
             :   A copy; registering in it does not change this registry.
 
         Return type:
-        :   [**AssessmentRegistry**](#scikitplot.feature_selection.AssessmentRegistry "scikitplot.feature_selection._assessments.AssessmentRegistry")
+        :   [*AssessmentRegistry*](#scikitplot.feature_selection.AssessmentRegistry "scikitplot.feature_selection._assessments.AssessmentRegistry")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> from scikitplot.feature_selection import default_registry
         >>> private = default_registry.copy()
@@ -29,13 +28,12 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
         True
 
         ```
-        Go BackOpen In Tab
 
-    get(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L464)[#](#scikitplot.feature_selection.AssessmentRegistry.get "Link to this definition")
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L464)
     :   Return the provider registered as `name`.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   Provider name.
 
         Returns:
@@ -47,25 +45,25 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
             :   If no provider has that name.
 
         Parameters:
-        :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**AssessmentProvider**](scikitplot.feature_selection.AssessmentProvider.html#scikitplot.feature_selection.AssessmentProvider "scikitplot.feature_selection._assessments.AssessmentProvider")
+        :   [*AssessmentProvider*](scikitplot.feature_selection.AssessmentProvider.html#scikitplot.feature_selection.AssessmentProvider "scikitplot.feature_selection._assessments.AssessmentProvider")
 
-    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L513)[#](#scikitplot.feature_selection.AssessmentRegistry.names "Link to this definition")
+    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L513)
     :   Tuple of str: Registered names, sorted.
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    register(**provider**, **\***, **replace=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L434)[#](#scikitplot.feature_selection.AssessmentRegistry.register "Link to this definition")
+    register(*provider*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L434)
     :   Add `provider` under its name.
 
         Parameters:
-        :   ****provider****AssessmentProvider
+        :   **provider**AssessmentProvider
             :   The provider.
 
-            ****replace****bool, default=False
+            **replace**bool, default=False
             :   Allow replacing an existing entry.
 
         Raises:
@@ -73,21 +71,21 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
             :   If the name is taken and `replace` is False.
 
         Parameters:
-        :   * ****provider**** ([**AssessmentProvider**](scikitplot.feature_selection.AssessmentProvider.html#scikitplot.feature_selection.AssessmentProvider "scikitplot.feature_selection._assessments.AssessmentProvider"))
-            * ****replace**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **provider** ([*AssessmentProvider*](scikitplot.feature_selection.AssessmentProvider.html#scikitplot.feature_selection.AssessmentProvider "scikitplot.feature_selection._assessments.AssessmentProvider"))
+            * **replace** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   None
 
-    unregister(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_assessments.py#L518)[#](#scikitplot.feature_selection.AssessmentRegistry.unregister "Link to this definition")
+    unregister(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L518)
     :   Remove `name` (mainly for tests); missing names are ignored.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   Provider name.
 
         Parameters:
-        :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   None

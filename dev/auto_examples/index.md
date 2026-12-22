@@ -1,8 +1,8 @@
 🤓 Scikit-plots Examples & Tutorials
   
- 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
+ 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
 
-# Examples[#](#examples "Link to this heading")
+# Examples
 
 This is the gallery of examples that showcase how scikit-plots can be used.
 Some examples demonstrate the use of the [APIs Reference](../apis/index.html#apis-ref-index)
@@ -16,18 +16,18 @@ and source code.
 > **Tagging!**
 > You can also browse the example gallery by [tags](../_tags/tagsindex.html#tagoverview).
 
-## Jupyter Notebooks[#](#jupyter-notebooks "Link to this heading")
+## Jupyter Notebooks
 
 > **Note**
-> GitHub
+> **GitHub**
 
 * [GitHub Sample Notebooks](https://github.com/scikit-plots/scikit-plots/tree/main/galleries/examples/00-jupyter_notebooks).
 > **See also**
-> 🚀 Try Scikit-Plots in Your Browser with Notebooks
+> **🚀 Try Scikit-Plots in Your Browser with Notebooks**
 
 No installation required. Launch one of the interactive environments below.
 
-🚀 Launch Interactive Environments[#](#id16 "Link to this table")
+🚀 Launch Interactive Environments
 
 
 
@@ -39,33 +39,33 @@ No installation required. Launch one of the interactive environments below.
 | REPL | <https://scikit-plots.github.io/dev/lite/repl/index.html?kernel=python&code=import%20this> |
 jupyterlite (pyodide, xeus-python, c, c++)
 
-jupyterlite lab pyodide:
+**jupyterlite lab pyodide:**
 
 * <https://jupyterlite-pyodide-kernel.readthedocs.io/en/latest/_static/lab/index.html>
 
-jupyterlite lab all-in-one-pyodide[pyodide, xpython, r, c, cpp, sqlite, js, p5]:
+**jupyterlite lab all-in-one-pyodide[pyodide, xpython, r, c, cpp, sqlite, js, p5]:**
 
 * <https://jupyter.org/try-jupyter/lab/index.html>
 * <https://jupyterlite.github.io/demo/lab/index.html>
 * <https://jupyterlite.readthedocs.io/en/stable/_static/lab/index.html>
 
-jupyterlite lab all-in-one-xeus[xpython, r, c, cpp, js]:
+**jupyterlite lab all-in-one-xeus[xpython, r, c, cpp, js]:**
 
 * <https://jupyterlite-xeus.readthedocs.io/en/stable/lite/lab/index.html>
 * <https://jupyterlite.github.io/xeus-lite-demo/lab/index.html>
 
-jupyterlite lab terminal[pyodide]:
+**jupyterlite lab terminal[pyodide]:**
 
 * <https://jupyterlite.github.io/terminal/lab/index.html>
 * <https://jupyterlite.github.io/cockle/>
 
-jupyterlite lab misc:
+**jupyterlite lab misc:**
 
 * <https://jupyterlite.github.io/javascript-kernel/lab/index.html>
 * <https://jupyterlite.github.io/p5-kernel/lab/index.html>
 * <https://jupyterlite.github.io/echo-kernel/lab/index.html>
 
-# Annoy[#](#annoy "Link to this heading")
+# Annoy
 
 Examples for [`annoy`](../apis/scikitplot.annoy.html#module-scikitplot.annoy "scikitplot.annoy") cover approximate nearest-neighbor
 index construction, querying, persistence, memory mapping, precision trade-offs,
@@ -79,9 +79,9 @@ benchmarking.
 > **See also**
 > * [Houses Prices Tree Based Models (pickling ANNImputer)](https://www.kaggle.com/code/clkmuhammed/houses-prices-tree-based-models)
 
-## Start here: ANNoy Vector Index DB[#](#start-here-annoy-vector-index-db "Link to this heading")
+## Start here: ANNoy Vector Index DB
 
-****1. Simple nearest-neighbor search****
+**1. Simple nearest-neighbor search**
 
 Start with `plot_simple_script.py`.
 
@@ -109,7 +109,7 @@ print(index.get_nns_by_vector([1.0, 0.5, 0.5], 10))
 Use this page to understand the core lifecycle before looking at persistence,
 Cython, legacy, or benchmark examples.
 
-## Recommended learning order[#](#recommended-learning-order "Link to this heading")
+## Recommended learning order
 
 | Example | Level | What to learn |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ Cython, legacy, or benchmark examples.
 | `plot_Annoy_legacy_c_api.py` | Advanced / compatibility | low-level/legacy C-extension compatibility behavior |
 | `plot_annoy_cython_0benchmark.py` | Maintainer / benchmark | subprocess-driven native dtype benchmark coverage |
 
-## Choose the right API layer[#](#choose-the-right-api-layer "Link to this heading")
+## Choose the right API layer
 
 The gallery contains three distinct layers.
 
@@ -140,7 +140,7 @@ Private/internal imports in the advanced examples are deliberate teaching or
 maintenance surfaces; they should not be copied into ordinary application code
 without understanding their compatibility implications.
 
-## Core index lifecycle[#](#core-index-lifecycle "Link to this heading")
+## Core index lifecycle
 
 The common Annoy lifecycle is:
 
@@ -166,7 +166,7 @@ optional load(...) / mmap-backed querying
 Build parameters affect index construction, while query parameters affect the
 search work performed against an already-built index.
 
-## Metrics[#](#metrics "Link to this heading")
+## Metrics
 
 Examples use several supported metric families, including:
 
@@ -190,7 +190,7 @@ Not every dtype/metric/native combination should be assumed equivalent.
 Use the public API defaults for ordinary applications and the Cython examples
 when explicitly investigating concrete type combinations.
 
-## Persistence and memory mapping[#](#persistence-and-memory-mapping "Link to this heading")
+## Persistence and memory mapping
 
 `plot_mmap_script.py` demonstrates the persistent workflow:
 
@@ -212,7 +212,7 @@ Treat bundled `.annoy` / `.tree` files in this gallery as example/test
 artifacts, not as a stable cross-version interchange format unless the relevant
 compatibility contract has been explicitly verified.
 
-## Precision and benchmark examples[#](#precision-and-benchmark-examples "Link to this heading")
+## Precision and benchmark examples
 
 The precision and benchmark pages are not beginner tutorials.
 
@@ -228,7 +228,7 @@ They may:
 Use them for engineering comparison, regression testing, or capacity planning.
 Do not infer production sizing from a single gallery benchmark.
 
-## Hamlet Cython showcase[#](#hamlet-cython-showcase "Link to this heading")
+## Hamlet Cython showcase
 
 `plot_annoy_cython_hamlet_example.py` is the broadest Annoy demonstration.
 
@@ -255,7 +255,7 @@ build-time / size / retrieval comparison
 Use it after the public Python examples. It is a showcase of the lower-level
 native implementation surface, not the minimum API required to use Annoy.
 
-## Native capability[#](#native-capability "Link to this heading")
+## Native capability
 
 Annoy in scikit-plots includes compiled/native components. A gallery or CI
 environment may therefore have the Python package available while a required
@@ -271,7 +271,7 @@ The desired gallery rule is:
 
 The same distinction applies to compiler-dependent benchmark examples.
 
-## Files and working directories[#](#files-and-working-directories "Link to this heading")
+## Files and working directories
 
 Several historical/advanced examples read or write artifacts such as:
 
@@ -290,7 +290,7 @@ example location rather than relying on the caller’s current working directory
 Gallery examples should not overwrite repository test fixtures merely to
 demonstrate persistence.
 
-## Reproducibility[#](#reproducibility "Link to this heading")
+## Reproducibility
 
 For deterministic examples:
 
@@ -304,7 +304,7 @@ For deterministic examples:
 Approximate nearest-neighbor results can depend on build/search configuration;
 benchmark pages should make those parameters visible.
 
-## Relationship to Corpus and MCP[#](#relationship-to-corpus-and-mcp "Link to this heading")
+## Relationship to Corpus and MCP
 
 Annoy can also be used as a retrieval backend by higher-level scikit-plots
 components.
@@ -339,18 +339,18 @@ Use the Corpus/MCP galleries when the goal is document ingestion or MCP
 serving. Use this Annoy gallery when the goal is understanding and validating
 the vector index itself.
 
-## CI guidance[#](#ci-guidance "Link to this heading")
+## CI guidance
 
 A practical CI split is:
 
-****Portable/public API gate****
+**Portable/public API gate**
 :   Run the small public Python examples and focused Annoy tests.
 
-****Native capability gate****
+**Native capability gate**
 :   Run Cython/native examples only on environments that intentionally provide
     the required compiled extension.
 
-****Benchmark gate****
+**Benchmark gate**
 :   Keep expensive dtype/precision/compiler benchmarks separate from the normal
     documentation build when they materially increase build time or resource
     consumption.
@@ -359,7 +359,7 @@ An unavailable optional native/compiler capability should be reported
 explicitly. Security, serialization, index-corruption, or installed-backend
 failures should remain visible.
 
-## Browser / WASM note[#](#browser-wasm-note "Link to this heading")
+## Browser / WASM note
 
 Do not assume that the native Annoy implementation, memory mapping, filesystem
 semantics, subprocesses, or C/C++ compiler examples are available in
@@ -371,7 +371,7 @@ has been explicitly built and verified for that runtime.
 The Cython, mmap, compiler, and benchmark pages should otherwise be treated as
 reference material in browser environments.
 
-## Gallery reliability rule[#](#gallery-reliability-rule "Link to this heading")
+## Gallery reliability rule
 
 Keep Annoy examples small, explicit, and honest:
 
@@ -425,11 +425,11 @@ Simple annoy.AnnoyIndex with examples![](../_images/sphx_glr_s_compile_cpp_thumb
 
 Compile and run the C++ Annoy with examples
 
-## Array API support[#](#array-api-support "Link to this heading")
+## Array API support
 
 Examples related to the `_lib` submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
-## Calibration[#](#calibration "Link to this heading")
+## Calibration
 
 Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
@@ -439,7 +439,7 @@ Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplo
 
 plot\_calibration with examples
 
-## Classification[#](#classification "Link to this heading")
+## Classification
 
 Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
@@ -469,7 +469,7 @@ plot\_precision\_recall with examples![](../_images/sphx_glr_plot_roc_script_thu
 
 plot\_roc\_curve with examples
 
-# Cleanprompt[#](#cleanprompt "Link to this heading")
+# Cleanprompt
 
 Examples for [`cleanprompt`](../apis/scikitplot.cleanprompt.html#module-scikitplot.cleanprompt "scikitplot.cleanprompt") are ordered as a learning path.
 The submodule replaces sensitive values in a text with stable placeholders
@@ -512,43 +512,43 @@ python -m scikitplot.cleanprompt doctor
   submodule was restructured from.
 * [Mcp](mcp/index.html#mcp-examples) — the other submodule with a centrally registered CLI.
 
-## Start here[#](#start-here "Link to this heading")
+## Start here
 
-1. ****Basics**** — hide one value, send the prompt, get the value back. The whole
+1. **Basics** — hide one value, send the prompt, get the value back. The whole
    loop in four commands and four function calls.
-2. ****The command line**** — every input route, the option grammar, exit codes,
+2. **The command line** — every input route, the option grammar, exit codes,
    and the edge cases that bite: a pasted paragraph, a dash-leading value,
    `--`, abbreviations, pipes, and a closed pipe.
-3. ****The Python API**** — [`encode`](../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode")/[`decode`](../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode"), [`Session`](../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session"),
+3. **The Python API** — [`encode`](../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode")/[`decode`](../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode"), [`Session`](../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session"),
    [`Redactor`](../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor"), and what each one does when the input is degenerate.
-4. ****Notebooks and modules**** — send a whole `.ipynb` or `.py`: the schema
+4. **Notebooks and modules** — send a whole `.ipynb` or `.py`: the schema
    renamed role by role, paths and rendered data removed, and the code still
    readable enough for a model to help with.
-5. ****Moderate**** — policies and profiles, the vault lifecycle, append versus
-   overwrite, entity engines and whether they are **ready** (package, language
+5. **Moderate** — policies and profiles, the vault lifecycle, append versus
+   overwrite, entity engines and whether they are *ready* (package, language
    and data), languages, and the surrogate style.
-6. ****Advanced**** — custom detectors, overlap arbitration, vault encryption
+6. **Advanced** — custom detectors, overlap arbitration, vault encryption
    without a compiled dependency, the lossy model hop, values written with
    invisible or full-width characters, and the nine core runtime invariants.
-7. ****Recipes**** — a CI gate, a notebook helper, a logging filter, a batch
+7. **Recipes** — a CI gate, a notebook helper, a logging filter, a batch
    pipeline, an agent loop, and container files that stay on loopback.
-8. ****Packs and formats**** — records, configs and whole folders: YAML packs that
+8. **Packs and formats** — records, configs and whole folders: YAML packs that
    read field names (`mrn`, `DB_PASSWORD`, `member_id`), formats from
    CSV to Word to zip, the fluent plan (`all`, one domain, or any
    combination), your own pack from a JSON or YAML file (and why a pack file
    is trusted like code), and the corpus bridge.
-9. ****A gate for any model or agent**** — [`Guard`](../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") in front of any client:
+9. **A gate for any model or agent** — [`Guard`](../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") in front of any client:
    checked outgoing text, chat messages, tool calls, streamed replies,
    `ask --via` for command-line models, the agent skill, the MCP server for
    agents without code, plan files a team pins, and audit logs that record what
    left without keeping what was removed.
 
-## Which surface should I use?[#](#which-surface-should-i-use "Link to this heading")
+## Which surface should I use?
 
 | Goal | Start with |
 | --- | --- |
 | Paste a prompt into a chat window by hand | `cleanprompt encode` / `cleanprompt decode` |
-| See what **would** be removed, changing nothing | `cleanprompt inspect` |
+| See what *would* be removed, changing nothing | `cleanprompt inspect` |
 | Fail a build when a file contains sensitive values | `cleanprompt scan` |
 | One call in an application | [`encode`](../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") and [`decode`](../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode") |
 | A multi-turn conversation with one stable vault | [`Session`](../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session"), usually as a `with` block |
@@ -565,9 +565,9 @@ python -m scikitplot.cleanprompt doctor
 | Give any MCP agent the gate, without code | `cleanprompt mcp --root PROJECT` |
 | Pin a team’s packs and rules, and fail CI when they drift | `cleanprompt plan --write` / `--check`, and `--plan FILE` |
 
-## Capability matrix[#](#capability-matrix "Link to this heading")
+## Capability matrix
 
-The base tier imports ****no third-party package****, so the normal gallery path
+The base tier imports **no third-party package**, so the normal gallery path
 runs on a bare installation. Optional capabilities are preflighted and reported
 as a visible `SKIP` when unavailable, never silently omitted.
 
@@ -583,7 +583,7 @@ as a visible `SKIP` when unavailable, never silently omitted.
 | Packs and formats | standard library (packs are compiled JSON) | PyYAML for YAML packs; [`scikitplot.corpus`](../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") for the bridge | JSON packs still shown; specific `SKIP` for each |
 | A gate for any model | standard library | none (the model is a stand-in function) | not applicable |
 
-## Gallery reliability rule[#](#id1 "Link to this heading")
+## Gallery reliability rule
 
 The examples distinguish optional capability absence from real defects:
 
@@ -599,9 +599,9 @@ The examples distinguish optional capability absence from real defects:
 Every example asserts its own round trip. An example that prints a redacted
 prompt has already checked that the original value is absent from it.
 
-## Where the vault goes during a documentation build[#](#where-the-vault-goes-during-a-documentation-build "Link to this heading")
+## Where the vault goes during a documentation build
 
-A vault holds the ****removed values in clear text****. Left to itself the CLI
+A vault holds the **removed values in clear text**. Left to itself the CLI
 writes one into the platform state directory —
 `$XDG_STATE_HOME/cleanprompt/vault.json` on Linux,
 `%LOCALAPPDATA%\cleanprompt\` on Windows — which is right for a person at a
@@ -612,19 +612,19 @@ Every script here therefore points `CLEANPROMPT_VAULT` at a
 last. Nothing a gallery run produces outlives the build, and nothing is written
 next to the source tree, where a `git add .` could commit it.
 
-## Reading the examples is not the same as running them[#](#reading-the-examples-is-not-the-same-as-running-them "Link to this heading")
+## Reading the examples is not the same as running them
 
 The redacted prompts printed by these examples contain no real values: the
 addresses use the reserved `example.com` and `example.invalid` domains
-([****RFC 2606****](https://datatracker.ietf.org/doc/html/rfc2606.html)), the telephone numbers the North American fiction block
+([**RFC 2606**](https://datatracker.ietf.org/doc/html/rfc2606.html)), the telephone numbers the North American fiction block
 `+1 555 0100`–`0199`, the addresses the documentation ranges
-`192.0.2.0/24` ([****RFC 5737****](https://datatracker.ietf.org/doc/html/rfc5737.html)) and `2001:db8::/32` ([****RFC 3849****](https://datatracker.ietf.org/doc/html/rfc3849.html)), and the
+`192.0.2.0/24` ([**RFC 5737**](https://datatracker.ietf.org/doc/html/rfc5737.html)) and `2001:db8::/32` ([**RFC 3849**](https://datatracker.ietf.org/doc/html/rfc3849.html)), and the
 card number the publicly published test value.
 
 Use the same discipline in your own examples and tests. A tutorial that leaks a
 real value has undone the thing it was teaching.
 
-## Browser / WASM note[#](#id2 "Link to this heading")
+## Browser / WASM note
 
 The base tier is pure Python and has no filesystem requirement beyond the vault
 path, so pattern detection, the API and the placeholder round trip are strong
@@ -673,7 +673,7 @@ Cleanprompt from Python: Single Calls and Edge Cases![](../_images/sphx_glr_plot
 
 Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents
 
-## Clustering[#](#clustering "Link to this heading")
+## Clustering
 
 Examples related to the [`estimators`](../apis/scikitplot.api.html#module-scikitplot.api.estimators "scikitplot.api.estimators") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
@@ -687,7 +687,7 @@ plot\_elbow with examples![](../_images/sphx_glr_plot_silhouette_script_thumb.pn
 
 plot\_silhouette with examples
 
-# Corpus[#](#corpus "Link to this heading")
+# Corpus
 
 Examples for [`corpus`](../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") are ordered as a learning path rather
 than by implementation detail.
@@ -709,41 +709,41 @@ pip install scikit-plots[corpus]
 * [semantica-agi/semantica](https://github.com/semantica-agi/semantica)
 * <https://docs.getsemantica.ai/guides/distance-intelligence/#common-pitfalls>
 
-## Start here[#](#id3 "Link to this heading")
+## Start here
 
-1. ****Configure Corpus declaratively**** — learn `FluentCorpus`, immutable
+1. **Configure Corpus declaratively** — learn `FluentCorpus`, immutable
    plans, validation, branching, fingerprints, bounded lazy configuration
    variants, and the `materialize()` boundary.
-2. ****Compose policy families explicitly**** — use `CorpusPolicyBundle`
+2. **Compose policy families explicitly** — use `CorpusPolicyBundle`
    for reusable local/strict/networked/docs presets without collapsing runtime,
    backend, downloader, and per-document error semantics.
-3. ****Customize optional backends safely**** — preflight the exact reader chain,
+3. **Customize optional backends safely** — preflight the exact reader chain,
    inspect readiness, order backends with `BackendPolicy`, and plug in a
    user-side `ASRBackend` without model downloads.
-4. ****Use lexical edit distance**** — use [`scikitplot.levenshtein`](../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") directly
+4. **Use lexical edit distance** — use [`scikitplot.levenshtein`](../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") directly
    and as a deterministic Corpus retrieval scorer.
-5. ****Build and search a real Hamlet corpus**** — use
+5. **Build and search a real Hamlet corpus** — use
    `RuntimeCorpus` end to end: `run()`, `add()`, storage, retrieval,
    export, and lifecycle.
-6. ****Compare chunking strategies**** — compare sentence, word, fixed-window, and
+6. **Compare chunking strategies** — compare sentence, word, fixed-window, and
    morphological semantic chunking on the same OCR text.
-7. ****Process an MP3**** — learn audio provenance and companion-transcript
+7. **Process an MP3** — learn audio provenance and companion-transcript
    precedence without requiring Whisper in the normal gallery path.
-8. ****Process a mixed-media ZIP**** — inspect archive-member routing,
+8. **Process a mixed-media ZIP** — inspect archive-member routing,
    `archive.zip/member.ext` provenance, and per-extension reader settings.
-9. ****Process a YouTube transcript**** — execute a deterministic local proxy,
+9. **Process a YouTube transcript** — execute a deterministic local proxy,
    configure the real YouTube reader, and keep the live transcript request
    explicit and optional.
-10. ****Build a multi-source WHO corpus**** — see the explicit stage-by-stage
+10. **Build a multi-source WHO corpus** — see the explicit stage-by-stage
     integration path, partial source success, keyword retrieval, adapters, and
     where `CorpusBuilder` fits.
-11. ****Read source code**** — `CodeReader` from one file to a folder of
+11. **Read source code** — `CodeReader` from one file to a folder of
     languages, custom extensions, awkward encodings and a line-coverage check.
-12. ****Read Lean proofs**** — `LeanReader`: one chunk per command, proofs
+12. **Read Lean proofs** — `LeanReader`: one chunk per command, proofs
     kept or dropped, audit flags (`sorry`, `native_decide`, `axiom`,
     `#exit`), references, long proofs in parts, Lean 3 and hostile input.
 
-## Which API should I use?[#](#which-api-should-i-use "Link to this heading")
+## Which API should I use?
 
 | Goal | Start with |
 | --- | --- |
@@ -753,7 +753,7 @@ pip install scikit-plots[corpus]
 | Execute a Fluent plan and manage runtime state/lifecycle | `RuntimeCorpus` |
 | Extend vector indexing/retrieval directly | `RetrievalIndex` / `VectorIndexBackend` |
 
-## Capability matrix[#](#id4 "Link to this heading")
+## Capability matrix
 
 The normal gallery path prefers deterministic local execution. Optional
 capabilities are either preflighted and skipped when unavailable, or shown as
@@ -772,7 +772,7 @@ configuration-only examples.
 | YouTube transcript | local synthetic proxy | youtube-transcript-api + network, NLTK | live/optional sections `SKIP` |
 | WHO multi-source integration | local sidecars only | PDF/OCR/Whisper | each unavailable source reports `SKIP`; successful evidence remains |
 
-## Gallery reliability rule[#](#id5 "Link to this heading")
+## Gallery reliability rule
 
 The examples distinguish optional capability absence from real defects:
 
@@ -792,7 +792,7 @@ The examples distinguish optional capability absence from real defects:
 
 A missing local sidecar never silently enables public-network access.
 
-## Install only what you need[#](#install-only-what-you-need "Link to this heading")
+## Install only what you need
 
 The core text/runtime examples use the normal Corpus installation. Media and
 NLP examples may additionally use packages such as NLTK, an OCR backend,
@@ -802,7 +802,7 @@ be required for the corresponding optional path.
 Do not install every optional dependency merely to read the gallery. The
 portable path is designed to remain useful when those capabilities are absent.
 
-## Browser / WASM note[#](#id6 "Link to this heading")
+## Browser / WASM note
 
 Declarative configuration, local text processing, and portable brute-force
 retrieval are the strongest browser/WASM candidates. OCR, Whisper, native ANN
@@ -864,7 +864,7 @@ Process a YouTube Transcript with Corpus![](../_images/sphx_glr_plot_corpus_who_
 
 Process a Mixed-Media ZIP Archive with Corpus
 
-## Cython[#](#id7 "Link to this heading")
+## Cython
 
 Examples related to the [`cython`](../apis/scikitplot.cython.html#module-scikitplot.cython "scikitplot.cython") submodule.
 
@@ -922,7 +922,7 @@ Workflow templates (train / hpo / predict) + CLI entry template![](../_images/sp
 
 Cython: Realtime compile\_and\_load (.pyx)
 
-## Decile[#](#decile "Link to this heading")
+## Decile
 
 Examples related to the [`decile`](../apis/scikitplot.decile.html#module-scikitplot.decile "scikitplot.decile") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 
@@ -954,7 +954,7 @@ Introduction to modelplotpy![](../_images/sphx_glr_plot_report_script_thumb.png)
 
 plot\_report with examples
 
-## Decomposition[#](#decomposition "Link to this heading")
+## Decomposition
 
 Examples related to the [`decomposition`](../apis/scikitplot.api.html#module-scikitplot.api.decomposition "scikitplot.api.decomposition") submodule with e.g. [`PCA`](https://scikit-learn.org/dev/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA "(in scikit-learn v1.11)") instance.
 
@@ -968,7 +968,7 @@ plot\_pca\_2d\_projection with examples![](../_images/sphx_glr_plot_pca_componen
 
 plot\_pca\_component\_variance with examples
 
-# Env[#](#env "Link to this heading")
+# Env
 
 Examples for `_env`, the environment builder behind
 `scikitplot env`: describe a Python environment once, then build the same
@@ -1019,9 +1019,9 @@ Build, Use and Remove an Environment, Idempotently![](../_images/sphx_glr_plot_e
 
 Plan an Environment Before Building It
 
-# Feature Selection[#](#feature-selection "Link to this heading")
+# Feature Selection
 
-## Feature profiling, lineage and drift[#](#feature-profiling-lineage-and-drift "Link to this heading")
+## Feature profiling, lineage and drift
 
 Examples related to the [`feature_selection`](../apis/scikitplot.feature_selection.html#module-scikitplot.feature_selection "scikitplot.feature_selection") submodule with
 e.g., [`profile_features`](../modules/generated/scikitplot.feature_selection.profile_features.html#scikitplot.feature_selection.profile_features "scikitplot.feature_selection.profile_features"),
@@ -1034,7 +1034,7 @@ e.g., [`profile_features`](../modules/generated/scikitplot.feature_selection.pro
 
 Profile, route, trace and monitor wide tables
 
-## Impute[#](#impute "Link to this heading")
+## Impute
 
 Examples related to the [`impute`](../apis/scikitplot.impute.html#module-scikitplot.impute "scikitplot.impute") submodule
 with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
@@ -1055,7 +1055,7 @@ pip install scikitplot[core]
 
 annoy impute with examples
 
-# IPyMagic[#](#ipymagic "Link to this heading")
+# IPyMagic
 
 Examples for [`_ipymagic`](../apis/scikitplot._ipymagic.html#module-scikitplot._ipymagic "scikitplot._ipymagic"), the notebook frontend of
 scikit-plots: every `scikitplot` command and a profiler as IPython magics,
@@ -1073,7 +1073,7 @@ in Jupyter, JupyterLab, VS Code, Colab or terminal IPython.
 | `%scikitplot_profile STMT` / `%%scikitplot_profile` + cell | profiles the code; returns a [`ProfileResult`](../modules/generated/scikitplot._ipymagic.ProfileResult.html#scikitplot._ipymagic.ProfileResult "scikitplot._ipymagic.ProfileResult") |
 | `%scikitplot_config key=value ...` | session settings ([`MagicSettings`](../modules/generated/scikitplot._ipymagic.MagicSettings.html#scikitplot._ipymagic.MagicSettings "scikitplot._ipymagic.MagicSettings")) |
 
-****How to read these examples.**** A gallery page runs as a plain Python script,
+**How to read these examples.** A gallery page runs as a plain Python script,
 where magics do not exist. Each step therefore shows the magic in an
 `ipython` block, then runs the very same thing with the Python function the
 magic calls ([`run_command`](../modules/generated/scikitplot._ipymagic.run_command.html#scikitplot._ipymagic.run_command "scikitplot._ipymagic.run_command"), [`profile_code`](../modules/generated/scikitplot._ipymagic.profile_code.html#scikitplot._ipymagic.profile_code "scikitplot._ipymagic.profile_code")). In the Jupyter
@@ -1118,7 +1118,7 @@ Inspect and Self-test the MCP Server from a Notebook![](../_images/sphx_glr_plot
 
 Profile a Notebook Cell with %%scikitplot\_profile
 
-# Lean[#](#lean "Link to this heading")
+# Lean
 
 Evidence on Lean projects, read from source text with [`LeanIndex`](../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"):
 what a theorem claims, what its proof rests on, and whether any of that is
@@ -1157,7 +1157,7 @@ Gather the Evidence on a Lean Proof with LeanIndex![](../_images/sphx_glr_plot_l
 
 Index a Lean Project over its Saved Dependencies with LeanIndex
 
-# Levenshtein[#](#levenshtein "Link to this heading")
+# Levenshtein
 
 These examples form a small learning path for exact edit distance and fuzzy
 ranking. They are deterministic, local and network-free.
@@ -1175,18 +1175,18 @@ actual backend provenance
 
 ```
 
-## Start here[#](#id9 "Link to this heading")
+## Start here
 
-1. ****Basics**** — the classic `kitten` → `sitting` distance and normalized
+1. **Basics** — the classic `kitten` → `sitting` distance and normalized
    metrics.
-2. ****Backends**** — inspect internal, RapidFuzz, explicit GPL and pure-Python
+2. **Backends** — inspect internal, RapidFuzz, explicit GPL and pure-Python
    capabilities without requiring any optional backend to be installed.
-3. ****Ranking**** — stable ties, `limit`, `score_cutoff` and object `key`.
-4. ****Sequences**** — bytes, token sequences and explicit Unicode normalization.
-5. ****Corpus**** — use Levenshtein as a deterministic local Corpus retrieval
+3. **Ranking** — stable ties, `limit`, `score_cutoff` and object `key`.
+4. **Sequences** — bytes, token sequences and explicit Unicode normalization.
+5. **Corpus** — use Levenshtein as a deterministic local Corpus retrieval
    scorer.
 
-## Reliability rules[#](#reliability-rules "Link to this heading")
+## Reliability rules
 
 Every script:
 
@@ -1199,7 +1199,7 @@ Every script:
 An unavailable optional accelerator can be reported as unavailable. Metric
 correctness cannot be skipped.
 
-## Backend note[#](#backend-note "Link to this heading")
+## Backend note
 
 `auto` never chooses the external GPL `Levenshtein` backend. The examples
 do not require it.
@@ -1229,7 +1229,7 @@ Rank fuzzy matches![](../_images/sphx_glr_plot_levenshtein_sequences_script_thum
 
 Sequences and explicit normalization
 
-# Mcp[#](#mcp "Link to this heading")
+# Mcp
 
 Examples for [`mcp`](../apis/scikitplot.mcp.html#module-scikitplot.mcp "scikitplot.mcp") focus on exposing local scikit-plots
 evidence through a small, read-only Model Context Protocol (MCP) surface.
@@ -1257,9 +1257,9 @@ scikitplot mcp --help
 
 ```
 
-## Start here[#](#id10 "Link to this heading")
+## Start here
 
-****Serve a real Hamlet corpus over MCP with Annoy****
+**Serve a real Hamlet corpus over MCP with Annoy**
 
 The showcase follows one complete local workflow:
 
@@ -1289,7 +1289,7 @@ citations + docs://chunk/{doc_id}
 It is intentionally built from local data so the retrieval result does not
 depend on a model download or an external document service.
 
-## Execution layers[#](#execution-layers "Link to this heading")
+## Execution layers
 
 The example separates increasingly optional capabilities instead of requiring
 the full server stack for every documentation build.
@@ -1303,7 +1303,7 @@ the full server stack for every documentation build.
 | MCP HTTP server | MCP server dependencies | expose tools/resources | specific `SKIP` |
 | MCP client round trip | MCP SDK + local server | verify the real protocol boundary | run only in provisioned CI/manual environments |
 
-## CLI self-test first[#](#cli-self-test-first "Link to this heading")
+## CLI self-test first
 
 Before opening a listening server, validate the exact Corpus + Annoy
 configuration with the bounded CLI self-test:
@@ -1323,9 +1323,9 @@ This is the preferred first CI gate because it verifies corpus loading,
 embedding, index construction, querying, and the MCP result contract without
 requiring an HTTP client/server round trip.
 
-## Two-terminal server workflow[#](#two-terminal-server-workflow "Link to this heading")
+## Two-terminal server workflow
 
-****Terminal 1 — server****
+**Terminal 1 — server**
 
 ```
 scikitplot mcp --docker \
@@ -1336,7 +1336,7 @@ scikitplot mcp --docker \
 
 ```
 
-****Terminal 2 — client****
+**Terminal 2 — client**
 
 ```
 from mcp import Client
@@ -1357,7 +1357,7 @@ print(result.structured_content)
 The showcase also polls `/healthz` before creating the client and always
 terminates the server subprocess during cleanup.
 
-## CI / documentation mode[#](#ci-documentation-mode "Link to this heading")
+## CI / documentation mode
 
 For an ordinary documentation build, keep the live HTTP round trip disabled:
 
@@ -1379,7 +1379,7 @@ The CI subprocess explicitly binds to `127.0.0.1`. This keeps the
 unauthenticated showcase server on loopback rather than exposing it beyond the
 container/host merely to test the protocol path.
 
-## What `--docker` means here[#](#what-docker-means-here "Link to this heading")
+## What `--docker` means here
 
 The example invokes:
 
@@ -1395,7 +1395,7 @@ gallery itself is not a replacement for `docker run` or container
 orchestration. The same command can be launched inside your normal CI/Docker
 environment.
 
-## Gallery reliability rule[#](#id11 "Link to this heading")
+## Gallery reliability rule
 
 The MCP examples use the same reliability distinction as the Corpus gallery:
 
@@ -1409,7 +1409,7 @@ The MCP examples use the same reliability distinction as the Corpus gallery:
 The local deterministic path must never fabricate Annoy or MCP success when
 those capabilities were not actually exercised.
 
-## Security and lifecycle[#](#security-and-lifecycle "Link to this heading")
+## Security and lifecycle
 
 The showcase is read-only and uses bounded result previews.
 
@@ -1425,7 +1425,7 @@ Treat wider network exposure, authentication, reverse proxies, TLS, and
 production process supervision as deployment concerns rather than gallery
 defaults.
 
-## Browser / WASM note[#](#id12 "Link to this heading")
+## Browser / WASM note
 
 The deterministic Corpus and hashing pieces are portable Python/NumPy
 candidates. Native Annoy, subprocess management, listening sockets, and a real
@@ -1441,7 +1441,7 @@ capabilities have been explicitly verified.
 
 Serve a Real Hamlet Corpus over MCP with Annoy
 
-## MemMap[#](#memmap "Link to this heading")
+## MemMap
 
 Examples related to the [`memmap`](../apis/scikitplot.memmap.html#module-scikitplot.memmap "scikitplot.memmap") submodule.
 
@@ -1451,7 +1451,7 @@ Examples related to the [`memmap`](../apis/scikitplot.memmap.html#module-scikitp
 
 Memory-Mapping Showcase – Basic / Medium / Advanced
 
-## Misc[#](#misc "Link to this heading")
+## Misc
 
 Examples related to the `misc` submodule.
 
@@ -1461,7 +1461,7 @@ Examples related to the `misc` submodule.
 
 Misc Showcase
 
-## MLflow[#](#id13 "Link to this heading")
+## MLflow
 
 Examples related to the [`mlflow`](../apis/scikitplot.mlflow.html#module-scikitplot.mlflow "scikitplot.mlflow") submodule
 with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
@@ -1480,7 +1480,7 @@ pip install scikitplot[mlflow]
 
 MLflow
 
-## Nc (NumCpp)[#](#nc-numcpp "Link to this heading")
+## Nc (NumCpp)
 
 Examples related to the [`nc`](../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc") submodule.
 
@@ -1490,7 +1490,7 @@ Examples related to the [`nc`](../apis/scikitplot.nc.html#module-scikitplot.nc "
 
 nc with examples
 
-## Preprocessing[#](#preprocessing "Link to this heading")
+## Preprocessing
 
 Examples related to the [`preprocessing`](../apis/scikitplot.preprocessing.html#module-scikitplot.preprocessing "scikitplot.preprocessing") submodule with
 e.g., [`DummyCodeEncoder`](../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder "scikitplot.preprocessing.DummyCodeEncoder"),
@@ -1504,7 +1504,7 @@ e.g., [`DummyCodeEncoder`](../modules/generated/scikitplot.preprocessing.DummyCo
 
 Comparing DummyCode Encoder with Other Encoders
 
-## Random[#](#random "Link to this heading")
+## Random
 
 Examples related to the [`random`](../apis/scikitplot.random.html#module-scikitplot.random "scikitplot.random") submodule.
 
@@ -1514,7 +1514,7 @@ Examples related to the [`random`](../apis/scikitplot.random.html#module-scikitp
 
 Enhanced KISS Random Generator - Complete Usage Examples
 
-# Rank-BM25[#](#rank-bm25 "Link to this heading")
+# Rank-BM25
 
 Examples for [`rank_bm25`](../apis/scikitplot.rank_bm25.html#module-scikitplot.rank_bm25 "scikitplot.rank_bm25") are arranged as a learning path for
 lexical retrieval rather than as isolated API demonstrations. They use only
@@ -1525,7 +1525,7 @@ The examples intentionally avoid inventing a plotting layer for a text-ranking
 API. Sphinx-Gallery still uses `plot_*.py` filenames, but these examples
 render their useful output as code and text.
 
-## Install[#](#install "Link to this heading")
+## Install
 
 The full Scikit-Plots distribution already includes Rank-BM25:
 
@@ -1552,23 +1552,23 @@ they own overlapping `scikitplot` package files. See
 [Scikit-Plots Partial Distributions](../affiliated/index.html#affiliated-packages-index) for the partial-distribution
 model.
 
-## Start here[#](#id14 "Link to this heading")
+## Start here
 
-1. ****Quick start and stable identities**** — build a [`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi") index,
+1. **Quick start and stable identities** — build a [`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi") index,
    retrieve by document ID, see deterministic tie ordering, and verify that an
    out-of-vocabulary query returns no sparse hits.
-2. ****Choose a recipe**** — run the same corpus through [`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"),
+2. **Choose a recipe** — run the same corpus through [`BM25Okapi`](../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"),
    [`BM25L`](../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L"), and [`BM25Plus`](../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus"); inspect the versioned recipe identity
    and compare rankings without treating one score scale as interchangeable
    with another.
-3. ****Sparse retrieval versus dense diagnostics**** — use
+3. **Sparse retrieval versus dense diagnostics** — use
    [`BM25.candidate_count`](../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.candidate_count "scikitplot.rank_bm25.BM25.candidate_count"), [`BM25.get_top_ids`](../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.get_top_ids "scikitplot.rank_bm25.BM25.get_top_ids"), and
    [`BM25.get_scores`](../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.get_scores "scikitplot.rank_bm25.BM25.get_scores") for the jobs they actually perform.
-4. ****Save and reload an index**** — publish a pre-tokenized index to a temporary
+4. **Save and reload an index** — publish a pre-tokenized index to a temporary
    directory, reload it, and verify that identities and retrieval survive the
    round trip.
 
-## Which example should I use?[#](#which-example-should-i-use "Link to this heading")
+## Which example should I use?
 
 | Goal | Example |
 | --- | --- |
@@ -1577,7 +1577,7 @@ model.
 | Understand candidate filtering and whole-corpus scores | [Sparse Retrieval and Dense BM25 Diagnostics](rank_bm25/plot_rank_bm25_sparse_dense_script.html#sphx-glr-auto-examples-rank-bm25-plot-rank-bm25-sparse-dense-script-py) |
 | Persist an index across process starts | [Persist and Reload a Rank-BM25 Index](rank_bm25/plot_rank_bm25_persistence_script.html#sphx-glr-auto-examples-rank-bm25-plot-rank-bm25-persistence-script-py) |
 
-## What the gallery treats as the contract[#](#what-the-gallery-treats-as-the-contract "Link to this heading")
+## What the gallery treats as the contract
 
 The examples follow the current public behavior rather than assumptions from
 other BM25 libraries:
@@ -1624,7 +1624,7 @@ Compare the Three Rank-BM25 Scoring Recipes![](../_images/sphx_glr_plot_rank_bm2
 
 Sparse Retrieval and Dense BM25 Diagnostics
 
-## Regression[#](#regression "Link to this heading")
+## Regression
 
 Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplot.api.metrics "scikitplot.api.metrics") submodule with e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)") instance.
 
@@ -1634,7 +1634,7 @@ Examples related to the [`metrics`](../apis/scikitplot.api.html#module-scikitplo
 
 plot\_residuals\_distribution with examples
 
-## Seaborn[#](#id15 "Link to this heading")
+## Seaborn
 
 Examples related to the [`seaborn`](../apis/scikitplot.seaborn.html#module-scikitplot.seaborn "scikitplot.seaborn") submodule
 with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
@@ -1653,7 +1653,7 @@ plot\_decileplot\_script with examples![](../_images/sphx_glr_plot_evalplot_scri
 
 plot\_evalplot\_script with examples
 
-## Stats[#](#stats "Link to this heading")
+## Stats
 
 Examples related to the [`stats`](../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats") submodule with e.g. [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)") instance.
 
@@ -1667,7 +1667,7 @@ Gaussian Mixture Models — AIC, AICc, and BIC Model Selection![](../_images/sph
 
 plot\_residuals\_distribution with examples
 
-## Visualkeras[#](#visualkeras "Link to this heading")
+## Visualkeras
 
 Examples related to the [`visualkeras`](../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") submodule with
 e.g. a DL (ANN, CNN, NLP) [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model instance.

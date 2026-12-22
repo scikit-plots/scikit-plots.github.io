@@ -1,20 +1,20 @@
-# fuse\_by\_rank[#](#fuse-by-rank "Link to this heading")
+# fuse\_by\_rank
 
-scikitplot.corpus.fuse\_by\_rank(**results**, **\***, **rrf\_k=60**, **weights=None**, **top\_k=10**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_retrievers.py#L265)[#](#scikitplot.corpus.fuse_by_rank "Link to this definition")
+scikitplot.corpus.fuse\_by\_rank(*results*, *\**, *rrf\_k=60*, *weights=None*, *top\_k=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L265)
 :   Combine leg results by weighted reciprocal rank fusion.
 
     Parameters:
-    :   ****results****iterable of LegResult
+    :   **results**iterable of LegResult
         :   One entry per leg. Failed legs contribute nothing but are harmless.
 
-        ****rrf\_k****int, optional
+        **rrf\_k**int, optional
         :   The standard RRF constant, at least 1. Default 60.
 
-        ****weights****dict, optional
+        **weights**dict, optional
         :   Per-leg weight, finite and non-negative; unlisted legs weigh `1.0`.
             A weight-0 leg contributes nothing and adds no document.
 
-        ****top\_k****int, optional
+        **top\_k**int, optional
         :   Number of fused hits to return.
 
     Returns:
@@ -31,17 +31,17 @@ scikitplot.corpus.fuse\_by\_rank(**results**, **\***, **rrf\_k=60**, **weights=N
         :   If a weight or `rrf_k` has the wrong type.
 
     Parameters:
-    :   * ****results**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**LegResult**](scikitplot.corpus.LegResult.html#scikitplot.corpus.LegResult "scikitplot.corpus._retrievers.LegResult")**]**)
-        * ****rrf\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****weights**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**LegKind**](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
-        * ****top\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **results** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*LegResult*](scikitplot.corpus.LegResult.html#scikitplot.corpus.LegResult "scikitplot.corpus._retrievers.LegResult")*]*)
+        * **rrf\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **weights** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*LegKind*](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *None*)
+        * **top\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**LegContribution**](scikitplot.corpus.LegContribution.html#scikitplot.corpus.LegContribution "scikitplot.corpus._retrievers.LegContribution"), …]]]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*LegContribution*](scikitplot.corpus.LegContribution.html#scikitplot.corpus.LegContribution "scikitplot.corpus._retrievers.LegContribution"), …]]]
 
-    Notes
+    **Notes**
 
-    ****Developer.**** R2-1: the arithmetic and the tie-break are
+    **Developer.** R2-1: the arithmetic and the tie-break are
     [`FusionPolicy`](scikitplot.corpus.FusionPolicy.html#scikitplot.corpus.FusionPolicy "scikitplot.corpus.FusionPolicy"), the one rule shared with
     [`RetrievalIndex.search`](scikitplot.corpus.RetrievalIndex.html#scikitplot.corpus.RetrievalIndex.search "scikitplot.corpus.RetrievalIndex.search") and the MCP hybrid retriever. Rank fusion is
     the default combiner because score-space fusion needs a validated

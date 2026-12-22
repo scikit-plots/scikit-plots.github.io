@@ -1,25 +1,24 @@
-# nltk\_to\_iso[#](#nltk-to-iso "Link to this heading")
+# nltk\_to\_iso
 
-scikitplot.corpus.nltk\_to\_iso(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_language_data.py#L1254)[#](#scikitplot.corpus.nltk_to_iso "Link to this definition")
+scikitplot.corpus.nltk\_to\_iso(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_language_data.py#L1254)
 :   Resolve a canonical NLTK language name to its primary ISO 639-1 code.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   NLTK-style language name (e.g. `"english"`).
 
     Returns:
     :   str
-        :   ISO 639-1 two-letter code, or **name** if not found.
+        :   ISO 639-1 two-letter code, or *name* if not found.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> nltk_to_iso("english")
     'en'
@@ -27,4 +26,3 @@ scikitplot.corpus.nltk\_to\_iso(**name**)[[source]](https://github.com/scikit-pl
     'ar'
 
     ```
-    Go BackOpen In Tab

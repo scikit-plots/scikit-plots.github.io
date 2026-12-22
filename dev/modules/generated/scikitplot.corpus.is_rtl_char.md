@@ -1,12 +1,12 @@
-# is\_rtl\_char[#](#is-rtl-char "Link to this heading")
+# is\_rtl\_char
 
-scikitplot.corpus.is\_rtl\_char(**ch**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1390)[#](#scikitplot.corpus.is_rtl_char "Link to this definition")
-:   Return `True` if **ch** belongs to a right-to-left script.
+scikitplot.corpus.is\_rtl\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1390)
+:   Return `True` if *ch* belongs to a right-to-left script.
 
     Covers Arabic, Persian, Ottoman, Hebrew, and related blocks.
 
     Parameters:
-    :   ****ch****str
+    :   **ch**str
         :   Single character.
 
     Returns:
@@ -14,14 +14,13 @@ scikitplot.corpus.is\_rtl\_char(**ch**)[[source]](https://github.com/scikit-plot
         :   `True` for RTL script characters.
 
     Parameters:
-    :   ****ch**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **ch** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> is_rtl_char("م")
     True
@@ -31,4 +30,3 @@ scikitplot.corpus.is\_rtl\_char(**ch**)[[source]](https://github.com/scikit-plot
     True
 
     ```
-    Go BackOpen In Tab

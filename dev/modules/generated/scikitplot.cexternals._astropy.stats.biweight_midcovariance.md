@@ -1,6 +1,6 @@
-# biweight\_midcovariance[#](#biweight-midcovariance "Link to this heading")
+# biweight\_midcovariance
 
-scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0**, **M=None**, **modify\_sample\_size=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/biweight.py#L498)[#](#scikitplot.cexternals._astropy.stats.biweight_midcovariance "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(*data*, *c=9.0*, *M=None*, *modify\_sample\_size=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L498)
 :   Compute the biweight midcovariance between pairs of multiple
     variables.
 
@@ -69,7 +69,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
     sample sizes or for a large number of rejected values.
 
     Parameters:
-    :   ****data****2D or 1D array-like
+    :   **data**2D or 1D array-like
         :   Input data either as a 2D or 1D array. For a 2D array, it
             should have a shape (N\_variables, N\_observations). A 1D array
             may be input for observations of a single variable, in which
@@ -78,10 +78,10 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
             each column a single observation of all those variables (same as
             the `numpy.cov` convention).
 
-        ****c****float, optional
+        **c**float, optional
         :   Tuning constant for the biweight estimator (default = 9.0).
 
-        ****M****float or 1D array-like, optional
+        **M**float or 1D array-like, optional
         :   The location estimate of each variable, either as a scalar or
             array. If `M` is an array, then its must be a 1D array
             containing the location estimate of each row (i.e. `a.ndim`
@@ -89,7 +89,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
             used for each variable (row). If `None` (default), then the
             median of each variable (row) will be used.
 
-        ****modify\_sample\_size****bool, optional
+        **modify\_sample\_size**bool, optional
         :   If `False` (default), then the sample size used is the total
             number of observations of each variable, which follows the
             standard definition of biweight midcovariance. If `True`, then
@@ -99,7 +99,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
             rejected values.
 
     Returns:
-    :   ****biweight\_midcovariance****ndarray
+    :   **biweight\_midcovariance**ndarray
         :   A 2D array representing the biweight midcovariances between each
             pair of the variables (rows) in the input array. The output
             array will have a shape of (N\_variables, N\_variables). The
@@ -108,10 +108,10 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
             midcovariances between each pair of input variables.
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****c**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****M**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **ArrayLike** **|** **None**)
-        * ****modify\_sample\_size**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **c** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **M** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *ArrayLike* *|* *None*)
+        * **modify\_sample\_size** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
@@ -119,15 +119,13 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
     > **See also**
     > [`biweight_midvariance`](scikitplot.cexternals._astropy.stats.biweight_midvariance.html#scikitplot.cexternals._astropy.stats.biweight_midvariance "scikitplot.cexternals._astropy.stats.biweight_midvariance"), [`biweight_midcorrelation`](scikitplot.cexternals._astropy.stats.biweight_midcorrelation.html#scikitplot.cexternals._astropy.stats.biweight_midcorrelation "scikitplot.cexternals._astropy.stats.biweight_midcorrelation"), [`biweight_scale`](scikitplot.cexternals._astropy.stats.biweight_scale.html#scikitplot.cexternals._astropy.stats.biweight_scale "scikitplot.cexternals._astropy.stats.biweight_scale"), [`biweight_location`](scikitplot.cexternals._astropy.stats.biweight_location.html#scikitplot.cexternals._astropy.stats.biweight_location "scikitplot.cexternals._astropy.stats.biweight_location")
 
-    References
+    **References**
 
     [1]
 
     <https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/biwmidc.htm>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Compute the biweight midcovariance between two random variables:
 
@@ -150,4 +148,3 @@ scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(**data**, **c=9.0*
     [0.91343072 2.67519302]
 
     ```
-    Go BackOpen In Tab

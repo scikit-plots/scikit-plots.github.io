@@ -1,6 +1,6 @@
-# DTypePromotionError[#](#dtypepromotionerror "Link to this heading")
+# DTypePromotionError
 
-exception scikitplot.exceptions.DTypePromotionError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L142)[#](#scikitplot.exceptions.DTypePromotionError "Link to this definition")
+exception scikitplot.exceptions.DTypePromotionError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L142)
 :   Multiple DTypes could not be converted to a common one.
 
     This exception derives from `TypeError` and is raised whenever dtypes
@@ -8,7 +8,7 @@ exception scikitplot.exceptions.DTypePromotionError[[source]](https://github.com
     are of a different category/class or incompatible instances of the same
     one (see Examples).
 
-    Notes
+    **Notes**
 
     Many functions will use promotion to find the correct result and
     implementation. For these functions the error will typically be chained
@@ -19,9 +19,7 @@ exception scikitplot.exceptions.DTypePromotionError[[source]](https://github.com
     two arrays when `arr1 == arr2` can safely return all `False` because the
     dtypes are fundamentally different.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Datetimes and complex numbers are incompatible classes and cannot be
     promoted:
@@ -53,7 +51,6 @@ exception scikitplot.exceptions.DTypePromotionError[[source]](https://github.com
     mismatch.
 
     ```
-    Go BackOpen In Tab
 
     Annotation:
     :   Unrecognized objtype: `exception`

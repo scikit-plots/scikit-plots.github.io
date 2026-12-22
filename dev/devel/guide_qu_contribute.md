@@ -1,12 +1,12 @@
-# [Quickstart Contributing Guidelines](#id1)[#](#quickstart-contributing-guidelines "Link to this heading")
+# [Quickstart Contributing Guidelines](#id1)
 
-## [Creating a development environment](#id2)[#](#creating-a-development-environment "Link to this heading")
+## [Creating a development environment](#id2)
 
 To make and test code changes and build the documentation locally you will need to
 create a development environment. If you run into problems at any stage do not hesitate
 to [TEMPLATE ask for help](https://scikit-plots.github.io/dev/help.html).
 
-### Set up GitHub and Git[#](#set-up-github-and-git "Link to this heading")
+### Set up GitHub and Git
 
 scikit-plots is hosted on [GitHub](https://github.com/scikit-plots/scikit-plots), and to
 contribute, you will need a [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
@@ -23,11 +23,11 @@ If you are new to contributing to projects through forking on GitHub, see the
 > If you dont want to install any packages on your local you can use
 `Setup Docker Pre-Installed Env` via [Docker Containerization Guidelines](guide_docker.html#docker-index).
 
-### Install a C compiler if needed[#](#install-a-c-compiler-if-needed "Link to this heading")
+### Install a C compiler if needed
 
 How to do this will depend on your platform.
 
-****Windows****
+**Windows**
 
 You will need
 [Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/?q=build+tools).
@@ -43,7 +43,7 @@ Alternative options include:
 * Install the necessary components on the command line using [vs\_BuildTools.exe](https://learn.microsoft.com/en-us/visualstudio/install/use-command-line-parameters-to-install-visual-studio?source=recommendations&view=vs-2022).
 * Use the [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-****MacOS****
+**MacOS**
 
 Install the Developer Tools using `xcode-select --install`. There is no need to
 install the full Xcode application and this command will install only the command line
@@ -52,11 +52,11 @@ tools and developer utilities.
 Further details and related information can be found at
 <https://devguide.python.org/setup/#macos>.
 
-****Linux****
+**Linux**
 
 For Linux-based installations, you won’t have to install any additional components.
 
-## [Create a clone of scikit-plots](#id3)[#](#create-a-clone-of-scikit-plots "Link to this heading")
+## [Create a clone of scikit-plots](#id3)
 
 If you have not done so already, you will need your own copy of `scikit-plots` to
 build it and/or contribute to the source. scikit-plots is hosted in the
@@ -84,11 +84,12 @@ bash docker/scripts/post_create_commands.sh
 
 ```
 
-### ▶️ Quick check bash-first-run-notice.txt[#](#quick-check-bash-first-run-notice-txt "Link to this heading")
+### ▶️ Quick check bash-first-run-notice.txt
 
 [“See Also: bash-first-run-notice.txt”](https://github.com/scikit-plots/scikit-plots/blob/main/docker/scripts/bash-first-run-notice.txt)
 
-bash-first-run-notice.txt[#](#bash-first-run-notice.txt "Link to this dropdown")
+**bash-first-run-notice.txt**
+
 ```
 👋  Welcome to the `scikit-plots` Dev Environment (Docker / Codespaces)
 
@@ -220,7 +221,7 @@ bash-first-run-notice.txt[#](#bash-first-run-notice.txt "Link to this dropdown")
 
 ```
 
-### Initialize and Fetch Submodules[#](#initialize-and-fetch-submodules "Link to this heading")
+### Initialize and Fetch Submodules
 
 > **Note**
 > Not Needed Every Time.
@@ -275,7 +276,7 @@ You will see something like:
 
 ```
 
-## [Create an isolated development environment](#id4)[#](#create-an-isolated-development-environment "Link to this heading")
+## [Create an isolated development environment](#id4)
 
 A key requirement is to have an isolated Python environment, meaning that it is
 isolated from both your system Python and any other Python environments you may have
@@ -293,7 +294,7 @@ popular choice and generally works well, especially for newcomers. It is easy to
 and use on all platforms and it makes it easy to install different Python versions which
 can be useful for testing.
 
-### Install miniforge and conda[#](#install-miniforge-and-conda "Link to this heading")
+### Install miniforge and conda
 
 If you do not already have `conda` installed,
 [download and install miniforge](https://github.com/conda-forge/miniforge/blob/main/README.md).
@@ -317,7 +318,7 @@ conda create -n py311 python=3.11 ipykernel graphviz -y
 
 Note the `graphviz` package is required for building the documentation.
 
-### Install the development version of scikit-plots[#](#install-the-development-version-of-scikit-plots "Link to this heading")
+### Install the development version of scikit-plots
 
 Now you can install the development version of `scikit-plots` into your new environment. This
 will install the latest version of `scikit-plots` from your local git repo, along with
@@ -347,7 +348,7 @@ python -m pip install --no-build-isolation --no-cache-dir -e .[build,dev,test,do
 
 ```
 
-#### Checking the build scikit-plots[#](#checking-the-build-scikit-plots "Link to this heading")
+#### Checking the build scikit-plots
 
 At this point you should be able to `import scikitplot` from your locally built version:
 
@@ -385,9 +386,9 @@ single sub-package (e.g. [KDS functions](../user_guide/decile/kds.html#decile-kd
 Details on running and writing tests can be found in the [Testing Guidelines](guide_test.html#testing-guidelines)
 section.
 
-### Install pre-commit[#](#install-pre-commit "Link to this heading")
+### Install pre-commit
 
-This is optional, but **highly recommended**. [Pre-commit](https://pre-commit.com/) is a
+This is optional, but *highly recommended*. [Pre-commit](https://pre-commit.com/) is a
 tool that runs a number of [Continuous Integration (CI)](contributing_ci) checks
 (e.g. code formatting) on your code before you commit it. If you skip this step then it
 is likely that one or more of those CI checks will fail when you make a pull request,
@@ -431,7 +432,7 @@ pass.
 > **Tip**
 > To learn more about pre-commit, see the [Pre-commit](guide_devel_details.html#pre-commit) section.
 
-## [Creating and submitting a pull request](#id5)[#](#creating-and-submitting-a-pull-request "Link to this heading")
+## [Creating and submitting a pull request](#id5)
 
 You can contribute bug fixes, new features, and documentation updates by submitting a
 GitHub pull request (PR). This section will guide you through the process. We encourage
@@ -443,7 +444,7 @@ If you are new to the `scikit-plots` Project and interested to submit a large pa
 discuss your ideas on GitHub to increase the chance of your PR
 being accepted.
 
-### Creating a branch[#](#creating-a-branch "Link to this heading")
+### Creating a branch
 
 Your local `main` branch should always reflect the current state of `scikit-plots` repository.
 First ensure it’s up-to-date with the `main` `scikit-plots` repository:
@@ -454,7 +455,7 @@ First ensure it’s up-to-date with the `main` `scikit-plots` repository:
 
 ```
 
-### (Recommended) Use Fast-forward only[#](#recommended-use-fast-forward-only "Link to this heading")
+### (Recommended) Use Fast-forward only
 
 * Fast-forward only: Updates your branch only if it can be fast-forwarded (i.e., no local commits that diverge from upstream/main).
 * If divergence exists: Git refuses to pull, and you must manually resolve the situation (e.g., using git rebase or git merge).
@@ -487,7 +488,7 @@ A---B---C---D---E---F  (upstream/main)
 
 ```
 
-### (if Necessary) Rebases[#](#if-necessary-rebases "Link to this heading")
+### (if Necessary) Rebases
 
 * Rebases your local commits on top of the latest upstream/main
 * Rewrites history by replaying your commits on top of upstream/main, making the history linear
@@ -554,18 +555,18 @@ When you want to update the feature branch with changes in main after
 you created the branch, check the section on
 [updating a PR](#contributing-update-pr).
 
-## [Making code or documentation changes](#id6)[#](#making-code-or-documentation-changes "Link to this heading")
+## [Making code or documentation changes](#id6)
 
 Now comes the fun part where you use your favorite editor or IDE to make changes to the
 code or documentation! At a high level this breaks into a few parts:
 
-* ****Make changes****: Make the changes you want to make. This could be fixing a bug,
+* **Make changes**: Make the changes you want to make. This could be fixing a bug,
   adding a new feature, or updating the documentation.
-* ****Test changes****: For code changes, ensure that they work as expected following the
+* **Test changes**: For code changes, ensure that they work as expected following the
   process outlined in the [Testing Guidelines](guide_test.html#testing-guidelines) section.
-* ****Build documentation****: If you are updating the documentation, you will want to
+* **Build documentation**: If you are updating the documentation, you will want to
   [build the documentation](guide_document.html#builddocs) to ensure that it looks good.
-* ****Add a changelog entry****: For most code changes you will need to
+* **Add a changelog entry**: For most code changes you will need to
   [Add a changelog entry](guide_devel_details.html#add-changelog).
 
 > **Tip**
@@ -590,7 +591,7 @@ git commit -m "your commit message goes here"
 > Never merge changes from `upstream/main` into your feature branch. If
 changes in `main` require changes to our code you must [Rebase if necessary](guide_devel_details.html#rebase).
 
-### Pushing your changes[#](#pushing-your-changes "Link to this heading")
+### Pushing your changes
 
 When you want your changes to appear publicly on your GitHub page, push your
 forked feature branch’s commits:
@@ -614,7 +615,7 @@ with a useful link to create a pull request:
 
 ```
 
-### Making a pull request[#](#making-a-pull-request "Link to this heading")
+### Making a pull request
 
 If everything looks good, you are ready to make a pull request (PR). A PR is how
 code from your local repository becomes available to the GitHub community to review and
@@ -631,7 +632,7 @@ click on the small down arrow next to it and select
 “[Create draft pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests)”.
 In addition, if your commits are not ready for CI testing, you
 should include `[ci skip]` the last commit message – but note that code formatting
-checks and documentation building will still be done. Formatting and style errors **should**
+checks and documentation building will still be done. Formatting and style errors *should*
 already have been fixed before committing if you have locally
 [installed pre-commit](#contributing-pre-commit); but if you have not,
 you can use the [Fixing coding style issues](maintainers/maintainer_workflow.html#pre-commit-bot) to fix them automatically in the PR.
@@ -639,7 +640,7 @@ you can use the [Fixing coding style issues](maintainers/maintainer_workflow.htm
 Once submitted (and marked as ready), this request goes to the `scikit-plots` maintainers and
 they will review the PR.
 
-### Updating your pull request[#](#updating-your-pull-request "Link to this heading")
+### Updating your pull request
 
 Based on the review you get on your pull request, you will probably need to make
 some adjustments. You can follow the [code committing steps](#contributing-commit-code)
@@ -659,16 +660,16 @@ and restart the [Continuous Integration](contributing_ci) checks.
 covers situations that happen on occasion and can be cause trouble. As always if
 you have questions, ask for help from the maintainer reviewing your PR.
 
-### Tips for a successful pull request[#](#tips-for-a-successful-pull-request "Link to this heading")
+### Tips for a successful pull request
 
 If you have made it to this point and submitted a pull request, one of the core
 maintainers will take a look. To make the process as smooth and efficient as possible,
 here are some tips:
 
-* ****Reference any existing open issue**** to [link to that issue](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests)
+* **Reference any existing open issue** to [link to that issue](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests)
   and close the issue if the PR is merged.
-* ****Ensure you have appropriate tests****.
-* ****Keep your pull requests as simple as possible**** – larger PRs take longer to review.
-* ****When practical, limit the scope of a PR to one sub-package**** – this means fewer
+* **Ensure you have appropriate tests**.
+* **Keep your pull requests as simple as possible** – larger PRs take longer to review.
+* **When practical, limit the scope of a PR to one sub-package** – this means fewer
   required reviewers and a faster review process.
-* ****Ensure that CI is in a green state**** – any required failures should be addressed.
+* **Ensure that CI is in a green state** – any required failures should be addressed.

@@ -1,8 +1,6 @@
-# getLogger[#](#getlogger "Link to this heading")
+# getLogger
 
-scikitplot.logging.getLogger(**name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L2149)[#](#scikitplot.logging.getLogger "Link to this definition")
+scikitplot.logging.getLogger(*name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L2149)
 :   Return a logger with the specified name, creating it if necessary.
 
     If no name is specified, return the root logger.
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.logging.getLogger.rst)[Show Source](../../_sources/modules/generated/scikitplot.logging.getLogger.rst.txt)

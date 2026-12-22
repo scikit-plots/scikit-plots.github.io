@@ -1,4 +1,4 @@
-# AUC and evaluation[#](#auc-and-evaluation "Link to this heading")
+# AUC and evaluation
 
 `aucplot` visualizes AUC-oriented model results. `evalplot` renders
 classification/evaluation views such as confusion-matrix/report-style output.

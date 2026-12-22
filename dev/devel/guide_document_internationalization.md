@@ -1,12 +1,12 @@
-# 🌍 Internationalization (i18n) Guide[#](#internationalization-i18n-guide "Link to this heading")
+# 🌍 Internationalization (i18n) Guide
 
-> ****Status:**** Recommended Architecture
+> **Status:** Recommended Architecture
 
 This document describes a recommended internationalization workflow for
-****scikit-plots**** using ****Sphinx****, ****PyData Sphinx Theme****, and
-****sphinx-intl****.
+**scikit-plots** using **Sphinx**, **PyData Sphinx Theme**, and
+**sphinx-intl**.
 
-## Goals[#](#goals "Link to this heading")
+## Goals
 
 * Single source of truth
 * Easy for contributors
@@ -16,7 +16,7 @@ This document describes a recommended internationalization workflow for
 * Scalable
 * Future-proof
 
-## High-Level Architecture[#](#high-level-architecture "Link to this heading")
+## High-Level Architecture
 
 ```
                         Git Repository
@@ -37,7 +37,7 @@ docs/
 
 ```
 
-## Documentation Lifecycle[#](#documentation-lifecycle "Link to this heading")
+## Documentation Lifecycle
 
 ```
 English Docs
@@ -65,7 +65,7 @@ Localized HTML
 
 ```
 
-## Translation Workflow[#](#translation-workflow "Link to this heading")
+## Translation Workflow
 
 ```
 English Sources
@@ -90,7 +90,7 @@ HTML
 
 ```
 
-## Recommended Repository Layout[#](#recommended-repository-layout "Link to this heading")
+## Recommended Repository Layout
 
 ```
 docs/
@@ -109,7 +109,7 @@ docs/
 
 ```
 
-## CI/CD[#](#ci-cd "Link to this heading")
+## CI/CD
 
 ```
 PR
@@ -134,7 +134,7 @@ Deploy
 
 ```
 
-## GitHub Pages[#](#github-pages "Link to this heading")
+## GitHub Pages
 
 ```
 /
@@ -146,7 +146,7 @@ Deploy
 
 ```
 
-## Suggested Make Targets[#](#suggested-make-targets "Link to this heading")
+## Suggested Make Targets
 
 ```
 make gettext
@@ -162,25 +162,25 @@ make html-all
 
 ```
 
-## Best Practices[#](#best-practices "Link to this heading")
+## Best Practices
 
-### Do[#](#do "Link to this heading")
+### Do
 
 * Keep English as the canonical source.
 * Automate translation updates.
 * Validate every language in CI.
 * Keep one shared documentation tree.
 
-### Don’t[#](#don-t "Link to this heading")
+### Don’t
 
 * Duplicate documentation.
 * Edit POT files manually.
 * Maintain language branches.
 * Translate API identifiers.
 
-## Recommended Language Roadmap[#](#recommended-language-roadmap "Link to this heading")
+## Recommended Language Roadmap
 
-### Recommended Language Set[#](#recommended-language-set "Link to this heading")
+### Recommended Language Set
 
 ```
 Phase Language              Locale    Primary Coverage
@@ -204,7 +204,7 @@ Phase Language              Locale    Primary Coverage
 
 ```
 
-### Locale Directory[#](#locale-directory "Link to this heading")
+### Locale Directory
 
 ```
 docs/
@@ -223,20 +223,20 @@ docs/
 
 ```
 
-### Rollout Strategy[#](#rollout-strategy "Link to this heading")
+### Rollout Strategy
 
-* ****Phase 1:**** `en`, `zh_CN`, `es`, `fr`
-* ****Phase 2:**** `pt_BR`, `ja`, `tr`
-* ****Phase 3:**** `ar`, `id`, `ru`, `hi`
+* **Phase 1:** `en`, `zh_CN`, `es`, `fr`
+* **Phase 2:** `pt_BR`, `ja`, `tr`
+* **Phase 3:** `ar`, `id`, `ru`, `hi`
 
-****Why this order?****
+**Why this order?**
 
 * Maximizes global documentation coverage.
 * Prioritizes large Python, AI, and scientific computing communities.
 * Keeps maintenance manageable.
 * Encourages community-driven translations.
 
-## Future Enhancements[#](#future-enhancements "Link to this heading")
+## Future Enhancements
 
 * Weblate integration
 * Translation dashboards
@@ -245,7 +245,7 @@ docs/
 * Theme language switcher
 * Continuous localization
 
-## Summary[#](#summary "Link to this heading")
+## Summary
 
 ```
 English
@@ -272,11 +272,11 @@ GitHub Pages / Read the Docs
 
 ---
 
-# 🌍 Internationalization (i18n) Guide[#](#id1 "Link to this heading")
+# 🌍 Internationalization (i18n) Guide
 
 This guide follows the official Sphinx internationalization workflow.
 
-## References Used Throughout[#](#references-used-throughout "Link to this heading")
+## References Used Throughout
 
 * Sphinx Internationalization:
   https://www.sphinx-doc.org/en/master/usage/advanced/intl.html
@@ -287,82 +287,82 @@ This guide follows the official Sphinx internationalization workflow.
 
 ---
 
-## Step 1 — Configure Sphinx[#](#step-1-configure-sphinx "Link to this heading")
+## Step 1 — Configure Sphinx
 
 Configure `locale_dirs`, `gettext_compact`, and language settings in
 `conf.py`.
 
-****Verification****
+**Verification**
 
 * Official Sphinx i18n documentation:
   https://www.sphinx-doc.org/en/master/usage/advanced/intl.html
 
 ---
 
-## Step 2 — Extract Messages[#](#step-2-extract-messages "Link to this heading")
+## Step 2 — Extract Messages
 
 Run `make gettext` to generate POT templates.
 
-****Verification****
+**Verification**
 
 * https://www.sphinx-doc.org/en/master/usage/advanced/intl.html#gettext
 
 ---
 
-## Step 3 — Create Translation Catalogs[#](#step-3-create-translation-catalogs "Link to this heading")
+## Step 3 — Create Translation Catalogs
 
 Use `sphinx-intl update`.
 
-****Verification****
+**Verification**
 
 * https://sphinx-intl.readthedocs.io/en/master/quickstart.html
 
 ---
 
-## Step 4 — Translate[#](#step-4-translate "Link to this heading")
+## Step 4 — Translate
 
 Edit `.po` files using PO editors or translation platforms.
 
-****Verification****
+**Verification**
 
 * https://www.gnu.org/software/gettext/manual/
 
 ---
 
-## Step 5 — Build Localized Documentation[#](#step-5-build-localized-documentation "Link to this heading")
+## Step 5 — Build Localized Documentation
 
 Build each language independently.
 
-****Verification****
+**Verification**
 
 * https://www.sphinx-doc.org/en/master/usage/advanced/intl.html
 
 ---
 
-## Step 6 — CI/CD[#](#step-6-ci-cd "Link to this heading")
+## Step 6 — CI/CD
 
 Automate gettext extraction, catalog validation, compilation, and
 language builds.
 
-****Verification****
+**Verification**
 
 * https://www.sphinx-doc.org/en/master/usage/builders/index.html
 
 ---
 
-## Step 7 — Deploy[#](#step-7-deploy "Link to this heading")
+## Step 7 — Deploy
 
 Publish `/en`, `/tr`, `/fr`, etc. on GitHub Pages or Read the Docs.
 
-****Verification****
+**Verification**
 
 * https://docs.readthedocs.io/
 
 ---
 
-# Further Reading[#](#further-reading "Link to this heading")
+# Further Reading
 
-## Official Documentation[#](#official-documentation "Link to this heading")
+## Official Documentation
 
 * Sphinx User Guide https://www.sphinx-doc.org/
 * Sphinx Internationalization
@@ -371,7 +371,7 @@ Publish `/en`, `/tr`, `/fr`, etc. on GitHub Pages or Read the Docs.
 * PyData Sphinx Theme https://pydata-sphinx-theme.readthedocs.io/
 * GNU gettext https://www.gnu.org/software/gettext/manual/
 
-## Related Topics[#](#related-topics "Link to this heading")
+## Related Topics
 
 * Documentation Architecture
 * Continuous Localization
@@ -406,14 +406,14 @@ Publish `/en`, `/tr`, `/fr`, etc. on GitHub Pages or Read the Docs.
 
 ---
 
-# Review Recommendations[#](#review-recommendations "Link to this heading")
+# Review Recommendations
 
-## Executive Summary[#](#executive-summary "Link to this heading")
+## Executive Summary
 
 Adopt English as the canonical documentation source and use Sphinx
 gettext, sphinx-intl, and translation catalogs for all localized builds.
 
-## Suggested New Sections[#](#suggested-new-sections "Link to this heading")
+## Suggested New Sections
 
 1. Architecture Decision Record (ADR)
 2. Translation Governance
@@ -436,7 +436,7 @@ gettext, sphinx-intl, and translation catalogs for all localized builds.
 19. Command Cheat Sheet
 20. Complete Reference Index
 
-## Documentation Quality Checklist[#](#documentation-quality-checklist "Link to this heading")
+## Documentation Quality Checklist
 
 * [ ] English is the single source of truth.
 * [ ] No duplicated documentation trees.
@@ -447,9 +447,9 @@ gettext, sphinx-intl, and translation catalogs for all localized builds.
 * [ ] Search indexes are generated.
 * [ ] Translation coverage is monitored.
 
-## Recommended Official References[#](#recommended-official-references "Link to this heading")
+## Recommended Official References
 
-### Core[#](#core "Link to this heading")
+### Core
 
 * https://www.sphinx-doc.org/
 * https://www.sphinx-doc.org/en/master/usage/advanced/intl.html
@@ -457,18 +457,18 @@ gettext, sphinx-intl, and translation catalogs for all localized builds.
 * https://pydata-sphinx-theme.readthedocs.io/
 * https://www.gnu.org/software/gettext/manual/
 
-### Deployment[#](#deployment "Link to this heading")
+### Deployment
 
 * https://docs.readthedocs.io/
 * https://pages.github.com/
 
-### Localization Platforms[#](#localization-platforms "Link to this heading")
+### Localization Platforms
 
 * https://weblate.org/
 * https://www.transifex.com/
 * https://crowdin.com/
 
-### Sphinx Extensions[#](#sphinx-extensions "Link to this heading")
+### Sphinx Extensions
 
 * MyST Parser
 * sphinx-design
@@ -480,7 +480,7 @@ gettext, sphinx-intl, and translation catalogs for all localized builds.
 * intersphinx
 * napoleon
 
-### Community[#](#community "Link to this heading")
+### Community
 
 * Write the Docs
 * Diátaxis documentation framework

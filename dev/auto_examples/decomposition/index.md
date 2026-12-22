@@ -1,4 +1,4 @@
-# Decomposition[#](#decomposition "Link to this heading")
+# Decomposition
 
 Examples related to the [`decomposition`](../../apis/scikitplot.api.html#module-scikitplot.api.decomposition "scikitplot.api.decomposition") submodule with e.g. [`PCA`](https://scikit-learn.org/dev/modules/generated/sklearn.decomposition.PCA.html#sklearn.decomposition.PCA "(in scikit-learn v1.11)") instance.
 

@@ -1,4 +1,4 @@
-# Notebook magics[#](#notebook-magics "Link to this heading")
+# Notebook magics
 
 The `scikitplot` command line and a profiler, in any IPython notebook or
 console (Jupyter, JupyterLab, VS Code, Colab, terminal IPython):

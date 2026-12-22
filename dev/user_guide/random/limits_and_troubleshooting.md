@@ -1,4 +1,4 @@
-# Limits and troubleshooting[#](#limits-and-troubleshooting "Link to this heading")
+# Limits and troubleshooting
 
 `scikitplot.random` is a compiled KISS RNG implementation. Import failures on
 a platform without a compatible extension are packaging/build failures rather

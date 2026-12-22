@@ -1,4 +1,4 @@
-# Visualkeras[#](#visualkeras "Link to this heading")
+# Visualkeras
 
 Examples related to the [`visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") submodule with
 e.g. a DL (ANN, CNN, NLP) [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model instance.

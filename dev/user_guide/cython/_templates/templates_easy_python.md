@@ -1,6 +1,6 @@
-# easy\_python[#](#easy-python "Link to this heading")
+# easy\_python
 
-## Histogram (pure Python)[#](#histogram-pure-python "Link to this heading")
+## Histogram (pure Python)
 
 Counts integer occurrences using Counter.
 
@@ -30,7 +30,7 @@ def histogram(values: Iterable[int]) -> dict[int, int]:
 
 ```
 
-## Easy: running mean[#](#easy-running-mean "Link to this heading")
+## Easy: running mean
 
 Streaming running mean generator.
 
@@ -56,7 +56,7 @@ def running_mean(values: Iterable[float]) -> Iterator[float]:
 
 ```
 
-## Count chars (Python)[#](#count-chars-python "Link to this heading")
+## Count chars (Python)
 
 ```
 """Count characters in a string."""
@@ -69,7 +69,7 @@ def count_chars(s: str) -> dict[str, int]:
 
 ```
 
-## Count chars (Python)[#](#id1 "Link to this heading")
+## Count chars (Python)
 
 ```
 """Count characters in a string."""
@@ -82,7 +82,7 @@ def count_chars(s: str) -> dict[str, int]:
 
 ```
 
-## Count chars (Python)[#](#id2 "Link to this heading")
+## Count chars (Python)
 
 ```
 """Count characters in a string."""

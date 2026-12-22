@@ -1,4 +1,4 @@
-# Levenshtein[#](#levenshtein "Link to this heading")
+# Levenshtein
 
 These examples form a small learning path for exact edit distance and fuzzy
 ranking. They are deterministic, local and network-free.
@@ -16,18 +16,18 @@ actual backend provenance
 
 ```
 
-## Start here[#](#start-here "Link to this heading")
+## Start here
 
-1. ****Basics**** — the classic `kitten` → `sitting` distance and normalized
+1. **Basics** — the classic `kitten` → `sitting` distance and normalized
    metrics.
-2. ****Backends**** — inspect internal, RapidFuzz, explicit GPL and pure-Python
+2. **Backends** — inspect internal, RapidFuzz, explicit GPL and pure-Python
    capabilities without requiring any optional backend to be installed.
-3. ****Ranking**** — stable ties, `limit`, `score_cutoff` and object `key`.
-4. ****Sequences**** — bytes, token sequences and explicit Unicode normalization.
-5. ****Corpus**** — use Levenshtein as a deterministic local Corpus retrieval
+3. **Ranking** — stable ties, `limit`, `score_cutoff` and object `key`.
+4. **Sequences** — bytes, token sequences and explicit Unicode normalization.
+5. **Corpus** — use Levenshtein as a deterministic local Corpus retrieval
    scorer.
 
-## Reliability rules[#](#reliability-rules "Link to this heading")
+## Reliability rules
 
 Every script:
 
@@ -40,7 +40,7 @@ Every script:
 An unavailable optional accelerator can be reported as unavailable. Metric
 correctness cannot be skipped.
 
-## Backend note[#](#backend-note "Link to this heading")
+## Backend note
 
 `auto` never chooses the external GPL `Levenshtein` backend. The examples
 do not require it.

@@ -1,6 +1,6 @@
-# devel\_python[#](#devel-python "Link to this heading")
+# devel\_python
 
-## Devel: logging CLI[#](#devel-logging-cli "Link to this heading")
+## Devel: logging CLI
 
 Argparse + logging skeleton.
 
@@ -32,7 +32,7 @@ if __name__ == "__main__":
 
 ```
 
-## Logging patterns[#](#logging-patterns "Link to this heading")
+## Logging patterns
 
 Shows logger usage and custom exceptions.
 
@@ -57,7 +57,7 @@ def validate_positive(name: str, value: int) -> None:
 
 ```
 
-## Logging main (Python)[#](#logging-main-python "Link to this heading")
+## Logging main (Python)
 
 Argparse + logging skeleton.
 
@@ -92,7 +92,7 @@ if __name__ == "__main__":
 
 ```
 
-## Dataclass Point (Python)[#](#dataclass-point-python "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""
@@ -111,7 +111,7 @@ def norm2(p: Point) -> float:
 
 ```
 
-## Dataclass Point (Python)[#](#id1 "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""

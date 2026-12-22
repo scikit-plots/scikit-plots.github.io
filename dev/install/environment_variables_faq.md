@@ -1,13 +1,13 @@
-# Environment variables[#](#environment-variables "Link to this heading")
+# Environment variables
 
-HOME[#](#envvar-HOME "Link to this definition")
+HOME
 :   The user’s home directory. On Linux, [`~`](#envvar-HOME) is shorthand for [`HOME`](#envvar-HOME).
 
-MPLBACKEND[#](#envvar-MPLBACKEND "Link to this definition")
+MPLBACKEND
 :   This optional variable can be set to choose the Matplotlib backend. See
-    [What is a backend?](https://matplotlib.org/devdocs/users/explain/figure/backends.html#what-is-a-backend "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+    [What is a backend?](https://matplotlib.org/devdocs/users/explain/figure/backends.html#what-is-a-backend "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-MPLCONFIGDIR[#](#envvar-MPLCONFIGDIR "Link to this definition")
+MPLCONFIGDIR
 :   This is the directory used to store user customizations to
     Matplotlib, as well as some caches to improve performance. If
     [`MPLCONFIGDIR`](#envvar-MPLCONFIGDIR) is not defined, `HOME/.config/matplotlib`
@@ -17,18 +17,18 @@ MPLCONFIGDIR[#](#envvar-MPLCONFIGDIR "Link to this definition")
     used to find a base directory in which the `matplotlib` subdirectory is
     created.
 
-PATH[#](#envvar-PATH "Link to this definition")
+PATH
 :   The list of directories searched to find executable programs.
 
-PYTHONPATH[#](#envvar-PYTHONPATH "Link to this definition")
+PYTHONPATH
 :   The list of directories that are added to Python’s standard search list when
     importing packages and modules.
 
-QT\_API[#](#envvar-QT_API "Link to this definition")
+QT\_API
 :   The Python Qt wrapper to prefer when using Qt-based backends. See [the
-    entry in the usage guide](https://matplotlib.org/devdocs/api/backend_qt_api.html#qt-bindings "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") for more information.
+    entry in the usage guide](https://matplotlib.org/devdocs/api/backend_qt_api.html#qt-bindings "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") for more information.
 
-## Setting environment variables in Linux and macOS[#](#setting-environment-variables-in-linux-and-macos "Link to this heading")
+## Setting environment variables in Linux and macOS
 
 To list the current value of [`PYTHONPATH`](#envvar-PYTHONPATH), which may be empty, try:
 
@@ -38,7 +38,7 @@ echo $PYTHONPATH
 ```
 
 The procedure for setting environment variables in depends on what your default
-shell is. Common shells include ****bash**** and ****csh****. You
+shell is. Common shells include **bash** and **csh**. You
 should be able to determine which by running at the command prompt:
 
 ```
@@ -74,9 +74,9 @@ setenv PATH ${PATH}:~/bin  # csh/tcsh
 To make your changes available in the future, add the commands to your
 `~/.bashrc` or `~/.cshrc` file.
 
-## Setting environment variables in Windows[#](#setting-environment-variables-in-windows "Link to this heading")
+## Setting environment variables in Windows
 
-Open the ****Control Panel**** (Start ‣ Control Panel),
-start the ****System**** program. Click the Advanced tab
+Open the **Control Panel** (Start ‣ Control Panel),
+start the **System** program. Click the Advanced tab
 and select the Environment Variables button. You can edit or add to
 the User Variables.

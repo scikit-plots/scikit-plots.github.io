@@ -1,6 +1,6 @@
-# CI, scripts and agents[#](#ci-scripts-and-agents "Link to this heading")
+# CI, scripts and agents
 
-## Notebooks run in CI[#](#notebooks-run-in-ci "Link to this heading")
+## Notebooks run in CI
 
 By default a failing command shows its error and the notebook goes on, as
 with `!command`. For a notebook that CI runs, stop at the first failure
@@ -22,7 +22,7 @@ timeout has exit status 124 and `result.timed_out`.
 | `isolate` | `false` | run native commands in a subprocess too |
 | `stream` | `true` | show subprocess output as it comes |
 
-## Without IPython[#](#without-ipython "Link to this heading")
+## Without IPython
 
 The engine behind the magic is a function, for scripts, tests and agents:
 

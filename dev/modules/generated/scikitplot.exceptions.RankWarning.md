@@ -1,11 +1,9 @@
-# RankWarning[#](#rankwarning "Link to this heading")
+# RankWarning
 
-exception scikitplot.exceptions.RankWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L134)[#](#scikitplot.exceptions.RankWarning "Link to this definition")
+exception scikitplot.exceptions.RankWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L134)
 :   Matrix rank warning.
 
     Issued by polynomial functions when the design matrix is rank deficient.
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.exceptions.RankWarning.rst)[Show Source](../../_sources/modules/generated/scikitplot.exceptions.RankWarning.rst.txt)

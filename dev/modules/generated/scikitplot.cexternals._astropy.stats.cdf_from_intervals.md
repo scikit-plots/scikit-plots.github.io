@@ -1,6 +1,6 @@
-# cdf\_from\_intervals[#](#cdf-from-intervals "Link to this heading")
+# cdf\_from\_intervals
 
-scikitplot.cexternals.\_astropy.stats.cdf\_from\_intervals(**breaks**, **totals**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1594)[#](#scikitplot.cexternals._astropy.stats.cdf_from_intervals "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.cdf\_from\_intervals(*breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1594)
 :   Construct a callable piecewise-linear CDF from a pair of arrays.
 
     Take a pair of arrays in the format returned by fold\_intervals and
@@ -8,20 +8,20 @@ scikitplot.cexternals.\_astropy.stats.cdf\_from\_intervals(**breaks**, **totals*
     (0,1).
 
     Parameters:
-    :   ****breaks****(N,) array of float
+    :   **breaks**(N,) array of float
         :   The boundaries of successive intervals.
 
-        ****totals****(N-1,) array of float
+        **totals**(N-1,) array of float
         :   The weight for each interval.
 
     Returns:
-    :   ****f****callable
+    :   **f**callable
         :   A cumulative distribution function corresponding to the
             piecewise-constant probability distribution given by breaks, weights
 
     Parameters:
-    :   * ****breaks**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-        * ****totals**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
+    :   * **breaks** (*NDArray**[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
+        * **totals** (*NDArray**[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
 
     Return type:
     :   Callable

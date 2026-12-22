@@ -1,42 +1,42 @@
-# ArtifactsFacade[#](#artifactsfacade "Link to this heading")
+# ArtifactsFacade
 
-class scikitplot.mlflow.ArtifactsFacade(**mlflow\_module=None**, **client=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_facade.py#L30)[#](#scikitplot.mlflow.ArtifactsFacade "Link to this definition")
+class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L30)
 :   Artifact helper facade bound to a specific MLflow client/URI.
 
     Parameters:
-    :   ****mlflow\_module****module
+    :   **mlflow\_module**module
         :   Imported `mlflow` module.
 
-        ****client****MlflowClient
+        **client**MlflowClient
         :   MLflow client bound to the session tracking URI.
 
     Parameters:
-    :   * ****mlflow\_module**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****client**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **mlflow\_module** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **client** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
     The implementation is version-robust and deterministic:
 
     * Prefer the public modern API: `mlflow.artifacts.download_artifacts`.
     * Otherwise fallback to the session-bound client’s `download_artifacts`.
 
-    This avoids accidental use of a **different** tracking URI (e.g., when a new client is
+    This avoids accidental use of a *different* tracking URI (e.g., when a new client is
     constructed without explicit configuration).
 
-    client: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None[#](#scikitplot.mlflow.ArtifactsFacade.client "Link to this definition")
+    client: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    download(**run\_id**, **artifact\_path**, **dst\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_facade.py#L76)[#](#scikitplot.mlflow.ArtifactsFacade.download "Link to this definition")
+    download(*run\_id*, *artifact\_path*, *dst\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L76)
     :   Download an artifact from a run.
 
         Parameters:
-        :   ****run\_id****str
+        :   **run\_id**str
             :   MLflow run ID.
 
-            ****artifact\_path****str
+            **artifact\_path**str
             :   Path relative to the run artifact root (e.g., “model/MLmodel”).
 
-            ****dst\_path****str or None, default=None
+            **dst\_path**str or None, default=None
             :   Optional destination directory.
 
         Returns:
@@ -48,27 +48,27 @@ class scikitplot.mlflow.ArtifactsFacade(**mlflow\_module=None**, **client=None**
             :   If no compatible artifact download API is available.
 
         Parameters:
-        :   * ****run\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****artifact\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****dst\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **run\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **artifact\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **dst\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         Delegates to `scikitplot.mlflow._compat.resolve_download_artifacts`,
         which applies the same preference order: modern public API first, then
         session-bound client fallback.
 
-    list(**run\_id**, **artifact\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_facade.py#L56)[#](#scikitplot.mlflow.ArtifactsFacade.list "Link to this definition")
+    list(*run\_id*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L56)
     :   List artifacts for a run.
 
         Parameters:
-        :   ****run\_id****str
+        :   **run\_id**str
             :   MLflow run ID.
 
-            ****artifact\_path****str or None, default=None
+            **artifact\_path**str or None, default=None
             :   Optional artifact subdirectory.
 
         Returns:
@@ -76,50 +76,50 @@ class scikitplot.mlflow.ArtifactsFacade(**mlflow\_module=None**, **client=None**
             :   List of artifact infos (type depends on MLflow version).
 
         Parameters:
-        :   * ****run\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****artifact\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **run\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **artifact\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    log\_file(**local\_path**, **artifact\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_facade.py#L117)[#](#scikitplot.mlflow.ArtifactsFacade.log_file "Link to this definition")
+    log\_file(*local\_path*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L117)
     :   Log a local file as an artifact.
 
         Parameters:
-        :   ****local\_path****str or pathlib.Path
+        :   **local\_path**str or pathlib.Path
             :   Path to a local file.
 
-            ****artifact\_path****str or None, default=None
+            **artifact\_path**str or None, default=None
             :   Optional destination path within the run artifact root.
 
         Returns:
         :   None
 
         Parameters:
-        :   * ****local\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****artifact\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **local\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **artifact\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   None
 
-    log\_files(**local\_paths**, **artifact\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_facade.py#L140)[#](#scikitplot.mlflow.ArtifactsFacade.log_files "Link to this definition")
+    log\_files(*local\_paths*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L140)
     :   Log multiple local files as artifacts.
 
         Parameters:
-        :   ****local\_paths****Sequence[str or pathlib.Path]
+        :   **local\_paths**Sequence[str or pathlib.Path]
             :   Paths to local files.
 
-            ****artifact\_path****str or None, default=None
+            **artifact\_path**str or None, default=None
             :   Optional destination path within the run artifact root.
 
         Returns:
         :   None
 
         Parameters:
-        :   * ****local\_paths**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]**)
-            * ****artifact\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **local\_paths** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]*)
+            * **artifact\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   None
 
-    mlflow\_module: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None[#](#scikitplot.mlflow.ArtifactsFacade.mlflow_module "Link to this definition")
+    mlflow\_module: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None

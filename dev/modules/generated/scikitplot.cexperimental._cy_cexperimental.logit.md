@@ -1,6 +1,6 @@
-# logit[#](#logit "Link to this heading")
+# logit
 
-scikitplot.cexperimental.\_cy\_cexperimental.logit(**x0**)[#](#scikitplot.cexperimental._cy_cexperimental.logit "Link to this definition")
+scikitplot.cexperimental.\_cy\_cexperimental.logit(*x0*)
 :   Compute the logit (inverse sigmoid) of a scalar input.
 
     The logit function transforms a probability in the interval (0, 1) into
@@ -12,7 +12,7 @@ scikitplot.cexperimental.\_cy\_cexperimental.logit(**x0**)[#](#scikitplot.cexper
     probabilistic models.
 
     Parameters:
-    :   ****x0****dfg\_number\_t
+    :   **x0**dfg\_number\_t
         :   Scalar input value in the range (0, 1). Typically a `float`, `double`,
             or `long double`.
 
@@ -27,16 +27,15 @@ scikitplot.cexperimental.\_cy\_cexperimental.logit(**x0**)[#](#scikitplot.cexper
     [`log_expit`](scikitplot.cexperimental._cy_cexperimental.log_expit.html#scikitplot.cexperimental._cy_cexperimental.log_expit "scikitplot.cexperimental._cy_cexperimental.log_expit")
     :   Logarithm of the sigmoid function.
 
-    Notes
+    **Notes**
 
     The input must be strictly within the interval (0, 1) to avoid
     mathematical domain errors (e.g., division by zero or log of zero).
 
     Added in version 0.3.9.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> logit(0.5)
     0.0
@@ -47,4 +46,3 @@ scikitplot.cexperimental.\_cy\_cexperimental.logit(**x0**)[#](#scikitplot.cexper
     1.3862943611198906
 
     ```
-    Go BackOpen In Tab

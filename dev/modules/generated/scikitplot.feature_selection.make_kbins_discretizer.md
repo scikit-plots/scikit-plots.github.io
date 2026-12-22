@@ -1,28 +1,28 @@
-# make\_kbins\_discretizer[#](#make-kbins-discretizer "Link to this heading")
+# make\_kbins\_discretizer
 
-scikitplot.feature\_selection.make\_kbins\_discretizer(**schema**, **columns=None**, **\***, **encode='ordinal'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_binning.py#L338)[#](#scikitplot.feature_selection.make_kbins_discretizer "Link to this definition")
+scikitplot.feature\_selection.make\_kbins\_discretizer(*schema*, *columns=None*, *\**, *encode='ordinal'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L338)
 :   Build a `KBinsDiscretizer` with the recommended per-feature bin counts.
 
     Parameters:
-    :   ****schema****FeatureSchema
+    :   **schema**FeatureSchema
         :   A fitted schema with binning recommendations.
 
-        ****columns****sequence of str or None, default=None
+        **columns**sequence of str or None, default=None
         :   Columns to bin; None takes every suitable feature in schema order.
 
-        ****encode****{“ordinal”, “onehot”, “onehot-dense”}, default=”ordinal”
+        **encode**{“ordinal”, “onehot”, “onehot-dense”}, default=”ordinal”
         :   Passed to `KBinsDiscretizer`.
 
-        ****\*\*kwargs****
+        **\*\*kwargs**
         :   Other `KBinsDiscretizer` arguments (`subsample`, `quantile_method`
             …). `strategy` defaults to the policy’s strategy.
 
     Returns:
-    :   ****columns****list of str
+    :   **columns**list of str
         :   Columns the discretizer applies to, in order (use them in a
             `ColumnTransformer`).
 
-        ****discretizer****sklearn.preprocessing.KBinsDiscretizer
+        **discretizer**sklearn.preprocessing.KBinsDiscretizer
         :   Unfitted discretizer with `n_bins` set per column.
 
     Raises:
@@ -30,17 +30,16 @@ scikitplot.feature\_selection.make\_kbins\_discretizer(**schema**, **columns=Non
         :   If a requested column is not suitable for binning or no column is.
 
     Parameters:
-    :   * ****schema**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****columns**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****encode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **schema** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **columns** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **encode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np, pandas as pd
     >>> from scikitplot.feature_selection import (
@@ -53,4 +52,3 @@ scikitplot.feature\_selection.make\_kbins\_discretizer(**schema**, **columns=Non
     (['x'], True)
 
     ```
-    Go BackOpen In Tab

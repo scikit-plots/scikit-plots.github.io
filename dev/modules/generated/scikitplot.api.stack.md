@@ -1,21 +1,21 @@
-# stack[#](#stack "Link to this heading")
+# stack
 
-scikitplot.api.stack(**\*figs**, **orient='vertical'**, **padding=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_matplotlib.py#L417)[#](#scikitplot.api.stack "Link to this definition")
+scikitplot.api.stack(*\*figs*, *orient='vertical'*, *padding=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_matplotlib.py#L417)
 :   Stack multiple matplotlib figures into a single combined figure.
 
     Save it (if specified).
 
     Parameters:
-    :   ****figs****tuple of matplotlib.figure.Figure
+    :   **figs**tuple of matplotlib.figure.Figure
         :   Figures to be combined.
 
-        ****orient****{‘vertical’, ‘horizontal’, ‘v’, ‘h’, ‘x’, ‘y’}, default=’vertical’
+        **orient**{‘vertical’, ‘horizontal’, ‘v’, ‘h’, ‘x’, ‘y’}, default=’vertical’
         :   Direction to stack the figures.
 
-        ****padding****float, optional
+        **padding**float, optional
         :   Space between stacked figures, in inches.
 
-        ****\*\*kwargs****dict
+        **\*\*kwargs**dict
         :   Additional keyword arguments passed to plt.subplots() (e.g., figsize, dpi).
 
     Returns:
@@ -23,16 +23,15 @@ scikitplot.api.stack(**\*figs**, **orient='vertical'**, **padding=None**, **\*\*
         :   A new combined figure containing all input figures.
 
     Other Parameters:
-    :   ****%(\_save\_plot\_decorator\_kwargs\_doc)s****
+    :   **%(\_save\_plot\_decorator\_kwargs\_doc)s**
 
     Parameters:
-    :   * ****figs**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)"))
-        * ****orient**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****padding**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **figs** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)"))
+        * **orient** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **padding** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import matplotlib.pyplot as plt
     >>> fig1, ax1 = plt.subplots()
@@ -51,18 +50,16 @@ scikitplot.api.stack(**\*figs**, **orient='vertical'**, **padding=None**, **\*\*
     ![../../_images/scikitplot-api-stack-1_00.png](../../_images/scikitplot-api-stack-1_00.png)
 
 
-    ([`png`](../../_downloads/79408530b0648e058645111b881cf7a2/scikitplot-api-stack-1_00.png))[#](#id1 "Link to this image")
+    ([`png`](../../_downloads/79408530b0648e058645111b881cf7a2/scikitplot-api-stack-1_00.png))
 
 
     ![../../_images/scikitplot-api-stack-1_01.png](../../_images/scikitplot-api-stack-1_01.png)
 
 
-    ([`png`](../../_downloads/1af446ae53d6d6977416db05c71dcc84/scikitplot-api-stack-1_01.png))[#](#id2 "Link to this image")
+    ([`png`](../../_downloads/1af446ae53d6d6977416db05c71dcc84/scikitplot-api-stack-1_01.png))
 
 
     ![../../_images/scikitplot-api-stack-1_02.png](../../_images/scikitplot-api-stack-1_02.png)
 
 
-    ([`png`](../../_downloads/7e3a10a62c9d934031268b6a06b6b693/scikitplot-api-stack-1_02.png))[#](#id3 "Link to this image")
-
-    Go BackOpen In Tab
+    ([`png`](../../_downloads/7e3a10a62c9d934031268b6a06b6b693/scikitplot-api-stack-1_02.png))

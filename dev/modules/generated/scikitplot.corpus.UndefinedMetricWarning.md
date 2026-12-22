@@ -1,9 +1,9 @@
-# UndefinedMetricWarning[#](#undefinedmetricwarning "Link to this heading")
+# UndefinedMetricWarning
 
-exception scikitplot.corpus.UndefinedMetricWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_inputs.py#L61)[#](#scikitplot.corpus.UndefinedMetricWarning "Link to this definition")
+exception scikitplot.corpus.UndefinedMetricWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_inputs.py#L61)
 :   A metric is undefined for some queries and was scored by `zero_division`.
 
-    Notes
+    **Notes**
 
     Raised with `zero_division="warn"`, which scores an undefined value as
     `0.0`, as scikit-learn does for precision and recall. It is distinct from

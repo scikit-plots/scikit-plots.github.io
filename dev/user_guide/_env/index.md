@@ -1,4 +1,4 @@
-# Environment builder[#](#environment-builder "Link to this heading")
+# Environment builder
 
 Describe a Python environment once and build the same environment on any
 machine, with whichever tool the machine has: uv, `venv` + pip, pipenv,

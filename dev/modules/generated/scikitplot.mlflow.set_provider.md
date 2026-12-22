@@ -1,12 +1,10 @@
-# set\_provider[#](#set-provider "Link to this heading")
+# set\_provider
 
-scikitplot.mlflow.set\_provider(**provider**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_custom.py#L86)[#](#scikitplot.mlflow.set_provider "Link to this definition")
+scikitplot.mlflow.set\_provider(*provider*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_custom.py#L86)
 :   Set the active MLflow provider globally.
 
     Parameters:
-    :   ****provider**** ([**MlflowProvider**](scikitplot.mlflow.MlflowProvider.html#scikitplot.mlflow.MlflowProvider "scikitplot.mlflow._custom.MlflowProvider") **|** **None**)
+    :   **provider** ([*MlflowProvider*](scikitplot.mlflow.MlflowProvider.html#scikitplot.mlflow.MlflowProvider "scikitplot.mlflow._custom.MlflowProvider") *|* *None*)
 
     Return type:
     :   None
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.mlflow.set_provider.rst)[Show Source](../../_sources/modules/generated/scikitplot.mlflow.set_provider.rst.txt)

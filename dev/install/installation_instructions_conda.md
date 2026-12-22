@@ -68,7 +68,7 @@ scikitplot --version
 
 ```
 
-(Optionally) Also available Nightly Version ****can be cause conflict**** required `New Environment`:
+(Optionally) Also available Nightly Version **can be cause conflict** required `New Environment`:
 
 ```
 ## (Optionally) Install the lost packages "Runtime dependencies"

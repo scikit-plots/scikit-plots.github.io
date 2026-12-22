@@ -1,15 +1,15 @@
-# scikitplot.mcp[#](#module-scikitplot.mcp "Link to this heading")
+# scikitplot.mcp
 
 Composable documentation retrieval for Model Context Protocol (MCP) servers.
 
-The default import surface is ****independent of the MCP SDK, pydantic, and the
-optional corpus/vector dependencies****. Importing [`scikitplot.mcp`](#module-scikitplot.mcp "scikitplot.mcp") pulls only
+The default import surface is **independent of the MCP SDK, pydantic, and the
+optional corpus/vector dependencies**. Importing [`scikitplot.mcp`](#module-scikitplot.mcp "scikitplot.mcp") pulls only
 the SDK-free retrieval core (contracts, fusion, the in-memory demo retriever) and
 the pydantic-free capability/runtime-status helpers, so it works on the Legacy
 Retrieval tier (Python 3.8+) with a base install.
 
 The server layer (`SearchService`, `create_server`, and the pydantic output
-models `SearchDocsOutput` / `CitationOutput`) is imported ****lazily**** on first
+models `SearchDocsOutput` / `CitationOutput`) is imported **lazily** on first
 access. It requires the `[mcp]` extra (`pydantic` always; `mcp>=2.0.0,<3` on
 Python >= 3.10). No models, indexes, files, or network connections are opened at
 import time.
@@ -18,20 +18,20 @@ import time.
 > * [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 * [semantica-agi/semantica](https://github.com/semantica-agi/semantica)
 
-****User guide.**** See the [Model Context Protocol Retrieval](../user_guide/mcp/index.html#mcp-index) section for further details.
+**User guide.** See the [Model Context Protocol Retrieval](../user_guide/mcp/index.html#mcp-index) section for further details.
 
-## MCP: Capabilities[#](#mcp-capabilities "Link to this heading")
+## MCP: Capabilities
 
 |  |  |
 | --- | --- |
 | [`assert_capability_vocabulary_matches_corpus`](../modules/generated/scikitplot.mcp.assert_capability_vocabulary_matches_corpus.html#scikitplot.mcp.assert_capability_vocabulary_matches_corpus "scikitplot.mcp.assert_capability_vocabulary_matches_corpus") | Verify this module's capability vocabulary still matches Corpus's. |
-| [`effective_server_capabilities`](../modules/generated/scikitplot.mcp.effective_server_capabilities.html#scikitplot.mcp.effective_server_capabilities "scikitplot.mcp.effective_server_capabilities") | Return the ****effective**** surface for a specific server configuration. |
-| [`server_capabilities`](../modules/generated/scikitplot.mcp.server_capabilities.html#scikitplot.mcp.server_capabilities "scikitplot.mcp.server_capabilities") | Return the ****static / potential**** tool/resource inventory, without importing the MCP SDK — safe on any interpreter, including the Legacy Retrieval tier. |
-| [`server_runtime_status`](../modules/generated/scikitplot.mcp.server_runtime_status.html#scikitplot.mcp.server_runtime_status "scikitplot.mcp.server_runtime_status") | Report, ****without importing the MCP SDK****, whether the protocol server can run in this interpreter — so callers can degrade gracefully to the SDK-free retrieval layer instead of catching an exception from [`create_server`](../modules/generated/scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server"). |
+| [`effective_server_capabilities`](../modules/generated/scikitplot.mcp.effective_server_capabilities.html#scikitplot.mcp.effective_server_capabilities "scikitplot.mcp.effective_server_capabilities") | Return the **effective** surface for a specific server configuration. |
+| [`server_capabilities`](../modules/generated/scikitplot.mcp.server_capabilities.html#scikitplot.mcp.server_capabilities "scikitplot.mcp.server_capabilities") | Return the **static / potential** tool/resource inventory, without importing the MCP SDK — safe on any interpreter, including the Legacy Retrieval tier. |
+| [`server_runtime_status`](../modules/generated/scikitplot.mcp.server_runtime_status.html#scikitplot.mcp.server_runtime_status "scikitplot.mcp.server_runtime_status") | Report, **without importing the MCP SDK**, whether the protocol server can run in this interpreter — so callers can degrade gracefully to the SDK-free retrieval layer instead of catching an exception from [`create_server`](../modules/generated/scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server"). |
 
-## MCP: Core[#](#mcp-core "Link to this heading")
+## MCP: Core
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of DocsRetriever, RetrievedChunk, SearchCoordinator](../_images/inheritance-971ba597ca9ba3f3d9fa2ed66aea9056de837cb8.png)
 
@@ -60,9 +60,9 @@ Class inheritance
 | [`build_search_docs_result`](../modules/generated/scikitplot.mcp.build_search_docs_result.html#scikitplot.mcp.build_search_docs_result "scikitplot.mcp.build_search_docs_result") | Format retrieval results as an MCP `tools/call` response with citations. |
 | [`is_valid_doc_id`](../modules/generated/scikitplot.mcp.is_valid_doc_id.html#scikitplot.mcp.is_valid_doc_id "scikitplot.mcp.is_valid_doc_id") | Return whether `value` is an acceptable document identifier. |
 
-## MCP: Corpus Index Retriever[#](#mcp-corpus-index-retriever "Link to this heading")
+## MCP: Corpus Index Retriever
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of CorpusAnnoyRetriever, CorpusIndexRetriever](../_images/inheritance-713c8c58c0f606d32d42baae4cf377cd804858a2.png)
 
@@ -79,9 +79,9 @@ Class inheritance
 | [`Embedder`](../modules/generated/scikitplot.mcp.Embedder.html#scikitplot.mcp.Embedder "scikitplot.mcp.Embedder") | Anything that turns a query string into a vector (e.g. corpus `EmbeddingEngine`). |
 | [`VectorIndex`](../modules/generated/scikitplot.mcp.VectorIndex.html#scikitplot.mcp.VectorIndex "scikitplot.mcp.VectorIndex") | Anything that returns `(doc_id, score)` pairs for a query vector. |
 
-## MCP: Corpus Hybrid Retriever[#](#mcp-corpus-hybrid-retriever "Link to this heading")
+## MCP: Corpus Hybrid Retriever
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of Bm25Retriever, HybridRetriever](../_images/inheritance-70fc2b979f85891e6dbf69cf1cf667dc9dc856b3.png)
 
@@ -98,7 +98,7 @@ Class inheritance
 | [`HybridRetriever`](../modules/generated/scikitplot.mcp.HybridRetriever.html#scikitplot.mcp.HybridRetriever "scikitplot.mcp.HybridRetriever") | Fuse several retrievers into one via Reciprocal Rank Fusion. |
 | [`reciprocal_rank_fusion`](../modules/generated/scikitplot.mcp.reciprocal_rank_fusion.html#scikitplot.mcp.reciprocal_rank_fusion "scikitplot.mcp.reciprocal_rank_fusion") | Fuse weighted ranked lists into a single `key -> score` map. |
 
-## MCP: Demo[#](#mcp-demo "Link to this heading")
+## MCP: Demo
 
 |  |  |
 | --- | --- |
@@ -106,9 +106,9 @@ Class inheritance
 | [`InMemoryBm25Retriever`](../modules/generated/scikitplot.mcp.InMemoryBm25Retriever.html#scikitplot.mcp.InMemoryBm25Retriever "scikitplot.mcp.InMemoryBm25Retriever") | A compact BM25 implementation suitable for demos and small corpora. |
 | [`builtin_demo_retriever`](../modules/generated/scikitplot.mcp.builtin_demo_retriever.html#scikitplot.mcp.builtin_demo_retriever "scikitplot.mcp.builtin_demo_retriever") | Return a tiny corpus that explains the sample's own mechanism. |
 
-## MCP: Outcome[#](#mcp-outcome "Link to this heading")
+## MCP: Outcome
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of LegRecord, RetrievalOutcome](../_images/inheritance-140ac8de044002abf0e08013ba1f77ed1e4d6558.png)
 
@@ -127,7 +127,7 @@ Class inheritance
 | [`assert_matches_corpus`](../modules/generated/scikitplot.mcp.assert_matches_corpus.html#scikitplot.mcp.assert_matches_corpus "scikitplot.mcp.assert_matches_corpus") | Verify this module's vocabulary still matches Corpus's. |
 | [`to_corpus_status`](../modules/generated/scikitplot.mcp.to_corpus_status.html#scikitplot.mcp.to_corpus_status "scikitplot.mcp.to_corpus_status") | Resolve a status string to [`scikitplot.corpus.RetrievalStatus`](../modules/generated/scikitplot.corpus.RetrievalStatus.html#scikitplot.corpus.RetrievalStatus "scikitplot.corpus.RetrievalStatus"). |
 
-## MCP: Server[#](#mcp-server "Link to this heading")
+## MCP: Server
 
 |  |  |
 | --- | --- |
@@ -136,7 +136,7 @@ Class inheritance
 | [`SearchService`](../modules/generated/scikitplot.mcp.SearchService.html#scikitplot.mcp.SearchService "scikitplot.mcp.SearchService") | Wire adapter: bounded, validated search returning pydantic tool models. |
 | [`create_server`](../modules/generated/scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server") | Create an official MCP Python SDK v2 `MCPServer` instance. |
 
-## MCP: Command Line and Validation[#](#mcp-command-line-and-validation "Link to this heading")
+## MCP: Command Line and Validation
 
 |  |  |
 | --- | --- |

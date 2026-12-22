@@ -1,4 +1,4 @@
-# [Pull Request Guidelines](#id5)[#](#pull-request-guidelines "Link to this heading")
+# [Pull Request Guidelines](#id5)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
@@ -15,9 +15,9 @@ on GitHub and specify what feedback from the developers would be helpful.
 
 Please be patient with reviewers. We try our best to respond quickly, but we have
 limited bandwidth. If there is no feedback within a couple of days, please ping
-us by posting a comment to your PR or reaching out on a [communication channel](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+us by posting a comment to your PR or reaching out on a [communication channel](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
-## [Summary for pull request authors](#id6)[#](#summary-for-pull-request-authors "Link to this heading")
+## [Summary for pull request authors](#id6)
 
 We recommend that you check that your contribution complies with the following
 guidelines before submitting a pull request:
@@ -28,9 +28,9 @@ guidelines before submitting a pull request:
 * All public methods should have informative docstrings with sample usage when
   appropriate. Use the [docstring standards](guide_document_write.html#writing-docstrings).
 * For high-level plotting functions, consider adding a small example to the
-  [examples gallery](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+  [examples gallery](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 * If you add a major new feature or change the API in a backward-incompatible
-  way, please document it as described in [API guidelines](https://matplotlib.org/devdocs/devel/api_changes.html#api-changes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+  way, please document it as described in [API guidelines](https://matplotlib.org/devdocs/devel/api_changes.html#api-changes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 * Code should follow our conventions as documented in our [Code Style and Writing Guidelines](guide_code_style_write.html#coding-guidelines).
 * When adding or changing public function signatures, add [type hints](guide_code_style_write.html#type-hints).
 * When adding keyword arguments, see our guide to [Keyword argument processing](guide_code_style_write.html#keyword-argument-processing).
@@ -52,9 +52,9 @@ For guidance on creating and managing a pull request, please see our
 [contributing](guide_gs_contribute.html#contributing) and [pull request workflow](guide_devel_details.html#edit-flow) or [The editing workflow](guide_devel_workflow.html#edit-flow-work)
 guides.
 
-## [Summary for pull request reviewers](#id7)[#](#summary-for-pull-request-reviewers "Link to this heading")
+## [Summary for pull request reviewers](#id7)
 
-****Please help review and merge PRs!****
+**Please help review and merge PRs!**
 
 If you have commit rights, then you are trusted to use them. Please be patient
 and [kind](https://youtu.be/tzFWz5fiVKU?t=49m30s) with contributors.
@@ -62,7 +62,7 @@ and [kind](https://youtu.be/tzFWz5fiVKU?t=49m30s) with contributors.
 When reviewing, please ensure that the pull request satisfies the following
 requirements before merging it:
 
-### Content[#](#content "Link to this heading")
+### Content
 
 * Is the feature / bugfix reasonable?
 * Does the PR conform with the [Code Style and Writing Guidelines](guide_code_style_write.html#coding-guidelines)?
@@ -73,7 +73,7 @@ requirements before merging it:
   functional changes to the code. Reflowing a method or docstring as part of a
   larger refactor/rewrite is acceptable.
 
-### Workflow[#](#workflow "Link to this heading")
+### Workflow
 
 * Make sure all [automated tests](#pr-automated-tests) pass.
 * The PR should [target the main branch](#pr-branch-selection).
@@ -83,9 +83,9 @@ requirements before merging it:
 * Approve if all of the above topics are handled.
 * [Merge](#pr-merging) if a sufficient number of approvals is reached.
 
-## [Detailed guidelines](#id8)[#](#detailed-guidelines "Link to this heading")
+## [Detailed guidelines](#id8)
 
-### Documentation[#](#documentation "Link to this heading")
+### Documentation
 
 * Every new feature should be documented. If it’s a new module, don’t
   forget to add a new rst file to the API docs.
@@ -95,24 +95,24 @@ requirements before merging it:
   a dedicated example file in the `examples` directory, which will be
   rendered to the examples gallery in the documentation.
 * Build the docs and make sure all formatting warnings are addressed.
-* See [Build and write documentation](https://matplotlib.org/devdocs/devel/document.html#documenting-matplotlib "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") for our documentation style guide.
+* See [Build and write documentation](https://matplotlib.org/devdocs/devel/document.html#documenting-matplotlib "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") for our documentation style guide.
 
-### Labels[#](#labels "Link to this heading")
+### Labels
 
 * If you have the rights to set labels, tag the PR with descriptive labels.
   See the [list of labels](https://github.com/matplotlib/matplotlib/labels).
 * If the PR makes changes to the wheel building Action, add the
   “Run cibuildwheel” label to enable testing wheels.
 
-### Milestones[#](#milestones "Link to this heading")
+### Milestones
 
 Set the milestone according to these guidelines:
 
-* **New features and API changes** are milestoned for the next meso release
+* *New features and API changes* are milestoned for the next meso release
   `v3.N.0`.
-* **Bugfixes, tests for released code, and docstring changes** may be milestoned
+* *Bugfixes, tests for released code, and docstring changes* may be milestoned
   for the next micro release `v3.N.M`.
-* **Documentation changes** (only .rst files and examples) may be milestoned
+* *Documentation changes* (only .rst files and examples) may be milestoned
   `v3.N-doc`.
 
 If multiple rules apply, choose the first matching from the above list. See
@@ -127,7 +127,7 @@ All Pull Requests should target the main branch. The milestone tag triggers
 an [automatic backport](#automated-backports) for milestones which have
 a corresponding branch.
 
-### Merging[#](#merging "Link to this heading")
+### Merging
 
 As a guiding principle, we require two [approvals](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests) from core developers (those
 with commit rights) before merging a pull request. This two-pairs-of-eyes
@@ -137,12 +137,12 @@ fundamental and can easily be reverted at any time in the future.
 
 Some explicit rules following from this:
 
-* **Documentation and examples** may be merged with a single approval. Use
+* *Documentation and examples* may be merged with a single approval. Use
   the threshold “is this better than it was?” as the review criteria.
-* Minor **infrastructure updates**, e.g. temporary pinning of broken dependencies
+* Minor *infrastructure updates*, e.g. temporary pinning of broken dependencies
   or small changes to the CI configuration, may be merged with a single
   approval.
-* **Code changes** (anything in `src` or `lib`) must have two approvals.
+* *Code changes* (anything in `src` or `lib`) must have two approvals.
 
   Ensure that all API changes are documented in a file in one of the
   subdirectories of `doc/api/next_api_changes`, and significant new
@@ -165,12 +165,12 @@ merge the PR. PR authors should not self-merge except for when another reviewer
 explicitly allows it (e.g., “Approve modulo CI passing, may self merge when
 green”, or “Take or leave the comments. You may self merge”.).
 
-### Automated tests[#](#automated-tests "Link to this heading")
+### Automated tests
 
 Before being merged, a PR should pass the [Automated tests](guide_devel_workflow.html#automated-tests). If you are
-unsure why a test is failing, ask on the PR or in our [Official project platforms](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+unsure why a test is failing, ask on the PR or in our [Official project platforms](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
-### Number of commits and squashing[#](#number-of-commits-and-squashing "Link to this heading")
+### Number of commits and squashing
 
 * Squashing is case-by-case. The balance is between burden on the
   contributor, keeping a relatively clean history, and keeping a
@@ -188,25 +188,25 @@ unsure why a test is failing, ask on the PR or in our [Official project platform
   substantial changes to the code or intent of the PR please check
   with the contributor first.
 
-## [Branches and backports](#id9)[#](#branches-and-backports "Link to this heading")
+## [Branches and backports](#id9)
 
-### Current branches[#](#current-branches "Link to this heading")
+### Current branches
 
 The current active branches are
 
-**main**
-:   The current development version. Future meso (**v3.N.0**) or macro (**v4.0.0**) will be
+*main*
+:   The current development version. Future meso (*v3.N.0*) or macro (*v4.0.0*) will be
     branched from this.
 
-**v3.N.x**
+*v3.N.x*
 :   Maintenance branch for Matplotlib 3.N. Future micro releases will be
     tagged from this.
 
-**v3.N.M-doc**
+*v3.N.M-doc*
 :   Documentation for the current micro release. On a micro release, this will be
     replaced by a properly named branch for the new release.
 
-### Branch selection for pull requests[#](#branch-selection-for-pull-requests "Link to this heading")
+### Branch selection for pull requests
 
 Generally, all pull requests should target the main branch.
 
@@ -215,9 +215,9 @@ Other branches are fed through [automatic](#automated-backports) or
 targeting other branches is only rarely necessary for special maintenance
 work.
 
-### Backport strategy[#](#backport-strategy "Link to this heading")
+### Backport strategy
 
-Backports to the micro release branch (**v3.N.x**) are the changes that will be
+Backports to the micro release branch (*v3.N.x*) are the changes that will be
 included in the next patch (aka bug-fix) release. The goal of the patch
 releases is to fix bugs without adding any new regressions or behavior changes.
 We will always attempt to backport:
@@ -236,12 +236,12 @@ When in doubt, err on the side of not backporting.
 When backporting a Pull Request fails or is declined, re-milestone the original
 PR to the next meso release and leave a comment explaining why.
 
-The only changes backported to the documentation branch (**v3.N.M-doc**)
+The only changes backported to the documentation branch (*v3.N.M-doc*)
 are changes to `doc` or `galleries`. Any changes to `lib`
 or `src`, including docstring-only changes, must not be backported to
 this branch.
 
-### Automated backports[#](#automated-backports "Link to this heading")
+### Automated backports
 
 We use MeeseeksDev bot to automatically backport merges to the correct
 maintenance branch base on the milestone. To work properly the
@@ -257,7 +257,7 @@ TARGETBRANCH` in the milestone description on it’s own line.
 If the bot is not working as expected, please report issues to
 [MeeseeksDev](https://github.com/MeeseeksBox/MeeseeksDev).
 
-### Manual backports[#](#manual-backports "Link to this heading")
+### Manual backports
 
 When doing backports please copy the form used by MeeseeksDev,
 `Backport PR #XXXX: TITLE OF PR`. If you need to manually resolve

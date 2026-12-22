@@ -1,6 +1,6 @@
-# CustomRetrievalIndex[#](#customretrievalindex "Link to this heading")
+# CustomRetrievalIndex
 
-class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_scorer\_fn=None**, **security\_filter=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1630)[#](#scikitplot.corpus.CustomRetrievalIndex "Link to this definition")
+class scikitplot.corpus.CustomRetrievalIndex(*config=None*, *\**, *custom\_scorer\_fn=None*, *security\_filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1630)
 :   `RetrievalIndex` extended with a
     fully-replaceable custom scorer callable.
 
@@ -10,10 +10,10 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
     `RetrievalConfig` object.
 
     Parameters:
-    :   ****config****RetrievalConfig or None, optional
+    :   **config**RetrievalConfig or None, optional
         :   Default search configuration.
 
-        ****custom\_scorer\_fn****callable or None, optional
+        **custom\_scorer\_fn**callable or None, optional
         :   Custom scoring callable. When set, completely replaces the built-in
             match modes for every [`search`](#scikitplot.corpus.CustomRetrievalIndex.search "scikitplot.corpus.CustomRetrievalIndex.search") call. Signature:
 
@@ -34,24 +34,22 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
         :   If `custom_scorer_fn` is provided but not callable.
 
     Parameters:
-    :   * ****config**** (**Any** **|** **None**)
-        * ****custom\_scorer\_fn**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]****,** **Any****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]****]** **|** **None**)
-        * ****security\_filter**** (**Any** **|** **None**)
+    :   * **config** (*Any* *|* *None*)
+        * **custom\_scorer\_fn** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]**,* *Any**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]**]* *|* *None*)
+        * **security\_filter** (*Any* *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use this to plug in a reranker (Cohere, BGE, ColBERT),
+    **User note:** Use this to plug in a reranker (Cohere, BGE, ColBERT),
     a dense retrieval backend (Weaviate, Qdrant, Pinecone), or any other
     scoring logic that requires access to the full document list at query time.
 
-    ****Developer note:**** The built-in index (`RetrievalIndex`)
+    **Developer note:** The built-in index (`RetrievalIndex`)
     is wrapped, not subclassed, to avoid MRO conflicts with its lazy-import
     dependencies. All `build()`, property, and `__repr__` calls are
     delegated to the inner index.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Plug in a Cohere reranker:
 
@@ -75,13 +73,12 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
     results = index.search("clinical trial outcomes")
 
     ```
-    Go BackOpen In Tab
 
-    build(**documents**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1749)[#](#scikitplot.corpus.CustomRetrievalIndex.build "Link to this definition")
+    build(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1749)
     :   Build the index from documents.
 
         Parameters:
-        :   ****documents****Sequence[CorpusDocument]
+        :   **documents**Sequence[CorpusDocument]
             :   documents.
 
         Raises:
@@ -89,18 +86,18 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
             :   If `documents` is empty.
 
         Parameters:
-        :   ****documents**** (**Sequence****[****Any****]**)
+        :   **documents** (*Sequence**[**Any**]*)
 
         Return type:
         :   None
 
-    property has\_embeddings: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.corpus.CustomRetrievalIndex.has_embeddings "Link to this definition")
+    property has\_embeddings: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether dense embeddings are indexed.
 
-    property n\_documents: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.CustomRetrievalIndex.n_documents "Link to this definition")
+    property n\_documents: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of indexed documents.
 
-    search(**query**, **\***, **config=None**, **query\_embedding=None**, **filter=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L1769)[#](#scikitplot.corpus.CustomRetrievalIndex.search "Link to this definition")
+    search(*query*, *\**, *config=None*, *query\_embedding=None*, *filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1769)
     :   Search the index using the custom scorer or built-in modes.
 
         When `custom_scorer_fn` is set it is called with
@@ -109,16 +106,16 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
         is called on the inner index.
 
         Parameters:
-        :   ****query****str
+        :   **query**str
             :   Query string.
 
-            ****config****RetrievalConfig or None, optional
+            **config**RetrievalConfig or None, optional
             :   Per-query config override.
 
-            ****query\_embedding****array-like or None, optional
+            **query\_embedding**array-like or None, optional
             :   Pre-computed query embedding for semantic/hybrid modes.
 
-            ****filter****Filter, mapping or None, optional
+            **filter**Filter, mapping or None, optional
             :   Restrict the search to matching documents, AND-ed with the
                 security filter (R2-2). The custom scorer receives only the
                 documents the combined filter admits; the built-in path is
@@ -133,10 +130,10 @@ class scikitplot.corpus.CustomRetrievalIndex(**config=None**, **\***, **custom\_
             :   If `custom_scorer_fn` raises an unexpected exception.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****config**** (**Any** **|** **None**)
-            * ****query\_embedding**** (**Any** **|** **None**)
-            * ****filter**** (**Any** **|** **None**)
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **config** (*Any* *|* *None*)
+            * **query\_embedding** (*Any* *|* *None*)
+            * **filter** (*Any* *|* *None*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]

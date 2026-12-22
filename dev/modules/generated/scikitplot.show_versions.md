@@ -1,28 +1,28 @@
-# show\_versions[#](#show-versions "Link to this heading")
+# show\_versions
 
-scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_show_versions.py#L298)[#](#scikitplot.show_versions "Link to this definition")
+scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_show_versions.py#L298)
 :   Print or return debugging information about the system, Python, dependencies, and hardware.
 
     Parameters:
-    :   ****mode****{‘stdout’, ‘dict’, ‘yaml’, ‘rich’}, default=’stdout’
+    :   **mode**{‘stdout’, ‘dict’, ‘yaml’, ‘rich’}, default=’stdout’
         :   * ‘stdout’: prints information to console using `rich` (if available) or plain text.
             * ‘dict’: returns the information as a nested dictionary.
             * ‘yaml’: returns the information in YAML format (requires PyYAML).
             * ‘rich’: prints formatted output using rich library.
 
     Returns:
-    :   ****version\_data****str, dict or None
+    :   **version\_data**str, dict or None
         :   If `mode='dict'`, returns a dictionary of version information.
             If `mode='yaml'`, returns a string of version information.
             Otherwise, returns None.
 
     Parameters:
-    :   ****mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   Optional[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), any]]
 
-    Notes
+    **Notes**
 
     Useful for debugging and issue reporting.
 
@@ -32,9 +32,8 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
 
     Python | `is_free_threaded_build` | `is_gil_enabled` | `is_running_no_gil` |———————- | ———————–: | —————: | ——————: |3.8-3.12 | False | True | False |3.13-3.14 regular | False | True | False |3.13-3.14 FT + GIL ON | True | True | False |3.13-3.14 FT + GIL OFF | True | False | True |3.15+ FT + GIL OFF | True | False | True |
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot
     >>> scikitplot.show_versions()
@@ -56,7 +55,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261212.a49dcf8
+                   scikitplot: 0.5.dev0+git.20261222.e66d794
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
@@ -113,7 +112,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
       'is_free_threaded_build': False,
       'is_running_no_gil': False,
       'is_gil_enabled': True},
-     'dependencies': {'scikitplot': '0.5.dev0+git.20261212.a49dcf8',
+     'dependencies': {'scikitplot': '0.5.dev0+git.20261222.e66d794',
       'pip': '26.3.1',
       'setuptools': '84.2.1',
       'cython': '3.3.2',
@@ -163,7 +162,7 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261212.a49dcf8
+                   scikitplot: 0.5.dev0+git.20261222.e66d794
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
@@ -203,6 +202,3 @@ scikitplot.show\_versions(**mode='stdout'**)[[source]](https://github.com/scikit
 
 
     ```
-    Go BackOpen In Tab
-
-Make live

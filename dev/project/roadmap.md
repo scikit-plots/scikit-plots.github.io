@@ -1,18 +1,18 @@
-# Roadmap[#](#roadmap "Link to this heading")
+# Roadmap
 
-## Purpose of this document[#](#purpose-of-this-document "Link to this heading")
+## Purpose of this document
 
 This document list general directions that core contributors are interested
 to see developed in scikit-plots. The fact that an item is listed here is in
 no way a promise that it will happen, as resources are limited. Rather, it
 is an indication that help is welcomed on this topic.
 
-## Statement of purpose: Scikit-plots in 2024[#](#statement-of-purpose-scikit-plots-in-2024 "Link to this heading")
+## Statement of purpose: Scikit-plots in 2024
 
 Since 2017 after the inception of Scikit-plot now Scikit-plots,
 much has changed in the world of machine learning.
 
-## Architectural / general goals[#](#architectural-general-goals "Link to this heading")
+## Architectural / general goals
 
 The list is numbered not as an indication of the order of priority, but to
 make referring to specific points easier. Please add new entries only at the

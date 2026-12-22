@@ -1,4 +1,4 @@
-# Nc (NumCpp)[#](#nc-numcpp "Link to this heading")
+# Nc (NumCpp)
 
 Examples related to the [`nc`](../../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc") submodule.
 

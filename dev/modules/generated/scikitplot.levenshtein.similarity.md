@@ -1,18 +1,18 @@
-# similarity[#](#similarity "Link to this heading")
+# similarity
 
-scikitplot.levenshtein.similarity(**a**, **b**, **\***, **backend='auto'**, **strict=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/levenshtein/_core.py#L502)[#](#scikitplot.levenshtein.similarity "Link to this definition")
+scikitplot.levenshtein.similarity(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L502)
 :   Return `max(len(a), len(b)) - distance(a, b)`.
 
     Parameters:
-    :   * ****a**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****b**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **a** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **b** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_levenshtein_basics_script_thumb.png)
 

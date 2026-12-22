@@ -1,4 +1,4 @@
-# Architecture[#](#architecture "Link to this heading")
+# Architecture
 
 Corpus separates mechanism from policy.
 
@@ -25,7 +25,7 @@ input
 
 ```
 
-## The central seams[#](#the-central-seams "Link to this heading")
+## The central seams
 
 `DocumentReader`
 :   Owns format dispatch, common document construction, custom extractor
@@ -54,7 +54,7 @@ input
 :   Own immutable configuration identity, conflict detection and deterministic
     plan generation.
 
-## Why there is no mega fallback manager[#](#why-there-is-no-mega-fallback-manager "Link to this heading")
+## Why there is no mega fallback manager
 
 Different operations have different semantics. A missing optional XML parser
 can fall back to the standard library, but malformed XML should stay an error.
@@ -63,10 +63,10 @@ backend may download a model, so switching automatically can change network and
 resource behavior. PDF extraction may have provisional/empty-page semantics
 that are not ordinary failure.
 
-The shared layer therefore centralizes **how** attempts are observed, while each
-reader owns **when** fallback is correct.
+The shared layer therefore centralizes *how* attempts are observed, while each
+reader owns *when* fallback is correct.
 
-## Policy scopes stay orthogonal[#](#policy-scopes-stay-orthogonal "Link to this heading")
+## Policy scopes stay orthogonal
 
 Corpus deliberately does not create one mega `strict` switch:
 

@@ -1,4 +1,4 @@
-# Levels and loggers[#](#levels-and-loggers "Link to this heading")
+# Levels and loggers
 
 The module exposes familiar level constants (`DEBUG`, `INFO`, `WARNING`,
 `ERROR`, `CRITICAL`) plus `get_logger`, `getEffectiveLevel`, `setLevel`

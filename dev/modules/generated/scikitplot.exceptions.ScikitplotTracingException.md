@@ -1,6 +1,6 @@
-# ScikitplotTracingException[#](#scikitplottracingexception "Link to this heading")
+# ScikitplotTracingException
 
-exception scikitplot.exceptions.ScikitplotTracingException(**message**, **error\_code=0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L511)[#](#scikitplot.exceptions.ScikitplotTracingException "Link to this definition")
+exception scikitplot.exceptions.ScikitplotTracingException(*message*, *error\_code=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L511)
 :   Exception thrown from tracing logic.
 
     Tracing logic should not block the main execution flow in general; hence
@@ -8,10 +8,10 @@ exception scikitplot.exceptions.ScikitplotTracingException(**message**, **error\
     them gracefully without surfacing them to end users.
 
     Parameters:
-    :   ****message****str or Exception
+    :   **message**str or Exception
         :   Description of the tracing error.
 
-        ****error\_code****int or str, optional
+        **error\_code**int or str, optional
         :   Error code; defaults to `0`.
 
     Annotation:

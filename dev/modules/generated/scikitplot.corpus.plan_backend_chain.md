@@ -1,6 +1,6 @@
-# plan\_backend\_chain[#](#plan-backend-chain "Link to this heading")
+# plan\_backend\_chain
 
-scikitplot.corpus.plan\_backend\_chain(**candidates**, **\***, **policy=None**, **capability\_registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_backends.py#L452)[#](#scikitplot.corpus.plan_backend_chain "Link to this definition")
+scikitplot.corpus.plan\_backend\_chain(*candidates*, *\**, *policy=None*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L452)
 :   Resolve backend order/readiness without executing a backend.
 
     This is suitable for diagnostics, galleries, CI preflight and user-facing
@@ -9,9 +9,9 @@ scikitplot.corpus.plan\_backend\_chain(**candidates**, **\***, **policy=None**, 
     download merely to answer a readiness question.
 
     Parameters:
-    :   * ****candidates**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**BackendCandidate**](scikitplot.corpus.BackendCandidate.html#scikitplot.corpus.BackendCandidate "scikitplot.corpus._backends.BackendCandidate")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]**)
-        * ****policy**** ([**BackendPolicy**](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****capability\_registry**** ([**CapabilityRegistry**](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus._capabilities.CapabilityRegistry") **|** **None**)
+    :   * **candidates** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*BackendCandidate*](scikitplot.corpus.BackendCandidate.html#scikitplot.corpus.BackendCandidate "scikitplot.corpus._backends.BackendCandidate")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]**]*)
+        * **policy** ([*BackendPolicy*](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy") *|* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **capability\_registry** ([*CapabilityRegistry*](scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus._capabilities.CapabilityRegistry") *|* *None*)
 
     Return type:
-    :   [**BackendPlan**](scikitplot.corpus.BackendPlan.html#scikitplot.corpus.BackendPlan "scikitplot.corpus._backends.BackendPlan")
+    :   [*BackendPlan*](scikitplot.corpus.BackendPlan.html#scikitplot.corpus.BackendPlan "scikitplot.corpus._backends.BackendPlan")

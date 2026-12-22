@@ -1,10 +1,10 @@
-# parse\_dotenv[#](#parse-dotenv "Link to this heading")
+# parse\_dotenv
 
-scikitplot.mlflow.parse\_dotenv(**path**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_env.py#L72)[#](#scikitplot.mlflow.parse_dotenv "Link to this definition")
+scikitplot.mlflow.parse\_dotenv(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L72)
 :   Parse a minimal `.env` file containing KEY=VALUE assignments.
 
     Parameters:
-    :   ****path****str
+    :   **path**str
         :   Path to the `.env` file.
 
     Returns:
@@ -16,12 +16,12 @@ scikitplot.mlflow.parse\_dotenv(**path**)[[source]](https://github.com/scikit-pl
         :   If the file does not exist.
 
     Parameters:
-    :   ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     Strict behavior:
 

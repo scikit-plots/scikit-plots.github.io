@@ -1,6 +1,6 @@
-# akaike\_info\_criterion\_lsq[#](#akaike-info-criterion-lsq "Link to this heading")
+# akaike\_info\_criterion\_lsq
 
-scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(**ssr**, **n\_params**, **n\_samples**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/info_theory.py#L327)[#](#scikitplot.cexternals._astropy.stats.akaike_info_criterion_lsq "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L327)
 :   Computes the Akaike Information Criterion assuming that the observations
     are Gaussian distributed.
 
@@ -22,29 +22,29 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(**ssr**, **n\
     estimated using the least squares statistic.
 
     Parameters:
-    :   ****ssr****float
+    :   **ssr**float
         :   Sum of squared residuals (SSR) between model and data.
 
-        ****n\_params****int
+        **n\_params**int
         :   Number of free parameters of the model, i.e., the dimension of the
             parameter space.
 
-        ****n\_samples****int
+        **n\_samples**int
         :   Number of observations.
 
     Returns:
-    :   ****aic****float
+    :   **aic**float
         :   Akaike Information Criterion.
 
     Parameters:
-    :   * ****ssr**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****n\_params**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****n\_samples**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **ssr** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **n\_params** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **n\_samples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    References
+    **References**
 
     [1]
 
@@ -56,9 +56,7 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(**ssr**, **n\
     Origin Lab. Comparing Two Fitting Functions.
     <<https://www.originlab.com/doc/Origin-Help/PostFit-CompareFitFunc>>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     This example is based on Astropy Modeling webpage, Compound models
     section.
@@ -103,5 +101,3 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(**ssr**, **n\
     Hence, from the AIC values, we would prefer to choose the model g2\_fit.
     However, we can considerably support the model g3\_fit, since the
     difference in AIC is about 2.4. We should reject the model g1\_fit.
-
-    Go BackOpen In Tab

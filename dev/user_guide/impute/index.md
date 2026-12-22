@@ -1,4 +1,4 @@
-# Missing-value imputation[#](#missing-value-imputation "Link to this heading")
+# Missing-value imputation
 
 `scikitplot.impute` combines standard scikit-learn-style imputation surfaces with an experimental approximate-nearest-neighbor imputer for larger or index-oriented workflows.
 
@@ -30,22 +30,22 @@ Approximation, fallback behavior, optional backends, and current review findings
 
 [Limits and troubleshooting](limits_and_troubleshooting.html#impute-limits-and-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Impute](../../auto_examples/impute/index.html#impute-examples) for executable examples that accompany this guide.
 
-## See also[#](#see-also "Link to this heading")
+## See also
 
 * [Annoy vector search](../annoy/index.html#annoy-index)
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading
 
 `Voyager` is optimized for modern nearest-neighbor search.
 

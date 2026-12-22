@@ -1,10 +1,10 @@
-# get\_package\_example\_path[#](#get-package-example-path "Link to this heading")
+# get\_package\_example\_path
 
-scikitplot.cython.get\_package\_example\_path(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L928)[#](#scikitplot.cython.get_package_example_path "Link to this definition")
+scikitplot.cython.get\_package\_example\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L928)
 :   Resolve a package example name to its on-disk folder path.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Package example folder name.
 
     Returns:
@@ -16,7 +16,7 @@ scikitplot.cython.get\_package\_example\_path(**name**)[[source]](https://github
         :   If the package example does not exist.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")

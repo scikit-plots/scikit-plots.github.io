@@ -1,24 +1,24 @@
-# SentenceChunkerBridge[#](#sentencechunkerbridge "Link to this heading")
+# SentenceChunkerBridge
 
-class scikitplot.corpus.SentenceChunkerBridge(**inner**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_chunker_bridge.py#L291)[#](#scikitplot.corpus.SentenceChunkerBridge "Link to this definition")
+class scikitplot.corpus.SentenceChunkerBridge(*inner*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L291)
 :   Bridge for `SentenceChunker` → `ChunkerBase` contract.
 
     Parameters:
-    :   ****inner**** (**Any**)
+    :   **inner** (*Any*)
 
-    chunk(**text**, **metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)[#](#scikitplot.corpus.SentenceChunkerBridge.chunk "Link to this definition")
-    :   Chunk **text** and return a `ChunkResult`.
+    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)
+    :   Chunk *text* and return a `ChunkResult`.
 
-        ****CRITICAL-02 (Phase 2):**** Returns `ChunkResult` directly.
+        **CRITICAL-02 (Phase 2):** Returns `ChunkResult` directly.
         [`DocumentReader.get_documents`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.get_documents "scikitplot.corpus.DocumentReader.get_documents") now iterates
         `chunk_result.chunks` instead of `(char_start, chunk_text)`
         tuples.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw text to chunk.
 
-            ****metadata****dict[str, Any] or None, optional
+            **metadata**dict[str, Any] or None, optional
             :   Raw-chunk metadata dict passed by `get_documents()`.
                 Forwarded as `extra_metadata` to the inner chunker.
 
@@ -28,15 +28,15 @@ class scikitplot.corpus.SentenceChunkerBridge(**inner**)[[source]](https://githu
                 `text`, `start_char`, `end_char`, and `metadata`.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]* *|* *None*)
 
         Return type:
         :   [ChunkResult](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus.ChunkResult")
 
-        Notes
+        **Notes**
 
         Use `_to_tuples` to convert to the legacy
         `list[tuple[int, str]]` format if needed for backward compat.
 
-    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L)[#](#scikitplot.corpus.SentenceChunkerBridge.strategy "Link to this definition")
+    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)

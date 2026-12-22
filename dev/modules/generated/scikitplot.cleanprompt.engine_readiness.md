@@ -1,22 +1,22 @@
-# engine\_readiness[#](#engine-readiness "Link to this heading")
+# engine\_readiness
 
-scikitplot.cleanprompt.engine\_readiness(**name**, **language='en'**, **model=None**, **size='sm'**, **check\_assets=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_engines.py#L535)[#](#scikitplot.cleanprompt.engine_readiness "Link to this definition")
+scikitplot.cleanprompt.engine\_readiness(*name*, *language='en'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L535)
 :   Decide whether one engine can run for a language, and how to fix it if not.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   `"spacy"` or `"nltk"`.
 
-        ****language****str, default=’en’
+        **language**str, default=’en’
         :   Language code.
 
-        ****model****str, optional
+        **model**str, optional
         :   Explicit spaCy model, overriding `language` and `size`.
 
-        ****size****str, default=’sm’
+        **size**str, default=’sm’
         :   Preferred spaCy model size.
 
-        ****check\_assets****bool, default=False
+        **check\_assets**bool, default=False
         :   Also check NLTK’s data packages, which imports NLTK. spaCy’s model is
             always checked, because that check imports nothing.
 
@@ -29,18 +29,18 @@ scikitplot.cleanprompt.engine\_readiness(**name**, **language='en'**, **model=No
         :   If `name` is not a known engine, or `size` is not a known size.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****model**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****size**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****check\_assets**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **model** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **size** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **check\_assets** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [**EngineReadiness**](scikitplot.cleanprompt.EngineReadiness.html#scikitplot.cleanprompt.EngineReadiness "scikitplot.cleanprompt._engines.EngineReadiness")
+    :   [*EngineReadiness*](scikitplot.cleanprompt.EngineReadiness.html#scikitplot.cleanprompt.EngineReadiness "scikitplot.cleanprompt._engines.EngineReadiness")
 
-    Notes
+    **Notes**
 
-    ****Developer notes — the order of the checks is the order of the remedies.****
+    **Developer notes — the order of the checks is the order of the remedies.**
     Language first, because no installation fixes an engine that cannot read
     the language. Then the package, because a model cannot be downloaded into
     a library that is not there. Then the data. The first failure decides the
@@ -54,12 +54,10 @@ scikitplot.cleanprompt.engine\_readiness(**name**, **language='en'**, **model=No
     disagrees with the run it describes is worse than none, because the run is
     where the user finds out — after deciding the text was safe to send.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> engine_readiness("nltk", "de").reason
     "nltk does not support language 'de'; it handles en"
 
     ```
-    Go BackOpen In Tab

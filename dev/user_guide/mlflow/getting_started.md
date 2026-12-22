@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 For an opinionated local project setup, `workflow` is the shortest path:
 

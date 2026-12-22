@@ -1,6 +1,6 @@
-# binned\_binom\_proportion[#](#binned-binom-proportion "Link to this heading")
+# binned\_binom\_proportion
 
-scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success**, **bins=10**, **range=None**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L304)[#](#scikitplot.cexternals._astropy.stats.binned_binom_proportion "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(*x*, *success*, *bins=10*, *range=None*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L304)
 :   Binomial proportion and confidence interval in bins of a continuous
     variable `x`.
 
@@ -11,31 +11,31 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     (fraction of successes) and confidence interval in each bin.
 
     Parameters:
-    :   ****x****sequence
+    :   **x**sequence
         :   Values.
 
-        ****success****sequence of bool
+        **success**sequence of bool
         :   Success (`True`) or failure (`False`) corresponding to each value
             in `x`. Must be same length as `x`.
 
-        ****bins****int or sequence of scalar, optional
+        **bins**int or sequence of scalar, optional
         :   If bins is an int, it defines the number of equal-width bins
             in the given range (10, by default). If bins is a sequence, it
             defines the bin edges, including the rightmost edge, allowing
             for non-uniform bin widths (in this case, ‘range’ is ignored).
 
-        ****range****(float, float), optional
+        **range**(float, float), optional
         :   The lower and upper range of the bins. If `None` (default),
             the range is set to `(x.min(), x.max())`. Values outside the
             range are ignored.
 
-        ****confidence\_level****float, optional
+        **confidence\_level**float, optional
         :   Must be in range [0, 1].
             Desired probability content in the confidence
             interval `(p - perr[0], p + perr[1])` in each bin. Default is
             0.68269.
 
-        ****interval****{‘wilson’, ‘jeffreys’, ‘flat’, ‘wald’}, optional
+        **interval**{‘wilson’, ‘jeffreys’, ‘flat’, ‘wald’}, optional
         :   Formula used to calculate confidence interval on the
             binomial proportion in each bin. See `binom_conf_interval` for
             definition of the intervals. The ‘wilson’, ‘jeffreys’,
@@ -46,28 +46,28 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
             It is provided for comparison purposes. Default is ‘wilson’.
 
     Returns:
-    :   ****bin\_ctr****ndarray
+    :   **bin\_ctr**ndarray
         :   Central value of bins. Bins without any entries are not returned.
 
-        ****bin\_halfwidth****ndarray
+        **bin\_halfwidth**ndarray
         :   Half-width of each bin such that `bin_ctr - bin_halfwidth` and
             `bin_ctr + bins_halfwidth` give the left and right side of each bin,
             respectively.
 
-        ****p****ndarray
+        **p**ndarray
         :   Efficiency in each bin.
 
-        ****perr****ndarray
+        **perr**ndarray
         :   2-d array of shape (2, len(p)) representing the upper and lower
             uncertainty on p in each bin.
 
     Parameters:
-    :   * ****x**** (**ArrayLike**)
-        * ****success**** (**ArrayLike**)
-        * ****bins**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **ArrayLike**)
-        * ****range**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
-        * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****interval**** (**Literal****[****'wilson'****,** **'jeffreys'****,** **'flat'****,** **'wald'****]**)
+    :   * **x** (*ArrayLike*)
+        * **success** (*ArrayLike*)
+        * **bins** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *ArrayLike*)
+        * **range** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *None*)
+        * **confidence\_level** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **interval** (*Literal**[**'wilson'**,* *'jeffreys'**,* *'flat'**,* *'wald'**]*)
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray, NDArray, NDArray, NDArray]
@@ -76,13 +76,11 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     > [`binom_conf_interval`](scikitplot.cexternals._astropy.stats.binom_conf_interval.html#scikitplot.cexternals._astropy.stats.binom_conf_interval "scikitplot.cexternals._astropy.stats.binom_conf_interval")
     :   Function used to estimate confidence interval in each bin.
 
-    Notes
+    **Notes**
 
     This function requires `scipy` for all interval types.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Suppose we wish to estimate the efficiency of a survey in
     detecting astronomical sources as a function of magnitude (i.e.,
@@ -145,7 +143,7 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     confidence intervals in `binom_conf_interval`). A commonly used
     alternative is the Wald interval. However, the Wald interval can
     give nonsensical uncertainties when the efficiency is near 0 or 1,
-    and is therefore ****not**** recommended. As an illustration, the
+    and is therefore **not** recommended. As an illustration, the
     following example shows the same data as above but uses the Wald
     interval rather than the Wilson interval to calculate `perr`:
 
@@ -188,4 +186,3 @@ scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(**x**, **success
     ([`png`](../../_downloads/fe7f62361258475505499fed67a94793/scikitplot-cexternals-_astropy-stats-binned_binom_proportion-1_01_00.png))
 
     ![../../_images/scikitplot-cexternals-_astropy-stats-binned_binom_proportion-1_01_00.png](../../_images/scikitplot-cexternals-_astropy-stats-binned_binom_proportion-1_01_00.png)
-    Go BackOpen In Tab

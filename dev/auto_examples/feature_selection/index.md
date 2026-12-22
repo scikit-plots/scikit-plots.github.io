@@ -1,6 +1,6 @@
-# Feature Selection[#](#feature-selection "Link to this heading")
+# Feature Selection
 
-## Feature profiling, lineage and drift[#](#feature-profiling-lineage-and-drift "Link to this heading")
+## Feature profiling, lineage and drift
 
 Examples related to the [`feature_selection`](../../apis/scikitplot.feature_selection.html#module-scikitplot.feature_selection "scikitplot.feature_selection") submodule with
 e.g., [`profile_features`](../../modules/generated/scikitplot.feature_selection.profile_features.html#scikitplot.feature_selection.profile_features "scikitplot.feature_selection.profile_features"),

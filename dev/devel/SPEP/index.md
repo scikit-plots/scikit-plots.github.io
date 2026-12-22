@@ -2,9 +2,9 @@ Release:
 :   0.5
 
 Date:
-:   December 12, 2026 10:12 UTC
+:   December 22, 2026 10:34 UTC
 
-# Scikit-plots Enhancement Proposals[#](#scikit-plots-enhancement-proposals "Link to this heading")
+# Scikit-plots Enhancement Proposals
 
 Scikit-plots Enhancement Proposals (SPEP), inspired by
 Matplotlib [MEP’s](https://matplotlib.org/devdocs/devel/MEP/index.html)

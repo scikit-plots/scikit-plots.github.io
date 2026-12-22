@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-mcp-plot-mcp-corpus-annoy-hamlet-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Serve a Real Hamlet Corpus over MCP with Annoy[#](#serve-a-real-hamlet-corpus-over-mcp-with-annoy "Link to this heading")
+# Serve a Real Hamlet Corpus over MCP with Annoy
 
 This example connects three public scikit-plots subsystems in one realistic,
 offline-first workflow:
@@ -20,14 +20,14 @@ offline-first workflow:
 
 The automated path mirrors two terminals in CI:
 
-****Terminal 1 — server****
+**Terminal 1 — server**
 
 ```
 scikitplot mcp --docker        --host 127.0.0.1        --corpus-annoy /tmp/scikitplot-mcp-hamlet        --hash-dimension 256        --annoy-n-trees 10
 
 ```
 
-****Terminal 2 — client****
+**Terminal 2 — client**
 
 ```
 from mcp import Client
@@ -145,7 +145,7 @@ from scikitplot.mcp import (
 
 ```
 
-## 1. Create a real local corpus[#](#create-a-real-local-corpus "Link to this heading")
+## 1. Create a real local corpus
 
 The corpus is a normal directory because the MCP Corpus+Annoy profile accepts
 the same local documentation/source shape used by `CorpusBuilder`.
@@ -176,7 +176,7 @@ Query: sleep dream death
 
 ```
 
-## 2. Check the optional Annoy capability[#](#check-the-optional-annoy-capability "Link to this heading")
+## 2. Check the optional Annoy capability
 
 `scikitplot.annoy` is optional at runtime because native-extension support
 varies by platform/build. ImportError is therefore a capability SKIP.
@@ -200,7 +200,7 @@ Annoy: Annoy is importable
 
 ```
 
-## 3. Build and query Corpus + Annoy directly[#](#build-and-query-corpus-annoy-directly "Link to this heading")
+## 3. Build and query Corpus + Annoy directly
 
 This is the same retriever that the MCP server will own. HashEmbedder keeps
 the path deterministic and avoids a model/network dependency.
@@ -247,7 +247,7 @@ Resource lookup: 6cd1201a6cd1029d072b58bcd7c8c2683c0b006634dfe91af696007f6c2e124
 
 ```
 
-## 4. Exercise the centralized CLI without starting a server[#](#exercise-the-centralized-cli-without-starting-a-server "Link to this heading")
+## 4. Exercise the centralized CLI without starting a server
 
 `--self-test` loads the exact configured backend, performs one bounded
 read-only search, validates the MCP result contract, prints JSON, and exits.
@@ -319,7 +319,7 @@ Self-test count: 3
 
 ```
 
-## 5. Define a bounded server subprocess context[#](#define-a-bounded-server-subprocess-context "Link to this heading")
+## 5. Define a bounded server subprocess context
 
 The server is always terminated, and then killed only if graceful termination
 exceeds the bounded cleanup timeout.
@@ -414,7 +414,7 @@ def _running_mcp_server():
 
 ```
 
-## 6. Query the real Docker-profile server through MCP Client[#](#query-the-real-docker-profile-server-through-mcp-client "Link to this heading")
+## 6. Query the real Docker-profile server through MCP Client
 
 The client is executed in a small child Python process. That keeps the
 generated Jupyter notebook safe from `asyncio.run()`/already-running-loop
@@ -512,7 +512,7 @@ Server exit code: -15
 
 ```
 
-## 7. CI / Docker usage[#](#ci-docker-usage "Link to this heading")
+## 7. CI / Docker usage
 
 The complete live round trip can be enabled in CI with:
 
@@ -545,7 +545,7 @@ scikitplot mcp --docker \
 
 A second terminal/client can then connect to `http://127.0.0.1:8000/mcp`.
 
-## 8. Cleanup[#](#cleanup "Link to this heading")
+## 8. Cleanup
 
 No persistent index or corpus state is required by this showcase.
 
@@ -561,9 +561,9 @@ Temporary Hamlet MCP workspace cleaned.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [model-workflow: mcp](../../_tags/model-workflow-mcp.html) [plot-type: text](../../_tags/plot-type-text.html) [level: advanced](../../_tags/level-advanced.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 11.496 seconds)
+**Total running time of the script:** (0 minutes 11.496 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo14.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/mcp/plot_mcp_corpus_annoy_hamlet_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo14.svg)](../../lite/lab/index.html?path=auto_examples/mcp/plot_mcp_corpus_annoy_hamlet_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo15.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/mcp/plot_mcp_corpus_annoy_hamlet_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo15.svg)](../../lite/lab/index.html?path=auto_examples/mcp/plot_mcp_corpus_annoy_hamlet_script.ipynb)
 
 [`Download Jupyter notebook: plot_mcp_corpus_annoy_hamlet_script.ipynb`](../../_downloads/3ddde17ce3380892dd600e4324b493fa/plot_mcp_corpus_annoy_hamlet_script.ipynb)
 
@@ -571,7 +571,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [model-wo
 
 [`Download zipped: plot_mcp_corpus_annoy_hamlet_script.zip`](../../_downloads/fde483fc7ddb2992037498c34c55881c/plot_mcp_corpus_annoy_hamlet_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_mcp_thumb.png)
 

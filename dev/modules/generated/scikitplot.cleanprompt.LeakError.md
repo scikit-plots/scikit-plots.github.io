@@ -1,26 +1,26 @@
-# LeakError[#](#leakerror "Link to this heading")
+# LeakError
 
-exception scikitplot.cleanprompt.LeakError(**message**, **kinds**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L217)[#](#scikitplot.cleanprompt.LeakError "Link to this definition")
+exception scikitplot.cleanprompt.LeakError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L217)
 :   Outgoing text still holds a value the vault removed; it was not sent.
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   Human-readable description. Names kinds and counts, never a value.
 
-        ****kinds****tuple of str
+        **kinds**tuple of str
         :   The kinds of the values found, one entry per distinct value.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kinds**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kinds** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
 
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Raised by [`outgoing`](scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard.outgoing "scikitplot.cleanprompt.Guard.outgoing")
-    **before** anything reaches a model. It means the final check found a value
+    **User notes.** Raised by [`outgoing`](scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard.outgoing "scikitplot.cleanprompt.Guard.outgoing")
+    *before* anything reaches a model. It means the final check found a value
     the encoding step should have hidden — usually because `remember` was
     turned off and the value recurred where no rule looks. Nothing was sent.
 
@@ -28,8 +28,8 @@ exception scikitplot.cleanprompt.LeakError(**message**, **kinds**)[[source]](htt
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kinds**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kinds** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
 
     Return type:
     :   None

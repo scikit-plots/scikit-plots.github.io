@@ -1,4 +1,4 @@
-# Business and financial plots[#](#business-and-financial-plots "Link to this heading")
+# Business and financial plots
 
 Decile analysis becomes useful when statistical ranking is translated into an
 operational decision.

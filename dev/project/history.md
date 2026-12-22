@@ -1,4 +1,4 @@
-# History[#](#history "Link to this heading")
+# History
 
 This project was started in 2024.
 

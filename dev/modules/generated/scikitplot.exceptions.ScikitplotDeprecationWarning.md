@@ -1,9 +1,7 @@
-# ScikitplotDeprecationWarning[#](#scikitplotdeprecationwarning "Link to this heading")
+# ScikitplotDeprecationWarning
 
-exception scikitplot.exceptions.ScikitplotDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L343)[#](#scikitplot.exceptions.ScikitplotDeprecationWarning "Link to this definition")
+exception scikitplot.exceptions.ScikitplotDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L343)
 :   A warning class to indicate a deprecated feature.
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.exceptions.ScikitplotDeprecationWarning.rst)[Show Source](../../_sources/modules/generated/scikitplot.exceptions.ScikitplotDeprecationWarning.rst.txt)

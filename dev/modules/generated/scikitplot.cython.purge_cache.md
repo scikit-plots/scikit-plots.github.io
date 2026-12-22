@@ -1,6 +1,6 @@
-# purge\_cache[#](#purge-cache "Link to this heading")
+# purge\_cache
 
-scikitplot.cython.purge\_cache(**cache\_dir=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_public.py#L307)[#](#scikitplot.cython.purge_cache "Link to this definition")
+scikitplot.cython.purge\_cache(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L307)
 :   Delete the entire cache directory.
 
     The purge runs under the cache-root GC lock so it cannot race a concurrent
@@ -10,7 +10,7 @@ scikitplot.cython.purge\_cache(**cache\_dir=None**)[[source]](https://github.com
     journal) is tracked separately.
 
     Parameters:
-    :   ****cache\_dir****str or pathlib.Path or None, default=None
+    :   **cache\_dir**str or pathlib.Path or None, default=None
         :   Cache root. If None, uses default.
 
     Raises:
@@ -21,12 +21,12 @@ scikitplot.cython.purge\_cache(**cache\_dir=None**)[[source]](https://github.com
         :   If one or more builds are active (a per-key build lock is held).
 
     Parameters:
-    :   ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

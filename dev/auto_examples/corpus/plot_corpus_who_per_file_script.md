@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-who-per-file-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build a Multi-Source WHO Corpus[#](#build-a-multi-source-who-corpus "Link to this heading")
+# Build a Multi-Source WHO Corpus
 
 This is the broad, explicit integration showcase for [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus").
 
@@ -18,7 +18,7 @@ Five source shapes are represented independently:
 * an image scan,
 * an audio file.
 
-The normal gallery path is ****local-first and offline****. If a local sidecar is
+The normal gallery path is **local-first and offline**. If a local sidecar is
 missing, that source is reported as `SKIP`. The example does not silently
 turn a missing gallery asset into a public-network request.
 
@@ -28,12 +28,12 @@ level orchestration, use [`CorpusBuilder`](../../modules/generated/scikitplot.co
 configuration and a stateful runtime lifecycle, use
 [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") / [`RuntimeCorpus`](../../modules/generated/scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus").
 
-## Optional capability rule[#](#optional-capability-rule "Link to this heading")
+## Optional capability rule
 
 A missing local asset or optional dependency is reported as a specific
 `SKIP`. Successfully ingested evidence from other sources remains usable.
 
-Unexpected failures after a capability preflight are ****not**** swallowed. That
+Unexpected failures after a capability preflight are **not** swallowed. That
 keeps real API, reader, security, and installed-backend defects visible.
 
 The live WHO/YouTube/media URLs are shown later as explicit code-only examples.
@@ -93,7 +93,7 @@ _SCIKITPLOT_CORPUS_ALLOW_DOWNLOADS = os.getenv("SCIKITPLOT_CORPUS_ALLOW_DOWNLOAD
 
 ```
 
-## Resolve local gallery assets[#](#resolve-local-gallery-assets "Link to this heading")
+## Resolve local gallery assets
 
 Sphinx-Gallery can execute generated copies of examples, so paths are anchored
 to the example directory rather than the caller’s working directory.
@@ -120,7 +120,7 @@ _COLLECTION_ID = "who-greece-financial-protection"
 
 ```
 
-## External/live source equivalents — not executed[#](#external-live-source-equivalents-not-executed "Link to this heading")
+## External/live source equivalents — not executed
 
 These URLs document the corresponding live sources. They are never used as
 an implicit fallback merely because a local sidecar is missing.
@@ -160,7 +160,7 @@ Live-source equivalents are documented but not fetched:
 
 ```
 
-## Small display/status helpers[#](#small-display-status-helpers "Link to this heading")
+## Small display/status helpers
 
 ```
 def banner(title: str) -> None:
@@ -228,7 +228,7 @@ def _record(
 
 ```
 
-## Capability preflights[#](#capability-preflights "Link to this heading")
+## Capability preflights
 
 These checks do not install dependencies or download model/resource data.
 
@@ -263,7 +263,7 @@ def _whisper_ready() -> tuple[bool, str]:
 
 ```
 
-## Phase 1 — ingest heterogeneous local sources[#](#phase-1-ingest-heterogeneous-local-sources "Link to this heading")
+## Phase 1 — ingest heterogeneous local sources
 
 Every source is independent. A missing optional source does not erase
 evidence already read from another source.
@@ -279,7 +279,7 @@ PHASE 1 — INGEST LOCAL SOURCES
 
 ```
 
-## Source 1 — saved web article[#](#source-1-saved-web-article "Link to this heading")
+## Source 1 — saved web article
 
 The local text/HTML proxy is labelled as web evidence. Missing local data is
 a gallery packaging skip, not a reason to contact the public URL.
@@ -315,7 +315,7 @@ else:
 
 ```
 
-## Source 2 — saved YouTube transcript proxy[#](#source-2-saved-youtube-transcript-proxy "Link to this heading")
+## Source 2 — saved YouTube transcript proxy
 
 The dedicated YouTube gallery covers live caption retrieval. Here a saved
 transcript sidecar keeps this broad integration example deterministic.
@@ -346,7 +346,7 @@ else:
 
 ```
 
-## Source 3 — PDF report[#](#source-3-pdf-report "Link to this heading")
+## Source 3 — PDF report
 
 The local PDF is executed only when a built-in PDF backend is present.
 
@@ -386,7 +386,7 @@ else:
 
 ```
 
-## Source 4 — image OCR[#](#source-4-image-ocr "Link to this heading")
+## Source 4 — image OCR
 
 OCR is optional. Missing Pillow/pytesseract/Tesseract is a bounded skip.
 After a successful preflight, unexpected OCR errors are allowed to surface.
@@ -429,7 +429,7 @@ else:
 
 ```
 
-## Source 5 — optional audio ASR[#](#source-5-optional-audio-asr "Link to this heading")
+## Source 5 — optional audio ASR
 
 Audio transcription is intentionally opt-in in this broad example. The
 dedicated audio gallery demonstrates the offline companion-transcript path.
@@ -486,7 +486,7 @@ else:
 
 ```
 
-## Ingestion summary[#](#ingestion-summary "Link to this heading")
+## Ingestion summary
 
 This is the key partial-success view: every source keeps its own status.
 
@@ -532,7 +532,7 @@ Documents by source type:
 
 ```
 
-## Phase 2 — normalize[#](#phase-2-normalize "Link to this heading")
+## Phase 2 — normalize
 
 Normalization creates a stable text representation while retaining the
 original evidence in `CorpusDocument.text`.
@@ -569,7 +569,7 @@ Normalized: 12/12
 
 ```
 
-## Phase 3 — dependency-free lexical enrichment[#](#phase-3-dependency-free-lexical-enrichment "Link to this heading")
+## Phase 3 — dependency-free lexical enrichment
 
 SIMPLE tokenization + frequency keywords are enough for the BM25 demonstration.
 Stopword removal is disabled so this phase does not require NLTK data.
@@ -607,7 +607,7 @@ Enriched: 12/12
 
 ```
 
-## Phase 4 — build a keyword index[#](#phase-4-build-a-keyword-index "Link to this heading")
+## Phase 4 — build a keyword index
 
 Dense embeddings are intentionally not required in this broad integration
 example. Keyword retrieval keeps the executed path portable.
@@ -641,7 +641,7 @@ Dense embeddings present: False
 
 ```
 
-## Phase 5 — search one index under two policies[#](#phase-5-search-one-index-under-two-policies "Link to this heading")
+## Phase 5 — search one index under two policies
 
 `keyword` ranks lexical relevance. `strict` performs exact-text matching.
 Search policy can change without rebuilding this lexical corpus.
@@ -715,10 +715,10 @@ status=success hits=3
 
 ```
 
-## Phase 6 — adapt by user goal[#](#phase-6-adapt-by-user-goal "Link to this heading")
+## Phase 6 — adapt by user goal
 
 The adapters all consume the same canonical CorpusDocument collection. They
-are grouped here by **why** a user would choose them rather than presented as a
+are grouped here by *why* a user would choose them rather than presented as a
 flat list of unrelated conversions.
 
 ```
@@ -732,7 +732,7 @@ PHASE 6 — ADAPT FOR DOWNSTREAM CONSUMERS
 
 ```
 
-## 6A. Agent/framework handoff — LangChain and LangGraph[#](#a-agent-framework-handoff-langchain-and-langgraph "Link to this heading")
+## 6A. Agent/framework handoff — LangChain and LangGraph
 
 These adapters are dependency-soft by design: when LangChain is unavailable,
 equivalent plain-Python structures are returned.
@@ -769,7 +769,7 @@ LangGraph results: 3
 
 ```
 
-## 6B. Protocol handoff — MCP[#](#b-protocol-handoff-mcp "Link to this heading")
+## 6B. Protocol handoff — MCP
 
 MCP resources expose addressable evidence. The server adapter reuses the
 same RetrievalIndex when one is available.
@@ -808,7 +808,7 @@ MCP server tools: ['corpus_search']
 
 ```
 
-## 6C. Data/RAG interchange — HuggingFace, RAG tuples, JSONL[#](#c-data-rag-interchange-huggingface-rag-tuples-jsonl "Link to this heading")
+## 6C. Data/RAG interchange — HuggingFace, RAG tuples, JSONL
 
 ```
 print("\nData and RAG interchange")
@@ -841,7 +841,7 @@ JSONL first text: 'Can people afford \nto pay for health care? \nNew evidence on
 
 ```
 
-## Where CorpusBuilder fits[#](#where-corpusbuilder-fits "Link to this heading")
+## Where CorpusBuilder fits
 
 This file deliberately exposes each stage. Most applications do not need to
 keep those variables synchronized manually.
@@ -900,7 +900,7 @@ Higher-level alternative:
 
 ```
 
-## Where FluentCorpus / RuntimeCorpus fits[#](#where-fluentcorpus-runtimecorpus-fits "Link to this heading")
+## Where FluentCorpus / RuntimeCorpus fits
 
 Use `FluentCorpus` when configuration itself needs to be immutable,
 inspectable, branchable, and fingerprinted; materialize it into
@@ -911,7 +911,7 @@ coherent runtime generation. Therefore this broad “some sources may fail,
 keep the rest” scenario is a particularly natural fit for `CorpusBuilder`
 or explicit source-by-source orchestration.
 
-## Live source usage — explicit, code-only[#](#live-source-usage-explicit-code-only "Link to this heading")
+## Live source usage — explicit, code-only
 
 Network ingestion is intentionally separated from missing-sidecar handling.
 Enable it in an application only when the network and remote-service
@@ -932,7 +932,7 @@ pdf_docs = list(
 URL validation, redirects, download limits, and SSRF policy remain owned by
 the Corpus URL/reader layer; this gallery does not bypass them.
 
-## Final summary[#](#final-summary "Link to this heading")
+## Final summary
 
 ```
 banner("SUMMARY")
@@ -970,7 +970,7 @@ Network requests:     0 in the normal gallery path
 
 ```
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 Keep source failures observable and keep successful evidence.
 
@@ -982,7 +982,7 @@ Use:
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 4.437 seconds)
+**Total running time of the script:** (0 minutes 4.437 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_who_per_file_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_who_per_file_script.ipynb)
 
@@ -992,7 +992,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_who_per_file_script.zip`](../../_downloads/5b62bdbe8ebbfd43113841a32e4898d0/plot_corpus_who_per_file_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_who_youtube_script_thumb.png)
 

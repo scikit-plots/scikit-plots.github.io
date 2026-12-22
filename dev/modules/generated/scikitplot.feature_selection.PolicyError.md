@@ -1,9 +1,7 @@
-# PolicyError[#](#policyerror "Link to this heading")
+# PolicyError
 
-exception scikitplot.feature\_selection.PolicyError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_errors.py#L41)[#](#scikitplot.feature_selection.PolicyError "Link to this definition")
+exception scikitplot.feature\_selection.PolicyError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_errors.py#L41)
 :   A policy or configuration document is off contract (unknown key, wrong type, bad range).
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.feature_selection.PolicyError.rst)[Show Source](../../_sources/modules/generated/scikitplot.feature_selection.PolicyError.rst.txt)

@@ -1,6 +1,6 @@
-# DEFAULT\_AUDIO\_MODEL[#](#default-audio-model "Link to this heading")
+# DEFAULT\_AUDIO\_MODEL
 
-scikitplot.corpus.DEFAULT\_AUDIO\_MODEL = 'openai/whisper-base'[#](#scikitplot.corpus.DEFAULT_AUDIO_MODEL "Link to this definition")
+scikitplot.corpus.DEFAULT\_AUDIO\_MODEL = 'openai/whisper-base'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

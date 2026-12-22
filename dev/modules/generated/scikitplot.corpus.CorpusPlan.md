@@ -1,32 +1,32 @@
-# CorpusPlan[#](#corpusplan "Link to this heading")
+# CorpusPlan
 
-class scikitplot.corpus.CorpusPlan(**fragments=<factory>**, **stages=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L166)[#](#scikitplot.corpus.CorpusPlan "Link to this definition")
+class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L166)
 :   An immutable, canonical description of a corpus configuration.
 
     Parameters:
-    :   ****fragments****dict
+    :   **fragments**dict
         :   Mapping of domain name to configuration fragment.
 
-        ****stages****tuple of str or None, optional
+        **stages**tuple of str or None, optional
         :   Explicit pipeline stage order. `None` means `DEFAULT_STAGES`.
 
     Parameters:
-    :   * ****fragments**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****stages**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **...****]** **|** **None**)
+    :   * **fragments** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **stages** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]* *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****Developer.**** `fragments` is stored sorted by domain, so two plans built
-    by different call orders are **equal** rather than merely equivalent. That is
+    **Developer.** `fragments` is stored sorted by domain, so two plans built
+    by different call orders are *equal* rather than merely equivalent. That is
     what makes order-independence checkable rather than aspirational.
 
-    property configured: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.corpus.CorpusPlan.configured "Link to this definition")
+    property configured: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Domains that have been configured, in canonical order.
 
-    property effective\_stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][#](#scikitplot.corpus.CorpusPlan.effective_stages "Link to this definition")
+    property effective\_stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]
     :   Stage order this plan will execute in.
 
-    property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.CorpusPlan.fingerprint "Link to this definition")
+    property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Stable content-derived identifier for this configuration.
 
         Raises:
@@ -34,9 +34,9 @@ class scikitplot.corpus.CorpusPlan(**fragments=<factory>**, **stages=None**)[[so
             :   If a fragment holds a value with no deterministic encoding. The
                 message names the fragment and the field.
 
-        Notes
+        **Notes**
 
-        ****Developer.**** Two plans built by different call orders share a
+        **Developer.** Two plans built by different call orders share a
         fingerprint; two plans differing in any fragment do not. A config change
         that moves this value is exactly a change that should invalidate a built
         index.
@@ -51,30 +51,30 @@ class scikitplot.corpus.CorpusPlan(**fragments=<factory>**, **stages=None**)[[so
 
         The full SHA-256 is returned. Use [`short_fingerprint`](#scikitplot.corpus.CorpusPlan.short_fingerprint "scikitplot.corpus.CorpusPlan.short_fingerprint") for display.
 
-    fragments: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L166)[#](#scikitplot.corpus.CorpusPlan.fragments "Link to this definition")
+    fragments: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L166)
 
-    get(**domain**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L314)[#](#scikitplot.corpus.CorpusPlan.get "Link to this definition")
+    get(*domain*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L314)
     :   Return the fragment for `domain`, or `None`.
 
         Parameters:
-        :   ****domain**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **domain** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+        :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    property ingest\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.CorpusPlan.ingest_fingerprint "Link to this definition")
+    property ingest\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Identity of everything that decides what this plan builds.
 
-        Notes
+        **Notes**
 
-        ****User.**** This is the value an artifact binds. If it is unchanged, a
+        **User.** This is the value an artifact binds. If it is unchanged, a
         previously built index is still valid for this plan, however the
         retrieval configuration has moved.
 
-        ****Developer.**** Covers `INGEST_DOMAINS` and the effective stage
+        **Developer.** Covers `INGEST_DOMAINS` and the effective stage
         order, which changes what is produced rather than how it is read.
 
-    classmethod of(**\*\*fragments**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L187)[#](#scikitplot.corpus.CorpusPlan.of "Link to this definition")
+    classmethod of(*\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L187)
     :   Build a plan from keyword fragments.
 
         Raises:
@@ -82,38 +82,38 @@ class scikitplot.corpus.CorpusPlan(**fragments=<factory>**, **stages=None**)[[so
             :   If a keyword is not a known configuration domain.
 
         Parameters:
-        :   ****fragments**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **fragments** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**CorpusPlan**](#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
+        :   [*CorpusPlan*](#scikitplot.corpus.CorpusPlan "scikitplot.corpus._plan.CorpusPlan")
 
-    property query\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.CorpusPlan.query_fingerprint "Link to this definition")
+    property query\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Identity of everything that decides how a build is queried.
 
-        Notes
+        **Notes**
 
-        ****Developer.**** Covers `QUERY_DOMAINS`. A change here never
+        **Developer.** Covers `QUERY_DOMAINS`. A change here never
         invalidates an artifact; it is separated so that a cache keyed on the
         build cannot be discarded by a query-time edit.
 
-    property short\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.CorpusPlan.short_fingerprint "Link to this definition")
+    property short\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   First 16 characters of [`fingerprint`](#scikitplot.corpus.CorpusPlan.fingerprint "scikitplot.corpus.CorpusPlan.fingerprint"), for display only.
 
-        Notes
+        **Notes**
 
-        ****Developer.**** Never persist this or use it as a key. The full digest is
+        **Developer.** Never persist this or use it as a key. The full digest is
         the identity; a prefix narrows the collision bound for no benefit the
         storage layer needs.
 
-    stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusPlan.stages "Link to this definition")
+    stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L391)[#](#scikitplot.corpus.CorpusPlan.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L391)
     :   Return a JSON-compatible description of the plan.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L318)[#](#scikitplot.corpus.CorpusPlan.validate "Link to this definition")
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L318)
     :   Check cross-fragment coherence.
 
         Returns:
@@ -122,16 +122,16 @@ class scikitplot.corpus.CorpusPlan(**fragments=<factory>**, **stages=None**)[[so
                 a caller sees every problem in one pass.
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**ErrorRecord**](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*ErrorRecord*](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord")]
 
-        Notes
+        **Notes**
 
-        This is **phase 2** validation: fragment-level schema errors are raised at
+        This is *phase 2* validation: fragment-level schema errors are raised at
         fragment construction, and capability errors (is this backend actually
         installed?) are deferred to build time. Nothing here touches the
         network or loads a model.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_corpus_script_thumb.png)
 

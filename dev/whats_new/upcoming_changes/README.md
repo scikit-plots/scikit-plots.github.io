@@ -1,6 +1,6 @@
-# Scikit-Plots changelog fragments[#](#scikit-plots-changelog-fragments "Link to this heading")
+# Scikit-Plots changelog fragments
 
-This directory contains Towncrier ****release-note fragments**** for changes that
+This directory contains Towncrier **release-note fragments** for changes that
 will ship in the next Scikit-Plots release.
 
 It is deliberately separate from the repository-root `upcoming_changes/`
@@ -13,11 +13,11 @@ engineering follow-up ledger:
 
 Do not symlink or merge those lifecycles.
 
-## The section model[#](#the-section-model "Link to this heading")
+## The section model
 
 The release-note structure has two kinds of sections.
 
-### Cross-cutting sections[#](#cross-cutting-sections "Link to this heading")
+### Cross-cutting sections
 
 Use these when the change is primarily about a repository-wide concern rather
 than one package owner:
@@ -32,7 +32,7 @@ than one package owner:
 | `metadata-routing` | metadata-routing behavior spanning owners |
 | `security` | security/privacy hardening or fixes |
 
-### Source-owner sections[#](#source-owner-sections "Link to this heading")
+### Source-owner sections
 
 For normal module work, section selection is deterministic:
 
@@ -71,7 +71,7 @@ tools/list_changed_files.py
 
 ```
 
-Do ****not**** add a Towncrier section for every nested implementation package. That
+Do **not** add a Towncrier section for every nested implementation package. That
 would make release tracking harder rather than safer. Add a nested owner only when
 it is a durable release-note boundary with enough independent change volume to
 justify separate tracking. Configure it in the policy mapping rather than manually
@@ -85,7 +85,7 @@ make every internal maintenance edit release-note-worthy. Use them when a toolin
 change materially affects contributors, release/build behavior, or another
 delivered workflow that belongs in the changelog.
 
-## Choose the section before the type[#](#choose-the-section-before-the-type "Link to this heading")
+## Choose the section before the type
 
 Use this decision order:
 
@@ -98,10 +98,10 @@ Use this decision order:
    `many-modules`.
 7. Otherwise use the nearest source-owner section.
 
-The section answers ****where the change belongs****. The type answers ****what kind
-of change it is****.
+The section answers **where the change belongs**. The type answers **what kind
+of change it is**.
 
-## Fragment type[#](#fragment-type "Link to this heading")
+## Fragment type
 
 Create one fragment named:
 
@@ -125,9 +125,9 @@ come from `[[tool.towncrier.type]]` in `pyproject.toml`:
 
 Do not infer a type from the source directory alone.
 
-## Fragment content[#](#fragment-content "Link to this heading")
+## Fragment content
 
-In almost all cases, write exactly ****one ReStructuredText bullet****. Describe the
+In almost all cases, write exactly **one ReStructuredText bullet**. Describe the
 verified effect for users or contributors, not the implementation diff.
 
 Prefer:
@@ -142,7 +142,7 @@ Use the actual public object when one exists. Do not invent an API name merely
 to make the fragment look complete. Internal paths can be useful evidence while
 reviewing a change, but should rarely be the release-note sentence itself.
 
-## Validate and synchronize section coverage[#](#validate-and-synchronize-section-coverage "Link to this heading")
+## Validate and synchronize section coverage
 
 `pyproject.toml` is the durable policy/configuration source. The default owner
 model is one level deep; the optional `nested_owner_sections` mapping adds only
@@ -195,7 +195,7 @@ those require manual review so an unreleased fragment cannot be deleted merely
 because ownership changed. Machine-readable `--json` output is available for CI
 and AI-assisted maintenance.
 
-## From an engineering finding to a release fragment[#](#from-an-engineering-finding-to-a-release-fragment "Link to this heading")
+## From an engineering finding to a release fragment
 
 When a root `upcoming_changes/` finding is implemented:
 
@@ -212,7 +212,7 @@ A documentation-only change can create a `documentation` fragment directly. It
 does not need a root planning note unless the review exposes unresolved runtime,
 build, compatibility, security, or docs-contract work.
 
-## Preview the next changelog[#](#preview-the-next-changelog "Link to this heading")
+## Preview the next changelog
 
 With the documentation/release dependencies installed, preview without consuming
 fragments:
@@ -226,7 +226,7 @@ The configured target file, fragment directory, template, types, and sections
 are defined in `pyproject.toml`. Use the actual next release version when it
 changes.
 
-## Safety and quality[#](#safety-and-quality "Link to this heading")
+## Safety and quality
 
 * Never include credentials, private URLs, tokens, bearer capabilities, user
   data, or sensitive log content.

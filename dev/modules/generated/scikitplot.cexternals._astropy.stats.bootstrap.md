@@ -1,6 +1,6 @@
-# bootstrap[#](#bootstrap "Link to this heading")
+# bootstrap
 
-scikitplot.cexternals.\_astropy.stats.bootstrap(**data**, **bootnum=100**, **samples=None**, **bootfunc=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1004)[#](#scikitplot.cexternals._astropy.stats.bootstrap "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.bootstrap(*data*, *bootnum=100*, *samples=None*, *bootfunc=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1004)
 :   Performs bootstrap resampling on numpy arrays.
 
     Bootstrap resampling is used to understand confidence intervals of sample
@@ -10,41 +10,39 @@ scikitplot.cexternals.\_astropy.stats.bootstrap(**data**, **bootnum=100**, **sam
     find the confidence intervals.
 
     Parameters:
-    :   ****data****ndarray
+    :   **data**ndarray
         :   N-D array. The bootstrap resampling will be performed on the first
             index, so the first index should access the relevant information
             to be bootstrapped.
 
-        ****bootnum****int, optional
+        **bootnum**int, optional
         :   Number of bootstrap resamples
 
-        ****samples****int, optional
+        **samples**int, optional
         :   Number of samples in each resample. The default `None` sets samples to
             the number of datapoints
 
-        ****bootfunc****function, optional
+        **bootfunc**function, optional
         :   Function to reduce the resampled data. Each bootstrap resample will
             be put through this function and the results returned. If `None`, the
             bootstrapped data will be returned
 
     Returns:
-    :   ****boot****ndarray
+    :   **boot**ndarray
         :   If bootfunc is None, then each row is a bootstrap resample of the data.
             If bootfunc is specified, then the columns will correspond to the
             outputs of bootfunc.
 
     Parameters:
-    :   * ****data**** (**NDArray**)
-        * ****bootnum**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****samples**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****bootfunc**** (**Callable** **|** **None**)
+    :   * **data** (*NDArray*)
+        * **bootnum** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **samples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **bootfunc** (*Callable* *|* *None*)
 
     Return type:
     :   NDArray
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Obtain a twice resampled array:
 
@@ -104,4 +102,3 @@ scikitplot.cexternals.\_astropy.stats.bootstrap(**data**, **bootnum=100**, **sam
     (3,)
 
     ```
-    Go BackOpen In Tab

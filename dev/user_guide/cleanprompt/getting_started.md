@@ -1,9 +1,9 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 This page installs CleanPrompt, checks what it can see on your machine, and
 walks once through the full loop: hide, send, restore.
 
-## Install[#](#install "Link to this heading")
+## Install
 
 The normal installation already includes the base CleanPrompt implementation:
 
@@ -38,13 +38,13 @@ distribution. Do not install the partial distribution beside full
 files.
 
 > **Note**
-> An entity engine needs ****data**** as well as its package: spaCy needs a
+> An entity engine needs **data** as well as its package: spaCy needs a
 model (`python -m spacy download en_core_web_sm`), NLTK needs its data
 packages. Installing the extra is the first of two steps.
 [Names, organisations and places](entity_detection.html#cleanprompt-entity-detection) explains, and `doctor` names the
 exact command for your machine.
 
-## Check what is active[#](#check-what-is-active "Link to this heading")
+## Check what is active
 
 Before relying on an optional capability, inspect the installation instead of
 assuming that importing a dependency means it is usable:
@@ -56,7 +56,7 @@ python -m scikitplot.cleanprompt doctor
 
 `doctor` reports the four optional tiers (`ner`, `nltk`, `web` and
 `crypto`), which structural detectors are active, the categories nothing is
-looking for (its **blind spots**), where the default vault lives, and — with
+looking for (its *blind spots*), where the default vault lives, and — with
 `--ner` — whether the entity engine you asked for is ready to run. Add
 `--format json` when a script reads it.
 
@@ -73,7 +73,7 @@ reports["ner"].status
 Status is a [`CapabilityStatus`](../../modules/generated/scikitplot.cleanprompt.CapabilityStatus.html#scikitplot.cleanprompt.CapabilityStatus "scikitplot.cleanprompt.CapabilityStatus"), which distinguishes states such as
 `ABSENT`, `BROKEN`, `INCOMPATIBLE`, `MISCONFIGURED` and `AVAILABLE`.
 
-## The loop, once, in the terminal[#](#the-loop-once-in-the-terminal "Link to this heading")
+## The loop, once, in the terminal
 
 `roundtrip` shows all five stages in one command and writes nothing to disk:
 your text, what gets sent, what was removed (values hidden unless
@@ -115,7 +115,7 @@ placeholder for the whole conversation. `decode` reads the same vault.
 `forget` deletes it. [The command line](command_line.html#cleanprompt-command-line) covers the vault in
 detail.
 
-## The loop, once, in Python[#](#the-loop-once-in-python "Link to this heading")
+## The loop, once, in Python
 
 ```
 from scikitplot.cleanprompt import encode, decode
@@ -131,7 +131,7 @@ handle.clear()
 Only `safe_text` goes to the model. Call [`Handle.clear`](../../modules/generated/scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle.clear "scikitplot.cleanprompt.Handle.clear") when the
 restoration authority is no longer needed.
 
-## Where to next[#](#where-to-next "Link to this heading")
+## Where to next
 
 * [How it works](how_it_works.html#cleanprompt-how-it-works) — what happens between `encode` and
   `decode`, and why each step is shaped the way it is.

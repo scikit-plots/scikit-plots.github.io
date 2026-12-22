@@ -2,10 +2,10 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-python-api-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt from Python: Single Calls and Edge Cases[#](#cleanprompt-from-python-single-calls-and-edge-cases "Link to this heading")
+# Cleanprompt from Python: Single Calls and Edge Cases
 
-A reference for the Python surface, organised as **the smallest call that does
-the job, then what happens when the input is degenerate**.
+A reference for the Python surface, organised as *the smallest call that does
+the job, then what happens when the input is degenerate*.
 
 There are three entry points, and picking the right one is most of the design
 work:
@@ -36,9 +36,9 @@ import logging
 
 ```
 
-## Part one — the ordinary forms[#](#part-one-the-ordinary-forms "Link to this heading")
+## Part one — the ordinary forms
 
-### 1. One exchange: [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") and [`decode`](../../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode")[#](#one-exchange-encode-and-decode "Link to this heading")
+### 1. One exchange: [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") and [`decode`](../../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode")
 
 [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") returns an [`EncodedPrompt`](../../modules/generated/scikitplot.cleanprompt.EncodedPrompt.html#scikitplot.cleanprompt.EncodedPrompt "scikitplot.cleanprompt.EncodedPrompt"). Three attributes matter,
 and the split between them is the security boundary:
@@ -47,10 +47,10 @@ and the split between them is the security boundary:
 :   safe to transmit — this is what goes to the model.
 
 `.handle`
-:   ****not**** safe to transmit — it holds the values that were removed.
+:   **not** safe to transmit — it holds the values that were removed.
 
 `.report`
-:   what happened, including what was **not** looked for.
+:   what happened, including what was *not* looked for.
 
 ```
 from scikitplot.cleanprompt import decode, encode  # noqa: E402
@@ -98,7 +98,7 @@ round trip exact: True
 
 ```
 
-### 2. A conversation: [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session")[#](#a-conversation-session "Link to this heading")
+### 2. A conversation: [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session")
 
 [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") is stateless, so two calls give the same value two different
 vaults and the same label can mean two different things. A conversation
@@ -164,10 +164,10 @@ Acknowledged: Mail ada@example.com
 
 ```
 
-### 3. Full control: [`Redactor`](../../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor")[#](#full-control-redactor "Link to this heading")
+### 3. Full control: [`Redactor`](../../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor")
 
 [`Redactor`](../../modules/generated/scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor "scikitplot.cleanprompt.Redactor") takes a [`RedactionPolicy`](../../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy") and a
-[`DetectorRegistry`](../../modules/generated/scikitplot.cleanprompt.DetectorRegistry.html#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt.DetectorRegistry") and does one pass. Everything that changes **what**
+[`DetectorRegistry`](../../modules/generated/scikitplot.cleanprompt.DetectorRegistry.html#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt.DetectorRegistry") and does one pass. Everything that changes *what*
 the pipeline does is in the policy, as data: no stage reads an environment
 variable or a module global.
 
@@ -192,7 +192,7 @@ policy   : ee5b4b270052b3be
 
 ```
 
-Restoration takes the same policy. Passing a different **grammar** is refused
+Restoration takes the same policy. Passing a different *grammar* is refused
 rather than guessed at, because the alternative is returning somebody else’s
 value.
 
@@ -205,11 +205,11 @@ Mail ada@example.com about the outage on 192.0.2.10.
 
 ```
 
-## Part two — the edge cases[#](#part-two-the-edge-cases "Link to this heading")
+## Part two — the edge cases
 
-### 4. Repeated, overlapping and adjacent values[#](#repeated-overlapping-and-adjacent-values "Link to this heading")
+### 4. Repeated, overlapping and adjacent values
 
-One value, however many times it appears, gets ****one**** label. That is what
+One value, however many times it appears, gets **one** label. That is what
 makes the placeholder useful to the model: it can tell that two mentions are
 the same thing.
 
@@ -250,7 +250,7 @@ STRICT refused: overlapping detections under STRICT policy: 'EMAIL' at [5, 20) a
 
 ```
 
-### 5. Text that is already redacted[#](#text-that-is-already-redacted "Link to this heading")
+### 5. Text that is already redacted
 
 Invariant `I6`: running the pipeline on its own output changes nothing.
 Without it, a placeholder would be re-detected as a value and wrapped again,
@@ -273,7 +273,7 @@ idempotent: True
 
 ```
 
-### 6. Degenerate input[#](#degenerate-input "Link to this heading")
+### 6. Degenerate input
 
 Empty text, whitespace, and text with no values at all. None is an error;
 all three must produce an empty vault and an unchanged text.
@@ -295,11 +295,11 @@ clean   text='nothing here'   entries=0 unchanged=True
 
 ```
 
-### 7. A reply the model rewrote[#](#a-reply-the-model-rewrote "Link to this heading")
+### 7. A reply the model rewrote
 
 The one hop this submodule does not control is the model, and a model
 rewrites tokens. [`restore`](../../modules/generated/scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore "scikitplot.cleanprompt.restore") accepts a bounded set of rewrites and
-****reports every repair it made****, which is the part that keeps the leniency
+**reports every repair it made**, which is the part that keeps the leniency
 honest.
 
 ```
@@ -346,7 +346,7 @@ strict=True refused: placeholder '[EMAIL-9]' is not present in the vault
 
 ```
 
-### 8. A vault written under a different grammar[#](#a-vault-written-under-a-different-grammar "Link to this heading")
+### 8. A vault written under a different grammar
 
 The vault records the placeholder grammar it was issued under. Reading it
 back under another one is refused: silently proceeding would return the wrong
@@ -372,7 +372,7 @@ refused: this vault was issued under placeholder grammar 848d8e52fccecf3e but re
 
 ```
 
-### 9. Limits, and why they are refusals rather than truncations[#](#limits-and-why-they-are-refusals-rather-than-truncations "Link to this heading")
+### 9. Limits, and why they are refusals rather than truncations
 
 Every limit is part of the policy and every breach raises. A redaction tool
 that silently processed the first megabyte of a larger document would report
@@ -396,9 +396,9 @@ refused: input is 64 characters, above the limit of 32; raise Limits.max_input_c
 
 ```
 
-### 10. A detector of your own[#](#a-detector-of-your-own "Link to this heading")
+### 10. A detector of your own
 
-A [`PatternSpec`](../../modules/generated/scikitplot.cleanprompt.PatternSpec.html#scikitplot.cleanprompt.PatternSpec "scikitplot.cleanprompt.PatternSpec") carries the pattern **and** the examples that prove it,
+A [`PatternSpec`](../../modules/generated/scikitplot.cleanprompt.PatternSpec.html#scikitplot.cleanprompt.PatternSpec "scikitplot.cleanprompt.PatternSpec") carries the pattern *and* the examples that prove it,
 so a detector added here is checked by the same class-level tests as the
 built-in ones — including whether it survives at the end of a sentence.
 
@@ -438,7 +438,7 @@ restored : See JIRA-4821, raised by ada@example.com.
 
 ```
 
-### 11. What is **not** being detected[#](#what-is-not-being-detected "Link to this heading")
+### 11. What is *not* being detected
 
 [`diagnose`](../../modules/generated/scikitplot.cleanprompt.diagnose.html#scikitplot.cleanprompt.diagnose "scikitplot.cleanprompt.diagnose") is the programmatic form of the `doctor` command. It
 answers the question a redaction tool must never leave unanswered: not “what
@@ -478,7 +478,7 @@ suggest: Northwind Logistics
 
 ```
 
-### 12. Keeping values out of your logs[#](#keeping-values-out-of-your-logs "Link to this heading")
+### 12. Keeping values out of your logs
 
 [`redacting`](../../modules/generated/scikitplot.cleanprompt.redacting.html#scikitplot.cleanprompt.redacting "scikitplot.cleanprompt.redacting") installs a filter that replaces known literal secrets in
 every record passing through a logger. It is a last line of defence for
@@ -507,11 +507,11 @@ the named secret is gone: True
 
 ```
 
-### 13. Reports as data[#](#reports-as-data "Link to this heading")
+### 13. Reports as data
 
 [`as_dict`](../../modules/generated/scikitplot.cleanprompt.as_dict.html#scikitplot.cleanprompt.as_dict "scikitplot.cleanprompt.as_dict") renders any result object as JSON-safe data, which is what
 the `--format json` output of the CLI is built from. Note what it does
-**not** contain: the values.
+*not* contain: the values.
 
 ```
 from scikitplot.cleanprompt import as_dict  # noqa: E402
@@ -537,7 +537,7 @@ print(json.dumps(payload, indent=2, sort_keys=True))
 
 ```
 
-### 14. Cleanup[#](#cleanup "Link to this heading")
+### 14. Cleanup
 
 Nothing in this example wrote to disk: [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") and [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session")
 keep the vault in memory. Clearing it is still worth doing explicitly when a
@@ -557,7 +557,7 @@ vault cleared: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: reference](../../_tags/purpose-reference.html)
 
-****Total running time of the script:**** (0 minutes 2.296 seconds)
+**Total running time of the script:** (0 minutes 2.296 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_python_api_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_python_api_script.ipynb)
 
@@ -567,7 +567,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_python_api_script.zip`](../../_downloads/80fa22a76432034b584ea38faa293e14/plot_cleanprompt_python_api_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_advanced_script_thumb.png)
 

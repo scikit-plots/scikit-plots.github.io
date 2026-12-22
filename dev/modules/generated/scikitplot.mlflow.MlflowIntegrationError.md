@@ -1,9 +1,7 @@
-# MlflowIntegrationError[#](#mlflowintegrationerror "Link to this heading")
+# MlflowIntegrationError
 
-exception scikitplot.mlflow.MlflowIntegrationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_errors.py#L12)[#](#scikitplot.mlflow.MlflowIntegrationError "Link to this definition")
+exception scikitplot.mlflow.MlflowIntegrationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_errors.py#L12)
 :   Base exception for scikitplot.mlflow errors.
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.mlflow.MlflowIntegrationError.rst)[Show Source](../../_sources/modules/generated/scikitplot.mlflow.MlflowIntegrationError.rst.txt)

@@ -1,6 +1,6 @@
-# Detector[#](#detector "Link to this heading")
+# Detector
 
-class scikitplot.cleanprompt.Detector(**name**, **kind**, **priority=50**, **confidence=1.0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L58)[#](#scikitplot.cleanprompt.Detector "Link to this definition")
+class scikitplot.cleanprompt.Detector(*name*, *kind*, *priority=50*, *confidence=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L58)
 :   Base class for detectors.
 
     Subclasses implement [`detect`](#scikitplot.cleanprompt.Detector.detect "scikitplot.cleanprompt.Detector.detect"). The base class supplies the identity
@@ -8,17 +8,17 @@ class scikitplot.cleanprompt.Detector(**name**, **kind**, **priority=50**, **con
     [`DetectorRegistry.detect_all`](scikitplot.cleanprompt.DetectorRegistry.html#scikitplot.cleanprompt.DetectorRegistry.detect_all "scikitplot.cleanprompt.DetectorRegistry.detect_all").
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Unique, stable identifier. Used in arbitration tie-breaks, so it must
             not change between runs.
 
-        ****kind****str
+        **kind**str
         :   Category assigned to every span this detector produces.
 
-        ****priority****int, default=50
+        **priority**int, default=50
         :   Arbitration weight.
 
-        ****confidence****float, default=1.0
+        **confidence**float, default=1.0
         :   Confidence reported for every span.
 
     Raises:
@@ -26,22 +26,22 @@ class scikitplot.cleanprompt.Detector(**name**, **kind**, **priority=50**, **con
         :   If `name` or `kind` is empty, or `confidence` is out of range.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kind**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****priority**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****confidence**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kind** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **priority** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **confidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
-    confidence[#](#scikitplot.cleanprompt.Detector.confidence "Link to this definition")
+    confidence
     :   !! processed by numpydoc !!
 
-    detect(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_detectors.py#L115)[#](#scikitplot.cleanprompt.Detector.detect "Link to this definition")
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L115)
     :   Yield spans over `text`.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The original text. Never a rewritten one.
 
-            ****policy****RedactionPolicy
+            **policy**RedactionPolicy
             :   The active policy.
 
         Yields:
@@ -53,22 +53,22 @@ class scikitplot.cleanprompt.Detector(**name**, **kind**, **priority=50**, **con
             :   Always, on the base class.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
 
         Return type:
         :   Iterable[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span")]
 
-    kind[#](#scikitplot.cleanprompt.Detector.kind "Link to this definition")
+    kind
     :   !! processed by numpydoc !!
 
-    name[#](#scikitplot.cleanprompt.Detector.name "Link to this definition")
+    name
     :   !! processed by numpydoc !!
 
-    priority[#](#scikitplot.cleanprompt.Detector.priority "Link to this definition")
+    priority
     :   !! processed by numpydoc !!
 
-    reads\_view = False[#](#scikitplot.cleanprompt.Detector.reads_view "Link to this definition")
+    reads\_view = False
     :   Whether [`detect`](#scikitplot.cleanprompt.Detector.detect "scikitplot.cleanprompt.Detector.detect") is a pure function of the text it is given, so
         that it may also read the detection view (`CP-098`) and have its spans
         mapped back onto the original. `False` by default: a detector bound to

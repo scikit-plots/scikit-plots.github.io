@@ -1,4 +1,4 @@
-# Build, cache, and import[#](#build-cache-and-import "Link to this heading")
+# Build, cache, and import
 
 The runtime path is intentionally transactional:
 
@@ -17,7 +17,7 @@ needs structured evidence. Use `force_rebuild` to invalidate reuse for a
 particular operation, not as a routine substitute for understanding cache
 identity.
 
-## Artifact import APIs[#](#artifact-import-apis "Link to this heading")
+## Artifact import APIs
 
 `import_artifact_path` and `import_artifact_bytes` load native artifacts.
 Treat those artifacts exactly like executable code. Registering an artifact in

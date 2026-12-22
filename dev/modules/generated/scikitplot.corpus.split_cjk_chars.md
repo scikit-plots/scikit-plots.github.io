@@ -1,7 +1,7 @@
-# split\_cjk\_chars[#](#split-cjk-chars "Link to this heading")
+# split\_cjk\_chars
 
-scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1428)[#](#scikitplot.corpus.split_cjk_chars "Link to this definition")
-:   Split **text** into individual CJK character tokens.
+scikitplot.corpus.split\_cjk\_chars(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1428)
+:   Split *text* into individual CJK character tokens.
 
     Non-CJK runs (Latin words, numbers, spaces) are kept as contiguous
     tokens split on whitespace. This produces a mixed token list where
@@ -16,7 +16,7 @@ scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/sciki
     `_split_cjk_chars_legacy`.
 
     Parameters:
-    :   ****text****str
+    :   **text**str
         :   Input text that may contain CJK characters (NFC normalized for
             best results when non-CJK grapheme clusters are present).
 
@@ -25,30 +25,29 @@ scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/sciki
         :   Mixed token list; external API is unchanged from the legacy version.
 
     Parameters:
-    :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User note:**** This is the recommended tokenization strategy for
+    **User note:** This is the recommended tokenization strategy for
     Chinese, Japanese (without furigana), and Korean when a dedicated
     morphological analyser (MeCab, jieba, kss) is not available.
     Character-level tokenization loses word-level semantics but ensures
     that CJK text is not treated as one giant “word” by whitespace
     splitters.
 
-    ****Developer note:**** Bug 3 fix — the original implementation iterated
+    **Developer note:** Bug 3 fix — the original implementation iterated
     raw codepoints via `for ch in text:`, which is not grapheme-cluster-
     safe. After Layer 0 (GraphemeClusterNormalizer) is applied, use the
     `regex` path. The legacy path is preserved as
     `_split_cjk_chars_legacy`
     for environments without `regex`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> split_cjk_chars("你好 world 再见")
     ['你', '好', 'world', '再', '见']
@@ -58,4 +57,3 @@ scikitplot.corpus.split\_cjk\_chars(**text**)[[source]](https://github.com/sciki
     ['abc', '日', '本', '語', '123']
 
     ```
-    Go BackOpen In Tab

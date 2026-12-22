@@ -1,13 +1,13 @@
-# kiss\_context[#](#kiss-context "Link to this heading")
+# kiss\_context
 
-scikitplot.random.kiss\_context(**seed=None**, **bit\_width=None**)[#](#scikitplot.random.kiss_context "Link to this definition")
+scikitplot.random.kiss\_context(*seed=None*, *bit\_width=None*)
 :   Context manager for temporary RNG.
 
     Parameters:
-    :   ****seed****int or None
+    :   **seed**int or None
         :   Random seed
 
-        ****bit\_width****int, default=64
+        **bit\_width**int, default=64
         :   Generator bit width
 
     Yields:
@@ -39,13 +39,12 @@ scikitplot.random.kiss\_context(**seed=None**, **bit\_width=None**)[#](#scikitpl
     [`default_rng`](scikitplot.random.default_rng.html#scikitplot.random.default_rng "scikitplot.random.default_rng")
     :   Convenience function to create generator
 
-    Notes
+    **Notes**
 
     Automatically acquires and releases lock for thread safety.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> # from contextlib import closing
     >>> from scikitplot.random import kiss_context
@@ -54,9 +53,8 @@ scikitplot.random.kiss\_context(**seed=None**, **bit\_width=None**)[#](#scikitpl
     ...     data = rng.random(1000)
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

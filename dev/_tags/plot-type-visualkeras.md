@@ -1,4 +1,4 @@
-# My tags: plot-type: visualkeras[#](#my-tags-plot-type-visualkeras "Link to this heading")
+# My tags: plot-type: visualkeras
 
 With this tag
 

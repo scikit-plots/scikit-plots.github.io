@@ -1,4 +1,4 @@
-# My tags: model-type: classification[#](#my-tags-model-type-classification "Link to this heading")
+# My tags: model-type: classification
 
 With this tag
 

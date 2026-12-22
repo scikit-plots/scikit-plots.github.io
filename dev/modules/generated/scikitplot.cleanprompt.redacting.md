@@ -1,22 +1,22 @@
-# redacting[#](#redacting "Link to this heading")
+# redacting
 
-class scikitplot.cleanprompt.redacting(**secrets=None**, **logger=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_logging.py#L439)[#](#scikitplot.cleanprompt.redacting "Link to this definition")
+class scikitplot.cleanprompt.redacting(*secrets=None*, *logger=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L439)
 :   Scrub known secrets from log records for the duration of a block.
 
     Parameters:
-    :   ****secrets****iterable of str, optional
+    :   **secrets**iterable of str, optional
         :   Surfaces to scrub.
 
-        ****logger****logging.Logger, optional
+        **logger**logging.Logger, optional
         :   Logger to attach to. Defaults to this submodule’s root logger.
 
     Parameters:
-    :   * ****secrets**** (**Iterable****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****logger**** ([**logging.Logger**](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger") **|** **None**)
+    :   * **secrets** (*Iterable**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **logger** ([*logging.Logger*](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger") *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Wrap anything that logs while holding personal data:
+    **User notes.** Wrap anything that logs while holding personal data:
 
     ```
     with redacting(vault.export().values()):
@@ -24,8 +24,8 @@ class scikitplot.cleanprompt.redacting(**secrets=None**, **logger=None**)[[sourc
 
     ```
 
-    ****Developer notes.**** The filter is attached to **every logger in this
-    namespace**, not to a handler, so it applies however the application has
+    **Developer notes.** The filter is attached to *every logger in this
+    namespace*, not to a handler, so it applies however the application has
     configured its output. Attaching it to the namespace root alone looked
     equivalent and was not: a logger’s filters see only that logger’s own
     records, never its children’s (`CP-059`).
@@ -33,17 +33,15 @@ class scikitplot.cleanprompt.redacting(**secrets=None**, **logger=None**)[[sourc
     process does not accumulate filters holding the secrets of every request it
     has ever served — which would be the very leak this is meant to prevent.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> with redacting(["topsecret@example.com"]):
     ...     pass
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_python_api_script_thumb.png)
 

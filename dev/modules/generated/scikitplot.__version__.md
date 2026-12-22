@@ -1,6 +1,6 @@
-# \_\_version\_\_[#](#version "Link to this heading")
+# \_\_version\_\_
 
-scikitplot.\_\_version\_\_ = '0.5.dev0+git.20261212.a49dcf8'[#](#scikitplot.__version__ "Link to this definition")
+scikitplot.\_\_version\_\_ = '0.5.dev0+git.20261222.e66d794'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 
@@ -12,7 +12,7 @@ scikitplot.\_\_version\_\_ = '0.5.dev0+git.20261212.a49dcf8'[#](#scikitplot.__ve
     encoding defaults to sys.getdefaultencoding().
     errors defaults to ‘strict’.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_modelplotpy_script_thumb.png)
 

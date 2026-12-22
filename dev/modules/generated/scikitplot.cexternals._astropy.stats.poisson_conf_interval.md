@@ -1,45 +1,45 @@
-# poisson\_conf\_interval[#](#poisson-conf-interval "Link to this heading")
+# poisson\_conf\_interval
 
-scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval='root-n'**, **sigma=1.0**, **background=0.0**, **confidence\_level=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L514)[#](#scikitplot.cexternals._astropy.stats.poisson_conf_interval "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(*n*, *interval='root-n'*, *sigma=1.0*, *background=0.0*, *confidence\_level=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L514)
 :   Poisson parameter confidence interval given observed counts.
 
     Parameters:
-    :   ****n****int or numpy.ndarray
+    :   **n**int or numpy.ndarray
         :   Number of counts (0 <= `n`).
 
-        ****interval****{‘root-n’,’root-n-0’,’pearson’,’sherpagehrels’,’frequentist-confidence’, ‘kraft-burrows-nousek’}, optional
+        **interval**{‘root-n’,’root-n-0’,’pearson’,’sherpagehrels’,’frequentist-confidence’, ‘kraft-burrows-nousek’}, optional
         :   Formula used for confidence interval. See notes for details.
             Default is `'root-n'`.
 
-        ****sigma****float, optional
+        **sigma**float, optional
         :   Number of sigma for confidence interval; only supported for
             the ‘frequentist-confidence’ mode.
 
-        ****background****float, optional
+        **background**float, optional
         :   Number of counts expected from the background; only supported for
             the ‘kraft-burrows-nousek’ mode. This number is assumed to be determined
             from a large region so that the uncertainty on its value is negligible.
 
-        ****confidence\_level****float, optional
+        **confidence\_level**float, optional
         :   Confidence level between 0 and 1; only supported for the
             ‘kraft-burrows-nousek’ mode.
 
     Returns:
-    :   ****conf\_interval****ndarray
+    :   **conf\_interval**ndarray
         :   `conf_interval[0]` and `conf_interval[1]` correspond to the lower
             and upper limits, respectively, for each element in `n`.
 
     Parameters:
-    :   * ****n**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **NDArray**)
-        * ****interval**** (**Literal****[****'root-n'****,** **'root-n-0'****,** **'pearson'****,** **'sherpagehrels'****,** **'frequentist-confidence'****,** **'kraft-burrows-nousek'****]**)
-        * ****sigma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****background**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **n** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *NDArray*)
+        * **interval** (*Literal**[**'root-n'**,* *'root-n-0'**,* *'pearson'**,* *'sherpagehrels'**,* *'frequentist-confidence'**,* *'kraft-burrows-nousek'**]*)
+        * **sigma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **background** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **confidence\_level** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   NDArray
 
-    Notes
+    **Notes**
 
     The “right” confidence interval to use for Poisson data is a
     matter of debate. The CDF working group [recommends](https://web.archive.org/web/20210222093249/https://www-cdf.fnal.gov/physics/statistics/notes/pois_eb.txt)
@@ -55,7 +55,7 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
 
     The intervals implemented here are:
 
-    ****1. ‘root-n’**** This is a very widely used standard rule derived
+    **1. ‘root-n’** This is a very widely used standard rule derived
     from the maximum-likelihood estimator for the mean of the Poisson
     process. While it produces questionable results for small n and
     outright wrong results for n=0, it is standard enough that people are
@@ -63,10 +63,10 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
 
     \[CI = (n-\sqrt{n}, n+\sqrt{n})\]
 
-    ****2. ‘root-n-0’**** This is identical to the above except that where
+    **2. ‘root-n-0’** This is identical to the above except that where
     n is zero the interval returned is (0,1).
 
-    ****3. ‘pearson’**** This is an only-slightly-more-complicated rule
+    **3. ‘pearson’** This is an only-slightly-more-complicated rule
     based on Pearson’s chi-squared rule (as [explained](https://web.archive.org/web/20210222093249/https://www-cdf.fnal.gov/physics/statistics/notes/pois_eb.txt) by
     the CDF working group). It also has the nice feature that if your
     theory curve touches an endpoint of the interval, then your data
@@ -74,7 +74,7 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
 
     \[CI = (n+0.5-\sqrt{n+0.25}, n+0.5+\sqrt{n+0.25})\]
 
-    ****4. ‘sherpagehrels’**** This rule is used by default in the fitting
+    **4. ‘sherpagehrels’** This rule is used by default in the fitting
     package ‘sherpa’. The [documentation](https://cxc.cfa.harvard.edu/sherpa/statistics/#chigehrels) claims
     it is based on a numerical approximation published in [Gehrels
     (1986)](https://ui.adsabs.harvard.edu/abs/1986ApJ...303..336G) but it
@@ -85,7 +85,7 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
 
     \[CI = (n-1-\sqrt{n+0.75}, n+1+\sqrt{n+0.75})\]
 
-    ****5. ‘frequentist-confidence’**** These are frequentist central
+    **5. ‘frequentist-confidence’** These are frequentist central
     confidence intervals:
 
     \[CI = (0.5 F\_{\chi^2}^{-1}(\alpha;2n),
@@ -98,7 +98,7 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
     [Maxwell (2011)](https://ui.adsabs.harvard.edu/abs/2011arXiv1102.0822M) for further
     details.
 
-    ****6. ‘kraft-burrows-nousek’**** This is a Bayesian approach which allows
+    **6. ‘kraft-burrows-nousek’** This is a Bayesian approach which allows
     for the presence of a known background \(B\) in the source signal
     \(N\).
     For a given confidence level \(CL\) the confidence interval
@@ -130,9 +130,8 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
     even with `mpmath`). Fortunately, some of the other methods or a
     Gaussian approximation usually work well in this regime.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> poisson_conf_interval(np.arange(10), interval='root-n').T
     array([[  0.        ,   0.        ],
@@ -203,4 +202,3 @@ scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(**n**, **interval=
     array([[ 3.47894005, 16.113329533]])
 
     ```
-    Go BackOpen In Tab

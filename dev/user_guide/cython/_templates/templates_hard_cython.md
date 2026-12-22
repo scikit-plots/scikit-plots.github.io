@@ -1,6 +1,6 @@
-# hard\_cython[#](#hard-cython "Link to this heading")
+# hard\_cython
 
-## cdef Counter (Cython)[#](#cdef-counter-cython "Link to this heading")
+## cdef Counter (Cython)
 
 cdef class with cpdef method.
 
@@ -21,7 +21,7 @@ cdef class Counter:
 
 ```
 
-## Hard: cdef class[#](#hard-cdef-class "Link to this heading")
+## Hard: cdef class
 
 cdef class with malloc/free.
 
@@ -66,7 +66,7 @@ cdef class IntVector:
 
 ```
 
-## Dot product[#](#dot-product "Link to this heading")
+## Dot product
 
 Dot product over two 1D memoryviews with strict shape checking.
 
@@ -89,7 +89,7 @@ def dot_int64(long[:] a, long[:] b):
 
 ```
 
-## malloc/free demo[#](#malloc-free-demo "Link to this heading")
+## malloc/free demo
 
 ```
 # cython: language_level=3
@@ -121,7 +121,7 @@ cpdef int sum_range(int n):
 
 ```
 
-## malloc/free demo[#](#id1 "Link to this heading")
+## malloc/free demo
 
 ```
 # cython: language_level=3
@@ -154,7 +154,7 @@ cpdef int sum_range(int n):
 
 ```
 
-## cdef struct Point2 + distance[#](#cdef-struct-point2-distance "Link to this heading")
+## cdef struct Point2 + distance
 
 ```
 # cython: language_level=3

@@ -1,4 +1,4 @@
-# sphinx\_tabs\_patch[#](#sphinx-tabs-patch "Link to this heading")
+# sphinx\_tabs\_patch
 
 Sphinx compatibility shim for docutils `backrefs`.
 
@@ -11,11 +11,11 @@ default. With recent docutils versions, some element nodes may not have the
 `backrefs` list attribute present in their `.attributes` mapping at that
 moment, so the unconditional pop raises.
 
-This module fixes the problem **without modifying docutils** by ensuring that
+This module fixes the problem *without modifying docutils* by ensuring that
 all docutils element nodes in the doctree have a well-formed `backrefs`
 entry (a list) before writers/visitors run.
 
-Notes
+**Notes**
 
 * This is a compatibility workaround. The ideal long-term fix is in
   `sphinx-tabs`: replace `attrs.pop('backrefs')` with
@@ -24,9 +24,7 @@ Notes
   invalid value for a docutils-internal attribute.
 * [executablebooks/sphinx-tabs#207](https://github.com/executablebooks/sphinx-tabs/pull/207)
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 1. Place this file at `docs/source/_sphinx_ext/sphinx_tabs_patch.py`.
 2. In `conf.py`:
@@ -48,5 +46,3 @@ Try it in your browser!
 3. Rebuild:
 
 $ make clean html
-
-Go BackOpen In Tab

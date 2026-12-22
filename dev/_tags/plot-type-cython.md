@@ -1,4 +1,4 @@
-# My tags: plot-type: cython[#](#my-tags-plot-type-cython "Link to this heading")
+# My tags: plot-type: cython
 
 With this tag
 

@@ -1,13 +1,13 @@
-# summarize\_selection[#](#summarize-selection "Link to this heading")
+# summarize\_selection
 
-scikitplot.decile.summarize\_selection(**plot\_input**, **\***, **ntile=10**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L4152)[#](#scikitplot.decile.summarize_selection "Link to this definition")
+scikitplot.decile.summarize\_selection(*plot\_input*, *\**, *ntile=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L4152)
 :   Return a standardized summary row per group at a selected ntile.
 
     Parameters:
-    :   ****plot\_input****pandas.DataFrame
+    :   **plot\_input**pandas.DataFrame
         :   Output of [`ModelPlotPy.plotting_scope`](scikitplot.decile.ModelPlotPy.html#scikitplot.decile.ModelPlotPy.plotting_scope "scikitplot.decile.ModelPlotPy.plotting_scope").
 
-        ****ntile****int
+        **ntile**int
         :   Ntile to summarize (must exist in plot\_input).
 
     Returns:
@@ -30,30 +30,28 @@ scikitplot.decile.summarize\_selection(**plot\_input**, **\***, **ntile=10**)[[s
         :   If ntile is outside valid range.
 
     Parameters:
-    :   * ****plot\_input**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
-        * ****ntile**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **plot\_input** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+        * **ntile** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
-    :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+    :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
     > **See also**
     > [`ModelPlotPy.plotting_scope`](scikitplot.decile.ModelPlotPy.html#scikitplot.decile.ModelPlotPy.plotting_scope "scikitplot.decile.ModelPlotPy.plotting_scope")
 
-    Notes
+    **Notes**
 
     This helper is intended for DS/MLOps workflows where you want a stable,
     audit-friendly view of a chosen operating point (e.g., decile 3).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> # df = summarize_selection(plot_input, ntile=3)
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_modelplotpy_script_thumb.png)
 

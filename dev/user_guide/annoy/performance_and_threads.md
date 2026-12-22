@@ -1,4 +1,4 @@
-# Performance and threads[#](#performance-and-threads "Link to this heading")
+# Performance and threads
 
 Annoy exposes an explicit build/query trade-off.
 
@@ -14,7 +14,7 @@ Annoy exposes an explicit build/query trade-off.
 :   Controls build concurrency where supported. It is a resource setting, not a
     similarity parameter.
 
-## Benchmark with your vectors[#](#benchmark-with-your-vectors "Link to this heading")
+## Benchmark with your vectors
 
 Do not infer production recall from a toy corpus. Measure at least:
 

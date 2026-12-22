@@ -1,4 +1,4 @@
-# Bundled Sphinx extensions (experimental)[#](#bundled-sphinx-extensions-experimental "Link to this heading")
+# Bundled Sphinx extensions (experimental)
 
 `scikitplot._externals._sphinx_ext` is Scikit-Plots’ private namespace for
 bundled documentation extensions and the small support libraries shared by
@@ -19,12 +19,14 @@ configuration or generated markup.
   * [Plain-string use](_ansi_sanitizer/index.html#plain-string-use)
   * [Why this is narrower than a generic regex](_ansi_sanitizer/index.html#why-this-is-narrower-than-a-generic-regex)
   * [When not to use it](_ansi_sanitizer/index.html#when-not-to-use-it)
+
 **pydata-component-list**
 
 * [PyData Component List](_pydata_component_list/index.html)
   * [Enable it](_pydata_component_list/index.html#enable-it)
   * [What the directive reads](_pydata_component_list/index.html#what-the-directive-reads)
   * [Failure behavior](_pydata_component_list/index.html#failure-behavior)
+
 **sphinx-ai-assistant**
 
 * [Sphinx AI Assistant](_sphinx_ai_assistant/index.html)
@@ -36,6 +38,7 @@ configuration or generated markup.
   * [Conversation persistence](_sphinx_ai_assistant/index.html#conversation-persistence)
   * [Feedback ownership](_sphinx_ai_assistant/index.html#feedback-ownership)
   * [Troubleshooting](_sphinx_ai_assistant/index.html#troubleshooting)
+
 **sphinx-ai-learn**
 
 * [Sphinx AI Learn](_sphinx_ai_learn/index.html)
@@ -46,6 +49,7 @@ configuration or generated markup.
   * [Generated directives](_sphinx_ai_learn/index.html#generated-directives)
   * [Include versus toctree composition](_sphinx_ai_learn/index.html#include-versus-toctree-composition)
   * [Validation failures](_sphinx_ai_learn/index.html#validation-failures)
+
 **sphinx-collection**
 
 * [Sphinx Collection](_sphinx_collection/index.html)
@@ -54,6 +58,7 @@ configuration or generated markup.
   * [Bounded YAML contract](_sphinx_collection/index.html#bounded-yaml-contract)
   * [Generated browser assets](_sphinx_collection/index.html#generated-browser-assets)
   * [Progressive enhancement](_sphinx_collection/index.html#progressive-enhancement)
+
 **sphinx-feedback**
 
 * [Sphinx Feedback](_sphinx_feedback/index.html)
@@ -63,6 +68,7 @@ configuration or generated markup.
   * [Privacy and authority boundary](_sphinx_feedback/index.html#privacy-and-authority-boundary)
   * [Standalone service](_sphinx_feedback/index.html#standalone-service)
   * [Relationship to AI Assistant feedback](_sphinx_feedback/index.html#relationship-to-ai-assistant-feedback)
+
 **sphinx-gallery-grid**
 
 * [Sphinx Gallery Grid](_sphinx_gallery_grid/index.html)
@@ -74,6 +80,7 @@ configuration or generated markup.
   * [Presentation customization](_sphinx_gallery_grid/index.html#presentation-customization)
   * [Input safety](_sphinx_gallery_grid/index.html#input-safety)
   * [MyST documents](_sphinx_gallery_grid/index.html#myst-documents)
+
 **sphinx-jupyterlite**
 
 * [Sphinx-Gallery JupyterLite](_sphinx_gallery_jupyterlite/index.html)
@@ -82,6 +89,7 @@ configuration or generated markup.
   * [`notebook_modification_function`](_sphinx_gallery_jupyterlite/index.html#notebook-modification-function)
   * [`reset_others`](_sphinx_gallery_jupyterlite/index.html#reset-others)
   * [Customization boundary](_sphinx_gallery_jupyterlite/index.html#customization-boundary)
+
 **sphinx-jinja**
 
 * [Sphinx Jinja Render](_sphinx_jinja_render/index.html)
@@ -89,6 +97,7 @@ configuration or generated markup.
   * [RST templates](_sphinx_jinja_render/index.html#rst-templates)
   * [REPL URL](_sphinx_jinja_render/index.html#repl-url)
   * [Reliability note](_sphinx_jinja_render/index.html#reliability-note)
+
 **sphinx-llm**
 
 * [Sphinx LLM](_sphinx_llm/index.html)
@@ -97,12 +106,14 @@ configuration or generated markup.
   * [Semantic directives](_sphinx_llm/index.html#semantic-directives)
   * [Configuration groups](_sphinx_llm/index.html#configuration-groups)
   * [Coexistence with AI Assistant](_sphinx_llm/index.html#coexistence-with-ai-assistant)
+
 **youtu.be-core**
 
 * [Sphinx YouTube Core](_sphinx_youtube_core/index.html)
   * [Reference parsing](_sphinx_youtube_core/index.html#reference-parsing)
   * [Player option contract](_sphinx_youtube_core/index.html#player-option-contract)
   * [What this layer deliberately does not own](_sphinx_youtube_core/index.html#what-this-layer-deliberately-does-not-own)
+
 **youtu.be-gallery**
 
 * [Sphinx YouTube Gallery](_sphinx_youtube_gallery/index.html)
@@ -113,6 +124,7 @@ configuration or generated markup.
   * [Build-time query versus browser controls](_sphinx_youtube_gallery/index.html#build-time-query-versus-browser-controls)
   * [Player customization](_sphinx_youtube_gallery/index.html#player-customization)
   * [Network boundary](_sphinx_youtube_gallery/index.html#network-boundary)
+
 **youtu.be**
 
 * [Sphinx Video Directives](_sphinxcontrib_youtube/index.html)
@@ -122,7 +134,7 @@ configuration or generated markup.
   * [Thumbnail downloads are opt-in](_sphinxcontrib_youtube/index.html#thumbnail-downloads-are-opt-in)
   * [Other builders](_sphinxcontrib_youtube/index.html#other-builders)
 
-## How to enable an extension[#](#how-to-enable-an-extension "Link to this heading")
+## How to enable an extension
 
 Use the installed Scikit-Plots namespace in `conf.py`:
 
@@ -134,11 +146,11 @@ extensions = [
 ```
 
 A source checkout can also expose the same tree as `_sphinx_ext` for
-standalone documentation development. Use ****one namespace authority per
-Sphinx application****. Do not mix `_sphinx_ext.*` and
+standalone documentation development. Use **one namespace authority per
+Sphinx application**. Do not mix `_sphinx_ext.*` and
 `scikitplot._externals._sphinx_ext.*` registrations in the same build.
 
-## Choose the owner by task[#](#choose-the-owner-by-task "Link to this heading")
+## Choose the owner by task
 
 | Task | Use | Registration |
 | --- | --- | --- |
@@ -156,7 +168,7 @@ Sphinx application****. Do not mix `_sphinx_ext.*` and
 | Catalog-driven YouTube galleries | [YouTube Gallery](_sphinx_youtube_gallery/index.html) | Direct Sphinx extension |
 | Individual YouTube, Vimeo and PeerTube players | [Video directives](_sphinxcontrib_youtube/index.html) | Direct Sphinx extension |
 
-## Extension relationships[#](#extension-relationships "Link to this heading")
+## Extension relationships
 
 The collection/video stack deliberately has one owner for each concern:
 
@@ -177,7 +189,7 @@ _sphinx_collection         filtering/grouping/browser controls and assets
 Projects may still register those dependencies explicitly, but should not
 replace one layer with a second implementation of the same behavior.
 
-## Security and reproducibility[#](#security-and-reproducibility "Link to this heading")
+## Security and reproducibility
 
 Several extensions process documentation-authored YAML, URLs, generated files,
 or remote-service configuration. Follow these repository contracts:

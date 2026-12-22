@@ -1,23 +1,23 @@
-# resolve\_model[#](#resolve-model "Link to this heading")
+# resolve\_model
 
-scikitplot.cleanprompt.resolve\_model(**language='en'**, **size='sm'**, **explicit=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_languages.py#L180)[#](#scikitplot.cleanprompt.resolve_model "Link to this definition")
+scikitplot.cleanprompt.resolve\_model(*language='en'*, *size='sm'*, *explicit=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L180)
 :   Resolve a language and size into a spaCy model name.
 
     Parameters:
-    :   ****language****str, default=’en’
+    :   **language**str, default=’en’
         :   Language code.
 
-        ****size****str, default=’sm’
+        **size**str, default=’sm’
         :   Preferred model size; one of [`MODEL_SIZES`](scikitplot.cleanprompt.MODEL_SIZES.html#scikitplot.cleanprompt.MODEL_SIZES "scikitplot.cleanprompt.MODEL_SIZES").
 
-        ****explicit****str, optional
+        **explicit**str, optional
         :   A model name that overrides everything else.
 
     Returns:
-    :   ****model****str
+    :   **model**str
         :   The model name to load.
 
-        ****note****dict
+        **note**dict
         :   What was decided: `language`, `requested_size`, `resolved_size`,
             `fallback` and, when a substitution happened, `reason`.
 
@@ -26,22 +26,21 @@ scikitplot.cleanprompt.resolve\_model(**language='en'**, **size='sm'**, **explic
         :   If `size` is not a known size.
 
     Parameters:
-    :   * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****size**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****explicit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **size** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **explicit** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    Notes
+    **Notes**
 
-    ****User notes.**** When `fallback` is `True` the multilingual model was
+    **User notes.** When `fallback` is `True` the multilingual model was
     substituted, and it recognises only broad categories. Treat thin results as
     a limitation of that model rather than as an empty document.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> resolve_model("en", "sm")[0]
     'en_core_web_sm'
@@ -54,9 +53,8 @@ scikitplot.cleanprompt.resolve\_model(**language='en'**, **size='sm'**, **explic
     'my_model'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 

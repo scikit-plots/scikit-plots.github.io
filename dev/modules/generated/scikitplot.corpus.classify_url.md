@@ -1,10 +1,10 @@
-# classify\_url[#](#classify-url "Link to this heading")
+# classify\_url
 
-scikitplot.corpus.classify\_url(**url**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_url_handler.py#L411)[#](#scikitplot.corpus.classify_url "Link to this definition")
+scikitplot.corpus.classify\_url(*url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L411)
 :   Classify a URL into one of the known [`URLKind`](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus.URLKind") categories.
 
     Parameters:
-    :   ****url****str
+    :   **url**str
         :   Full URL string. Must start with `http://` or `https://`.
 
     Returns:
@@ -13,17 +13,17 @@ scikitplot.corpus.classify\_url(**url**)[[source]](https://github.com/scikit-plo
 
     Raises:
     :   ValueError
-        :   If **url** does not start with `http://` or `https://`.
+        :   If *url* does not start with `http://` or `https://`.
 
     Parameters:
-    :   ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**URLKind**](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind")
+    :   [*URLKind*](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind")
 
-    Notes
+    **Notes**
 
-    ****Classification order matters.**** The check sequence is:
+    **Classification order matters.** The check sequence is:
 
     1. YouTube channel / handle (checked before video — the `@Handle`
        path would otherwise fall through to the web-page fallback).
@@ -39,9 +39,8 @@ scikitplot.corpus.classify\_url(**url**)[[source]](https://github.com/scikit-plo
     7. Downloadable file (extension-based heuristic on the URL path).
     8. Web page (default fallback).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> classify_url("https://youtu.be/rwPISgZcYIk")
     <URLKind.YOUTUBE: 'youtube'>
@@ -65,4 +64,3 @@ scikitplot.corpus.classify\_url(**url**)[[source]](https://github.com/scikit-plo
     <URLKind.WEB_PAGE: 'web_page'>
 
     ```
-    Go BackOpen In Tab

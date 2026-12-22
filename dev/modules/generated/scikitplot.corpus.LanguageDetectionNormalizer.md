@@ -1,6 +1,6 @@
-# LanguageDetectionNormalizer[#](#languagedetectionnormalizer "Link to this heading")
+# LanguageDetectionNormalizer
 
-class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**, **min\_confidence=0.7**, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L625)[#](#scikitplot.corpus.LanguageDetectionNormalizer "Link to this definition")
+class scikitplot.corpus.LanguageDetectionNormalizer(*fallback\_language=None*, *min\_confidence=0.7*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L625)
 :   Detect document language and set `CorpusDocument.language`.
 
     Uses `langdetect` (`pip install langdetect`) which is a port of
@@ -9,27 +9,26 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
     has confidence below `min_confidence`.
 
     Parameters:
-    :   ****fallback\_language****str or None, optional
+    :   **fallback\_language**str or None, optional
         :   ISO 639-1 language code to use when detection fails.
             `None` leaves `language` unchanged on failure.
             Default: `None`.
 
-        ****min\_confidence****float, optional
+        **min\_confidence**float, optional
         :   Minimum probability threshold for accepting a detected language.
             Must be in `[0.0, 1.0]`. Default: `0.7`.
 
-        ****overwrite****bool, optional
+        **overwrite**bool, optional
         :   When `False`, skip detection if the document already has a
             non-`None` `language` field. Default: `False`.
 
     Parameters:
-    :   * ****fallback\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****min\_confidence**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **fallback\_language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **min\_confidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **overwrite** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> norm = LanguageDetectionNormalizer(fallback_language="en")
     >>> from scikitplot.corpus._schema import CorpusDocument
@@ -39,13 +38,12 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
     'en'
 
     ```
-    Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L672)[#](#scikitplot.corpus.LanguageDetectionNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L672)
     :   Detect language and update `doc.language`.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
 
         Returns:
         :   CorpusDocument
@@ -56,7 +54,7 @@ class scikitplot.corpus.LanguageDetectionNormalizer(**fallback\_language=None**,
             :   If `langdetect` is not installed.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")

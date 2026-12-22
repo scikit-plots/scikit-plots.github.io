@@ -1,6 +1,6 @@
-# mixed[#](#mixed "Link to this heading")
+# mixed
 
-## t01\_square\_int[#](#t01-square-int "Link to this heading")
+## t01\_square\_int
 
 ```
 # cython: language_level=3
@@ -28,7 +28,7 @@ def f(int n):
 
 ```
 
-## t02\_fib\_cpdef[#](#t02-fib-cpdef "Link to this heading")
+## t02\_fib\_cpdef
 
 ```
 # cython: language_level=3
@@ -63,7 +63,7 @@ cpdef long fib(int n):
 
 ```
 
-## t03\_cdef\_class\_counter[#](#t03-cdef-class-counter "Link to this heading")
+## t03\_cdef\_class\_counter
 
 ```
 # cython: language_level=3
@@ -99,7 +99,7 @@ cdef class Counter:
 
 ```
 
-## t04\_memoryview\_sum[#](#t04-memoryview-sum "Link to this heading")
+## t04\_memoryview\_sum
 
 ```
 # cython: language_level=3
@@ -141,7 +141,7 @@ def sum_double(double[:] x):
 
 ```
 
-## t05\_numpy\_ndarray\_sum[#](#t05-numpy-ndarray-sum "Link to this heading")
+## t05\_numpy\_ndarray\_sum
 
 ```
 # cython: language_level=3
@@ -175,7 +175,7 @@ def sum_int32(np.ndarray[cnp.int32_t, ndim=1] x):
 
 ```
 
-## t06\_directives\_boundscheck[#](#t06-directives-boundscheck "Link to this heading")
+## t06\_directives\_boundscheck
 
 ```
 # cython: language_level=3
@@ -214,7 +214,7 @@ def prefix_sum(np.ndarray[cnp.int64_t, ndim=1] x):
 
 ```
 
-## t07\_libc\_math[#](#t07-libc-math "Link to this heading")
+## t07\_libc\_math
 
 ```
 # cython: language_level=3
@@ -248,7 +248,7 @@ def sqrt_sum(double[:] x):
 
 ```
 
-## t08\_struct\_point[#](#t08-struct-point "Link to this heading")
+## t08\_struct\_point
 
 ```
 # cython: language_level=3
@@ -289,7 +289,7 @@ def dist2(double x1, double y1, double x2, double y2):
 
 ```
 
-## t09\_enum\_state[#](#t09-enum-state "Link to this heading")
+## t09\_enum\_state
 
 ```
 # cython: language_level=3
@@ -326,7 +326,7 @@ def state_code(str s):
 
 ```
 
-## t10\_safe\_div\_except[#](#t10-safe-div-except "Link to this heading")
+## t10\_safe\_div\_except
 
 ```
 # cython: language_level=3
@@ -353,7 +353,7 @@ cpdef int safe_div(int a, int b) except? -1:
 
 ```
 
-## t11\_fused\_types\_dot[#](#t11-fused-types-dot "Link to this heading")
+## t11\_fused\_types\_dot
 
 ```
 # cython: language_level=3
@@ -392,7 +392,7 @@ def dot(floating[:] a, floating[:] b):
 
 ```
 
-## t12\_inline\_clamp[#](#t12-inline-clamp "Link to this heading")
+## t12\_inline\_clamp
 
 ```
 # cython: language_level=3
@@ -433,7 +433,7 @@ def clamp01(double[:] x):
 
 ```
 
-## t13\_bytes\_xor[#](#t13-bytes-xor "Link to this heading")
+## t13\_bytes\_xor
 
 ```
 # cython: language_level=3
@@ -465,7 +465,7 @@ def xor_bytes(bytes data, unsigned char key):
 
 ```
 
-## t14\_string\_reverse[#](#t14-string-reverse "Link to this heading")
+## t14\_string\_reverse
 
 ```
 # cython: language_level=3
@@ -492,7 +492,7 @@ def reverse(str s):
 
 ```
 
-## t15\_lcg\_rng[#](#t15-lcg-rng "Link to this heading")
+## t15\_lcg\_rng
 
 ```
 # cython: language_level=3
@@ -532,7 +532,7 @@ cdef class LCG:
 
 ```
 
-## t16\_insertion\_sort[#](#t16-insertion-sort "Link to this heading")
+## t16\_insertion\_sort
 
 ```
 # cython: language_level=3
@@ -569,7 +569,7 @@ def insertion_sort(double[:] x):
 
 ```
 
-## t17\_kahan\_sum[#](#t17-kahan-sum "Link to this heading")
+## t17\_kahan\_sum
 
 ```
 # cython: language_level=3
@@ -606,7 +606,7 @@ def kahan_sum(double[:] x):
 
 ```
 
-## t18\_histogram\_int[#](#t18-histogram-int "Link to this heading")
+## t18\_histogram\_int
 
 ```
 # cython: language_level=3
@@ -647,7 +647,7 @@ def hist_counts(np.ndarray[cnp.int32_t, ndim=1] x, int n_bins):
 
 ```
 
-## t19\_popcount[#](#t19-popcount "Link to this heading")
+## t19\_popcount
 
 ```
 # cython: language_level=3
@@ -676,7 +676,7 @@ cpdef int popcount32(unsigned int x):
 
 ```
 
-## t20\_matmul\_small[#](#t20-matmul-small "Link to this heading")
+## t20\_matmul\_small
 
 ```
 # cython: language_level=3

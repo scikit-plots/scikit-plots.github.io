@@ -1,4 +1,4 @@
-# KISS random number generation[#](#kiss-random-number-generation "Link to this heading")
+# KISS random number generation
 
 `scikitplot.random` provides a NumPy-like KISS random-number-generation surface with seed sequences, bit generators, stateful generators, serialization, and convenience distribution functions.
 
@@ -30,18 +30,18 @@ Compiled-extension requirements, thread/process use, and state-version compatibi
 
 [Limits and troubleshooting](limits_and_troubleshooting.html#random-limits-and-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Random](../../auto_examples/random/index.html#random-examples) for executable examples that accompany this guide.
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading
 
 > **See also**
 > * <https://www0.cs.ucl.ac.uk/staff/d.jones/GoodPracticeRNG.pdf>

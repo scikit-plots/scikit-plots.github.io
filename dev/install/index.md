@@ -1,6 +1,6 @@
-# Installation[#](#installation "Link to this heading")
+# Installation
 
-## Install an official release[#](#install-an-official-release "Link to this heading")
+## Install an official release
 
 Matplotlib releases are available as wheel packages for macOS, Windows and
 Linux on [PyPI](https://pypi.org/project/matplotlib/). Install it using
@@ -27,27 +27,27 @@ For support of other GUI frameworks, LaTeX rendering, saving
 animations and a larger selection of file formats, you can
 install [optional dependencies](dependencies.html#optional-dependencies).
 
-## Third-party distributions[#](#third-party-distributions "Link to this heading")
+## Third-party distributions
 
 Various third-parties provide Matplotlib for their environments.
 
-### Conda packages[#](#conda-packages "Link to this heading")
+### Conda packages
 
-Matplotlib is available both via the **anaconda main channel**
+Matplotlib is available both via the *anaconda main channel*
 
 ```
 conda install matplotlib
 
 ```
 
-as well as via the **conda-forge community channel**
+as well as via the *conda-forge community channel*
 
 ```
 conda install -c conda-forge matplotlib
 
 ```
 
-### Python distributions[#](#python-distributions "Link to this heading")
+### Python distributions
 
 Matplotlib is part of major Python distributions:
 
@@ -55,7 +55,7 @@ Matplotlib is part of major Python distributions:
 * [ActiveState ActivePython](https://www.activestate.com/products/python/downloads/)
 * [WinPython](https://winpython.github.io/)
 
-### Linux package manager[#](#linux-package-manager "Link to this heading")
+### Linux package manager
 
 If you are using the Python version that comes with your Linux distribution,
 you can install Matplotlib via your package manager, e.g.:
@@ -65,7 +65,7 @@ you can install Matplotlib via your package manager, e.g.:
 * Red Hat: `sudo yum install python3-matplotlib`
 * Arch: `sudo pacman -S python-matplotlib`
 
-## Install a nightly build[#](#install-a-nightly-build "Link to this heading")
+## Install a nightly build
 
 Matplotlib makes nightly development build wheels available on the
 [scientific-python-nightly-wheels Anaconda Cloud organization](https://anaconda.org/scientific-python-nightly-wheels).
@@ -82,27 +82,27 @@ python -m pip install \
 
 ```
 
-## Install from source[#](#id3 "Link to this heading")
+## Install from source
 
 > **Installing for Development**
 > If you would like to contribute to Matplotlib or otherwise need to
 install the latest development code, please follow the instructions in
-[Development setup](https://matplotlib.org/devdocs/devel/development_setup.html#installing-for-devs "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+[Development setup](https://matplotlib.org/devdocs/devel/development_setup.html#installing-for-devs "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
 The following instructions are for installing from source for production use.
-This is generally **not** recommended; please use prebuilt packages when possible.
+This is generally *not* recommended; please use prebuilt packages when possible.
 Proceed with caution because these instructions may result in your
 build producing unexpected behavior and/or causing local testing to fail.
 
 Before trying to install Matplotlib, please install the [Dependencies](dependencies.html#dependencies).
 
-To build from a tarball, download the latest **tar.gz** release
+To build from a tarball, download the latest *tar.gz* release
 file from [the PyPI files page](https://pypi.org/project/matplotlib/).
 
 If you are building your own Matplotlib wheels (or sdists) on Windows, note
 that any DLLs that you copy into the source tree will be packaged too.
 
-## Configure build and behavior defaults[#](#configure-build-and-behavior-defaults "Link to this heading")
+## Configure build and behavior defaults
 
 We provide a [meson.options](https://github.com/matplotlib/matplotlib/blob/main/meson.options) file containing options with which you can use to
 customize the build process. For example, which default backend to use, whether some of
@@ -116,9 +116,9 @@ Aspects of some behaviorial defaults of the library can be configured via:
   * [Setting environment variables in Windows](environment_variables_faq.html#setting-environment-variables-in-windows)
 
 Default plotting appearance and behavior can be configured via the
-[rcParams file](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+[rcParams file](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
-## Dependencies[#](#dependencies "Link to this heading")
+## Dependencies
 
 Mandatory dependencies should be installed automatically if you install Matplotlib using
 a package manager such as `pip` or `conda`; therefore this list is primarily for
@@ -130,18 +130,18 @@ reference and troubleshooting.
   * [Test dependencies](dependencies.html#test-dependencies)
   * [Documentation dependencies](dependencies.html#documentation-dependencies)
 
-## Frequently asked questions[#](#frequently-asked-questions "Link to this heading")
+## Frequently asked questions
 
-### Report a compilation problem[#](#report-a-compilation-problem "Link to this heading")
+### Report a compilation problem
 
-See [Get help](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+See [Get help](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-### Matplotlib compiled fine, but nothing shows up when I use it[#](#matplotlib-compiled-fine-but-nothing-shows-up-when-i-use-it "Link to this heading")
+### Matplotlib compiled fine, but nothing shows up when I use it
 
-The first thing to try is a [clean install](https://matplotlib.org/devdocs/install/index.html#clean-install "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") and see if
+The first thing to try is a [clean install](https://matplotlib.org/devdocs/install/index.html#clean-install "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") and see if
 that helps. If not, the best way to test your install is by running a script,
 rather than working interactively from a python shell or an integrated
-development environment such as ****IDLE**** which add additional
+development environment such as **IDLE** which add additional
 complexities. Open up a UNIX shell or a DOS command prompt and run, for
 example:
 
@@ -152,23 +152,23 @@ python -c "from pylab import *; set_loglevel('debug'); plot(); show()"
 
 This will give you additional information about which backends Matplotlib is
 loading, version information, and more. At this point you might want to make
-sure you understand Matplotlib’s [configuration](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+sure you understand Matplotlib’s [configuration](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 process, governed by the `matplotlibrc` configuration file which contains
 instructions within and the concept of the Matplotlib backend.
 
-If you are still having trouble, see [Get help](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+If you are still having trouble, see [Get help](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-### How to completely remove Matplotlib[#](#how-to-completely-remove-matplotlib "Link to this heading")
+### How to completely remove Matplotlib
 
 Occasionally, problems with Matplotlib can be solved with a clean
 installation of the package. In order to fully remove an installed Matplotlib:
 
-1. Delete the caches from your [Matplotlib configuration directory](https://matplotlib.org/devdocs/install/index.html#locating-matplotlib-config-dir "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
-2. Delete any Matplotlib directories or eggs from your [installation directory](https://matplotlib.org/devdocs/install/index.html#locating-matplotlib-install "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+1. Delete the caches from your [Matplotlib configuration directory](https://matplotlib.org/devdocs/install/index.html#locating-matplotlib-config-dir "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
+2. Delete any Matplotlib directories or eggs from your [installation directory](https://matplotlib.org/devdocs/install/index.html#locating-matplotlib-install "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-### macOS Notes[#](#macos-notes "Link to this heading")
+### macOS Notes
 
-#### Which python for macOS?[#](#which-python-for-macos "Link to this heading")
+#### Which python for macOS?
 
 Apple ships macOS with its own Python, in `/usr/bin/python`, and its own copy
 of Matplotlib. Unfortunately, the way Apple currently installs its own copies
@@ -179,7 +179,7 @@ installing libraries such as NumPy and Matplotlib. One convenient way to
 install Matplotlib with other useful Python software is to use the [Anaconda](https://conda.io/docs/)
 Python scientific software collection, which includes Python itself and a
 wide range of libraries; if you need a library that is not available from the
-collection, you can install it yourself using standard methods such as **pip**.
+collection, you can install it yourself using standard methods such as *pip*.
 See the Anaconda web page for installation support.
 
 Other options for a fresh Python install are the standard installer from
@@ -190,7 +190,7 @@ open source software packages, but it is perfectly possible to use these
 systems with another source for your Python binary, such as Anaconda
 or Python.org Python.
 
-#### Installing macOS binary wheels[#](#installing-macos-binary-wheels "Link to this heading")
+#### Installing macOS binary wheels
 
 If you are using Python from <https://www.python.org>, Homebrew, or Macports,
 then you can use the standard pip installer to install Matplotlib binaries in
@@ -215,7 +215,7 @@ python3 -m pip install matplotlib
 You might also want to install IPython or the Jupyter notebook (`python3 -m pip
 install ipython notebook`).
 
-#### Checking your installation[#](#checking-your-installation "Link to this heading")
+#### Checking your installation
 
 The new version of Matplotlib should now be on your Python “path”. Check this
 at the Terminal.app command line:
@@ -256,11 +256,11 @@ and restarting Terminal.app before running the check again. If that doesn’t fi
 the problem, depending on which Python you wanted to use, consider reinstalling
 Python.org Python, or check your homebrew or macports setup. Remember that
 the disk image installer only works for Python.org Python, and will not get
-picked up by other Pythons. If all these fail, please [let us know](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+picked up by other Pythons. If all these fail, please [let us know](https://matplotlib.org/devdocs/users/faq.html#reporting-problems "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
-## Troubleshooting[#](#troubleshooting "Link to this heading")
+## Troubleshooting
 
-### `Illegal instruction` on import, and the CPU a build needs[#](#illegal-instruction-on-import-and-the-cpu-a-build-needs "Link to this heading")
+### `Illegal instruction` on import, and the CPU a build needs
 
 A Python process (or a notebook kernel) that ends with `Illegal
 instruction` (`SIGILL`, return code `-4` in Python, `132` in a shell)
@@ -270,14 +270,14 @@ the CPU instructions.
 
 What each build needs:
 
-* ****Wheels**** need what NumPy’s own wheels need: on x86\_64 the
+* **Wheels** need what NumPy’s own wheels need: on x86\_64 the
   `x86-64-v2` level (SSE4.2 and POPCNT, every CPU since about 2009), on
   aarch64 ASIMD, on ppc64le VSX2. Older releases were compiled with
   `-march=native` and could need the build machine’s AVX-512; upgrade, or
   build from source.
-* ****A source build**** compiles for the same baseline by default, so it can be
+* **A source build** compiles for the same baseline by default, so it can be
   copied to another machine (a Docker image, a cluster node).
-* ****The fastest local build**** uses every feature of the machine that builds
+* **The fastest local build** uses every feature of the machine that builds
   it. It must only run on that machine, or on one with the same CPU:
 
   ```
@@ -286,7 +286,7 @@ What each build needs:
   pip install . -Csetup-args=-Dc_args=-march=native -Csetup-args=-Dcpp_args=-march=native
 
   ```
-* ****A known fleet**** of machines can share a fixed level, for example
+* **A known fleet** of machines can share a fixed level, for example
   x86-64-v3 (AVX2, FMA; Intel Haswell, AMD Zen and newer):
 
   ```
@@ -307,7 +307,7 @@ OPENBLAS_CORETYPE=Nehalem qemu-x86_64 -cpu Nehalem "$(which python)" \
 
 ```
 
-### Obtaining Matplotlib version[#](#obtaining-matplotlib-version "Link to this heading")
+### Obtaining Matplotlib version
 
 To find out your Matplotlib version number, import it and print the
 `__version__` attribute:
@@ -319,7 +319,7 @@ To find out your Matplotlib version number, import it and print the
 
 ```
 
-### `matplotlib` install location[#](#matplotlib-install-location "Link to this heading")
+### `matplotlib` install location
 
 You can find what directory Matplotlib is installed in by importing it
 and printing the `__file__` attribute:
@@ -331,12 +331,12 @@ and printing the `__file__` attribute:
 
 ```
 
-### `matplotlib` configuration and cache directory locations[#](#matplotlib-configuration-and-cache-directory-locations "Link to this heading")
+### `matplotlib` configuration and cache directory locations
 
 Each user has a Matplotlib configuration directory which may contain a
-[matplotlibrc](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") file. To
+[matplotlibrc](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") file. To
 locate your `matplotlib/` configuration directory, use
-[`matplotlib.get_configdir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_configdir "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"):
+[`matplotlib.get_configdir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_configdir "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"):
 
 ```
 >>> import matplotlib as mpl
@@ -350,7 +350,7 @@ On Unix-like systems, this directory is generally located in your
 
 In addition, users have a cache directory. On Unix-like systems, this is
 separate from the configuration directory by default. To locate your
-`.cache/` directory, use [`matplotlib.get_cachedir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_cachedir "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"):
+`.cache/` directory, use [`matplotlib.get_cachedir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_cachedir "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"):
 
 ```
 >>> import matplotlib as mpl
@@ -375,6 +375,6 @@ directory by default:
 If you would like to use a different configuration directory, you can
 do so by specifying the location in your [`MPLCONFIGDIR`](environment_variables_faq.html#envvar-MPLCONFIGDIR)
 environment variable – see
-[Setting environment variables in Linux and macOS](https://matplotlib.org/devdocs/install/environment_variables_faq.html#setting-linux-macos-environment-variables "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"). Note that
+[Setting environment variables in Linux and macOS](https://matplotlib.org/devdocs/install/environment_variables_faq.html#setting-linux-macos-environment-variables "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"). Note that
 [`MPLCONFIGDIR`](environment_variables_faq.html#envvar-MPLCONFIGDIR) sets the location of both the configuration
 directory and the cache directory.

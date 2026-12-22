@@ -1,18 +1,18 @@
-# Evaluating retrieval and answers[#](#evaluating-retrieval-and-answers "Link to this heading")
+# Evaluating retrieval and answers
 
 Measure a retriever before tuning it. The evaluation layer answers three
 questions with one set of formulas:
 
-* **How good is this ranking?** Metric functions such as [`recall_at_k`](../../modules/generated/scikitplot.corpus.recall_at_k.html#scikitplot.corpus.recall_at_k "scikitplot.corpus.recall_at_k")
+* *How good is this ranking?* Metric functions such as [`recall_at_k`](../../modules/generated/scikitplot.corpus.recall_at_k.html#scikitplot.corpus.recall_at_k "scikitplot.corpus.recall_at_k")
   and [`ndcg_at_k`](../../modules/generated/scikitplot.corpus.ndcg_at_k.html#scikitplot.corpus.ndcg_at_k "scikitplot.corpus.ndcg_at_k"), over precomputed rankings.
-* **How good is this system on my query set?** [`evaluate_retrieval`](../../modules/generated/scikitplot.corpus.evaluate_retrieval.html#scikitplot.corpus.evaluate_retrieval "scikitplot.corpus.evaluate_retrieval") runs a
+* *How good is this system on my query set?* [`evaluate_retrieval`](../../modules/generated/scikitplot.corpus.evaluate_retrieval.html#scikitplot.corpus.evaluate_retrieval "scikitplot.corpus.evaluate_retrieval") runs a
   retriever, times it, scores it and returns an exportable report.
-* **Which configuration is best?** [`make_corpus_scorer`](../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") turns any metric
+* *Which configuration is best?* [`make_corpus_scorer`](../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") turns any metric
   into a scikit-learn scorer for `cross_validate` and `GridSearchCV`.
 
-## Inputs[#](#inputs "Link to this heading")
+## Inputs
 
-Relevance judgments (**qrels**) say which documents answer each query, either as
+Relevance judgments (*qrels*) say which documents answer each query, either as
 a collection of relevant identifiers or as graded relevance `{doc_id:
 grade}` with grades >= 0. A ranking is a sequence of identifiers, best first.
 
@@ -31,7 +31,7 @@ grade}` with grades >= 0. A ranking is a sequence of identifiers, best first.
   aligned by position, as in scikit-learn, and two series with different
   indexes are refused.
 
-## Ranking metrics[#](#ranking-metrics "Link to this heading")
+## Ranking metrics
 
 With `R` the relevant identifiers (grade >= `relevance_threshold`,
 default 1) and `top` the first `k` ranked identifiers:
@@ -63,7 +63,7 @@ ranking_metrics(qrels, runs, metrics=["mrr", "hit_rate@1"])
 `average=None` for per-query values. Mappings keyed by query identifier and
 sequences aligned by position are both accepted.
 
-## Undefined values[#](#undefined-values "Link to this heading")
+## Undefined values
 
 A query without a relevant document has no recall, MAP or R-precision
 (division by `|R|`), and no nDCG when no grade is positive. Precision, hit
@@ -72,7 +72,7 @@ scikit-learn: `"warn"` (default) scores 0.0 and emits
 [`UndefinedMetricWarning`](../../modules/generated/scikitplot.corpus.UndefinedMetricWarning.html#scikitplot.corpus.UndefinedMetricWarning "scikitplot.corpus.UndefinedMetricWarning"); `0.0` or `1.0` score that value;
 `np.nan` leaves the value undefined and excludes it from the mean.
 
-## Evaluate a retriever[#](#evaluate-a-retriever "Link to this heading")
+## Evaluate a retriever
 
 [`evaluate_retrieval`](../../modules/generated/scikitplot.corpus.evaluate_retrieval.html#scikitplot.corpus.evaluate_retrieval "scikitplot.corpus.evaluate_retrieval") accepts anything with `search(query)`, such as
 [`RetrievalIndex`](../../modules/generated/scikitplot.corpus.RetrievalIndex.html#scikitplot.corpus.RetrievalIndex "scikitplot.corpus.RetrievalIndex") or [`CustomRetrievalIndex`](../../modules/generated/scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex"), or a plain callable.
@@ -112,7 +112,7 @@ without a query embedding, for example) is a partial ranking. The harness
 raises on it by default; `on_degraded="warn"` evaluates it anyway and keeps
 the statuses in the report.
 
-## Reports[#](#reports "Link to this heading")
+## Reports
 
 [`RetrievalEvaluation.write`](../../modules/generated/scikitplot.corpus.RetrievalEvaluation.html#scikitplot.corpus.RetrievalEvaluation.write "scikitplot.corpus.RetrievalEvaluation.write") picks the format from the suffix:
 
@@ -129,7 +129,7 @@ same = type(report).read("baseline.json")
 
 ```
 
-## Compare two systems[#](#compare-two-systems "Link to this heading")
+## Compare two systems
 
 [`RetrievalEvaluation.compare`](../../modules/generated/scikitplot.corpus.RetrievalEvaluation.html#scikitplot.corpus.RetrievalEvaluation.compare "scikitplot.corpus.RetrievalEvaluation.compare") pairs two evaluations of the same queries
 and reports, per metric, the mean difference, wins, ties, losses and a
@@ -150,7 +150,7 @@ Two queries cannot show a significant difference: with `n` pairs the
 smallest exact two-sided p-value is `2 / 2**n`, here 0.5. Evaluate on a query
 set large enough for the difference you need to detect.
 
-## Answer metrics[#](#answer-metrics "Link to this heading")
+## Answer metrics
 
 For generated answers against reference answers (a reference may be a list of
 acceptable strings; the best one counts):
@@ -176,7 +176,7 @@ round(anls_score(references, answers), 3)       # 0.344
 
 ```
 
-## Calibration[#](#calibration "Link to this heading")
+## Calibration
 
 Ranking metrics do not change when scores are rescaled, so they cannot tell
 whether a score presented as a probability of relevance behaves like one. The
@@ -210,7 +210,7 @@ corpus. Labels must already be binary; graded relevance is refused rather than
 thresholded silently. No scikit-learn is needed; the results equal
 `brier_score_loss`, `log_loss` and `calibration_curve`.
 
-## scikit-learn scorers[#](#scikit-learn-scorers "Link to this heading")
+## scikit-learn scorers
 
 [`make_corpus_scorer`](../../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") mirrors [`sklearn.metrics.make_scorer`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.make_scorer.html#sklearn.metrics.make_scorer "(in scikit-learn v1.11)")
 (`score_func`, `greater_is_better`, `**kwargs`), and

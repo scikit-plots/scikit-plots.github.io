@@ -1,4 +1,4 @@
-# Seaborn[#](#seaborn-examples "Link to this heading")
+# Seaborn
 
 Examples related to the [`seaborn`](../../apis/scikitplot.seaborn.html#module-scikitplot.seaborn "scikitplot.seaborn") submodule
 with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.

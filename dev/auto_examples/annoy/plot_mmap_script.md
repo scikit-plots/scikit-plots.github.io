@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-mmap-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Mmap annoy.AnnoyIndex with examples[#](#mmap-annoy-annoyindex-with-examples "Link to this heading")
+# Mmap annoy.AnnoyIndex with examples
 
 An example showing the [`AnnoyIndex`](../../modules/generated/scikitplot.annoy.AnnoyIndex.html#scikitplot.annoy.AnnoyIndex "scikitplot.annoy.AnnoyIndex") class.
 
@@ -33,17 +33,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 3 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'test.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 3 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'test.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -59,17 +59,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 3 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'test.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 3 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'test.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -119,7 +119,7 @@ plot(idx)
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.052 seconds)
+**Total running time of the script:** (0 minutes 0.052 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_mmap_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_mmap_script.ipynb)
 
@@ -129,7 +129,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [pl
 
 [`Download zipped: plot_mmap_script.zip`](../../_downloads/e0e93a49dd96772174ad2402f677db22/plot_mmap_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_simple_script_thumb.png)
 

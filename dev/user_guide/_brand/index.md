@@ -1,8 +1,9 @@
-# Brand[#](#brand "Link to this heading")
+# Brand
 
 **cli-banner-mark**
 
 * [CLI Banner](_banner.html)
+
 **logo**
 
 * [Logo](_logo.html)

@@ -1,6 +1,6 @@
-# scikitplot.corpus[#](#module-scikitplot.corpus "Link to this heading")
+# scikitplot.corpus
 
-## scikitplot.corpus[#](#id1 "Link to this heading")
+## scikitplot.corpus
 
 Tools for turning files, URLs, media, and text sources into canonical
 [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") evidence that can be transformed, embedded, stored,
@@ -12,7 +12,7 @@ searched, adapted, and exported.
 * [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 * [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 
-### Choose the API that matches the job[#](#choose-the-api-that-matches-the-job "Link to this heading")
+### Choose the API that matches the job
 
 `CorpusPipeline`
 :   Direct stage control for one source or an explicit batch.
@@ -21,7 +21,7 @@ searched, adapted, and exported.
 :   High-level build/search/adapt convenience for end-to-end corpus workflows.
 
 `FluentCorpus`
-:   Immutable, reusable configuration. Chained setter order describes **what**
+:   Immutable, reusable configuration. Chained setter order describes *what*
     is configured; it does not define execution order.
 
 `RuntimeCorpus`
@@ -46,9 +46,7 @@ Source
 
 ```
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 Direct pipeline control:
 
@@ -178,13 +176,11 @@ an authoritative scholarly edition.
 See `scikitplot/corpus/README.md` for the user-oriented API map, runtime
 policy boundary, retrieval modes, and optional-capability guidance.
 
-Go BackOpen In Tab
+**User guide.** See the [Corpus User Guide](../user_guide/corpus/index.html#corpus-index) section for further details.
 
-****User guide.**** See the [Corpus User Guide](../user_guide/corpus/index.html#corpus-index) section for further details.
+## Adapter layer
 
-## Adapter layer[#](#adapter-layer "Link to this heading")
-
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of LangChainCorpusRetriever, MCPCorpusServer](../_images/inheritance-0a447f15a17478783c50dca31666b17184d5dcd0.png)
 
@@ -206,7 +202,7 @@ Class inheritance
 | [`LangChainCorpusRetriever`](../modules/generated/scikitplot.corpus.LangChainCorpusRetriever.html#scikitplot.corpus.LangChainCorpusRetriever "scikitplot.corpus.LangChainCorpusRetriever") | LangChain-compatible retriever backed by `RetrievalIndex`. |
 | [`MCPCorpusServer`](../modules/generated/scikitplot.corpus.MCPCorpusServer.html#scikitplot.corpus.MCPCorpusServer "scikitplot.corpus.MCPCorpusServer") | MCP server adapter for corpus search. |
 
-## Agentic Retrieval Session[#](#agentic-retrieval-session "Link to this heading")
+## Agentic Retrieval Session
 
 |  |  |
 | --- | --- |
@@ -225,25 +221,25 @@ Class inheritance
 | [`DEFAULT_ROUTING_POLICY`](../modules/generated/scikitplot.corpus.DEFAULT_ROUTING_POLICY.html#scikitplot.corpus.DEFAULT_ROUTING_POLICY "scikitplot.corpus.DEFAULT_ROUTING_POLICY") | An ordered set of [`RoutingRule`](../modules/generated/scikitplot.corpus.RoutingRule.html#scikitplot.corpus.RoutingRule "scikitplot.corpus.RoutingRule"), one per shape. |
 | [`query_tokens`](../modules/generated/scikitplot.corpus.query_tokens.html#scikitplot.corpus.query_tokens "scikitplot.corpus.query_tokens") | Return the words a routing rule matches against. |
 
-## Archive within Archive Handler[#](#archive-within-archive-handler "Link to this heading")
+## Archive within Archive Handler
 
 |  |  |
 | --- | --- |
 | [`extract_archive`](../modules/generated/scikitplot.corpus.extract_archive.html#scikitplot.corpus.extract_archive "scikitplot.corpus.extract_archive") | Extract an archive to a destination directory. |
 | [`is_archive`](../modules/generated/scikitplot.corpus.is_archive.html#scikitplot.corpus.is_archive "scikitplot.corpus.is_archive") | Check if a file path has a supported archive extension. |
 
-## Artifact Handler[#](#artifact-handler "Link to this heading")
+## Artifact Handler
 
 |  |  |
 | --- | --- |
 | [`ANNIndexArtifact`](../modules/generated/scikitplot.corpus.ANNIndexArtifact.html#scikitplot.corpus.ANNIndexArtifact "scikitplot.corpus.ANNIndexArtifact") | A persisted vector index together with its provenance. |
 | [`ArtifactError`](../modules/generated/scikitplot.corpus.ArtifactError.html#scikitplot.corpus.ArtifactError "scikitplot.corpus.ArtifactError") | Raised when an artifact is missing, malformed or incompatible. |
 
-## Base Classes[#](#base-classes "Link to this heading")
+## Base Classes
 
-Class inheritance
+**Class inheritance**
 
-![Inheritance diagram of DocumentReader, DummyReader](../_images/inheritance-75931e4dd4613ee57dcc1c46d5ec4fea421d3e77.png)
+![Inheritance diagram of DocumentReader, DummyReader](../_images/inheritance-aef5015c28bdfb8139949be862aace7df07a4c5b.png)
 
 
 
@@ -279,7 +275,7 @@ Class inheritance
 |  |  |
 | --- | --- |
 | [`ChunkerBase`](../modules/generated/scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") | Abstract base class for all text chunkers. |
-| [`CodeAwareFilter`](../modules/generated/scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus.CodeAwareFilter") | Keep code that is not blank; filter everything else as prose. |
+| [`CodeAwareFilter`](../modules/generated/scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus.CodeAwareFilter") | Keep code and timed text that are not blank; filter the rest as prose. |
 | [`DefaultFilter`](../modules/generated/scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") | Standard noise filter ported and improved from remarx's `include_sentence`. |
 | [`NonBlankFilter`](../modules/generated/scikitplot.corpus.NonBlankFilter.html#scikitplot.corpus.NonBlankFilter "scikitplot.corpus.NonBlankFilter") | Keep every document whose text holds a non-whitespace character. |
 | [`DocumentReader`](../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus.DocumentReader") | Abstract base class for all format-specific document readers. |
@@ -288,7 +284,7 @@ Class inheritance
 | [`PipelineGuard`](../modules/generated/scikitplot.corpus.PipelineGuard.html#scikitplot.corpus.PipelineGuard "scikitplot.corpus.PipelineGuard") | Wrap any document stream with resilience, deduplication, and checkpointing. |
 | [`ReadCoverage`](../modules/generated/scikitplot.corpus.ReadCoverage.html#scikitplot.corpus.ReadCoverage "scikitplot.corpus.ReadCoverage") | What one read of a source covered: parts read, empty and skipped. |
 
-## Capability Status[#](#capability-status "Link to this heading")
+## Capability Status
 
 |  |  |
 | --- | --- |
@@ -303,7 +299,7 @@ Class inheritance
 | [`component_capabilities`](../modules/generated/scikitplot.corpus.component_capabilities.html#scikitplot.corpus.component_capabilities "scikitplot.corpus.component_capabilities") | Return JSON-compatible readiness records for components. |
 | [`default_capability_registry`](../modules/generated/scikitplot.corpus.default_capability_registry.html#scikitplot.corpus.default_capability_registry "scikitplot.corpus.default_capability_registry") | Return the built-in component readiness registry. |
 
-## Component Spec[#](#component-spec "Link to this heading")
+## Component Spec
 
 |  |  |
 | --- | --- |
@@ -313,7 +309,7 @@ Class inheritance
 | [`DiscoveryStatus`](../modules/generated/scikitplot.corpus.DiscoveryStatus.html#scikitplot.corpus.DiscoveryStatus "scikitplot.corpus.DiscoveryStatus") | Terminal outcome of asking one source what components it has. |
 | [`component_catalog`](../modules/generated/scikitplot.corpus.component_catalog.html#scikitplot.corpus.component_catalog "scikitplot.corpus.component_catalog") | Build a snapshot of every registered component. |
 
-## Chunkers[#](#chunkers "Link to this heading")
+## Chunkers
 
 |  |  |
 | --- | --- |
@@ -325,9 +321,9 @@ Class inheritance
 | [`SemanticChunkerBridge`](../modules/generated/scikitplot.corpus.SemanticChunkerBridge.html#scikitplot.corpus.SemanticChunkerBridge "scikitplot.corpus.SemanticChunkerBridge") | Bridge for `SemanticChunker` → `ChunkerBase` contract. |
 | [`SentenceChunkerBridge`](../modules/generated/scikitplot.corpus.SentenceChunkerBridge.html#scikitplot.corpus.SentenceChunkerBridge "scikitplot.corpus.SentenceChunkerBridge") | Bridge for `SentenceChunker` → `ChunkerBase` contract. |
 | [`WordChunkerBridge`](../modules/generated/scikitplot.corpus.WordChunkerBridge.html#scikitplot.corpus.WordChunkerBridge "scikitplot.corpus.WordChunkerBridge") | Bridge for `WordChunker` → `ChunkerBase` contract. |
-| [`bridge_chunker`](../modules/generated/scikitplot.corpus.bridge_chunker.html#scikitplot.corpus.bridge_chunker "scikitplot.corpus.bridge_chunker") | Wrap **chunker** in a bridge if it is a new-style chunker. |
+| [`bridge_chunker`](../modules/generated/scikitplot.corpus.bridge_chunker.html#scikitplot.corpus.bridge_chunker "scikitplot.corpus.bridge_chunker") | Wrap *chunker* in a bridge if it is a new-style chunker. |
 | [`register_bridge`](../modules/generated/scikitplot.corpus.register_bridge.html#scikitplot.corpus.register_bridge "scikitplot.corpus.register_bridge") | Register a custom bridge for a user-defined chunker class. |
-| [`unregister_bridge`](../modules/generated/scikitplot.corpus.unregister_bridge.html#scikitplot.corpus.unregister_bridge "scikitplot.corpus.unregister_bridge") | Remove a previously registered bridge for **chunker\_class**. |
+| [`unregister_bridge`](../modules/generated/scikitplot.corpus.unregister_bridge.html#scikitplot.corpus.unregister_bridge "scikitplot.corpus.unregister_bridge") | Remove a previously registered bridge for *chunker\_class*. |
 | [`TokenizerProtocol`](../modules/generated/scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus.TokenizerProtocol") | Structural protocol for word tokenizers. |
 | [`SentenceSplitterProtocol`](../modules/generated/scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus.SentenceSplitterProtocol") | Structural protocol for sentence segmenters. |
 | [`StemmerProtocol`](../modules/generated/scikitplot.corpus.StemmerProtocol.html#scikitplot.corpus.StemmerProtocol "scikitplot.corpus.StemmerProtocol") | Structural protocol for word stemmers. |
@@ -346,10 +342,10 @@ Class inheritance
 | [`register_lemmatizer`](../modules/generated/scikitplot.corpus.register_lemmatizer.html#scikitplot.corpus.register_lemmatizer "scikitplot.corpus.register_lemmatizer") | Register a named [`LemmatizerProtocol`](../modules/generated/scikitplot.corpus.LemmatizerProtocol.html#scikitplot.corpus.LemmatizerProtocol "scikitplot.corpus.LemmatizerProtocol") implementation. |
 | [`get_lemmatizer`](../modules/generated/scikitplot.corpus.get_lemmatizer.html#scikitplot.corpus.get_lemmatizer "scikitplot.corpus.get_lemmatizer") | Retrieve a registered lemmatizer by name. |
 | [`ScriptType`](../modules/generated/scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType "scikitplot.corpus.ScriptType") | Dominant Unicode script detected in a text sample. |
-| [`detect_script`](../modules/generated/scikitplot.corpus.detect_script.html#scikitplot.corpus.detect_script "scikitplot.corpus.detect_script") | Detect the dominant Unicode script in **text**. |
-| [`is_cjk_char`](../modules/generated/scikitplot.corpus.is_cjk_char.html#scikitplot.corpus.is_cjk_char "scikitplot.corpus.is_cjk_char") | Return `True` if **ch** is a CJK / Japanese / Korean character. |
-| [`is_rtl_char`](../modules/generated/scikitplot.corpus.is_rtl_char.html#scikitplot.corpus.is_rtl_char "scikitplot.corpus.is_rtl_char") | Return `True` if **ch** belongs to a right-to-left script. |
-| [`split_cjk_chars`](../modules/generated/scikitplot.corpus.split_cjk_chars.html#scikitplot.corpus.split_cjk_chars "scikitplot.corpus.split_cjk_chars") | Split **text** into individual CJK character tokens. |
+| [`detect_script`](../modules/generated/scikitplot.corpus.detect_script.html#scikitplot.corpus.detect_script "scikitplot.corpus.detect_script") | Detect the dominant Unicode script in *text*. |
+| [`is_cjk_char`](../modules/generated/scikitplot.corpus.is_cjk_char.html#scikitplot.corpus.is_cjk_char "scikitplot.corpus.is_cjk_char") | Return `True` if *ch* is a CJK / Japanese / Korean character. |
+| [`is_rtl_char`](../modules/generated/scikitplot.corpus.is_rtl_char.html#scikitplot.corpus.is_rtl_char "scikitplot.corpus.is_rtl_char") | Return `True` if *ch* belongs to a right-to-left script. |
+| [`split_cjk_chars`](../modules/generated/scikitplot.corpus.split_cjk_chars.html#scikitplot.corpus.split_cjk_chars "scikitplot.corpus.split_cjk_chars") | Split *text* into individual CJK character tokens. |
 | [`MULTI_SCRIPT_SENTENCE_RE_PATTERN`](../modules/generated/scikitplot.corpus.MULTI_SCRIPT_SENTENCE_RE_PATTERN.html#scikitplot.corpus.MULTI_SCRIPT_SENTENCE_RE_PATTERN "scikitplot.corpus.MULTI_SCRIPT_SENTENCE_RE_PATTERN") | str(object='') -> str str(bytes\_or\_buffer[, encoding[, errors]]) -> str |
 | [`ScriptSpan`](../modules/generated/scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus.ScriptSpan") | A contiguous span of text in a single Unicode script. |
 | [`ScriptSegmenter`](../modules/generated/scikitplot.corpus.ScriptSegmenter.html#scikitplot.corpus.ScriptSegmenter "scikitplot.corpus.ScriptSegmenter") | Segment NFC-normalised text into contiguous Unicode script spans. |
@@ -403,9 +399,9 @@ Class inheritance
 | [`WritingSystemAdapter`](../modules/generated/scikitplot.corpus.WritingSystemAdapter.html#scikitplot.corpus.WritingSystemAdapter "scikitplot.corpus.WritingSystemAdapter") | Dispatch per-script segmentation to the correct strategy. |
 | [`WritingSystemAdapterConfig`](../modules/generated/scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus.WritingSystemAdapterConfig") | Configuration for [`WritingSystemAdapter`](../modules/generated/scikitplot.corpus.WritingSystemAdapter.html#scikitplot.corpus.WritingSystemAdapter "scikitplot.corpus.WritingSystemAdapter"). |
 
-## Corpus Builder[#](#corpus-builder "Link to this heading")
+## Corpus Builder
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of CorpusBuilder](../_images/inheritance-cc2ac827045985516247782b43cc2acb8e6b8a25.png)
 
@@ -417,7 +413,7 @@ Class inheritance
 | [`BuilderConfig`](../modules/generated/scikitplot.corpus.BuilderConfig.html#scikitplot.corpus.BuilderConfig "scikitplot.corpus.BuilderConfig") | Configuration for [`CorpusBuilder`](../modules/generated/scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder"). |
 | [`CorpusBuilder`](../modules/generated/scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder") | Unified corpus builder — end-to-end pipeline orchestrator. |
 
-## Custom Hooks[#](#custom-hooks "Link to this heading")
+## Custom Hooks
 
 |  |  |
 | --- | --- |
@@ -432,16 +428,16 @@ Class inheritance
 | [`HookableCorpusPipeline`](../modules/generated/scikitplot.corpus.HookableCorpusPipeline.html#scikitplot.corpus.HookableCorpusPipeline "scikitplot.corpus.HookableCorpusPipeline") | [`CorpusPipeline`](../modules/generated/scikitplot.corpus.CorpusPipeline.html#scikitplot.corpus.CorpusPipeline "scikitplot.corpus._pipeline.CorpusPipeline") extended with per-stage lifecycle hooks. |
 | [`PipelineHooks`](../modules/generated/scikitplot.corpus.PipelineHooks.html#scikitplot.corpus.PipelineHooks "scikitplot.corpus.PipelineHooks") | Lifecycle callbacks for [`HookableCorpusPipeline`](../modules/generated/scikitplot.corpus.HookableCorpusPipeline.html#scikitplot.corpus.HookableCorpusPipeline "scikitplot.corpus.HookableCorpusPipeline"). |
 
-## Diagnostic Error Record[#](#diagnostic-error-record "Link to this heading")
+## Diagnostic Error Record
 
 |  |  |
 | --- | --- |
 | [`ErrorCategory`](../modules/generated/scikitplot.corpus.ErrorCategory.html#scikitplot.corpus.ErrorCategory "scikitplot.corpus.ErrorCategory") | Coarse classification of a diagnostic, for counting and filtering. |
 | [`ErrorRecord`](../modules/generated/scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus.ErrorRecord") | One structured, serialisable diagnostic. |
 
-## Downloader[#](#downloader "Link to this heading")
+## Downloader
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of BaseDownloader, AnyDownloader](../_images/inheritance-974fa607252718e670297908f147a1359a81340b.png)
 
@@ -468,7 +464,7 @@ Class inheritance
 | [`DownloadPolicy`](../modules/generated/scikitplot.corpus.DownloadPolicy.html#scikitplot.corpus.DownloadPolicy "scikitplot.corpus.DownloadPolicy") | Transport/resource policy shared by Corpus downloaders. |
 | [`download_policy`](../modules/generated/scikitplot.corpus.download_policy.html#scikitplot.corpus.download_policy "scikitplot.corpus.download_policy") | Resolve an object, named preset or mapping without hidden global state. |
 
-## Embeddings[#](#embeddings "Link to this heading")
+## Embeddings
 
 |  |  |
 | --- | --- |
@@ -486,14 +482,14 @@ Class inheritance
 | [`LLMTrainingExporter`](../modules/generated/scikitplot.corpus.LLMTrainingExporter.html#scikitplot.corpus.LLMTrainingExporter "scikitplot.corpus.LLMTrainingExporter") | Export a corpus with embeddings to LLM training formats. |
 | [`MultimodalEmbeddingEngine`](../modules/generated/scikitplot.corpus.MultimodalEmbeddingEngine.html#scikitplot.corpus.MultimodalEmbeddingEngine "scikitplot.corpus.MultimodalEmbeddingEngine") | Unified embedding engine for any [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") modality — text, image, audio, video, or multimodal. |
 
-## Embedding Manifest[#](#embedding-manifest "Link to this heading")
+## Embedding Manifest
 
 |  |  |
 | --- | --- |
 | [`EmbeddingManifest`](../modules/generated/scikitplot.corpus.EmbeddingManifest.html#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus.EmbeddingManifest") | Identity of one embedding generation. |
 | [`IncompatibleEmbeddingsError`](../modules/generated/scikitplot.corpus.IncompatibleEmbeddingsError.html#scikitplot.corpus.IncompatibleEmbeddingsError "scikitplot.corpus.IncompatibleEmbeddingsError") | Raised when vectors from incompatible generations would be combined. |
 
-## Enricher[#](#enricher "Link to this heading")
+## Enricher
 
 |  |  |
 | --- | --- |
@@ -503,9 +499,9 @@ Class inheritance
 | [`SimpleEnricherSpec`](../modules/generated/scikitplot.corpus.SimpleEnricherSpec.html#scikitplot.corpus.SimpleEnricherSpec "scikitplot.corpus.SimpleEnricherSpec") | Declarative configuration for [`SimpleFrequencyEnricher`](../modules/generated/scikitplot.corpus.SimpleFrequencyEnricher.html#scikitplot.corpus.SimpleFrequencyEnricher "scikitplot.corpus.SimpleFrequencyEnricher"). |
 | [`SimpleFrequencyEnricher`](../modules/generated/scikitplot.corpus.SimpleFrequencyEnricher.html#scikitplot.corpus.SimpleFrequencyEnricher "scikitplot.corpus.SimpleFrequencyEnricher") | Populate tokens and deterministic frequency-ranked keywords. |
 
-## Evaluation: Retrieval and Answer Metrics, Scorers[#](#evaluation-retrieval-and-answer-metrics-scorers "Link to this heading")
+## Evaluation: Retrieval and Answer Metrics, Scorers
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of EvaluationComparison, MetricComparison, QueryEvaluation, RetrievalEvaluation, ScorerBackendInfo](../_images/inheritance-440e038864e8ec88d7926c7dbbc5604d9d47b350.png)
 
@@ -550,9 +546,9 @@ Class inheritance
 | [`UndefinedMetricWarning`](../modules/generated/scikitplot.corpus.UndefinedMetricWarning.html#scikitplot.corpus.UndefinedMetricWarning "scikitplot.corpus.UndefinedMetricWarning") | A metric is undefined for some queries and was scored by `zero_division`. |
 | [`ranked_ids`](../modules/generated/scikitplot.corpus.ranked_ids.html#scikitplot.corpus.ranked_ids "scikitplot.corpus.ranked_ids") | Return the identifiers of retrieval results, in rank order. |
 
-## Evaluation: LLM Judges, Answer Harness, Agreement[#](#evaluation-llm-judges-answer-harness-agreement "Link to this heading")
+## Evaluation: LLM Judges, Answer Harness, Agreement
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of AnswerEvaluation, AnswerItem, Completion, JudgeResult, LLM, LLMJudge, PreferenceEvaluation](../_images/inheritance-f9282e4329cd79a5bab4c410c155ff147b64572f.png)
 
@@ -585,14 +581,14 @@ Class inheritance
 | [`fleiss_kappa`](../modules/generated/scikitplot.corpus.fleiss_kappa.html#scikitplot.corpus.fleiss_kappa "scikitplot.corpus.fleiss_kappa") | Fleiss' kappa for any number of raters with nominal labels. |
 | [`krippendorff_alpha`](../modules/generated/scikitplot.corpus.krippendorff_alpha.html#scikitplot.corpus.krippendorff_alpha "scikitplot.corpus.krippendorff_alpha") | Krippendorff's alpha for any number of raters, with missing ratings. |
 
-## Export[#](#export "Link to this heading")
+## Export
 
 |  |  |
 | --- | --- |
 | [`export_documents`](../modules/generated/scikitplot.corpus.export_documents.html#scikitplot.corpus.export_documents "scikitplot.corpus.export_documents") | Export a list of documents to `output_path` in the given format. |
 | [`load_documents`](../modules/generated/scikitplot.corpus.load_documents.html#scikitplot.corpus.load_documents "scikitplot.corpus.load_documents") | Load [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") instances from a previously exported file. |
 
-## Filter (backend-neutral) Expressions[#](#filter-backend-neutral-expressions "Link to this heading")
+## Filter (backend-neutral) Expressions
 
 |  |  |
 | --- | --- |
@@ -614,14 +610,14 @@ Class inheritance
 | [`filterable_fields`](../modules/generated/scikitplot.corpus.filterable_fields.html#scikitplot.corpus.filterable_fields "scikitplot.corpus.filterable_fields") | Return the document fields a filter may name. |
 | [`validate_filter`](../modules/generated/scikitplot.corpus.validate_filter.html#scikitplot.corpus.validate_filter "scikitplot.corpus.validate_filter") | Return `expression` checked and frozen to the JSON-able form. |
 
-## Generator Index[#](#generator-index "Link to this heading")
+## Generator Index
 
 |  |  |
 | --- | --- |
 | [`IndexGeneration`](../modules/generated/scikitplot.corpus.IndexGeneration.html#scikitplot.corpus.IndexGeneration "scikitplot.corpus.IndexGeneration") | Identity of one built index. |
 | [`derive_generation`](../modules/generated/scikitplot.corpus.derive_generation.html#scikitplot.corpus.derive_generation "scikitplot.corpus.derive_generation") | Derive the generation identity for a set of documents. |
 
-## Document Identity[#](#document-identity "Link to this heading")
+## Document Identity
 
 |  |  |
 | --- | --- |
@@ -634,7 +630,7 @@ Class inheritance
 | [`uuid7`](../modules/generated/scikitplot.corpus.uuid7.html#scikitplot.corpus.uuid7 "scikitplot.corpus.uuid7") | Return a new RFC 9562 UUID version 7 from this process's generator. |
 | [`uuid7_unix_ms`](../modules/generated/scikitplot.corpus.uuid7_unix_ms.html#scikitplot.corpus.uuid7_unix_ms "scikitplot.corpus.uuid7_unix_ms") | Return the Unix time in milliseconds that a UUID version 7 carries. |
 
-## Graph Node[#](#graph-node "Link to this heading")
+## Graph Node
 
 |  |  |
 | --- | --- |
@@ -647,7 +643,7 @@ Class inheritance
 | [`RelationType`](../modules/generated/scikitplot.corpus.RelationType.html#scikitplot.corpus.RelationType "scikitplot.corpus.RelationType") | The kind of relationship an edge asserts. |
 | [`derive_graph`](../modules/generated/scikitplot.corpus.derive_graph.html#scikitplot.corpus.derive_graph "scikitplot.corpus.derive_graph") | Build the G0 view from document fields. |
 
-## Hierarchy Report[#](#hierarchy-report "Link to this heading")
+## Hierarchy Report
 
 |  |  |
 | --- | --- |
@@ -657,7 +653,7 @@ Class inheritance
 | [`descendants`](../modules/generated/scikitplot.corpus.descendants.html#scikitplot.corpus.descendants "scikitplot.corpus.descendants") | Yield all descendants of `doc_id`, breadth-first. |
 | [`validate_hierarchy`](../modules/generated/scikitplot.corpus.validate_hierarchy.html#scikitplot.corpus.validate_hierarchy "scikitplot.corpus.validate_hierarchy") | Check referential integrity, cycles and depth of the hierarchy. |
 
-## Metadata[#](#metadata "Link to this heading")
+## Metadata
 
 |  |  |
 | --- | --- |
@@ -666,7 +662,7 @@ Class inheritance
 | [`compute_stats`](../modules/generated/scikitplot.corpus.compute_stats.html#scikitplot.corpus.compute_stats "scikitplot.corpus.compute_stats") | Compute aggregate statistics over a document collection. |
 | [`provenance_from_filename`](../modules/generated/scikitplot.corpus.provenance_from_filename.html#scikitplot.corpus.provenance_from_filename "scikitplot.corpus.provenance_from_filename") | Extract provenance metadata from a source filename using heuristics. |
 
-## Normalizers[#](#normalizers "Link to this heading")
+## Normalizers
 
 |  |  |
 | --- | --- |
@@ -681,11 +677,11 @@ Class inheritance
 | [`WhitespaceNormalizer`](../modules/generated/scikitplot.corpus.WhitespaceNormalizer.html#scikitplot.corpus.WhitespaceNormalizer "scikitplot.corpus.WhitespaceNormalizer") | Collapse runs of whitespace and optionally strip leading/trailing space. |
 | [`TextNormalizer`](../modules/generated/scikitplot.corpus.TextNormalizer.html#scikitplot.corpus.TextNormalizer "scikitplot.corpus.TextNormalizer") | Pipeline component that populates `normalized_text` on [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") instances. |
 | [`TextNormalizerConfig`](../modules/generated/scikitplot.corpus.TextNormalizerConfig.html#scikitplot.corpus.TextNormalizerConfig "scikitplot.corpus.TextNormalizerConfig") | Configuration for [`TextNormalizer`](../modules/generated/scikitplot.corpus.TextNormalizer.html#scikitplot.corpus.TextNormalizer "scikitplot.corpus.TextNormalizer"). |
-| [`normalize_text`](../modules/generated/scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") | Normalise **text** according to **config**. |
+| [`normalize_text`](../modules/generated/scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") | Normalise *text* according to *config*. |
 
-## Pipeline[#](#pipeline "Link to this heading")
+## Pipeline
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of CorpusPipeline, PipelineResult](../_images/inheritance-77ecb7dd0a58cb80200edb97ba01f18870cca0a1.png)
 
@@ -698,9 +694,9 @@ Class inheritance
 | [`PipelineResult`](../modules/generated/scikitplot.corpus.PipelineResult.html#scikitplot.corpus.PipelineResult "scikitplot.corpus.PipelineResult") | Immutable summary of a single pipeline run. |
 | [`create_corpus`](../modules/generated/scikitplot.corpus.create_corpus.html#scikitplot.corpus.create_corpus "scikitplot.corpus.create_corpus") | Create and export a corpus from a single source file. |
 
-## Plan Fluent Facade[#](#plan-fluent-facade "Link to this heading")
+## Plan Fluent Facade
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of CorpusPlan, FluentCorpus](../_images/inheritance-937de57b9968f5766c6ab0ce67b75d1447cdc0ff.png)
 
@@ -714,9 +710,9 @@ Class inheritance
 | [`CorpusPlan`](../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan") | An immutable, canonical description of a corpus configuration. |
 | [`FluentCorpus`](../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") | Immutable fluent builder over a [`CorpusPlan`](../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan"). |
 
-## Readers[#](#readers "Link to this heading")
+## Readers
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of MarkdownReader, CustomReader](../_images/inheritance-e26a53059d8558d358ebfe8d76c2f2dcef470290.png)
 
@@ -761,14 +757,14 @@ Class inheritance
 | [`ZipReader`](../modules/generated/scikitplot.corpus.ZipReader.html#scikitplot.corpus.ZipReader "scikitplot.corpus.ZipReader") | Generic ZIP archive reader — dispatches each member to its natural reader. |
 | [`TarReader`](../modules/generated/scikitplot.corpus.TarReader.html#scikitplot.corpus.TarReader "scikitplot.corpus.TarReader") | Read a tar archive (plain, gzip, bzip2 or xz) or a single compressed file. |
 
-## Registry[#](#registry "Link to this heading")
+## Registry
 
 |  |  |
 | --- | --- |
 | [`ComponentRegistry`](../modules/generated/scikitplot.corpus.ComponentRegistry.html#scikitplot.corpus.ComponentRegistry "scikitplot.corpus.ComponentRegistry") | Central look-up table for corpus pipeline components. |
 | [`registry`](../modules/generated/scikitplot.corpus.registry.html#scikitplot.corpus.registry "scikitplot.corpus.registry") | Central look-up table for corpus pipeline components. |
 
-## Retrieval Response[#](#retrieval-response "Link to this heading")
+## Retrieval Response
 
 |  |  |
 | --- | --- |
@@ -776,9 +772,9 @@ Class inheritance
 | [`LegOutcome`](../modules/generated/scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus.LegOutcome") | How one evidence path fared. |
 | [`LegStatus`](../modules/generated/scikitplot.corpus.LegStatus.html#scikitplot.corpus.LegStatus "scikitplot.corpus.LegStatus") | Outcome of one evidence path. |
 | [`RetrievalResponse`](../modules/generated/scikitplot.corpus.RetrievalResponse.html#scikitplot.corpus.RetrievalResponse "scikitplot.corpus.RetrievalResponse") | Hits plus the story of how they were obtained. |
-| [`RetrievalStatus`](../modules/generated/scikitplot.corpus.RetrievalStatus.html#scikitplot.corpus.RetrievalStatus "scikitplot.corpus.RetrievalStatus") | Outcome of a retrieval **operation** as a whole. |
+| [`RetrievalStatus`](../modules/generated/scikitplot.corpus.RetrievalStatus.html#scikitplot.corpus.RetrievalStatus "scikitplot.corpus.RetrievalStatus") | Outcome of a retrieval *operation* as a whole. |
 
-## Retriever[#](#retriever "Link to this heading")
+## Retriever
 
 |  |  |
 | --- | --- |
@@ -803,7 +799,7 @@ Class inheritance
 | [`Retriever`](../modules/generated/scikitplot.corpus.Retriever.html#scikitplot.corpus.Retriever "scikitplot.corpus.Retriever") | Base class for an independent evidence path. |
 | [`fuse_by_rank`](../modules/generated/scikitplot.corpus.fuse_by_rank.html#scikitplot.corpus.fuse_by_rank "scikitplot.corpus.fuse_by_rank") | Combine leg results by weighted reciprocal rank fusion. |
 
-## Retrieval Execution Plan[#](#retrieval-execution-plan "Link to this heading")
+## Retrieval Execution Plan
 
 |  |  |
 | --- | --- |
@@ -817,7 +813,7 @@ Class inheritance
 | [`StageOutcome`](../modules/generated/scikitplot.corpus.StageOutcome.html#scikitplot.corpus.StageOutcome "scikitplot.corpus.StageOutcome") | How one stage fared. |
 | [`StageStatus`](../modules/generated/scikitplot.corpus.StageStatus.html#scikitplot.corpus.StageStatus "scikitplot.corpus.StageStatus") | Outcome of one stage. |
 
-## Corrective Retrieval[#](#corrective-retrieval "Link to this heading")
+## Corrective Retrieval
 
 |  |  |
 | --- | --- |
@@ -829,7 +825,7 @@ Class inheritance
 | [`GradeResult`](../modules/generated/scikitplot.corpus.GradeResult.html#scikitplot.corpus.GradeResult "scikitplot.corpus.GradeResult") | One grader's judgement of one round. |
 | [`TermCoverageGrader`](../modules/generated/scikitplot.corpus.TermCoverageGrader.html#scikitplot.corpus.TermCoverageGrader "scikitplot.corpus.TermCoverageGrader") | Grade hits by the share of the query's words their text contains. |
 
-## Runtime Policy[#](#runtime-policy "Link to this heading")
+## Runtime Policy
 
 |  |  |
 | --- | --- |
@@ -840,7 +836,7 @@ Class inheritance
 | [`CorpusPolicyBundle`](../modules/generated/scikitplot.corpus.CorpusPolicyBundle.html#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus.CorpusPolicyBundle") | Typed composition of the independent Corpus policy dimensions. |
 | [`corpus_policy_bundle`](../modules/generated/scikitplot.corpus.corpus_policy_bundle.html#scikitplot.corpus.corpus_policy_bundle "scikitplot.corpus.corpus_policy_bundle") | Resolve a policy bundle object, named preset, or mapping. |
 
-## Optional Backend Policy[#](#optional-backend-policy "Link to this heading")
+## Optional Backend Policy
 
 |  |  |
 | --- | --- |
@@ -852,7 +848,7 @@ Class inheritance
 | [`BackendStatus`](../modules/generated/scikitplot.corpus.BackendStatus.html#scikitplot.corpus.BackendStatus "scikitplot.corpus.BackendStatus") | Outcome of one ordered backend operation. |
 | [`backend_policy`](../modules/generated/scikitplot.corpus.backend_policy.html#scikitplot.corpus.backend_policy "scikitplot.corpus.backend_policy") | Resolve an object, named preset or mapping without hidden global state. |
 | [`plan_backend_chain`](../modules/generated/scikitplot.corpus.plan_backend_chain.html#scikitplot.corpus.plan_backend_chain "scikitplot.corpus.plan_backend_chain") | Resolve backend order/readiness without executing a backend. |
-| [`run_backend_chain`](../modules/generated/scikitplot.corpus.run_backend_chain.html#scikitplot.corpus.run_backend_chain "scikitplot.corpus.run_backend_chain") | Try **candidates** in order and return a structured outcome. |
+| [`run_backend_chain`](../modules/generated/scikitplot.corpus.run_backend_chain.html#scikitplot.corpus.run_backend_chain "scikitplot.corpus.run_backend_chain") | Try *candidates* in order and return a structured outcome. |
 | [`ASRBackend`](../modules/generated/scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus.ASRBackend") | User-defined ASR backend adapter. |
 | [`ASRRequest`](../modules/generated/scikitplot.corpus.ASRRequest.html#scikitplot.corpus.ASRRequest "scikitplot.corpus.ASRRequest") | Stable immutable request passed to user-provided ASR backends. |
 | [`WHISPER_MODELS`](../modules/generated/scikitplot.corpus.WHISPER_MODELS.html#scikitplot.corpus.WHISPER_MODELS "scikitplot.corpus.WHISPER_MODELS") | Built-in immutable sequence. |
@@ -860,13 +856,13 @@ Class inheritance
 | [`plan_whisper_backends`](../modules/generated/scikitplot.corpus.plan_whisper_backends.html#scikitplot.corpus.plan_whisper_backends "scikitplot.corpus.plan_whisper_backends") | Plan the exact ASR chain without importing/loading/running a model. |
 | [`transcribe_whisper`](../modules/generated/scikitplot.corpus.transcribe_whisper.html#scikitplot.corpus.transcribe_whisper "scikitplot.corpus.transcribe_whisper") | Transcribe media with a shared, policy-driven ASR backend chain. |
 
-## Samples for Corpus Usage[#](#samples-for-corpus-usage "Link to this heading")
+## Samples for Corpus Usage
 
 |  |  |
 | --- | --- |
 | [`HAMLET_TEXT`](../modules/generated/scikitplot.corpus.HAMLET_TEXT.html#scikitplot.corpus.HAMLET_TEXT "scikitplot.corpus.HAMLET_TEXT") | str(object='') -> str str(bytes\_or\_buffer[, encoding[, errors]]) -> str |
 
-## Schema[#](#schema "Link to this heading")
+## Schema
 
 |  |  |
 | --- | --- |
@@ -876,14 +872,14 @@ Class inheritance
 | [`SourceType`](../modules/generated/scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") | Semantic label for the kind of source from which a document was read. |
 | [`MatchMode`](../modules/generated/scikitplot.corpus.MatchMode.html#scikitplot.corpus.MatchMode "scikitplot.corpus.MatchMode") | Search mode for intertextual matching queries against a corpus index. |
 | [`Modality`](../modules/generated/scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus.Modality") | Primary content modality of a [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"). |
-| [`ErrorPolicy`](../modules/generated/scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus.ErrorPolicy") | Per-document error handling **behaviour** for [`PipelineGuard`](../modules/generated/scikitplot.corpus.PipelineGuard.html#scikitplot.corpus.PipelineGuard "scikitplot.corpus.PipelineGuard"). |
+| [`ErrorPolicy`](../modules/generated/scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus.ErrorPolicy") | Per-document error handling *behaviour* for [`PipelineGuard`](../modules/generated/scikitplot.corpus.PipelineGuard.html#scikitplot.corpus.PipelineGuard "scikitplot.corpus.PipelineGuard"). |
 | [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") | Canonical representation of a single text chunk in a processed corpus. |
 | [`documents_to_pandas`](../modules/generated/scikitplot.corpus.documents_to_pandas.html#scikitplot.corpus.documents_to_pandas "scikitplot.corpus.documents_to_pandas") | Convert a list of [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") instances to a `pandas.DataFrame`. |
 | [`documents_to_polars`](../modules/generated/scikitplot.corpus.documents_to_polars.html#scikitplot.corpus.documents_to_polars "scikitplot.corpus.documents_to_polars") | Convert a list of [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") instances to a `polars.DataFrame`. |
 
-## Similarity Backend[#](#similarity-backend "Link to this heading")
+## Similarity Backend
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of LevenshteinRanker, PairwiseRanker](../_images/inheritance-2fb6b57679702c976d5da45ba56f7784432b49ce.png)
 
@@ -909,7 +905,7 @@ Class inheritance
 | [`make_levenshtein_ranker`](../modules/generated/scikitplot.corpus.make_levenshtein_ranker.html#scikitplot.corpus.make_levenshtein_ranker "scikitplot.corpus.make_levenshtein_ranker") | Make a [`CustomRetrievalIndex`](../modules/generated/scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") ranker by Levenshtein similarity. |
 | [`make_pairwise_ranker`](../modules/generated/scikitplot.corpus.make_pairwise_ranker.html#scikitplot.corpus.make_pairwise_ranker "scikitplot.corpus.make_pairwise_ranker") | Make a [`CustomRetrievalIndex`](../modules/generated/scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") ranker from a pairwise function. |
 
-## Source[#](#source "Link to this heading")
+## Source
 
 |  |  |
 | --- | --- |
@@ -917,9 +913,9 @@ Class inheritance
 | [`SourceEntry`](../modules/generated/scikitplot.corpus.SourceEntry.html#scikitplot.corpus.SourceEntry "scikitplot.corpus.SourceEntry") | A single resolved source entry yielded by [`CorpusSource.iter_entries`](../modules/generated/scikitplot.corpus.CorpusSource.html#scikitplot.corpus.CorpusSource.iter_entries "scikitplot.corpus.CorpusSource.iter_entries"). |
 | [`SourceKind`](../modules/generated/scikitplot.corpus.SourceKind.html#scikitplot.corpus.SourceKind "scikitplot.corpus.SourceKind") | Discriminant for the kind of source an entry represents. |
 
-## Storage[#](#storage "Link to this heading")
+## Storage
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of InMemoryStorage, SQLiteStorage](../_images/inheritance-6c5f42ec69659a0a6e627f0b96450654f9800102.png)
 
@@ -938,7 +934,7 @@ Class inheritance
 | [`StorageBase`](../modules/generated/scikitplot.corpus.StorageBase.html#scikitplot.corpus.StorageBase "scikitplot.corpus.StorageBase") | Abstract base class for all corpus storage backends. |
 | [`StorageQuery`](../modules/generated/scikitplot.corpus.StorageQuery.html#scikitplot.corpus.StorageQuery "scikitplot.corpus.StorageQuery") | Query parameters for [`StorageBase.query`](../modules/generated/scikitplot.corpus.StorageBase.html#scikitplot.corpus.StorageBase.query "scikitplot.corpus.StorageBase.query"). |
 
-## Type Contracts[#](#type-contracts "Link to this heading")
+## Type Contracts
 
 |  |  |
 | --- | --- |
@@ -979,7 +975,7 @@ Class inheritance
 | [`PreprocessingTrace`](../modules/generated/scikitplot.corpus.PreprocessingTrace.html#scikitplot.corpus.PreprocessingTrace "scikitplot.corpus.PreprocessingTrace") | Ordered audit trail of all preprocessing transformations. |
 | [`MultilangChunkMeta`](../modules/generated/scikitplot.corpus.MultilangChunkMeta.html#scikitplot.corpus.MultilangChunkMeta "scikitplot.corpus.MultilangChunkMeta") | Per-chunk multilang analysis bundle — stored in `chunk.metadata`. |
 
-## URL Handler[#](#url-handler "Link to this heading")
+## URL Handler
 
 |  |  |
 | --- | --- |

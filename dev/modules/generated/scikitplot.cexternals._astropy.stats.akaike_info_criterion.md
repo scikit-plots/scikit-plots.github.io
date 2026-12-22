@@ -1,6 +1,6 @@
-# akaike\_info\_criterion[#](#akaike-info-criterion "Link to this heading")
+# akaike\_info\_criterion
 
-scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(**log\_likelihood**, **n\_params**, **n\_samples**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/info_theory.py#L218)[#](#scikitplot.cexternals._astropy.stats.akaike_info_criterion "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L218)
 :   Computes the Akaike Information Criterion (AIC).
 
     Like the Bayesian Information Criterion, the AIC is a measure of
@@ -37,30 +37,30 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(**log\_likelihood*
     For detailed explanations see [[1]](#r56c92aff02b4-1)-[[6]](#r56c92aff02b4-6).
 
     Parameters:
-    :   ****log\_likelihood****float
+    :   **log\_likelihood**float
         :   Logarithm of the likelihood function of the model evaluated at the
             point of maxima (with respect to the parameter space).
 
-        ****n\_params****int
+        **n\_params**int
         :   Number of free parameters of the model, i.e., dimension of the
             parameter space.
 
-        ****n\_samples****int
+        **n\_samples**int
         :   Number of observations.
 
     Returns:
-    :   ****aic****float
+    :   **aic**float
         :   Akaike Information Criterion.
 
     Parameters:
-    :   * ****log\_likelihood**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****n\_params**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****n\_samples**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **log\_likelihood** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **n\_params** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **n\_samples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    References
+    **References**
 
     [1]
     ([1](#id1),[2](#id2))
@@ -95,9 +95,7 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(**log\_likelihood*
     Liddle, A. R. How many cosmological parameters? 2008.
     <<https://arxiv.org/pdf/astro-ph/0401198v3.pdf>>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     The following example was originally presented in [[2]](#r56c92aff02b4-2). Basically, two
     models are being compared. One with six parameters (model 1) and another
@@ -120,5 +118,3 @@ scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(**log\_likelihood*
 
     Therefore, we can strongly support the model 1 with the advantage that
     it has more free parameters.
-
-    Go BackOpen In Tab

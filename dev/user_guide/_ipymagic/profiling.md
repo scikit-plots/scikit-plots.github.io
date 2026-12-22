@@ -1,4 +1,4 @@
-# Profiling[#](#profiling "Link to this heading")
+# Profiling
 
 `%scikitplot_profile` runs a statement, `%%scikitplot_profile` a cell,
 under `cProfile` and shows the functions that took the time:
@@ -31,7 +31,7 @@ Only one profiler can record a process: when another one is active (an
 outer profile, `python -m cProfile`, a profiling IDE) the magic refuses
 instead of silently stopping it.
 
-## snakeviz[#](#snakeviz "Link to this heading")
+## snakeviz
 
 `--snakeviz` starts [snakeviz](https://jiffyclub.github.io/snakeviz/) on
 127.0.0.1 (never on every network interface) and shows it in the notebook.

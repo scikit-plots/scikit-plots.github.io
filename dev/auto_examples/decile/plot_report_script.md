@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decile-plot-report-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_report with examples[#](#plot-report-with-examples "Link to this heading")
+# plot\_report with examples
 
 An example showing the [`report`](../../modules/generated/scikitplot.decile.kds.report.html#scikitplot.decile.kds.report "scikitplot.decile.kds.report") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -102,7 +102,7 @@ LABELS INFO:
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 3.704 seconds)
+**Total running time of the script:** (0 minutes 3.704 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_report_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_report_script.ipynb)
 
@@ -112,7 +112,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_report_script.zip`](../../_downloads/660940c67aa3b551950587a81f35e8ca/plot_report_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cumulative_gain_script_thumb.png)
 

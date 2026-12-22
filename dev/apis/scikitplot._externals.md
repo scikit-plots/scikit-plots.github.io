@@ -1,44 +1,44 @@
-# scikitplot.\_externals[#](#module-scikitplot._externals "Link to this heading")
+# scikitplot.\_externals
 
 Externals.
 
-****User guide.**** See the [Externals (experimental)](../user_guide/_externals/index.html#externals-index) section for further details.
+**User guide.** See the [Externals (experimental)](../user_guide/_externals/index.html#externals-index) section for further details.
 
-## Sphinx Extensions[#](#module-scikitplot._externals._sphinx_ext "Link to this heading")
+## Sphinx Extensions
 
-### scikitplot.\_externals.\_sphinx\_ext[#](#scikitplot-externals-sphinx-ext "Link to this heading")
+### scikitplot.\_externals.\_sphinx\_ext
 
 Private namespace for vendored Sphinx extensions.
 
-All child submodules are loaded ****lazily****: importing this package does
+All child submodules are loaded **lazily**: importing this package does
 not pull in Sphinx, BeautifulSoup, markdownify, or any other heavy
 dependency. Only the specific submodule that is accessed at runtime
 triggers its own import chain.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_gallery\_grid[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_sphinx_gallery_grid/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._sphinx_gallery_grid "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_gallery\_grid[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_gallery_grid/__init__.py#L0)
 :   Theme-independent owner of the public `gallery-grid` directive.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_collection[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_sphinx_collection/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._sphinx_collection "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_collection[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_collection/__init__.py#L0)
 :   Shared filtering, grouping, browser metadata and live-control engine used
     by collection-style directives.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_core[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_core/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._sphinx_youtube_core "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_core[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_core/__init__.py#L0)
 :   Dependency-free YouTube URL grammar and player option primitives.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_gallery[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_gallery/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._sphinx_youtube_gallery "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_gallery[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_gallery/__init__.py#L0)
 :   Typed YouTube video/channel adapter that renders through `gallery-grid`.
 
-scikitplot.\_externals.\_sphinx\_ext.\_pydata\_component\_list[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_pydata_component_list/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._pydata_component_list "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_pydata\_component\_list[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_pydata_component_list/__init__.py#L0)
 :   PyData Sphinx Theme-specific owner of the public `component-list`
     inventory directive.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinxcontrib\_youtube[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_externals/_sphinx_ext/_sphinxcontrib_youtube/__init__.py#L0)[#](#scikitplot._externals._sphinx_ext._sphinxcontrib_youtube "Link to this definition")
+scikitplot.\_externals.\_sphinx\_ext.\_sphinxcontrib\_youtube[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinxcontrib_youtube/__init__.py#L0)
 :   Vendored standalone YouTube/Vimeo/PeerTube player directives used by the
     gallery adapter.
 
-Notes
+**Notes**
 
-**Stable/released use:** register extensions through the installed Scikit-plots
+*Stable/released use:* register extensions through the installed Scikit-plots
 namespace:
 
 ```
@@ -48,7 +48,7 @@ extensions = [
 
 ```
 
-**Development/test use:** a documentation checkout may expose this exact package
+*Development/test use:* a documentation checkout may expose this exact package
 tree as the standalone `_sphinx_ext` namespace. Child modules are intentionally
 written with relative imports, so their implementation is identical in both
 layouts. The documentation bootstrap must select one authority before loading
@@ -58,16 +58,15 @@ any child and must never mix the two namespaces in one Sphinx application.
 documentation projects that can switch authorities. Release the whole private
 extension stack together when this API changes.
 
-**Developers:** Add bundled extensions to `_CORE_PRIVATE_SUBMODULES`.
+*Developers:* Add bundled extensions to `_CORE_PRIVATE_SUBMODULES`.
 Known sibling extensions that are intentionally outside this replacement may
 be listed in `_OPTIONAL_PRIVATE_SUBMODULES` and are exposed only when they
 actually exist. `__all__` stays empty on purpose: star-importing a private
 extension namespace would eagerly load Sphinx-dependent children. `dir()`
 still exposes the lazy registry for introspection.
 
-Examples
+**Examples**
 
-Try it in your browser!
 ```
 >>> # Safe: no Sphinx needed yet.
 >>> import _sphinx_ext
@@ -75,18 +74,17 @@ Try it in your browser!
 ['_sphinx_collection', '_sphinx_gallery_grid']
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [Bundled Sphinx extensions (experimental)](../user_guide/_externals/_sphinx_ext/index.html#id1) section for further details.
+**User guide.** See the [Bundled Sphinx extensions (experimental)](../user_guide/_externals/_sphinx_ext/index.html#id1) section for further details.
 
-## Sphinx AI Extension[#](#module-scikitplot._externals._sphinx_ext._sphinx_ai_assistant "Link to this heading")
+## Sphinx AI Extension
 
 ✨ A Sphinx extension that adds AI-Assistant (AI-Powered) features
 to documentation pages, including one-click Markdown export,
 AI chat deep-links, MCP tool integration, and automated `llms.txt`
 generation. [[1]](#r6581310ff70c-1) [[2]](#r6581310ff70c-2) [[3]](#r6581310ff70c-3)
 
-The module has ****two distinct layers****:
+The module has **two distinct layers**:
 
 Core layer (Sphinx-free)
 :   Importable without Sphinx, BeautifulSoup, or markdownify. All
@@ -99,7 +97,7 @@ Sphinx layer
     by `setup`. They delegate to the core layer internally.
 
 All heavy optional dependencies (`sphinx`, `bs4`, `markdownify`,
-`IPython`) are imported ****lazily**** — only when a feature is actually
+`IPython`) are imported **lazily** — only when a feature is actually
 invoked. Importing this module at the top level is always safe and has
 zero side effects.
 
@@ -122,12 +120,12 @@ Public API (Sphinx extension):
 setupcallable
 :   Sphinx extension entry point.
 
-Notes
+**Notes**
 
-****Developer note**** — import discipline:
+**Developer note** — import discipline:
 
 Every import of `sphinx.*`, `bs4`, `markdownify`
-lives **inside** the function or class body that needs it, guarded by a
+lives *inside* the function or class body that needs it, guarded by a
 try/except where appropriate. Nothing is imported at module scope except
 the standard library. This keeps `import time` cost near zero and
 avoids `ImportError` at load time when optional packages are absent.
@@ -138,20 +136,20 @@ single most important thing to understand about this extension.
 
 | Representation | How it is produced | Status |
 | --- | --- | --- |
-| `page.md` | build time, from the final HTML | ****canonical**** |
-| clipboard text | run time, from the live DOM | ****convenience**** |
+| `page.md` | build time, from the final HTML | **canonical** |
+| clipboard text | run time, from the live DOM | **convenience** |
 
 `page.md` is written by [`generate_markdown_files`](../modules/generated/scikitplot._externals._sphinx_ext._sphinx_ai_assistant.generate_markdown_files.html#scikitplot._externals._sphinx_ext._sphinx_ai_assistant.generate_markdown_files "scikitplot._externals._sphinx_ext._sphinx_ai_assistant.generate_markdown_files"); the clipboard text is
 produced by the Turndown build vendored inside `_static/ai-assistant.js`.
 
-****User note.**** **Canonical** is not a claim that one is better written. It means
+**User note.** *Canonical* is not a claim that one is better written. It means
 one of them is a real file at a real URL, so anything can fetch it — a crawler,
 ChatGPT, Claude, Gemini, an MCP client, `curl`. The browser conversion exists
 only inside the tab you are looking at. That is the whole distinction, and it is
-why **View as Markdown** opens the published file instead of generating one
+why *View as Markdown* opens the published file instead of generating one
 locally: a `blob:` URL cannot be handed to anyone.
 
-****Developer note.**** Do not blur the two. If a canonical path fails, say so and
+**Developer note.** Do not blur the two. If a canonical path fails, say so and
 name the alternative; never substitute convenience output and report success.
 A reader who chose the published file and silently received a browser conversion
 has been given the wrong answer confidently, which is worse than an error.
@@ -200,8 +198,8 @@ build-finished                  ← this extension runs here, last
 
 ```
 
-****Developer note**** — why the ordering matters more than it looks. Converting
-**after** the build means every directive has already been resolved to HTML:
+**Developer note** — why the ordering matters more than it looks. Converting
+*after* the build means every directive has already been resolved to HTML:
 
 ```
 RST/MyST → custom directive → Sphinx → theme → FINAL HTML → Markdown
@@ -231,13 +229,13 @@ Structures to be recognised: `grid`, `row`, `column`, `container`,
 `tab`, `dropdown`, `card`, `youtube`, `video`, `iframe`,
 `jupyterlite`, `inheritance_diagram`, `thumbnail`.
 
-****Developer note.**** Both conversion paths must gain each rule together. If the
+**Developer note.** Both conversion paths must gain each rule together. If the
 build-time converter learns a directive and the browser Turndown rules do not,
 Copy and Ask AI start disagreeing about the same page — a divergence no user can
 see and no current test would catch. Treat their equivalence as the acceptance
 criterion, not the rules themselves.
 
-****Security notes****:
+**Security notes**:
 
 * `_safe_json_for_script` escapes `</script>` sequences to prevent
   script-injection attacks when config is serialised into an HTML page.
@@ -255,7 +253,7 @@ criterion, not the rules themselves.
 * Ollama `api_base_url` is validated to allow only `http://localhost`
   or `http://127.0.0.1` origins, preventing exfiltration to remote hosts.
 
-References
+**References**
 
 [[1](#id1)]
 
@@ -269,9 +267,7 @@ References
 
 <https://ollama.com/>
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 Sphinx Register Sphinx AI Assistant Extension in `conf.py`:
 
@@ -304,9 +300,8 @@ stats = process_html_directory(
 print(stats)  # {"generated": 42, "skipped": 3, "errors": 0}
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [Sphinx AI Assistant](../user_guide/_externals/_sphinx_ext/_sphinx_ai_assistant/index.html#id1) section for further details.
+**User guide.** See the [Sphinx AI Assistant](../user_guide/_externals/_sphinx_ext/_sphinx_ai_assistant/index.html#id1) section for further details.
 
 |  |  |
 | --- | --- |

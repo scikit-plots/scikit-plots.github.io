@@ -1,4 +1,4 @@
-# Corpus and Annoy[#](#corpus-and-annoy "Link to this heading")
+# Corpus and Annoy
 
 Use Corpus when evidence originates from real files, URLs, archives or media.
 MCP should receive retrieval-ready evidence rather than become another ingestion

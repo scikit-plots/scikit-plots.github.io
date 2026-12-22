@@ -1,6 +1,6 @@
-# SpawnedServer[#](#spawnedserver "Link to this heading")
+# SpawnedServer
 
-class scikitplot.mlflow.SpawnedServer(**\_process**, **\_command**, **\_started\_at**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_server.py#L311)[#](#scikitplot.mlflow.SpawnedServer "Link to this definition")
+class scikitplot.mlflow.SpawnedServer(*\_process*, *\_command*, *\_started\_at*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L311)
 :   Spawned MLflow server process state.
 
     Attributes:
@@ -11,17 +11,17 @@ class scikitplot.mlflow.SpawnedServer(**\_process**, **\_command**, **\_started\
         :   The command used to launch the server.
 
     Parameters:
-    :   * ****\_process**** ([**Popen**](https://docs.python.org/3/library/subprocess.html#subprocess.Popen "(in Python v3.15)"))
-        * ****\_command**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****\_started\_at**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **\_process** ([*Popen*](https://docs.python.org/3/library/subprocess.html#subprocess.Popen "(in Python v3.15)"))
+        * **\_command** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **\_started\_at** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
-    property command: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.mlflow.SpawnedServer.command "Link to this definition")
+    property command: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   The command used to launch the server.
 
-    property process: [Popen](https://docs.python.org/3/library/subprocess.html#subprocess.Popen "(in Python v3.15)")[#](#scikitplot.mlflow.SpawnedServer.process "Link to this definition")
+    property process: [Popen](https://docs.python.org/3/library/subprocess.html#subprocess.Popen "(in Python v3.15)")
     :   The underlying server process.
 
-    read\_all\_output()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_server.py#L343)[#](#scikitplot.mlflow.SpawnedServer.read_all_output "Link to this definition")
+    read\_all\_output()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L343)
     :   Read all remaining captured stdout (best-effort).
 
         Returns:
@@ -31,10 +31,10 @@ class scikitplot.mlflow.SpawnedServer(**\_process**, **\_command**, **\_started\
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    property started\_at: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[#](#scikitplot.mlflow.SpawnedServer.started_at "Link to this definition")
+    property started\_at: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
     :   Timestamp (time.time()) when the server was started.
 
-    terminate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_server.py#L359)[#](#scikitplot.mlflow.SpawnedServer.terminate "Link to this definition")
+    terminate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L359)
     :   Terminate the spawned process deterministically.
 
         Returns:
@@ -43,7 +43,7 @@ class scikitplot.mlflow.SpawnedServer(**\_process**, **\_command**, **\_started\
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Cross-platform strict teardown:
         - POSIX: terminates the whole process group (start\_new\_session=True).

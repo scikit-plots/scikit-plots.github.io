@@ -1,6 +1,6 @@
-# Recently Deprecated[#](#recently-deprecated "Link to this heading")
+# Recently Deprecated
 
-To be removed in 0.5
+**To be removed in 0.5**
 
 |  |  |
 | --- | --- |

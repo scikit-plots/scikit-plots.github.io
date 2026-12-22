@@ -1,6 +1,6 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
-## Installation[#](#installation "Link to this heading")
+## Installation
 
 Rank-BM25 is included in the full `scikit-plots` distribution. It is also
 shipped as the project-maintained partial distribution

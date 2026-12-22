@@ -2,12 +2,12 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-cli-usage-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt on the Command Line: Single Commands and Edge Cases[#](#cleanprompt-on-the-command-line-single-commands-and-edge-cases "Link to this heading")
+# Cleanprompt on the Command Line: Single Commands and Edge Cases
 
-A reference for the command line, organised as **the ordinary form first, then
-the things that bite**. The second half is the longer one, because the failures
+A reference for the command line, organised as *the ordinary form first, then
+the things that bite*. The second half is the longer one, because the failures
 a redaction tool can have at the shell are not evenly distributed: almost all
-of them are about ****how the text gets in****.
+of them are about **how the text gets in**.
 
 The command line is reachable three ways, all the same code:
 
@@ -110,9 +110,9 @@ def run(
 
 ```
 
-## Part one — the ordinary forms[#](#part-one-the-ordinary-forms "Link to this heading")
+## Part one — the ordinary forms
 
-### 1. The four ways to give it text[#](#the-four-ways-to-give-it-text "Link to this heading")
+### 1. The four ways to give it text
 
 One command, four input routes. They exist because a shell is not a good
 place to type a paragraph, and most of the edge cases later in this example
@@ -123,7 +123,7 @@ PROMPT = "Mail ada@example.com about the outage on 192.0.2.10."
 
 ```
 
-****As an argument.**** Fine for short text. Quote it.
+**As an argument.** Fine for short text. Quote it.
 
 ```
 run("encode", "--quiet", "--vault-mode", "overwrite", PROMPT)
@@ -138,7 +138,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-****From a file****, with `--in`. No quoting rules apply at all.
+**From a file**, with `--in`. No quoting rules apply at all.
 
 ```
 source = _HOME / "prompt.txt"
@@ -156,7 +156,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-****From standard input****, with `--in -` or by omitting the text. This is
+**From standard input**, with `--in -` or by omitting the text. This is
 the route a pipeline uses.
 
 ```
@@ -172,7 +172,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-****From a heredoc****, which is standard input with the shell’s quoting turned
+**From a heredoc**, which is standard input with the shell’s quoting turned
 off entirely. This is the answer to “how do I paste a paragraph”:
 
 ```
@@ -206,10 +206,10 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### 2. Where the output goes[#](#where-the-output-goes "Link to this heading")
+### 2. Where the output goes
 
-The prompt goes to ****standard output****; every report, warning and summary
-goes to ****standard error****. That split is the whole reason the command is
+The prompt goes to **standard output**; every report, warning and summary
+goes to **standard error**. That split is the whole reason the command is
 usable in a pipeline: `-q` silences the summary, and stdout carries nothing
 but the text to paste.
 
@@ -256,7 +256,7 @@ file written: Mail [EMAIL-1] about the outage on [IPV4-1].
 
 ```
 
-### 3. The commands, and when to reach for each[#](#the-commands-and-when-to-reach-for-each "Link to this heading")
+### 3. The commands, and when to reach for each
 
 `encode` and `decode` are the pair. The rest answer other questions.
 
@@ -279,7 +279,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-`inspect` is a dry run: it reports what **would** be removed and writes
+`inspect` is a dry run: it reports what *would* be removed and writes
 nothing at all — no vault, no output file. Use it before trusting a policy.
 
 ```
@@ -331,7 +331,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-`doctor` reports what is active ****and what is blind****. A redaction tool
+`doctor` reports what is active **and what is blind**. A redaction tool
 that finds nothing looks exactly like a clean bill of health, so this command
 exists to make the difference visible.
 
@@ -354,9 +354,9 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## Part two — the edge cases[#](#part-two-the-edge-cases "Link to this heading")
+## Part two — the edge cases
 
-### 4. The shell eats the text before the program sees it[#](#the-shell-eats-the-text-before-the-program-sees-it "Link to this heading")
+### 4. The shell eats the text before the program sees it
 
 The most common first failure, and it is not this program’s error message:
 
@@ -400,7 +400,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### 5. Text that starts with a dash[#](#text-that-starts-with-a-dash "Link to this heading")
+### 5. Text that starts with a dash
 
 A value beginning with `-` looks like an option. `--` ends the options
 and everything after it is text — the POSIX convention, honoured identically
@@ -441,7 +441,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-Only the ****first**** `--` is consumed, so a literal `--` inside the text
+Only the **first** `--` is consumed, so a literal `--` inside the text
 survives, and text that is exactly `--` is passed through.
 
 ```
@@ -461,8 +461,8 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-The one place the two frontends still differ is a dash-leading ****option
-value**** given in separated form. Use the attached spelling, which both
+The one place the two frontends still differ is a dash-leading **option
+value** given in separated form. Use the attached spelling, which both
 accept:
 
 ```
@@ -497,10 +497,10 @@ argparse  separated --hide: exit 2
 
 ```
 
-### 6. A mistyped option must not become your prompt[#](#a-mistyped-option-must-not-become-your-prompt "Link to this heading")
+### 6. A mistyped option must not become your prompt
 
 This is the failure mode worth being strict about. If a mistyped flag were
-accepted as text, the tool would quietly redact the flag and send the **real**
+accepted as text, the tool would quietly redact the flag and send the *real*
 prompt — which is still sitting in the next argument — to the model. Both
 frontends refuse with status `2`.
 
@@ -521,7 +521,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 ```
 
 Abbreviations are refused for the same reason. `--form` is an unambiguous
-prefix of `--format` **today**; it stops being one the day an option called
+prefix of `--format` *today*; it stops being one the day an option called
 `--formal` is added, and a script that worked for a year then breaks on an
 upgrade it never used.
 
@@ -547,7 +547,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### 7. Both frontends read the same command line[#](#both-frontends-read-the-same-command-line "Link to this heading")
+### 7. Both frontends read the same command line
 
 A divergence here is a bug, not a preference. The check is mechanical.
 
@@ -597,7 +597,7 @@ agree  argparse=0 click=0  -V
 
 ```
 
-### 8. Pipes, and a reader that leaves early[#](#pipes-and-a-reader-that-leaves-early "Link to this heading")
+### 8. Pipes, and a reader that leaves early
 
 `| head` closes the pipe as soon as it has what it wants. That is not an
 error this program can act on, so it exits quietly with the conventional
@@ -631,9 +631,9 @@ writer status: 0
 
 ```
 
-### 9. Degenerate input[#](#degenerate-input "Link to this heading")
+### 9. Degenerate input
 
-Empty text, whitespace, and a text that is **already** redacted. None of these
+Empty text, whitespace, and a text that is *already* redacted. None of these
 is an error; all of them have to behave predictably.
 
 The third is invariant `I6`, idempotence: running `encode` on its own
@@ -668,7 +668,7 @@ idempotent: True
 
 ```
 
-### 10. A value at the end of a sentence[#](#a-value-at-the-end-of-a-sentence "Link to this heading")
+### 10. A value at the end of a sentence
 
 Worth its own case because it was a real defect twice, in opposite
 directions: a sentence-final IP address was not detected at all, and a URL
@@ -708,14 +708,14 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### 11. `decode` when the model did not return the label you issued[#](#decode-when-the-model-did-not-return-the-label-you-issued "Link to this heading")
+### 11. `decode` when the model did not return the label you issued
 
 Between `encode` and `decode` the text passes through a language model,
 and a model rewrites tokens: it lower-cases the label, swaps the hyphen for
 an underscore or a space, escapes the brackets for Markdown, or wraps it
 across a line.
 
-`decode` accepts that bounded set and ****reports every repair****. It does
+`decode` accepts that bounded set and **reports every repair**. It does
 not accept an invented label, and ordinary prose like `[note 2]` is
 returned untouched.
 
@@ -760,7 +760,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### 12. Cleanup[#](#cleanup "Link to this heading")
+### 12. Cleanup
 
 ```
 run("forget", "--force")
@@ -783,7 +783,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: reference](../../_tags/purpose-reference.html)
 
-****Total running time of the script:**** (0 minutes 31.369 seconds)
+**Total running time of the script:** (0 minutes 31.369 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_cli_usage_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_cli_usage_script.ipynb)
 
@@ -793,7 +793,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_cli_usage_script.zip`](../../_downloads/c82438e881d86de92c96ca61d7f9703a/plot_cleanprompt_cli_usage_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_basics_script_thumb.png)
 

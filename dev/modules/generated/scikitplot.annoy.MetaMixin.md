@@ -1,6 +1,6 @@
-# MetaMixin[#](#metamixin "Link to this heading")
+# MetaMixin
 
-class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L142)[#](#scikitplot.annoy.MetaMixin "Link to this definition")
+class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L142)
 :   Mixin that exports and restores index metadata.
 
     The concrete class (or its backend) must implement:
@@ -16,35 +16,35 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
     * `_META_SCHEMA_VERSION` (int)
 
-    Notes
+    **Notes**
 
     `from_metadata(..., load=True)` optionally `load`s the on-disk index when
     the `params` mapping contains `on_disk_path`. This is a deterministic
     behavior controlled only by explicit fields.
 
-    classmethod from\_json(**path**, **\***, **load=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L449)[#](#scikitplot.annoy.MetaMixin.from_json "Link to this definition")
+    classmethod from\_json(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L449)
     :   Load metadata from JSON and construct an index.
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****load**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **load** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [**Self**](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
+        :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod from\_metadata(**metadata**, **\***, **load=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L271)[#](#scikitplot.annoy.MetaMixin.from_metadata "Link to this definition")
+    classmethod from\_metadata(*metadata*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L271)
     :   Construct an index from a metadata payload.
 
         Parameters:
-        :   ****metadata****Mapping[str, any]
+        :   **metadata**Mapping[str, any]
             :   Payload as produced by [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata").
 
-            ****load****bool, default=True
+            **load**bool, default=True
             :   If True and `params['on_disk_path']` is present, attempt to load the
                 index into the returned object via backend `load`.
 
         Returns:
-        :   ****index****Self
+        :   **index**Self
             :   Newly constructed index.
 
         Raises:
@@ -61,11 +61,11 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
             :   If backend `set_params`/`load` are missing when required.
 
         Parameters:
-        :   * ****metadata**** ([**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **any****]**)
-            * ****load**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **metadata** ([*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *any**]*)
+            * **load** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [**Self**](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
+        :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
         > **See also**
         > [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata")
@@ -76,33 +76,33 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`from_yaml`](#scikitplot.annoy.MetaMixin.from_yaml "scikitplot.annoy.MetaMixin.from_yaml")
 
-    classmethod from\_yaml(**path**, **\***, **load=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L483)[#](#scikitplot.annoy.MetaMixin.from_yaml "Link to this definition")
+    classmethod from\_yaml(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L483)
     :   Load metadata from YAML and construct an index (requires PyYAML).
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****load**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **load** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [**Self**](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
+        :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    to\_json(**path=None**, **\***, **indent=2**, **sort\_keys=True**, **ensure\_ascii=False**, **include\_info=True**, **strict=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L400)[#](#scikitplot.annoy.MetaMixin.to_json "Link to this definition")
+    to\_json(*path=None*, *\**, *indent=2*, *sort\_keys=True*, *ensure\_ascii=False*, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L400)
     :   Serialize [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata") to JSON.
 
         Parameters:
-        :   ****path****
+        :   **path**
             :   If provided, write the JSON to this path atomically.
 
-            ****indent****
+            **indent**
             :   Indentation level passed to [`json.dumps`](https://docs.python.org/3/library/json.html#json.dumps "(in Python v3.15)").
 
-            ****sort\_keys****
+            **sort\_keys**
             :   If True, sort keys for stable output.
 
-            ****ensure\_ascii****
+            **ensure\_ascii**
             :   If True, escape non-ASCII characters.
 
-            ****include\_info, strict****
+            **include\_info, strict**
             :   Forwarded to [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata").
 
         Returns:
@@ -114,12 +114,12 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
             :   If the exported metadata contains non-JSON-serializable values.
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****indent**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****sort\_keys**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****ensure\_ascii**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****include\_info**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **indent** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **sort\_keys** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **ensure\_ascii** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **include\_info** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
@@ -130,14 +130,14 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata")
 
-    to\_metadata(**\***, **include\_info=True**, **strict=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L168)[#](#scikitplot.annoy.MetaMixin.to_metadata "Link to this definition")
+    to\_metadata(*\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L168)
     :   Export a serializable metadata payload.
 
         Parameters:
-        :   ****include\_info****
+        :   **include\_info**
             :   If True, include an `info()` mapping when available.
 
-            ****strict****
+            **strict**
             :   If True, failures in optional `info()` propagation raise.
 
         Returns:
@@ -159,11 +159,11 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
             :   If a persistence knob (e.g., `pickle_mode`) is not JSON/YAML-serializable.
 
         Parameters:
-        :   * ****include\_info**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **include\_info** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   **IndexMetadata**
+        :   *IndexMetadata*
 
         > **See also**
         > [`to_json`](#scikitplot.annoy.MetaMixin.to_json "scikitplot.annoy.MetaMixin.to_json")
@@ -171,13 +171,13 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`to_yaml`](#scikitplot.annoy.MetaMixin.to_yaml "scikitplot.annoy.MetaMixin.to_yaml")
 
-    to\_yaml(**path=None**, **\***, **include\_info=True**, **strict=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_mixins/_meta.py#L462)[#](#scikitplot.annoy.MetaMixin.to_yaml "Link to this definition")
+    to\_yaml(*path=None*, *\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L462)
     :   Serialize [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata") to YAML (requires PyYAML).
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****include\_info**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **include\_info** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")

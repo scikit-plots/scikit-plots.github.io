@@ -1,4 +1,4 @@
-# My tags: level: intermediate[#](#my-tags-level-intermediate "Link to this heading")
+# My tags: level: intermediate
 
 With this tag
 

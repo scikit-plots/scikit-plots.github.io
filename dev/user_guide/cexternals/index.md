@@ -1,4 +1,4 @@
-# C-Externals (experimental)[#](#c-externals-experimental "Link to this heading")
+# C-Externals (experimental)
 
 **Nearest Neighbor**
 
@@ -16,16 +16,20 @@
   * [See also](_annoy/index.html#see-also)
   * [References](_annoy/index.html#references)
   * [Glossary](_annoy/index.html#glossary)
+
 **astropy stats**
 
 * [Astropy (experimental)](_astropy/index.html)
+
 **Fortran to Python**
 
 * [f2py (experimental)](_f2py/index.html)
+
 **NumCpp**
 
 * [NumCpp](_numcpp/index.html)
   * [Notes](_numcpp/index.html#notes)
+
 **lightnumpy**
 
 * [LightNumPy (experimental)](_lightnumpy/index.html)

@@ -1,8 +1,8 @@
-# About Us | Project[#](#about-us-project "Link to this heading")
+# About Us | Project
 
 This project was started in 2024.
 
-## Project information[#](#project-information "Link to this heading")
+## Project information
 
 * [History](history.html)
 * [Governance Process](governance.html)

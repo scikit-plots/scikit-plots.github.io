@@ -1,9 +1,7 @@
-# TemplateValidationError[#](#templatevalidationerror "Link to this heading")
+# TemplateValidationError
 
-exception scikitplot.cython.TemplateValidationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L113)[#](#scikitplot.cython.TemplateValidationError "Link to this definition")
+exception scikitplot.cython.TemplateValidationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L113)
 :   Raised when template metadata fails strict schema validation.
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.cython.TemplateValidationError.rst)[Show Source](../../_sources/modules/generated/scikitplot.cython.TemplateValidationError.rst.txt)

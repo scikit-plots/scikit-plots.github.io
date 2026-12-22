@@ -1,6 +1,6 @@
-# list\_workflows[#](#list-workflows "Link to this heading")
+# list\_workflows
 
-scikitplot.cython.list\_workflows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L808)[#](#scikitplot.cython.list_workflows "Link to this definition")
+scikitplot.cython.list\_workflows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L808)
 :   List available workflow template folders.
 
     Returns:
@@ -9,5 +9,3 @@ scikitplot.cython.list\_workflows()[[source]](https://github.com/scikit-plots/sc
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.cython.list_workflows.rst)[Show Source](../../_sources/modules/generated/scikitplot.cython.list_workflows.rst.txt)

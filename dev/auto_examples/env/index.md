@@ -1,4 +1,4 @@
-# Env[#](#env "Link to this heading")
+# Env
 
 Examples for `_env`, the environment builder behind
 `scikitplot env`: describe a Python environment once, then build the same

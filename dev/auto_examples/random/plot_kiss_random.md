@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-random-plot-kiss-random-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Enhanced KISS Random Generator - Complete Usage Examples[#](#enhanced-kiss-random-generator-complete-usage-examples "Link to this heading")
+# Enhanced KISS Random Generator - Complete Usage Examples
 
 Demonstrates all new features:
 1. Auto-detection (Kiss64Random with None, 32, or 64)
@@ -927,9 +927,9 @@ RECOMMENDED USAGE:
 
 ```
 
-****Total running time of the script:**** (0 minutes 2.504 seconds)
+**Total running time of the script:** (0 minutes 2.504 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo20.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/random/plot_kiss_random.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo20.svg)](../../lite/lab/index.html?path=auto_examples/random/plot_kiss_random.ipynb)
+[![Launch binder](../../_images/binder_badge_logo21.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/random/plot_kiss_random.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo21.svg)](../../lite/lab/index.html?path=auto_examples/random/plot_kiss_random.ipynb)
 
 [`Download Jupyter notebook: plot_kiss_random.ipynb`](../../_downloads/ce3f634011a2324c237757c468b6c928/plot_kiss_random.ipynb)
 
@@ -937,7 +937,7 @@ RECOMMENDED USAGE:
 
 [`Download zipped: plot_kiss_random.zip`](../../_downloads/f56e2644431a7e13312c23f4103d5489/plot_kiss_random.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_feature_profiling_and_lineage_thumb.png)
 

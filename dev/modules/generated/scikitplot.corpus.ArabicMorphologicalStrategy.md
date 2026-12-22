@@ -1,6 +1,6 @@
-# ArabicMorphologicalStrategy[#](#arabicmorphologicalstrategy "Link to this heading")
+# ArabicMorphologicalStrategy
 
-class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L409)[#](#scikitplot.corpus.ArabicMorphologicalStrategy "Link to this definition")
+class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L409)
 :   Arabic and Hebrew morphological segmentation strategy.
 
     Primary: camel-tools (`pip install camel-tools`) for Arabic.
@@ -11,22 +11,22 @@ class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com
     lexicon is available; otherwise whitespace split.
 
     Parameters:
-    :   ****(none)****
+    :   **(none)**
 
-    Notes
+    **Notes**
 
-    ****Developer note:**** camel-tools contains a MorphAnalyzer that also
+    **Developer note:** camel-tools contains a MorphAnalyzer that also
     covers Ottoman Turkish. Load is deferred to first [`segment`](#scikitplot.corpus.ArabicMorphologicalStrategy.segment "scikitplot.corpus.ArabicMorphologicalStrategy.segment")
     call to keep `__init__` fast.
 
-    segment(**span**, **config**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L450)[#](#scikitplot.corpus.ArabicMorphologicalStrategy.segment "Link to this definition")
-    :   Segment Arabic/Hebrew **span** morphologically.
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L450)
+    :   Segment Arabic/Hebrew *span* morphologically.
 
         Parameters:
-        :   ****span****ScriptSpan
+        :   **span**ScriptSpan
             :   Script span (Arabic or Hebrew).
 
-            ****config****WritingSystemAdapterConfig
+            **config**WritingSystemAdapterConfig
             :   Adapter configuration.
 
         Returns:
@@ -34,8 +34,8 @@ class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com
             :   Morpheme or word chunks.
 
         Parameters:
-        :   * ****span**** ([**ScriptSpan**](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
-            * ****config**** ([**WritingSystemAdapterConfig**](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
+        :   * **span** ([*ScriptSpan*](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
+            * **config** ([*WritingSystemAdapterConfig*](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]

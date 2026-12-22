@@ -1,6 +1,6 @@
-# Files, records, packs and plans[#](#files-records-packs-and-plans "Link to this heading")
+# Files, records, packs and plans
 
-A record says what its values are in its ****keys****, and a pattern cannot read a
+A record says what its values are in its **keys**, and a pattern cannot read a
 key:
 
 ```
@@ -12,10 +12,10 @@ member_id,M-00412            nothing at all, to a pattern
 
 Packs and formats are how CleanPrompt reads those keys.
 
-## Packs and formats[#](#packs-and-formats "Link to this heading")
+## Packs and formats
 
-A ****pack**** says **what to hide**: field names and their kinds, patterns with
-executed examples, code vocabulary. A ****format**** says **how a file is read** —
+A **pack** says *what to hide*: field names and their kinds, patterns with
+executed examples, code vocabulary. A **format** says *how a file is read* —
 CSV, JSON, JSON Lines, `.env`, YAML, notebooks, Python modules, Word and
 other Office documents, zip archives — and which packs `auto` gives it.
 
@@ -45,7 +45,7 @@ rule and check digit hold, and in fields such as `steuer_id`. The UK
 National Insurance number and the Turkish identity number are in
 `personal`, and the NHS number in `patient`.
 
-## A plan for a set of files[#](#a-plan-for-a-set-of-files "Link to this heading")
+## A plan for a set of files
 
 [`FluentCleanPrompt`](../../modules/generated/scikitplot.cleanprompt.FluentCleanPrompt.html#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt.FluentCleanPrompt") builds an immutable [`CleanPlan`](../../modules/generated/scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt.CleanPlan"), validated
 before any file is touched, then materializes a [`Cleaner`](../../modules/generated/scikitplot.cleanprompt.Cleaner.html#scikitplot.cleanprompt.Cleaner "scikitplot.cleanprompt.Cleaner"):
@@ -88,7 +88,7 @@ python -m scikitplot.cleanprompt batch safe-project/ --decode --out restored/
 were found, without writing a file or touching the vault.
 [`Cleaner.decode_tree`](../../modules/generated/scikitplot.cleanprompt.Cleaner.html#scikitplot.cleanprompt.Cleaner.decode_tree "scikitplot.cleanprompt.Cleaner.decode_tree") is the Python counterpart of `--decode`.
 
-### Notebooks and modules[#](#notebooks-and-modules "Link to this heading")
+### Notebooks and modules
 
 A notebook or module is rewritten in place of its values without being
 re-serialised: cell structure, ids and outputs come back byte-identical, and
@@ -97,7 +97,7 @@ hidden whether or not their role is known; `--infer-roles` is the opt-in that
 chooses role-preserving stand-ins from evidence. The gallery’s notebooks
 example shows it end to end.
 
-## Pinning a team’s configuration[#](#pinning-a-team-s-configuration "Link to this heading")
+## Pinning a team’s configuration
 
 A plan can be saved and checked. Its fingerprint hashes the resolved
 definitions, so any change to what a pack means changes the fingerprint, and a
@@ -110,7 +110,7 @@ python -m scikitplot.cleanprompt batch project/ --out safe/ --plan team.plan.jso
 
 ```
 
-## Your own pack[#](#your-own-pack "Link to this heading")
+## Your own pack
 
 ```
 # hr_pack.yaml
@@ -143,13 +143,13 @@ named `badge_id` and the same number in prose elsewhere get one label,
 `[EMPLOYEE-1]`.
 
 A custom definition gets no special trust: unknown keys are refused, its
-patterns’ examples are executed before it is used, it can only **name** a
+patterns’ examples are executed before it is used, it can only *name* a
 validator from the fixed registry, YAML is read with `safe_load`, and a file
 larger than a megabyte is refused unread. JSON needs nothing installed; YAML
 needs PyYAML and says so when it is missing. Redefining a built-in pack is an
 error unless `--replace-builtins` asks for it.
 
-### A pack file is trusted like code[#](#a-pack-file-is-trusted-like-code "Link to this heading")
+### A pack file is trusted like code
 
 Validation proves that a pattern means what its examples say. It cannot prove
 that the pattern finishes quickly on every input. Python’s [`re`](https://docs.python.org/3/library/re.html#module-re "(in Python v3.15)") engine
@@ -157,7 +157,7 @@ backtracks, so a pattern with nested repetition — `^(a+)+$`, `(x*)*`,
 `(x|xx)+` — can take time that doubles with each extra character of a
 near-match, and a single document can stall a run.
 
-****Every custom pattern is checked for those shapes when it loads.**** The check
+**Every custom pattern is checked for those shapes when it loads.** The check
 reads the pattern and reports three of them:
 
 | Finding | Example | Rewrite |
@@ -166,7 +166,7 @@ reads the pattern and reports three of them:
 | `overlapping-alternation` | `(a|ab)+` | factor the shared start, `(?:ab?)+` |
 | `adjacent-quantifiers` | `\d+\d+` | merge them, `\d{2,}` |
 
-By default it ****warns****, and the pack still loads. The warning goes to
+By default it **warns**, and the pack still loads. The warning goes to
 standard error and names the file, the pack and the pattern. It also lists
 the rewrites and the ways to proceed:
 
@@ -182,7 +182,7 @@ warning: tickets.yaml: pack tickets, pattern TICKET: nested-quantifier (high) in
 
 You decide what happens next, at the level that fits:
 
-* ****for one pattern**** — accept it in its pack, with the reason next to it.
+* **for one pattern** — accept it in its pack, with the reason next to it.
   Both keys are required, and an accepted pattern is never warned about or
   refused:
 
@@ -196,13 +196,13 @@ You decide what happens next, at the level that fits:
       risk_reason: inputs are single ticket ids, never prose
 
   ```
-* ****for one run**** — `--pattern-risk ignore` (load quietly), `warn`, or
+* **for one run** — `--pattern-risk ignore` (load quietly), `warn`, or
   `refuse` (stop before any text is read). It works on `packs`, `batch`,
   `plan`, `ask` and `mcp`;
-* ****for a team**** — `pattern_risk: refuse` saved in a plan file. A plan
+* **for a team** — `pattern_risk: refuse` saved in a plan file. A plan
   fixes every choice, so `--pattern-risk` cannot be combined with
   `--plan`;
-* ****for a machine or a CI job**** — `CLEANPROMPT_PATTERN_RISK=refuse`. It
+* **for a machine or a CI job** — `CLEANPROMPT_PATTERN_RISK=refuse`. It
   applies when neither a flag nor a plan sets the mode.
 
 `cleanprompt packs --pack-file tickets.yaml --check` lists every finding
@@ -237,7 +237,7 @@ findings, and every verdict above was checked against measured run time.
 A random-pattern fuzz found no pattern the check passes that was slow; of
 the patterns it reports, roughly a third to a half were measurably slow on
 generic near-miss inputs. The rest may be harmless, or slow only on inputs
-shaped for them. That uncertainty is why the default is **warn**.
+shaped for them. That uncertainty is why the default is *warn*.
 
 So keep treating a pack file like code you would run:
 
@@ -247,7 +247,7 @@ So keep treating a pack file like code you would run:
 * keep the `intent` and examples honest, because they are what a reviewer
   reads.
 
-### A time limit for custom patterns[#](#a-time-limit-for-custom-patterns "Link to this heading")
+### A time limit for custom patterns
 
 The check above reports shapes; it cannot stop a slow pattern once a document
 is being cleaned, because Python’s [`re`](https://docs.python.org/3/library/re.html#module-re "(in Python v3.15)") has no time limit. A time limit
@@ -260,19 +260,19 @@ python -m scikitplot.cleanprompt batch hr/ --out hr-safe/ --pack-file hr_pack.ya
 ```
 
 The limit is one budget per document, shared by every custom pattern and every
-chunk of a long file. A document that runs past it is ****not cleaned at all****,
+chunk of a long file. A document that runs past it is **not cleaned at all**,
 so nothing half-redacted is written or returned; the error names the pack and
 the kind, never the text. `batch` reports that file as refused and cleans the
 others; the MCP server and the web page fail that request and keep serving.
 
 Set it where the rest of the configuration lives:
 
-* ****for one run**** — `--pattern-timeout SECONDS` on `packs`, `batch`,
+* **for one run** — `--pattern-timeout SECONDS` on `packs`, `batch`,
   `plan`, `ask` and `mcp`;
-* ****for a team**** — `pattern_timeout: 2` in a plan file (a plan fixes every
+* **for a team** — `pattern_timeout: 2` in a plan file (a plan fixes every
   choice, so `--pattern-timeout` cannot be combined with `--plan`);
-* ****for a machine or a CI job**** — `CLEANPROMPT_PATTERN_TIMEOUT=2`;
-* ****from Python**** — `FluentCleanPrompt().pattern_timeout(2)`.
+* **for a machine or a CI job** — `CLEANPROMPT_PATTERN_TIMEOUT=2`;
+* **from Python** — `FluentCleanPrompt().pattern_timeout(2)`.
 
 It applies to custom packs only; built-in patterns keep [`re`](https://docs.python.org/3/library/re.html#module-re "(in Python v3.15)"). Without a
 custom pack there is nothing to bound and the setting is not checked. With
@@ -282,7 +282,7 @@ compile a pattern exactly as [`re`](https://docs.python.org/3/library/re.html#mo
 is never silently dropped. `doctor` reports whether the `timeout` tier is
 available.
 
-## Before sending a record to a model[#](#before-sending-a-record-to-a-model "Link to this heading")
+## Before sending a record to a model
 
 CleanPrompt can also redact documents produced by [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus")
 before they are embedded, indexed, or prompted. See [Corpus User Guide](../corpus/index.html#corpus-index) for

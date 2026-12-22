@@ -1,4 +1,4 @@
-# Sessions and facades[#](#sessions-and-facades "Link to this heading")
+# Sessions and facades
 
 `MlflowHandle` represents integration/session state. The `session`
 helpers own configuration application and cleanup so scripts can share one

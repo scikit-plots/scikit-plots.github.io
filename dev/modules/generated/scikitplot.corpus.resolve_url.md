@@ -1,13 +1,13 @@
-# resolve\_url[#](#resolve-url "Link to this heading")
+# resolve\_url
 
-scikitplot.corpus.resolve\_url(**url**, **kind=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_url_handler.py#L797)[#](#scikitplot.corpus.resolve_url "Link to this definition")
+scikitplot.corpus.resolve\_url(*url*, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L797)
 :   Resolve a provider-specific URL to a direct-download URL.
 
     Parameters:
-    :   ****url****str
+    :   **url**str
         :   Original URL.
 
-        ****kind****URLKind or None, optional
+        **kind**URLKind or None, optional
         :   Pre-computed classification. If `None`, [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url")
             is called. Default: `None`.
 
@@ -25,15 +25,14 @@ scikitplot.corpus.resolve\_url(**url**, **kind=None**)[[source]](https://github.
         :   If the URL cannot be resolved (e.g. malformed Google Drive link).
 
     Parameters:
-    :   * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kind**** ([**URLKind**](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind") **|** **None**)
+    :   * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kind** ([*URLKind*](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind") *|* *None*)
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> resolve_url("https://drive.google.com/file/d/abc123/view")
     'https://drive.google.com/uc?export=download&id=abc123'
@@ -41,4 +40,3 @@ scikitplot.corpus.resolve\_url(**url**, **kind=None**)[[source]](https://github.
     'https://raw.githubusercontent.com/user/repo/main/data.csv'
 
     ```
-    Go BackOpen In Tab

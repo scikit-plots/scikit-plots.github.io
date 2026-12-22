@@ -1,58 +1,58 @@
-# NodeKind[#](#nodekind "Link to this heading")
+# NodeKind
 
-class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L78)[#](#scikitplot.corpus.NodeKind "Link to this definition")
+class scikitplot.corpus.NodeKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L78)
 :   What a graph node represents.
 
-    Notes
+    **Notes**
 
     `chunk` is deliberately absent. `symbol` and `topic` are also absent:
     neither has a producer, and a node kind with no producer is a schema for
     data that cannot be created.
 
-    DOCUMENT = 'document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L)[#](#scikitplot.corpus.NodeKind.DOCUMENT "Link to this definition")
+    DOCUMENT = 'document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
     :   A `CorpusDocument` with no parent.
 
-    ENTITY = 'entity'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L)[#](#scikitplot.corpus.NodeKind.ENTITY "Link to this definition")
+    ENTITY = 'entity'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
     :   Reserved for G1 extraction; no producer exists yet.
 
-    HEADING = 'heading'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L)[#](#scikitplot.corpus.NodeKind.HEADING "Link to this definition")
+    HEADING = 'heading'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
     :   A heading of a source’s outline, from `metadata["heading_path"]`.
 
         One node per source and heading path, so two sections of one source with
         the same titles all the way down share a node.
 
-    SECTION = 'section'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L)[#](#scikitplot.corpus.NodeKind.SECTION "Link to this definition")
+    SECTION = 'section'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
     :   A `CorpusDocument` with `parent_doc_id` set.
 
-    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_graph.py#L)[#](#scikitplot.corpus.NodeKind.SOURCE "Link to this definition")
+    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
     :   the physical origin.
 
         Modelled as a node rather than an implicit property so `same_source` is
-        **N** edges to one node instead of an **N²** edge set over documents.
+        *N* edges to one node instead of an *N²* edge set over documents.
 
         Type:
         :   An `input_path` + `source_type` pair
 
-    capitalize(**/**)[#](#scikitplot.corpus.NodeKind.capitalize "Link to this definition")
+    capitalize(*/*)
     :   Return a capitalized version of the string.
 
         More specifically, make the first character have upper case and the rest lower
         case.
 
-    casefold(**/**)[#](#scikitplot.corpus.NodeKind.casefold "Link to this definition")
+    casefold(*/*)
     :   Return a version of the string suitable for caseless comparisons.
 
-    center(**width**, **fillchar=' '**, **/**)[#](#scikitplot.corpus.NodeKind.center "Link to this definition")
+    center(*width*, *fillchar=' '*, */*)
     :   Return a centered string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    count(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.count "Link to this definition")
+    count(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the number of non-overlapping occurrences of substring sub in
         string S[start:end]. Optional arguments start and end are
         interpreted as in slice notation.
 
-    encode(**/**, **encoding='utf-8'**, **errors='strict'**)[#](#scikitplot.corpus.NodeKind.encode "Link to this definition")
+    encode(*/*, *encoding='utf-8'*, *errors='strict'*)
     :   Encode the string using the codec registered for encoding.
 
         encoding
@@ -65,111 +65,111 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
             ‘xmlcharrefreplace’ as well as any other name registered with
             codecs.register\_error that can handle UnicodeEncodeErrors.
 
-    endswith(**suffix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.endswith "Link to this definition")
+    endswith(*suffix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S ends with the specified suffix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         suffix can also be a tuple of strings to try.
 
-    expandtabs(**/**, **tabsize=8**)[#](#scikitplot.corpus.NodeKind.expandtabs "Link to this definition")
+    expandtabs(*/*, *tabsize=8*)
     :   Return a copy where all tab characters are expanded using spaces.
 
         If tabsize is not given, a tab size of 8 characters is assumed.
 
-    find(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.find "Link to this definition")
+    find(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    format(**\*args**, **\*\*kwargs**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.format "Link to this definition")
+    format(*\*args*, *\*\*kwargs*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from args and kwargs.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    format\_map(**mapping**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.format_map "Link to this definition")
+    format\_map(*mapping*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from mapping.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    index(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.index "Link to this definition")
+    index(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    isalnum(**/**)[#](#scikitplot.corpus.NodeKind.isalnum "Link to this definition")
+    isalnum(*/*)
     :   Return True if the string is an alpha-numeric string, False otherwise.
 
         A string is alpha-numeric if all characters in the string are alpha-numeric and
         there is at least one character in the string.
 
-    isalpha(**/**)[#](#scikitplot.corpus.NodeKind.isalpha "Link to this definition")
+    isalpha(*/*)
     :   Return True if the string is an alphabetic string, False otherwise.
 
         A string is alphabetic if all characters in the string are alphabetic and there
         is at least one character in the string.
 
-    isascii(**/**)[#](#scikitplot.corpus.NodeKind.isascii "Link to this definition")
+    isascii(*/*)
     :   Return True if all characters in the string are ASCII, False otherwise.
 
         ASCII characters have code points in the range U+0000-U+007F.
         Empty string is ASCII too.
 
-    isdecimal(**/**)[#](#scikitplot.corpus.NodeKind.isdecimal "Link to this definition")
+    isdecimal(*/*)
     :   Return True if the string is a decimal string, False otherwise.
 
         A string is a decimal string if all characters in the string are decimal and
         there is at least one character in the string.
 
-    isdigit(**/**)[#](#scikitplot.corpus.NodeKind.isdigit "Link to this definition")
+    isdigit(*/*)
     :   Return True if the string is a digit string, False otherwise.
 
         A string is a digit string if all characters in the string are digits and there
         is at least one character in the string.
 
-    isidentifier(**/**)[#](#scikitplot.corpus.NodeKind.isidentifier "Link to this definition")
+    isidentifier(*/*)
     :   Return True if the string is a valid Python identifier, False otherwise.
 
         Call keyword.iskeyword(s) to test whether string s is a reserved identifier,
         such as “def” or “class”.
 
-    islower(**/**)[#](#scikitplot.corpus.NodeKind.islower "Link to this definition")
+    islower(*/*)
     :   Return True if the string is a lowercase string, False otherwise.
 
         A string is lowercase if all cased characters in the string are lowercase and
         there is at least one cased character in the string.
 
-    isnumeric(**/**)[#](#scikitplot.corpus.NodeKind.isnumeric "Link to this definition")
+    isnumeric(*/*)
     :   Return True if the string is a numeric string, False otherwise.
 
         A string is numeric if all characters in the string are numeric and there is at
         least one character in the string.
 
-    isprintable(**/**)[#](#scikitplot.corpus.NodeKind.isprintable "Link to this definition")
+    isprintable(*/*)
     :   Return True if all characters in the string are printable, False otherwise.
 
         A character is printable if repr() may use it in its output.
 
-    isspace(**/**)[#](#scikitplot.corpus.NodeKind.isspace "Link to this definition")
+    isspace(*/*)
     :   Return True if the string is a whitespace string, False otherwise.
 
         A string is whitespace if all characters in the string are whitespace and there
         is at least one character in the string.
 
-    istitle(**/**)[#](#scikitplot.corpus.NodeKind.istitle "Link to this definition")
+    istitle(*/*)
     :   Return True if the string is a title-cased string, False otherwise.
 
         In a title-cased string, upper- and title-case characters may only
         follow uncased characters and lowercase characters only cased ones.
 
-    isupper(**/**)[#](#scikitplot.corpus.NodeKind.isupper "Link to this definition")
+    isupper(*/*)
     :   Return True if the string is an uppercase string, False otherwise.
 
         A string is uppercase if all cased characters in the string are uppercase and
         there is at least one cased character in the string.
 
-    join(**iterable**, **/**)[#](#scikitplot.corpus.NodeKind.join "Link to this definition")
+    join(*iterable*, */*)
     :   Concatenate any number of strings.
 
         The string whose method is called is inserted in between each given string.
@@ -177,20 +177,20 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
 
         Example: ‘.’.join([‘ab’, ‘pq’, ‘rs’]) -> ‘ab.pq.rs’
 
-    ljust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.corpus.NodeKind.ljust "Link to this definition")
+    ljust(*width*, *fillchar=' '*, */*)
     :   Return a left-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    lower(**/**)[#](#scikitplot.corpus.NodeKind.lower "Link to this definition")
+    lower(*/*)
     :   Return a copy of the string converted to lowercase.
 
-    lstrip(**chars=None**, **/**)[#](#scikitplot.corpus.NodeKind.lstrip "Link to this definition")
+    lstrip(*chars=None*, */*)
     :   Return a copy of the string with leading whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    partition(**sep**, **/**)[#](#scikitplot.corpus.NodeKind.partition "Link to this definition")
+    partition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string. If the separator is found,
@@ -200,20 +200,20 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
         If the separator is not found, returns a 3-tuple containing the original string
         and two empty strings.
 
-    removeprefix(**prefix**, **/**)[#](#scikitplot.corpus.NodeKind.removeprefix "Link to this definition")
+    removeprefix(*prefix*, */*)
     :   Return a str with the given prefix string removed if present.
 
         If the string starts with the prefix string, return string[len(prefix):].
         Otherwise, return a copy of the original string.
 
-    removesuffix(**suffix**, **/**)[#](#scikitplot.corpus.NodeKind.removesuffix "Link to this definition")
+    removesuffix(*suffix*, */*)
     :   Return a str with the given suffix string removed if present.
 
         If the string ends with the suffix string and that suffix is not empty,
         return string[:-len(suffix)]. Otherwise, return a copy of the original
         string.
 
-    replace(**old**, **new**, **count=-1**, **/**)[#](#scikitplot.corpus.NodeKind.replace "Link to this definition")
+    replace(*old*, *new*, *count=-1*, */*)
     :   Return a copy with all occurrences of substring old replaced by new.
 
         > count
@@ -223,26 +223,26 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
         If the optional argument count is given, only the first count occurrences are
         replaced.
 
-    rfind(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.rfind "Link to this definition")
+    rfind(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    rindex(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.rindex "Link to this definition")
+    rindex(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    rjust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.corpus.NodeKind.rjust "Link to this definition")
+    rjust(*width*, *fillchar=' '*, */*)
     :   Return a right-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    rpartition(**sep**, **/**)[#](#scikitplot.corpus.NodeKind.rpartition "Link to this definition")
+    rpartition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string, starting at the end. If
@@ -252,7 +252,7 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
         If the separator is not found, returns a 3-tuple containing two empty strings
         and the original string.
 
-    rsplit(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.corpus.NodeKind.rsplit "Link to this definition")
+    rsplit(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -268,12 +268,12 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
 
         Splitting starts at the end of the string and works to the front.
 
-    rstrip(**chars=None**, **/**)[#](#scikitplot.corpus.NodeKind.rstrip "Link to this definition")
+    rstrip(*chars=None*, */*)
     :   Return a copy of the string with trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    split(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.corpus.NodeKind.split "Link to this definition")
+    split(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -293,33 +293,33 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
         delimited. With natural text that includes punctuation, consider using
         the regular expression module.
 
-    splitlines(**/**, **keepends=False**)[#](#scikitplot.corpus.NodeKind.splitlines "Link to this definition")
+    splitlines(*/*, *keepends=False*)
     :   Return a list of the lines in the string, breaking at line boundaries.
 
         Line breaks are not included in the resulting list unless keepends is given and
         true.
 
-    startswith(**prefix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.corpus.NodeKind.startswith "Link to this definition")
+    startswith(*prefix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S starts with the specified prefix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         prefix can also be a tuple of strings to try.
 
-    strip(**chars=None**, **/**)[#](#scikitplot.corpus.NodeKind.strip "Link to this definition")
+    strip(*chars=None*, */*)
     :   Return a copy of the string with leading and trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    swapcase(**/**)[#](#scikitplot.corpus.NodeKind.swapcase "Link to this definition")
+    swapcase(*/*)
     :   Convert uppercase characters to lowercase and lowercase characters to uppercase.
 
-    title(**/**)[#](#scikitplot.corpus.NodeKind.title "Link to this definition")
+    title(*/*)
     :   Return a version of the string where each word is titlecased.
 
         More specifically, words start with uppercased characters and all remaining
         cased characters have lower case.
 
-    translate(**table**, **/**)[#](#scikitplot.corpus.NodeKind.translate "Link to this definition")
+    translate(*table*, */*)
     :   Replace each character in the string using the given translation table.
 
         > table
@@ -330,10 +330,10 @@ class scikitplot.corpus.NodeKind(**\*values**)[[source]](https://github.com/scik
         dictionary or list. If this operation raises LookupError, the character is
         left untouched. Characters mapped to None are deleted.
 
-    upper(**/**)[#](#scikitplot.corpus.NodeKind.upper "Link to this definition")
+    upper(*/*)
     :   Return a copy of the string converted to uppercase.
 
-    zfill(**width**, **/**)[#](#scikitplot.corpus.NodeKind.zfill "Link to this definition")
+    zfill(*width*, */*)
     :   Pad a numeric string with zeros on the left, to fill a field of the given width.
 
         The string is never truncated.

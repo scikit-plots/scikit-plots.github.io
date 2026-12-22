@@ -1,10 +1,10 @@
-# Downloads and network boundaries[#](#downloads-and-network-boundaries "Link to this heading")
+# Downloads and network boundaries
 
 [`AnyDownloader`](../../modules/generated/scikitplot.corpus.AnyDownloader.html#scikitplot.corpus.AnyDownloader "scikitplot.corpus.AnyDownloader") is the central URL transfer router. It delegates to
 specialists for web/direct downloads, Google Drive, GitHub and YouTube while
 preserving the common [`DownloadResult`](../../modules/generated/scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult") contract.
 
-## DownloadPolicy: one transport contract[#](#downloadpolicy-one-transport-contract "Link to this heading")
+## DownloadPolicy: one transport contract
 
 [`DownloadPolicy`](../../modules/generated/scikitplot.corpus.DownloadPolicy.html#scikitplot.corpus.DownloadPolicy "scikitplot.corpus.DownloadPolicy") centralizes the settings that describe transport
 security and resource budgets. It contains no credentials, headers or output
@@ -19,7 +19,7 @@ Built-in presets keep security controls enabled:
 
 `constrained` / `ci` / `docs`
 :   Smaller timeout/byte/retry budgets for deterministic CI and documentation.
-    It does ****not**** disable TLS or SSRF protection.
+    It does **not** disable TLS or SSRF protection.
 
 `large` / `large-files`
 :   Larger byte/time budget while preserving the same security boundaries.
@@ -43,10 +43,10 @@ prevents values such as `verify_ssl="false"` from being interpreted as a
 truthy value. Explicit keyword arguments may still override a policy when the
 caller intentionally needs a per-transfer exception.
 
-## Plan dispatch without touching the network[#](#plan-dispatch-without-touching-the-network "Link to this heading")
+## Plan dispatch without touching the network
 
 Use [`AnyDownloader.plan`](../../modules/generated/scikitplot.corpus.AnyDownloader.html#scikitplot.corpus.AnyDownloader.plan "scikitplot.corpus.AnyDownloader.plan") when code, CI or a user interface needs to show
-what ****would**** happen before any transfer starts. The returned
+what **would** happen before any transfer starts. The returned
 [`DownloadPlan`](../../modules/generated/scikitplot.corpus.DownloadPlan.html#scikitplot.corpus.DownloadPlan "scikitplot.corpus.DownloadPlan") uses the same URL-classification/per-URL parameter
 resolver as the real specialist construction. Planning intentionally does not
 resolve DNS, issue HEAD/GET requests, allocate a temporary directory or import a
@@ -68,13 +68,13 @@ print(plan.github_token_configured) # True; token value is not serialized
 ```
 
 `DownloadPlan` reports whether credentials/custom headers are configured but
-never includes their values. It is a ****dispatch plan****, not a security verdict:
+never includes their values. It is a **dispatch plan**, not a security verdict:
 SSRF DNS resolution and remote content-type probing belong to execution-time
 network boundaries and are intentionally not disguised as side-effect-free
 preflight. For batch inputs, [`AnyDownloader.plan_all`](../../modules/generated/scikitplot.corpus.AnyDownloader.html#scikitplot.corpus.AnyDownloader.plan_all "scikitplot.corpus.AnyDownloader.plan_all") always returns one
 plan per URL in input order.
 
-## Builder integration[#](#builder-integration "Link to this heading")
+## Builder integration
 
 [`CorpusBuilder`](../../modules/generated/scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder") no longer owns a second direct-download implementation.
 Downloadable URLs flow through `_make_downloader()` and then through the same
@@ -114,11 +114,11 @@ precedence over ordinary builder defaults. Security-reducing values such as
 `verify_ssl=False` or `block_private_ips=False` are therefore explicit user
 choices rather than hidden fallbacks.
 
-## Security defaults[#](#security-defaults "Link to this heading")
+## Security defaults
 
 The built-in downloader layer keeps SSRF, redirect, scheme, TLS and size
-controls. [`CustomDownloader`](../../modules/generated/scikitplot.corpus.CustomDownloader.html#scikitplot.corpus.CustomDownloader "scikitplot.corpus.CustomDownloader") is intentionally a ****trusted-code escape
-hatch****: its handler can execute arbitrary Python and could make unrelated
+controls. [`CustomDownloader`](../../modules/generated/scikitplot.corpus.CustomDownloader.html#scikitplot.corpus.CustomDownloader "scikitplot.corpus.CustomDownloader") is intentionally a **trusted-code escape
+hatch**: its handler can execute arbitrary Python and could make unrelated
 network requests, so the wrapper cannot sandbox it. Instead the wrapper applies
 what it can verify independently:
 
@@ -136,14 +136,14 @@ callable as a `CustomDownloader` handler. If a private network or custom
 transport is intentionally allowed, make that decision in the custom
 downloader/policy rather than weakening the global default.
 
-## Runtime plans[#](#runtime-plans "Link to this heading")
+## Runtime plans
 
 [`RuntimePolicy`](../../modules/generated/scikitplot.corpus.RuntimePolicy.html#scikitplot.corpus.RuntimePolicy "scikitplot.corpus.RuntimePolicy") defaults to `allow_network=False`. A Fluent plan with a
 URL source therefore requires an explicit network permission at execution time.
 This is independent of backend/model download policy: allowing an input URL does
 not automatically mean an OCR/ASR/model backend may fetch assets.
 
-## Policy/legacy configuration ambiguity[#](#policy-legacy-configuration-ambiguity "Link to this heading")
+## Policy/legacy configuration ambiguity
 
 `downloader_kwargs` remains the deliberate per-build override layer.
 

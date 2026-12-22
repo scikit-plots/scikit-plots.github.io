@@ -1,4 +1,4 @@
-# State and serialization[#](#state-and-serialization "Link to this heading")
+# State and serialization
 
 The KISS objects expose explicit state and serialization helpers in addition to
 pickle support. Prefer the explicit representation when you need an auditable or

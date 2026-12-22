@@ -1,4 +1,4 @@
-# Decile and model plots[#](#decile-and-model-plots "Link to this heading")
+# Decile and model plots
 
 `decileplot` sorts observations by descending score, splits them into
 `n_deciles` groups and plots response, lift, gain and KS views of the

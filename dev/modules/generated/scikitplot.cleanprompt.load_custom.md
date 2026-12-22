@@ -1,13 +1,13 @@
-# load\_custom[#](#load-custom "Link to this heading")
+# load\_custom
 
-scikitplot.cleanprompt.load\_custom(**paths**, **pattern\_risk=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_custom.py#L141)[#](#scikitplot.cleanprompt.load_custom "Link to this definition")
+scikitplot.cleanprompt.load\_custom(*paths*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_custom.py#L141)
 :   Load user definitions from one or more files into a catalog of their own.
 
     Parameters:
-    :   ****paths****path or iterable of paths
+    :   **paths**path or iterable of paths
         :   `.yaml`, `.yml` or `.json` files.
 
-        ****pattern\_risk****{‘warn’, ‘ignore’, ‘refuse’}, optional
+        **pattern\_risk**{‘warn’, ‘ignore’, ‘refuse’}, optional
         :   What to do when a pattern has a shape that can backtrack
             catastrophically (`_pattern_risk`).
             Defaults to `CLEANPROMPT_PATTERN_RISK`, else `'warn'`. A pattern
@@ -38,13 +38,13 @@ scikitplot.cleanprompt.load\_custom(**paths**, **pattern\_risk=None**)[[source]]
             accept or silence it.
 
     Parameters:
-    :   * ****paths**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**Iterable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]**)
-        * ****pattern\_risk**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **paths** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* [*Iterable*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]*)
+        * **pattern\_risk** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Catalog**](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
+    :   [*Catalog*](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_packs_formats_script_thumb.png)
 

@@ -1,6 +1,6 @@
-# MODEL\_SIZES[#](#model-sizes "Link to this heading")
+# MODEL\_SIZES
 
-scikitplot.cleanprompt.MODEL\_SIZES = ('sm', 'md', 'lg', 'trf')[#](#scikitplot.cleanprompt.MODEL_SIZES "Link to this definition")
+scikitplot.cleanprompt.MODEL\_SIZES = ('sm', 'md', 'lg', 'trf')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

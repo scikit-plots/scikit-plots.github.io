@@ -1,4 +1,4 @@
-# scikitplot.corpus Mermaid RST diagram package[#](#scikitplot-corpus-mermaid-rst-diagram-package "Link to this heading")
+# scikitplot.corpus Mermaid RST diagram package
 
 Contents:
 

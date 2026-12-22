@@ -1,10 +1,10 @@
-# scikitplot.utils[#](#module-scikitplot.utils "Link to this heading")
+# scikitplot.utils
 
 Various utilities to help with development.
 
-****Developer guide.**** See the [Contributing Guidelines to scikit-plots](../devel/index.html#developers-guide-index) section for further details.
+**Developer guide.** See the [Contributing Guidelines to scikit-plots](../devel/index.html#developers-guide-index) section for further details.
 
-## Time Utilities[#](#module-scikitplot.utils._time "Link to this heading")
+## Time Utilities
 
 Lightweight timing context manager with [`logger`](../modules/generated/scikitplot.logger.html#module-scikitplot.logger "scikitplot.logger") support.
 
@@ -12,7 +12,7 @@ Lightweight timing context manager with [`logger`](../modules/generated/scikitpl
 | --- | --- |
 | [`_time.Timer`](../modules/generated/scikitplot.utils._time.Timer.html#scikitplot.utils._time.Timer "scikitplot.utils._time.Timer") | Lightweight ⏱ timing context manager with [`logger`](../modules/generated/scikitplot.logger.html#module-scikitplot.logger "scikitplot.logger") support. |
 
-## Path Utilities[#](#module-scikitplot.utils._path "Link to this heading")
+## Path Utilities
 
 Path and filename (File/Folder) utilities.
 

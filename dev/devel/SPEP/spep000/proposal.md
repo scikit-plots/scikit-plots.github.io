@@ -1,4 +1,4 @@
-# SPEP000: SPEP and its workflow[#](#spep000-spep-and-its-workflow "Link to this heading")
+# SPEP000: SPEP and its workflow
 
 Author:
 :   Adrin Jalali
@@ -12,12 +12,12 @@ Type:
 Created:
 :   2020-02-13
 
-## Abstract[#](#abstract "Link to this heading")
+## Abstract
 
 This SPEP specifies details related to SPEP submission, review, and acceptance
 process.
 
-## Motivation[#](#motivation "Link to this heading")
+## Motivation
 
 Without a predefined workflow, the discussions around a SPEP can be long and
 consume a lot of energy for both the author(s) and the reviewers. The lack of a
@@ -27,7 +27,7 @@ ease the process of working on a SPEP, and make it a more enjoyable and
 productive experience. This SPEP borrows the process used in PEPs and NEPs
 which means there will be no `Under Review` status.
 
-## What is a SPEP?[#](#what-is-a-spep "Link to this heading")
+## What is a SPEP?
 
 SPEP stands for Scikit-plots Enhancement Proposal, inspired from Python PEPs or
 Numpy NEPs. A SPEP is a design document providing information to the
@@ -43,7 +43,7 @@ building consensus within the community and documenting dissenting opinions.
 Because the SPEPs are maintained as text files in a versioned repository, their
 revision history is the historical record of the feature proposal.
 
-## SPEP Audience[#](#spep-audience "Link to this heading")
+## SPEP Audience
 
 The typical primary audience for SPEPs are the core developers of
 `scikit-plots` and technical committee, as well as contributors to the
@@ -51,7 +51,7 @@ project. However, these documents also serve the purpose of documenting the
 changes and decisions to help users understand the changes and why they are
 made. The SPEPs are available under [Scikit-plots enhancement proposals](https://scikit-plots.github.io/dev/devel/SEP/index.html).
 
-## SPEP Types[#](#spep-types "Link to this heading")
+## SPEP Types
 
 There are three kinds of SPEPs:
 
@@ -77,7 +77,7 @@ decision-making process and the governance document, and changes to the tools
 or environment used in scikit-plots development. Any meta-SPEP is also
 considered a Process SPEP.
 
-## SPEP Workflow[#](#spep-workflow "Link to this heading")
+## SPEP Workflow
 
 A SPEP starts with an idea, which usually is discussed in an issue or a pull
 request on the main repo before submitting a SPEP. It is generally a good idea
@@ -110,7 +110,7 @@ formatting, and other errors. Approval criteria are:
 * The title of the SPEP draft accurately describes its content.
 
 Reviewers are generally quite lenient about this initial review, expecting that
-problems will be corrected by the further reviewing process. ****Note****: Approval
+problems will be corrected by the further reviewing process. **Note**: Approval
 of the SPEP draft is no guarantee that there are no embarrassing mistakes!
 Ideally they’re avoided, but they can also be fixed later in separate PRs. Once
 approved by at least one core developer, the SPEP draft can be merged.
@@ -125,7 +125,7 @@ test of implementation. Often it makes sense for the prototype implementation
 to be made available as PR to the scikit-plots repo (making sure to
 appropriately mark the PR as a WIP).
 
-### Review and Resolution[#](#review-and-resolution "Link to this heading")
+### Review and Resolution
 
 SPEPs are discussed on the mailing list or the PRs modifying the SPEP. The
 possible paths of the status of SPEPs are as follows:
@@ -180,7 +180,7 @@ original and new SPEPs respectively.
 `Process` SPEPs may also have a status of `Active` if they are never meant
 to be completed, e.g. SPEP 1 (this SPEP).
 
-### How a SPEP becomes Accepted[#](#how-a-spep-becomes-accepted "Link to this heading")
+### How a SPEP becomes Accepted
 
 A SPEP is `Accepted` by the voting mechanism defined in the [governance model](https://scikit-plots.github.io/dev/project/governance.html). We
 need a concrete way to tell whether consensus has been reached. When you think
@@ -220,7 +220,7 @@ put back to `Draft` with additional recommendation to try again to reach
 consensus or definitely `Rejected`. Please refer to the governance doc for
 more details.
 
-### Maintenance[#](#maintenance "Link to this heading")
+### Maintenance
 
 In general, Standards track SPEPs are no longer modified after they have
 reached the `Final` state as the code and project documentation are
@@ -231,7 +231,7 @@ Process SPEPs may be updated over time to reflect changes to development
 practices and other details. The precise process followed in these cases will
 depend on the nature and purpose of the SPEP being updated.
 
-### Format and Template[#](#format-and-template "Link to this heading")
+### Format and Template
 
 SPEPs are UTF-8 encoded text files using the [reStructuredText](http://docutils.sourceforge.net/rst.html) format. Please see the [SPEP â€”
 Template and Instructions](https://github.com/scikit-plots/scikit-plots/blob/main/docs/source/devel/SPEP/template.rst)
@@ -239,7 +239,7 @@ file and the [reStructuredTextPrimer](https://www.sphinx-doc.org/en/stable/rest.
 [Sphinx](https://www.sphinx-doc.org/en/stable/) to convert SPEPs to HTML for
 viewing on the web.
 
-### Header Preamble[#](#header-preamble "Link to this heading")
+### Header Preamble
 
 Each SPEP must begin with a header preamble. The headers must appear in the
 following order. Headers marked with \* are optional. All other headers are
@@ -271,11 +271,11 @@ if the email address is included, and just
 if the address is not given. If there are multiple authors, each should be on a
 separate line.
 
-### Copyright[#](#copyright "Link to this heading")
+### Copyright
 
 This document has been placed in the public domain [[1]](#id4).
 
-### References and Footnotes[#](#references-and-footnotes "Link to this heading")
+### References and Footnotes
 
 [[1](#id3)]
 

@@ -1,52 +1,52 @@
-# LLM[#](#llm "Link to this heading")
+# LLM
 
-class scikitplot.corpus.LLM(**provider**, **model**, **\***, **client**, **max\_tokens**, **options**, **cache**, **clock**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_llm.py#L288)[#](#scikitplot.corpus.LLM "Link to this definition")
+class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, *options*, *cache*, *clock*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L288)
 :   A language model behind one call shape; made by [`make_llm`](scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm").
 
     Attributes:
-    :   ****provider****str
+    :   **provider**str
         :   `"openai"`, `"anthropic"`, `"gemini"` or `"callable"`.
 
-        ****model****str
+        **model**str
         :   Model name.
 
-        ****max\_tokens****int or None
+        **max\_tokens**int or None
         :   Output-token limit sent with every request, if any.
 
     Parameters:
-    :   * ****provider**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****model**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****client**** (**Any**)
-        * ****max\_tokens**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****options**** (**Mapping****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]**)
-        * ****cache**** (**MutableMapping** **|** **None**)
-        * ****clock**** (**Callable****[****[****]****,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
+    :   * **provider** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **model** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **client** (*Any*)
+        * **max\_tokens** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **options** (*Mapping**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]*)
+        * **cache** (*MutableMapping* *|* *None*)
+        * **clock** (*Callable**[**[**]**,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
 
     > **See also**
     > [`make_llm`](scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm")
     :   The constructor to use.
 
-    cache\_key(**prompt**, **system=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_llm.py#L361)[#](#scikitplot.corpus.LLM.cache_key "Link to this definition")
+    cache\_key(*prompt*, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L361)
     :   Return the cache key of one request (hex SHA-256).
 
         Parameters:
-        :   ****prompt****str
+        :   **prompt**str
             :   User prompt.
 
-            ****system****str or None, default=None
+            **system**str or None, default=None
             :   System instruction.
 
         Returns:
         :   str
 
         Parameters:
-        :   * ****prompt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****system**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **prompt** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **system** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         The key covers the provider, model, `max_tokens`, every option
         (unredacted, so two gateways’ headers never share an entry) and the
@@ -54,14 +54,14 @@ class scikitplot.corpus.LLM(**provider**, **model**, **\***, **client**, **max\_
         Anthropic clients do), so two endpoints serving the same model name
         never share an entry. Only the hash is stored.
 
-    complete(**prompt**, **\***, **system=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_llm.py#L403)[#](#scikitplot.corpus.LLM.complete "Link to this definition")
+    complete(*prompt*, *\**, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L403)
     :   Send one prompt and return the response.
 
         Parameters:
-        :   ****prompt****str
+        :   **prompt**str
             :   User prompt.
 
-            ****system****str or None, default=None
+            **system**str or None, default=None
             :   System instruction.
 
         Returns:
@@ -84,13 +84,13 @@ class scikitplot.corpus.LLM(**provider**, **model**, **\***, **client**, **max\_
                 network); it is not caught here.
 
         Parameters:
-        :   * ****prompt**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****system**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **prompt** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **system** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**Completion**](scikitplot.corpus.Completion.html#scikitplot.corpus.Completion "scikitplot.corpus._metrics._llm.Completion")
+        :   [*Completion*](scikitplot.corpus.Completion.html#scikitplot.corpus.Completion "scikitplot.corpus._metrics._llm.Completion")
 
-    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_llm.py#L331)[#](#scikitplot.corpus.LLM.identity "Link to this definition")
+    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L331)
     :   Return what identifies this judge model in a report.
 
         Returns:
@@ -103,7 +103,7 @@ class scikitplot.corpus.LLM(**provider**, **model**, **\***, **client**, **max\_
                 included.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    property options: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][#](#scikitplot.corpus.LLM.options "Link to this definition")
+    property options: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
     :   A copy of the extra request options.

@@ -1,4 +1,4 @@
-# [Installing scikit-plots](#id10)[#](#installing-scikit-plots "Link to this heading")
+# [Installing scikit-plots](#id10)
 
 Scikit-plots relies on [Matplotlib](http://matplotlib.org/) and
 [Scikit-learn](http://scikit-learn.org/) for plotting model results.
@@ -12,7 +12,7 @@ There are different ways to install scikit-plots:
   is the best approach for most users. It will provide a stable version
   and pre-built packages are available for most platforms.
 
-## [Installing the latest release](#id11)[#](#installing-the-latest-release "Link to this heading")
+## [Installing the latest release](#id11)
 
 ⚠️ Partially support Python 3.8 3.9 without some packages in cexternals, externals due to externals lib dep (e.g., astropy.stats, arrat-api-compat, arrat-api-extra)
 
@@ -22,9 +22,9 @@ There are different ways to install scikit-plots:
 
 ✅ This avoids dependency issues and keeps your system stable.
 
-pip
+**pip**
 
-Windows
+**Windows**
 
 Install the 64-bit version of Python 3, for instance from the
 [official website](https://www.python.org/downloads/windows/).
@@ -62,7 +62,7 @@ scikitplot --version
 
 ```
 
-Linux
+**Linux**
 
 Python 3 is usually installed by default on most Linux distributions. To
 check if you have it installed, try:
@@ -109,7 +109,7 @@ scikitplot --version
 
 ```
 
-MacOS
+**MacOS**
 
 Install Python 3 using [homebrew](https://brew.sh/) (`brew install python`)
 or by manually installing the package from the [official website](https://www.python.org/downloads/macos/).
@@ -147,7 +147,7 @@ scikitplot --version
 
 ```
 
-conda
+**conda**
 
 Install conda using the [miniforge installers](https://github.com/conda-forge/miniforge#miniforge) (no administrator permission
 required). Then run:
@@ -219,7 +219,7 @@ scikitplot --version
 
 ```
 
-(Optionally) Also available Nightly Version ****can be cause conflict**** required `New Environment`:
+(Optionally) Also available Nightly Version **can be cause conflict** required `New Environment`:
 
 ```
 ## (Optionally) Install the lost packages "Runtime dependencies"
@@ -238,7 +238,7 @@ pip install -i https://pypi.anaconda.org/scikit-plots-wheels-staging-nightly/sim
 
 ```
 
-### Setting Up Your Environment[#](#setting-up-your-environment "Link to this heading")
+### Setting Up Your Environment
 
 To manage dependencies and avoid conflicts, it is recommended to use an
 isolated environment, such as [pip venv](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
@@ -249,20 +249,20 @@ independently from other Python packages.
 For Linux users, it is advisable to avoid installing pip packages alongside
 those managed by your distribution’s package manager (e.g., apt, dnf, pacman).
 
-### Activating Your Environment[#](#activating-your-environment "Link to this heading")
+### Activating Your Environment
 
 Remember to activate your chosen environment before running any Python commands,
 especially when starting a new terminal session.
 
-### Installing Dependencies[#](#installing-dependencies "Link to this heading")
+### Installing Dependencies
 
 If you have not yet installed `NumPy` or `SciPy`, you can do so using `pip`
 or [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
-When using [pip](https://pip.pypa.io/en/stable/), ensure that **binary wheels** are used to avoid
+When using [pip](https://pip.pypa.io/en/stable/), ensure that *binary wheels* are used to avoid
 compiling from source. This is particularly important for certain configurations,
 such as running Linux on a Raspberry Pi.
 
-## [Installing A lightweight version `scikit-plots-x`](#id12)[#](#installing-a-lightweight-version-scikit-plots-x "Link to this heading")
+## [Installing A lightweight version `scikit-plots-x`](#id12)
 
 🔜🚀 [README.md](https://github.com/scikit-plots/scikit-plots#----by-----github-urls---)
 A lightweight version that is designed to be used in environments where you want to minimize the size of the package.
@@ -284,7 +284,7 @@ ways to install one:
 An extra that needs another part (`scikit-plots-mcp[corpus]`) needs that
 part named in the command too.
 
-### scikit-plots-skinny[#](#scikit-plots-skinny "Link to this heading")
+### scikit-plots-skinny
 
 * ⚠️ `scikit-plots-skinny` as base required/dependency remaining `scikit-plots-x`.
 
@@ -303,7 +303,7 @@ pip install scikit-plots-skinny
 
 ```
 
-### scikit-plots-annoy[#](#scikit-plots-annoy "Link to this heading")
+### scikit-plots-annoy
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -316,7 +316,7 @@ pip install scikit-plots-skinny scikit-plots-annoy
 
 ```
 
-### scikit-plots-cleanprompt[#](#scikit-plots-cleanprompt "Link to this heading")
+### scikit-plots-cleanprompt
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -329,7 +329,7 @@ pip install scikit-plots-skinny scikit-plots-cleanprompt
 
 ```
 
-### scikit-plots-corpus[#](#scikit-plots-corpus "Link to this heading")
+### scikit-plots-corpus
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -342,7 +342,7 @@ pip install scikit-plots-skinny scikit-plots-corpus
 
 ```
 
-### scikit-plots-cython[#](#scikit-plots-cython "Link to this heading")
+### scikit-plots-cython
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -355,7 +355,7 @@ pip install scikit-plots-skinny scikit-plots-cython
 
 ```
 
-### scikit-plots-mcp[#](#scikit-plots-mcp "Link to this heading")
+### scikit-plots-mcp
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -368,7 +368,7 @@ pip install scikit-plots-skinny scikit-plots-mcp
 
 ```
 
-### scikit-plots-mlflow[#](#scikit-plots-mlflow "Link to this heading")
+### scikit-plots-mlflow
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -381,7 +381,7 @@ pip install scikit-plots-skinny scikit-plots-mlflow
 
 ```
 
-### scikit-plots-rank-bm25[#](#scikit-plots-rank-bm25 "Link to this heading")
+### scikit-plots-rank-bm25
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -394,7 +394,7 @@ pip install scikit-plots-skinny scikit-plots-rank-bm25
 
 ```
 
-### scikit-plots-sphinx-ext[#](#scikit-plots-sphinx-ext "Link to this heading")
+### scikit-plots-sphinx-ext
 
 ```
 pip install "scikit-plots-skinny @ git+https://github.com/scikit-plots/scikit-plots.git@main#subdirectory=libs/skinny" \
@@ -407,7 +407,7 @@ pip install scikit-plots-skinny scikit-plots-sphinx-ext
 
 ```
 
-## [Dependencies](#id13)[#](#dependencies "Link to this heading")
+## [Dependencies](#id13)
 
 Mandatory dependencies should be installed automatically if you install Matplotlib using
 a package manager such as `pip` or `conda`; therefore this list is primarily for
@@ -420,6 +420,7 @@ reference and troubleshooting.
   * [Build dependencies](dependencies.html#build-dependencies)
   * [Test dependencies](dependencies.html#test-dependencies)
   * [Documentation dependencies](dependencies.html#documentation-dependencies)
+
 **Dependencies**
 
 * [Troubleshooting](troubleshooting_faq.inc.html)

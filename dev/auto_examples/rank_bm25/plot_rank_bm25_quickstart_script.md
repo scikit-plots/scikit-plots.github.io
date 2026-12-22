@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-rank-bm25-plot-rank-bm25-quickstart-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Rank-BM25 Quick Start with Stable Document IDs[#](#rank-bm25-quick-start-with-stable-document-ids "Link to this heading")
+# Rank-BM25 Quick Start with Stable Document IDs
 
 A useful lexical-search result should name the document it belongs to, not ask
 its caller to remember which list happened to occupy the same row order as the
@@ -22,7 +22,7 @@ from scikitplot.rank_bm25 import BM25Okapi
 
 ```
 
-## 1. Tokenize the corpus once[#](#tokenize-the-corpus-once "Link to this heading")
+## 1. Tokenize the corpus once
 
 BM25 consumes token sequences. Keep the same normalization policy for the
 corpus and every query; here that policy is deliberately just lowercase plus
@@ -56,7 +56,7 @@ bound document IDs: ('indexing', 'bm25', 'vectors', 'hybrid')
 
 ```
 
-## 2. Retrieve by identity[#](#retrieve-by-identity "Link to this heading")
+## 2. Retrieve by identity
 
 `get_top_ids` only considers rows containing at least one query term and
 returns identities held by the index itself.
@@ -78,7 +78,7 @@ assert hits[0][0] == "bm25"
 
 ```
 
-## 3. Unknown terms do not manufacture results[#](#unknown-terms-do-not-manufacture-results "Link to this heading")
+## 3. Unknown terms do not manufacture results
 
 A dense score vector has a zero for every non-match, but sparse retrieval has
 no reason to return arbitrary zero-score rows. A query with no indexed term
@@ -95,7 +95,7 @@ out-of-vocabulary hits: []
 
 ```
 
-## 4. Ties are deterministic[#](#ties-are-deterministic "Link to this heading")
+## 4. Ties are deterministic
 
 Equal scores preserve corpus row order. This makes repeated runs stable and
 keeps the identity path aligned with the positional path.
@@ -122,9 +122,9 @@ and persist an index. The full contracts and failure modes live in
 
 Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: tutorial](../../_tags/purpose-tutorial.html)
 
-****Total running time of the script:**** (0 minutes 0.004 seconds)
+**Total running time of the script:** (0 minutes 0.004 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo21.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_quickstart_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo21.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_quickstart_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo22.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_quickstart_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo22.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_quickstart_script.ipynb)
 
 [`Download Jupyter notebook: plot_rank_bm25_quickstart_script.ipynb`](../../_downloads/56b16713795f21edf3d747a426821ffa/plot_rank_bm25_quickstart_script.ipynb)
 
@@ -132,7 +132,7 @@ Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [pl
 
 [`Download zipped: plot_rank_bm25_quickstart_script.zip`](../../_downloads/0bb444d3371d651947221e82d8f7efe6/plot_rank_bm25_quickstart_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_rank_bm25_sparse_dense_script_thumb.png)
 

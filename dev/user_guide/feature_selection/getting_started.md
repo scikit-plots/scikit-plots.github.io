@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 Profile the training split:
 

@@ -1,6 +1,6 @@
-# Metadata routing[#](#metadata-routing "Link to this heading")
+# Metadata routing
 
-**Metadata routing** is scikit-learn’s mechanism for passing extra arguments
+*Metadata routing* is scikit-learn’s mechanism for passing extra arguments
 such as `sample_weight` from a meta-estimator (a pipeline, `cross_validate`,
 a search) to the steps, estimators and scorers that ask for them. It is off by
 default; turn it on for a block of code or for the session:
@@ -20,14 +20,14 @@ see the [scikit-learn metadata routing guide](https://scikit-learn.org/stable/me
 where scikit-plots takes part. Every result below was checked with
 scikit-learn 1.9.1.
 
-## Estimators[#](#estimators "Link to this heading")
+## Estimators
 
 A scikit-plots estimator that subclasses scikit-learn’s `BaseEstimator`
 inherits its request methods (`set_fit_request` and the others), so it is
 routed like any scikit-learn estimator. scikit-plots adds no routing of its
 own to these estimators.
 
-## `scikitplot.experimental.pipeline.Pipeline`[#](#scikitplot-experimental-pipeline-pipeline "Link to this heading")
+## `scikitplot.experimental.pipeline.Pipeline`
 
 The experimental `Pipeline` subclasses [`sklearn.pipeline.Pipeline`](https://scikit-learn.org/dev/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline "(in scikit-learn v1.11)")
 and inherits its `get_metadata_routing`, so the rules are scikit-learn’s:
@@ -56,7 +56,7 @@ with sklearn.config_context(enable_metadata_routing=True):
 
 ```
 
-## Corpus scorers[#](#corpus-scorers "Link to this heading")
+## Corpus scorers
 
 [`scikitplot.corpus.make_corpus_scorer`](../modules/generated/scikitplot.corpus.make_corpus_scorer.html#scikitplot.corpus.make_corpus_scorer "scikitplot.corpus.make_corpus_scorer") and
 [`scikitplot.corpus.get_corpus_scorer`](../modules/generated/scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer") build scorers on scikit-learn’s

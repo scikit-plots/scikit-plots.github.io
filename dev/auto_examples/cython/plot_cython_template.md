@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-cython-template-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cython: Realtime compile\_and\_load (.pyx)[#](#cython-realtime-compile-and-load-pyx "Link to this heading")
+# Cython: Realtime compile\_and\_load (.pyx)
 
 An example showing the [`cython`](../../apis/scikitplot.cython.html#module-scikitplot.cython "scikitplot.cython") submodule..
 
@@ -12,7 +12,7 @@ An example showing the [`cython`](../../apis/scikitplot.cython.html#module-sciki
 
 ```
 
-## cython examples[#](#cython-examples "Link to this heading")
+## cython examples
 
 ```
 import scikitplot as sp
@@ -156,7 +156,7 @@ cython.list_cached()
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: cython](../../_tags/plot-type-cython.html) [domain: cython](../../_tags/domain-cython.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 5.431 seconds)
+**Total running time of the script:** (0 minutes 5.431 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_cython_template.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_cython_template.ipynb)
 
@@ -166,7 +166,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_cython_template.zip`](../../_downloads/c158a77b0388225ed9e23d6ed4d33725/plot_cython_template.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_nc_test_thumb.png)
 

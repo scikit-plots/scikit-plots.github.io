@@ -1,23 +1,23 @@
-# write\_meta[#](#write-meta "Link to this heading")
+# write\_meta
 
-scikitplot.cython.write\_meta(**build\_dir**, **meta**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_cache.py#L481)[#](#scikitplot.cython.write_meta "Link to this definition")
+scikitplot.cython.write\_meta(*build\_dir*, *meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L481)
 :   Write `meta.json` in the build directory atomically.
 
     Parameters:
-    :   ****build\_dir****pathlib.Path
+    :   **build\_dir**pathlib.Path
         :   Cache entry directory.
 
-        ****meta****Mapping[str, Any]
+        **meta**Mapping[str, Any]
         :   Metadata mapping.
 
     Parameters:
-    :   * ****build\_dir**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****meta**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+    :   * **build\_dir** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * **meta** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
     Uses a write-then-rename (atomic replace) pattern so that a crash during
     writing never leaves a partially-written `meta.json`. On POSIX this is

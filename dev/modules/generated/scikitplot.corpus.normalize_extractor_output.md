@@ -1,6 +1,6 @@
-# normalize\_extractor\_output[#](#normalize-extractor-output "Link to this heading")
+# normalize\_extractor\_output
 
-scikitplot.corpus.normalize\_extractor\_output(**raw**, **\***, **source\_type=SourceType.UNKNOWN**, **section\_type=SectionType.TEXT**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_custom.py#L100)[#](#scikitplot.corpus.normalize_extractor_output "Link to this definition")
+scikitplot.corpus.normalize\_extractor\_output(*raw*, *\**, *source\_type=SourceType.UNKNOWN*, *section\_type=SectionType.TEXT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_custom.py#L100)
 :   Coerce an extractor return value to a list of raw chunk dicts.
 
     Every dict in the returned list is guaranteed to contain a `"text"`
@@ -8,7 +8,7 @@ scikitplot.corpus.normalize\_extractor\_output(**raw**, **\***, **source\_type=S
     with the supplied defaults.
 
     Parameters:
-    :   ****raw****str, list[str], dict, or list[dict]
+    :   **raw**str, list[str], dict, or list[dict]
         :   Value returned by a user-supplied extractor callable. Supported
             types:
 
@@ -26,12 +26,12 @@ scikitplot.corpus.normalize\_extractor\_output(**raw**, **\***, **source\_type=S
             :   Multiple chunks. Every element must be a `dict` with a
                 `"text"` key.
 
-        ****source\_type****SourceType, optional
+        **source\_type**SourceType, optional
         :   Default source type injected into chunks that do not specify
             `"source_type"`.
             Default: `UNKNOWN`.
 
-        ****section\_type****SectionType, optional
+        **section\_type**SectionType, optional
         :   Default section type injected into chunks that do not specify
             `"section_type"`.
             Default: `TEXT`.
@@ -53,25 +53,23 @@ scikitplot.corpus.normalize\_extractor\_output(**raw**, **\***, **source\_type=S
             `"text"` value is not a `str`.
 
     Parameters:
-    :   * ****raw**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
-        * ****section\_type**** ([**SectionType**](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
+    :   * **raw** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
+        * **section\_type** ([*SectionType*](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    Notes
+    **Notes**
 
-    This function is intentionally **pure** (no side effects, deterministic).
+    This function is intentionally *pure* (no side effects, deterministic).
     It is called by [`CustomReader`](scikitplot.corpus.CustomReader.html#scikitplot.corpus.CustomReader "scikitplot.corpus.CustomReader") and by the `custom_extractor`
     dispatch branches of `PDFReader`,
     `ImageReader`,
     `AudioReader`, and
     `VideoReader`.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Single string → one-element list:
 
@@ -97,4 +95,3 @@ scikitplot.corpus.normalize\_extractor\_output(**raw**, **\***, **source\_type=S
     [{'text': 'Hello', 'page_number': 0, 'section_type': 'text', 'source_type': 'unknown'}]
 
     ```
-    Go BackOpen In Tab

@@ -1,9 +1,9 @@
-# AnnoyIndex[#](#annoyindex "Link to this heading")
+# AnnoyIndex
 
-scikitplot.annoy.AnnoyIndex[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_annoy/__init__.py#L)[#](#scikitplot.annoy.AnnoyIndex "Link to this definition")
+scikitplot.annoy.AnnoyIndex[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_annoy/__init__.py#L)
 :   alias of [`Annoy`](scikitplot.cexternals._annoy.Annoy.html#scikitplot.cexternals._annoy.Annoy "scikitplot.cexternals._annoy.Annoy")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_Annoy_legacy_c_api_thumb.png)
 

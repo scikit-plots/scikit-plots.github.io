@@ -1,30 +1,30 @@
-# play\_waveform[#](#play-waveform "Link to this heading")
+# play\_waveform
 
-scikitplot.experimental.\_doremi.play\_waveform(**music**, **rate=None**, **file\_path=None**, **blocking=True**, **backend='auto'**, **save\_generated=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/experimental/_doremi/waveform_playback.py#L62)[#](#scikitplot.experimental._doremi.play_waveform "Link to this definition")
+scikitplot.experimental.\_doremi.play\_waveform(*music*, *rate=None*, *file\_path=None*, *blocking=True*, *backend='auto'*, *save\_generated=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/waveform_playback.py#L62)
 :   Play audio from a NumPy array using either IPython (for Jupyter) or sounddevice.
 
     Parameters:
-    :   ****music****np.ndarray
+    :   **music**np.ndarray
         :   A 1D (mono) or 2D (stereo) NumPy array containing audio waveform data.
             Expected dtype is float32 or float64 with values in [-1.0, 1.0].
 
-        ****rate****int
+        **rate**int
         :   Sampling rate of the audio in Hz (e.g., 44100).
 
-        ****file\_path****str, optional
+        **file\_path**str, optional
         :   If this is a path to an existing `.wav` file, it will be played.
             If `music` is provided and `save_generated=True`, the array is saved to this file.
 
-        ****blocking****bool, optional
+        **blocking**bool, optional
         :   Whether to block until playback finishes (only applies to sounddevice).
 
-        ****backend****{‘auto’, ‘jupyter’, ‘sounddevice’}, optional
+        **backend**{‘auto’, ‘jupyter’, ‘sounddevice’}, optional
         :   Audio playback backend:
             - ‘auto’: Use IPython if in Jupyter, else fallback to sounddevice.
             - ‘jupyter’: Force IPython.display.Audio.
             - ‘sounddevice’: Force sounddevice playback.
 
-        ****save\_generated****bool, optional
+        **save\_generated**bool, optional
         :   If True and `file_path` is provided, saves `music` to `file_path` before playing.
 
     Returns:
@@ -45,17 +45,17 @@ scikitplot.experimental.\_doremi.play\_waveform(**music**, **rate=None**, **file
         :   If audio playback fails.
 
     Parameters:
-    :   * ****music**** ([**ndarray**](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
-        * ****rate**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****file\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****blocking**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****save\_generated**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **music** ([*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
+        * **rate** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **file\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **blocking** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **save\_generated** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
     🔧 Requires either IPython (for Jupyter playback) or the `sounddevice` package.
     To install sounddevice and its backend:
@@ -71,9 +71,8 @@ scikitplot.experimental.\_doremi.play\_waveform(**music**, **rate=None**, **file
     - Mount PulseAudio socket or use –device /dev/snd and libasound2
     - Or avoid using sounddevice and stick to IPython.display.Audio or exporting .wav files
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> duration = 1.0  # seconds
@@ -104,4 +103,3 @@ scikitplot.experimental.\_doremi.play\_waveform(**music**, **rate=None**, **file
     >>> play_waveform(music, rate=doremi.DEFAULT_SAMPLE_RATE, backend="sounddevice")
 
     ```
-    Go BackOpen In Tab

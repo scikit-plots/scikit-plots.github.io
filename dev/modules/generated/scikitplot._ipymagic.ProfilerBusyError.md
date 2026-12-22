@@ -1,15 +1,15 @@
-# ProfilerBusyError[#](#profilerbusyerror "Link to this heading")
+# ProfilerBusyError
 
-exception scikitplot.\_ipymagic.ProfilerBusyError(**message**, **\***, **hint=None**, **code=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_errors.py#L119)[#](#scikitplot._ipymagic.ProfilerBusyError "Link to this definition")
+exception scikitplot.\_ipymagic.ProfilerBusyError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L119)
 :   Another profiler is active in this process (Rule 133); nothing was run.
 
     Annotation:
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****hint**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****code**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **hint** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **code** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None

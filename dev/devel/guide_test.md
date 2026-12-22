@@ -1,10 +1,10 @@
-# [Testing Guidelines](#id12)[#](#testing-guidelines "Link to this heading")
+# [Testing Guidelines](#id12)
 
 This section describes the [pytest](https://docs.pytest.org/en/stable/) testing framework and format standards for tests in
 Astropy core, coordinated packages, and packages using the [OpenAstronomy Packaging Guide](https://packaging-guide.openastronomy.org/en/latest).
 It also serves as recommendations for affiliated packages.
 
-## [Testing Dependencies](#id13)[#](#testing-dependencies "Link to this heading")
+## [Testing Dependencies](#id13)
 
 Most commonly, you should install the full suite of testing and development
 dependencies:
@@ -18,13 +18,13 @@ This will provide all dependencies for running the full test suite using [tox](h
 and [pytest](https://docs.pytest.org/en/stable/). It will also allow running tests via any IDE which
 supports `pytest` integration.
 
-## [Running Tests](#id14)[#](#running-tests "Link to this heading")
+## [Running Tests](#id14)
 
 There are two different ways to run Astropy tests: `tox` and
 `pytest`. Each of these invokes [pytest](https://docs.pytest.org/en/stable/) to run
 the tests but each one addresses a different use-case.
 
-### tox[#](#tox "Link to this heading")
+### tox
 
 The most robust way to run the tests (which can also be the slowest) is
 to make use of [Tox](https://tox.readthedocs.io/en/latest/), which is a
@@ -83,7 +83,7 @@ Here, we use `--notest` to prevent `tox` from running the tests, since the
 idea is to do that oneself – using the `pytest` commands described below,
 targeting the relevant sub-package or test file.
 
-### pytest[#](#running-pytest "Link to this heading")
+### pytest
 
 The test suite can also be run directly from the native `pytest` command, which is
 much faster than using `tox` for iterative development. This assumes you are working
@@ -124,9 +124,9 @@ pytest --remote-data=any
 For more details, see the [pytest invocation guide](https://docs.pytest.org/en/stable/how-to/usage.html) and the
 description of [caching](https://docs.pytest.org/en/stable/how-to/cache.html).
 
-### Test-running options[#](#test-running-options "Link to this heading")
+### Test-running options
 
-#### Testing for open files[#](#testing-for-open-files "Link to this heading")
+#### Testing for open files
 
 The `filterwarnings` settings under `[tool.pytest.ini_options]` in the
 `pyproject.toml` file has an option which converts all unhandled warnings to
@@ -134,7 +134,7 @@ errors during a test run. As a result, any open file(s) that throw
 `ResourceWarning` (except the specific ones already ignored) would fail the
 affected test(s).
 
-#### Test coverage reports[#](#test-coverage-reports "Link to this heading")
+#### Test coverage reports
 
 Coverage reports can be generated using the [pytest-cov](https://pypi.org/project/pytest-cov/) plugin (which is installed
 automatically when installing pytest-astropy) by using e.g.:
@@ -147,7 +147,7 @@ pytest --cov astropy --cov-report html
 There is some configuration inside the `pyproject.toml` file that
 defines files to omit as well as lines to exclude.
 
-#### Running tests in parallel[#](#running-tests-in-parallel "Link to this heading")
+#### Running tests in parallel
 
 It is possible to speed up astropy’s tests using the [pytest-xdist](https://pypi.org/project/pytest-xdist) plugin.
 
@@ -162,7 +162,7 @@ pytest -n 4
 Pass `-n auto` to create the same number of processes as cores
 on your machine.
 
-#### Running tests on an installed `astropy`[#](#running-tests-on-an-installed-astropy "Link to this heading")
+#### Running tests on an installed `astropy`
 
 You can also run the tests on an installed version of `astropy`. First you need to
 ensure that the testing dependencies are installed:
@@ -183,7 +183,7 @@ pytest --pyargs astropy
 
 You can also include other `pytest` options as needed.
 
-## [Writing tests](#id15)[#](#writing-tests "Link to this heading")
+## [Writing tests](#id15)
 
 `pytest` has the following test discovery rules:
 
@@ -195,7 +195,7 @@ Consult the [test discovery rules](https://pytest.org/en/stable/explanation/good
 for detailed information on how to name files and tests so that they are
 automatically discovered by [pytest](https://docs.pytest.org/en/stable/).
 
-### Simple example[#](#simple-example "Link to this heading")
+### Simple example
 
 The following example shows a simple function and a test to test this
 function:
@@ -240,9 +240,9 @@ test.py:5: AssertionError
 
 ```
 
-### Where to put tests[#](#where-to-put-tests "Link to this heading")
+### Where to put tests
 
-#### Package-specific tests[#](#package-specific-tests "Link to this heading")
+#### Package-specific tests
 
 Each package should include a suite of unit tests, covering as many of
 the public methods/functions as possible. These tests should be
@@ -256,7 +256,7 @@ astropy/io/fits/tests/
 `tests` directories should contain an `__init__.py` file so that
 the tests can be imported and so that they can use relative imports.
 
-#### Interoperability tests[#](#interoperability-tests "Link to this heading")
+#### Interoperability tests
 
 Tests involving two or more sub-packages should be included in:
 
@@ -265,13 +265,13 @@ astropy/tests/
 
 ```
 
-### Regression tests[#](#regression-tests "Link to this heading")
+### Regression tests
 
 Any time a bug is fixed, and wherever possible, one or more regression tests
 should be added to ensure that the bug is not introduced in future. Regression
 tests should include the ticket URL where the bug was reported.
 
-### Working with data files[#](#working-with-data-files "Link to this heading")
+### Working with data files
 
 Tests that need to make use of a data file should use the
 `~astropy.utils.data.get_pkg_data_fileobj` or
@@ -302,7 +302,7 @@ tests with `pytest --remote-data=astropy`.
 For more information on the `pytest-remotedata` plugin, see
 [pytest-remotedata](https://pypi.org/project/pytest-remotedata/).
 
-#### Examples[#](#examples "Link to this heading")
+#### Examples
 
 ```
 from ...config import get_data_filename
@@ -334,7 +334,7 @@ indicated by the `tempfile` module, so that the test files will eventually
 get removed by the system. In the long term, once test data files become too
 large, we will need to design a mechanism for removing test data immediately.
 
-#### Tests that use the file cache[#](#tests-that-use-the-file-cache "Link to this heading")
+#### Tests that use the file cache
 
 By default, Astropy’s test configuration sets up a clean file cache in a temporary
 directory that is used only for that test run and then destroyed. This is to
@@ -347,13 +347,13 @@ desirable to cache files downloaded during a test run in a more permanent
 location (e.g., for large data sets). To this end the
 `~astropy.config.set_temp_cache` helper may be used. It can be used either as
 a context manager within a test to temporarily set the cache to a custom
-location, or as a **decorator** that takes effect for an entire test function
+location, or as a *decorator* that takes effect for an entire test function
 (not including setup or teardown, which would have to be decorated separately).
 
 Furthermore, it is possible to change the location of the cache directory
 for the duration of the test run via [Environment variables](https://docs.astropy.org/en/latest/environment_variables.html#environment-variables "(in Astropy v9.0)").
 
-### Tests that create files[#](#tests-that-create-files "Link to this heading")
+### Tests that create files
 
 Some tests involve writing files. These files should not be saved permanently.
 The [pytest ‘tmp\_path’ fixture](https://pytest.org/en/stable/how-to/tmp_path.html#tmp-path "(in pytest v9.2.0)") allows for the
@@ -362,12 +362,12 @@ cleaned up. Temporary directories can also be helpful in the case where the
 tests are run in an environment where `pytest` would otherwise not have write
 access.
 
-### Setting up/Tearing down tests[#](#setting-up-tearing-down-tests "Link to this heading")
+### Setting up/Tearing down tests
 
 In some cases, it can be useful to run a series of tests requiring something
 to be set up first. There are four ways to do this:
 
-#### Module-level setup/teardown[#](#module-level-setup-teardown "Link to this heading")
+#### Module-level setup/teardown
 
 If the `setup_module` and `teardown_module` functions are specified in a
 file, they are called before and after all the tests in the file respectively.
@@ -411,7 +411,7 @@ def teardown_module(module):
 
 ```
 
-#### Class-level setup/teardown[#](#class-level-setup-teardown "Link to this heading")
+#### Class-level setup/teardown
 
 Tests can be organized into classes that have their own setup/teardown
 functions. In the following:
@@ -445,10 +445,10 @@ class TestAdd42:
 In the above example, the `setup_class` method is called first, then all the
 tests in the class, and finally the `teardown_class` is called.
 
-#### Method-level setup/teardown[#](#method-level-setup-teardown "Link to this heading")
+#### Method-level setup/teardown
 
 There are cases where one might want setup and teardown methods to be run
-before and after **each** test. For this, use the `setup_method` and
+before and after *each* test. For this, use the `setup_method` and
 `teardown_method` methods:
 
 ```
@@ -477,7 +477,7 @@ class TestAdd42:
 
 ```
 
-#### Function-level setup/teardown[#](#function-level-setup-teardown "Link to this heading")
+#### Function-level setup/teardown
 
 Finally, one can use `setup_function` and `teardown_function` to define a
 setup/teardown mechanism to be run before and after each function in a module.
@@ -500,7 +500,7 @@ def teardown_function(function):
 
 ```
 
-### Property-based tests[#](#property-based-tests "Link to this heading")
+### Property-based tests
 
 [Property-based testing](https://increment.com/testing/in-praise-of-property-based-testing/)
 lets you focus on the parts of your test that matter, by making more
@@ -542,7 +542,7 @@ and pull request [#9532](https://github.com/astropy/astropy/pull/9532) for detai
 (and if you find Hypothesis useful in your research,
 [please cite it](https://doi.org/10.21105/joss.01891)!)
 
-### Parametrizing tests[#](#parametrizing-tests "Link to this heading")
+### Parametrizing tests
 
 If you want to run a test several times for slightly different values,
 you can use `pytest` to avoid writing separate tests.
@@ -576,7 +576,7 @@ test cases and each failure would be a distinct issue, and Hypothesis
 when there are many possible inputs or you only want a single simple
 failure to be reported.
 
-### Tests requiring optional dependencies[#](#tests-requiring-optional-dependencies "Link to this heading")
+### Tests requiring optional dependencies
 
 For tests that test functions or methods that require optional dependencies
 (e.g., Scipy), pytest should be instructed to skip the test if the dependencies
@@ -608,7 +608,7 @@ tables to HDF5 format), and in `test_all` for dependencies only used in tests
 (e.g., `skyfield`, which is used to cross-check the accuracy of coordinate
 transforms).
 
-### Testing warnings[#](#testing-warnings "Link to this heading")
+### Testing warnings
 
 In order to test that warnings are triggered as expected in certain
 situations,
@@ -628,7 +628,7 @@ warnings are triggered within the entire embedding function.
 This method has been found to be problematic in at least one case
 ([pull request 1174](https://github.com/astropy/astropy/pull/1174#issuecomment-20249309)).
 
-### Testing exceptions[#](#testing-exceptions "Link to this heading")
+### Testing exceptions
 
 Just like the handling of warnings described above, tests that are
 designed to trigger certain errors should verify that an exception of
@@ -656,7 +656,7 @@ assert str(excinfo.value).count('Card') == 2
 This invocation also illustrates how to get an `ExceptionInfo` object
 returned to perform additional diagnostics on the info.
 
-### Testing configuration parameters[#](#testing-configuration-parameters "Link to this heading")
+### Testing configuration parameters
 
 In order to ensure reproducibility of tests, all configuration items
 are reset to their default values when `pytest` starts up.
@@ -677,7 +677,7 @@ def test_pprint():
 
 ```
 
-### Marking blocks of code to exclude from coverage[#](#marking-blocks-of-code-to-exclude-from-coverage "Link to this heading")
+### Marking blocks of code to exclude from coverage
 
 Blocks of code may be ignored by the coverage testing by adding a
 comment containing the phrase `pragma: no cover` to the start of the
@@ -689,9 +689,9 @@ if this_rarely_happens:  # pragma: no cover
 
 ```
 
-### Image tests with pytest-mpl[#](#image-tests-with-pytest-mpl "Link to this heading")
+### Image tests with pytest-mpl
 
-#### Running image tests[#](#running-image-tests "Link to this heading")
+#### Running image tests
 
 We make use of the [pytest-mpl](https://pypi.org/project/pytest-mpl)
 plugin to write tests where we can compare the output of plotting commands
@@ -714,7 +714,7 @@ system, we do not recommend running the image tests locally and instead it is
 best to rely on these running in an controlled continuous integration
 environment.
 
-#### Writing image tests[#](#writing-image-tests "Link to this heading")
+#### Writing image tests
 
 The [README.rst](https://github.com/matplotlib/pytest-mpl/blob/master/README.rst)
 for the plugin contains information on writing tests with this plugin. Once you
@@ -748,7 +748,7 @@ def test_figure():
 
 ```
 
-#### Failing tests[#](#failing-tests "Link to this heading")
+#### Failing tests
 
 When existing tests start failing, it is usually either because of a change in
 astropy itself, or a change in Matplotlib. New tests will also fail if you have
@@ -762,7 +762,7 @@ logs. If any changes/additions look good, you can download from the summary page
 a JSON file with the hashes which you can use to replace the existing one in
 `astropy/tests/figures`.
 
-#### New hash libraries[#](#new-hash-libraries "Link to this heading")
+#### New hash libraries
 
 When adding a new tox environment for image testing, such as for a new Matplotlib
 or Python version, the tests will fail as the hash library does not exist yet. To
@@ -789,14 +789,14 @@ As an alternative to generating the JSON file above, you can also simply copy a
 previous version of the JSON file and update any failing hashes as described
 in [Failing tests](#failing-tests).
 
-#### Generating reference images[#](#generating-reference-images "Link to this heading")
+#### Generating reference images
 
 You do not need to generate reference images for new tests or updated reference
 images for changed tests - when pull requests are merged, a CircleCI job will automatically
 update the reference images in the [astropy-figure-tests](https://github.com/astropy/astropy-figure-tests)
 repository.
 
-## [Writing doctests](#id16)[#](#writing-doctests "Link to this heading")
+## [Writing doctests](#id16)
 
 A doctest in Python is a special kind of test that is embedded in a
 function, class, or module’s docstring, or in the narrative Sphinx
@@ -822,7 +822,7 @@ write them, see the full [`doctest`](https://docs.python.org/3/library/doctest.h
 For more information on the `pytest-doctestplus` plugin used by Astropy, see
 [pytest-doctestplus](https://pypi.org/project/pytest-doctestplus/).
 
-### Skipping doctests[#](#skipping-doctests "Link to this heading")
+### Skipping doctests
 
 Sometimes it is necessary to write examples that look like doctests but that
 are not actually executable verbatim. An example may depend on some external
@@ -864,7 +864,7 @@ skip a doctest:
    ```
 
    skips the doctests in a function called `myfunction`, the doctest for a
-   class called `MyClass`, and all **methods** of `MyClass`.
+   class called `MyClass`, and all *methods* of `MyClass`.
 
    Module docstrings may contain doctests as well. To skip the module-level
    doctests include the string `'.'` in `__doctest_skip__`.
@@ -900,7 +900,7 @@ skip a doctest:
 4. `__doctest_requires__` is a way to list dependencies for specific
    doctests. It should be a dictionary mapping wildcard patterns (in the same
    format as `__doctest_skip__`) to a list of one or more modules that should
-   be **importable** in order for the tests to run. For example, if some tests
+   be *importable* in order for the tests to run. For example, if some tests
    require the scipy module to work they will be skipped unless `import
    scipy` is possible. It is also possible to use a tuple of wildcard
    patterns as a key in this dict:
@@ -925,7 +925,7 @@ skip a doctest:
 
    ```
 
-### Skipping output[#](#skipping-output "Link to this heading")
+### Skipping output
 
 One of the important aspects of writing doctests is that the example output
 can be accurately compared to the actual output produced when running the
@@ -952,7 +952,7 @@ traceback is skipped in the example output–only the first and last lines
 of the output are checked. See the [`doctest`](https://docs.python.org/3/library/doctest.html#module-doctest "(in Python v3.15)") documentation for
 more examples of skipping output.
 
-#### Ignoring all output[#](#ignoring-all-output "Link to this heading")
+#### Ignoring all output
 
 Another possibility for ignoring output is to use the
 `# doctest: +IGNORE_OUTPUT` flag. This allows a doctest to execute (and
@@ -967,7 +967,7 @@ We don't really care what the output is as long as there were no errors...
 
 ```
 
-### Handling float output[#](#handling-float-output "Link to this heading")
+### Handling float output
 
 Some doctests may produce output that contains string representations of
 floating point values. Floating point representations are often not exact and
@@ -992,9 +992,9 @@ differences in representation of roundoff digits will be ignored by the
 doctest. The values are otherwise compared exactly, so more significant
 (albeit possibly small) differences will still be caught by these tests.
 
-## [Continuous integration](#id17)[#](#continuous-integration "Link to this heading")
+## [Continuous integration](#id17)
 
-### Overview[#](#overview "Link to this heading")
+### Overview
 
 Astropy uses the following continuous integration (CI) services:
 

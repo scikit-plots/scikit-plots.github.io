@@ -1,6 +1,6 @@
-# CustomChunker[#](#customchunker "Link to this heading")
+# CustomChunker
 
-class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L137)[#](#scikitplot.corpus.CustomChunker "Link to this definition")
+class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L137)
 :   Wrap any callable as a [`ChunkerBase`](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase").
 
     The caller provides a `chunk_fn` that accepts `(text: str,
@@ -9,7 +9,7 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
     contract without subclassing.
 
     Parameters:
-    :   ****chunk\_fn****callable
+    :   **chunk\_fn**callable
         :   Chunking callable. Signature:
 
             ```
@@ -26,12 +26,12 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
             Returns `(char_start, chunk_text)` pairs, same contract as
             [`ChunkerBase.chunk`](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase.chunk "scikitplot.corpus.ChunkerBase.chunk").
 
-        ****name****str, optional
+        **name**str, optional
         :   Human-readable label used in `__repr__` and logging.
             Default: the `__name__` attribute of `chunk_fn`.
 
     Attributes:
-    :   ****strategy****ChunkingStrategy
+    :   **strategy**ChunkingStrategy
         :   Always `CUSTOM`.
 
     Raises:
@@ -39,8 +39,8 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
         :   If `chunk_fn` is not callable.
 
     Parameters:
-    :   * ****chunk\_fn**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****]**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **chunk\_fn** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]**]*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     > **See also**
     > [`scikitplot.corpus._base.ChunkerBase`](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase")
@@ -49,20 +49,18 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
     `scikitplot.corpus._chunkers.SentenceChunker`
     :   Built-in sentence chunker.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use this when none of the built-in chunkers fit your
+    **User note:** Use this when none of the built-in chunkers fit your
     segmentation logic — custom XML tag boundaries, transcript cue-based
     splits, semantic paragraph detection via a local LLM, etc.
 
-    ****Developer note:**** The `strategy` class variable is fixed to
+    **Developer note:** The `strategy` class variable is fixed to
     `CUSTOM` so the pipeline records the correct
     [`ChunkingStrategy`](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") on every generated
     [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument").
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Split on double newlines (paragraph-like) without using ParagraphChunker:
 
@@ -81,26 +79,25 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
     pipeline = CorpusPipeline(chunker=chunker)
 
     ```
-    Go BackOpen In Tab
 
-    assert\_modality(**doc\_modality**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L584)[#](#scikitplot.corpus.CustomChunker.assert_modality "Link to this definition")
-    :   Raise `ValueError` if this chunker cannot handle **doc\_modality**.
+    assert\_modality(*doc\_modality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L584)
+    :   Raise `ValueError` if this chunker cannot handle *doc\_modality*.
 
         Parameters:
-        :   ****doc\_modality****Modality
+        :   **doc\_modality**Modality
             :   The modality of the document about to be chunked.
 
         Raises:
         :   ValueError
-            :   If **doc\_modality** is not in [`supported_modalities`](#scikitplot.corpus.CustomChunker.supported_modalities "scikitplot.corpus.CustomChunker.supported_modalities").
+            :   If *doc\_modality* is not in [`supported_modalities`](#scikitplot.corpus.CustomChunker.supported_modalities "scikitplot.corpus.CustomChunker.supported_modalities").
 
         Parameters:
-        :   ****doc\_modality**** ([**Modality**](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality"))
+        :   **doc\_modality** ([*Modality*](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality"))
 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         HIGH-03c fix: call this at the start of [`chunk`](#scikitplot.corpus.CustomChunker.chunk "scikitplot.corpus.CustomChunker.chunk") to prevent
         silent garbage output when the wrong chunker is applied to a
@@ -115,14 +112,14 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
 
         ```
 
-    chunk(**text**, **metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L241)[#](#scikitplot.corpus.CustomChunker.chunk "Link to this definition")
+    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L241)
     :   Delegate to the user-supplied `chunk_fn`.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw text to segment.
 
-            ****metadata****dict or None, optional
+            **metadata**dict or None, optional
             :   Raw-chunk metadata forwarded from the reader.
 
         Returns:
@@ -137,17 +134,17 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
             :   If `chunk_fn` raises an unexpected exception.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]** **|** **None**)
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]* *|* *None*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L)[#](#scikitplot.corpus.CustomChunker.strategy "Link to this definition")
+    strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
     :   Identifies which [`ChunkingStrategy`](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")
-        this implementation provides. ****Must**** be defined on every concrete subclass.
+        this implementation provides. **Must** be defined on every concrete subclass.
 
-    supported\_modalities: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")]] = frozenset({Modality.TEXT})[#](#scikitplot.corpus.CustomChunker.supported_modalities "Link to this definition")
+    supported\_modalities: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")]] = frozenset({Modality.TEXT})
     :   `{Modality.TEXT}`.
         Subclasses that support additional modalities (e.g. AUDIO transcripts)
         must override this set.
@@ -155,7 +152,7 @@ class scikitplot.corpus.CustomChunker(**chunk\_fn**, **\***, **name=None**)[[sou
         Type:
         :   Modalities this chunker can handle. Default
 
-    version: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = '1.0.0'[#](#scikitplot.corpus.CustomChunker.version "Link to this definition")
+    version: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = '1.0.0'
     :   `"1.0.0"`.
         Subclasses must override to reflect their actual version so that corpus
         snapshots remain reproducible after upgrades.

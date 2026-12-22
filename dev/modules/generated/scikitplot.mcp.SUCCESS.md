@@ -1,6 +1,6 @@
-# SUCCESS[#](#success "Link to this heading")
+# SUCCESS
 
-scikitplot.mcp.SUCCESS = 'success'[#](#scikitplot.mcp.SUCCESS "Link to this definition")
+scikitplot.mcp.SUCCESS = 'success'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

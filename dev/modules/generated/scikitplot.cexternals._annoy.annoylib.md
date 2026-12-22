@@ -1,4 +1,4 @@
-# annoylib[#](#annoylib "Link to this heading")
+# annoylib
 
 Compiled with GCC/Clang(Not using AVX instructions).
 
@@ -23,7 +23,7 @@ type under a different module path (for example, [`annoy`](../../apis/scikitplot
 
 ```
 
-Notes
+**Notes**
 
 * 32-bit integer (4 bytes) can store values from −2^31 to 2^31−1, roughly ±2 billion.
 * 64-bit integer (8 bytes) can store values from −2^63 to 2^63−1, roughly ±9 quintillion.

@@ -1,4 +1,4 @@
-# Layered view[#](#layered-view "Link to this heading")
+# Layered view
 
 `layered_view` represents layers as scaled boxes and is especially useful
 for convolutional architectures. Controls include minimum/maximum rendered

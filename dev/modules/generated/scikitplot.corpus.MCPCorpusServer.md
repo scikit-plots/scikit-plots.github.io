@@ -1,29 +1,29 @@
-# MCPCorpusServer[#](#mcpcorpusserver "Link to this heading")
+# MCPCorpusServer
 
-class scikitplot.corpus.MCPCorpusServer(**index**, **embedding\_fn=None**, **server\_name='corpus-search'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L620)[#](#scikitplot.corpus.MCPCorpusServer "Link to this definition")
+class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L620)
 :   MCP server adapter for corpus search.
 
     Provides a structured interface for building MCP servers that
     expose corpus search as tools and resources.
 
     Parameters:
-    :   ****index****RetrievalIndex
+    :   **index**RetrievalIndex
         :   A built similarity index.
 
-        ****embedding\_fn****Callable[[str], list[float]] or None, optional
+        **embedding\_fn**Callable[[str], list[float]] or None, optional
         :   Function to embed query text.
 
-        ****server\_name****str, optional
+        **server\_name**str, optional
         :   Name of the MCP server.
 
     Parameters:
-    :   * ****index**** (**Any**)
-        * ****embedding\_fn**** (**Any**)
-        * ****server\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **index** (*Any*)
+        * **embedding\_fn** (*Any*)
+        * **server\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use with any MCP server framework:
+    **User note:** Use with any MCP server framework:
 
     ```
     from mcp.server import Server
@@ -42,14 +42,14 @@ class scikitplot.corpus.MCPCorpusServer(**index**, **embedding\_fn=None**, **ser
 
     ```
 
-    References
+    **References**
 
     [1]
 
     Model Context Protocol,
     <https://modelcontextprotocol.io/>
 
-    handle\_resource(**doc\_id**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L712)[#](#scikitplot.corpus.MCPCorpusServer.handle_resource "Link to this definition")
+    handle\_resource(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L712)
     :   Handle an MCP `resources/read` request.
 
         Returns:
@@ -57,12 +57,12 @@ class scikitplot.corpus.MCPCorpusServer(**index**, **embedding\_fn=None**, **ser
             :   MCP resource, or `None` if not found.
 
         Parameters:
-        :   ****doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | None
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | None
 
-    handle\_search(**query**, **\***, **top\_k=10**, **match\_mode='hybrid'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L684)[#](#scikitplot.corpus.MCPCorpusServer.handle_search "Link to this definition")
+    handle\_search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L684)
     :   Handle an MCP `tools/call` request.
 
         Returns:
@@ -70,14 +70,14 @@ class scikitplot.corpus.MCPCorpusServer(**index**, **embedding\_fn=None**, **ser
             :   MCP tool result.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****top\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****match\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **top\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **match\_mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    list\_tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L726)[#](#scikitplot.corpus.MCPCorpusServer.list_tools "Link to this definition")
+    list\_tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L726)
     :   Return MCP tool definitions for this server.
 
         Returns:
@@ -85,9 +85,9 @@ class scikitplot.corpus.MCPCorpusServer(**index**, **embedding\_fn=None**, **ser
             :   Tool schemas compatible with MCP `tools/list`.
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

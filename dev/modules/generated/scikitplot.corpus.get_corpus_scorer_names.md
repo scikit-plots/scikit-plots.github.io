@@ -1,6 +1,6 @@
-# get\_corpus\_scorer\_names[#](#get-corpus-scorer-names "Link to this heading")
+# get\_corpus\_scorer\_names
 
-scikitplot.corpus.get\_corpus\_scorer\_names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_scorer.py#L506)[#](#scikitplot.corpus.get_corpus_scorer_names "Link to this definition")
+scikitplot.corpus.get\_corpus\_scorer\_names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L506)
 :   Return the names [`get_corpus_scorer`](scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer") accepts.
 
     Returns:
@@ -11,12 +11,10 @@ scikitplot.corpus.get\_corpus\_scorer\_names()[[source]](https://github.com/scik
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> "ndcg" in get_corpus_scorer_names()
     True
 
     ```
-    Go BackOpen In Tab

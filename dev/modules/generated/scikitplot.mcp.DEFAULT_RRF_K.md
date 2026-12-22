@@ -1,6 +1,6 @@
-# DEFAULT\_RRF\_K[#](#default-rrf-k "Link to this heading")
+# DEFAULT\_RRF\_K
 
-scikitplot.mcp.DEFAULT\_RRF\_K = 60[#](#scikitplot.mcp.DEFAULT_RRF_K "Link to this definition")
+scikitplot.mcp.DEFAULT\_RRF\_K = 60
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

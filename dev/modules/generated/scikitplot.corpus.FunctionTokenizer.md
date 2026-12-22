@@ -1,23 +1,23 @@
-# FunctionTokenizer[#](#functiontokenizer "Link to this heading")
+# FunctionTokenizer
 
-class scikitplot.corpus.FunctionTokenizer(**fn**, **name='custom'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L353)[#](#scikitplot.corpus.FunctionTokenizer "Link to this definition")
+class scikitplot.corpus.FunctionTokenizer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L353)
 :   Wrap any `Callable[[str], list[str]]` as a [`TokenizerProtocol`](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus.TokenizerProtocol").
 
     Parameters:
-    :   ****fn****Callable[[str], list[str]]
+    :   **fn**Callable[[str], list[str]]
         :   Tokenization function. Must accept a single `str` argument
             and return a `list[str]`.
 
-        ****name****str, optional
+        **name**str, optional
         :   Human-readable name for logging and `repr`.
 
     Parameters:
-    :   * ****fn**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **fn** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use this to plug in any tokenization library:
+    **User note:** Use this to plug in any tokenization library:
 
     ```
     import MeCab
@@ -31,12 +31,11 @@ class scikitplot.corpus.FunctionTokenizer(**fn**, **name='custom'**)[[source]](h
 
     ```
 
-    ****Developer note:**** The wrapper stores only the callable; no model
+    **Developer note:** The wrapper stores only the callable; no model
     loading happens at construction time.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> tok = FunctionTokenizer(str.split)
     >>> tok.tokenize("hello world")
@@ -46,13 +45,12 @@ class scikitplot.corpus.FunctionTokenizer(**fn**, **name='custom'**)[[source]](h
     ['a', 'b', 'c']
 
     ```
-    Go BackOpen In Tab
 
-    tokenize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L404)[#](#scikitplot.corpus.FunctionTokenizer.tokenize "Link to this definition")
-    :   Tokenize **text** using the wrapped callable.
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L404)
+    :   Tokenize *text* using the wrapped callable.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Input text.
 
         Returns:
@@ -64,7 +62,7 @@ class scikitplot.corpus.FunctionTokenizer(**fn**, **name='custom'**)[[source]](h
             :   If the wrapped callable does not return a list.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

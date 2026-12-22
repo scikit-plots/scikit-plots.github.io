@@ -1,23 +1,25 @@
-# DefaultFilter[#](#defaultfilter "Link to this heading")
+# DefaultFilter
 
-class scikitplot.corpus.DefaultFilter(**min\_words=3**, **min\_chars=10**, **word\_count='script'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L794)[#](#scikitplot.corpus.DefaultFilter "Link to this definition")
+class scikitplot.corpus.DefaultFilter(*min\_words=3*, *min\_chars=10*, *word\_count='script'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L804)
 :   Standard noise filter ported and improved from remarx’s `include_sentence`.
 
-    Rejects a document when ****any**** of the following is true:
+    Rejects a document when **any** of the following is true:
 
     1. The text contains no Unicode letter characters (punctuation/digit-only).
     2. The word count is less than `min_words`.
-    3. The character count (after stripping) is less than `min_chars`.
+    3. The text has fewer than `min_chars` non-whitespace characters
+       (spaces, tabs and line breaks are not content, so `"p. 56, 57."`
+       counts 8, not 10).
 
     Parameters:
-    :   ****min\_words****int, optional
+    :   **min\_words**int, optional
         :   Minimum number of words, counted as `word_count` says. Default:
             `3`.
 
-        ****min\_chars****int, optional
+        **min\_chars**int, optional
         :   Minimum number of non-whitespace characters. Default: `10`.
 
-        ****word\_count****{“script”, “whitespace”} or callable, optional
+        **word\_count**{“script”, “whitespace”} or callable, optional
         :   How words are counted. `"script"` uses `_count_words`: the
             whitespace tokens of scripts that separate words with spaces, and
             one word per character of Chinese, Japanese, Thai, Lao, Khmer,
@@ -28,20 +30,19 @@ class scikitplot.corpus.DefaultFilter(**min\_words=3**, **min\_chars=10**, **wor
             `"script"`.
 
     Parameters:
-    :   * ****min\_words**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****min\_chars**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****word\_count**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]**)
+    :   * **min\_words** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **min\_chars** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **word\_count** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]*)
 
-    Notes
+    **Notes**
 
     The letter check uses `re.compile(r'[^\\W\\d_]', re.UNICODE)` which
     matches any Unicode letter (including accented and non-Latin characters)
     while excluding digits and underscore. This is more robust than
     remarx’s original `^[\\W\\d]+$` which could pass on some Unicode input\_path.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> f = DefaultFilter(min_words=3, min_chars=10)
     >>> doc_ok = CorpusDocument.create("f.txt", 0, "Hello world test.")
@@ -52,13 +53,12 @@ class scikitplot.corpus.DefaultFilter(**min\_words=3**, **min\_chars=10**, **wor
     False
 
     ```
-    Go BackOpen In Tab
 
-    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L890)[#](#scikitplot.corpus.DefaultFilter.include "Link to this definition")
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L905)
     :   Return `True` if `doc` passes all noise checks.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Document to evaluate.
 
         Returns:
@@ -66,23 +66,23 @@ class scikitplot.corpus.DefaultFilter(**min\_words=3**, **min\_chars=10**, **wor
             :   `True` to include; `False` to discard.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
-        Character count is measured on the stripped text to avoid counting
-        surrounding whitespace as content.
+        Characters are counted without whitespace, inside the text as well
+        as around it: whitespace is not content.
 
-    min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.DefaultFilter.min_chars "Link to this definition")
+    min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    min\_words: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.DefaultFilter.min_words "Link to this definition")
+    min\_words: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    word\_count: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")][#](#scikitplot.corpus.DefaultFilter.word_count "Link to this definition")
+    word\_count: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_code_reader_script_thumb.png)
 

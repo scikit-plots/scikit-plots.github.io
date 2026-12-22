@@ -1,6 +1,6 @@
-# RESOURCE\_METADATA\_ALLOWANCE[#](#resource-metadata-allowance "Link to this heading")
+# RESOURCE\_METADATA\_ALLOWANCE
 
-scikitplot.mcp.RESOURCE\_METADATA\_ALLOWANCE = 1000[#](#scikitplot.mcp.RESOURCE_METADATA_ALLOWANCE "Link to this definition")
+scikitplot.mcp.RESOURCE\_METADATA\_ALLOWANCE = 1000
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

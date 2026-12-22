@@ -1,4 +1,4 @@
-# Cython[#](#cython-examples "Link to this heading")
+# Cython
 
 Examples related to the [`cython`](../../apis/scikitplot.cython.html#module-scikitplot.cython "scikitplot.cython") submodule.
 

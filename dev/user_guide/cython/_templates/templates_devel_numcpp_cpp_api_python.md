@@ -1,6 +1,6 @@
-# devel\_numcpp\_cpp\_api\_python[#](#devel-numcpp-cpp-api-python "Link to this heading")
+# devel\_numcpp\_cpp\_api\_python
 
-## C++ bridge notes[#](#c-bridge-notes "Link to this heading")
+## C++ bridge notes
 
 Documentation-oriented notes for C++ extension workflows.
 
@@ -22,7 +22,7 @@ def notes() -> str:
 
 ```
 
-## C++ bridge notes (Python)[#](#c-bridge-notes-python "Link to this heading")
+## C++ bridge notes (Python)
 
 Documentation-only template.
 
@@ -39,7 +39,7 @@ This is documentation-only template.
 
 ```
 
-## Devel NumPy+C++: notes[#](#devel-numpy-c-notes "Link to this heading")
+## Devel NumPy+C++: notes
 
 Notes for NumPy + C++ extension workflows.
 
@@ -59,7 +59,7 @@ For C++ integration, use:
 
 ```
 
-## Dataclass Point (Python)[#](#dataclass-point-python "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""
@@ -78,7 +78,7 @@ def norm2(p: Point) -> float:
 
 ```
 
-## Dataclass Point (Python)[#](#id1 "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""

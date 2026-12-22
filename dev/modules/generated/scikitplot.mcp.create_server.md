@@ -1,6 +1,6 @@
-# create\_server[#](#create-server "Link to this heading")
+# create\_server
 
-scikitplot.mcp.create\_server(**retriever**, **\***, **document\_reader=None**, **max\_concurrency=4**, **version='0.2.4'**, **log\_level='INFO'**, **health\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_server.py#L293)[#](#scikitplot.mcp.create_server "Link to this definition")
+scikitplot.mcp.create\_server(*retriever*, *\**, *document\_reader=None*, *max\_concurrency=4*, *version='0.2.4'*, *log\_level='INFO'*, *health\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_server.py#L293)
 :   Create an official MCP Python SDK v2 `MCPServer` instance.
 
     Importing [`scikitplot.mcp`](../../apis/scikitplot.mcp.html#module-scikitplot.mcp "scikitplot.mcp") remains SDK-independent; the optional MCP
@@ -14,17 +14,17 @@ scikitplot.mcp.create\_server(**retriever**, **\***, **document\_reader=None**, 
             real blocker is the interpreter version.
 
     Parameters:
-    :   * ****retriever**** ([**DocsRetriever**](scikitplot.mcp.DocsRetriever.html#scikitplot.mcp.DocsRetriever "scikitplot.mcp._core.DocsRetriever"))
-        * ****document\_reader**** ([**Callable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")**[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**RetrievedChunk**](scikitplot.mcp.RetrievedChunk.html#scikitplot.mcp.RetrievedChunk "scikitplot.mcp._core.RetrievedChunk") **|** **None****]** **|** **None**)
-        * ****max\_concurrency**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****log\_level**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****health\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **retriever** ([*DocsRetriever*](scikitplot.mcp.DocsRetriever.html#scikitplot.mcp.DocsRetriever "scikitplot.mcp._core.DocsRetriever"))
+        * **document\_reader** ([*Callable*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)")*[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*RetrievedChunk*](scikitplot.mcp.RetrievedChunk.html#scikitplot.mcp.RetrievedChunk "scikitplot.mcp._core.RetrievedChunk") *|* *None**]* *|* *None*)
+        * **max\_concurrency** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **log\_level** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **health\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+    :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     The MCP Python SDK v2 requires Python >= 3.10 (verified against the official
     SDK documentation). scikit-plots itself supports Python >= 3.8, so the server

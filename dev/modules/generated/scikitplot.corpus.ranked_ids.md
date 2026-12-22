@@ -1,14 +1,14 @@
-# ranked\_ids[#](#ranked-ids "Link to this heading")
+# ranked\_ids
 
-scikitplot.corpus.ranked\_ids(**results**, **\***, **id\_getter=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_inputs.py#L630)[#](#scikitplot.corpus.ranked_ids "Link to this definition")
+scikitplot.corpus.ranked\_ids(*results*, *\**, *id\_getter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_inputs.py#L630)
 :   Return the identifiers of retrieval results, in rank order.
 
     Parameters:
-    :   ****results****iterable
+    :   **results**iterable
         :   A [`RetrievalResponse`](scikitplot.corpus.RetrievalResponse.html#scikitplot.corpus.RetrievalResponse "scikitplot.corpus.RetrievalResponse"), or any iterable of
             results, best first.
 
-        ****id\_getter****callable or None, default=None
+        **id\_getter**callable or None, default=None
         :   `id_getter(result) -> str or int`. When `None`, each result gives
             its identifier by this fixed rule, first match wins:
 
@@ -30,15 +30,14 @@ scikitplot.corpus.ranked\_ids(**results**, **\***, **id\_getter=None**)[[source]
             `str`/`int` identifier.
 
     Parameters:
-    :   * ****results**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****id\_getter**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+    :   * **results** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **id\_getter** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]**,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> ranked_ids([("d2", 0.9), ("d1", 0.4)])
     ['d2', 'd1']
@@ -46,4 +45,3 @@ scikitplot.corpus.ranked\_ids(**results**, **\***, **id\_getter=None**)[[source]
     [7]
 
     ```
-    Go BackOpen In Tab

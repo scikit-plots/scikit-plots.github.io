@@ -1,4 +1,4 @@
-# [Scikit-plots Governance (Acknowledging) and Decision-Making Processes](#id1)[#](#scikit-plots-governance-acknowledging-and-decision-making-processes "Link to this heading")
+# [Scikit-plots Governance (Acknowledging) and Decision-Making Processes](#id1)
 
 The purpose of this document is to formalize the governance process used by the
 scikit-plots project, clarifying how decisions are made and how various
@@ -13,14 +13,14 @@ design and participate in the decision making process. This document describes
 how that participation takes place and how to set about earning merit within
 the project community.
 
-## [Roles And Responsibilities](#id2)[#](#roles-and-responsibilities "Link to this heading")
+## [Roles And Responsibilities](#id2)
 
 We distinguish between contributors, core contributors, and the technical
 committee. A key distinction between them is their voting rights: contributors
 have no voting rights, whereas the other two groups all have voting rights,
 as well as permissions to the tools relevant to their roles.
 
-### Contributors[#](#contributors "Link to this heading")
+### Contributors
 
 Contributors are community members who contribute in concrete ways to the
 project. Anyone can become a contributor, and contributions can take many forms
@@ -28,7 +28,7 @@ project. Anyone can become a contributor, and contributions can take many forms
 There is no process to become a contributor: once somebody contributes to the
 project in any way, they are a contributor.
 
-### Core Contributors[#](#core-contributors "Link to this heading")
+### Core Contributors
 
 All core contributor members have the same voting rights and right to propose
 new members to any of the roles listed below. Their membership is represented
@@ -52,7 +52,7 @@ contributors to send such a yearly reminder email.
 
 The following teams form the core contributors group:
 
-* ****Contributor Experience Team****
+* **Contributor Experience Team**
   The contributor experience team improves the experience of contributors by
   helping with the triage of issues and pull requests, as well as noticing any
   repeating patterns where people might struggle, and to help with improving
@@ -61,7 +61,7 @@ The following teams form the core contributors group:
   To this end, they have the required permissions on GitHub to label and close
   issues. [Their work](../devel/guide_triage.html#bug-triaging) is crucial to improve the
   communication in the project and limit the crowding of the issue tracker.
-* ****Communication Team****
+* **Communication Team**
   Members of the communication team help with outreach and communication
   for scikit-plots. The goal of the team is to develop public awareness of
   scikit-plots, of its features and usage, as well as branding.
@@ -69,7 +69,7 @@ The following teams form the core contributors group:
   For this, they can operate the scikit-plots accounts on various social networks
   and produce materials. They also have the required rights to our blog
   repository and other relevant accounts and platforms.
-* ****Documentation Team****
+* **Documentation Team**
   Members of the documentation team engage with the documentation of the project
   among other things. They might also be involved in other aspects of the
   project, but their reviews on documentation contributions are considered
@@ -77,7 +77,7 @@ The following teams form the core contributors group:
 
   To this end, they have permissions to merge pull requests in scikit-plots’s
   repository.
-* ****Maintainers Team****
+* **Maintainers Team**
   Maintainers are community members who have shown that they are dedicated to the
   continued development of the project through ongoing engagement with the
   community. They have shown they can be trusted to maintain scikit-plots with
@@ -87,7 +87,7 @@ The following teams form the core contributors group:
   approved pull requests, cast votes for and against merging a pull-request,
   and to be involved in deciding major changes to the API.
 
-### Technical Committee[#](#technical-committee "Link to this heading")
+### Technical Committee
 
 The Technical Committee (TC) members are maintainers who have additional
 responsibilities to ensure the smooth running of the project. TC members are
@@ -106,7 +106,7 @@ not actively engage with the TC duties are expected to resign.
 
 The Technical Committee of scikit-plots consists of [muhammed celik](https://github.com/celik-muhammed).
 
-## [Decision Making Process](#id3)[#](#decision-making-process "Link to this heading")
+## [Decision Making Process](#id3)
 
 Decisions about the future of the project are made through discussion with all
 members of the community. All non-sensitive project management discussion takes
@@ -121,34 +121,34 @@ which will conclude one month from the call for the vote. Most votes have to be
 backed by a [SPEP](../devel/SPEP/index.html#spep-index). If no option can gather two thirds of the votes
 cast, the decision is escalated to the TC, which in turn will use consensus
 seeking with the fallback option of a simple majority vote if no consensus can
-be found within a month. This is what we hereafter may refer to as “****the
-decision making process****”.
+be found within a month. This is what we hereafter may refer to as “**the
+decision making process**”.
 
 Decisions (in addition to adding core contributors and TC membership as above)
 are made according to the following rules:
 
-* ****Minor Documentation changes****, such as typo fixes, or addition / correction
+* **Minor Documentation changes**, such as typo fixes, or addition / correction
   of a sentence, but no change of the `scikit-plots.github.io` landing page or the
   “about” page: Requires +1 by a maintainer, no -1 by a maintainer (lazy
   consensus), happens on the issue or pull request page. Maintainers are
   expected to give “reasonable time” to others to give their opinion on the
   pull request if they’re not confident others would agree.
-* ****Code changes and major documentation changes****
+* **Code changes and major documentation changes**
   require +1 by two maintainers, no -1 by a maintainer (lazy
   consensus), happens on the issue of pull-request page.
-* ****Changes to the API principles and changes to dependencies or supported
-  versions**** happen via [Enhancement proposals (SPEPs)](#spep) and follows the decision-making process
+* **Changes to the API principles and changes to dependencies or supported
+  versions** happen via [Enhancement proposals (SPEPs)](#spep) and follows the decision-making process
   outlined above.
-* ****Changes to the governance model**** follow the process outlined in [SPEPxxx](https://scikit-plots.github.io/dev/devel/SPEP/index.html).
+* **Changes to the governance model** follow the process outlined in [SPEPxxx](https://scikit-plots.github.io/dev/devel/SPEP/index.html).
 
 If a veto -1 vote is cast on a lazy consensus, the proposer can appeal to the
 community and maintainers and the change can be approved or rejected using
 the decision making procedure outlined above.
 
-### Governance Model Changes[#](#governance-model-changes "Link to this heading")
+### Governance Model Changes
 
 Governance model changes occur through an enhancement proposal or a GitHub Pull
-Request. An enhancement proposal will go through “****the decision-making process****”
+Request. An enhancement proposal will go through “**the decision-making process**”
 described in the previous section. Alternatively, an author may propose a change
 directly to the governance model with a GitHub Pull Request. Logistically, an
 author can open a Draft Pull Request for feedback and follow up with a new
@@ -159,7 +159,7 @@ Approval will count as a positive vote, and a “Request Changes” review will
 count as a negative vote. If two-thirds of the cast votes are positive, then
 the governance model change is accepted.
 
-## [Enhancement proposals (SPEPs)](#id4)[#](#enhancement-proposals-speps "Link to this heading")
+## [Enhancement proposals (SPEPs)](#id4)
 
 For all votes, a proposal must have been made public and discussed before the
 vote. Such proposal must be a consolidated document, in the form of a

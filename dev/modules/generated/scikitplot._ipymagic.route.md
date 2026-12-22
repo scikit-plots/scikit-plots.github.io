@@ -1,10 +1,10 @@
-# route[#](#route "Link to this heading")
+# route
 
-scikitplot.\_ipymagic.route(**argv**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_bridge.py#L144)[#](#scikitplot._ipymagic.route "Link to this definition")
+scikitplot.\_ipymagic.route(*argv*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L144)
 :   Return the command `argv` names, as the CLI would find it.
 
     Parameters:
-    :   ****argv****sequence of str
+    :   **argv**sequence of str
         :   Arguments after `scikitplot`.
 
     Returns:
@@ -18,12 +18,12 @@ scikitplot.\_ipymagic.route(**argv**)[[source]](https://github.com/scikit-plots/
             the hint.
 
     Parameters:
-    :   ****argv**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+    :   **argv** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
     Return type:
-    :   [**Route**](scikitplot._ipymagic.Route.html#scikitplot._ipymagic.Route "scikitplot._ipymagic._bridge.Route")
+    :   [*Route*](scikitplot._ipymagic.Route.html#scikitplot._ipymagic.Route "scikitplot._ipymagic._bridge.Route")
 
-    Notes
+    **Notes**
 
     The delegated decision is the CLI’s own (`_split_delegated`): the first
     word anywhere in `argv` that names a command decides, so `-vq env`,
@@ -31,18 +31,16 @@ scikitplot.\_ipymagic.route(**argv**)[[source]](https://github.com/scikit-plots/
     The root parser takes no option with a value, so the first word that is
     not an option is the one argparse and click read as the command.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot._ipymagic import route
     >>> route(["-v", "env", "plan"])
     Route(command='env', delegated=True)
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_thumb.png)
 

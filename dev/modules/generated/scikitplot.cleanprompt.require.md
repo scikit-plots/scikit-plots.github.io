@@ -1,10 +1,10 @@
-# require[#](#require "Link to this heading")
+# require
 
-scikitplot.cleanprompt.require(**tier**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_capabilities.py#L392)[#](#scikitplot.cleanprompt.require "Link to this definition")
+scikitplot.cleanprompt.require(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L392)
 :   Return the report for `tier`, raising when it is not usable.
 
     Parameters:
-    :   ****tier****str
+    :   **tier**str
         :   Tier name; one of the keys of [`TIERS`](scikitplot.cleanprompt.TIERS.html#scikitplot.cleanprompt.TIERS "scikitplot.cleanprompt.TIERS").
 
     Returns:
@@ -17,13 +17,13 @@ scikitplot.cleanprompt.require(**tier**)[[source]](https://github.com/scikit-plo
             observed status, and the exact install command.
 
     Parameters:
-    :   ****tier**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **tier** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**CapabilityReport**](scikitplot.cleanprompt.CapabilityReport.html#scikitplot.cleanprompt.CapabilityReport "scikitplot.cleanprompt._capabilities.CapabilityReport")
+    :   [*CapabilityReport*](scikitplot.cleanprompt.CapabilityReport.html#scikitplot.cleanprompt.CapabilityReport "scikitplot.cleanprompt._capabilities.CapabilityReport")
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Call this **before** importing the tier’s dependency, not
+    **Developer notes.** Call this *before* importing the tier’s dependency, not
     after. An actionable message placed below a module-scope third-party import
     is unreachable, because the import raises first.

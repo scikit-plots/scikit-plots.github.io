@@ -1,4 +1,4 @@
-# SPEP006: NumPy-floor lanes: the oldest and newest NumPy per Python[#](#spep006-numpy-floor-lanes-the-oldest-and-newest-numpy-per-python "Link to this heading")
+# SPEP006: NumPy-floor lanes: the oldest and newest NumPy per Python
 
 Status:
 :   Completed
@@ -9,21 +9,21 @@ Type:
 Created:
 :   2026-12-05
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Completed****. Records: `maintenances/_repo/_maintenance/history/numpy_floor_lanes.md`;
+**Completed**. Records: `maintenances/_repo/_maintenance/history/numpy_floor_lanes.md`;
 PRs 1095, 1100, 1102; engineering Rule 174.
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 Code runs on the oldest NumPy each supported Python can install and on the
 newest. A static gate refuses NumPy names newer than the floor (or removed
 ones) without a guard; CI lanes run the submodules’ tests on each Python with
 its oldest NumPy.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Real cases**** found by running the lanes by hand across 3.8 to 3.14, each
+**Real cases** found by running the lanes by hand across 3.8 to 3.14, each
 fixed in its own pull request:
 
 * `numpy.typing.NDArray` built at import in `corpus` failed on NumPy 1.20
@@ -31,7 +31,7 @@ fixed in its own pull request:
 * a bare `%` in an argparse help text failed on Python 3.14 (PR 1097);
 * `get_entry_points` returned a different shape on 3.8/3.9 and 3.12+ (PR 1096).
 
-****Design.****
+**Design.**
 
 * `tools/maint_tools/numpy_floor_lanes.json`: one lane per Python (3.8 with
   NumPy 1.20.0 to 3.15 with 2.5.2), the submodules run and those left out, each
@@ -43,19 +43,19 @@ fixed in its own pull request:
   `numpy-removed-name` (guards: `hasattr`, `try`/`except
   AttributeError`, version tests) held at zero in CI.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 `pr_check_numpy_floor.yml` builds the matrix from the lane file; each lane
 installs with `--only-binary :all:` and runs. 0 failures on every lane; the
 lane runner for 3.8/3.9 is `ubuntu-24.04` (`setup-python` has no 3.8 on
 Ubuntu 26.04).
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 None; it holds the declared floors to what is tested.
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **Test only the newest NumPy**: the three defects above shipped that way.
-* **Raise the NumPy floor**: drops users on older Pythons whose newest NumPy is
+* *Test only the newest NumPy*: the three defects above shipped that way.
+* *Raise the NumPy floor*: drops users on older Pythons whose newest NumPy is
   older; the lanes keep the floor honest instead.

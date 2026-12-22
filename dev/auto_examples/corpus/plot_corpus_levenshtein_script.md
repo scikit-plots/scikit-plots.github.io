@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-levenshtein-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Use Levenshtein distance with Corpus retrieval[#](#use-levenshtein-distance-with-corpus-retrieval "Link to this heading")
+# Use Levenshtein distance with Corpus retrieval
 
 [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") is an always-importable facade for edit distance.
 It prefers the bundled Scikit-Plots implementation, can use the MIT-licensed
@@ -26,7 +26,7 @@ from scikitplot.corpus import CorpusDocument, RetrievalConfig, make_levenshtein_
 
 ```
 
-## Basic distance[#](#basic-distance "Link to this heading")
+## Basic distance
 
 ```
 print("kitten -> sitting:", levenshtein.distance("kitten", "sitting"))
@@ -40,7 +40,7 @@ active backend: BackendInfo(name='internal', available=True, version=None, licen
 
 ```
 
-## Rank noisy lexical variants[#](#rank-noisy-lexical-variants "Link to this heading")
+## Rank noisy lexical variants
 
 ```
 choices = [
@@ -65,7 +65,7 @@ science plots 0.692 4
 
 ```
 
-## Rank Corpus documents[#](#rank-corpus-documents "Link to this heading")
+## Rank Corpus documents
 
 Corpus owns the adapter, [`make_levenshtein_ranker`](../../modules/generated/scikitplot.corpus.make_levenshtein_ranker.html#scikitplot.corpus.make_levenshtein_ranker "scikitplot.corpus.make_levenshtein_ranker");
 [`scikitplot.levenshtein`](../../apis/scikitplot.levenshtein.html#module-scikitplot.levenshtein "scikitplot.levenshtein") never imports Corpus. The ranker returns normal
@@ -117,7 +117,7 @@ assert hits[0].backend.startswith("levenshtein:")
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.004 seconds)
+**Total running time of the script:** (0 minutes 0.004 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_levenshtein_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_levenshtein_script.ipynb)
 
@@ -127,7 +127,7 @@ assert hits[0].backend.startswith("levenshtein:")
 
 [`Download zipped: plot_corpus_levenshtein_script.zip`](../../_downloads/efd5a4cdddbad3787a819d67836eb4e4/plot_corpus_levenshtein_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_levenshtein_corpus_script_thumb.png)
 

@@ -1,4 +1,4 @@
-# My tags: level: advanced[#](#my-tags-level-advanced "Link to this heading")
+# My tags: level: advanced
 
 With this tag
 

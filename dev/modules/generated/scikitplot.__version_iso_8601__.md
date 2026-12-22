@@ -1,6 +1,6 @@
-# \_\_version\_iso\_8601\_\_[#](#version-iso-8601 "Link to this heading")
+# \_\_version\_iso\_8601\_\_
 
-scikitplot.\_\_version\_iso\_8601\_\_ = '2026.12.12'[#](#scikitplot.__version_iso_8601__ "Link to this definition")
+scikitplot.\_\_version\_iso\_8601\_\_ = '2026.12.22'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 
@@ -12,7 +12,7 @@ scikitplot.\_\_version\_iso\_8601\_\_ = '2026.12.12'[#](#scikitplot.__version_is
     encoding defaults to sys.getdefaultencoding().
     errors defaults to ‘strict’.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

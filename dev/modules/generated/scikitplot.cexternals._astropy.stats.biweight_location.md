@@ -1,6 +1,6 @@
-# biweight\_location[#](#biweight-location "Link to this heading")
+# biweight\_location
 
-scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **M=None**, **axis=None**, **\***, **ignore\_nan=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/biweight.py#L50)[#](#scikitplot.cexternals._astropy.stats.biweight_location "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.biweight\_location(*data*, *c=6.0*, *M=None*, *axis=None*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L50)
 :   Compute the biweight location.
 
     The biweight location is a robust statistic for determining the
@@ -22,14 +22,14 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
     If \(MAD\) is zero, then the median will be returned.
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   Input array or object that can be converted to an array.
             `data` can be a `~numpy.ma.MaskedArray`.
 
-        ****c****float, optional
+        **c**float, optional
         :   Tuning constant for the biweight estimator (default = 6.0).
 
-        ****M****float or array-like, optional
+        **M**float or array-like, optional
         :   Initial guess for the location. If `M` is a scalar value,
             then its value will be used for the entire array (or along each
             `axis`, if specified). If `M` is an array, then its must be
@@ -38,26 +38,26 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
             median of the input array will be used (or along each `axis`,
             if specified).
 
-        ****axis****int or tuple of int, optional
+        **axis**int or tuple of int, optional
         :   The axis or axes along which the biweight locations are
             computed. If `None` (default), then the biweight location of
             the flattened input array will be computed.
 
-        ****ignore\_nan****bool, optional
+        **ignore\_nan**bool, optional
         :   Whether to ignore NaN values in the input `data`.
 
     Returns:
-    :   ****biweight\_location****float or `~numpy.ndarray`
+    :   **biweight\_location**float or `~numpy.ndarray`
         :   The biweight location of the input data. If `axis` is `None`
             then a scalar will be returned, otherwise a `~numpy.ndarray`
             will be returned.
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****c**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****M**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **ArrayLike** **|** **None**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-        * ****ignore\_nan**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **c** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **M** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *ArrayLike* *|* *None*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+        * **ignore\_nan** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
@@ -65,7 +65,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
     > **See also**
     > [`biweight_scale`](scikitplot.cexternals._astropy.stats.biweight_scale.html#scikitplot.cexternals._astropy.stats.biweight_scale "scikitplot.cexternals._astropy.stats.biweight_scale"), [`biweight_midvariance`](scikitplot.cexternals._astropy.stats.biweight_midvariance.html#scikitplot.cexternals._astropy.stats.biweight_midvariance "scikitplot.cexternals._astropy.stats.biweight_midvariance"), [`biweight_midcovariance`](scikitplot.cexternals._astropy.stats.biweight_midcovariance.html#scikitplot.cexternals._astropy.stats.biweight_midcovariance "scikitplot.cexternals._astropy.stats.biweight_midcovariance")
 
-    References
+    **References**
 
     [1]
 
@@ -75,9 +75,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
 
     <https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/biwloc.htm>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Generate random variates from a Gaussian distribution and return the
     biweight location of the distribution:
@@ -91,4 +89,3 @@ scikitplot.cexternals.\_astropy.stats.biweight\_location(**data**, **c=6.0**, **
     0.01535330525461019
 
     ```
-    Go BackOpen In Tab

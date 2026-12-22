@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 `GetDummies` emphasizes pandas-style expansion. `DummyCodeEncoder` owns
 fitted category state and inverse transformation. Choose based on lifecycle and

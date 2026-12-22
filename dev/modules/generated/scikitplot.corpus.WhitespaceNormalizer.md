@@ -1,25 +1,24 @@
-# WhitespaceNormalizer[#](#whitespacenormalizer "Link to this heading")
+# WhitespaceNormalizer
 
-class scikitplot.corpus.WhitespaceNormalizer(**collapse\_newlines=False**, **strip=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L314)[#](#scikitplot.corpus.WhitespaceNormalizer "Link to this definition")
+class scikitplot.corpus.WhitespaceNormalizer(*collapse\_newlines=False*, *strip=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L314)
 :   Collapse runs of whitespace and optionally strip leading/trailing space.
 
     Parameters:
-    :   ****collapse\_newlines****bool, optional
+    :   **collapse\_newlines**bool, optional
         :   When `True`, newline characters are treated as whitespace and
             collapsed with other spaces. When `False`, newlines are
             preserved (only intra-line spaces are collapsed). Default: `False`.
 
-        ****strip****bool, optional
+        **strip**bool, optional
         :   Strip leading and trailing whitespace from the result.
             Default: `True`.
 
     Parameters:
-    :   * ****collapse\_newlines**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****strip**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **collapse\_newlines** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **strip** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> norm = WhitespaceNormalizer()
     >>> from scikitplot.corpus._schema import CorpusDocument
@@ -28,13 +27,12 @@ class scikitplot.corpus.WhitespaceNormalizer(**collapse\_newlines=False**, **str
     'Hello world.'
 
     ```
-    Go BackOpen In Tab
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L226)[#](#scikitplot.corpus.WhitespaceNormalizer.normalize_doc "Link to this definition")
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Input document.
 
         Returns:
@@ -43,28 +41,28 @@ class scikitplot.corpus.WhitespaceNormalizer(**collapse\_newlines=False**, **str
                 modified.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L345)[#](#scikitplot.corpus.WhitespaceNormalizer.normalize_text "Link to this definition")
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L345)
     :   Collapse whitespace in the text.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The text to normalise.
 
         Returns:
         :   str
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

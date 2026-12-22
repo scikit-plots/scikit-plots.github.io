@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-nc-plot-nc-test-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# nc with examples[#](#nc-with-examples "Link to this heading")
+# nc with examples
 
 Examples related to the [`nc`](../../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc") module.
 
@@ -34,9 +34,9 @@ print(nc.__doc__)
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.001 seconds)
+**Total running time of the script:** (0 minutes 0.001 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo18.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/nc/plot_nc_test.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo18.svg)](../../lite/lab/index.html?path=auto_examples/nc/plot_nc_test.ipynb)
+[![Launch binder](../../_images/binder_badge_logo19.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/nc/plot_nc_test.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo19.svg)](../../lite/lab/index.html?path=auto_examples/nc/plot_nc_test.ipynb)
 
 [`Download Jupyter notebook: plot_nc_test.ipynb`](../../_downloads/2518cee9e69ef25be28fe3717c6c40c2/plot_nc_test.ipynb)
 
@@ -44,7 +44,7 @@ print(nc.__doc__)
 
 [`Download zipped: plot_nc_test.zip`](../../_downloads/9864befbfee786e65dc0e8641df97878/plot_nc_test.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

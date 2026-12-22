@@ -1,6 +1,6 @@
-# devel\_numpy\_c\_api\_python[#](#devel-numpy-c-api-python "Link to this heading")
+# devel\_numpy\_c\_api\_python
 
-## Devel NumPy: optional[#](#devel-numpy-optional "Link to this heading")
+## Devel NumPy: optional
 
 Optional NumPy import pattern.
 
@@ -28,7 +28,7 @@ def maybe_mean(x: Sequence[float]) -> float:
 
 ```
 
-## NumPy conversion (Python)[#](#numpy-conversion-python "Link to this heading")
+## NumPy conversion (Python)
 
 Optional NumPy usage with explicit import.
 
@@ -51,7 +51,7 @@ def as_float64_array(x: Any):
 
 ```
 
-## Dataclass Point (Python)[#](#dataclass-point-python "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""
@@ -70,7 +70,7 @@ def norm2(p: Point) -> float:
 
 ```
 
-## Dataclass Point (Python)[#](#id1 "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""
@@ -89,7 +89,7 @@ def norm2(p: Point) -> float:
 
 ```
 
-## Dataclass Point (Python)[#](#id2 "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""

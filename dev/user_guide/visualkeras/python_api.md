@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 The stable surface is what [`scikitplot.visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") exports: the views
 (`layered_view`, `graph_view`, `functional_view`, `lenet_view`,

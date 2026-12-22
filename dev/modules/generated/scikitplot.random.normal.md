@@ -1,23 +1,23 @@
-# normal[#](#normal "Link to this heading")
+# normal
 
-scikitplot.random.normal(**self**, **loc=0.0**, **scale=1.0**, **size=None**)[#](#scikitplot.random.normal "Link to this definition")
+scikitplot.random.normal(*self*, *loc=0.0*, *scale=1.0*, *size=None*)
 :   Normal distribution (Box-Muller transform).
 
     Parameters:
-    :   ****loc****float, default=0.0
+    :   **loc**float, default=0.0
         :   Mean
 
-        ****scale****float, default=1.0
+        **scale**float, default=1.0
         :   Standard deviation
 
-        ****size****int or tuple, optional
+        **size**int or tuple, optional
         :   Output shape
 
     Returns:
     :   float or ndarray
         :   Normal samples
 
-    Notes
+    **Notes**
 
     Uses the Box-Muller transform:
     :   z = sqrt(-2 \* log(u1)) \* cos(2 \* pi \* u2)
@@ -33,13 +33,11 @@ scikitplot.random.normal(**self**, **loc=0.0**, **scale=1.0**, **size=None**)[#]
     GCC -Wstringop-overflow false positives triggered by Python 3.13t’s
     free-threaded Py\_INCREF atomic operations.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> gen = KissGenerator(42)
     >>> gen.normal(0, 1, size=1000)
     array([...])
 
     ```
-    Go BackOpen In Tab

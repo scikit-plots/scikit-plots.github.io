@@ -1,6 +1,6 @@
-# rayleightest[#](#rayleightest "Link to this heading")
+# rayleightest
 
-scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **weights=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/circstats.py#L407)[#](#scikitplot.cexternals._astropy.stats.rayleightest "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.rayleightest(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L407)
 :   Performs the Rayleigh test of uniformity.
 
     This test is used to identify a non-uniform distribution, i.e. it is
@@ -13,31 +13,31 @@ scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **we
     Small p-values suggest to reject the null hypothesis.
 
     Parameters:
-    :   ****data****ndarray or `~astropy.units.Quantity`
+    :   **data**ndarray or `~astropy.units.Quantity`
         :   Array of circular (directional) data, which is assumed to be in
             radians whenever `data` is `numpy.ndarray`.
 
-        ****axis****int, optional
+        **axis**int, optional
         :   Axis along which the Rayleigh test will be performed.
 
-        ****weights****numpy.ndarray, optional
+        **weights**numpy.ndarray, optional
         :   In case of grouped data, the i-th element of `weights` represents a
             weighting factor for each group such that `np.sum(weights, axis)`
             equals the number of observations.
             See [[1]](#r766f7c3f3213-1), remark 1.4, page 22, for detailed explanation.
 
     Returns:
-    :   ****p-value****float or `~astropy.units.Quantity` [‘dimensionless’]
+    :   **p-value**float or `~astropy.units.Quantity` [‘dimensionless’]
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **Quantity**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****weights**** (**NDArray** **|** **None**)
+    :   * **data** (*NDArray* *|* *Quantity*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **weights** (*NDArray* *|* *None*)
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | Quantity
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -61,9 +61,8 @@ scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **we
     Statistics. 1983.
     <<http://wexler.free.fr/library/files/wilkie%20(1983)%20rayleigh%20test%20for%20randomness%20of%20circular%20data.pdf>>
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from astropy.stats import rayleightest
@@ -73,4 +72,3 @@ scikitplot.cexternals.\_astropy.stats.rayleightest(**data**, **axis=None**, **we
     <Quantity 0.2563487733797317>
 
     ```
-    Go BackOpen In Tab

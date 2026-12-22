@@ -1,10 +1,10 @@
-# Astropy Testing Tools[#](#astropy-testing-tools "Link to this heading")
+# Astropy Testing Tools
 
 This section is primarily a reference for developers that want to understand or
 add to the Astropy testing machinery. See [Testing Guidelines](../guide_test.html) for an
 overview of running or writing the tests.
 
-## Details[#](#details "Link to this heading")
+## Details
 
 The dependencies used by the Astropy test suite are provided by a separate
 package called [pytest-astropy](https://pypi.org/project/pytest-astropy/). This package provides the `pytest`
@@ -17,11 +17,11 @@ Astropy, in the `pyproject.toml` file they are not included under the
 `[project.optional-dependences]` in named sections such as `test` or `dev_all`.
 
 In particular the `test` dependencies are the minimal set of dependencies for running
-astropy tests and you would use this primarily to check that tests pass **without** the
+astropy tests and you would use this primarily to check that tests pass *without* the
 optional dependencies. This is not common and would normally be done with `tox -e
 test`.
 
-## `astropy.tests.helper` Module[#](#astropy-tests-helper-module "Link to this heading")
+## `astropy.tests.helper` Module
 
 To ease development of tests that work with Astropy, the
 `astropy.tests.helper` module provides some utility functions to make
@@ -34,7 +34,7 @@ library, [pytest](https://docs.pytest.org/en/stable/), or [numpy.testing](https:
 contains primarily functionality specific to the astropy core package or
 packages that follow the Astropy package template.
 
-### Conversion Guide[#](#conversion-guide "Link to this heading")
+### Conversion Guide
 
 Some long-standing functionality has been removed.
 The following table maps them to what you should use instead.
@@ -51,7 +51,7 @@ The following table maps them to what you should use instead.
 | `astropy.tests.helper.treat_deprecations_as_exceptions` | <https://docs.pytest.org/en/stable/warnings.html> |
 | `astropy.tests.plugins.display` | `pytest-astropy-header` package |
 
-### Reference/API[#](#reference-api "Link to this heading")
+### Reference/API
 
 ```
 .. module:: astropy.tests.helper
@@ -62,7 +62,7 @@ The following table maps them to what you should use instead.
 
 ```
 
-## Astropy Test Runner[#](#astropy-test-runner "Link to this heading")
+## Astropy Test Runner
 
 > **Warning**
 > `astropy.test`, `TestRunner`, and `TestRunnerBase` are deprecated as of v8.0.
@@ -87,7 +87,7 @@ packages to add or remove keyword arguments to their test runners, or define a
 whole new set of arguments by subclassing from
 `~astropy.tests.runner.TestRunnerBase`.
 
-### Reference/API[#](#id1 "Link to this heading")
+### Reference/API
 
 ```
 .. module:: astropy.tests.runner

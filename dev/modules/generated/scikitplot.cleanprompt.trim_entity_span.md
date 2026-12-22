@@ -1,13 +1,13 @@
-# trim\_entity\_span[#](#trim-entity-span "Link to this heading")
+# trim\_entity\_span
 
-scikitplot.cleanprompt.trim\_entity\_span(**text**, **start**, **end**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_engines.py#L236)[#](#scikitplot.cleanprompt.trim_entity_span "Link to this definition")
+scikitplot.cleanprompt.trim\_entity\_span(*text*, *start*, *end*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L236)
 :   Shrink an entity span until it carries no unmatched bracket.
 
     Parameters:
-    :   ****text****str
+    :   **text**str
         :   The original text.
 
-        ****start, end****int
+        **start, end**int
         :   The span an engine reported, as offsets into `text`.
 
     Returns:
@@ -16,16 +16,16 @@ scikitplot.cleanprompt.trim\_entity\_span(**text**, **start**, **end**)[[source]
             once the brackets were removed and should be dropped.
 
     Parameters:
-    :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****start**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****end**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **start** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **end** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Developer notes — why entity spans need validating at all.****
+    **Developer notes — why entity spans need validating at all.**
 
     Every structural pattern carries a validator: a card number passes Luhn, an
     IBAN passes mod-97, a dotted quad has octets in range. Entity spans came
@@ -35,15 +35,15 @@ scikitplot.cleanprompt.trim\_entity\_span(**text**, **start**, **end**)[[source]
     On `Mustafa Kemal Atatürk[e] (c. 1881)` spaCy returns the person as
     `'Mustafa Kemal Atatürk[e'` — it swallows the opening bracket and the
     footnote letter and leaves the closing one behind. Two things go wrong at
-    once. The vault records the person’s name **with** `[e` on the end, which
+    once. The vault records the person’s name *with* `[e` on the end, which
     is simply the wrong value and would be restored into any later text. And
     the prompt goes out carrying `[PERSON-1]]`, a malformed placeholder,
     which a language model is then more likely to rewrite or drop — the very
     failure that [`restore`](scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore "scikitplot.cleanprompt.restore") has to be lenient
     about further down the pipeline.
 
-    The rule is structural, not a guess about meaning: **a value may not contain
-    an unmatched bracket**. A span is truncated at its first unmatched opener
+    The rule is structural, not a guess about meaning: *a value may not contain
+    an unmatched bracket*. A span is truncated at its first unmatched opener
     and started after its last unmatched closer. Balanced brackets inside a
     span — `Acme (Europe) Ltd` — are left alone, because there is nothing
     malformed about them.
@@ -52,9 +52,8 @@ scikitplot.cleanprompt.trim\_entity\_span(**text**, **start**, **end**)[[source]
     `St.` end in one legitimately and deciding which is which would be the
     kind of guess this submodule does not make.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> text = "Mustafa Kemal Atatürk[e] founded it"
     >>> start, end = trim_entity_span(text, 0, 23)
@@ -66,4 +65,3 @@ scikitplot.cleanprompt.trim\_entity\_span(**text**, **start**, **end**)[[source]
     'Acme (Europe) Ltd'
 
     ```
-    Go BackOpen In Tab

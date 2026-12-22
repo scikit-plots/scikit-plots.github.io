@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-visualkeras-plot-dl-ann-conv-dense-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Visualkeras: Spam Classification Conv1D Dense Example[#](#visualkeras-spam-classification-conv1d-dense-example "Link to this heading")
+# Visualkeras: Spam Classification Conv1D Dense Example
 
 An example showing Spam the [`visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") function
 used by a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model.
@@ -196,9 +196,9 @@ _show(img_spam)
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.017 seconds)
+**Total running time of the script:** (0 minutes 1.017 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)
+[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_ann_conv_dense.ipynb)
 
 [`Download Jupyter notebook: plot_dl_ann_conv_dense.ipynb`](../../_downloads/ea138cb1789c8386df7cc590b3f1de1d/plot_dl_ann_conv_dense.ipynb)
 
@@ -206,7 +206,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_dl_ann_conv_dense.zip`](../../_downloads/a02deea991dfb31fa7b6ec92eabe6050/plot_dl_ann_conv_dense.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_dl_ann_dense_thumb.png)
 

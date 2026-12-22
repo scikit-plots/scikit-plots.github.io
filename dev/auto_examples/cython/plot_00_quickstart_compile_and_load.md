@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-00-quickstart-compile-and-load-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cython quickstart: compile\_and\_load[#](#cython-quickstart-compile-and-load "Link to this heading")
+# Cython quickstart: compile\_and\_load
 
 This example shows the minimal workflow:
 
@@ -11,7 +11,7 @@ This example shows the minimal workflow:
 3. Inspect build/cache metadata (key, build dir, artifact path).
 4. Demonstrate profiles, pin/alias, and restart-safe re-import by key.
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 Runtime compilation requires:
 
@@ -68,7 +68,7 @@ Prereq ok: False
 
 ```
 
-## Generate `python` Module from `python`[#](#generate-python-module-from-python "Link to this heading")
+## Generate `python` Module from `python`
 
 ```
 if not report.get('cython', {}).get('ok'):
@@ -196,7 +196,7 @@ CacheStats(cache_root=PosixPath('/home/circleci/.cache/scikitplot/cython'), n_mo
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 3.150 seconds)
+**Total running time of the script:** (0 minutes 3.150 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_00_quickstart_compile_and_load.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_00_quickstart_compile_and_load.ipynb)
 
@@ -206,7 +206,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_00_quickstart_compile_and_load.zip`](../../_downloads/e6f66caf2036c87f30d44cbfdb58537c/plot_00_quickstart_compile_and_load.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_04_pin_alias_thumb.png)
 

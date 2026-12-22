@@ -1,10 +1,10 @@
-# is\_valid\_key[#](#is-valid-key "Link to this heading")
+# is\_valid\_key
 
-scikitplot.cython.is\_valid\_key(**key**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_cache.py#L114)[#](#scikitplot.cython.is_valid_key "Link to this definition")
+scikitplot.cython.is\_valid\_key(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L114)
 :   Return True if `key` is a valid cache key.
 
     Parameters:
-    :   ****key****str
+    :   **key**str
         :   Candidate cache key.
 
     Returns:
@@ -12,7 +12,7 @@ scikitplot.cython.is\_valid\_key(**key**)[[source]](https://github.com/scikit-pl
         :   True if `key` is a 64-character hex digest.
 
     Parameters:
-    :   ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")

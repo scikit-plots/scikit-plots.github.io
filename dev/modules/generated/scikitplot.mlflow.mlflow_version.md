@@ -1,6 +1,6 @@
-# mlflow\_version[#](#mlflow-version "Link to this heading")
+# mlflow\_version
 
-scikitplot.mlflow.mlflow\_version()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_utils.py#L97)[#](#scikitplot.mlflow.mlflow_version "Link to this definition")
+scikitplot.mlflow.mlflow\_version()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_utils.py#L97)
 :   Retrieve the installed MLflow version (if available).
 
     Returns:
@@ -8,9 +8,9 @@ scikitplot.mlflow.mlflow\_version()[[source]](https://github.com/scikit-plots/sc
         :   Parsed version if MLflow is importable and version can be resolved, otherwise None.
 
     Return type:
-    :   [**MlflowVersion**](scikitplot.mlflow.MlflowVersion.html#scikitplot.mlflow.MlflowVersion "scikitplot.mlflow._utils.MlflowVersion") | None
+    :   [*MlflowVersion*](scikitplot.mlflow.MlflowVersion.html#scikitplot.mlflow.MlflowVersion "scikitplot.mlflow._utils.MlflowVersion") | None
 
-    Notes
+    **Notes**
 
     Uses package metadata (`importlib.metadata.version`).
     Prefers module attribute `__version__` to support mocked or vendored MLflow.

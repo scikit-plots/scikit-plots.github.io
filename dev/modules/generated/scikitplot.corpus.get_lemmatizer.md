@@ -1,10 +1,10 @@
-# get\_lemmatizer[#](#get-lemmatizer "Link to this heading")
+# get\_lemmatizer
 
-scikitplot.corpus.get\_lemmatizer(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L909)[#](#scikitplot.corpus.get_lemmatizer "Link to this definition")
+scikitplot.corpus.get\_lemmatizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L909)
 :   Retrieve a registered lemmatizer by name.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Registry key.
 
     Returns:
@@ -13,10 +13,10 @@ scikitplot.corpus.get\_lemmatizer(**name**)[[source]](https://github.com/scikit-
 
     Raises:
     :   KeyError
-        :   If **name** has not been registered.
+        :   If *name* has not been registered.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**LemmatizerProtocol**](scikitplot.corpus.LemmatizerProtocol.html#scikitplot.corpus.LemmatizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.LemmatizerProtocol")
+    :   [*LemmatizerProtocol*](scikitplot.corpus.LemmatizerProtocol.html#scikitplot.corpus.LemmatizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.LemmatizerProtocol")

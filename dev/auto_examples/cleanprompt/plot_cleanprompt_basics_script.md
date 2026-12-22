@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-basics-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt Basics: Hide a Value, Then Get It Back[#](#cleanprompt-basics-hide-a-value-then-get-it-back "Link to this heading")
+# Cleanprompt Basics: Hide a Value, Then Get It Back
 
 The whole submodule is one loop with one hop in the middle that it does not
 control:
@@ -25,8 +25,8 @@ imports no `spacy`, no `flask`, no `cryptography` and no `numpy`, so
 this example runs on a bare installation.
 
 Every value below is a reserved one that cannot reach anybody: `example.com`
-is reserved by [****RFC 2606****](https://datatracker.ietf.org/doc/html/rfc2606.html), `+1 555 0100`–`0199` is the North American
-fiction block, and `192.0.2.0/24` is the [****RFC 5737****](https://datatracker.ietf.org/doc/html/rfc5737.html) documentation range.
+is reserved by [**RFC 2606**](https://datatracker.ietf.org/doc/html/rfc2606.html), `+1 555 0100`–`0199` is the North American
+fiction block, and `192.0.2.0/24` is the [**RFC 5737**](https://datatracker.ietf.org/doc/html/rfc5737.html) documentation range.
 
 ```
 # Authors: The scikit-plots developers
@@ -45,7 +45,7 @@ from pathlib import Path
 
 ```
 
-## 1. Give the vault somewhere temporary to live[#](#give-the-vault-somewhere-temporary-to-live "Link to this heading")
+## 1. Give the vault somewhere temporary to live
 
 A vault holds the values that were removed, in clear text. Left to itself
 the command line writes one into the platform state directory, which is the
@@ -67,7 +67,7 @@ Vault for this example: vault.json (inside a temporary directory)
 
 ```
 
-## 2. The text we are not willing to send[#](#the-text-we-are-not-willing-to-send "Link to this heading")
+## 2. The text we are not willing to send
 
 One address, one telephone number, one host. Short enough that you can check
 the output by eye, which is the point of a first example.
@@ -86,10 +86,10 @@ Draft a reply to ada@example.com. She called from +1 555 0142 about the outage o
 
 ```
 
-## 3. The command line: `encode`[#](#the-command-line-encode "Link to this heading")
+## 3. The command line: `encode`
 
-`encode` prints the prompt to ****standard output**** and its summary to
-****standard error****. That split is what makes the command pipeable: the thing
+`encode` prints the prompt to **standard output** and its summary to
+**standard error**. That split is what makes the command pipeable: the thing
 you paste into a chat window is the only thing on stdout.
 
 The gallery runs the module form, which always works. An installed
@@ -180,7 +180,7 @@ no original value survives in the prompt: True
 
 ```
 
-## 4. The command line: `decode`[#](#the-command-line-decode "Link to this heading")
+## 4. The command line: `decode`
 
 Paste the prompt into any chat. Whatever the model answers still contains
 the placeholders, because that is all it ever saw. `decode` reads the same
@@ -209,7 +209,7 @@ $ cleanprompt decode "Here is a draft:⏎⏎    Hi, thanks for calling from [PH.
 
 ```
 
-## 5. Ending the conversation[#](#ending-the-conversation "Link to this heading")
+## 5. Ending the conversation
 
 The vault accumulates across `encode` calls so that a reply quoting an
 earlier turn still restores. When the conversation is over, delete it.
@@ -237,7 +237,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 6. The same loop from Python[#](#the-same-loop-from-python "Link to this heading")
+## 6. The same loop from Python
 
 [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") returns an [`EncodedPrompt`](../../modules/generated/scikitplot.cleanprompt.EncodedPrompt.html#scikitplot.cleanprompt.EncodedPrompt "scikitplot.cleanprompt.EncodedPrompt"). `.text` is what you send;
 `.handle` is what [`decode`](../../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode") needs to put the values back. The handle
@@ -282,7 +282,7 @@ Here is a draft:
 
 ```
 
-## 7. Check the loop rather than describing it[#](#check-the-loop-rather-than-describing-it "Link to this heading")
+## 7. Check the loop rather than describing it
 
 The property worth asserting is that a reply which is exactly the redacted
 prompt restores to exactly the original text. That is invariant `I1` —
@@ -301,7 +301,7 @@ round trip exact: True
 
 ```
 
-## 8. One shot, if you only want to see it work[#](#one-shot-if-you-only-want-to-see-it-work "Link to this heading")
+## 8. One shot, if you only want to see it work
 
 `roundtrip` does all of the above in one command, with a stand-in reply, and
 prints the five stages side by side. It is the fastest way to show somebody
@@ -346,12 +346,12 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 9. What is **not** being detected[#](#what-is-not-being-detected "Link to this heading")
+## 9. What is *not* being detected
 
 Regular expressions find structured values. They cannot find a person’s
 name, and a redaction tool that quietly finds nothing looks exactly like a
 clean bill of health. `doctor` is the command that refuses to let that
-happen: it reports what is active ****and what is blind****.
+happen: it reports what is active **and what is blind**.
 
 Run it before trusting a redaction, not after.
 
@@ -382,7 +382,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 10. Cleanup[#](#cleanup "Link to this heading")
+## 10. Cleanup
 
 Remove the temporary vault directory. `forget --force` above already
 unlinked the vault file itself; this removes the directory that held it.
@@ -401,7 +401,7 @@ Temporary vault workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 7.736 seconds)
+**Total running time of the script:** (0 minutes 7.736 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_basics_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_basics_script.ipynb)
 
@@ -411,7 +411,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_basics_script.zip`](../../_downloads/29fa27ae6734ff5fa653b635d577c8af/plot_cleanprompt_basics_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_cli_usage_script_thumb.png)
 

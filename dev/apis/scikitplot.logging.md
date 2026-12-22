@@ -1,14 +1,14 @@
-# scikitplot.logging[#](#module-scikitplot.logging "Link to this heading")
+# scikitplot.logging
 
 [`logging`](#module-scikitplot.logging "scikitplot.logging") (alias, [`logger`](../modules/generated/scikitplot.logger.html#module-scikitplot.logger "scikitplot.logger")) module provide unified both Python [`logging`](https://docs.python.org/3/library/logging.html#module-logging "(in Python v3.15)") and [`logging.Logger`](../modules/generated/scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger") utilities.
 
-View aliases[#](#view-aliases "Link to this dropdown")
+**View aliases**
 
-****Main aliases****
+**Main aliases**
 
 `scikitplot.logging`
 
-****Compat aliases****
+**Compat aliases**
 
 `scikitplot.logger`
 
@@ -29,7 +29,7 @@ Module Dependencies:
 > **See also**
 > * [python/cpython](https://github.com/python/cpython/blob/main/Lib/logging/__init__.py)
 
-References
+**References**
 
 [[1](#id1)]
 
@@ -37,9 +37,9 @@ References
 “Tensorflow’s logging system”
 Tensorflow. https://github.com/tensorflow/tensorflow/blob/master/tensorflow/python/platform/tf\_logging.py#L94](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/python/platform/tf_logging.py#L94)
 
-****User guide.**** See the [Logging](../user_guide/logging/index.html#logging-index) section for further details.
+**User guide.** See the [Logging](../user_guide/logging/index.html#logging-index) section for further details.
 
-## Logging Levels[#](#logging-levels "Link to this heading")
+## Logging Levels
 
 |  |  |
 | --- | --- |
@@ -52,7 +52,7 @@ Tensorflow. https://github.com/tensorflow/tensorflow/blob/master/tensorflow/pyth
 | [`WARN`](../modules/generated/scikitplot.logging.WARN.html#scikitplot.logging.WARN "scikitplot.logging.WARN") | int([x]) -> integer int(x, base=10) -> integer |
 | [`WARNING`](../modules/generated/scikitplot.logging.WARNING.html#scikitplot.logging.WARNING "scikitplot.logging.WARNING") | int([x]) -> integer int(x, base=10) -> integer |
 
-## Logging Helpers[#](#logging-helpers "Link to this heading")
+## Logging Helpers
 
 |  |  |
 | --- | --- |
@@ -64,7 +64,7 @@ Tensorflow. https://github.com/tensorflow/tensorflow/blob/master/tensorflow/pyth
 | [`setLevel`](../modules/generated/scikitplot.logging.setLevel.html#scikitplot.logging.setLevel "scikitplot.logging.setLevel") | Set the logger's level. |
 | [`set_verbosity`](../modules/generated/scikitplot.logging.set_verbosity.html#scikitplot.logging.set_verbosity "scikitplot.logging.set_verbosity") | Set the verbosity level. |
 
-## Standard Library Compatibility[#](#standard-library-compatibility "Link to this heading")
+## Standard Library Compatibility
 
 Re-exported from [`logging`](https://docs.python.org/3/library/logging.html#module-logging "(in Python v3.15)") so this module can be used as a drop-in replacement.
 
@@ -81,15 +81,15 @@ Re-exported from [`logging`](https://docs.python.org/3/library/logging.html#modu
 | [`getLevelName`](../modules/generated/scikitplot.logging.getLevelName.html#scikitplot.logging.getLevelName "scikitplot.logging.getLevelName") | Return the textual or numeric representation of logging level 'level'. |
 | [`getLogger`](../modules/generated/scikitplot.logging.getLogger.html#scikitplot.logging.getLogger "scikitplot.logging.getLogger") | Return a logger with the specified name, creating it if necessary. |
 
-## Log the Message[#](#log-the-message "Link to this heading")
+## Log the Message
 
 Log the message at a predefined logging level.
 
 |  |  |
 | --- | --- |
 | [`log`](../modules/generated/scikitplot.logging.log.html#scikitplot.logging.log "scikitplot.logging.log") | Log a message at the specified log level. |
-| [`log_every_n`](../modules/generated/scikitplot.logging.log_every_n.html#scikitplot.logging.log_every_n "scikitplot.logging.log_every_n") | Log once per **n** calls from the same call site. |
-| [`log_first_n`](../modules/generated/scikitplot.logging.log_first_n.html#scikitplot.logging.log_first_n "scikitplot.logging.log_first_n") | Log only for the first **n** calls from the same call site. |
+| [`log_every_n`](../modules/generated/scikitplot.logging.log_every_n.html#scikitplot.logging.log_every_n "scikitplot.logging.log_every_n") | Log once per *n* calls from the same call site. |
+| [`log_first_n`](../modules/generated/scikitplot.logging.log_first_n.html#scikitplot.logging.log_first_n "scikitplot.logging.log_first_n") | Log only for the first *n* calls from the same call site. |
 | [`log_if`](../modules/generated/scikitplot.logging.log_if.html#scikitplot.logging.log_if "scikitplot.logging.log_if") | Log only if a condition is True. |
 | [`vlog`](../modules/generated/scikitplot.logging.vlog.html#scikitplot.logging.vlog "scikitplot.logging.vlog") | Log a message at the specified log level. |
 | [`debug`](../modules/generated/scikitplot.logging.debug-func.html#scikitplot.logging.debug "scikitplot.logging.debug") | Log a message at the DEBUG log level. |

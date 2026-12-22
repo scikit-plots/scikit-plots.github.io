@@ -1,4 +1,4 @@
-# Lean[#](#lean "Link to this heading")
+# Lean
 
 Evidence on Lean projects, read from source text with [`LeanIndex`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"):
 what a theorem claims, what its proof rests on, and whether any of that is

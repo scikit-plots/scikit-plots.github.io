@@ -1,4 +1,4 @@
-# My tags: model-workflow: cleanprompt[#](#my-tags-model-workflow-cleanprompt "Link to this heading")
+# My tags: model-workflow: cleanprompt
 
 With this tag
 

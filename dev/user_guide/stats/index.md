@@ -1,15 +1,15 @@
-# Stats[#](#stats "Link to this heading")
+# Stats
 
 Examples relevant to the [`stats`](../../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats") module.
 
-## Astrostatistics Tools (experimental)[#](#astrostatistics-tools-experimental "Link to this heading")
+## Astrostatistics Tools (experimental)
 
 Examples relevant to the [`stats`](../../modules/generated/scikitplot.cexternals._astropy.stats.html#module-scikitplot.cexternals._astropy.stats "scikitplot.cexternals._astropy.stats") module.
 
 Documentation is available in the docstrings and
 online at <https://www.astropy.org/>.
 
-## Tweedie Distribution (generalized family)[#](#tweedie-distribution-generalized-family "Link to this heading")
+## Tweedie Distribution (generalized family)
 
 Examples relevant to the [`_tweedie`](../../apis/scikitplot.externals.html#module-scikitplot.externals._tweedie "scikitplot.externals._tweedie") module.
 
@@ -28,7 +28,7 @@ Example of the Tweedie Family [`tweedie`](../../modules/generated/scikitplot.ext
 * 𝑝=2: Gamma distribution
 * 𝑝=3: Inverse Gaussian distribution
 
-### Common Applications[#](#common-applications "Link to this heading")
+### Common Applications
 
 Generalized Linear Models (GLMs): The Tweedie distributions are often used in GLMs, especially in cases where the data has non-constant variance or is overdispersed (i.e., variance greater than the mean).
 

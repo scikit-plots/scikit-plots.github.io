@@ -1,6 +1,6 @@
-# Python Data API Standards: array\_api\_extra (experimental)[#](#python-data-api-standards-array-api-extra-experimental "Link to this heading")
+# Python Data API Standards: array\_api\_extra (experimental)
 
-## Array API compatibility library[#](#array-api-compatibility-library "Link to this heading")
+## Array API compatibility library
 
 This module contains functions related to [`array_api_extra`](../../../apis/scikitplot.externals.html#module-scikitplot.externals.array_api_extra "scikitplot.externals.array_api_extra").
 

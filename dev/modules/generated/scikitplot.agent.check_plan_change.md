@@ -1,13 +1,13 @@
-# check\_plan\_change[#](#check-plan-change "Link to this heading")
+# check\_plan\_change
 
-scikitplot.agent.check\_plan\_change(**current**, **proposed**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_plan.py#L158)[#](#scikitplot.agent.check_plan_change "Link to this definition")
+scikitplot.agent.check\_plan\_change(*current*, *proposed*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L158)
 :   Refuse a plan change that would hide or rewrite progress.
 
     Parameters:
-    :   ****current****sequence of PlanItem
+    :   **current**sequence of PlanItem
         :   The plan in force.
 
-        ****proposed****sequence of PlanItem
+        **proposed**sequence of PlanItem
         :   The replacement, already validated by `normalize_plan`.
 
     Raises:
@@ -16,15 +16,14 @@ scikitplot.agent.check\_plan\_change(**current**, **proposed**)[[source]](https:
             or `dropped` item changes status or text.
 
     Parameters:
-    :   * ****current**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**PlanItem**](scikitplot.agent.PlanItem.html#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem")**]**)
-        * ****proposed**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**PlanItem**](scikitplot.agent.PlanItem.html#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem")**]**)
+    :   * **current** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*PlanItem*](scikitplot.agent.PlanItem.html#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem")*]*)
+        * **proposed** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*PlanItem*](scikitplot.agent.PlanItem.html#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem")*]*)
 
     Return type:
     :   None
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> old = [PlanItem("a", "read", "done")]
     >>> check_plan_change(old, [PlanItem("a", "read", "done"), PlanItem("b", "write")])
@@ -34,4 +33,3 @@ scikitplot.agent.check\_plan\_change(**current**, **proposed**)[[source]](https:
     ValueError: plan items ['a'] are missing; mark an item dropped instead of removing it.
 
     ```
-    Go BackOpen In Tab

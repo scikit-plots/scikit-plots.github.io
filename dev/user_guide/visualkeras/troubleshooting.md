@@ -1,4 +1,4 @@
-# Troubleshooting[#](#troubleshooting "Link to this heading")
+# Troubleshooting
 
 Unknown or missing shape
 :   Some custom/lazy layers do not expose a usable output shape at visualization

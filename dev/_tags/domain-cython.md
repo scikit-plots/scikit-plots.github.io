@@ -1,4 +1,4 @@
-# My tags: domain: cython[#](#my-tags-domain-cython "Link to this heading")
+# My tags: domain: cython
 
 With this tag
 

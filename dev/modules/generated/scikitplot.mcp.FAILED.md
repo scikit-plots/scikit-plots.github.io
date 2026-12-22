@@ -1,6 +1,6 @@
-# FAILED[#](#failed "Link to this heading")
+# FAILED
 
-scikitplot.mcp.FAILED = 'failed'[#](#scikitplot.mcp.FAILED "Link to this definition")
+scikitplot.mcp.FAILED = 'failed'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

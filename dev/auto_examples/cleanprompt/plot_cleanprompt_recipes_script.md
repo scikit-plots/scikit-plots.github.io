@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-recipes-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents[#](#cleanprompt-recipes-ci-gates-notebooks-pipelines-and-agents "Link to this heading")
+# Cleanprompt Recipes: CI Gates, Notebooks, Pipelines and Agents
 
 Six complete, working patterns for the places this submodule actually gets
 used. Each one is short, runs here, and is written so it can be lifted into a
@@ -81,7 +81,7 @@ def run(*arguments: str, limit: int = 0, env: dict | None = None):
 
 ```
 
-## Recipe 1 — a CI gate[#](#recipe-1-a-ci-gate "Link to this heading")
+## Recipe 1 — a CI gate
 
 `scan` exists for exactly this. It runs the same detection as everything
 else and reports through the only channel a build system reads: the exit
@@ -169,7 +169,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## Recipe 2 — a pre-commit hook[#](#recipe-2-a-pre-commit-hook "Link to this heading")
+## Recipe 2 — a pre-commit hook
 
 The same gate, one step earlier. Add this to `.pre-commit-config.yaml`:
 
@@ -186,12 +186,12 @@ repos:
 ```
 
 `pre-commit` appends the changed file names to `entry`, which is why the
-command ends with `--in`. Because the hook runs on the **staged** content,
+command ends with `--in`. Because the hook runs on the *staged* content,
 it catches the value before it exists in history — which matters, because
 removing a value from a Git history is considerably harder than not
 committing it.
 
-## Recipe 3 — a notebook helper[#](#recipe-3-a-notebook-helper "Link to this heading")
+## Recipe 3 — a notebook helper
 
 In a notebook the prompt is usually built from data, so the risk is not a
 value you typed but one that arrived in a dataframe. Wrap the send.
@@ -251,7 +251,7 @@ is worth very little unless something checks that it worked, and the cheapest
 place to check is the boundary itself. Keep those assertions in the real
 version too.
 
-## Recipe 4 — a reproducible batch pass[#](#recipe-4-a-reproducible-batch-pass "Link to this heading")
+## Recipe 4 — a reproducible batch pass
 
 For a directory of documents, use `redact` rather than `encode`: it
 defaults to `--vault-mode overwrite`, which is what a reproducible pipeline
@@ -346,9 +346,9 @@ and is the wrong default for a repository — add `*.vault.json` to
 `.gitignore`, or encrypt with `--encrypt` and keep the passphrase
 elsewhere.
 
-## Recipe 5 — between an agent and a model API[#](#recipe-5-between-an-agent-and-a-model-api "Link to this heading")
+## Recipe 5 — between an agent and a model API
 
-The shape that matters here is that the vault belongs to the ****conversation****,
+The shape that matters here is that the vault belongs to the **conversation**,
 not to the call. A [`Session`](../../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session") held for the life of the exchange gives a
 value the same label in turn seven that it had in turn one, which is what lets
 the model refer back to it.
@@ -438,7 +438,7 @@ no value reached the transport: True
 
 ```
 
-## Recipe 6 — keeping values out of the logs[#](#recipe-6-keeping-values-out-of-the-logs "Link to this heading")
+## Recipe 6 — keeping values out of the logs
 
 The loop above protects the model. It does nothing about the log line your
 framework writes just before the call, which is a common way for a value to
@@ -447,7 +447,7 @@ escape a system that redacts correctly everywhere it was designed to.
 [`redacting`](../../modules/generated/scikitplot.cleanprompt.redacting.html#scikitplot.cleanprompt.redacting "scikitplot.cleanprompt.redacting") installs a filter for literal strings you hold — tokens,
 passphrases, a customer identifier you were given. It is deliberately
 literal rather than pattern-based, so treat it as a last line of defence for
-****named**** values, never as a substitute for redacting the prompt.
+**named** values, never as a substitute for redacting the prompt.
 
 ```
 from scikitplot.cleanprompt import redacting  # noqa: E402
@@ -482,9 +482,9 @@ the held value is absent: True
 
 ```
 
-## 7. Two more worth knowing about[#](#two-more-worth-knowing-about "Link to this heading")
+## 7. Two more worth knowing about
 
-****The local web interface.**** `cleanprompt flask` serves a paste-and-go page
+**The local web interface.** `cleanprompt flask` serves a paste-and-go page
 on loopback, and `cleanprompt docker` writes a Dockerfile and a compose
 file for it. No server is started in a documentation build:
 
@@ -502,7 +502,7 @@ any other non-loopback bind additionally requires `--allow-remote`.
 Three things in the generated files are worth checking, and each is derived
 from the runtime rather than written by hand:
 
-* every launch line publishes on ****loopback**** (`-p 127.0.0.1:5000:5000`).
+* every launch line publishes on **loopback** (`-p 127.0.0.1:5000:5000`).
   `-p 5000:5000` without an address publishes on every interface of the
   host;
 * with `--with-ner` the image installs the model the runtime resolves and
@@ -680,7 +680,7 @@ $ cleanprompt flask --docker --debug
 
 ```
 
-****The interactive session.**** `cleanprompt cli` is a paste-and-go terminal
+**The interactive session.** `cleanprompt cli` is a paste-and-go terminal
 loop that holds one vault for the whole session: paste a prompt, copy the
 redacted version, paste the reply back, read the restored answer. It needs a
 terminal, so it is shown rather than run. The transcript below is real
@@ -709,7 +709,7 @@ cleanprompt>
 
 ```
 
-Note the banner: the session says what it is ****blind to**** before you paste
+Note the banner: the session says what it is **blind to** before you paste
 anything, which is the one moment that warning is worth reading.
 
 ```
@@ -731,7 +731,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 8. Cleanup[#](#cleanup "Link to this heading")
+## 8. Cleanup
 
 ```
 run("forget", "--force")
@@ -752,7 +752,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: advanced](../../_tags/level-advanced.html) [purpose: reference](../../_tags/purpose-reference.html)
 
-****Total running time of the script:**** (0 minutes 6.994 seconds)
+**Total running time of the script:** (0 minutes 6.994 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_recipes_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_recipes_script.ipynb)
 
@@ -762,7 +762,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_recipes_script.zip`](../../_downloads/a4f048f886303f63432a4c06497dd30c/plot_cleanprompt_recipes_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_basics_script_thumb.png)
 

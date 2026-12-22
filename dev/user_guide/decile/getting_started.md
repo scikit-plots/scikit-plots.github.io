@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 For direct arrays, the KDS functions are the shortest path:
 

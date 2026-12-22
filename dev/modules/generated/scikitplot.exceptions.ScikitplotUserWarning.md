@@ -1,6 +1,6 @@
-# ScikitplotUserWarning[#](#scikitplotuserwarning "Link to this heading")
+# ScikitplotUserWarning
 
-exception scikitplot.exceptions.ScikitplotUserWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L336)[#](#scikitplot.exceptions.ScikitplotUserWarning "Link to this definition")
+exception scikitplot.exceptions.ScikitplotUserWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L336)
 :   The primary warning class for scikit-plots.
 
     Use this if you do not need a specific sub-class.

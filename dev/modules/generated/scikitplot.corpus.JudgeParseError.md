@@ -1,18 +1,18 @@
-# JudgeParseError[#](#judgeparseerror "Link to this heading")
+# JudgeParseError
 
-exception scikitplot.corpus.JudgeParseError(**reason**, **text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L211)[#](#scikitplot.corpus.JudgeParseError "Link to this definition")
+exception scikitplot.corpus.JudgeParseError(*reason*, *text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L211)
 :   A judge’s response that is not a valid verdict.
 
     Parameters:
-    :   ****reason****str
+    :   **reason**str
         :   What is wrong, with the JSON path of the offending field.
 
-        ****text****str
+        **text**str
         :   The response, unchanged.
 
     Parameters:
-    :   * ****reason**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **reason** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   None
@@ -21,8 +21,8 @@ exception scikitplot.corpus.JudgeParseError(**reason**, **text**)[[source]](http
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****reason**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **reason** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   None

@@ -2,12 +2,12 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-08-vector-ops-without-numpy-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Vector ops without NumPy: array(‘d’) + memoryviews[#](#vector-ops-without-numpy-array-d-memoryviews "Link to this heading")
+# Vector ops without NumPy: array(‘d’) + memoryviews
 
 You can write fast numeric code without NumPy using Python’s `array` module
 and typed memoryviews.
 
-## Why this works[#](#why-this-works "Link to this heading")
+## Why this works
 
 `array('d')` exposes the buffer protocol, so Cython can view its memory as a
 contiguous `double[:]` without copying.
@@ -18,7 +18,7 @@ This example scales a vector in-place and demonstrates:
 * strict input validation (buffer-compatible, correct itemsize)
 * optional compiler directives for speed (boundscheck/wraparound)
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 This example does not require NumPy.
 
@@ -44,7 +44,7 @@ def py_scale(x: array, a: float) -> None:
 
 ```
 
-## Generate `python` Module from `cython`[#](#generate-python-module-from-cython "Link to this heading")
+## Generate `python` Module from `cython`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -143,7 +143,7 @@ As expected, scale rejected array('f'):
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.931 seconds)
+**Total running time of the script:** (0 minutes 1.931 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_08_vector_ops_without_numpy.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_08_vector_ops_without_numpy.ipynb)
 
@@ -153,7 +153,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_08_vector_ops_without_numpy.zip`](../../_downloads/711cdf8a9c722f8b50cd1936449cceed/plot_08_vector_ops_without_numpy.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_07_cpp_mode_basics_thumb.png)
 

@@ -1,6 +1,6 @@
-# How it works[#](#how-it-works "Link to this heading")
+# How it works
 
-## Metric contract[#](#metric-contract "Link to this heading")
+## Metric contract
 
 The public metric uses unit costs:
 
@@ -26,7 +26,7 @@ normalized_similarity  = 1 - D / M
 For two empty sequences, normalized distance is `0.0` and normalized
 similarity is `1.0`.
 
-## No hidden preprocessing[#](#no-hidden-preprocessing "Link to this heading")
+## No hidden preprocessing
 
 The facade does not silently:
 
@@ -52,7 +52,7 @@ rank(
 
 ```
 
-## Backend selection and execution[#](#backend-selection-and-execution "Link to this heading")
+## Backend selection and execution
 
 Automatic availability selection prefers:
 
@@ -65,8 +65,8 @@ The external GPL `Levenshtein` package is never selected automatically.
 
 There is an important implementation distinction:
 
-* ****availability fallback**** chooses a usable backend before computation;
-* ****runtime fallback**** handles an accelerator that fails while computing.
+* **availability fallback** chooses a usable backend before computation;
+* **runtime fallback** handles an accelerator that fails while computing.
 
 Each `distance()`, `rank()` or `closest()` call uses one execution plan.
 When the chosen accelerator fails at runtime, the plan warns once, stops using
@@ -75,7 +75,7 @@ it for the rest of the call and tries the next available safe backend
 maintenance finding `LV-001`, which recorded that a runtime failure used to
 jump straight to pure Python.
 
-## Provenance[#](#provenance "Link to this heading")
+## Provenance
 
 Ranking results store the backend that actually computed each match:
 

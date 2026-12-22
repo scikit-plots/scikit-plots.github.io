@@ -1,6 +1,6 @@
-# PolicyError[#](#policyerror "Link to this heading")
+# PolicyError
 
-exception scikitplot.cleanprompt.PolicyError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L53)[#](#scikitplot.cleanprompt.PolicyError "Link to this definition")
+exception scikitplot.cleanprompt.PolicyError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L53)
 :   A [`RedactionPolicy`](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") is invalid.
 
     Raised for contradictory or malformed configuration, such as an empty

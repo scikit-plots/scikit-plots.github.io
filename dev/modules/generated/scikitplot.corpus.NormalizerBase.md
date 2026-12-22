@@ -1,6 +1,6 @@
-# NormalizerBase[#](#normalizerbase "Link to this heading")
+# NormalizerBase
 
-class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L130)[#](#scikitplot.corpus.NormalizerBase "Link to this definition")
+class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L130)
 :   Abstract base class for all text normalisers.
 
     A normaliser receives a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
@@ -10,17 +10,17 @@ class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots
 
     Normalisers are composable via [`NormalizationPipeline`](scikitplot.corpus.NormalizationPipeline.html#scikitplot.corpus.NormalizationPipeline "scikitplot.corpus.NormalizationPipeline").
 
-    Notes
+    **Notes**
 
     Subclasses must implement [`normalize_doc`](#scikitplot.corpus.NormalizerBase.normalize_doc "scikitplot.corpus.NormalizerBase.normalize_doc"). They must never
     call [`CorpusDocument.replace`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument.replace "scikitplot.corpus.CorpusDocument.replace") with `text=` — only
     `normalized_text=` may be modified.
 
-    abstractmethod normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L148)[#](#scikitplot.corpus.NormalizerBase.normalize_doc "Link to this definition")
+    abstractmethod normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L148)
     :   Apply normalisation to `doc`.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Input document. Must be a valid, validated instance.
 
         Returns:
@@ -29,7 +29,7 @@ class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots
                 never modified.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")

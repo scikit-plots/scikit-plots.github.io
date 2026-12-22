@@ -2,27 +2,27 @@
 > [Go to the end](#sphx-glr-download-auto-examples-memmap-plot-mman-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Memory-Mapping Showcase – Basic / Medium / Advanced[#](#memory-mapping-showcase-basic-medium-advanced "Link to this heading")
+# Memory-Mapping Showcase – Basic / Medium / Advanced
 
 This gallery example demonstrates the
 [`MemoryMap`](../../modules/generated/scikitplot.memmap.MemoryMap.html#scikitplot.memmap.MemoryMap "scikitplot.memmap.MemoryMap") module at
 three levels of complexity.
 
-* ****Basic**** – anonymous mapping: write bytes, read them back, verify.
-* ****Medium**** – file-backed mapping with `msync`; visualise the on-disk
+* **Basic** – anonymous mapping: write bytes, read them back, verify.
+* **Medium** – file-backed mapping with `msync`; visualise the on-disk
   :   byte layout with Matplotlib.
-* ****Advanced****– zero-copy NumPy view (`as_numpy_array`), dynamic
+* **Advanced**– zero-copy NumPy view (`as_numpy_array`), dynamic
   :   protection changes via `mprotect`, and a micro-benchmark
       comparing `read()` vs the NumPy view.
 
 All three sections are self-contained; you can run just the one you need.
 
-## Prerequisites[#](#prerequisites "Link to this heading")
+## Prerequisites
 
 * The `mman` Cython extension must be compiled and importable.
 * NumPy and Matplotlib are required for the Medium and Advanced sections.
 
-### Imports[#](#imports "Link to this heading")
+### Imports
 
 ```
 import os
@@ -43,9 +43,9 @@ from scikitplot.memmap import (
 
 ```
 
-#### BASIC – anonymous mapping: write / read / verify[#](#basic-anonymous-mapping-write-read-verify "Link to this heading")
+#### BASIC – anonymous mapping: write / read / verify
 
-An **anonymous** mapping is backed by RAM only — no file on disk. This is
+An *anonymous* mapping is backed by RAM only — no file on disk. This is
 the simplest way to get a writable memory region managed by the kernel.
 
 ```
@@ -84,9 +84,9 @@ print("[BASIC] mapping closed automatically by context manager.\n")
 
 ```
 
-#### MEDIUM – file-backed mapping: write, sync, read back, visualise[#](#medium-file-backed-mapping-write-sync-read-back-visualise "Link to this heading")
+#### MEDIUM – file-backed mapping: write, sync, read back, visualise
 
-A **file-backed** mapping lets you read/write a file as if it were an array
+A *file-backed* mapping lets you read/write a file as if it were an array
 in RAM. With `PY_MAP_SHARED` + `msync` every modification is flushed to
 disk. We then re-read the raw file to prove the bytes made it.
 
@@ -181,7 +181,7 @@ print("[MEDIUM] temp file removed.\n")
 
 ```
 
-#### ADVANCED – zero-copy NumPy, mprotect lifecycle, micro-benchmark[#](#advanced-zero-copy-numpy-mprotect-lifecycle-micro-benchmark "Link to this heading")
+#### ADVANCED – zero-copy NumPy, mprotect lifecycle, micro-benchmark
 
 `as_numpy_array()` returns a NumPy ndarray that shares the mapped buffer
 byte-for-byte — no copy. We also exercise `mprotect()` to toggle
@@ -303,9 +303,9 @@ print("[ADVANCED] done.\n")
 
 Tags: [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.173 seconds)
+**Total running time of the script:** (0 minutes 1.173 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo15.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/memmap/plot_mman.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo15.svg)](../../lite/lab/index.html?path=auto_examples/memmap/plot_mman.ipynb)
+[![Launch binder](../../_images/binder_badge_logo16.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/memmap/plot_mman.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo16.svg)](../../lite/lab/index.html?path=auto_examples/memmap/plot_mman.ipynb)
 
 [`Download Jupyter notebook: plot_mman.ipynb`](../../_downloads/854848fb4d4b8e74b94d2d71304d9827/plot_mman.ipynb)
 
@@ -313,7 +313,7 @@ Tags: [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_
 
 [`Download zipped: plot_mman.zip`](../../_downloads/4ff99f121ee4a595eacc7f3cbe262297/plot_mman.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

@@ -1,4 +1,4 @@
-# Nc (NumCpp)[#](#nc-numcpp "Link to this heading")
+# Nc (NumCpp)
 
 Examples relevant to the [`nc`](../../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc") module with [`_numcpp`](../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals._numcpp "scikitplot.cexternals._numcpp").
 
@@ -9,7 +9,7 @@ Examples relevant to the [`nc`](../../apis/scikitplot.nc.html#module-scikitplot.
 * <https://numcpp.readthedocs.io/en/latest/>
 * <https://numcpp.readthedocs.io/en/latest/commandTable.html>
 
-Examples
+**Examples**
 
 ```
 from scikitplot import nc

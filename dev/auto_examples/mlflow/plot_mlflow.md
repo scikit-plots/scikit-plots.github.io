@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-mlflow-plot-mlflow-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# MLflow[#](#sphx-glr-auto-examples-mlflow-plot-mlflow-py "Link to this heading")
+# MLflow
 
 An example showing the [`mlflow`](../../apis/scikitplot.mlflow.html#module-scikitplot.mlflow "scikitplot.mlflow") submodule..
 
@@ -12,9 +12,9 @@ An example showing the [`mlflow`](../../apis/scikitplot.mlflow.html#module-sciki
 
 ```
 
-## mlflow workflow helper[#](#mlflow-workflow-helper "Link to this heading")
+## mlflow workflow helper
 
-Adds a ****project-level configuration**** mechanism so multiple scripts
+Adds a **project-level configuration** mechanism so multiple scripts
 (e.g., `train.py`, `hpo.py`, `predict.py`) share the exact same MLflow settings,
 regardless of current working directory.
 
@@ -68,7 +68,7 @@ print(sp.mlflow.DEFAULT_PROJECT_MARKERS)
 
 ```
 
-## Environment (best for CI)[#](#environment-best-for-ci "Link to this heading")
+## Environment (best for CI)
 
 Default marker file-folder for auto detection
 Walk upward from `start` until a directory containing any marker is found.
@@ -88,7 +88,7 @@ PosixPath('/home/circleci/repo/galleries/examples/mlflow')
 
 ```
 
-## 💡 Quiskstart Template: Beginner workflow demo[#](#quiskstart-template-beginner-workflow-demo "Link to this heading")
+## 💡 Quiskstart Template: Beginner workflow demo
 
 Demo save config from default settings then customize.
 
@@ -113,7 +113,7 @@ WorkflowPaths(_project_root=PosixPath('/home/circleci/repo/galleries/examples/ml
 
 ```
 
-## 🛠️ How to use customized settings?[#](#how-to-use-customized-settings "Link to this heading")
+## 🛠️ How to use customized settings?
 
 ```
 import time
@@ -154,9 +154,9 @@ Open MLflow UI: http://127.0.0.1:8891
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: text](../../_tags/plot-type-text.html) [domain: mlflow](../../_tags/domain-mlflow.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (1 minutes 49.827 seconds)
+**Total running time of the script:** (1 minutes 49.827 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo17.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/mlflow/plot_mlflow.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo17.svg)](../../lite/lab/index.html?path=auto_examples/mlflow/plot_mlflow.ipynb)
+[![Launch binder](../../_images/binder_badge_logo18.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/mlflow/plot_mlflow.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo18.svg)](../../lite/lab/index.html?path=auto_examples/mlflow/plot_mlflow.ipynb)
 
 [`Download Jupyter notebook: plot_mlflow.ipynb`](../../_downloads/f2b5691e338c880ded0a4446783fd670/plot_mlflow.ipynb)
 
@@ -164,7 +164,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_mlflow.zip`](../../_downloads/7f69801a62ebe35b39672d221db4bba6/plot_mlflow.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

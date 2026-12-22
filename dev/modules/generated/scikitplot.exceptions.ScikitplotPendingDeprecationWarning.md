@@ -1,6 +1,6 @@
-# ScikitplotPendingDeprecationWarning[#](#scikitplotpendingdeprecationwarning "Link to this heading")
+# ScikitplotPendingDeprecationWarning
 
-exception scikitplot.exceptions.ScikitplotPendingDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L347)[#](#scikitplot.exceptions.ScikitplotPendingDeprecationWarning "Link to this definition")
+exception scikitplot.exceptions.ScikitplotPendingDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L347)
 :   A warning class to indicate a soon-to-be deprecated feature.
 
     Annotation:

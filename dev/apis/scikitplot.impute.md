@@ -1,4 +1,4 @@
-# scikitplot.impute[#](#module-scikitplot.impute "Link to this heading")
+# scikitplot.impute
 
 Transformers for missing value imputation.
 
@@ -14,9 +14,9 @@ Annoy library. It is gated behind the experimental switch
 
 to follow scikit-learn’s experimental API conventions.
 
-****User guide.**** See the [Missing-value imputation](../user_guide/impute/index.html#impute-index) section for further details.
+**User guide.** See the [Missing-value imputation](../user_guide/impute/index.html#impute-index) section for further details.
 
-## Approximate K-nearest-neighbours (KNN) imputation.[#](#module-scikitplot.impute._ann "Link to this heading")
+## Approximate K-nearest-neighbours (KNN) imputation.
 
 Vector-based Approximate K-Nearest Neighbors (KNN) [[1]](#r6149389b6f12-1) imputation [`ANNImputer`](../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer").
 
@@ -28,7 +28,7 @@ Voyager [[3]](#r6149389b6f12-3) is an HNSW-based approximate nearest-neighbor in
 Both libraries create large read-only file-based data structures that can be
 memory-mapped so that many processes may share the same data.
 
-References
+**References**
 
 [[1](#id1)]
 
@@ -42,9 +42,9 @@ References
 
 [spotify/voyager](https://github.com/spotify/voyager)
 
-****User guide.**** See the [ANNImputer](../user_guide/impute/ann_imputer.html#ann-imputer-index) section for further details.
+**User guide.** See the [ANNImputer](../user_guide/impute/ann_imputer.html#ann-imputer-index) section for further details.
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of _ann.ANNImputer](../_images/inheritance-9eb359a6a22cc4bb1b8543a8b03f41a2adbef6b5.png)
 
@@ -56,7 +56,7 @@ Class inheritance
 | --- | --- |
 | [`_ann.ANNImputer`](../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer") | Approximate K-nearest-neighbours (KNN) imputer with pluggable ANN backends. |
 
-## Re-exported scikit-learn imputers.[#](#re-exported-scikit-learn-imputers "Link to this heading")
+## Re-exported scikit-learn imputers.
 
 |  |  |
 | --- | --- |

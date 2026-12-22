@@ -1,6 +1,6 @@
-# biweight\_scale[#](#biweight-scale "Link to this heading")
+# biweight\_scale
 
-scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=None**, **axis=None**, **modify\_sample\_size=False**, **\***, **ignore\_nan=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/biweight.py#L188)[#](#scikitplot.cexternals._astropy.stats.biweight_scale "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.biweight\_scale(*data*, *c=9.0*, *M=None*, *axis=None*, *modify\_sample\_size=False*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L188)
 :   Compute the biweight scale.
 
     The biweight scale is a robust statistic for determining the
@@ -39,14 +39,14 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
     small sample sizes or for a large number of rejected values.
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   Input array or object that can be converted to an array.
             `data` can be a `~numpy.ma.MaskedArray`.
 
-        ****c****float, optional
+        **c**float, optional
         :   Tuning constant for the biweight estimator (default = 9.0).
 
-        ****M****float or array-like, optional
+        **M**float or array-like, optional
         :   The location estimate. If `M` is a scalar value, then its
             value will be used for the entire array (or along each `axis`,
             if specified). If `M` is an array, then its must be an array
@@ -54,12 +54,12 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
             input array. If `None` (default), then the median of the input
             array will be used (or along each `axis`, if specified).
 
-        ****axis****int or tuple of int, optional
+        **axis**int or tuple of int, optional
         :   The axis or axes along which the biweight scales are computed.
             If `None` (default), then the biweight scale of the flattened
             input array will be computed.
 
-        ****modify\_sample\_size****bool, optional
+        **modify\_sample\_size**bool, optional
         :   If `False` (default), then the sample size used is the total
             number of elements in the array (or along the input `axis`, if
             specified), which follows the standard definition of biweight
@@ -69,22 +69,22 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
             true standard deviation for small sample sizes or for a large
             number of rejected values.
 
-        ****ignore\_nan****bool, optional
+        **ignore\_nan**bool, optional
         :   Whether to ignore NaN values in the input `data`.
 
     Returns:
-    :   ****biweight\_scale****float or `~numpy.ndarray`
+    :   **biweight\_scale**float or `~numpy.ndarray`
         :   The biweight scale of the input data. If `axis` is `None`
             then a scalar will be returned, otherwise a `~numpy.ndarray`
             will be returned.
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****c**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****M**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **ArrayLike** **|** **None**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-        * ****modify\_sample\_size**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-        * ****ignore\_nan**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **c** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **M** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *ArrayLike* *|* *None*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+        * **modify\_sample\_size** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+        * **ignore\_nan** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
@@ -92,7 +92,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
     > **See also**
     > [`biweight_midvariance`](scikitplot.cexternals._astropy.stats.biweight_midvariance.html#scikitplot.cexternals._astropy.stats.biweight_midvariance "scikitplot.cexternals._astropy.stats.biweight_midvariance"), [`biweight_midcovariance`](scikitplot.cexternals._astropy.stats.biweight_midcovariance.html#scikitplot.cexternals._astropy.stats.biweight_midcovariance "scikitplot.cexternals._astropy.stats.biweight_midcovariance"), [`biweight_location`](scikitplot.cexternals._astropy.stats.biweight_location.html#scikitplot.cexternals._astropy.stats.biweight_location "scikitplot.cexternals._astropy.stats.biweight_location"), [`astropy.stats.mad_std`](https://docs.astropy.org/en/latest/api/astropy.stats.mad_std.html#astropy.stats.mad_std "(in Astropy v9.0)"), [`astropy.stats.median_absolute_deviation`](https://docs.astropy.org/en/latest/api/astropy.stats.median_absolute_deviation.html#astropy.stats.median_absolute_deviation "(in Astropy v9.0)")
 
-    References
+    **References**
 
     [1]
 
@@ -102,9 +102,7 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
 
     <https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/biwscale.htm>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Generate random variates from a Gaussian distribution and return the
     biweight scale of the distribution:
@@ -118,4 +116,3 @@ scikitplot.cexternals.\_astropy.stats.biweight\_scale(**data**, **c=9.0**, **M=N
     1.0239311812635818
 
     ```
-    Go BackOpen In Tab

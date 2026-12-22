@@ -1,6 +1,6 @@
-# Backends and fallback[#](#backends-and-fallback "Link to this heading")
+# Backends and fallback
 
-## Inspect capabilities[#](#inspect-capabilities "Link to this heading")
+## Inspect capabilities
 
 ```
 from scikitplot.levenshtein import available_backends
@@ -13,7 +13,7 @@ for info in available_backends():
 The capability record is informational and does not import every optional
 accelerator eagerly when the facade itself is imported.
 
-## Automatic policy[#](#automatic-policy "Link to this heading")
+## Automatic policy
 
 `backend="auto"` uses this preference order:
 
@@ -22,9 +22,9 @@ accelerator eagerly when the facade itself is imported.
 | `internal` | bundled `cexternals._editdistance` | MIT component in Scikit-Plots | yes |
 | `rapidfuzz` | `rapidfuzz.distance.Levenshtein` | MIT | yes |
 | `python` | local dynamic-programming fallback | BSD-3-Clause | yes, terminal fallback |
-| `levenshtein` | external `Levenshtein` package | GPL-2.0-or-later | ****no; explicit only**** |
+| `levenshtein` | external `Levenshtein` package | GPL-2.0-or-later | **no; explicit only** |
 
-## Explicit selection[#](#explicit-selection "Link to this heading")
+## Explicit selection
 
 ```
 from scikitplot.levenshtein import distance
@@ -51,7 +51,7 @@ distance(
 
 ```
 
-## Runtime failure[#](#runtime-failure "Link to this heading")
+## Runtime failure
 
 An accelerator can import correctly and still fail for a particular input or
 environment.
@@ -62,7 +62,7 @@ With `strict=False` the facade warns and uses pure Python. With
 The pure-Python implementation is therefore the portability floor, not merely
 a testing backend.
 
-## Why the GPL backend is explicit-only[#](#why-the-gpl-backend-is-explicit-only "Link to this heading")
+## Why the GPL backend is explicit-only
 
 Scikit-Plots can interoperate with an installed external package without
 making it part of the default automatic selection policy. This keeps automatic

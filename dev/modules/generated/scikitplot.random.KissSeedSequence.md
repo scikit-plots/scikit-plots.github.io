@@ -1,32 +1,32 @@
-# KissSeedSequence[#](#kissseedsequence "Link to this heading")
+# KissSeedSequence
 
-class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=()**, **pool\_size=4**, **n\_children\_spawned=0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/random/__init__.py#L)[#](#scikitplot.random.KissSeedSequence "Link to this definition")
+class scikitplot.random.KissSeedSequence(*entropy=None*, *\**, *spawn\_key=()*, *pool\_size=4*, *n\_children\_spawned=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
 :   Seed sequence compatible with numpy.random.SeedSequence.
 
     Parameters:
-    :   ****entropy****{None, int, sequence of int}, optional
+    :   **entropy**{None, int, sequence of int}, optional
         :   Entropy source. If None, uses OS randomness.
 
-        ****spawn\_key****tuple of int, default=()
+        **spawn\_key**tuple of int, default=()
         :   Spawn key for child sequences
 
-        ****pool\_size****int, default=4
+        **pool\_size**int, default=4
         :   Pool size (for NumPy compatibility, not used)
 
-        ****n\_children\_spawned****int, default=0
+        **n\_children\_spawned**int, default=0
         :   Number of children spawned
 
     Attributes:
-    :   ****entropy****int or None
+    :   **entropy**int or None
         :   Initial entropy value
 
-        ****spawn\_key****tuple of int
+        **spawn\_key**tuple of int
         :   Spawn key tuple
 
-        ****pool\_size****int
+        **pool\_size**int
         :   Pool size
 
-        ****n\_children\_spawned****int
+        **n\_children\_spawned**int
         :   Count of spawned children
 
     Raises:
@@ -37,10 +37,10 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         :   If entropy has invalid type
 
     Parameters:
-    :   * ****entropy**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **Sequence****[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]** **|** **None**)
-        * ****spawn\_key**** (**Sequence****[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]**)
-        * ****pool\_size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****n\_children\_spawned**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **entropy** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *Sequence**[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* *None*)
+        * **spawn\_key** (*Sequence**[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]*)
+        * **pool\_size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **n\_children\_spawned** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     > **See also**
     > [`Kiss32Random`](scikitplot.random.Kiss32Random.html#scikitplot.random.Kiss32Random "scikitplot.random.Kiss32Random")
@@ -67,12 +67,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
     [`numpy.random.SeedSequence`](https://numpy.org/devdocs/reference/random/bit_generators/generated/numpy.random.SeedSequence.html#numpy.random.SeedSequence "(in NumPy v2.7.dev0)")
     :   NumPy’s seed sequence implementation
 
-    Notes
+    **Notes**
 
     Simplified implementation of NumPy SeedSequence protocol.
     Compatible but uses simpler mixing algorithm.
 
-    References
+    **References**
 
     [1]
 
@@ -85,9 +85,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
     NumPy Enhancement Proposal 19: Random Number Generator Policy
     <https://numpy.org/neps/nep-0019-rng-policy.html>
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> seq = KissSeedSequence(42)
     >>> state = seq.generate_state(4, dtype=np.uint32)
@@ -98,13 +97,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
     >>> restored = pickle.loads(pickle.dumps(seq))
 
     ```
-    Go BackOpen In Tab
 
-    classmethod deserialize(**cls**, **dict data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**)[#](#scikitplot.random.KissSeedSequence.deserialize "Link to this definition")
+    classmethod deserialize(*cls*, *dict data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*)
     :   Deserialize from dictionary.
 
         Parameters:
-        :   ****data****dict
+        :   **data**dict
             :   Serialized state from serialize()
 
         Returns:
@@ -112,11 +110,10 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
             :   Restored instance
 
         Parameters:
-        :   ****data**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
+        :   **data** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> seq = KissSeedSequence(42)
@@ -125,22 +122,21 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         >>> restored = KissSeedSequence.deserialize(data)
 
         ```
-        Go BackOpen In Tab
 
-    classmethod from\_dict(**cls**, **dict data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**)[#](#scikitplot.random.KissSeedSequence.from_dict "Link to this definition")
+    classmethod from\_dict(*cls*, *dict data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*)
     :   Alias for deserialize().
 
         Parameters:
-        :   ****data**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
+        :   **data** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
 
-    generate\_state(**self**, **int n\_words: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**, **dtype: DTypeLike = np.uint32**) → NDArray[np.uint32 | np.uint64][#](#scikitplot.random.KissSeedSequence.generate_state "Link to this definition")
+    generate\_state(*self*, *int n\_words: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*, *dtype: DTypeLike = np.uint32*) → NDArray[np.uint32 | np.uint64]
     :   Generate state array for RNG initialization.
 
         Parameters:
-        :   ****n\_words****int
+        :   **n\_words**int
             :   Number of words to generate
 
-            ****dtype****dtype-like, default=np.uint32
+            **dtype**dtype-like, default=np.uint32
             :   Output data type (uint32 or uint64)
 
         Returns:
@@ -153,20 +149,19 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
                 If dtype is not uint32 or uint64
 
         Parameters:
-        :   * ****n\_words**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****dtype**** (**DTypeLike**)
+        :   * **n\_words** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **dtype** (*DTypeLike*)
 
         Return type:
-        :   **NDArray**[**uint32** | **uint64**]
+        :   *NDArray*[*uint32* | *uint64*]
 
-        Notes
+        **Notes**
 
         Generates deterministic state from entropy and spawn\_key.
         Uses multiplicative congruential generator for mixing.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> state = seq.generate_state(4, dtype=np.uint32)
@@ -174,13 +169,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         (4,)
 
         ```
-        Go BackOpen In Tab
 
-    get\_params(**self**, **bool deep: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True**) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.get_params "Link to this definition")
+    get\_params(*self*, *bool deep: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True*) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
     :   Get parameters (sklearn-style).
 
         Parameters:
-        :   ****deep****bool, default=True
+        :   **deep**bool, default=True
             :   If True, return params for nested objects
 
         Returns:
@@ -188,14 +182,13 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
             :   Parameter dictionary
 
         Parameters:
-        :   ****deep**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   **deep** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> params = seq.get_params()
@@ -203,9 +196,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         42
 
         ```
-        Go BackOpen In Tab
 
-    get\_state(**self**) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.get_state "Link to this definition")
+    get\_state(*self*) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
     :   Get current state as dictionary.
 
         Returns:
@@ -215,9 +207,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> state = seq.get_state()
@@ -225,9 +216,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         42
 
         ```
-        Go BackOpen In Tab
 
-    serialize(**self**) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.serialize "Link to this definition")
+    serialize(*self*) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
     :   Serialize to JSON-compatible dict.
 
         Returns:
@@ -237,9 +227,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> seq = KissSeedSequence(42)
@@ -247,22 +236,20 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         >>> json_str = json.dumps(data)
 
         ```
-        Go BackOpen In Tab
 
-    set\_params(**self**, **\*\*params**)[#](#scikitplot.random.KissSeedSequence.set_params "Link to this definition")
+    set\_params(*self*, *\*\*params*)
     :   Set parameters (sklearn-style).
 
         Parameters:
-        :   ****\*\*params****dict
+        :   **\*\*params**dict
             :   Parameters to set
 
         Returns:
         :   self
             :   For method chaining
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> seq.set_params(entropy=123)
@@ -270,13 +257,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         123
 
         ```
-        Go BackOpen In Tab
 
-    set\_state(**self**, **dict state: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.set_state "Link to this definition")
+    set\_state(*self*, *dict state: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*) → [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Set state from dictionary.
 
         Parameters:
-        :   ****state****dict
+        :   **state**dict
             :   State from get\_state()
 
         Raises:
@@ -284,14 +270,13 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
             :   If state is invalid
 
         Parameters:
-        :   ****state**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
+        :   **state** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq1 = KissSeedSequence(42)
         >>> state = seq1.get_state()
@@ -301,13 +286,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         True
 
         ```
-        Go BackOpen In Tab
 
-    spawn(**self**, **int n\_children: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.spawn "Link to this definition")
+    spawn(*self*, *int n\_children: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")
     :   Create independent child seed sequences.
 
         Parameters:
-        :   ****n\_children****int
+        :   **n\_children**int
             :   Number of children to spawn
 
         Returns:
@@ -319,12 +303,12 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
             :   If n\_children < 1
 
         Parameters:
-        :   ****n\_children**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **n\_children** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         Each child has a unique spawn\_key derived from the parent’s spawn\_key
         and its position in the child list. This ensures statistical
@@ -333,9 +317,8 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         The spawn tree structure allows for hierarchical parallelization:
         master → workers → tasks, where each level is independent.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> children = seq.spawn(3)
@@ -343,7 +326,6 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
         3
 
         ```
-        Go BackOpen In Tab
 
     KissSeedSequence.state -> dict
     :   Get current state as dictionary.
@@ -356,22 +338,20 @@ class scikitplot.random.KissSeedSequence(**entropy=None**, **\***, **spawn\_key=
                 - ‘pool\_size’: int
                 - ‘n\_children\_spawned’: int
 
-        Notes
+        **Notes**
 
         State can be used for serialization and restoration.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> seq = KissSeedSequence(42)
         >>> state = seq.state
         >>> # Restore with: KissSeedSequence(**state)
 
         ```
-        Go BackOpen In Tab
 
-    to\_dict(**self**) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[#](#scikitplot.random.KissSeedSequence.to_dict "Link to this definition")
+    to\_dict(*self*) → [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
     :   Alias for serialize().
 
         Return type:

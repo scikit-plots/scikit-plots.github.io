@@ -1,29 +1,27 @@
-# register\_tokenizer[#](#register-tokenizer "Link to this heading")
+# register\_tokenizer
 
-scikitplot.corpus.register\_tokenizer(**name**, **tokenizer**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L782)[#](#scikitplot.corpus.register_tokenizer "Link to this definition")
+scikitplot.corpus.register\_tokenizer(*name*, *tokenizer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L782)
 :   Register a named [`TokenizerProtocol`](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus.TokenizerProtocol") implementation.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Registry key.
 
-        ****tokenizer****TokenizerProtocol
+        **tokenizer**TokenizerProtocol
         :   Tokenizer instance.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****tokenizer**** ([**TokenizerProtocol**](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.TokenizerProtocol"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **tokenizer** ([*TokenizerProtocol*](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.TokenizerProtocol"))
 
     Return type:
     :   None
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> register_tokenizer("jieba", FunctionTokenizer(lambda t: t.split()))
     >>> get_tokenizer("jieba").tokenize("hello world")
     ['hello', 'world']
 
     ```
-    Go BackOpen In Tab

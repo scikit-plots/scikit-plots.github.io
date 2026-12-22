@@ -1,6 +1,6 @@
-# ScikitplotBackwardsIncompatibleChangeWarning[#](#scikitplotbackwardsincompatiblechangewarning "Link to this heading")
+# ScikitplotBackwardsIncompatibleChangeWarning
 
-exception scikitplot.exceptions.ScikitplotBackwardsIncompatibleChangeWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L351)[#](#scikitplot.exceptions.ScikitplotBackwardsIncompatibleChangeWarning "Link to this definition")
+exception scikitplot.exceptions.ScikitplotBackwardsIncompatibleChangeWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L351)
 :   A warning class indicating a change in scikit-plots that is incompatible
     with previous versions.
 

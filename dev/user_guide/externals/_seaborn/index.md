@@ -1,4 +1,4 @@
-# Seaborn (experimental)[#](#seaborn-experimental "Link to this heading")
+# Seaborn (experimental)
 
 This module contains functions related to [`_seaborn`](../../../apis/scikitplot.externals.html#module-scikitplot.externals._seaborn "scikitplot.externals._seaborn").
 For Seaborn: statistical data visualization.

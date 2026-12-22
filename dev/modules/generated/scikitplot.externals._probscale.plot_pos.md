@@ -1,6 +1,6 @@
-# plot\_pos[#](#plot-pos "Link to this heading")
+# plot\_pos
 
-scikitplot.externals.\_probscale.plot\_pos(**data**, **postype=None**, **alpha=None**, **beta=None**, **exceedance=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_probscale/viz.py#L302)[#](#scikitplot.externals._probscale.plot_pos "Link to this definition")
+scikitplot.externals.\_probscale.plot\_pos(*data*, *postype=None*, *alpha=None*, *beta=None*, *exceedance=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/viz.py#L302)
 :   Compute the plotting positions for a dataset. Heavily borrows from
     `scipy.stats.mstats.plotting_positions`.
 
@@ -54,17 +54,17 @@ scikitplot.externals.\_probscale.plot\_pos(**data**, **postype=None**, **alpha=N
     > :   Used for Gumble distributions.
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   The values whose plotting positions need to be computed.
 
-        ****postype****string, optional (default: “cunnane”)
+        **postype**string, optional (default: “cunnane”)
 
 
-        ****alpha, beta****float, optional
+        **alpha, beta**float, optional
         :   Custom plotting position parameters is the options available
             through the `postype` parameter are insufficient.
 
-        ****exceedance****bool, optional (default: False)
+        **exceedance**bool, optional (default: False)
         :   Toggles “exceedance” vs “non-exceedance” probabilily plots.
             By default, non-exceedance plots are drawn where the plot
             generally slopes from the lower left to the upper right,
@@ -74,13 +74,13 @@ scikitplot.externals.\_probscale.plot\_pos(**data**, **postype=None**, **alpha=N
             a given point.
 
     Returns:
-    :   ****plot\_pos****numpy.array
+    :   **plot\_pos**numpy.array
         :   The computed plotting positions, sorted.
 
-        ****data\_sorted****numpy.array
+        **data\_sorted**numpy.array
         :   The original data values, sorted.
 
-    References
+    **References**
 
     <https://rdrr.io/cran/lmomco/man/pp.html>
     <http://astrostatistics.psu.edu/su07/R/html/stats/html/quantile.html>

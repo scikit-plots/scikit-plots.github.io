@@ -1,21 +1,21 @@
-# detect\_script[#](#detect-script "Link to this heading")
+# detect\_script
 
-scikitplot.corpus.detect\_script(**text**, **\***, **sample\_size=500**, **majority\_threshold=0.55**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1044)[#](#scikitplot.corpus.detect_script "Link to this definition")
-:   Detect the dominant Unicode script in **text**.
+scikitplot.corpus.detect\_script(*text*, *\**, *sample\_size=500*, *majority\_threshold=0.55*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1044)
+:   Detect the dominant Unicode script in *text*.
 
-    Samples up to **sample\_size** characters for efficiency on long documents.
+    Samples up to *sample\_size* characters for efficiency on long documents.
     Returns [`ScriptType.MIXED`](scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType.MIXED "scikitplot.corpus.ScriptType.MIXED") when no single script exceeds
-    **majority\_threshold** of all script characters found.
+    *majority\_threshold* of all script characters found.
 
     Parameters:
-    :   ****text****str
-        :   Input text to analyse. Any length — only the first **sample\_size**
+    :   **text**str
+        :   Input text to analyse. Any length — only the first *sample\_size*
             characters are examined.
 
-        ****sample\_size****int, optional
+        **sample\_size**int, optional
         :   Maximum number of characters to inspect. Default 500.
 
-        ****majority\_threshold****float, optional
+        **majority\_threshold**float, optional
         :   Fraction of script chars a single script must reach to be declared
             dominant. Default 0.55 (55 %).
 
@@ -24,16 +24,16 @@ scikitplot.corpus.detect\_script(**text**, **\***, **sample\_size=500**, **major
         :   Detected dominant script.
 
     Parameters:
-    :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****sample\_size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****majority\_threshold**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **sample\_size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **majority\_threshold** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
     Return type:
-    :   [**ScriptType**](scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType "scikitplot.corpus._chunkers._custom_tokenizer.ScriptType")
+    :   [*ScriptType*](scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType "scikitplot.corpus._chunkers._custom_tokenizer.ScriptType")
 
-    Notes
+    **Notes**
 
-    ****User note:**** The detection is based on Unicode code-point ranges and
+    **User note:** The detection is based on Unicode code-point ranges and
     is heuristic — it does not use a language model. For ambiguous texts
     (transliterated Arabic in Latin script, mixed-script social media posts)
     the result may be [`ScriptType.MIXED`](scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType.MIXED "scikitplot.corpus.ScriptType.MIXED"). Pass an explicit
@@ -46,16 +46,15 @@ scikitplot.corpus.detect\_script(**text**, **\***, **sample\_size=500**, **major
     (Egyptian proxy), Thai, Southeast Asian (Lao/Myanmar/Khmer), South Asian
     Dravidian (Tamil/Telugu/Kannada/Malayalam/Sinhala), Armenian, Tibetan.
 
-    ****Developer note:**** Unicode categories `unicodedata.category(c)`
-    are **not** used here because they do not map cleanly to script families.
+    **Developer note:** Unicode categories `unicodedata.category(c)`
+    are *not* used here because they do not map cleanly to script families.
     Code-point ranges from the Unicode Standard are used instead. An ASCII
     sample skips the range tests, which try every other script before Latin:
     in ASCII only `A-Z` and `a-z` count, and only as Latin, so the counts
     and the result are the same (finding CX-08).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> detect_script("Hello world")
     <ScriptType.LATIN: 'latin'>
@@ -75,4 +74,3 @@ scikitplot.corpus.detect\_script(**text**, **\***, **sample\_size=500**, **major
     <ScriptType.HANGUL: 'hangul'>
 
     ```
-    Go BackOpen In Tab

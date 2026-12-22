@@ -1,6 +1,6 @@
-# PROBABILITY\_FUSION\_LEGS[#](#probability-fusion-legs "Link to this heading")
+# PROBABILITY\_FUSION\_LEGS
 
-scikitplot.corpus.PROBABILITY\_FUSION\_LEGS = ('lexical', 'dense')[#](#scikitplot.corpus.PROBABILITY_FUSION_LEGS "Link to this definition")
+scikitplot.corpus.PROBABILITY\_FUSION\_LEGS = ('lexical', 'dense')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

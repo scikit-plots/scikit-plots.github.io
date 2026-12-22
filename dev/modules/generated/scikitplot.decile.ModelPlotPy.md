@@ -1,28 +1,28 @@
-# ModelPlotPy[#](#modelplotpy "Link to this heading")
+# ModelPlotPy
 
-class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**, **dataset\_labels=None**, **models=None**, **model\_labels=None**, **ntiles=10**, **seed=0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L362)[#](#scikitplot.decile.ModelPlotPy "Link to this definition")
+class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *dataset\_labels=None*, *models=None*, *model\_labels=None*, *ntiles=10*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L362)
 :   Decile/ntile analysis for sklearn classifiers.
 
     Parameters:
-    :   ****feature\_data****Sequence[Any] or None, default=None
+    :   **feature\_data**Sequence[Any] or None, default=None
         :   Sequence of feature matrices (DataFrame or ndarray). One per dataset.
 
-        ****label\_data****Sequence[Any] or None, default=None
+        **label\_data**Sequence[Any] or None, default=None
         :   Sequence of label vectors (Series/ndarray/list). One per dataset.
 
-        ****dataset\_labels****Sequence[str] or None, default=None
+        **dataset\_labels**Sequence[str] or None, default=None
         :   Names for datasets; must match length of `feature_data` and `label_data`.
 
-        ****models****Sequence[ClassifierMixin] or None, default=None
+        **models**Sequence[ClassifierMixin] or None, default=None
         :   Fitted sklearn-like classifiers that implement `predict_proba` and `classes_`.
 
-        ****model\_labels****Sequence[str] or None, default=None
+        **model\_labels**Sequence[str] or None, default=None
         :   Names for models; must match length of `models`.
 
-        ****ntiles****int, default=10
+        **ntiles**int, default=10
         :   Number of ntiles. Must satisfy 2 <= ntiles <= n\_samples for each dataset.
 
-        ****seed****int, default=0
+        **seed**int, default=0
         :   Reserved for backward compatibility. Not used (ntiles are deterministic).
 
     Returns:
@@ -37,27 +37,26 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         :   If models are not sklearn classifiers.
 
     Parameters:
-    :   * ****feature\_data**** (**Sequence****[****Any****]** **|** **None**)
-        * ****label\_data**** (**Sequence****[****Any****]** **|** **None**)
-        * ****dataset\_labels**** (**Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****models**** (**Sequence****[****ClassifierMixin****]** **|** **None**)
-        * ****model\_labels**** (**Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****ntiles**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****seed**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **feature\_data** (*Sequence**[**Any**]* *|* *None*)
+        * **label\_data** (*Sequence**[**Any**]* *|* *None*)
+        * **dataset\_labels** (*Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **models** (*Sequence**[**ClassifierMixin**]* *|* *None*)
+        * **model\_labels** (*Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **ntiles** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **seed** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     > **See also**
     > [`sklearn.base.ClassifierMixin`](https://scikit-learn.org/dev/modules/generated/sklearn.base.ClassifierMixin.html#sklearn.base.ClassifierMixin "(in scikit-learn v1.11)")
 
-    Notes
+    **Notes**
 
     Key design rules:
 
     * No mutable defaults in `__init__`.
     * No randomness in ntile assignment (random noise added for qcut).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.linear_model import LogisticRegression
     >>> X = pd.DataFrame({"x": [0, 1, 2, 3]})
@@ -77,13 +76,12 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
     True
 
     ```
-    Go BackOpen In Tab
 
-    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L722)[#](#scikitplot.decile.ModelPlotPy.aggregate_over_ntiles "Link to this definition")
+    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L722)
     :   Aggregate counts and lift/gain metrics per ntile.
 
         Parameters:
-        :   ****None****
+        :   **None**
 
         Returns:
         :   pandas.DataFrame
@@ -96,30 +94,28 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
             :   If any group has zero positives for a requested target class.
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
         > **See also**
         > [`prepare_scores_and_ntiles`](#scikitplot.decile.ModelPlotPy.prepare_scores_and_ntiles "scikitplot.decile.ModelPlotPy.prepare_scores_and_ntiles")
 
-        Notes
+        **Notes**
 
         Dev note: this implementation avoids mutating shared columns in the scores
         dataframe during loops (the legacy code writes `pos`/`neg` repeatedly).
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # agg = mp.aggregate_over_ntiles()
 
         ```
-        Go BackOpen In Tab
 
-    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L527)[#](#scikitplot.decile.ModelPlotPy.get_params "Link to this definition")
+    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L527)
     :   Get parameters (sklearn-style API).
 
         Parameters:
-        :   ****None****
+        :   **None**
 
         Returns:
         :   dict[str, Any]
@@ -129,45 +125,43 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         :   None
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
         > **See also**
         > [`set_params`](#scikitplot.decile.ModelPlotPy.set_params "scikitplot.decile.ModelPlotPy.set_params")
 
-        Notes
+        **Notes**
 
         The returned objects are the current attributes; callers should not mutate
         them in-place if they want stable behavior.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # mp.get_params()
 
         ```
-        Go BackOpen In Tab
 
-    plotting\_scope(**scope='auto'**, **select\_model\_label=None**, **select\_dataset\_label=None**, **select\_targetclass=None**, **select\_smallest\_targetclass=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L861)[#](#scikitplot.decile.ModelPlotPy.plotting_scope "Link to this definition")
+    plotting\_scope(*scope='auto'*, *select\_model\_label=None*, *select\_dataset\_label=None*, *select\_targetclass=None*, *select\_smallest\_targetclass=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L861)
     :   Build `plot_input` subset according to a strict scope contract.
 
         Parameters:
-        :   ****scope****{‘auto’, ‘no\_comparison’, ‘compare\_models’, ‘compare\_datasets’, ‘compare\_targetclasses’}, default=’auto’
+        :   **scope**{‘auto’, ‘no\_comparison’, ‘compare\_models’, ‘compare\_datasets’, ‘compare\_targetclasses’}, default=’auto’
             :   Evaluation perspective.
 
                 If `scope='auto'`, the scope is inferred deterministically from the provided
                 selectors and the available options.
 
-            ****select\_model\_label****Sequence[str] or None, default=None
+            **select\_model\_label**Sequence[str] or None, default=None
             :   Model labels to include.
 
-            ****select\_dataset\_label****Sequence[str] or None, default=None
+            **select\_dataset\_label**Sequence[str] or None, default=None
             :   Dataset labels to include.
 
-            ****select\_targetclass****Sequence[Any] or None, default=None
+            **select\_targetclass**Sequence[Any] or None, default=None
             :   Target classes to include.
 
-            ****select\_smallest\_targetclass****bool, default=True
+            **select\_smallest\_targetclass**bool, default=True
             :   Should the plot only contain the results of the smallest targetclass.
                 If True, the specific target is defined from the first dataset.
                 If False and select\_targetclass is None try to uses
@@ -183,21 +177,21 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
                 is ambiguous under the strict contract.
 
         Parameters:
-        :   * ****scope**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****select\_model\_label**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****select\_dataset\_label**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****select\_targetclass**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-            * ****select\_smallest\_targetclass**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **scope** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **select\_model\_label** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **select\_dataset\_label** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **select\_targetclass** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+            * **select\_smallest\_targetclass** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
         > **See also**
         > [`aggregate_over_ntiles`](#scikitplot.decile.ModelPlotPy.aggregate_over_ntiles "scikitplot.decile.ModelPlotPy.aggregate_over_ntiles")
 
-        Notes
+        **Notes**
 
-        ****Inference rules for ``scope=’auto’``****
+        **Inference rules for ``scope=’auto’``**
 
         Let the universes be:
 
@@ -208,14 +202,14 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         After validating selectors (membership is strict):
 
         1. If exactly one selector among (models, datasets, targetclasses) contains
-           ****two or more**** values, then `auto` selects the corresponding comparison
+           **two or more** values, then `auto` selects the corresponding comparison
            scope.
 
            * `len(select_model_label) >= 2` -> `compare_models`
            * `len(select_dataset_label) >= 2` -> `compare_datasets`
            * `len(select_targetclass) >= 2` -> `compare_targetclasses`
 
-           If ****more than one**** selector has length >= 2, the request is ambiguous
+           If **more than one** selector has length >= 2, the request is ambiguous
            and a ValueError is raised.
         2. If no selector has length >= 2:
 
@@ -223,13 +217,12 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
              or the universe size is 1), `auto` selects `no_comparison`.
            * Otherwise, if exactly one dimension is unfixed (universe size > 1) while
              the other two are fixed, `auto` selects the corresponding comparison
-             scope comparing ****all**** values in that unfixed dimension.
+             scope comparing **all** values in that unfixed dimension.
            * If the remaining degrees of freedom are not unique, the request is
              ambiguous and a ValueError is raised.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # Compare all models on a fixed dataset and target class (scope inferred):
         >>> # plot_input = mp.plotting_scope(select_dataset_label=['test'], select_targetclass=[1])
@@ -238,13 +231,12 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         >>> # plot_input = mp.plotting_scope(select_model_label=['lr'], select_targetclass=[1])
 
         ```
-        Go BackOpen In Tab
 
-    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L639)[#](#scikitplot.decile.ModelPlotPy.prepare_scores_and_ntiles "Link to this definition")
+    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L639)
     :   Compute per-row class probabilities and deterministic ntiles.
 
         Parameters:
-        :   ****None****
+        :   **None**
 
         Returns:
         :   pandas.DataFrame
@@ -261,30 +253,28 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
                 fewer rows than `ntiles`.
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
         > **See also**
         > [`aggregate_over_ntiles`](#scikitplot.decile.ModelPlotPy.aggregate_over_ntiles "scikitplot.decile.ModelPlotPy.aggregate_over_ntiles")
 
-        Notes
+        **Notes**
 
         This replaces the legacy approach that added random noise and used
         [`pandas.qcut`](https://pandas.pydata.org/docs/dev/reference/api/pandas.qcut.html#pandas.qcut "(in pandas v3.2)") for binning.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # scores = mp.prepare_scores_and_ntiles()
 
         ```
-        Go BackOpen In Tab
 
-    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L603)[#](#scikitplot.decile.ModelPlotPy.reset_params "Link to this definition")
+    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L603)
     :   Reset all parameters to a default empty state.
 
         Parameters:
-        :   ****None****
+        :   **None**
 
         Returns:
         :   None
@@ -298,24 +288,22 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         > **See also**
         > [`set_params`](#scikitplot.decile.ModelPlotPy.set_params "scikitplot.decile.ModelPlotPy.set_params"), [`get_params`](#scikitplot.decile.ModelPlotPy.get_params "scikitplot.decile.ModelPlotPy.get_params")
 
-        Notes
+        **Notes**
 
         The object remains usable after repopulating fields.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # mp.reset_params()
 
         ```
-        Go BackOpen In Tab
 
-    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L567)[#](#scikitplot.decile.ModelPlotPy.set_params "Link to this definition")
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L567)
     :   Set parameters (sklearn-style API) and re-validate.
 
         Parameters:
-        :   ****\*\*params****Any
+        :   **\*\*params**Any
             :   Attributes to set on the object.
 
         Returns:
@@ -326,7 +314,7 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
             :   If an invalid parameter is provided.
 
         Parameters:
-        :   ****params**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   **params** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   None
@@ -334,20 +322,18 @@ class scikitplot.decile.ModelPlotPy(**feature\_data=None**, **label\_data=None**
         > **See also**
         > [`get_params`](#scikitplot.decile.ModelPlotPy.get_params "scikitplot.decile.ModelPlotPy.get_params")
 
-        Notes
+        **Notes**
 
         After updating attributes, the internal state is validated.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> # mp.set_params(ntiles=20)
 
         ```
-        Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_modelplotpy_script_thumb.png)
 

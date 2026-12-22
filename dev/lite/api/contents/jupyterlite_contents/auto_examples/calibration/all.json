@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-12T10:32:53.462759Z",
+      "created": "2026-12-22T11:00:26.609126Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-12T10:24:05.185765Z",
+      "last_modified": "2026-12-22T10:49:27.943134Z",
       "mimetype": null,
       "name": "plot_calibration_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/calibration/plot_calibration_script.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-12T10:32:53.462759Z",
+  "created": "2026-12-22T11:00:26.609126Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-12T10:32:53.462759Z",
+  "last_modified": "2026-12-22T11:00:26.609126Z",
   "mimetype": null,
   "name": "calibration",
   "path": "jupyterlite_contents/auto_examples/calibration",

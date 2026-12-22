@@ -1,13 +1,13 @@
-# export\_documents[#](#export-documents "Link to this heading")
+# export\_documents
 
-scikitplot.corpus.export\_documents(**documents**, **output\_path**, **format**, **\***, **include\_embedding=True**, **json\_indent=2**, **parquet\_compression='snappy'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_export/_export.py#L216)[#](#scikitplot.corpus.export_documents "Link to this definition")
+scikitplot.corpus.export\_documents(*documents*, *output\_path*, *format*, *\**, *include\_embedding=True*, *json\_indent=2*, *parquet\_compression='snappy'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_export/_export.py#L216)
 :   Export a list of documents to `output_path` in the given format.
 
     Parameters:
-    :   ****documents****list of CorpusDocument
+    :   **documents**list of CorpusDocument
         :   Documents to export. May be empty (produces an empty file/dataset).
 
-        ****output\_path****pathlib.Path
+        **output\_path**pathlib.Path
         :   Destination file or directory path.
 
             * File formats (CSV, JSON, JSONL, Pickle, Joblib, NumPy, pandas,
@@ -15,21 +15,21 @@ scikitplot.corpus.export\_documents(**documents**, **output\_path**, **format**,
             * Directory formats (HuggingFace, MLflow): path to the root
               directory / artifact path.
 
-        ****format****ExportFormat or str
+        **format**ExportFormat or str
         :   Target export format, or its string value (`"jsonl"`).
 
-        ****include\_embedding****bool, optional
+        **include\_embedding**bool, optional
         :   When `True` (default), embedding vectors are included in the
             output where the format supports them (JSONL, JSON, Pickle,
             Joblib, NumPy). Embeddings are always included for NumPy.
             For CSV and Parquet (tabular), embeddings are excluded regardless
             of this flag to avoid storing variable-length arrays in cells.
 
-        ****json\_indent****int or None, optional
+        **json\_indent**int or None, optional
         :   Indentation for JSON output. `None` produces compact JSON.
             Default: `2`.
 
-        ****parquet\_compression****str, optional
+        **parquet\_compression**str, optional
         :   Compression codec for Parquet output (`"snappy"`, `"gzip"`,
             `"brotli"`, `"zstd"`, `"none"`). Default: `"snappy"`.
 
@@ -58,40 +58,39 @@ scikitplot.corpus.export\_documents(**documents**, **output\_path**, **format**,
             written.
 
     Parameters:
-    :   * ****documents**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")**]**)
-        * ****output\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****format**** ([**ExportFormat**](scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus._schema.ExportFormat"))
-        * ****include\_embedding**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****json\_indent**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****parquet\_compression**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **documents** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")*]*)
+        * **output\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * **format** ([*ExportFormat*](scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus._schema.ExportFormat"))
+        * **include\_embedding** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **json\_indent** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **parquet\_compression** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
     > **See also**
     > [`scikitplot.corpus._schema.ExportFormat`](scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus._schema.ExportFormat")
     :   Enumeration of all formats.
 
-    Notes
+    **Notes**
 
-    ****Atomic writes:**** All file-based formats are written to a `.tmp`
+    **Atomic writes:** All file-based formats are written to a `.tmp`
     sibling first, then renamed atomically. Interrupted exports leave no
     partial files at the final path.
 
-    ****Embedding in tabular formats:**** CSV and Parquet omit embeddings
+    **Embedding in tabular formats:** CSV and Parquet omit embeddings
     because storing a float32 vector per row in a tabular cell is
     impractical. Use JSON, JSON Lines, YAML or TOML (safe to load back) or
     PICKLE/JOBLIB to preserve embeddings.
 
-    ****Text formats:**** metadata must hold JSON-like values (`str`,
+    **Text formats:** metadata must hold JSON-like values (`str`,
     numbers, `bool`, `None`, lists, string-keyed mappings; NumPy scalars
     are converted). Tuples come back as lists. JSON has no `NaN`: a `NaN`
     in metadata is written as `null` and reads back as `None` (YAML and
     TOML keep `NaN`; embeddings restore it in every format).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import tempfile
     >>> from pathlib import Path
@@ -131,9 +130,8 @@ scikitplot.corpus.export\_documents(**documents**, **output\_path**, **format**,
     'embeddings.npy'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_hamlet_custom_components_script_thumb.png)
 

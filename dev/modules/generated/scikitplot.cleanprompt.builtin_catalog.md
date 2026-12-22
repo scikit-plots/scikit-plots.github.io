@@ -1,6 +1,6 @@
-# builtin\_catalog[#](#builtin-catalog "Link to this heading")
+# builtin\_catalog
 
-scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_catalog.py#L851)[#](#scikitplot.cleanprompt.builtin_catalog "Link to this definition")
+scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L851)
 :   Return the built-in catalog, read from the compiled JSON.
 
     Returns:
@@ -13,16 +13,16 @@ scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-pl
             defect, reported as one rather than as an empty catalog.
 
     Return type:
-    :   [**Catalog**](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
+    :   [*Catalog*](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Standard library only. Every definition is validated
+    **Developer notes.** Standard library only. Every definition is validated
     again on load, which executes every pattern’s examples; this costs a few
     milliseconds once per process and means a corrupted or hand-edited file is
     refused rather than trusted.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_packs_formats_script_thumb.png)
 

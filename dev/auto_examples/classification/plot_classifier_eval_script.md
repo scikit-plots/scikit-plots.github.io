@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-classification-plot-classifier-eval-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_classifier\_eval with examples[#](#plot-classifier-eval-with-examples "Link to this heading")
+# plot\_classifier\_eval with examples
 
 An example showing the [`plot_classifier_eval`](../../modules/generated/scikitplot.api.metrics.plot_classifier_eval.html#scikitplot.api.metrics.plot_classifier_eval "scikitplot.api.metrics.plot_classifier_eval") function
 used by a scikit-learn classifier.
@@ -13,7 +13,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -34,7 +34,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -43,7 +43,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -55,7 +55,7 @@ y_train_pred = model.predict(X_train)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 fig1 = sp.metrics.plot_classifier_eval(
@@ -91,7 +91,7 @@ fig2 = sp.metrics.plot_classifier_eval(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: heatmap](../../_tags/plot-type-heatmap.html) [plot-type: eval](../../_tags/plot-type-eval.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.162 seconds)
+**Total running time of the script:** (0 minutes 1.162 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo2.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/classification/plot_classifier_eval_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo2.svg)](../../lite/lab/index.html?path=auto_examples/classification/plot_classifier_eval_script.ipynb)
 
@@ -101,7 +101,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_classifier_eval_script.zip`](../../_downloads/78ff9267717e83ecdd02a0edd9e3cbb7/plot_classifier_eval_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_confusion_matrix_script_thumb.png)
 

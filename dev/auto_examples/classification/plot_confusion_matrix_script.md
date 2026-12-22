@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-classification-plot-confusion-matrix-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_confusion\_matrix with examples[#](#plot-confusion-matrix-with-examples "Link to this heading")
+# plot\_confusion\_matrix with examples
 
 An example showing the [`plot_confusion_matrix`](../../modules/generated/scikitplot.api.metrics.plot_confusion_matrix.html#scikitplot.api.metrics.plot_confusion_matrix "scikitplot.api.metrics.plot_confusion_matrix") function
 used by a scikit-learn classifier.
@@ -13,7 +13,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -53,7 +53,7 @@ y_val_pred = model.predict(X_val)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -73,7 +73,7 @@ ax = sp.metrics.plot_confusion_matrix(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: heatmap](../../_tags/plot-type-heatmap.html) [plot-type: eval](../../_tags/plot-type-eval.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.873 seconds)
+**Total running time of the script:** (0 minutes 0.873 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo2.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/classification/plot_confusion_matrix_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo2.svg)](../../lite/lab/index.html?path=auto_examples/classification/plot_confusion_matrix_script.ipynb)
 
@@ -83,7 +83,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_confusion_matrix_script.zip`](../../_downloads/e24f3b6e3619965ce108a489fa587851/plot_confusion_matrix_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_precision_recall_script_thumb.png)
 

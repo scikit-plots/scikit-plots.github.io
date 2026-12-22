@@ -1,7 +1,7 @@
 > **Template**
 > Template for further usage, template belong to Scikit-learn.
 
-# [Array API support](#id3)[#](#array-api-support "Link to this heading")
+# [Array API support](#id3)
 
 > **See also**
 > <https://data-apis.org/>
@@ -27,7 +27,7 @@ Cython) to implement the algorithmic logic of their `fit`, `predict` or
 datastructures and automatically dispatch operations to the underlying namespace
 instead of relying on NumPy.
 
-At this stage, this support is ****considered experimental**** and must be enabled
+At this stage, this support is **considered experimental** and must be enabled
 explicitly as explained in the following.
 
 > **Note**
@@ -40,7 +40,7 @@ and how it facilitates interoperability between array libraries:
 * [Scikit-learn on GPUs with Array API](https://www.youtube.com/watch?v=c_s8tr1AizA)
   by [Thomas Fan](https://github.com/thomasjpfan) at PyData NYC 2023.
 
-## [Example usage](#id4)[#](#example-usage "Link to this heading")
+## [Example usage](#id4)
 
 Here is an example code snippet to demonstrate how to use [CuPy](https://cupy.dev/) to run
 `LinearDiscriminantAnalysis` on a GPU:
@@ -81,7 +81,7 @@ transfers an estimator attributes from Array API to a ndarray:
 
 ```
 
-### PyTorch Support[#](#pytorch-support "Link to this heading")
+### PyTorch Support
 
 PyTorch Tensors are supported by setting `array_api_dispatch=True` and passing in
 the tensors directly:
@@ -101,11 +101,11 @@ the tensors directly:
 
 ```
 
-## [Support for `Array API`-compatible inputs](#id5)[#](#support-for-array-api-compatible-inputs "Link to this heading")
+## [Support for `Array API`-compatible inputs](#id5)
 
 Estimators and other tools in scikit-learn that support Array API compatible inputs.
 
-### Estimators[#](#estimators "Link to this heading")
+### Estimators
 
 * `decomposition.PCA` (with `svd_solver="full"`,
   `svd_solver="randomized"` and `power_iteration_normalizer="QR"`)
@@ -117,7 +117,7 @@ Estimators and other tools in scikit-learn that support Array API compatible inp
 * `preprocessing.MinMaxScaler`
 * `preprocessing.Normalizer`
 
-### Meta-estimators[#](#meta-estimators "Link to this heading")
+### Meta-estimators
 
 Meta-estimators that accept Array API inputs conditioned on the fact that the
 base estimator also does:
@@ -127,7 +127,7 @@ base estimator also does:
 * `model_selection.HalvingGridSearchCV`
 * `model_selection.HalvingRandomSearchCV`
 
-### Metrics[#](#metrics "Link to this heading")
+### Metrics
 
 * `sklearn.metrics.cluster.entropy`
 * [`sklearn.metrics.accuracy_score`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.accuracy_score.html#sklearn.metrics.accuracy_score "(in scikit-learn v1.11)")
@@ -164,14 +164,14 @@ base estimator also does:
 * [`sklearn.metrics.root_mean_squared_log_error`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.root_mean_squared_log_error.html#sklearn.metrics.root_mean_squared_log_error "(in scikit-learn v1.11)")
 * [`sklearn.metrics.zero_one_loss`](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.zero_one_loss.html#sklearn.metrics.zero_one_loss "(in scikit-learn v1.11)")
 
-### Tools[#](#tools "Link to this heading")
+### Tools
 
 * `model_selection.train_test_split`
 * `utils.check_consistent_length`
 
 Coverage is expected to grow over time. Please follow the dedicated [meta-issue on GitHub](https://github.com/scikit-learn/scikit-learn/issues/22352) to track progress.
 
-### Type of return values and fitted attributes[#](#type-of-return-values-and-fitted-attributes "Link to this heading")
+### Type of return values and fitted attributes
 
 When calling functions or methods with Array API compatible inputs, the
 convention is to return array values of the same array container type and
@@ -186,7 +186,7 @@ method.
 Note however that scoring functions that return scalar values return Python
 scalars (typically a `float` instance) instead of an array scalar value.
 
-## [Common estimator checks](#id6)[#](#common-estimator-checks "Link to this heading")
+## [Common estimator checks](#id6)
 
 Add the `array_api_support` tag to an estimator’s set of tags to indicate that
 it supports the Array API. This will enable dedicated checks as part of the
@@ -207,7 +207,7 @@ pytest -k "array_api" -v
 
 ```
 
-### Note on MPS device support[#](#note-on-mps-device-support "Link to this heading")
+### Note on MPS device support
 
 On macOS, PyTorch can use the Metal Performance Shaders (MPS) to access
 hardware accelerators (e.g. the internal GPU component of the M1 or M2 chips).
@@ -227,7 +227,7 @@ PYTORCH_ENABLE_MPS_FALLBACK=1 pytest -k "array_api" -v
 At the time of writing all scikit-learn tests should pass, however, the
 computational speed is not necessarily better than with the CPU device.
 
-### Note on device support for `float64`[#](#note-on-device-support-for-float64 "Link to this heading")
+### Note on device support for `float64`
 
 Certain operations within scikit-learn will automatically perform operations
 on floating-point values with `float64` precision to prevent overflows and ensure

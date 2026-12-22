@@ -1,4 +1,4 @@
-# Standard imputers[#](#standard-imputers "Link to this heading")
+# Standard imputers
 
 The public stable namespace exports `SimpleImputer` and
 `MissingIndicator` with scikit-learn-compatible estimator behavior.

@@ -1,9 +1,9 @@
-# Drift[#](#drift "Link to this heading")
+# Drift
 
 [`ReferenceProfile`](../../modules/generated/scikitplot.feature_selection.ReferenceProfile.html#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection.ReferenceProfile") freezes, per feature, the buckets of the training
 data: quantile bins for continuous numbers, the most frequent values for
 binary, discrete and categorical features, and one bucket for missing values.
-Later data is put into the **same** buckets.
+Later data is put into the *same* buckets.
 
 ```
 from scikitplot.feature_selection import ReferenceProfile

@@ -1,6 +1,6 @@
-# normalize\_mlflow\_store\_values[#](#normalize-mlflow-store-values "Link to this heading")
+# normalize\_mlflow\_store\_values
 
-scikitplot.mlflow.normalize\_mlflow\_store\_values(**\***, **backend\_store\_uri**, **default\_artifact\_root**, **base\_dir**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_project.py#L426)[#](#scikitplot.mlflow.normalize_mlflow_store_values "Link to this definition")
+scikitplot.mlflow.normalize\_mlflow\_store\_values(*\**, *backend\_store\_uri*, *default\_artifact\_root*, *base\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L426)
 :   Normalize local store values for consistent multi-script usage.
 
     Deterministic normalization rules:
@@ -13,13 +13,13 @@ scikitplot.mlflow.normalize\_mlflow\_store\_values(**\***, **backend\_store\_uri
     This ensures `train.py`, `hpo.py`, `predict.py` behave consistently regardless of CWD.
 
     Parameters:
-    :   ****backend\_store\_uri****str or None
+    :   **backend\_store\_uri**str or None
         :   Backend store URI or path.
 
-        ****default\_artifact\_root****str or None
+        **default\_artifact\_root**str or None
         :   Default artifact root URI or path.
 
-        ****base\_dir****pathlib.Path
+        **base\_dir**pathlib.Path
         :   Base directory used to resolve relative paths.
 
     Returns:
@@ -27,9 +27,9 @@ scikitplot.mlflow.normalize\_mlflow\_store\_values(**\***, **backend\_store\_uri
         :   Normalized (backend\_store\_uri, default\_artifact\_root).
 
     Parameters:
-    :   * ****backend\_store\_uri**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****default\_artifact\_root**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****base\_dir**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+    :   * **backend\_store\_uri** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **default\_artifact\_root** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **base\_dir** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | None, [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | None]

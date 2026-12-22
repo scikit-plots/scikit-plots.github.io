@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-stats-plot-residuals-distribution-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_residuals\_distribution with examples[#](#plot-residuals-distribution-with-examples "Link to this heading")
+# plot\_residuals\_distribution with examples
 
 An example showing the [`plot_residuals_distribution`](../../modules/generated/scikitplot.api.metrics.plot_residuals_distribution.html#scikitplot.api.metrics.plot_residuals_distribution "scikitplot.api.metrics.plot_residuals_distribution") function
 used by a scikit-learn regressor.
@@ -13,7 +13,7 @@ used by a scikit-learn regressor.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -53,7 +53,7 @@ y_val_pred = model.predict(X_val)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -86,9 +86,9 @@ in this example:
 
 Tags: [model-type: regression](../../_tags/model-type-regression.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: histogram](../../_tags/plot-type-histogram.html) [plot-type: qqplot](../../_tags/plot-type-qqplot.html) [domain: statistics](../../_tags/domain-statistics.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.893 seconds)
+**Total running time of the script:** (0 minutes 0.893 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo24.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/stats/plot_residuals_distribution_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo24.svg)](../../lite/lab/index.html?path=auto_examples/stats/plot_residuals_distribution_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/stats/plot_residuals_distribution_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/stats/plot_residuals_distribution_script.ipynb)
 
 [`Download Jupyter notebook: plot_residuals_distribution_script.ipynb`](../../_downloads/fdd94100034412f951831d4d290228c8/plot_residuals_distribution_script.ipynb)
 
@@ -96,7 +96,7 @@ Tags: [model-type: regression](../../_tags/model-type-regression.html) [model-wo
 
 [`Download zipped: plot_residuals_distribution_script.zip`](../../_downloads/0042a1ec9d9e321c37f3c4198f4aa294/plot_residuals_distribution_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_residuals_distribution_script_thumb1.png)
 

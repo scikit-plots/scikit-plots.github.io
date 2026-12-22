@@ -1,4 +1,4 @@
-# ModelPlotPy[#](#modelplotpy "Link to this heading")
+# ModelPlotPy
 
 The top-level [`scikitplot.decile.ModelPlotPy`](../../modules/generated/scikitplot.decile.ModelPlotPy.html#scikitplot.decile.ModelPlotPy "scikitplot.decile.ModelPlotPy") is the current
 Scikit-Plots implementation. `scikitplot.decile.modelplotpy` remains a legacy

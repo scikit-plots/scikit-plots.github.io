@@ -1,10 +1,10 @@
-# build\_server\_command[#](#build-server-command "Link to this heading")
+# build\_server\_command
 
-scikitplot.mlflow.build\_server\_command(**cfg**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_server.py#L289)[#](#scikitplot.mlflow.build_server_command "Link to this definition")
+scikitplot.mlflow.build\_server\_command(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L289)
 :   Build a deterministic `mlflow server` command.
 
     Parameters:
-    :   ****cfg****ServerConfig
+    :   **cfg**ServerConfig
         :   Server configuration.
 
     Returns:
@@ -12,11 +12,11 @@ scikitplot.mlflow.build\_server\_command(**cfg**)[[source]](https://github.com/s
         :   Command list suitable for `subprocess.Popen`.
 
     Parameters:
-    :   ****cfg**** ([**ServerConfig**](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig"))
+    :   **cfg** ([*ServerConfig*](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     Uses `sys.executable -m mlflow` to ensure the server runs in the same environment.

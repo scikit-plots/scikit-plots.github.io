@@ -1,18 +1,18 @@
-# Session[#](#session "Link to this heading")
+# Session
 
-class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L532)[#](#scikitplot.cleanprompt.Session "Link to this definition")
+class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L532)
 :   A conversation: consistent placeholders, and a vault with a lifetime.
 
     Parameters:
-    :   ****\*\*options****
+    :   **\*\*options**
         :   Any keyword [`encode`](scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") accepts. They apply to every turn.
 
     Parameters:
-    :   ****options**** (**Any**)
+    :   **options** (*Any*)
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Use it as a context manager so the values are cleared when
+    **User notes.** Use it as a context manager so the values are cleared when
     the block ends, however it ends:
 
     ```
@@ -25,7 +25,7 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
     the thread sees one consistent participant rather than a new stranger each
     time.
 
-    ****Developer notes.**** Continuity is carried by passing the previous turn’s
+    **Developer notes.** Continuity is carried by passing the previous turn’s
     entries into the next [`Redactor.redact`](scikitplot.cleanprompt.Redactor.html#scikitplot.cleanprompt.Redactor.redact "scikitplot.cleanprompt.Redactor.redact") call as a `seed`. The
     redactor itself stays stateless — that is invariant I4 and the upstream
     defect `CP-003` — and the session is the object that deliberately owns
@@ -34,9 +34,8 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
     A session is not thread-safe: it is a conversation, and a conversation has
     one voice. Use one session per thread.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> with session() as chat:
     ...     first = chat.encode("Mail ada@example.com")
@@ -45,25 +44,24 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
     ('Mail [EMAIL-1]', 'Ping [EMAIL-1] again')
 
     ```
-    Go BackOpen In Tab
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L777)[#](#scikitplot.cleanprompt.Session.clear "Link to this definition")
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L777)
     :   Drop every value this session holds.
 
         Return type:
         :   None
 
-    decode(**reply**, **\***, **strict=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L663)[#](#scikitplot.cleanprompt.Session.decode "Link to this definition")
+    decode(*reply*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L663)
     :   Restore values in `reply` from everything seen this session.
 
         Parameters:
-        :   * ****reply**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **reply** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    decode\_report(**reply**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L668)[#](#scikitplot.cleanprompt.Session.decode_report "Link to this definition")
+    decode\_report(*reply*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L668)
     :   Restore `reply` and report what was and was not resolved.
 
         Returns:
@@ -71,13 +69,13 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
             :   Carries `restored`, `unknown` and `unused`.
 
         Parameters:
-        :   ****reply**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **reply** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    encode(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L613)[#](#scikitplot.cleanprompt.Session.encode "Link to this definition")
+    encode(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L613)
     :   Redact `text`, keeping placeholders consistent with earlier turns.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   This turn’s prompt.
 
         Returns:
@@ -89,24 +87,24 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
             :   If `text` is not a string.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    property handle: [Handle](scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")[#](#scikitplot.cleanprompt.Session.handle "Link to this definition")
+    property handle: [Handle](scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")
     :   everything seen this session.
 
         Type:
         :   [Handle](scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle")
 
-    property policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy")[#](#scikitplot.cleanprompt.Session.policy "Link to this definition")
+    property policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy")
     :   the policy every turn uses.
 
         Type:
         :   [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")
 
-    report()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L741)[#](#scikitplot.cleanprompt.Session.report "Link to this definition")
+    report()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L741)
     :   Return what this session has done and what it can and cannot detect.
 
         Returns:
@@ -116,15 +114,15 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
                 [`diagnose`](scikitplot.cleanprompt.diagnose.html#scikitplot.cleanprompt.diagnose "scikitplot.cleanprompt.diagnose") report.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****User notes.**** Safe to print, log or attach to a ticket: it names
+        **User notes.** Safe to print, log or attach to a ticket: it names
         placeholders and categories, never values.
 
-        ****Developer notes.**** This returned the diagnosis alone, which is what
-        the session **can** detect and says nothing about what it **did**. On a
+        **Developer notes.** This returned the diagnosis alone, which is what
+        the session *can* detect and says nothing about what it *did*. On a
         session object `report()` reads as “tell me about this session”, and
         a caller who wanted the turn count had to reach past the method to
         `.turns`. The diagnosis is still here, under `detection`; the
@@ -136,17 +134,17 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
         this submodule exists to keep out of anything that gets copied
         elsewhere.
 
-    roundtrip(**text**, **send**, **\***, **strict=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L680)[#](#scikitplot.cleanprompt.Session.roundtrip "Link to this definition")
+    roundtrip(*text*, *send*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L680)
     :   Encode, hand to `send`, decode the answer.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   This turn’s prompt.
 
-            ****send****callable
+            **send**callable
             :   Takes the safe text, returns the model’s reply. Any provider.
 
-            ****strict****bool, default=False
+            **strict**bool, default=False
             :   Passed to [`decode`](scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode").
 
         Returns:
@@ -160,16 +158,15 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
                 caller’s error.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****send**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****strict**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **send** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **strict** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> with session() as chat:
         ...     chat.roundtrip(
@@ -179,15 +176,14 @@ class scikitplot.cleanprompt.Session(**\*\*options**)[[source]](https://github.c
         'Sent to ada@example.com'
 
         ```
-        Go BackOpen In Tab
 
-    property turns: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.cleanprompt.Session.turns "Link to this definition")
+    property turns: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   How many prompts have been encoded.
 
         Type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_recipes_script_thumb.png)
 

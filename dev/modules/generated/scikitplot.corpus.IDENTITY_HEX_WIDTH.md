@@ -1,6 +1,6 @@
-# IDENTITY\_HEX\_WIDTH[#](#identity-hex-width "Link to this heading")
+# IDENTITY\_HEX\_WIDTH
 
-scikitplot.corpus.IDENTITY\_HEX\_WIDTH = 64[#](#scikitplot.corpus.IDENTITY_HEX_WIDTH "Link to this definition")
+scikitplot.corpus.IDENTITY\_HEX\_WIDTH = 64
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-classification-plot-learning-curve-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_learning\_curve with examples[#](#plot-learning-curve-with-examples "Link to this heading")
+# plot\_learning\_curve with examples
 
 An example showing the [`plot_learning_curve`](../../modules/generated/scikitplot.api.estimators.plot_learning_curve.html#scikitplot.api.estimators.plot_learning_curve "scikitplot.api.estimators.plot_learning_curve") function
 used by a scikit-learn classifier.
@@ -13,7 +13,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -32,7 +32,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -40,7 +40,7 @@ X, y = data_10_classes(return_X_y=True, as_frame=False)
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -48,7 +48,7 @@ model = LogisticRegression(max_iter=int(1e5), random_state=0)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -68,7 +68,7 @@ ax = sp.estimators.plot_learning_curve(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: auc](../../_tags/plot-type-auc.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 5.037 seconds)
+**Total running time of the script:** (0 minutes 5.037 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo2.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/classification/plot_learning_curve_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo2.svg)](../../lite/lab/index.html?path=auto_examples/classification/plot_learning_curve_script.ipynb)
 
@@ -78,7 +78,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_learning_curve_script.zip`](../../_downloads/9420d9d3a53dfc3ebc670050d1daa112/plot_learning_curve_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_precision_recall_script_thumb.png)
 

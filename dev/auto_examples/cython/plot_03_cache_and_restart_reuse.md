@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-03-cache-and-restart-reuse-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cache and restart reuse[#](#cache-and-restart-reuse "Link to this heading")
+# Cache and restart reuse
 
 Compiled artifacts are cached on disk. After a Python kernel restart,
 you can import the cached module again without recompiling (as long as
@@ -47,7 +47,7 @@ def _print_entry_summary(entries: list[Any], limit: int = 5) -> None:
 
 ```
 
-## Generate `python` Module from `python`[#](#generate-python-module-from-python "Link to this heading")
+## Generate `python` Module from `python`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -141,7 +141,7 @@ Correct: True
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.017 seconds)
+**Total running time of the script:** (0 minutes 0.017 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_03_cache_and_restart_reuse.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_03_cache_and_restart_reuse.ipynb)
 
@@ -151,7 +151,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_03_cache_and_restart_reuse.zip`](../../_downloads/a02ad281779d2480ac415c9590362734/plot_03_cache_and_restart_reuse.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

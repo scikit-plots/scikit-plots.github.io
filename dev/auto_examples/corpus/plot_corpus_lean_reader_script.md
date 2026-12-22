@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-lean-reader-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Read Lean Proofs with LeanReader: Tracing Every Line of a Formal Development[#](#read-lean-proofs-with-leanreader-tracing-every-line-of-a-formal-development "Link to this heading")
+# Read Lean Proofs with LeanReader: Tracing Every Line of a Formal Development
 
 [Lean](https://lean-lang.org/) proofs can run to millions of lines, far past
 what a person can keep track of. [`LeanReader`](../../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") splits a `.lean` file
@@ -61,7 +61,7 @@ def show(chunks, *keys):
 
 ```
 
-## 1. One file[#](#one-file "Link to this heading")
+## 1. One file
 
 Imports, namespaces, doc comments and declarations each become a chunk.
 A doc comment stays with the declaration it documents; `declaration` is
@@ -93,7 +93,7 @@ show(read(source), "namespace", "imports")
 
 ```
 
-## 2. Statements without proofs[#](#statements-without-proofs "Link to this heading")
+## 2. Statements without proofs
 
 `proofs="drop"` keeps what a declaration claims and leaves out how it is
 proved. `proof_line_start`/`proof_line_end` say where the proof was.
@@ -109,7 +109,7 @@ for c in read(source, proofs="drop"):
 
 ```
 
-## 3. Audit flags[#](#audit-flags "Link to this heading")
+## 3. Audit flags
 
 Some constructs let a “proof” through without the kernel checking it.
 The reader flags them in code only, never in comments or strings. A
@@ -139,7 +139,7 @@ show(read(risky, "Risky.lean"), "flags")
 
 ```
 
-## 4. Choosing what to read[#](#choosing-what-to-read "Link to this heading")
+## 4. Choosing what to read
 
 `kinds` keeps some kinds of command; `watch` marks chunks naming the
 identifiers you care about; `commands` adds a project’s own command
@@ -161,7 +161,7 @@ print([c["lean_kind"] for c in read(custom, "Custom.lean", commands=["my_check"]
 
 ```
 
-## 5. What a declaration refers to[#](#what-a-declaration-refers-to "Link to this heading")
+## 5. What a declaration refers to
 
 With `references=True` each chunk lists the names it uses, and the
 `open` namespaces in force, so a dependency graph can be built.
@@ -206,7 +206,7 @@ print(index.dossier("uses")["dependencies"]["declarations"], "declarations reach
 
 ```
 
-## 6. Very long proofs[#](#very-long-proofs "Link to this heading")
+## 6. Very long proofs
 
 A proof of thousands of lines is read in parts of `lines_per_chunk`
 lines; `part` numbers them, and every part keeps the declaration name.
@@ -222,7 +222,7 @@ print([(c["part"], c["line_start"], c["line_end"]) for c in parts])
 
 ```
 
-## 7. Lean 3[#](#lean-3 "Link to this heading")
+## 7. Lean 3
 
 Lean 3 proofs use `begin ... end` blocks; `dialect="lean3"` reads them
 as one command each.
@@ -245,7 +245,7 @@ show(read(lean3, "Old.lean", dialect="lean3"))
 
 ```
 
-## 8. Hostile input[#](#hostile-input "Link to this heading")
+## 8. Hostile input
 
 A comment that never closes swallows the rest of the file as comment, as
 Lean would. Scopes nested deeper than `max_scope_depth` are refused with
@@ -279,7 +279,7 @@ refused: Lean: Deep.lean nests more than max_scope_depth=256 namespaces and sec
 
 ```
 
-## 9. A generated project[#](#a-generated-project "Link to this heading")
+## 9. A generated project
 
 Thousands of small declarations, a few of them flagged. Counting the
 flags points straight at the lines to review, and the partition check
@@ -311,7 +311,7 @@ all 5,002 lines are in exactly one chunk
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.226 seconds)
+**Total running time of the script:** (0 minutes 0.226 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_lean_reader_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_lean_reader_script.ipynb)
 
@@ -321,7 +321,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_lean_reader_script.zip`](../../_downloads/9f7cbde3534d0fd3a78732ac15a2c34b/plot_corpus_lean_reader_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lean_index_script_thumb.png)
 

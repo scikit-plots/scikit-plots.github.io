@@ -1,4 +1,4 @@
-# Known limits and troubleshooting[#](#known-limits-and-troubleshooting "Link to this heading")
+# Known limits and troubleshooting
 
 These plots build on seaborn’s plotting machinery, including some private
 parts of it. Pin and test the plotting stack you deploy, and do not treat

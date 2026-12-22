@@ -1,19 +1,19 @@
-# NLPEnricher[#](#nlpenricher "Link to this heading")
+# NLPEnricher
 
-class scikitplot.corpus.NLPEnricher(**config=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_enrichers/_nlp_enricher.py#L532)[#](#scikitplot.corpus.NLPEnricher "Link to this definition")
+class scikitplot.corpus.NLPEnricher(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_nlp_enricher.py#L532)
 :   Pipeline component that populates NLP enrichment fields on
     [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument").
 
     Parameters:
-    :   ****config****EnricherConfig or None, optional
+    :   **config**EnricherConfig or None, optional
         :   Enrichment settings. `None` uses all defaults.
 
     Parameters:
-    :   ****config**** ([**EnricherConfig**](scikitplot.corpus.EnricherConfig.html#scikitplot.corpus.EnricherConfig "scikitplot.corpus.EnricherConfig") **|** **None**)
+    :   **config** ([*EnricherConfig*](scikitplot.corpus.EnricherConfig.html#scikitplot.corpus.EnricherConfig "scikitplot.corpus.EnricherConfig") *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User note:**** Insert after `TextNormalizer` and before
+    **User note:** Insert after `TextNormalizer` and before
     `EmbeddingEngine` in the pipeline:
 
     ```
@@ -27,13 +27,12 @@ class scikitplot.corpus.NLPEnricher(**config=None**)[[source]](https://github.co
     dominant script of each document is detected independently via
     `detect_script`.
 
-    ****Developer note:**** All NLP backends are lazy-loaded and cached on
+    **Developer note:** All NLP backends are lazy-loaded and cached on
     `self._*` attributes. The class is NOT thread-safe. Use separate
     instances per thread.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> cfg = EnricherConfig(
     ...     language=["en", "ar"],
@@ -46,17 +45,16 @@ class scikitplot.corpus.NLPEnricher(**config=None**)[[source]](https://github.co
     >>> # docs = enricher.enrich_documents([doc1, doc2])
 
     ```
-    Go BackOpen In Tab
 
-    enrich\_documents(**documents**, **\***, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_enrichers/_nlp_enricher.py#L583)[#](#scikitplot.corpus.NLPEnricher.enrich_documents "Link to this definition")
+    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_nlp_enricher.py#L583)
     :   Enrich a batch of `CorpusDocument` instances.
 
         Parameters:
-        :   ****documents****Sequence[CorpusDocument]
+        :   **documents**Sequence[CorpusDocument]
             :   Documents to enrich. Original objects are not mutated;
                 new instances are returned via `doc.replace()`.
 
-            ****overwrite****bool, optional
+            **overwrite**bool, optional
             :   When `True`, re-enrich even if NLP fields are already set.
                 Default `False` (skip already-enriched documents).
 
@@ -65,18 +63,18 @@ class scikitplot.corpus.NLPEnricher(**config=None**)[[source]](https://github.co
             :   New document instances with NLP and metadata fields populated.
 
         Parameters:
-        :   * ****documents**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-            * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **documents** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+            * **overwrite** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****Developer note:**** Documents are processed sequentially.
+        **Developer note:** Documents are processed sequentially.
         For large corpora, call in batches to control memory.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

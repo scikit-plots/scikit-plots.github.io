@@ -1,34 +1,33 @@
-# register\_bridge[#](#register-bridge "Link to this heading")
+# register\_bridge
 
-scikitplot.corpus.register\_bridge(**chunker\_class**, **bridge\_class**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_chunker_bridge.py#L436)[#](#scikitplot.corpus.register_bridge "Link to this definition")
+scikitplot.corpus.register\_bridge(*chunker\_class*, *bridge\_class*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L436)
 :   Register a custom bridge for a user-defined chunker class.
 
     After registration, [`bridge_chunker`](scikitplot.corpus.bridge_chunker.html#scikitplot.corpus.bridge_chunker "scikitplot.corpus.bridge_chunker") will automatically wrap
-    instances of **chunker\_class** in **bridge\_class**.
+    instances of *chunker\_class* in *bridge\_class*.
 
     Parameters:
-    :   ****chunker\_class****type
+    :   **chunker\_class**type
         :   The user-defined chunker class to register. Matched by class name
             along the chunker’s MRO, so a subclass uses its nearest registered
             base’s bridge unless it is registered itself.
 
-        ****bridge\_class****type[ChunkerBridge]
-        :   A [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge") subclass that wraps **chunker\_class**.
+        **bridge\_class**type[ChunkerBridge]
+        :   A [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge") subclass that wraps *chunker\_class*.
 
     Raises:
     :   TypeError
-        :   If **bridge\_class** is not a subclass of [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge").
+        :   If *bridge\_class* is not a subclass of [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge").
 
     Parameters:
-    :   * ****chunker\_class**** ([**type**](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)"))
-        * ****bridge\_class**** ([**type**](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")**[**[**ChunkerBridge**](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus._chunkers._chunker_bridge.ChunkerBridge")**]**)
+    :   * **chunker\_class** ([*type*](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)"))
+        * **bridge\_class** ([*type*](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")*[*[*ChunkerBridge*](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus._chunkers._chunker_bridge.ChunkerBridge")*]*)
 
     Return type:
     :   None
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> class MyChunker:
     ...     def chunk(self, text, extra_metadata=None):
@@ -53,4 +52,3 @@ scikitplot.corpus.register\_bridge(**chunker\_class**, **bridge\_class**)[[sourc
     True
 
     ```
-    Go BackOpen In Tab

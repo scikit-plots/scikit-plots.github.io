@@ -1,6 +1,6 @@
-# kuiper[#](#kuiper "Link to this heading")
+# kuiper
 
-scikitplot.cexternals.\_astropy.stats.kuiper(**data**, **cdf=<function <lambda>>**, **args=()**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1423)[#](#scikitplot.cexternals._astropy.stats.kuiper "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.kuiper(*data*, *cdf=<function <lambda>>*, *args=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1423)
 :   Compute the Kuiper statistic.
 
     Use the Kuiper statistic version of the Kolmogorov-Smirnov test to
@@ -12,34 +12,34 @@ scikitplot.cexternals.\_astropy.stats.kuiper(**data**, **cdf=<function <lambda>>
     discrete (Poisson, for example).
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   The data values.
 
-        ****cdf****callable
+        **cdf**callable
         :   A callable to evaluate the CDF of the distribution being tested
             against. Will be called with a vector of all values at once.
             The default is a uniform distribution.
 
-        ****args****list-like, optional
+        **args**list-like, optional
         :   Additional arguments to be supplied to cdf.
 
     Returns:
-    :   ****D****float
+    :   **D**float
         :   The raw statistic.
 
-        ****fpp****float
+        **fpp**float
         :   The probability of a D this large arising with a sample drawn from
             the distribution whose CDF is cdf.
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****cdf**** ([**Callable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)"))
-        * ****args**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **cdf** ([*Callable*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable "(in Python v3.15)"))
+        * **args** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)") *|* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     The Kuiper statistic resembles the Kolmogorov-Smirnov test in that
     it is nonparametric and invariant under reparameterizations of the data.
@@ -63,7 +63,7 @@ scikitplot.cexternals.\_astropy.stats.kuiper(**data**, **cdf=<function <lambda>>
     it will be necessary to do Monte Carlo simulations to interpret D.
     D should normally be independent of the shape of CDF.
 
-    References
+    **References**
 
     [1]
 

@@ -1,10 +1,10 @@
-# canonical\_label[#](#canonical-label "Link to this heading")
+# canonical\_label
 
-scikitplot.cleanprompt.canonical\_label(**label**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_engines.py#L348)[#](#scikitplot.cleanprompt.canonical_label "Link to this definition")
+scikitplot.cleanprompt.canonical\_label(*label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L348)
 :   Map an engine’s entity label onto the canonical vocabulary.
 
     Parameters:
-    :   ****label****str
+    :   **label**str
         :   The label an engine reported, for example `"ORGANIZATION"`.
 
     Returns:
@@ -13,21 +13,20 @@ scikitplot.cleanprompt.canonical\_label(**label**)[[source]](https://github.com/
             mapping.
 
     Parameters:
-    :   ****label**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **label** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Unknown labels become `MISC` rather than being
+    **Developer notes.** Unknown labels become `MISC` rather than being
     dropped. A model that found something and a mapping that has not caught up
     are two different problems, and discarding the entity would turn a
     vocabulary gap into a privacy hole.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> canonical_label("ORGANIZATION")
     'ORG'
@@ -37,4 +36,3 @@ scikitplot.cleanprompt.canonical\_label(**label**)[[source]](https://github.com/
     'MISC'
 
     ```
-    Go BackOpen In Tab

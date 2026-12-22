@@ -1,6 +1,6 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
-## Experimental import[#](#experimental-import "Link to this heading")
+## Experimental import
 
 `ANNImputer` is added only after:
 

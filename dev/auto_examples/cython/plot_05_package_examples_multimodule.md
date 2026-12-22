@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-05-package-examples-multimodule-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Multi-module package builds (5 package examples)[#](#multi-module-package-builds-5-package-examples "Link to this heading")
+# Multi-module package builds (5 package examples)
 
 This example shows how to build a small compiled package consisting of
 multiple Cython extension modules in one build directory.
@@ -15,7 +15,7 @@ Package examples live under `_templates/package_examples/` and include:
 * signal\_conv
 * graph\_algo
 
-## What this example demonstrates[#](#what-this-example-demonstrates "Link to this heading")
+## What this example demonstrates
 
 1. Listing bundled package examples.
 2. Checking build prerequisites safely (so docs builds don’t fail).
@@ -67,7 +67,7 @@ def _safe_call_known_function(module: Any, candidates: Iterable[str]) -> None:
 
 ```
 
-## List all available Package tamplates[#](#list-all-available-package-tamplates "Link to this heading")
+## List all available Package tamplates
 
 <https://scikit-plots.github.io/dev/user_guide/cython/_templates/templates_index.html>
 
@@ -81,7 +81,7 @@ Package examples: ['graph_algo', 'signal_conv', 'stats_basic', 'text_hash', 'vec
 
 ```
 
-## Generate `python` Packages from `cython`[#](#generate-python-packages-from-cython "Link to this heading")
+## Generate `python` Packages from `cython`
 
 ```
 # Pick a template deterministically and safely.
@@ -169,7 +169,7 @@ Building package example: graph_algo
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_05_package_examples_multimodule.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_05_package_examples_multimodule.ipynb)
 
@@ -179,7 +179,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_05_package_examples_multimodule.zip`](../../_downloads/d56bce85af3091f9efd1b57af7339fde/plot_05_package_examples_multimodule.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

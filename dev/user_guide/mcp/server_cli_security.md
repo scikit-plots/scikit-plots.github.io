@@ -1,4 +1,4 @@
-# Server, CLI, and security[#](#server-cli-and-security "Link to this heading")
+# Server, CLI, and security
 
 The server layer is optional. Accessing `SearchService`, `SearchDocsOutput`,
 `CitationOutput` or `create_server` loads the pydantic-backed server module;

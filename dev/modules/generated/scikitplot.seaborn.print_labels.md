@@ -1,6 +1,6 @@
-# print\_labels[#](#print-labels "Link to this heading")
+# print\_labels
 
-scikitplot.seaborn.print\_labels(**as\_json=True**, **indent=2**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/seaborn/_decile.py#L302)[#](#scikitplot.seaborn.print_labels "Link to this definition")
+scikitplot.seaborn.print\_labels(*as\_json=True*, *indent=2*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/seaborn/_decile.py#L302)
 :   Pretty-print the legend of decile table column names.
 
     ```
@@ -35,15 +35,15 @@ scikitplot.seaborn.print\_labels(**as\_json=True**, **indent=2**)[[source]](http
     ```
 
     Parameters:
-    :   ****as\_json****bool, default=True
+    :   **as\_json**bool, default=True
         :   If True, pretty-print as JSON. If False, use Python’s pprint.
 
-        ****indent****int, default=2
+        **indent**int, default=2
         :   Indentation for JSON formatting.
 
     Parameters:
-    :   * ****as\_json**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****indent**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **as\_json** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **indent** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   None
@@ -52,7 +52,7 @@ scikitplot.seaborn.print\_labels(**as\_json=True**, **indent=2**)[[source]](http
     > [`decileplot`](scikitplot.seaborn.decileplot.html#scikitplot.seaborn.decileplot "scikitplot.seaborn.decileplot")
     :   Given binary labels y\_true (0/1) and probabilities y\_score 1d array, compute/plot a decile table.
 
-    References
+    **References**
 
     [1]
 
@@ -62,9 +62,8 @@ scikitplot.seaborn.print\_labels(**as\_json=True**, **indent=2**)[[source]](http
 
     [tensorbored/kds](https://github.com/tensorbored/kds/blob/master/kds/metrics.py#L382)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot.seaborn as sp
     >>> sp.print_labels()
@@ -99,6 +98,3 @@ scikitplot.seaborn.print\_labels(**as\_json=True**, **indent=2**)[[source]](http
     }
 
     ```
-    Go BackOpen In Tab
-
-Make live

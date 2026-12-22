@@ -2,9 +2,9 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-fluent-hamlet-retrieval-script-v2-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build and Search a Real Hamlet Corpus with FluentCorpus[#](#build-and-search-a-real-hamlet-corpus-with-fluentcorpus "Link to this heading")
+# Build and Search a Real Hamlet Corpus with FluentCorpus
 
-This example uses a real public-domain **Hamlet** excerpt to demonstrate the
+This example uses a real public-domain *Hamlet* excerpt to demonstrate the
 first-class [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") runtime workflow.
 
 The configuration remains declarative:
@@ -57,7 +57,7 @@ form for Annoy without requiring the native backend during the gallery build.
 
 ```
 
-## Imports[#](#imports "Link to this heading")
+## Imports
 
 Runtime construction, lifecycle, storage, retrieval, and export all come from
 the public Corpus API. NumPy is used only by the deterministic teaching
@@ -89,9 +89,9 @@ from scikitplot.corpus import (
 
 ```
 
-## 1. Use real public-domain text[#](#use-real-public-domain-text "Link to this heading")
+## 1. Use real public-domain text
 
-The excerpt contains several well-known passages from **Hamlet**. Bundling it
+The excerpt contains several well-known passages from *Hamlet*. Bundling it
 directly keeps Sphinx-Gallery and offline CI independent of Project Gutenberg
 availability while still exercising a real literary text rather than toy
 placeholder sentences.
@@ -199,7 +199,7 @@ The readiness is all.
 
 ```
 
-## 2. Create a temporary real source file[#](#create-a-temporary-real-source-file "Link to this heading")
+## 2. Create a temporary real source file
 
 The runtime uses the normal file-oriented reader layer. A temporary
 workspace gives us a genuine source path and export destination without
@@ -223,13 +223,13 @@ Characters: 3819
 
 ```
 
-## 3. Define a deterministic local embedder[#](#define-a-deterministic-local-embedder "Link to this heading")
+## 3. Define a deterministic local embedder
 
 This small signed hashing bag-of-words embedder is intentionally simple. It
 exists so the gallery can execute a real dense/hybrid retrieval path without
 downloading a transformer model.
 
-`HashEmbedder` is a frozen dataclass **and** callable. That gives
+`HashEmbedder` is a frozen dataclass *and* callable. That gives
 `CorpusPlan` a stable declarative description while allowing the runtime
 materializer to recognize it as a custom embedding function.
 
@@ -262,7 +262,7 @@ class HashEmbedder:
 
 ```
 
-## 4. Define deterministic token/keyword enrichment[#](#define-deterministic-token-keyword-enrichment "Link to this heading")
+## 4. Define deterministic token/keyword enrichment
 
 The runtime accepts an object implementing `enrich_documents`. Keeping the
 example’s enrichment local avoids making NLTK data packages a prerequisite
@@ -311,7 +311,7 @@ class SimpleFrequencyEnricher:
 
 ```
 
-## 5. Describe the whole corpus with FluentCorpus[#](#describe-the-whole-corpus-with-fluentcorpus "Link to this heading")
+## 5. Describe the whole corpus with FluentCorpus
 
 `index` and `retrieval` are deliberately separate decisions:
 
@@ -376,10 +376,10 @@ Validation problems: []
 
 ```
 
-## 6. Materialize without processing the source[#](#materialize-without-processing-the-source "Link to this heading")
+## 6. Materialize without processing the source
 
 `materialize()` constructs operational components and returns
-[`RuntimeCorpus`](../../modules/generated/scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus"), but it does ****not**** read `plan.source`. That keeps
+[`RuntimeCorpus`](../../modules/generated/scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus"), but it does **not** read `plan.source`. That keeps
 configuration/materialization separate from execution.
 
 `RuntimePolicy` is also explicit. This gallery forbids network sources,
@@ -404,7 +404,7 @@ Index before run: None
 
 ```
 
-## 7. Run once: process, store, and build the index[#](#run-once-process-store-and-build-the-index "Link to this heading")
+## 7. Run once: process, store, and build the index
 
 `RuntimeCorpus.run()` now owns the orchestration that the first showcase
 implemented manually:
@@ -450,7 +450,7 @@ Index generation: c0429c8192a281f44d563b1f9b279ff94124c9aab81dd45f6429cd8a1b4195
 
 ```
 
-## 8. Query storage through RuntimeCorpus[#](#query-storage-through-runtimecorpus "Link to this heading")
+## 8. Query storage through RuntimeCorpus
 
 The runtime exposes the configured storage backend without making the user
 keep a parallel storage variable in sync with the plan.
@@ -473,7 +473,7 @@ Filter support: {'full_text': <FilterSupport.EMULATED: 'emulated'>}
 
 ```
 
-## 9. Run a real hybrid search[#](#run-a-real-hybrid-search "Link to this heading")
+## 9. Run a real hybrid search
 
 `RuntimeCorpus.search` automatically embeds semantic/hybrid queries with
 the same embedding engine that was used for corpus documents. The gallery no
@@ -515,7 +515,7 @@ HAMLET. O that this too too solid flesh would melt, Thaw, and resolve itself int
 
 ```
 
-## 10. Override retrieval policy without rebuilding[#](#override-retrieval-policy-without-rebuilding "Link to this heading")
+## 10. Override retrieval policy without rebuilding
 
 Search policy can change per request while the current index generation stays
 intact. Keyword mode needs no query embedding; semantic mode is embedded
@@ -565,7 +565,7 @@ And by opposing end them. To die- to sle
 
 ```
 
-## 11. Export through RuntimeCorpus[#](#export-through-runtimecorpus "Link to this heading")
+## 11. Export through RuntimeCorpus
 
 The plan already selected JSONL, so `runtime.export` only needs the output
 path. The runtime exports the documents committed by `run()`.
@@ -590,7 +590,7 @@ First JSONL row:
 
 ```
 
-## 12. Configure the same corpus for Annoy with generic index\_kwargs[#](#configure-the-same-corpus-for-annoy-with-generic-index-kwargs "Link to this heading")
+## 12. Configure the same corpus for Annoy with generic index\_kwargs
 
 Backend-specific constructor options now live in the generic `index_kwargs`
 mapping. The old `annoy_*` fields remain compatible, but new examples
@@ -628,7 +628,7 @@ Annoy plan validation: []
 
 ```
 
-## 13. Close the runtime[#](#close-the-runtime "Link to this heading")
+## 13. Close the runtime
 
 Runtime state has a lifecycle. `close` is idempotent and releases resources
 created/owned by the runtime. A `with fluent.materialize() as runtime:`
@@ -646,7 +646,7 @@ Runtime closed: True
 
 ```
 
-## 14. Compare the old and new structure[#](#compare-the-old-and-new-structure "Link to this heading")
+## 14. Compare the old and new structure
 
 The mature Corpus components still perform the actual processing. The new
 runtime layer removes orchestration code from user applications and gallery
@@ -686,7 +686,7 @@ RuntimeCorpus
 
 ```
 
-## 15. Cleanup[#](#cleanup "Link to this heading")
+## 15. Cleanup
 
 Only the temporary Hamlet source and JSONL export were written by the example.
 
@@ -702,7 +702,7 @@ Temporary workspace cleaned.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.048 seconds)
+**Total running time of the script:** (0 minutes 0.048 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v2.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script_v2.ipynb)
 
@@ -712,7 +712,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_fluent_hamlet_retrieval_script_v2.zip`](../../_downloads/ccf3329d8e03877a4bc7c36240b8cf5f/plot_corpus_fluent_hamlet_retrieval_script_v2.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v1_thumb.png)
 

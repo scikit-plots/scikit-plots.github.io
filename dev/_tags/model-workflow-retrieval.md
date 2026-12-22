@@ -1,4 +1,4 @@
-# My tags: model-workflow: retrieval[#](#my-tags-model-workflow-retrieval "Link to this heading")
+# My tags: model-workflow: retrieval
 
 With this tag
 

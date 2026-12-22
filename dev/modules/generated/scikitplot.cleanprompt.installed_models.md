@@ -1,6 +1,6 @@
-# installed\_models[#](#installed-models "Link to this heading")
+# installed\_models
 
-scikitplot.cleanprompt.installed\_models()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_languages.py#L272)[#](#scikitplot.cleanprompt.installed_models "Link to this definition")
+scikitplot.cleanprompt.installed\_models()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L272)
 :   Return the spaCy models installed here, mapped to their versions.
 
     Returns:
@@ -11,14 +11,14 @@ scikitplot.cleanprompt.installed\_models()[[source]](https://github.com/scikit-p
     Return type:
     :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Reads distribution metadata rather than importing
+    **Developer notes.** Reads distribution metadata rather than importing
     spaCy or loading anything, so this is safe to call from `doctor` and
     costs a directory scan. A spaCy model is an ordinary installed
     distribution, which is what makes that possible.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 

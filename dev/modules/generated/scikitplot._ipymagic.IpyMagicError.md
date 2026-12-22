@@ -1,22 +1,22 @@
-# IpyMagicError[#](#ipymagicerror "Link to this heading")
+# IpyMagicError
 
-exception scikitplot.\_ipymagic.IpyMagicError(**message**, **\***, **hint=None**, **code=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_errors.py#L36)[#](#scikitplot._ipymagic.IpyMagicError "Link to this definition")
+exception scikitplot.\_ipymagic.IpyMagicError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L36)
 :   Base class of every error raised by [`scikitplot._ipymagic`](../../apis/scikitplot._ipymagic.html#module-scikitplot._ipymagic "scikitplot._ipymagic").
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   What went wrong.
 
-        ****hint****str or None, default=None
+        **hint**str or None, default=None
         :   What to do about it.
 
-        ****code****str or None, default=None
+        **code**str or None, default=None
         :   Stable reason code; the class default when None.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****hint**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****code**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **hint** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **code** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None
@@ -25,9 +25,9 @@ exception scikitplot.\_ipymagic.IpyMagicError(**message**, **\***, **hint=None**
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****hint**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****code**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **hint** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **code** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None

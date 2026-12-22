@@ -1,6 +1,6 @@
-# DEFAULT\_MODEL[#](#default-model "Link to this heading")
+# DEFAULT\_MODEL
 
-scikitplot.corpus.DEFAULT\_MODEL = 'paraphrase-multilingual-mpnet-base-v2'[#](#scikitplot.corpus.DEFAULT_MODEL "Link to this definition")
+scikitplot.corpus.DEFAULT\_MODEL = 'paraphrase-multilingual-mpnet-base-v2'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

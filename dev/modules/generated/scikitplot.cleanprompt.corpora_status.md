@@ -1,6 +1,6 @@
-# corpora\_status[#](#corpora-status "Link to this heading")
+# corpora\_status
 
-scikitplot.cleanprompt.corpora\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_nltk.py#L582)[#](#scikitplot.cleanprompt.corpora_status "Link to this definition")
+scikitplot.cleanprompt.corpora\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L582)
 :   Report whether NLTK’s data packages are present.
 
     Returns:
@@ -10,10 +10,10 @@ scikitplot.cleanprompt.corpora\_status()[[source]](https://github.com/scikit-plo
             every package.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** Used by `doctor`. Importing NLTK here is acceptable
+    **Developer notes.** Used by `doctor`. Importing NLTK here is acceptable
     because the caller has already decided to ask about NLTK specifically; it
     is never called during `import scikitplot.cleanprompt`.

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-06-multifile-support-files-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Multi-file builds: .pxi includes and external headers[#](#multi-file-builds-pxi-includes-and-external-headers "Link to this heading")
+# Multi-file builds: .pxi includes and external headers
 
 Real projects often split Cython code across multiple files:
 
@@ -13,7 +13,7 @@ Real projects often split Cython code across multiple files:
 This single-module example uses `support_files` to ship extra files into the
 build dir without touching your repository.
 
-## Important[#](#important "Link to this heading")
+## Important
 
 A `.pxd` file alone does not create a runtime module. Using `cimport name`
 requires that `name` is an actual compiled module. To keep this demo as a
@@ -32,7 +32,7 @@ from scikitplot import cython
 
 ```
 
-## Generate `python` Module from `cython`[#](#generate-python-module-from-cython "Link to this heading")
+## Generate `python` Module from `cython`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -96,7 +96,7 @@ add(2,3)   = 5
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.585 seconds)
+**Total running time of the script:** (0 minutes 0.585 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_06_multifile_support_files.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_06_multifile_support_files.ipynb)
 
@@ -106,7 +106,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_06_multifile_support_files.zip`](../../_downloads/83c1eb81758ee808c219f3f999630702/plot_06_multifile_support_files.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_07_cpp_mode_basics_thumb.png)
 

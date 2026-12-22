@@ -1,19 +1,19 @@
-# assign\_doc\_ids[#](#assign-doc-ids "Link to this heading")
+# assign\_doc\_ids
 
-scikitplot.corpus.assign\_doc\_ids(**documents**, **scheme=DocIdScheme.SHA256**, **\***, **generator=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_identity.py#L479)[#](#scikitplot.corpus.assign_doc_ids "Link to this definition")
+scikitplot.corpus.assign\_doc\_ids(*documents*, *scheme=DocIdScheme.SHA256*, *\**, *generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L479)
 :   Return `documents` named by `scheme`, with parent links kept intact.
 
     Parameters:
-    :   ****documents****iterable of CorpusDocument
+    :   **documents**iterable of CorpusDocument
         :   Documents in reading order. Each needs `doc_id`, `parent_doc_id`
             and `replace(**changes)`.
 
-        ****scheme****DocIdScheme or str, optional
+        **scheme**DocIdScheme or str, optional
         :   `"sha256"` (default) keeps the content-addressed ids the producers
             derived. `"uuid7"` mints one identifier per document, in order, so
             `doc_id` order is the order of `documents`.
 
-        ****generator****callable, optional
+        **generator**callable, optional
         :   Returns a [`uuid.UUID`](https://docs.python.org/3/library/uuid.html#uuid.UUID "(in Python v3.15)"); defaults to [`uuid7`](scikitplot.corpus.uuid7.html#scikitplot.corpus.uuid7 "scikitplot.corpus.uuid7"). For a caller
             that keeps its own [`UUID7Generator`](scikitplot.corpus.UUID7Generator.html#scikitplot.corpus.UUID7Generator "scikitplot.corpus.UUID7Generator").
 
@@ -30,29 +30,28 @@ scikitplot.corpus.assign\_doc\_ids(**documents**, **scheme=DocIdScheme.SHA256**,
             step back would break uniqueness and order).
 
     Parameters:
-    :   * ****documents**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****scheme**** ([**DocIdScheme**](scikitplot.corpus.DocIdScheme.html#scikitplot.corpus.DocIdScheme "scikitplot.corpus._identity.DocIdScheme") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****generator**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[****]****,** [**UUID**](https://docs.python.org/3/library/uuid.html#uuid.UUID "(in Python v3.15)")**]** **|** **None**)
+    :   * **documents** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **scheme** ([*DocIdScheme*](scikitplot.corpus.DocIdScheme.html#scikitplot.corpus.DocIdScheme "scikitplot.corpus._identity.DocIdScheme") *|* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **generator** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[**]**,* [*UUID*](https://docs.python.org/3/library/uuid.html#uuid.UUID "(in Python v3.15)")*]* *|* *None*)
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User.**** The builder and the pipeline call this once per source, right
+    **User.** The builder and the pipeline call this once per source, right
     after it is read and before normalisation, enrichment and embedding, so no
     stage sees two names for one document.
 
-    ****Developer.**** A parent link to a document of the batch follows it to its
+    **Developer.** A parent link to a document of the batch follows it to its
     new id. A link to a document outside the batch is kept verbatim: it names
     a document stored elsewhere (a previous build, another source), which this
     call cannot rename, and `scikitplot.corpus._hierarchy` already treats
     such a parent as external. Nothing is minted until the whole batch has been
     read, so an iterable that fails part-way consumes no identifiers.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.corpus import CorpusDocument
     >>> parent = CorpusDocument.create("a.txt", 0, "Part one.")
@@ -63,4 +62,3 @@ scikitplot.corpus.assign\_doc\_ids(**documents**, **scheme=DocIdScheme.SHA256**,
     (True, True)
 
     ```
-    Go BackOpen In Tab

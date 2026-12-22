@@ -1,10 +1,10 @@
-# is\_valid\_doc\_id[#](#is-valid-doc-id "Link to this heading")
+# is\_valid\_doc\_id
 
-scikitplot.mcp.is\_valid\_doc\_id(**value**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_core.py#L95)[#](#scikitplot.mcp.is_valid_doc_id "Link to this definition")
+scikitplot.mcp.is\_valid\_doc\_id(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L95)
 :   Return whether `value` is an acceptable document identifier.
 
     Parameters:
-    :   ****value****object
+    :   **value**object
         :   Candidate identifier. A non-string is not an identifier and is
             answered `False` rather than raised on, so a caller validating
             untrusted input gets a decision instead of a traceback.
@@ -14,7 +14,7 @@ scikitplot.mcp.is\_valid\_doc\_id(**value**)[[source]](https://github.com/scikit
         :   `True` when the value matches [`DOC_ID_RE`](scikitplot.mcp.DOC_ID_RE.html#scikitplot.mcp.DOC_ID_RE "scikitplot.mcp.DOC_ID_RE").
 
     Parameters:
-    :   ****value**** ([**object**](https://docs.python.org/3/builtins/functions.html#object "(in Python v3.15)"))
+    :   **value** ([*object*](https://docs.python.org/3/builtins/functions.html#object "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")

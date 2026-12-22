@@ -1,20 +1,20 @@
-# default\_rng[#](#default-rng "Link to this heading")
+# default\_rng
 
-scikitplot.random.default\_rng(**seed=None**, **bit\_width=None**)[#](#scikitplot.random.default_rng "Link to this definition")
+scikitplot.random.default\_rng(*seed=None*, *bit\_width=None*)
 :   Create default KISS random number generator.
 
     This is the recommended way to create an RNG, matching
     numpy.random.default\_rng() signature.
 
     Parameters:
-    :   ****seed****{None, int, KissSeedSequence, KissBitGenerator, KissGenerator, KissRandomState}, optional
+    :   **seed**{None, int, KissSeedSequence, KissBitGenerator, KissGenerator, KissRandomState}, optional
         :   Random seed or generator
 
     Returns:
     :   KissGenerator
         :   Initialized bit generator ready for use
 
-        ****bit\_width****int, default=64
+        **bit\_width**int, default=64
         :   Generator bit width
 
     Raises:
@@ -43,14 +43,13 @@ scikitplot.random.default\_rng(**seed=None**, **bit\_width=None**)[#](#scikitplo
     [`KissRandomState`](scikitplot.random.KissRandomState.html#scikitplot.random.KissRandomState "scikitplot.random.KissRandomState")
     :   Inherites from KissGenerator
 
-    Notes
+    **Notes**
 
     This is the recommended entry point for most users.
     Compatible with numpy.random.default\_rng() interface.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.random import default_rng
     >>>
@@ -68,9 +67,8 @@ scikitplot.random.default\_rng(**seed=None**, **bit\_width=None**)[#](#scikitplo
     >>> restored = pickle.loads(pickle.dumps(rng))
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

@@ -1,10 +1,10 @@
-# list\_templates[#](#list-templates "Link to this heading")
+# list\_templates
 
-scikitplot.cython.list\_templates(**\***, **kind='cython'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L445)[#](#scikitplot.cython.list_templates "Link to this definition")
+scikitplot.cython.list\_templates(*\**, *kind='cython'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L445)
 :   List available templates.
 
     Parameters:
-    :   ****kind****{‘cython’, ‘python’}, default=’cython’
+    :   **kind**{‘cython’, ‘python’}, default=’cython’
         :   Template type to list.
 
     Returns:
@@ -16,12 +16,12 @@ scikitplot.cython.list\_templates(**\***, **kind='cython'**)[[source]](https://g
         :   If `kind` is unknown.
 
     Parameters:
-    :   ****kind**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **kind** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_01_browse_and_compile_templates_thumb.png)
 

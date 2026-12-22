@@ -1,4 +1,4 @@
-# My tags: model-workflow: model building[#](#my-tags-model-workflow-model-building "Link to this heading")
+# My tags: model-workflow: model building
 
 With this tag
 

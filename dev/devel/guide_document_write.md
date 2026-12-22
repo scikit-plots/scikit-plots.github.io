@@ -1,9 +1,9 @@
-# [Documentation Writing Guidelines](#id3)[#](#documentation-writing-guidelines "Link to this heading")
+# [Documentation Writing Guidelines](#id3)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 
-restructuredtext References:[#](#restructuredtext-references: "Link to this dropdown")
+**restructuredtext References:**
 
 * <https://www.sphinx-doc.org/en/master/index.html>
 * <https://sphinx-tutorial.readthedocs.io/cheatsheet/#rst-cheat-sheet>
@@ -13,9 +13,9 @@ restructuredtext References:[#](#restructuredtext-references: "Link to this drop
 * <https://bashtage.github.io/sphinx-material/rst-cheatsheet/rst-cheatsheet.html>
 * <https://sphinxdocs.ansys.com/version/stable/examples/sphinx-design.html>
 
-## [Getting started](#id4)[#](#getting-started "Link to this heading")
+## [Getting started](#id4)
 
-### General file structure[#](#general-file-structure "Link to this heading")
+### General file structure
 
 All documentation is built from the `docs/`. The `docs/`
 directory contains configuration files for Sphinx and reStructuredText
@@ -45,7 +45,7 @@ contents of `index.rst` of the subdirectory. See
 (excepting `doc/api/api_changes/`). [sphinx](https://pypi.org/project/Sphinx/) regenerates
 files in these directories when building documentation.
 
-### Set up the build[#](#set-up-the-build "Link to this heading")
+### Set up the build
 
 The documentation for Matplotlib is generated from reStructuredText ([docutils](https://docutils.sourceforge.io/rst.html))
 using the [sphinx](https://pypi.org/project/Sphinx/) documentation generation tool.
@@ -55,7 +55,7 @@ To build the documentation you will need to
 particular the [additional dependencies](../install/dependencies.html#doc-dependencies) required to
 build the documentation.
 
-### Build the docs[#](#build-the-docs "Link to this heading")
+### Build the docs
 
 The documentation sources are found in the `doc/` directory.
 The configuration file for Sphinx is `doc/conf.py`. It controls which
@@ -116,7 +116,7 @@ set SPHINXOPTS= & set O=-j4 -Dplot_formats=png:100 & make html
 
 ```
 
-### Show locally built docs[#](#show-locally-built-docs "Link to this heading")
+### Show locally built docs
 
 The built docs are available in the folder `build/html`. A shortcut
 for opening them in your default browser is:
@@ -126,7 +126,7 @@ make show
 
 ```
 
-## [Write ReST pages](#id5)[#](#write-rest-pages "Link to this heading")
+## [Write ReST pages](#id5)
 
 Most documentation is either in the docstrings of individual
 classes and methods, in explicit `.rst` files, or in examples and tutorials.
@@ -139,7 +139,7 @@ the [reStructuredText reference documentation](https://docutils.sourceforge.io/r
 This section contains additional information and conventions how ReST is used
 in the Matplotlib documentation.
 
-### Formatting and style conventions[#](#formatting-and-style-conventions "Link to this heading")
+### Formatting and style conventions
 
 It is useful to strive for consistency in the Matplotlib documentation. Here
 are some formatting and style conventions that are used.
@@ -172,7 +172,7 @@ escape with a backslash \
 
 ```
 
-#### Section formatting[#](#section-formatting "Link to this heading")
+#### Section formatting
 
 Use [sentence case](https://apastyle.apa.org/style-grammar-guidelines/capitalization/sentence-case)
 `Upper lower` for section titles, e.g., `Possible hangups` rather than
@@ -193,7 +193,7 @@ for section markup characters, i.e.:
 
 This may not yet be applied consistently in existing docs.
 
-#### Table formatting[#](#table-formatting "Link to this heading")
+#### Table formatting
 
 Given the size of the table and length of each entry, use:
 
@@ -205,7 +205,7 @@ Given the size of the table and length of each entry, use:
 
 For more information, see [rst tables](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#tables).
 
-#### Function arguments[#](#function-arguments "Link to this heading")
+#### Function arguments
 
 Function arguments and keywords within docstrings should be referred to using
 the `*emphasis*` role. This will keep Matplotlib’s documentation consistent
@@ -232,7 +232,7 @@ Do not describe ``argument`` like this.
 
 ```
 
-### Refer to other documents and sections[#](#refer-to-other-documents-and-sections "Link to this heading")
+### Refer to other documents and sections
 
 [sphinx](https://pypi.org/project/Sphinx/) supports internal [roles](https://www.sphinx-doc.org/en/stable/usage/restructuredtext/roles.html):
 
@@ -258,7 +258,7 @@ will render as:
 >
 > See the tutorial [Quick Start Guide](../introduction/quick_start.html#quick-start)
 >
-> See the example [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+> See the example [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
 Sections can also be given reference labels. For instance from the
 [Installation](../install/index.html) link:
@@ -304,7 +304,7 @@ is better than:
 In addition, since underscores are widely used by Sphinx itself, use
 hyphens to separate words.
 
-### Refer to other code[#](#refer-to-other-code "Link to this heading")
+### Refer to other code
 
 To link to other methods, classes, or modules in Matplotlib you can use
 back ticks, for example:
@@ -316,7 +316,7 @@ back ticks, for example:
 
 generates a link like this: `matplotlib.collections.LineCollection`.
 
-**Note:** We use the sphinx setting `default_role = 'obj'` so that you don’t
+*Note:* We use the sphinx setting `default_role = 'obj'` so that you don’t
 have to use qualifiers like `:class:`, `:func:`, `:meth:` and the likes.
 
 Often, you don’t want to show the full package and module name. As long as the
@@ -370,7 +370,7 @@ python -m sphinx.ext.intersphinx 'https://pandas.pydata.org/pandas-docs/stable/o
 
 ```
 
-### Include figures and files[#](#include-figures-and-files "Link to this heading")
+### Include figures and files
 
 Image files can directly included in pages with the `image::` directive.
 e.g., `tutorials/intermediate/constrainedlayout_guide.py` displays
@@ -402,7 +402,7 @@ Note that the python script that generates the plot is referred to, rather than
 any plot that is created. Sphinx-gallery will provide the correct reference
 when the documentation is built.
 
-### Tools for writing mathematical expressions[#](#tools-for-writing-mathematical-expressions "Link to this heading")
+### Tools for writing mathematical expressions
 
 In most cases, you will likely want to use one of [Sphinx’s builtin Math
 extensions](https://www.sphinx-doc.org/en/master/usage/extensions/math.html).
@@ -410,9 +410,9 @@ In rare cases we want the rendering of the mathematical text in the
 documentation html to exactly match with the rendering of the mathematical
 expression in the Matplotlib figure. In these cases, you can use the
 `matplotlib.sphinxext.mathmpl` Sphinx extension (See also the
-[Writing mathematical expressions](https://matplotlib.org/devdocs/users/explain/text/mathtext.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") tutorial.)
+[Writing mathematical expressions](https://matplotlib.org/devdocs/users/explain/text/mathtext.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") tutorial.)
 
-## [Write docstrings](#id6)[#](#write-docstrings "Link to this heading")
+## [Write docstrings](#id6)
 
 Most of the API documentation is written in docstrings. These are comment
 blocks in source code that explain how the code works.
@@ -429,7 +429,7 @@ used for links and references. These docstrings eventually populate the
 `doc/api` directory and form the reference documentation for the
 library.
 
-### Example docstring[#](#example-docstring "Link to this heading")
+### Example docstring
 
 An example docstring looks like:
 
@@ -477,13 +477,13 @@ See the `~.Axes.hlines` documentation for how this renders.
 The [sphinx](https://pypi.org/project/Sphinx/) website also contains plenty of [contents](https://www.sphinx-doc.org/en/master/contents.html) concerning ReST
 markup and working with Sphinx in general.
 
-### Formatting conventions[#](#formatting-conventions "Link to this heading")
+### Formatting conventions
 
 The basic docstring conventions are covered in the [numpydoc](https://numpydoc.readthedocs.io/en/latest/)
 and the [sphinx](https://pypi.org/project/Sphinx/) documentation. Some Matplotlib-specific formatting conventions
 to keep in mind:
 
-#### Quote positions[#](#quote-positions "Link to this heading")
+#### Quote positions
 
 The quotes for single line docstrings are on the same line (pydocstyle D200):
 
@@ -505,7 +505,7 @@ Set the linestyle of the line.
 
 ```
 
-#### Function arguments[#](#id1 "Link to this heading")
+#### Function arguments
 
 Function arguments and keywords within docstrings should be referred to
 using the `*emphasis*` role. This will keep Matplotlib’s documentation
@@ -522,7 +522,7 @@ Neither `argument` nor ``argument`` should be used.
 
 ```
 
-#### Quotes for strings[#](#quotes-for-strings "Link to this heading")
+#### Quotes for strings
 
 Matplotlib does not have a convention whether to use single-quotes or
 double-quotes. There is a mixture of both in the current code.
@@ -540,7 +540,7 @@ The use of extra literal quotes around the text is discouraged. While they
 slightly improve the rendered docs, they are cumbersome to type and difficult
 to read in plain-text docs.
 
-#### Parameter type descriptions[#](#parameter-type-descriptions "Link to this heading")
+#### Parameter type descriptions
 
 The main goal for parameter type descriptions is to be readable and
 understandable by humans. If the possible types are too complex use a
@@ -585,7 +585,7 @@ list of `.Artist`
 
 ```
 
-#### Reference types[#](#reference-types "Link to this heading")
+#### Reference types
 
 Generally, the rules from [referring-to-other-code](#referring-to-other-code) apply. More specifically:
 
@@ -602,10 +602,10 @@ norm : `~matplotlib.colors.Normalize`, optional
 
 ```
 
-#### Default values[#](#default-values "Link to this heading")
+#### Default values
 
 As opposed to the numpydoc guide, parameters need not be marked as
-**optional** if they have a simple default:
+*optional* if they have a simple default:
 
 * use `{name} : {type}, default: {val}` when possible.
 * use `{name} : {type}, optional` and describe the default in the text if
@@ -623,7 +623,7 @@ over:
 
 ```
 
-If **None** is only used as a sentinel value for “parameter not specified”, do
+If *None* is only used as a sentinel value for “parameter not specified”, do
 not document it as the default. Depending on the context, give the actual
 default, or mark the parameter as optional if not specifying has no particular
 effect.
@@ -645,7 +645,7 @@ over:
 
 ```
 
-#### `See also` sections[#](#see-also-sections "Link to this heading")
+#### `See also` sections
 
 Sphinx automatically links code elements in the definition blocks of `See
 also` sections. No need to use backticks there:
@@ -658,7 +658,7 @@ axhline : horizontal line across the Axes
 
 ```
 
-#### Wrap parameter lists[#](#wrap-parameter-lists "Link to this heading")
+#### Wrap parameter lists
 
 Long parameter lists should be wrapped using a `\` for continuation and
 starting on the new line without any indent (no indent because pydoc will
@@ -684,13 +684,13 @@ def add_axes(self, *args, **kwargs):
 Alternatively, you can describe the valid parameter values in a dedicated
 section of the docstring.
 
-#### rcParams[#](#rcparams "Link to this heading")
+#### rcParams
 
 rcParams can be referenced with the custom `:rc:` role:
 `:rc:`foo`` yields `rcParams["foo"] = 'default'`, which is a link
 to the `matplotlibrc` file description.
 
-### Setters and getters[#](#setters-and-getters "Link to this heading")
+### Setters and getters
 
 Artist properties are implemented using setter and getter methods (because
 Matplotlib predates the Python `property` decorator).
@@ -753,7 +753,7 @@ def set_xlim(self, left=None, right=None):
 Note that the leading `..` makes the `.. ACCEPTS:` block a reST comment,
 hiding it from the rendered docs.
 
-### Keyword arguments[#](#keyword-arguments "Link to this heading")
+### Keyword arguments
 
 > **Note**
 > The information in this section is being actively discussed by the
@@ -820,7 +820,7 @@ the subclass and its properties are not defined yet at that point. Instead,
 point, `.kwdoc` can list the properties and interpolate them into
 `__init__.__doc__`.
 
-### Inherit docstrings[#](#inherit-docstrings "Link to this heading")
+### Inherit docstrings
 
 If a subclass overrides a method but does not change the semantics, we can
 reuse the parent docstring for the method of the child class. Python does this
@@ -843,7 +843,7 @@ class B(A):
 
 ```
 
-### Add figures[#](#add-figures "Link to this heading")
+### Add figures
 
 As above (see [Include figures and files](#rst-figures-and-includes)), figures in the examples gallery
 can be referenced with a `.. plot::` directive pointing to the python script
@@ -867,7 +867,7 @@ Note that `examples/text_labels_and_annotations/legend.py` has been mapped to
 fixed in future re-organization of the docs.
 
 Plots can also be directly placed inside docstrings. Details are in
-[matplotlib.sphinxext.plot\_directive](https://matplotlib.org/devdocs/api/sphinxext_plot_directive_api.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"). A short example is:
+[matplotlib.sphinxext.plot\_directive](https://matplotlib.org/devdocs/api/sphinxext_plot_directive_api.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"). A short example is:
 
 ```
 """
@@ -887,7 +887,7 @@ Examples
 An advantage of this style over referencing an example script is that the
 code will also appear in interactive docstrings.
 
-## [Write examples and tutorials](#id7)[#](#write-examples-and-tutorials "Link to this heading")
+## [Write examples and tutorials](#id7)
 
 Examples and tutorials are Python scripts that are run by [sphinx-gallery](https://sphinx-gallery.readthedocs.io/en/latest/).
 Sphinx Gallery finds `*.py` files in source directories and runs the files to
@@ -918,7 +918,7 @@ displayed, and figures are put into the built page. Matplotlib uses the
 `# %%` section separator so that IDEs will identify “code cells” to make
 it easy to re-run sub-sections of the example.
 
-For instance the example [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+For instance the example [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 example is generated from
 `/galleries/examples/lines_bars_and_markers/simple_plot.py`, which looks
 like:
@@ -951,7 +951,7 @@ plt.show()
 ```
 
 The first comment block is treated as [docutils](https://docutils.sourceforge.io/rst.html) text. The other comment blocks
-render as comments in [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+render as comments in [Line plot](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/simple_plot.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
 Tutorials are made with the exact same mechanism, except they are longer and
 typically have more than one comment block (i.e. [Quick Start Guide](../introduction/quick_start.html#quick-start)). The
@@ -983,7 +983,7 @@ ax.plot(np.sin(range(50)))
 
 In this way text, code, and figures are output in a “notebook” style.
 
-### Sample data[#](#sample-data "Link to this heading")
+### Sample data
 
 When sample data comes from a public dataset, please cite the source of the
 data. Sample data should be written out in the code. When this is not
@@ -998,7 +998,7 @@ fh = cbook.get_sample_data('mydata.dat')
 If the data is too large to be included in the code, it should be added to
 `lib/matplotlib/mpl-data/sample_data/`
 
-### Create mini-gallery[#](#create-mini-gallery "Link to this heading")
+### Create mini-gallery
 
 The showcased Matplotlib functions should be listed in an admonition at the
 bottom as follows
@@ -1027,16 +1027,16 @@ Functions that exist in `pyplot` as well as in Axes or Figure should mention
 both references no matter which one is used in the example code. The `pyplot`
 reference should always be the second to mention; see the example above.
 
-### Order examples[#](#order-examples "Link to this heading")
+### Order examples
 
-The order of the sections of the [Tutorials](https://matplotlib.org/devdocs/tutorials/index.html#tutorials "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") and the [Examples](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"), as
+The order of the sections of the [Tutorials](https://matplotlib.org/devdocs/tutorials/index.html#tutorials "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") and the [Examples](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"), as
 well as the order of the examples within each section are determined in a
 two step process from within the `/doc/sphinxext/gallery_order.py`:
 
-* **Explicit order**: This file contains a list of folders for the section order
+* *Explicit order*: This file contains a list of folders for the section order
   and a list of examples for the subsection order. The order of the items
   shown in the doc pages is the order those items appear in those lists.
-* **Implicit order**: If a folder or example is not in those lists, it will be
+* *Implicit order*: If a folder or example is not in those lists, it will be
   appended after the explicitly ordered items and all of those additional
   items will be ordered by pathname (for the sections) or by filename
   (for the subsections).
@@ -1048,7 +1048,7 @@ to name your example consistently, i.e. use the main function or subject
 of the example as first word in the filename; e.g. an image example
 should ideally be named similar to `imshow_mynewexample.py`.
 
-### Raw restructured text files in the gallery[#](#raw-restructured-text-files-in-the-gallery "Link to this heading")
+### Raw restructured text files in the gallery
 
 [sphinx-gallery](https://sphinx-gallery.readthedocs.io/en/latest/) folders usually consist of a `README.txt` and a series of
 Python source files that are then translated to an `index.rst` file and a
@@ -1063,35 +1063,35 @@ subdirectory, but `galleries/users_explain/artists` has a mix of
 any `*.rst` files to a `:toctree:`, either in the `README.txt` or in a
 manual `index.rst`.
 
-### Examples guidelines[#](#examples-guidelines "Link to this heading")
+### Examples guidelines
 
 The gallery of examples contains visual demonstrations of matplotlib features. Gallery
 examples exist so that users can scan through visual examples. Unlike tutorials or user
 guides, gallery examples teach by demonstration, rather than by explanation or
 instruction.
 
-Gallery examples should contain a very brief description of **what** is being demonstrated
-and, when relevant, **how** it is achieved. Explanations should be brief, providing only
+Gallery examples should contain a very brief description of *what* is being demonstrated
+and, when relevant, *how* it is achieved. Explanations should be brief, providing only
 the minimal context necessary for understanding the example. Cross-link related
 documentation (e.g. tutorials, user guides and API entries) and tag the example with
 related concepts.
 
-#### Format[#](#format "Link to this heading")
+#### Format
 
 All [Examples](../auto_examples/index.html#examples-index) should aim to follow these guidelines:
 
 Title:
-:   Describe content in a short sentence (approx. 1-6 words). Do not use **demo** as
-    this is implied by being an example. Avoid implied verbs such as **create**,
-    **make**, etc, e.g. **annotated heatmaps** is preferred to **create annotated
-    heatmaps**. Use the simple present tense when a verb is necessary, e.g. **Fill the
-    area between two curves**
+:   Describe content in a short sentence (approx. 1-6 words). Do not use *demo* as
+    this is implied by being an example. Avoid implied verbs such as *create*,
+    *make*, etc, e.g. *annotated heatmaps* is preferred to *create annotated
+    heatmaps*. Use the simple present tense when a verb is necessary, e.g. *Fill the
+    area between two curves*
 
 Description:
 :   In a short paragraph (approx 1-3 sentences) describe what visualization
     technique is being demonstrated and how library features are used to
-    execute the technique, e.g. **Set bar color and bar label entries using the
-    color and label parameters of ~Axes.bar**
+    execute the technique, e.g. *Set bar color and bar label entries using the
+    color and label parameters of ~Axes.bar*
 
 Plot:
 :   Clearly demonstrate the subject and, when possible, show edge cases and different
@@ -1107,29 +1107,29 @@ Code:
     doing. When more context or explanation is required, add a text paragraph before
     the code example.
 
-[Identify whether artists intersect](https://matplotlib.org/devdocs/gallery/misc/bbox_intersect.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") demonstrates the point of visual examples.
+[Identify whether artists intersect](https://matplotlib.org/devdocs/gallery/misc/bbox_intersect.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") demonstrates the point of visual examples.
 This example is “messy” in that it’s hard to categorize, but the gallery is the right
 spot for it because it makes sense to find it by visual search
 
-[Interactive adjustment of colormap range](https://matplotlib.org/devdocs/gallery/images_contours_and_fields/colormap_interactive_adjustment.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") is an
+[Interactive adjustment of colormap range](https://matplotlib.org/devdocs/gallery/images_contours_and_fields/colormap_interactive_adjustment.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") is an
 example of a good descriptive title that briefly summarizes how the showcased
 library features are used to implement the demonstrated visualization technique.
 
-[Lines with a ticked patheffect](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/lines_with_ticks_demo.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") is an example of having a
+[Lines with a ticked patheffect](https://matplotlib.org/devdocs/gallery/lines_bars_and_markers/lines_with_ticks_demo.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") is an example of having a
 minimal amount of code necessary to showcase the feature. The lack of extraneous code
 makes it easier for the reader to map which parts of code correspond to which parts of
 the plot.
 
-#### Figure size[#](#figure-size "Link to this heading")
+#### Figure size
 
 When customizing figure sizes, we aim to avoid downscaling in rendered HTML docs.
-The current width limit (induced by **pydata-sphinx-theme**) is 720px, i.e.
+The current width limit (induced by *pydata-sphinx-theme*) is 720px, i.e.
 `figsize=(7.2, ...)`, or 896px if the page does not have subsections and
 thus does not have the “On this page” navigation on the right-hand side.
 
-## [Miscellaneous](#id8)[#](#miscellaneous "Link to this heading")
+## [Miscellaneous](#id8)
 
-### Move documentation[#](#move-documentation "Link to this heading")
+### Move documentation
 
 Sometimes it is desirable to move or consolidate documentation. With no
 action this will lead to links either going dead (404) or pointing to old
@@ -1163,7 +1163,7 @@ Use the full path for this directive, relative to the doc root at
 found by users at `http://matplotlib.org/stable/old_topic/old_info2`.
 For clarity, do not use relative links.
 
-### Generate inheritance diagrams[#](#generate-inheritance-diagrams "Link to this heading")
+### Generate inheritance diagrams
 
 Class inheritance diagrams can be generated with the Sphinx
 [inheritance-diagram](https://www.sphinx-doc.org/en/master/usage/extensions/inheritance.html) directive.
@@ -1177,7 +1177,7 @@ Example:
 ```
 ![Inheritance diagram of matplotlib.patches, matplotlib.lines, matplotlib.text](../_images/inheritance-fe6ef169627e25167421f365df81cd12e098f8ff.png)
 
-### Navbar and style[#](#navbar-and-style "Link to this heading")
+### Navbar and style
 
 Matplotlib has a few subprojects that share the same navbar and style, so these
 are centralized as a sphinx theme at

@@ -1,4 +1,4 @@
-# My tags: plot-type: bar[#](#my-tags-plot-type-bar "Link to this heading")
+# My tags: plot-type: bar
 
 With this tag
 

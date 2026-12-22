@@ -1,10 +1,10 @@
-# distribution\_version[#](#distribution-version "Link to this heading")
+# distribution\_version
 
-scikitplot.corpus.distribution\_version(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_capabilities.py#L113)[#](#scikitplot.corpus.distribution_version "Link to this definition")
+scikitplot.corpus.distribution\_version(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L113)
 :   Return the installed version of a distribution, or `None` if absent.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Distribution (PyPI) name, e.g. `"numpy"`.
 
     Returns:
@@ -13,7 +13,7 @@ scikitplot.corpus.distribution\_version(**name**)[[source]](https://github.com/s
             (or its metadata cannot be read).
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | None

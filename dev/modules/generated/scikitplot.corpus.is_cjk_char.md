@@ -1,10 +1,10 @@
-# is\_cjk\_char[#](#is-cjk-char "Link to this heading")
+# is\_cjk\_char
 
-scikitplot.corpus.is\_cjk\_char(**ch**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1353)[#](#scikitplot.corpus.is_cjk_char "Link to this definition")
-:   Return `True` if **ch** is a CJK / Japanese / Korean character.
+scikitplot.corpus.is\_cjk\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1353)
+:   Return `True` if *ch* is a CJK / Japanese / Korean character.
 
     Parameters:
-    :   ****ch****str
+    :   **ch**str
         :   Single character.
 
     Returns:
@@ -12,14 +12,13 @@ scikitplot.corpus.is\_cjk\_char(**ch**)[[source]](https://github.com/scikit-plot
         :   `True` for CJK ideographs, hiragana, katakana, hangul.
 
     Parameters:
-    :   ****ch**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **ch** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> is_cjk_char("字")
     True
@@ -29,4 +28,3 @@ scikitplot.corpus.is\_cjk\_char(**ch**)[[source]](https://github.com/scikit-plot
     True
 
     ```
-    Go BackOpen In Tab

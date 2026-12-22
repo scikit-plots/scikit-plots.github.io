@@ -1,4 +1,4 @@
-# MLflow project integration[#](#mlflow-project-integration "Link to this heading")
+# MLflow project integration
 
 `scikitplot.mlflow` is an orchestration layer around the external MLflow package. It centralizes project discovery, shared configuration, environment application, local store layout, server lifecycle, sessions, provider seams and workflow helpers.
 
@@ -38,15 +38,15 @@ Missing MLflow, incompatible CLI flags, store paths, server startup, and current
 
 [Troubleshooting](troubleshooting.html#mlflow-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [MLflow](../../auto_examples/mlflow/index.html#mlflow-examples) for executable examples that accompany this guide.
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading

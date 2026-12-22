@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decomposition-plot-pca-component-variance-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_pca\_component\_variance with examples[#](#plot-pca-component-variance-with-examples "Link to this heading")
+# plot\_pca\_component\_variance with examples
 
 An example showing the [`plot_pca_component_variance`](../../modules/generated/scikitplot.api.decomposition.plot_pca_component_variance.html#scikitplot.api.decomposition.plot_pca_component_variance "scikitplot.api.decomposition.plot_pca_component_variance") function
 used by a scikit-learn PCA object.
@@ -13,7 +13,7 @@ used by a scikit-learn PCA object.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## PCA[#](#pca "Link to this heading")
+## PCA
 
 ```
 # Create an instance of the PCA
@@ -50,7 +50,7 @@ pca = PCA(random_state=0).fit(X_train)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -69,7 +69,7 @@ ax = sp.decomposition.plot_pca_component_variance(
 
 Tags: [model-type: regression](../../_tags/model-type-regression.html) [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: feature engineering](../../_tags/model-workflow-feature-engineering.html) [plot-type: line](../../_tags/plot-type-line.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.600 seconds)
+**Total running time of the script:** (0 minutes 0.600 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo8.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decomposition/plot_pca_component_variance_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo8.svg)](../../lite/lab/index.html?path=auto_examples/decomposition/plot_pca_component_variance_script.ipynb)
 
@@ -79,7 +79,7 @@ Tags: [model-type: regression](../../_tags/model-type-regression.html) [model-ty
 
 [`Download zipped: plot_pca_component_variance_script.zip`](../../_downloads/4ae1da170a6989a99909c84226769c97/plot_pca_component_variance_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_pca_2d_projection_script_thumb.png)
 

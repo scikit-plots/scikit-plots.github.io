@@ -1,6 +1,6 @@
-# Performance and limits[#](#performance-and-limits "Link to this heading")
+# Performance and limits
 
-## Pure-Python complexity[#](#pure-python-complexity "Link to this heading")
+## Pure-Python complexity
 
 The fallback uses a memory-bounded Wagner–Fischer dynamic program.
 
@@ -12,7 +12,7 @@ For lengths `N` and `M`:
 Accelerators can use substantially faster implementations for unit-cost edit
 distance, but the public result must remain identical.
 
-## Ranking cost[#](#ranking-cost "Link to this heading")
+## Ranking cost
 
 Ranking performs one distance computation per consumed choice.
 
@@ -22,7 +22,7 @@ A top-k ranking still examines every input candidate.
 `score_cutoff` currently filters after exact computation and therefore is not
 a performance bound.
 
-## Large collections[#](#large-collections "Link to this heading")
+## Large collections
 
 For large corpora, do not use edit distance as an accidental all-pairs search
 engine.
@@ -41,7 +41,7 @@ lexical/vector candidate retrieval
 This gives edit distance the role it is best at: local spelling/sequence
 similarity rather than semantic retrieval.
 
-## Unicode[#](#unicode "Link to this heading")
+## Unicode
 
 Distance operates on the sequence Python receives. Canonically equivalent
 Unicode spellings can therefore have non-zero edit distance.
@@ -60,7 +60,7 @@ right = normalize("café")
 
 No normalization is implicit because that would change metric semantics.
 
-## Backend probing[#](#backend-probing "Link to this heading")
+## Backend probing
 
 Capability discovery should not be placed inside extremely hot application
 loops. `rank()` resolves the backend once per call, not once per candidate:

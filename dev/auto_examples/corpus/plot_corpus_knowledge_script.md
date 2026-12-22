@@ -2,11 +2,11 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-knowledge-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Compare Corpus Chunking Strategies on OCR Text[#](#compare-corpus-chunking-strategies-on-ocr-text "Link to this heading")
+# Compare Corpus Chunking Strategies on OCR Text
 
 This example asks one focused question:
 
-****How do different chunking strategies divide the same OCR-extracted text?****
+**How do different chunking strategies divide the same OCR-extracted text?**
 
 The source image contains multilingual text. OCR is performed once and the
 same extracted text is then passed to every chunker, so the comparison is not
@@ -29,7 +29,7 @@ If OCR capability is unavailable, the OCR-dependent comparison is reported as
 `SKIP` and the source image is still displayed. A missing optional
 dependency is not treated as a Corpus defect.
 
-## What to look for[#](#what-to-look-for "Link to this heading")
+## What to look for
 
 The summary near the end compares:
 
@@ -103,7 +103,7 @@ _SCIKITPLOT_CORPUS_ALLOW_DOWNLOADS = os.getenv("SCIKITPLOT_CORPUS_ALLOW_DOWNLOAD
 
 ```
 
-## Resolve the gallery asset[#](#resolve-the-gallery-asset "Link to this heading")
+## Resolve the gallery asset
 
 Sphinx-Gallery may execute examples in a generated context where `__file__`
 is not available. The fallback keeps the script usable from notebooks and
@@ -124,9 +124,9 @@ _IMAGE_PATH = _DATA_DIR / "echo_of_the_wise" / "AI_Generated_Image_1ix.png"
 
 ```
 
-## Optional-capability preflight[#](#optional-capability-preflight "Link to this heading")
+## Optional-capability preflight
 
-Optional functionality is checked **before** executing that scenario.
+Optional functionality is checked *before* executing that scenario.
 
 The rule used by this gallery is:
 
@@ -172,9 +172,9 @@ def _probe_nltk(*resource_paths: str) -> tuple[bool, str]:
 
 ```
 
-## Extract OCR text once[#](#extract-ocr-text-once "Link to this heading")
+## Extract OCR text once
 
-OCR belongs to the reader layer; chunking happens **after** text exists.
+OCR belongs to the reader layer; chunking happens *after* text exists.
 Performing OCR once makes every strategy below consume exactly the same
 source text and avoids repeating an expensive optional operation.
 
@@ -267,7 +267,7 @@ aE Nia)
 
 ```
 
-## Compare chunkers on one shared text[#](#compare-chunkers-on-one-shared-text "Link to this heading")
+## Compare chunkers on one shared text
 
 Results are kept in memory. Export is deliberately not part of the primary
 path because this example is about chunk boundaries, not CSV serialization.
@@ -340,7 +340,7 @@ def _run_strategy(
 
 ```
 
-## 1. Word chunker — one document-level lexical chunk[#](#word-chunker-one-document-level-lexical-chunk "Link to this heading")
+## 1. Word chunker — one document-level lexical chunk
 
 This portable configuration uses the built-in SIMPLE tokenizer and disables
 optional stemming/lemmatization resources. It is useful when the entire
@@ -375,7 +375,7 @@ sample: 'ire uursacesced caraga io 10 bi6dokew erna monet 1b aoe maa ett rco rsp
 
 ```
 
-## 2. Word chunker — sentence-sized lexical chunks[#](#word-chunker-sentence-sized-lexical-chunks "Link to this heading")
+## 2. Word chunker — sentence-sized lexical chunks
 
 `chunk_by="sentence"` keeps lexical processing while dividing the document
 into smaller sentence-like units. The internal sentence split uses the
@@ -410,7 +410,7 @@ sample: 'ire uursacesced caraga io 10 bi6dokew erna monet 1b aoe maa ett rco rsp
 
 ```
 
-## 3. Sentence chunker — REGEX backend[#](#sentence-chunker-regex-backend "Link to this heading")
+## 3. Sentence chunker — REGEX backend
 
 This is the portable default sentence backend. It preserves natural textual
 boundaries without requiring NLTK data or a spaCy model.
@@ -438,7 +438,7 @@ sample: 'ire uursacesced Caraga io\n10 Bi6doKew 8 Erna monet) 1b / aoe Maa ETT\n
 
 ```
 
-## 4. Fixed character windows[#](#fixed-character-windows "Link to this heading")
+## 4. Fixed character windows
 
 Character windows provide deterministic size bounds and explicit overlap.
 They do not attempt to preserve linguistic boundaries.
@@ -467,7 +467,7 @@ sample: 'ire uursacesced Caraga io\n10 Bi6doKew 8 Erna monet) 1b / aoe Maa ETT\n
 
 ```
 
-## 5. Fixed token windows[#](#fixed-token-windows "Link to this heading")
+## 5. Fixed token windows
 
 Token windows are useful when downstream systems are constrained by
 token-oriented budgets. The Corpus implementation also has writing-system
@@ -497,7 +497,7 @@ sample: 'ire uursacesced Caraga io\n10 Bi6doKew 8 Erna monet) 1b / aoe Maa ETT\n
 
 ```
 
-## 6. Semantic chunking — morphological backend[#](#semantic-chunking-morphological-backend "Link to this heading")
+## 6. Semantic chunking — morphological backend
 
 The MORPHOLOGICAL backend is the portable semantic path: it does not download
 a sentence-transformer model. Multilingual metadata is retained so the
@@ -533,7 +533,7 @@ sample: 'ire'
 
 ```
 
-## 7. Optional NLTK sentence segmentation[#](#optional-nltk-sentence-segmentation "Link to this heading")
+## 7. Optional NLTK sentence segmentation
 
 This is intentionally a separate capability scenario. It runs only when
 NLTK and `punkt_tab` are already installed locally.
@@ -574,7 +574,7 @@ sample: 'ire uursacesced Caraga io\n10 Bi6doKew 8 Erna monet) 1b / aoe Maa ETT\n
 
 ```
 
-## 8. Optional NLTK lexical analysis[#](#optional-nltk-lexical-analysis "Link to this heading")
+## 8. Optional NLTK lexical analysis
 
 The original showcase also demonstrated NLTK tokenization, Porter stemming,
 and WordNet lemmatization. Those features are preserved here, but they are
@@ -624,7 +624,7 @@ sample: 'ire uursacesc caraga io 10 bi6dokew erna monet 1b aoe maa ett rco rsp e
 
 ```
 
-## Comparison summary[#](#comparison-summary "Link to this heading")
+## Comparison summary
 
 The useful question is not “which chunker is best?” The strategies preserve
 different kinds of boundaries, so the correct choice depends on the
@@ -689,7 +689,7 @@ NLTK variants       → richer optional English NLP when resources are present
 
 ```
 
-## Inspect multilingual semantic metadata[#](#inspect-multilingual-semantic-metadata "Link to this heading")
+## Inspect multilingual semantic metadata
 
 Semantic/multilingual output can carry much richer metadata than a simple
 fixed window. Show only a bounded set of keys so the gallery stays readable.
@@ -707,7 +707,7 @@ Semantic chunk metadata keys:
 
 ```
 
-## Read a folder of legacy encodings[#](#read-a-folder-of-legacy-encodings "Link to this heading")
+## Read a folder of legacy encodings
 
 Text that arrives as files is not always UTF-8: archives from many regions
 hold Turkish cp1254, Shift-JIS, GB18030, EUC-KR or KOI8-R. The default
@@ -802,7 +802,7 @@ koi8_r       detect   yes    Это русский текст для прове�
 
 ```
 
-## Display the OCR source image[#](#display-the-ocr-source-image "Link to this heading")
+## Display the OCR source image
 
 The image remains useful even when OCR capability is absent: the gallery can
 show exactly which source would have been processed and why the comparison
@@ -829,7 +829,7 @@ Source image: /home/circleci/repo/galleries/examples/corpus/data/echo_of_the_wis
 
 ```
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 Chunking is a downstream design decision, not an OCR decision.
 
@@ -850,7 +850,7 @@ explicit list when the region is known) and set it once with
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 4.694 seconds)
+**Total running time of the script:** (0 minutes 4.694 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_knowledge_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_knowledge_script.ipynb)
 
@@ -860,7 +860,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_knowledge_script.zip`](../../_downloads/b1fa817840036a2ad9ee0f00f5a6f0a8/plot_corpus_knowledge_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

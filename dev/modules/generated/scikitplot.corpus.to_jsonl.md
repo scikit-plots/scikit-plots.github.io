@@ -1,10 +1,10 @@
-# to\_jsonl[#](#to-jsonl "Link to this heading")
+# to\_jsonl
 
-scikitplot.corpus.to\_jsonl(**documents**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L482)[#](#scikitplot.corpus.to_jsonl "Link to this definition")
+scikitplot.corpus.to\_jsonl(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L482)
 :   Yield documents as newline-delimited JSON strings.
 
     Parameters:
-    :   ****documents****Sequence[CorpusDocument]
+    :   **documents**Sequence[CorpusDocument]
         :   Source documents.
 
     Yields:
@@ -12,14 +12,14 @@ scikitplot.corpus.to\_jsonl(**documents**)[[source]](https://github.com/scikit-p
         :   One JSON object per line (no trailing newline).
 
     Parameters:
-    :   ****documents**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+    :   **documents** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
     Return type:
-    :   [**Iterator**](https://docs.python.org/3/library/typing.html#typing.Iterator "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
+    :   [*Iterator*](https://docs.python.org/3/library/typing.html#typing.Iterator "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User note:**** Write to a file for streaming ingestion:
+    **User note:** Write to a file for streaming ingestion:
 
     ```
     with open("corpus.jsonl", "w") as f:
@@ -28,7 +28,7 @@ scikitplot.corpus.to\_jsonl(**documents**)[[source]](https://github.com/scikit-p
 
     ```
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

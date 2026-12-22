@@ -1,4 +1,4 @@
-# [Contributing Code: a Worked Example](#id2)[#](#contributing-code-a-worked-example "Link to this heading")
+# [Contributing Code: a Worked Example](#id2)
 
 > **Template**
 > Template for further usage, template belong to `astropy`.
@@ -14,13 +14,13 @@ many coordinates are present.”
 This particular example was chosen because it was tagged as easy in GitHub;
 seemed like the best place to start out!
 
-## [Before you begin](#id3)[#](#before-you-begin "Link to this heading")
+## [Before you begin](#id3)
 
 Make sure you have created a development environment for astropy as described in
 [Creating a development environment](guide_qu_contribute.html#contributing-environment). The rest of this tutorial assumes you have done that
 and are working in your local copy of the astropy git repository.
 
-## [Grab the latest updates to astropy](#id4)[#](#grab-the-latest-updates-to-astropy "Link to this heading")
+## [Grab the latest updates to astropy](#id4)
 
 A few steps in this tutorial take only a single command. They are broken out
 separately to outline the process in words as well as code.
@@ -33,7 +33,7 @@ git fetch upstream --tags
 
 ```
 
-## [Set up an isolated workspace](#id5)[#](#set-up-an-isolated-workspace "Link to this heading")
+## [Set up an isolated workspace](#id5)
 
 * Make a new [git](https://git-scm.com/) branch for fixing this issue and switch to the branch:
 
@@ -59,7 +59,7 @@ If installation fails, try to upgrade `pip` using `python -m pip install pip
 --upgrade` command. It is also a good practice to occasionally keep your `conda`
 up-to-date by running `conda update conda --name base` when prompted to do so.
 
-## [Test first, please](#id6)[#](#test-first-please "Link to this heading")
+## [Test first, please](#id6)
 
 It would be hard to overstate the importance of testing in Astropy. Tests are
 what gives you confidence that new code does what it should and that it
@@ -117,7 +117,7 @@ is to look at other tests. The full test is in the traceback below and in
 [pull request 1917](https://github.com/astropy/astropy/pull/1917).
 
 Write the test, then see if it works as expected; remember, in this case we
-expect it to **fail** without the patch from [pull request 1917](https://github.com/astropy/astropy/pull/1917).
+expect it to *fail* without the patch from [pull request 1917](https://github.com/astropy/astropy/pull/1917).
 Running `pytest astropy/coordinates/tests/test_arrays.py` would give the expected failure;
 an excerpt from the output is:
 
@@ -143,7 +143,7 @@ astropy/coordinates/tests/test_arrays.py:291: TypeError
 
 Success!
 
-## Add this test to your local [git](https://git-scm.com/) repo[#](#add-this-test-to-your-local-git-repo "Link to this heading")
+## Add this test to your local [git](https://git-scm.com/) repo
 
 Keep [git](https://git-scm.com/) commits small and focused on one logical piece at a time. The test
 we just wrote is one logical change, so we will commit it. You could, if you
@@ -152,7 +152,7 @@ prefer, wait and commit this test along with your fix.
 For this tutorial, we will commit the test separately. If you are not sure what to
 do, ask on [astropy-dev mailing list](https://github.com/astropy/astropy).
 
-### Check what was changed[#](#check-what-was-changed "Link to this heading")
+### Check what was changed
 
 We can see what has changed with `git status`:
 
@@ -210,7 +210,7 @@ interested. You may also find it helpful to use a full featured Interactive Deve
 Environment (IDE) like [PyCharm](https://www.jetbrains.com/pycharm/) or [Visual Studio
 Code](https://code.visualstudio.com/). Both of these IDEs have built-in git support.
 
-### Stage the change[#](#stage-the-change "Link to this heading")
+### Stage the change
 
 [git](https://git-scm.com/) requires you to add changes in two steps:
 
@@ -254,7 +254,7 @@ Changes to be committed:
 Note that [git](https://git-scm.com/) helpfully includes the command necessary to unstage the
 change if you want to.
 
-### Commit your change[#](#commit-your-change "Link to this heading")
+### Commit your change
 
 Next, we will commit the test without the fix:
 
@@ -283,9 +283,9 @@ nothing to commit, working directory clean
 In other words, we have made a change to our local copy of `astropy` but we
 have not pushed (transferred) that change to our GitHub account.
 
-## [Fix the issue](#id8)[#](#fix-the-issue "Link to this heading")
+## [Fix the issue](#id8)
 
-### Write the code[#](#write-the-code "Link to this heading")
+### Write the code
 
 Now that we have a test written, we will fix the issue. A full discussion of
 the fix is beyond the scope of this tutorial, but the fix is to add a
@@ -297,7 +297,7 @@ this base class and it is this base class that implements the
 
 See [pull request 1917](https://github.com/astropy/astropy/pull/1917) to view the changes to the code.
 
-### Test your change[#](#test-your-change "Link to this heading")
+### Test your change
 
 There are a few levels at which you want to test:
 
@@ -316,7 +316,7 @@ There are a few levels at which you want to test:
 > Tests that are skipped or xfailed are fine. A fail or an error is not
 fine. If you get stuck, ask on [astropy-dev mailing list](https://github.com/astropy/astropy) for help!
 
-### Stage and commit your change[#](#stage-and-commit-your-change "Link to this heading")
+### Stage and commit your change
 
 Add the file to your [git](https://git-scm.com/) repo in two steps: stage, then commit.
 
@@ -387,13 +387,13 @@ your changes.
 We will take care of that in a moment with a “pull request”, but first,
 see [Stop and think: Any more tests or other changes?](#astropy-fix-add-tests).
 
-## [Stop and think: Any more tests or other changes?](#id9)[#](#stop-and-think-any-more-tests-or-other-changes "Link to this heading")
+## [Stop and think: Any more tests or other changes?](#id9)
 
 It never hurts to pause at this point and review whether your proposed
 changes are complete. In this case, there are some more tests that could
 be included, such as:
 
-* What happens when `len()` is called on a coordinate that is **not** an
+* What happens when `len()` is called on a coordinate that is *not* an
   array?
 * Does `len()` work when the coordinate is an array with one entry?
 
@@ -422,7 +422,7 @@ place to ask is on GitHub on the page for the issue you are fixing.
 Alternatively, make a choice and be clear in your pull request on GitHub what
 you chose and why; instructions for that are below.
 
-### Testing for an expected error[#](#testing-for-an-expected-error "Link to this heading")
+### Testing for an expected error
 
 In this case, we opted for raising a `TypeError`, because
 the user needs to know that the coordinate they created is not going to
@@ -443,7 +443,7 @@ A test like this can be added `test_array_len` in `test_arrays.py`.
 In your own work, you may also choose to put that into a new test function,
 if you wish.
 
-### Aside: Python lesson–let others do your work[#](#aside-python-lesson-let-others-do-your-work "Link to this heading")
+### Aside: Python lesson–let others do your work
 
 The actual fix to this issue was very, very short. In `coordsystems.py`, two
 lines were added:
@@ -463,13 +463,13 @@ Adding an explicit check for the case of a scalar here would have the very
 big downside of having two things that need to be kept in sync: handling of
 scalars in `Angle` and in coordinates.
 
-## [Commit any additional changes](#id10)[#](#commit-any-additional-changes "Link to this heading")
+## [Commit any additional changes](#id10)
 
 Continue to follow the development cycle above for other files that you need
 to modify, including changelog (see [Edit the changelog](#git-edit-changelog)) and
 documentation, as needed:
 
-* Check that ****all**** `astropy` tests still pass; see [Test your change](#test-changes)
+* Check that **all** `astropy` tests still pass; see [Test your change](#test-changes)
 * `git status` to see what needs to be staged and committed
 * `git add ...` to stage the changes
 * `git commit ...` to commit the changes
@@ -485,7 +485,7 @@ git log
 
 ```
 
-## [Push your changes to your GitHub fork of astropy](#id11)[#](#push-your-changes-to-your-github-fork-of-astropy "Link to this heading")
+## [Push your changes to your GitHub fork of astropy](#id11)
 
 Use this command to push your local changes out to your copy of `astropy`
 on GitHub before asking for the changes to be reviewed:
@@ -495,9 +495,9 @@ git push origin fix-1761
 
 ```
 
-## [Propose your changes as a pull request](#id12)[#](#propose-your-changes-as-a-pull-request "Link to this heading")
+## [Propose your changes as a pull request](#id12)
 
-This stage requires going to your GitHub account and navigate to **your** copy
+This stage requires going to your GitHub account and navigate to *your* copy
 of `astropy`; the url will be something like
 `https://github.com/your-user-name/astropy`.
 
@@ -517,7 +517,7 @@ created to the original issue, as stated in `astropy`’s pull request template.
 
 Please see [pull request 1917](https://github.com/astropy/astropy/pull/1917) for the pull request showcased in this tutorial.
 
-## [Edit the changelog](#id13)[#](#edit-the-changelog "Link to this heading")
+## [Edit the changelog](#id13)
 
 Keeping the list of changes up to date is nearly impossible unless each
 contributor makes the appropriate updates as they propose changes.
@@ -539,7 +539,7 @@ Implemented ``len()`` for coordinate objects.
 Putting `len()` in double-backtick makes that text render in a monospaced
 font.
 
-### Commit your changes and push[#](#commit-your-changes-and-push "Link to this heading")
+### Commit your changes and push
 
 You can use `git status` as above or jump right to staging and committing:
 
@@ -550,7 +550,7 @@ git push
 
 ```
 
-## [Revise and push as necessary](#id14)[#](#revise-and-push-as-necessary "Link to this heading")
+## [Revise and push as necessary](#id14)
 
 You may be asked to make changes in the discussion of the pull request. Make
 those changes in your local copy, commit them to your local repo, and push them

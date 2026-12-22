@@ -1,4 +1,4 @@
-# Mcp[#](#mcp "Link to this heading")
+# Mcp
 
 Examples for [`mcp`](../../apis/scikitplot.mcp.html#module-scikitplot.mcp "scikitplot.mcp") focus on exposing local scikit-plots
 evidence through a small, read-only Model Context Protocol (MCP) surface.
@@ -26,9 +26,9 @@ scikitplot mcp --help
 
 ```
 
-## Start here[#](#start-here "Link to this heading")
+## Start here
 
-****Serve a real Hamlet corpus over MCP with Annoy****
+**Serve a real Hamlet corpus over MCP with Annoy**
 
 The showcase follows one complete local workflow:
 
@@ -58,7 +58,7 @@ citations + docs://chunk/{doc_id}
 It is intentionally built from local data so the retrieval result does not
 depend on a model download or an external document service.
 
-## Execution layers[#](#execution-layers "Link to this heading")
+## Execution layers
 
 The example separates increasingly optional capabilities instead of requiring
 the full server stack for every documentation build.
@@ -72,7 +72,7 @@ the full server stack for every documentation build.
 | MCP HTTP server | MCP server dependencies | expose tools/resources | specific `SKIP` |
 | MCP client round trip | MCP SDK + local server | verify the real protocol boundary | run only in provisioned CI/manual environments |
 
-## CLI self-test first[#](#cli-self-test-first "Link to this heading")
+## CLI self-test first
 
 Before opening a listening server, validate the exact Corpus + Annoy
 configuration with the bounded CLI self-test:
@@ -92,9 +92,9 @@ This is the preferred first CI gate because it verifies corpus loading,
 embedding, index construction, querying, and the MCP result contract without
 requiring an HTTP client/server round trip.
 
-## Two-terminal server workflow[#](#two-terminal-server-workflow "Link to this heading")
+## Two-terminal server workflow
 
-****Terminal 1 — server****
+**Terminal 1 — server**
 
 ```
 scikitplot mcp --docker \
@@ -105,7 +105,7 @@ scikitplot mcp --docker \
 
 ```
 
-****Terminal 2 — client****
+**Terminal 2 — client**
 
 ```
 from mcp import Client
@@ -126,7 +126,7 @@ print(result.structured_content)
 The showcase also polls `/healthz` before creating the client and always
 terminates the server subprocess during cleanup.
 
-## CI / documentation mode[#](#ci-documentation-mode "Link to this heading")
+## CI / documentation mode
 
 For an ordinary documentation build, keep the live HTTP round trip disabled:
 
@@ -148,7 +148,7 @@ The CI subprocess explicitly binds to `127.0.0.1`. This keeps the
 unauthenticated showcase server on loopback rather than exposing it beyond the
 container/host merely to test the protocol path.
 
-## What `--docker` means here[#](#what-docker-means-here "Link to this heading")
+## What `--docker` means here
 
 The example invokes:
 
@@ -164,7 +164,7 @@ gallery itself is not a replacement for `docker run` or container
 orchestration. The same command can be launched inside your normal CI/Docker
 environment.
 
-## Gallery reliability rule[#](#gallery-reliability-rule "Link to this heading")
+## Gallery reliability rule
 
 The MCP examples use the same reliability distinction as the Corpus gallery:
 
@@ -178,7 +178,7 @@ The MCP examples use the same reliability distinction as the Corpus gallery:
 The local deterministic path must never fabricate Annoy or MCP success when
 those capabilities were not actually exercised.
 
-## Security and lifecycle[#](#security-and-lifecycle "Link to this heading")
+## Security and lifecycle
 
 The showcase is read-only and uses bounded result previews.
 
@@ -194,7 +194,7 @@ Treat wider network exposure, authentication, reverse proxies, TLS, and
 production process supervision as deployment concerns rather than gallery
 defaults.
 
-## Browser / WASM note[#](#browser-wasm-note "Link to this heading")
+## Browser / WASM note
 
 The deterministic Corpus and hashing pieces are portable Python/NumPy
 candidates. Native Annoy, subprocess management, listening sockets, and a real

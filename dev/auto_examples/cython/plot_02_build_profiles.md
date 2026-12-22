@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-02-build-profiles-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build profiles: fast-debug, release, annotate[#](#build-profiles-fast-debug-release-annotate "Link to this heading")
+# Build profiles: fast-debug, release, annotate
 
 Profiles provide canonical preset build options, while keeping explicit
 user-provided arguments authoritative.
@@ -70,7 +70,7 @@ def _print_result(label: str, r: Any) -> None:
 
 ```
 
-## Generate `python` Module from `python`[#](#generate-python-module-from-python "Link to this heading")
+## Generate `python` Module from `python`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -234,7 +234,7 @@ BuildResult (metadata):
 
 ```
 
-## Display `annotate` Profile to see the actual C code[#](#display-annotate-profile-to-see-the-actual-c-code "Link to this heading")
+## Display `annotate` Profile to see the actual C code
 
 cython –annotate <pyx file> will output an html report where each line of the the pyx file
 is color coded as to the amount of back and forth to the python interpreter that is required,
@@ -262,7 +262,7 @@ if report.get('cython', {}).get('ok'):
 
 ```
 
-## Viewing the HTML web file to see the actual C code[#](#viewing-the-html-web-file-to-see-the-actual-c-code "Link to this heading")
+## Viewing the HTML web file to see the actual C code
 
 cython –annotate <pyx file> will output an html report where each line of the the pyx file
 is color coded as to the amount of back and forth to the python interpreter that is required,
@@ -402,7 +402,7 @@ static PyObject *__pyx_pf_34scikitplot_cython_ddc7a5b27b5b1257_f(CYTHON_UNUSED P
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.616 seconds)
+**Total running time of the script:** (0 minutes 1.616 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_02_build_profiles.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_02_build_profiles.ipynb)
 
@@ -412,7 +412,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_02_build_profiles.zip`](../../_downloads/044d73ef0bc56e7ac09aefe34a101419/plot_02_build_profiles.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_05_package_examples_multimodule_thumb.png)
 

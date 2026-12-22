@@ -1,6 +1,6 @@
-# Limits and troubleshooting[#](#limits-and-troubleshooting "Link to this heading")
+# Limits and troubleshooting
 
-## Compiled backend unavailable[#](#compiled-backend-unavailable "Link to this heading")
+## Compiled backend unavailable
 
 This submodule requires compiled Annoy support. An import/build problem in
 `scikitplot.annoy` is different from a problem in the independent
@@ -12,7 +12,7 @@ private Cython Annoy path involving a missing Tempita generator. That is a build
 and release concern; user code should not work around it by copying headers or
 private generator files.
 
-## Common mistakes[#](#common-mistakes "Link to this heading")
+## Common mistakes
 
 * adding a vector with the wrong dimensionality;
 * querying before a useful index has been built;

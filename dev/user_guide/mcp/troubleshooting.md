@@ -1,4 +1,4 @@
-# Troubleshooting[#](#troubleshooting "Link to this heading")
+# Troubleshooting
 
 Import succeeds, server symbol fails
 :   The base retrieval tier is intentionally lighter than the server tier. Check

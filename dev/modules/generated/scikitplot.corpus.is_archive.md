@@ -1,10 +1,10 @@
-# is\_archive[#](#is-archive "Link to this heading")
+# is\_archive
 
-scikitplot.corpus.is\_archive(**path**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_archive_handler.py#L183)[#](#scikitplot.corpus.is_archive "Link to this definition")
+scikitplot.corpus.is\_archive(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_archive_handler.py#L183)
 :   Check if a file path has a supported archive extension.
 
     Parameters:
-    :   ****path****str or Path
+    :   **path**str or Path
         :   File path to check.
 
     Returns:
@@ -13,14 +13,13 @@ scikitplot.corpus.is\_archive(**path**)[[source]](https://github.com/scikit-plot
             a supported archive format.
 
     Parameters:
-    :   ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+    :   **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
 
     Return type:
     :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> is_archive("data.zip")
     True
@@ -30,4 +29,3 @@ scikitplot.corpus.is\_archive(**path**)[[source]](https://github.com/scikit-plot
     False
 
     ```
-    Go BackOpen In Tab

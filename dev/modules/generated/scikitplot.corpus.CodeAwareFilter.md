@@ -1,43 +1,51 @@
-# CodeAwareFilter[#](#codeawarefilter "Link to this heading")
+# CodeAwareFilter
 
-class scikitplot.corpus.CodeAwareFilter(**prose=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L749)[#](#scikitplot.corpus.CodeAwareFilter "Link to this definition")
-:   Keep code that is not blank; filter everything else as prose.
+class scikitplot.corpus.CodeAwareFilter(*prose=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+:   Keep code and timed text that are not blank; filter the rest as prose.
 
-    The default filter of every reader. A document whose `section_type`
-    is [`SectionType.CODE`](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType.CODE "scikitplot.corpus.SectionType.CODE") (a block of source code, a notebook code
-    cell or its output) is kept when it holds a non-whitespace character:
-    in code a short block is content. Any other document is judged by
-    **prose**. The rule follows the document, not the reader, so code read
-    from inside an archive is treated as code.
+    The default filter of every reader. A document is kept when it holds a
+    non-whitespace character and either its `section_type` is
+    [`SectionType.CODE`](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType.CODE "scikitplot.corpus.SectionType.CODE") (a block of source code, a notebook code cell
+    or its output) or it carries a `timecode_start` (a subtitle cue, a
+    transcript segment of audio or video): in code a short block is content,
+    and in timed media a short cue (“Yes.”, “Okay.”) is part of what was
+    said, which [`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter")’s word count would drop. Any other
+    document is judged by *prose*. The rule follows the document, not the
+    reader, so code or subtitles read from inside an archive are kept the
+    same way.
 
     Parameters:
-    :   ****prose****FilterBase or None, optional
+    :   **prose**FilterBase or None, optional
         :   The filter for documents that are not code. `None` (default):
             [`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") with its defaults.
 
     Parameters:
-    :   ****prose**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase"))
+    :   **prose** ([*FilterBase*](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase"))
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> f = CodeAwareFilter()
     >>> f.include(CorpusDocument.create("f.py", 0, "}", section_type=SectionType.CODE))
     True
     >>> f.include(CorpusDocument.create("f.txt", 0, "}"))
     False
+    >>> f.include(
+    ...     CorpusDocument.create(
+    ...         "talk.srt", 0, "Yes.", timecode_start=1.0, timecode_end=1.5
+    ...     )
+    ... )
+    True
 
     ```
-    Go BackOpen In Tab
 
-    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L783)[#](#scikitplot.corpus.CodeAwareFilter.include "Link to this definition")
-    :   Return `True` when **doc** is non-blank code, or prose **prose** keeps.
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L793)
+    :   Return `True` when *doc* is non-blank code or timed text, or prose *prose* keeps.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    prose: [FilterBase](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase")[#](#scikitplot.corpus.CodeAwareFilter.prose "Link to this definition")
+    prose: [FilterBase](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase")

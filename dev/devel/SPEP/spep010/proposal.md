@@ -1,4 +1,4 @@
-# SPEP010: Annoy’s C++ module: generated assets, table-driven dispatch[#](#spep010-annoy-s-c-module-generated-assets-table-driven-dispatch "Link to this heading")
+# SPEP010: Annoy’s C++ module: generated assets, table-driven dispatch
 
 Status:
 :   Discussion
@@ -9,13 +9,13 @@ Type:
 Created:
 :   2026-12-03
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Discussion****: designed, not implemented. Record:
+**Discussion**: designed, not implemented. Record:
 `maintenances/annoy/_maintenance/history/CY015_ANNOYMODULE_DESIGN.md`
 (review item CY-015). Reviewers’ comments belong here.
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 Bring `scikitplot/cexternals/_annoy/src/annoymodule.cc` to the standard of the
 Cython side (`annoy/_annoy/annoylib.pyx.in`): one source for the HTML
@@ -23,9 +23,9 @@ representation’s CSS/JS, generated into C++ at build time; one table of
 metrics from which the factory, the parser and the representation are
 generated; and a way to ask the module its version and capabilities.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Current state (2026-12).**** `annoymodule.cc` is 11,547 lines.
+**Current state (2026-12).** `annoymodule.cc` is 11,547 lines.
 
 * The HTML representation’s CSS/JS lives as a C++ string fallback in the
   module (`kAnnoyReprCssFallback`); the original text files are kept only in
@@ -38,7 +38,7 @@ generated; and a way to ask the module its version and capabilities.
 * Nothing reports the module’s build version or the metric/dtype matrix it was
   compiled with.
 
-****Proposal.****
+**Proposal.**
 
 1. `estimator.css`, `params.css`, `estimator.js` are the only source; a
    small generator writes `annoy_repr_assets.gen.cc` through a Meson
@@ -49,22 +49,22 @@ generated; and a way to ask the module its version and capabilities.
 3. Module attributes for version and capabilities, matching the Cython side’s
    `supported_dtypes()`.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 Not started. Suggested order: (1) assets, which touch no algorithm; (2) the
 metric table, checked by the existing metric-alias and doc-parity tests;
 (3) introspection. Each step is one pull request with the full `_annoy` ring
 of tests.
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 None intended: the same metrics, names and representation, generated instead of
 hand-written.
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **Leave it**: every change to metrics or the representation stays a hand edit
+* *Leave it*: every change to metrics or the representation stays a hand edit
   in many places of an 11,547-line file.
-* **Drop the C++ module for the Cython one**: both modules ship in
+* *Drop the C++ module for the Cython one*: both modules ship in
   `scikit-plots` and `scikit-plots-annoy` and have users; removing one is a
   separate deprecation decision.

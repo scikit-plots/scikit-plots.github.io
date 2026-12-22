@@ -1,4 +1,4 @@
-# Retrieval and fusion[#](#retrieval-and-fusion "Link to this heading")
+# Retrieval and fusion
 
 `DocsRetriever` is the retrieval protocol. Concrete implementations include a
 small in-memory BM25 demo retriever, Corpus/vector adapters, and hybrid
@@ -15,10 +15,10 @@ an empty result is not the same as a failed retrieval backend.
 Result limits and chunk-size limits are enforced at the MCP boundary so a
 retriever cannot accidentally turn one query into unbounded output.
 
-## Reading retrieval results as evidence[#](#reading-retrieval-results-as-evidence "Link to this heading")
+## Reading retrieval results as evidence
 
 A retrieval rank means “this passage matched the query under this retriever.” It
-does ****not**** mean “this claim is true.” Keep these signals separate:
+does **not** mean “this claim is true.” Keep these signals separate:
 
 * rank/score – relevance evidence, not truth probability;
 * `source_uri`/citation – provenance, not authority;

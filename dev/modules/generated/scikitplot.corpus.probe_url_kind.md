@@ -1,6 +1,6 @@
-# probe\_url\_kind[#](#probe-url-kind "Link to this heading")
+# probe\_url\_kind
 
-scikitplot.corpus.probe\_url\_kind(**url**, **\***, **timeout=15**, **skip\_ssrf\_check=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_url_handler.py#L524)[#](#scikitplot.corpus.probe_url_kind "Link to this definition")
+scikitplot.corpus.probe\_url\_kind(*url*, *\**, *timeout=15*, *skip\_ssrf\_check=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L524)
 :   Probe a URL with a HEAD request to classify by Content-Type.
 
     Use this when [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url") returns [`URLKind.WEB_PAGE`](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind.WEB_PAGE "scikitplot.corpus.URLKind.WEB_PAGE")
@@ -11,13 +11,13 @@ scikitplot.corpus.probe\_url\_kind(**url**, **\***, **timeout=15**, **skip\_ssrf
     read and mapped to the correct [`URLKind`](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus.URLKind").
 
     Parameters:
-    :   ****url****str
+    :   **url**str
         :   HTTP/HTTPS URL to probe.
 
-        ****timeout****int, optional
+        **timeout**int, optional
         :   Connection + read timeout in seconds. Default: 15.
 
-        ****skip\_ssrf\_check****bool, optional
+        **skip\_ssrf\_check**bool, optional
         :   Skip SSRF prevention check. Only for trusted internal URLs.
             Default: `False`.
 
@@ -34,28 +34,28 @@ scikitplot.corpus.probe\_url\_kind(**url**, **\***, **timeout=15**, **skip\_ssrf
 
     Raises:
     :   ValueError
-        :   If **url** does not start with `http://` or `https://`.
+        :   If *url* does not start with `http://` or `https://`.
 
     Parameters:
-    :   * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****timeout**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****skip\_ssrf\_check**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **timeout** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **skip\_ssrf\_check** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [**URLKind**](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind")
+    :   [*URLKind*](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus._url_handler.URLKind")
 
-    Notes
+    **Notes**
 
-    ****When to call this****: Only when [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url") returns
-    `WEB_PAGE` **and** the URL path has no recognisable file extension.
+    **When to call this**: Only when [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url") returns
+    `WEB_PAGE` *and* the URL path has no recognisable file extension.
     For URLs that already have a known extension or are already
     classified as YOUTUBE / GOOGLE\_DRIVE / GITHUB\_\*, call the faster
     [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url") directly.
 
-    ****Network cost****: One HEAD request (no body download). Adds
+    **Network cost**: One HEAD request (no body download). Adds
     ~50-500 ms of latency depending on server and network.
 
-    ****Thread safety****: This function is stateless and safe to call
+    **Thread safety**: This function is stateless and safe to call
     from multiple threads.
 
     Developer note:
@@ -65,9 +65,8 @@ scikitplot.corpus.probe\_url\_kind(**url**, **\***, **timeout=15**, **skip\_ssrf
     installed. The SSRF check is applied before connecting when
     `skip_ssrf_check=False`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> # An API endpoint returning a PDF with no extension in path
     >>> kind = probe_url_kind(
@@ -84,4 +83,3 @@ scikitplot.corpus.probe\_url\_kind(**url**, **\***, **timeout=15**, **skip\_ssrf
     True  # Content-Type: text/html
 
     ```
-    Go BackOpen In Tab

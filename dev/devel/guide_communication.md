@@ -1,9 +1,9 @@
-# [Community Management Guidelines](#id5)[#](#community-management-guidelines "Link to this heading")
+# [Community Management Guidelines](#id5)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 
-These guidelines are applicable when ****acting as a representative**** of Matplotlib,
+These guidelines are applicable when **acting as a representative** of Matplotlib,
 for example at sprints or when giving official talks or tutorials, and in any
 community venue managed by Matplotlib.
 
@@ -26,7 +26,7 @@ Our approach to community engagement is foremost guided by our [Mission Statemen
   by creating educational resources, building third party tools, and building
   informal mentoring networks.
 
-## [Official communication channels](#id6)[#](#official-communication-channels "Link to this heading")
+## [Official communication channels](#id6)
 
 The Scientific Python community uses various communications platforms to stay
 updated on new features and projects, to contribute by telling us what is on
@@ -40,32 +40,32 @@ The following venues are managed by Matplotlib maintainers and contributors:
 * chat: <https://matrix.to/#/#matplotlib:matrix.org>
 * blog: <https://blog.scientific-python.org/>
 
-### Social media[#](#social-media "Link to this heading")
+### Social media
 
-#### Active social media[#](#active-social-media "Link to this heading")
+#### Active social media
 
 * <https://twitter.com/matplotlib>
 * <https://instagram.com/matplotart/>
 
-#### Official accounts[#](#official-accounts "Link to this heading")
+#### Official accounts
 
 * <https://bsky.app/profile/matplotlib.bsky.social>
 * <https://fosstodon.org/@matplotlib>
 * <https://www.tiktok.com/@matplotart>
 * <https://www.youtube.com/matplotlib>
 
-### Mailing lists[#](#mailing-lists "Link to this heading")
+### Mailing lists
 
 * [matplotlib-announce@python.org](https://mail.python.org/mailman/listinfo/matplotlib-announce)
 * [matplotlib-users@python.org](https://mail.python.org/mailman/listinfo/matplotlib-users)
 * [matplotlib-devel@python.org](https://mail.python.org/mailman/listinfo/matplotlib-devel)
 
-### Social media coordination[#](#social-media-coordination "Link to this heading")
+### Social media coordination
 
 * Team mailing list: [matplotlib-social@numfocus.org](mailto:matplotlib-social%40numfocus.org)
 * Public chat room: <https://matrix.to/#/#matplotlib_community:gitter.im>
 
-### Maintenance[#](#maintenance "Link to this heading")
+### Maintenance
 
 If you are interested in moderating the chat or forum or accessing the social
 media accounts:
@@ -76,14 +76,14 @@ media accounts:
   * Introduce yourself - github handle and participation in the community.
   * Describe the reason for wanting to moderate or contribute to social.
 
-## [Content guidelines](#id7)[#](#content-guidelines "Link to this heading")
+## [Content guidelines](#id7)
 
 Communication on official channels, such as the Matplotlib homepage or on
 Matplotlib social accounts, should conform to the following standards. If you
 are unsure if content that you would like to post or share meets these
 guidelines, ask on the [Social media coordination](#social-media-coordination) channels before posting.
 
-### General guidelines[#](#general-guidelines "Link to this heading")
+### General guidelines
 
 * Focus on Matplotlib, 3rd party packages, and visualizations made with Matplotlib.
 * These are also acceptable topics:
@@ -111,7 +111,7 @@ guidelines, ask on the [Social media coordination](#social-media-coordination) c
 
   * Should be no more than about a quarter of the content.
 
-### Visual media guidelines[#](#visual-media-guidelines "Link to this heading")
+### Visual media guidelines
 
 Visual media, such as images and videos, must not violate the
 [code of conduct](../project/code_of_conduct.html#code-of-conduct), nor any platform’s rules.
@@ -126,7 +126,7 @@ Specifically:
 
   * e.g. bitcoin related visualizations
 
-#### Accessibility[#](#accessibility "Link to this heading")
+#### Accessibility
 
 Visual media in communications should be made as accessible as possible:
 
@@ -142,7 +142,7 @@ Visual media in communications should be made as accessible as possible:
   * Do not make bright, strobing images.
   * More guidelines at <https://webaim.org/techniques/images/>.
 
-## [Social media](#id8)[#](#social-media-brand "Link to this heading")
+## [Social media](#id8)
 
 Matplotlib aims for a single voice across all social media platforms to build and
 maintain a consistent brand identity for Matplotlib as an organization. This
@@ -166,7 +166,7 @@ While the [brand identity](#social-media-brand) is casual, the showcased
 content is high quality, peer-led resource building. Please follow these
 guidelines to maintain a consistent brand identity across platforms.
 
-### Persona[#](#persona "Link to this heading")
+### Persona
 
 On social media, Matplotlib:
 
@@ -181,14 +181,14 @@ On social media, Matplotlib:
 * Acknowledges that it is a sometimes frustrating tangle of bits & bobbles that
   can confuse even the folks who work on it & signal boosts their confuzzlment.
 
-### Behavior[#](#behavior "Link to this heading")
+### Behavior
 
 When acting as a representative of the library, keep responses polite and assume
 user statements are in good faith unless they violate the [code of conduct](../project/code_of_conduct.html#code-of-conduct).
 
-### Social graph[#](#social-graph "Link to this heading")
+### Social graph
 
-Only follow ****organizations and projects****, do not follow individual accounts for
+Only follow **organizations and projects**, do not follow individual accounts for
 any reason, even maintainers/project leads/famous Python people!
 
 Following these types of accounts is encouraged:
@@ -199,7 +199,7 @@ Following these types of accounts is encouraged:
 * Open Source community projects
 * Sponsors
 
-### Recurring campaigns[#](#recurring-campaigns "Link to this heading")
+### Recurring campaigns
 
 Typically the social media accounts will promote the following:
 
@@ -212,11 +212,11 @@ Typically the social media accounts will promote the following:
 * NumFocus/Scientific Python/open source visualization project releases
 * GSOC/GSOD recruiting and progress
 
-#### Retired campaigns[#](#retired-campaigns "Link to this heading")
+#### Retired campaigns
 
 * John Hunter Excellence in Plotting, submission and winners
 
-## [Changing the guidelines](#id9)[#](#changing-the-guidelines "Link to this heading")
+## [Changing the guidelines](#id9)
 
 As the person tasked with implementing these guidelines, the [community\_manager](https://matplotlib.org/governance/people.html#deputy-project-leads)
 should be alerted to proposed changes. Similarly, specific platform guidelines

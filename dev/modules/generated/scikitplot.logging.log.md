@@ -1,17 +1,17 @@
-# log[#](#log "Link to this heading")
+# log
 
-scikitplot.logging.log(**level**, **msg**, **\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1630)[#](#scikitplot.logging.log "Link to this definition")
+scikitplot.logging.log(*level*, *msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1630)
 :   Log a message at the specified log level.
 
     Parameters:
-    :   ****level****int
+    :   **level**int
         :   The logging level (e.g., DEBUG, INFO, WARNING, etc.).
 
-        ****msg****str
+        **msg**str
         :   The log message to be logged.
 
-        ****args****any
+        **args**any
         :   Arguments for string formatting in the message.
 
-        ****kwargs****any
+        **kwargs**any
         :   Additional keyword arguments for logging.

@@ -1,17 +1,17 @@
-# scikitplot.seaborn[#](#module-scikitplot.seaborn "Link to this heading")
+# scikitplot.seaborn
 
-## scikitplot.seaborn[#](#id1 "Link to this heading")
+## scikitplot.seaborn
 
 Seaborn-style scikit-plots plotting.
 
 This submodule provides a seaborn-like, high-level plotting API for
 machine-learning model exploration.
 
-****User guide.**** See the [Seaborn-style model plots](../user_guide/seaborn/index.html#seaborn-index) section for further details.
+**User guide.** See the [Seaborn-style model plots](../user_guide/seaborn/index.html#seaborn-index) section for further details.
 
-## .api into .seaborn[#](#api-into-seaborn "Link to this heading")
+## .api into .seaborn
 
-****User guide.**** See the [AUC and evaluation](../user_guide/seaborn/auc_and_evaluation.html#aucplot-index) and [AUC and evaluation](../user_guide/seaborn/auc_and_evaluation.html#evalplot-index) sections for further details.
+**User guide.** See the [AUC and evaluation](../user_guide/seaborn/auc_and_evaluation.html#aucplot-index) and [AUC and evaluation](../user_guide/seaborn/auc_and_evaluation.html#evalplot-index) sections for further details.
 
 |  |  |
 | --- | --- |
@@ -19,7 +19,7 @@ machine-learning model exploration.
 | [`evalplot`](../modules/generated/scikitplot.seaborn.evalplot.html#scikitplot.seaborn.evalplot "scikitplot.seaborn.evalplot") | Visualization of the Confusion Matrix [[Ra7e29df24177-1]](../modules/generated/scikitplot.seaborn.evalplot.html#ra7e29df24177-1) alongside a text report showing key classification metrics. |
 | [`modelplot`](../modules/generated/scikitplot.seaborn.modelplot.html#scikitplot.seaborn.modelplot "scikitplot.seaborn.modelplot") | Plot a fitted model's attributes. |
 
-## .decile.kds into .seaborn[#](#module-scikitplot.seaborn._decile "Link to this heading")
+## .decile.kds into .seaborn
 
 Decile-based [[2]](#r6204c41bfff9-2) model evaluation module (Lift, Gains, KS statistics).
 
@@ -33,7 +33,7 @@ A decile rank arranges the data in order from lowest to highest and
 is done on a scale of one to ten where each successive number corresponds to
 an increase of 10 percentage points. See [[1]](#r6204c41bfff9-1) [[2]](#r6204c41bfff9-2) for more details.
 
-References
+**References**
 
 [[1](#id4)]
 
@@ -46,7 +46,7 @@ References
 “Decile”
 Wikipedia. https://en.wikipedia.org/wiki/Decile](https://en.wikipedia.org/wiki/Decile)
 
-****User guide.**** See the [Decile and model plots](../user_guide/seaborn/decile_and_model_plots.html#decileplot-index) section for further details.
+**User guide.** See the [Decile and model plots](../user_guide/seaborn/decile_and_model_plots.html#decileplot-index) section for further details.
 
 |  |  |
 | --- | --- |

@@ -1,40 +1,40 @@
-# AssessmentState[#](#assessmentstate "Link to this heading")
+# AssessmentState
 
-class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_types.py#L50)[#](#scikitplot.feature_selection.AssessmentState "Link to this definition")
+class scikitplot.feature\_selection.AssessmentState(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L50)
 :   Outcome of one assessment of one feature.
 
     `UNKNOWN` means the evidence was insufficient (too few finite values,
     unhashable cells); `NOT_APPLICABLE` means the question has no meaning for
     the feature (skewness of a string column). Neither is `FALSE`.
 
-    FALSE = 'false'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_types.py#L)[#](#scikitplot.feature_selection.AssessmentState.FALSE "Link to this definition")
+    FALSE = 'false'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
 
-    NOT\_APPLICABLE = 'not\_applicable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_types.py#L)[#](#scikitplot.feature_selection.AssessmentState.NOT_APPLICABLE "Link to this definition")
+    NOT\_APPLICABLE = 'not\_applicable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
 
-    TRUE = 'true'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_types.py#L)[#](#scikitplot.feature_selection.AssessmentState.TRUE "Link to this definition")
+    TRUE = 'true'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_types.py#L)[#](#scikitplot.feature_selection.AssessmentState.UNKNOWN "Link to this definition")
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
 
-    capitalize(**/**)[#](#scikitplot.feature_selection.AssessmentState.capitalize "Link to this definition")
+    capitalize(*/*)
     :   Return a capitalized version of the string.
 
         More specifically, make the first character have upper case and the rest lower
         case.
 
-    casefold(**/**)[#](#scikitplot.feature_selection.AssessmentState.casefold "Link to this definition")
+    casefold(*/*)
     :   Return a version of the string suitable for caseless comparisons.
 
-    center(**width**, **fillchar=' '**, **/**)[#](#scikitplot.feature_selection.AssessmentState.center "Link to this definition")
+    center(*width*, *fillchar=' '*, */*)
     :   Return a centered string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    count(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.count "Link to this definition")
+    count(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the number of non-overlapping occurrences of substring sub in
         string S[start:end]. Optional arguments start and end are
         interpreted as in slice notation.
 
-    encode(**/**, **encoding='utf-8'**, **errors='strict'**)[#](#scikitplot.feature_selection.AssessmentState.encode "Link to this definition")
+    encode(*/*, *encoding='utf-8'*, *errors='strict'*)
     :   Encode the string using the codec registered for encoding.
 
         encoding
@@ -47,111 +47,111 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
             ‘xmlcharrefreplace’ as well as any other name registered with
             codecs.register\_error that can handle UnicodeEncodeErrors.
 
-    endswith(**suffix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.endswith "Link to this definition")
+    endswith(*suffix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S ends with the specified suffix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         suffix can also be a tuple of strings to try.
 
-    expandtabs(**/**, **tabsize=8**)[#](#scikitplot.feature_selection.AssessmentState.expandtabs "Link to this definition")
+    expandtabs(*/*, *tabsize=8*)
     :   Return a copy where all tab characters are expanded using spaces.
 
         If tabsize is not given, a tab size of 8 characters is assumed.
 
-    find(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.find "Link to this definition")
+    find(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    format(**\*args**, **\*\*kwargs**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.format "Link to this definition")
+    format(*\*args*, *\*\*kwargs*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from args and kwargs.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    format\_map(**mapping**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.format_map "Link to this definition")
+    format\_map(*mapping*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from mapping.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    index(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.index "Link to this definition")
+    index(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    isalnum(**/**)[#](#scikitplot.feature_selection.AssessmentState.isalnum "Link to this definition")
+    isalnum(*/*)
     :   Return True if the string is an alpha-numeric string, False otherwise.
 
         A string is alpha-numeric if all characters in the string are alpha-numeric and
         there is at least one character in the string.
 
-    isalpha(**/**)[#](#scikitplot.feature_selection.AssessmentState.isalpha "Link to this definition")
+    isalpha(*/*)
     :   Return True if the string is an alphabetic string, False otherwise.
 
         A string is alphabetic if all characters in the string are alphabetic and there
         is at least one character in the string.
 
-    isascii(**/**)[#](#scikitplot.feature_selection.AssessmentState.isascii "Link to this definition")
+    isascii(*/*)
     :   Return True if all characters in the string are ASCII, False otherwise.
 
         ASCII characters have code points in the range U+0000-U+007F.
         Empty string is ASCII too.
 
-    isdecimal(**/**)[#](#scikitplot.feature_selection.AssessmentState.isdecimal "Link to this definition")
+    isdecimal(*/*)
     :   Return True if the string is a decimal string, False otherwise.
 
         A string is a decimal string if all characters in the string are decimal and
         there is at least one character in the string.
 
-    isdigit(**/**)[#](#scikitplot.feature_selection.AssessmentState.isdigit "Link to this definition")
+    isdigit(*/*)
     :   Return True if the string is a digit string, False otherwise.
 
         A string is a digit string if all characters in the string are digits and there
         is at least one character in the string.
 
-    isidentifier(**/**)[#](#scikitplot.feature_selection.AssessmentState.isidentifier "Link to this definition")
+    isidentifier(*/*)
     :   Return True if the string is a valid Python identifier, False otherwise.
 
         Call keyword.iskeyword(s) to test whether string s is a reserved identifier,
         such as “def” or “class”.
 
-    islower(**/**)[#](#scikitplot.feature_selection.AssessmentState.islower "Link to this definition")
+    islower(*/*)
     :   Return True if the string is a lowercase string, False otherwise.
 
         A string is lowercase if all cased characters in the string are lowercase and
         there is at least one cased character in the string.
 
-    isnumeric(**/**)[#](#scikitplot.feature_selection.AssessmentState.isnumeric "Link to this definition")
+    isnumeric(*/*)
     :   Return True if the string is a numeric string, False otherwise.
 
         A string is numeric if all characters in the string are numeric and there is at
         least one character in the string.
 
-    isprintable(**/**)[#](#scikitplot.feature_selection.AssessmentState.isprintable "Link to this definition")
+    isprintable(*/*)
     :   Return True if all characters in the string are printable, False otherwise.
 
         A character is printable if repr() may use it in its output.
 
-    isspace(**/**)[#](#scikitplot.feature_selection.AssessmentState.isspace "Link to this definition")
+    isspace(*/*)
     :   Return True if the string is a whitespace string, False otherwise.
 
         A string is whitespace if all characters in the string are whitespace and there
         is at least one character in the string.
 
-    istitle(**/**)[#](#scikitplot.feature_selection.AssessmentState.istitle "Link to this definition")
+    istitle(*/*)
     :   Return True if the string is a title-cased string, False otherwise.
 
         In a title-cased string, upper- and title-case characters may only
         follow uncased characters and lowercase characters only cased ones.
 
-    isupper(**/**)[#](#scikitplot.feature_selection.AssessmentState.isupper "Link to this definition")
+    isupper(*/*)
     :   Return True if the string is an uppercase string, False otherwise.
 
         A string is uppercase if all cased characters in the string are uppercase and
         there is at least one cased character in the string.
 
-    join(**iterable**, **/**)[#](#scikitplot.feature_selection.AssessmentState.join "Link to this definition")
+    join(*iterable*, */*)
     :   Concatenate any number of strings.
 
         The string whose method is called is inserted in between each given string.
@@ -159,20 +159,20 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
 
         Example: ‘.’.join([‘ab’, ‘pq’, ‘rs’]) -> ‘ab.pq.rs’
 
-    ljust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.feature_selection.AssessmentState.ljust "Link to this definition")
+    ljust(*width*, *fillchar=' '*, */*)
     :   Return a left-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    lower(**/**)[#](#scikitplot.feature_selection.AssessmentState.lower "Link to this definition")
+    lower(*/*)
     :   Return a copy of the string converted to lowercase.
 
-    lstrip(**chars=None**, **/**)[#](#scikitplot.feature_selection.AssessmentState.lstrip "Link to this definition")
+    lstrip(*chars=None*, */*)
     :   Return a copy of the string with leading whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    partition(**sep**, **/**)[#](#scikitplot.feature_selection.AssessmentState.partition "Link to this definition")
+    partition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string. If the separator is found,
@@ -182,20 +182,20 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
         If the separator is not found, returns a 3-tuple containing the original string
         and two empty strings.
 
-    removeprefix(**prefix**, **/**)[#](#scikitplot.feature_selection.AssessmentState.removeprefix "Link to this definition")
+    removeprefix(*prefix*, */*)
     :   Return a str with the given prefix string removed if present.
 
         If the string starts with the prefix string, return string[len(prefix):].
         Otherwise, return a copy of the original string.
 
-    removesuffix(**suffix**, **/**)[#](#scikitplot.feature_selection.AssessmentState.removesuffix "Link to this definition")
+    removesuffix(*suffix*, */*)
     :   Return a str with the given suffix string removed if present.
 
         If the string ends with the suffix string and that suffix is not empty,
         return string[:-len(suffix)]. Otherwise, return a copy of the original
         string.
 
-    replace(**old**, **new**, **count=-1**, **/**)[#](#scikitplot.feature_selection.AssessmentState.replace "Link to this definition")
+    replace(*old*, *new*, *count=-1*, */*)
     :   Return a copy with all occurrences of substring old replaced by new.
 
         > count
@@ -205,26 +205,26 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
         If the optional argument count is given, only the first count occurrences are
         replaced.
 
-    rfind(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.rfind "Link to this definition")
+    rfind(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    rindex(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.rindex "Link to this definition")
+    rindex(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    rjust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.feature_selection.AssessmentState.rjust "Link to this definition")
+    rjust(*width*, *fillchar=' '*, */*)
     :   Return a right-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    rpartition(**sep**, **/**)[#](#scikitplot.feature_selection.AssessmentState.rpartition "Link to this definition")
+    rpartition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string, starting at the end. If
@@ -234,7 +234,7 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
         If the separator is not found, returns a 3-tuple containing two empty strings
         and the original string.
 
-    rsplit(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.feature_selection.AssessmentState.rsplit "Link to this definition")
+    rsplit(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -250,12 +250,12 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
 
         Splitting starts at the end of the string and works to the front.
 
-    rstrip(**chars=None**, **/**)[#](#scikitplot.feature_selection.AssessmentState.rstrip "Link to this definition")
+    rstrip(*chars=None*, */*)
     :   Return a copy of the string with trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    split(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.feature_selection.AssessmentState.split "Link to this definition")
+    split(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -275,33 +275,33 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
         delimited. With natural text that includes punctuation, consider using
         the regular expression module.
 
-    splitlines(**/**, **keepends=False**)[#](#scikitplot.feature_selection.AssessmentState.splitlines "Link to this definition")
+    splitlines(*/*, *keepends=False*)
     :   Return a list of the lines in the string, breaking at line boundaries.
 
         Line breaks are not included in the resulting list unless keepends is given and
         true.
 
-    startswith(**prefix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.feature_selection.AssessmentState.startswith "Link to this definition")
+    startswith(*prefix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S starts with the specified prefix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         prefix can also be a tuple of strings to try.
 
-    strip(**chars=None**, **/**)[#](#scikitplot.feature_selection.AssessmentState.strip "Link to this definition")
+    strip(*chars=None*, */*)
     :   Return a copy of the string with leading and trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    swapcase(**/**)[#](#scikitplot.feature_selection.AssessmentState.swapcase "Link to this definition")
+    swapcase(*/*)
     :   Convert uppercase characters to lowercase and lowercase characters to uppercase.
 
-    title(**/**)[#](#scikitplot.feature_selection.AssessmentState.title "Link to this definition")
+    title(*/*)
     :   Return a version of the string where each word is titlecased.
 
         More specifically, words start with uppercased characters and all remaining
         cased characters have lower case.
 
-    translate(**table**, **/**)[#](#scikitplot.feature_selection.AssessmentState.translate "Link to this definition")
+    translate(*table*, */*)
     :   Replace each character in the string using the given translation table.
 
         > table
@@ -312,10 +312,10 @@ class scikitplot.feature\_selection.AssessmentState(**\*values**)[[source]](http
         dictionary or list. If this operation raises LookupError, the character is
         left untouched. Characters mapped to None are deleted.
 
-    upper(**/**)[#](#scikitplot.feature_selection.AssessmentState.upper "Link to this definition")
+    upper(*/*)
     :   Return a copy of the string converted to uppercase.
 
-    zfill(**width**, **/**)[#](#scikitplot.feature_selection.AssessmentState.zfill "Link to this definition")
+    zfill(*width*, */*)
     :   Pad a numeric string with zeros on the left, to fill a field of the given width.
 
         The string is never truncated.

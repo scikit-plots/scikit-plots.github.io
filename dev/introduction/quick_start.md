@@ -1,8 +1,8 @@
-# [Quick Start Guide](#id8)[#](#quick-start-guide "Link to this heading")
+# [Quick Start Guide](#id8)
 
 This guide provides a quick introduction to plotting with scikit-plots.
 
-1. ****Install Scikit-plots****:
+1. **Install Scikit-plots**:
 
 * Use pip to install Scikit-plots:
 
@@ -13,22 +13,22 @@ This guide provides a quick introduction to plotting with scikit-plots.
 
   ```
 
-## [A Simple Example](#id9)[#](#a-simple-example "Link to this heading")
+## [A Simple Example](#id9)
 
 Let’s start with a basic example where we use a Random Forest classifier to evaluate the digits dataset provided by Scikit-learn.
 
 A common way to assess a classifier’s performance is through its confusion matrix. Here’s how we can do it:
 
-1. ****Load the Dataset****:
+1. **Load the Dataset**:
    We’ll use the digits dataset, which contains features and labels for classification.
-2. ****Initialize the Classifier****:
+2. **Initialize the Classifier**:
    Create a [`RandomForestClassifier`](https://scikit-learn.org/dev/modules/generated/sklearn.ensemble.RandomForestClassifier.html#sklearn.ensemble.RandomForestClassifier "(in scikit-learn v1.11)") with specified parameters.
-3. ****Generate Predictions****:
+3. **Generate Predictions**:
    Use [`cross_val_predict`](https://scikit-learn.org/dev/modules/generated/sklearn.model_selection.cross_val_predict.html#sklearn.model_selection.cross_val_predict "(in scikit-learn v1.11)") to obtain predicted labels through cross-validation. This function provides cross-validated estimates for each sample point, which helps in evaluating metrics like accuracy, precision, recall, and the confusion matrix.
-4. ****Plot the Confusion Matrix****:
+4. **Plot the Confusion Matrix**:
    Use [`plot_classifier_eval`](../modules/generated/scikitplot.api.metrics.plot_classifier_eval.html#scikitplot.api.metrics.plot_classifier_eval "scikitplot.api.metrics.plot_classifier_eval") to visualize the confusion matrix.
-5. ****Display the Plot****:
-   Optionally, use [`show`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.pyplot.show.html#matplotlib.pyplot.show "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") to display the plot.
+5. **Display the Plot**:
+   Optionally, use [`show`](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.pyplot.show.html#matplotlib.pyplot.show "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") to display the plot.
 
 Here’s the code to illustrate the process:
 
@@ -81,19 +81,19 @@ sp.metrics.plot_classifier_eval(
 ![../_images/quick_start.png](../_images/quick_start.png)
 
 
-This shows how to quickly generate a plot using Scikit-plots.[#](#id4 "Link to this image")
+This shows how to quickly generate a plot using Scikit-plots.
 
 The resulting confusion matrix shows how well the classifier performs. In this case, it struggles with digits 1, 8, and 9. Fine-tuning the Random Forest’s hyperparameters might improve performance.
 
-## [One More Example](#id10)[#](#one-more-example "Link to this heading")
+## [One More Example](#id10)
 
-****Maximum flexibility. Compatibility with non-scikit-learn objects.****
+**Maximum flexibility. Compatibility with non-scikit-learn objects.**
 
 Although Scikit-plot is loosely based around the scikit-learn interface, you don’t actually need Scikit-learn objects to use the available functions. As long as you provide the functions what they’re asking for, they’ll happily draw the plots for you.
 
 Try Deep Learning Models like [Tensorflow](https://www.tensorflow.org) or [Pytorch](https://pytorch.org) or [🤗 Transformers](https://huggingface.co/docs/transformers/index) etc.
 
-Here’s a quick example to generate the precision-recall curves of a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") or [`Module`](https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module "(in PyTorch v2.15)") or `TFPreTrainedModel` model on a sample dataset.
+Here’s a quick example to generate the precision-recall curves of a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") or [`Module`](https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module "(in PyTorch v2.16)") or `TFPreTrainedModel` model on a sample dataset.
 
 ```
 # introduction/quick_start_tf.py
@@ -174,7 +174,7 @@ sp.metrics.plot_precision_recall(
 ![../_images/quick_start_tf.png](../_images/quick_start_tf.png)
 
 
-This shows how to quickly generate a plot using Scikit-plots with TensorFlow.[#](#id6 "Link to this image")
+This shows how to quickly generate a plot using Scikit-plots with TensorFlow.
 
 Just pass the ground truth labels and predicted probabilities to
 [`plot_precision_recall`](../modules/generated/scikitplot.api.metrics.plot_precision_recall.html#scikitplot.api.metrics.plot_precision_recall "scikitplot.api.metrics.plot_precision_recall") to generate the precision-recall curves.
@@ -182,7 +182,7 @@ This method is flexible and works with any classifier that produces predicted pr
 from Keras classifiers to NLTK Naive Bayes to XGBoost as long as you pass in the predicted probabilities
 in the correct format.
 
-## [Now what?](#id11)[#](#now-what "Link to this heading")
+## [Now what?](#id11)
 
 The recommended way to start using Scikit-plot is to just go through the documentation for the various modules and choose which plots you think would be useful for your work.
 

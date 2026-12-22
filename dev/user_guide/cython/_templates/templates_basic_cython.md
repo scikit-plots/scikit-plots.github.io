@@ -1,6 +1,6 @@
-# basic\_cython[#](#basic-cython "Link to this heading")
+# basic\_cython
 
-## Basic: typed square[#](#basic-typed-square "Link to this heading")
+## Basic: typed square
 
 Minimal typed Cython function.
 
@@ -18,7 +18,7 @@ def square(int n):
 
 ```
 
-## Add two floats (double)[#](#add-two-floats-double "Link to this heading")
+## Add two floats (double)
 
 ```
 # cython: language_level=3
@@ -41,7 +41,7 @@ cpdef double add(double a, double b):
 
 ```
 
-## Toggle boolean (bint)[#](#toggle-boolean-bint "Link to this heading")
+## Toggle boolean (bint)
 
 ```
 # cython: language_level=3
@@ -59,7 +59,7 @@ cpdef bint toggle(bint flag):
 
 ```
 
-## Repeat string (str \* n)[#](#repeat-string-str-n "Link to this heading")
+## Repeat string (str \* n)
 
 ```
 # cython: language_level=3
@@ -99,7 +99,7 @@ cpdef str repeat(str s, int n):
 
 ```
 
-## Fixed-width int32 wrap demo[#](#fixed-width-int32-wrap-demo "Link to this heading")
+## Fixed-width int32 wrap demo
 
 ```
 # cython: language_level=3
@@ -120,7 +120,7 @@ cpdef int32_t add_wrap32(int32_t a, int32_t b):
 
 ```
 
-## XOR bytes (bytearray output)[#](#xor-bytes-bytearray-output "Link to this heading")
+## XOR bytes (bytearray output)
 
 ```
 # cython: language_level=3

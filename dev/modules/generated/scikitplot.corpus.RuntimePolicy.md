@@ -1,41 +1,41 @@
-# RuntimePolicy[#](#runtimepolicy "Link to this heading")
+# RuntimePolicy
 
-class scikitplot.corpus.RuntimePolicy(**allow\_network=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_runtime.py#L53)[#](#scikitplot.corpus.RuntimePolicy "Link to this definition")
+class scikitplot.corpus.RuntimePolicy(*allow\_network=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L53)
 :   Execution-boundary policy applied by [`RuntimeCorpus`](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus").
 
     Parameters:
-    :   ****allow\_network**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   **allow\_network** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    allow\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.RuntimePolicy.allow_network "Link to this definition")
+    allow\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    classmethod from\_config(**config**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_runtime.py#L77)[#](#scikitplot.corpus.RuntimePolicy.from_config "Link to this definition")
+    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L77)
     :   Build from JSON/YAML-shaped data, rejecting unknown fields.
 
         Parameters:
-        :   ****config**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   **config** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**RuntimePolicy**](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
+        :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_runtime.py#L68)[#](#scikitplot.corpus.RuntimePolicy.networked "Link to this definition")
+    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L68)
     :   Return a policy that explicitly permits URL source execution.
 
         Return type:
-        :   [**RuntimePolicy**](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
+        :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_runtime.py#L63)[#](#scikitplot.corpus.RuntimePolicy.offline "Link to this definition")
+    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L63)
     :   Return the default local-only execution policy.
 
         Return type:
-        :   [**RuntimePolicy**](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
+        :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_runtime.py#L73)[#](#scikitplot.corpus.RuntimePolicy.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L73)
     :   Return a JSON-compatible representation.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_corpus_script_thumb.png)
 

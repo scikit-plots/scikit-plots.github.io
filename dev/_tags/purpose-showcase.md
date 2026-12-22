@@ -1,4 +1,4 @@
-# My tags: purpose: showcase[#](#my-tags-purpose-showcase "Link to this heading")
+# My tags: purpose: showcase
 
 With this tag
 

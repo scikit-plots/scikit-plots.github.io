@@ -1,6 +1,6 @@
-# GoogleDriveDownloader[#](#googledrivedownloader "Link to this heading")
+# GoogleDriveDownloader
 
-class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=None**, **timeout=30.0**, **max\_bytes=104857600**, **verify\_ssl=True**, **block\_private\_ips=True**, **max\_redirects=5**, **user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_downloader/_gdrive.py#L131)[#](#scikitplot.corpus.GoogleDriveDownloader "Link to this definition")
+class scikitplot.corpus.GoogleDriveDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_gdrive.py#L131)
 :   Google Drive share-link downloader.
 
     Resolves any public Google Drive share URL to a direct download URL
@@ -8,26 +8,26 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
     virus-warning interstitial automatically.
 
     Parameters:
-    :   ****input\_url****str
+    :   **input\_url**str
         :   Any supported Google Drive share URL. See module docstring for
             accepted forms.
 
-        ****output\_path****pathlib.Path or None, optional
+        **output\_path**pathlib.Path or None, optional
         :   Directory for the downloaded file. Default: `None` (temp dir).
 
-        ****timeout****float, optional
+        **timeout**float, optional
         :   HTTP timeout in seconds. Default: `30.0`.
 
-        ****max\_bytes****int, optional
+        **max\_bytes**int, optional
         :   Download size cap in bytes. Default: `100 MB`.
 
-        ****verify\_ssl****bool, optional
+        **verify\_ssl**bool, optional
         :   Verify TLS certificates. Default: `True`.
 
-        ****block\_private\_ips****bool, optional
+        **block\_private\_ips**bool, optional
         :   SSRF prevention. Default: `True`.
 
-        ****max\_redirects****int, optional
+        **max\_redirects**int, optional
         :   Maximum HTTP redirects. Default: `5`.
 
     Raises:
@@ -35,29 +35,28 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
         :   If the file ID cannot be extracted from `input_url` at construction.
 
     Parameters:
-    :   * ****input\_url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****output\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
-        * ****timeout**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****max\_bytes**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****verify\_ssl**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****block\_private\_ips**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****max\_redirects**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****user\_agent**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **input\_url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **output\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
+        * **timeout** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **max\_bytes** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **verify\_ssl** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **block\_private\_ips** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **max\_redirects** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **user\_agent** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
-    ****Large-file bypass:**** When Google Drive serves a virus-scan warning
+    **Large-file bypass:** When Google Drive serves a virus-scan warning
     page instead of the file, this class inspects the response body for
     the `confirm=` token, rebuilds the download URL with the token, and
     re-downloads transparently.
 
-    ****Private files:**** Only publicly shared files are supported. Files
+    **Private files:** Only publicly shared files are supported. Files
     that require Google account authentication will raise `403 Forbidden`
     from Google’s servers. OAuth2 support is a planned future extension.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> dl = GoogleDriveDownloader(
     ...     "https://drive.google.com/file/d/1abc-DEF_xyz/view?usp=sharing"
@@ -77,11 +76,10 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
     >>> result = dl.download()
 
     ```
-    Go BackOpen In Tab
 
-    block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.corpus.GoogleDriveDownloader.block_private_ips "Link to this definition")
+    block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_downloader/_base.py#L489)[#](#scikitplot.corpus.GoogleDriveDownloader.cleanup "Link to this definition")
+    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L489)
     :   Remove the temporary directory owned by this instance, if any.
 
         Safe to call multiple times. If `output_path` was supplied at
@@ -90,7 +88,7 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
         Return type:
         :   None
 
-    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_downloader/_gdrive.py#L222)[#](#scikitplot.corpus.GoogleDriveDownloader.download "Link to this definition")
+    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_gdrive.py#L222)
     :   Download the Google Drive file and return a [`DownloadResult`](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult").
 
         Handles the large-file virus-warning interstitial by inspecting
@@ -113,17 +111,17 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
             :   If the confirm-bypass loop fails (unexpected response structure).
 
         Return type:
-        :   [**DownloadResult**](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus._downloader._base.DownloadResult")
+        :   [*DownloadResult*](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus._downloader._base.DownloadResult")
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_downloader/_gdrive.py#L131)[#](#scikitplot.corpus.GoogleDriveDownloader.input_url "Link to this definition")
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_gdrive.py#L131)
 
-    max\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 104857600[#](#scikitplot.corpus.GoogleDriveDownloader.max_bytes "Link to this definition")
+    max\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 104857600
 
-    max\_redirects: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 5[#](#scikitplot.corpus.GoogleDriveDownloader.max_redirects "Link to this definition")
+    max\_redirects: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 5
 
-    output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.GoogleDriveDownloader.output_path "Link to this definition")
+    output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    resolve\_download\_url()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_downloader/_gdrive.py#L204)[#](#scikitplot.corpus.GoogleDriveDownloader.resolve_download_url "Link to this definition")
+    resolve\_download\_url()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_gdrive.py#L204)
     :   Resolve the share URL to a direct Google Drive download URL.
 
         Returns:
@@ -133,19 +131,17 @@ class scikitplot.corpus.GoogleDriveDownloader(**input\_url**, **output\_path=Non
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> dl = GoogleDriveDownloader("https://drive.google.com/file/d/1abc-DEF/view")
         >>> dl.resolve_download_url()
         'https://drive.google.com/uc?export=download&id=1abc-DEF'
 
         ```
-        Go BackOpen In Tab
 
-    timeout: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 30.0[#](#scikitplot.corpus.GoogleDriveDownloader.timeout "Link to this definition")
+    timeout: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 30.0
 
-    user\_agent: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'[#](#scikitplot.corpus.GoogleDriveDownloader.user_agent "Link to this definition")
+    user\_agent: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'
 
-    verify\_ssl: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.corpus.GoogleDriveDownloader.verify_ssl "Link to this definition")
+    verify\_ssl: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True

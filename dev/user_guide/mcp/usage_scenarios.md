@@ -1,4 +1,4 @@
-# [Model Context Protocol (MCP)](#id7)[#](#model-context-protocol-mcp "Link to this heading")
+# [Model Context Protocol (MCP)](#id7)
 
 Use `scikitplot.mcp` to make documentation or a custom corpus searchable
 from an MCP-compatible assistant, developer tool, local process, container, or
@@ -19,18 +19,18 @@ finds and ranks evidence; it does not make the underlying data true.
 > * [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 * [semantica-agi/semantica](https://github.com/semantica-agi/semantica)
 
-## [Scientific grounding: evidence, not absolute truth](#id8)[#](#scientific-grounding-evidence-not-absolute-truth "Link to this heading")
+## [Scientific grounding: evidence, not absolute truth](#id8)
 
-`scikitplot.mcp` is designed for ****source-grounded**** answers: retrieve relevant
+`scikitplot.mcp` is designed for **source-grounded** answers: retrieve relevant
 passages, preserve where they came from, and let the client reason from visible
 evidence instead of unsupported recall.
 
-A grounded answer is ****traceable****, not automatically correct. Source documents
+A grounded answer is **traceable**, not automatically correct. Source documents
 can be incomplete, stale, biased, contradictory, or simply wrong. Retrieval can
 also miss relevant material.
 
 > **Important**
-> Treat retrieved data as ****evidence for or against a hypothesis****, not as
+> Treat retrieved data as **evidence for or against a hypothesis**, not as
 absolute truth. A retrieval score measures relevance for ranking; it is not a
 probability that a statement is correct.
 
@@ -46,18 +46,18 @@ Prefer evidence that is current, attributable, reproducible, and independently
 checkable. When sources conflict, preserve the disagreement instead of forcing a
 single confident answer.
 
-## [How the pieces fit](#id9)[#](#how-the-pieces-fit "Link to this heading")
+## [How the pieces fit](#id9)
 
 The three modules have different jobs. You can use `scikitplot.mcp` by itself
 for a small corpus, then add the other layers only when your retrieval needs grow.
 
-Corpus, retrieval, and MCP roles[#](#id1 "Link to this table")
+Corpus, retrieval, and MCP roles
 
 
 
 
 
-| Component | Main job | What it does ****not**** mean |
+| Component | Main job | What it does **not** mean |
 | --- | --- | --- |
 | [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") | Read, chunk, normalize, enrich, embed, index, and preserve source metadata for custom corpora. | Corpus content is not automatically verified or true. |
 | [`scikitplot.annoy`](../../apis/scikitplot.annoy.html#module-scikitplot.annoy "scikitplot.annoy") | Provide fast local approximate-nearest-neighbor search over vectors for semantic retrieval. | Vector similarity is not factual correctness or scientific confidence. |
@@ -82,24 +82,24 @@ sources -> scikitplot.corpus -> lexical + semantic retrieval
 In every path, the final responsibility is the same: retrieve useful evidence,
 keep provenance attached, and communicate uncertainty honestly.
 
-## [At a glance](#id10)[#](#at-a-glance "Link to this heading")
+## [At a glance](#id10)
 
-* ****Main tool:**** `search_docs`
-* ****Default transport:**** local `stdio`
-* ****HTTP transport:**** Streamable HTTP
-* ****Default HTTP endpoint:**** `http://127.0.0.1:8000/mcp`
-* ****Default health endpoint:**** `http://127.0.0.1:8000/healthz`
-* ****Small custom corpus:**** optional UTF-8 JSONL via `--docs-jsonl`
-* ****Corpus pipeline:**** [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") for richer ingestion, chunking, embeddings, storage, and provenance
-* ****Semantic retrieval:**** `CorpusAnnoyRetriever` can compose [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") with [`scikitplot.annoy`](../../apis/scikitplot.annoy.html#module-scikitplot.annoy "scikitplot.annoy")
-* ****Hybrid retrieval:**** `HybridRetriever` can combine lexical and semantic ranked results
-* ****Default HTTP behavior:**** stateless
-* ****Evidence model:**** retrieval scores rank relevance; they do not certify truth
-* ****Safety model:**** returned document text is explicitly untrusted reference data
+* **Main tool:** `search_docs`
+* **Default transport:** local `stdio`
+* **HTTP transport:** Streamable HTTP
+* **Default HTTP endpoint:** `http://127.0.0.1:8000/mcp`
+* **Default health endpoint:** `http://127.0.0.1:8000/healthz`
+* **Small custom corpus:** optional UTF-8 JSONL via `--docs-jsonl`
+* **Corpus pipeline:** [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") for richer ingestion, chunking, embeddings, storage, and provenance
+* **Semantic retrieval:** `CorpusAnnoyRetriever` can compose [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") with [`scikitplot.annoy`](../../apis/scikitplot.annoy.html#module-scikitplot.annoy "scikitplot.annoy")
+* **Hybrid retrieval:** `HybridRetriever` can combine lexical and semantic ranked results
+* **Default HTTP behavior:** stateless
+* **Evidence model:** retrieval scores rank relevance; they do not certify truth
+* **Safety model:** returned document text is explicitly untrusted reference data
 
-## [Choose your scenario](#id11)[#](#choose-your-scenario "Link to this heading")
+## [Choose your scenario](#id11)
 
-Find the shortest path[#](#id2 "Link to this table")
+Find the shortest path
 
 
 
@@ -119,7 +119,7 @@ Find the shortest path[#](#id2 "Link to this table")
 | Balance exact terms and semantic meaning | `HybridRetriever` | Fuse lexical and dense rankings while keeping one MCP tool contract. |
 | Search a larger or richer corpus | [`scikitplot.mcp`](../../apis/scikitplot.mcp.html#module-scikitplot.mcp "scikitplot.mcp") retrieval API | BM25, vector, or hybrid retrieval without changing the MCP tool contract. |
 
-## [Quick start](#id12)[#](#quick-start "Link to this heading")
+## [Quick start](#id12)
 
 Install the optional MCP server dependency in the environment containing
 scikit-plots:
@@ -144,9 +144,9 @@ python -m scikitplot.mcp
 ```
 > **Note**
 > The default command uses `stdio`. It normally waits for an MCP client.
-It does ****not**** open a browser page, and waiting for the client is expected.
+It does **not** open a browser page, and waiting for the client is expected.
 
-## [Scenario 1: connect a local assistant](#id13)[#](#scenario-1-connect-a-local-assistant "Link to this heading")
+## [Scenario 1: connect a local assistant](#id13)
 
 Use `stdio` when your MCP client can start a local command for its tools.
 This is the simplest mode and does not expose a network listener.
@@ -167,7 +167,7 @@ output.
 import, dependency, or documentation-loading problem before the MCP client is
 involved.
 
-## [Scenario 2: test before connecting anything](#id14)[#](#scenario-2-test-before-connecting-anything "Link to this heading")
+## [Scenario 2: test before connecting anything](#id14)
 
 The self-test loads the selected retrieval backend, performs one read-only
 search, validates the output contract, prints JSON, and exits.
@@ -192,7 +192,7 @@ python -m scikitplot.mcp \
 This is useful for local troubleshooting, Docker image validation, CI, and
 readiness gates.
 
-## [Scenario 3: search your own documentation](#id15)[#](#scenario-3-search-your-own-documentation "Link to this heading")
+## [Scenario 3: search your own documentation](#id15)
 
 For a small local corpus, create a UTF-8 JSON Lines file with one document per
 line. `doc_id` and `text` are required. `title`, `source_uri`, and
@@ -231,7 +231,7 @@ local corpora. For larger documentation collections, use a production
 retrieval backend through [`scikitplot.mcp`](../../apis/scikitplot.mcp.html#module-scikitplot.mcp "scikitplot.mcp") rather than continually
 growing one in-memory file.
 
-## [Scenario 4: build a curated corpus](#id16)[#](#scenario-4-build-a-curated-corpus "Link to this heading")
+## [Scenario 4: build a curated corpus](#id16)
 
 Use [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") when your evidence comes from more than a small
 hand-written JSONL file or when you need a repeatable ingestion pipeline.
@@ -269,7 +269,7 @@ results before serving them.
 corpus into ground truth. Keep source dates, authorship, versions, and other
 provenance needed to judge the evidence later.
 
-## [Scenario 5: add semantic retrieval with Annoy](#id17)[#](#scenario-5-add-semantic-retrieval-with-annoy "Link to this heading")
+## [Scenario 5: add semantic retrieval with Annoy](#id17)
 
 Use semantic retrieval when users may ask for the same concept with different
 words. `CorpusAnnoyRetriever` composes [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module-scikitplot.corpus "scikitplot.corpus") embeddings with
@@ -295,7 +295,7 @@ The same embedding model is used for corpus and query vectors so they share one
 vector space. Annoy then finds nearby vectors efficiently.
 
 > **Important**
-> Annoy performs ****approximate**** nearest-neighbor search. Its parameters trade
+> Annoy performs **approximate** nearest-neighbor search. Its parameters trade
 retrieval recall, index size, build cost, and query speed. A closer vector is
 a stronger semantic match, not stronger evidence that the passage is true.
 
@@ -303,7 +303,7 @@ For scientific or safety-sensitive use, evaluate retrieval on a held-out set of
 known questions and relevant passages instead of choosing tuning parameters by
 feel alone.
 
-## [Scenario 6: combine lexical and semantic evidence](#id18)[#](#scenario-6-combine-lexical-and-semantic-evidence "Link to this heading")
+## [Scenario 6: combine lexical and semantic evidence](#id18)
 
 Exact terms and semantic meaning fail in different ways. API names, flags,
 identifiers, and error strings often favor lexical/BM25 search, while paraphrases
@@ -324,14 +324,14 @@ hits = retriever.search("why is the HTTP service reachable but search stale?")
 
 ```
 
-RRF combines ****rank positions**** rather than pretending BM25 and cosine scores are
+RRF combines **rank positions** rather than pretending BM25 and cosine scores are
 the same quantity. A result supported by more than one retrieval leg may rank
 higher, but fusion still measures retrieval usefulness, not factual certainty.
 
 Use hybrid retrieval when your corpus contains both precise technical language
 and natural-language explanations.
 
-## [Scenario 7: make CI detect the wrong corpus](#id19)[#](#scenario-7-make-ci-detect-the-wrong-corpus "Link to this heading")
+## [Scenario 7: make CI detect the wrong corpus](#id19)
 
 A health endpoint can tell you that a process is alive. It cannot prove that
 the expected documentation was loaded.
@@ -360,7 +360,7 @@ This helps detect:
 For an immutable corpus and deterministic backend, repeated self-tests with the
 same input should also produce stable results.
 
-## [Scenario 8: run a local HTTP endpoint](#id20)[#](#scenario-8-run-a-local-http-endpoint "Link to this heading")
+## [Scenario 8: run a local HTTP endpoint](#id20)
 
 Use Streamable HTTP when a local service or client connects over HTTP:
 
@@ -387,7 +387,7 @@ The health check confirms that the HTTP service is reachable and returns the
 expected minimal health response. Use `--self-test` when you also need to
 check corpus loading and search behavior.
 
-## [Scenario 9: run in Docker](#id21)[#](#scenario-9-run-in-docker "Link to this heading")
+## [Scenario 9: run in Docker](#id21)
 
 Use the explicit Docker profile:
 
@@ -417,14 +417,14 @@ Health: http://127.0.0.1:8000/healthz
 
 ```
 > **Important**
-> `--docker` changes deployment defaults. It does ****not**** add identity,
+> `--docker` changes deployment defaults. It does **not** add identity,
 authentication, authorization, TLS, firewall rules, or per-user quotas.
 
 For production containers, install a built wheel in a clean runtime image
 instead of using an editable `-e` installation. This avoids build-system work
 on import and gives more deterministic startup and rollback behavior.
 
-## [Scenario 10: serve remote or team clients safely](#id22)[#](#scenario-10-serve-remote-or-team-clients-safely "Link to this heading")
+## [Scenario 10: serve remote or team clients safely](#id22)
 
 Treat remote MCP deployment like any other network service.
 
@@ -458,7 +458,7 @@ The CLI refuses an ordinary unauthenticated non-local HTTP bind unless you make
 that choice explicit. Do not use `--allow-unauthenticated-remote` as a
 shortcut for a production security layer.
 
-## [How a documentation search works](#id23)[#](#how-a-documentation-search-works "Link to this heading")
+## [How a documentation search works](#id23)
 
 A client discovers `search_docs` and calls it with:
 
@@ -484,12 +484,12 @@ returning an uncited block of generated prose.
 When nothing matches, the result is a normal empty search result with a clear
 message rather than a fabricated documentation passage.
 
-## [Read retrieval results scientifically](#id24)[#](#read-retrieval-results-scientifically "Link to this heading")
+## [Read retrieval results scientifically](#id24)
 
 Do not collapse retrieval quality, source quality, and factual correctness into
 one number. They answer different questions.
 
-What each signal actually tells you[#](#id3 "Link to this table")
+What each signal actually tells you
 
 
 
@@ -517,15 +517,15 @@ question
 
 ```
 
-This makes the system ****data-driven without becoming data-obedient****: data gets a
+This makes the system **data-driven without becoming data-obedient**: data gets a
 voice, but evidence is still tested, compared, and interpreted.
 
-## [Security by design](#id25)[#](#security-by-design "Link to this heading")
+## [Security by design](#id25)
 
 The user-facing tool is intentionally narrow: search documentation and return
 references. The server does not need write access to perform this workflow.
 
-Built-in safety boundaries[#](#id4 "Link to this table")
+Built-in safety boundaries
 
 
 
@@ -549,11 +549,11 @@ trustworthy. A malicious or compromised documentation page can still contain
 semantic prompt-injection text. The client/model must continue treating
 retrieved passages only as reference material.
 
-## [Reliable operation](#id26)[#](#reliable-operation "Link to this heading")
+## [Reliable operation](#id26)
 
 Use three different checks for three different questions:
 
-Which check should I use?[#](#id5 "Link to this table")
+Which check should I use?
 
 
 
@@ -582,12 +582,12 @@ python -m scikitplot.mcp --docker --print-effective-config
 This is especially useful when CLI options and `SCIKITPLOT_MCP_*` environment
 variables are mixed.
 
-## [Useful runtime controls](#id27)[#](#useful-runtime-controls "Link to this heading")
+## [Useful runtime controls](#id27)
 
 Most users can keep the defaults. These controls are available when deployment
 requirements change:
 
-Common controls[#](#id6 "Link to this table")
+Common controls
 
 
 
@@ -607,9 +607,9 @@ Common controls[#](#id6 "Link to this table")
 For automated deployments, the same settings can be supplied with
 `SCIKITPLOT_MCP_*` environment variables.
 
-## [Common problems](#id28)[#](#common-problems "Link to this heading")
+## [Common problems](#id28)
 
-### The command appears to hang[#](#the-command-appears-to-hang "Link to this heading")
+### The command appears to hang
 
 If you ran:
 
@@ -621,13 +621,13 @@ python -m scikitplot.mcp
 this is usually normal. `stdio` mode is waiting for an MCP client. Run
 `--self-test` if you only want to check that the server works.
 
-### The health check passes but search is wrong[#](#the-health-check-passes-but-search-is-wrong "Link to this heading")
+### The health check passes but search is wrong
 
 `/healthz` is intentionally a lightweight process/HTTP check. Run a
 `--self-test` against the real corpus, preferably with a canary and
 `--self-test-expected-doc-id`.
 
-### My JSONL file is rejected[#](#my-jsonl-file-is-rejected "Link to this heading")
+### My JSONL file is rejected
 
 Check that:
 
@@ -637,13 +637,13 @@ Check that:
 * document IDs are unique; and
 * the corpus stays within the bounded JSONL limits.
 
-### No documentation matches[#](#no-documentation-matches "Link to this heading")
+### No documentation matches
 
 An empty result is not automatically a server failure. Try a shorter or more
 specific term, verify the intended corpus with `--self-test`, and confirm the
 expected document is actually present.
 
-### The top result is relevant but the claim is still wrong[#](#the-top-result-is-relevant-but-the-claim-is-still-wrong "Link to this heading")
+### The top result is relevant but the claim is still wrong
 
 This is possible and should be expected in real corpora. Retrieval ranking asks
 “what best matches the query?” rather than “what is certainly true?”
@@ -652,18 +652,18 @@ Check the citation, source date, document version, and surrounding context. Sear
 for independent supporting or contradicting passages, try a lexical/semantic
 hybrid query, and update or quarantine stale corpus material when necessary.
 
-### A non-local HTTP bind is refused[#](#a-non-local-http-bind-is-refused "Link to this heading")
+### A non-local HTTP bind is refused
 
 This is a safety guard. Prefer localhost, an isolated container/private
 network, or a properly authenticated production gateway. Make remote exposure
 an intentional deployment decision rather than disabling the guard by default.
 
-### A production container rebuilds on import[#](#a-production-container-rebuilds-on-import "Link to this heading")
+### A production container rebuilds on import
 
 Do not ship a Meson editable installation in the runtime image. Build a wheel
 in a builder stage and install that wheel into a clean runtime stage.
 
-## [Designed to grow without changing the basic workflow](#id29)[#](#designed-to-grow-without-changing-the-basic-workflow "Link to this heading")
+## [Designed to grow without changing the basic workflow](#id29)
 
 The simple user contract stays the same even when the retrieval system becomes
 more capable:
@@ -704,7 +704,7 @@ For semantic or hybrid search, track retrieval metrics such as recall at `k`
 or manually reviewed relevance alongside latency and memory. Do not optimize a
 single score as if it measured truth.
 
-## [Keep the user guide simple](#id30)[#](#keep-the-user-guide-simple "Link to this heading")
+## [Keep the user guide simple](#id30)
 
 For normal use, remember this sequence:
 
@@ -720,7 +720,7 @@ For normal use, remember this sequence:
 
 Everything after that is an optimization or deployment concern.
 
-## [Where to go next](#id31)[#](#where-to-go-next "Link to this heading")
+## [Where to go next](#id31)
 
 Most users can stop here.
 

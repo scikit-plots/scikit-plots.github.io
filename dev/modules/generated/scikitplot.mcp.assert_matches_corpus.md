@@ -1,6 +1,6 @@
-# assert\_matches\_corpus[#](#assert-matches-corpus "Link to this heading")
+# assert\_matches\_corpus
 
-scikitplot.mcp.assert\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_outcome.py#L339)[#](#scikitplot.mcp.assert_matches_corpus "Link to this definition")
+scikitplot.mcp.assert\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L339)
 :   Verify this module’s vocabulary still matches Corpus’s.
 
     Raises:
@@ -14,9 +14,9 @@ scikitplot.mcp.assert\_matches\_corpus()[[source]](https://github.com/scikit-plo
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
-    ****Developer-focused.**** This is the drift gate for the one piece of duplicated
+    **Developer-focused.** This is the drift gate for the one piece of duplicated
     vocabulary in the MCP tier. It is called by the test suite whenever
     `scikitplot.corpus` is importable, so the strings above cannot silently
     diverge from the enum they mirror.

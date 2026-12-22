@@ -1,4 +1,4 @@
-# scikitplot.cleanprompt[#](#module-scikitplot.cleanprompt "Link to this heading")
+# scikitplot.cleanprompt
 
 Redact sensitive values from a prompt, then restore them from the reply.
 
@@ -6,9 +6,9 @@ Redact sensitive values from a prompt, then restore them from the reply.
 placeholders before that text is sent to a language model, and puts the values
 back afterwards. The base tier is pure standard library.
 
-Notes
+**Notes**
 
-****User notes.****
+**User notes.**
 
 ```
 from scikitplot.cleanprompt import Redactor, restore
@@ -37,27 +37,27 @@ python -m scikitplot.cleanprompt capabilities
 
 ```
 
-****Developer notes — the import contract.****
+**Developer notes — the import contract.**
 
-Importing this module imports ****no third-party package****. Not `spacy`, not
+Importing this module imports **no third-party package**. Not `spacy`, not
 `flask`, not `cryptography`, not `numpy`. This submodule can therefore be
 added to `scikitplot` without changing the import cost or the failure surface
 of any other submodule, and without any other submodule needing to know it
 exists. It imports no sibling `scikitplot` package either.
 
-Optional-tier names are resolved lazily through [****PEP 562****](https://peps.python.org/pep-0562/):
+Optional-tier names are resolved lazily through [**PEP 562**](https://peps.python.org/pep-0562/):
 
-* `__all__` lists ****base-tier names only****. `__all__` **is** the
+* `__all__` lists **base-tier names only**. `__all__` *is* the
   star-import surface, and `from … import *` resolves every entry; listing an
   optional name there would defeat the lazy tier at exactly the one operation
   that touches all of them. The optional names remain reachable by attribute
   access, which is how a consumer of that tier reaches them anyway.
 * `__getattr__` imports the owning module on first access, and raises
   [`CapabilityError`](../modules/generated/scikitplot.cleanprompt.CapabilityError.html#scikitplot.cleanprompt.CapabilityError "scikitplot.cleanprompt.CapabilityError") with an install command when the tier is
-  unavailable — raised **before** the missing dependency is imported, so the
+  unavailable — raised *before* the missing dependency is imported, so the
   message is actually reachable.
-* `__dir__` unions the module globals with the optional names ****as
-  strings**** and never resolves them, so tab completion, Sphinx and `hasattr`
+* `__dir__` unions the module globals with the optional names **as
+  strings** and never resolves them, so tab completion, Sphinx and `hasattr`
   stay base-safe.
 
 `import scikitplot.cleanprompt`, `dir(scikitplot.cleanprompt)` and
@@ -75,9 +75,9 @@ Each is a checked-in regression test, not a claim.
 :   The curated pattern library.
 :   !! processed by numpydoc !!
 
-****User guide.**** See the [CleanPrompt User Guide](../user_guide/cleanprompt/index.html#cleanprompt-index) section for further details.
+**User guide.** See the [CleanPrompt User Guide](../user_guide/cleanprompt/index.html#cleanprompt-index) section for further details.
 
-## API Encode Prompt[#](#api-encode-prompt "Link to this heading")
+## API Encode Prompt
 
 |  |  |
 | --- | --- |
@@ -88,14 +88,14 @@ Each is a checked-in regression test, not a claim.
 | [`encode`](../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") | Replace sensitive values in `text` with placeholders. |
 | [`session`](../modules/generated/scikitplot.cleanprompt.session-func.html#scikitplot.cleanprompt.session "scikitplot.cleanprompt.session") | Open a [`Session`](../modules/generated/scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session"). |
 
-## APP Session Store[#](#app-session-store "Link to this heading")
+## APP Session Store
 
 |  |  |
 | --- | --- |
 | [`SessionStore`](../modules/generated/scikitplot.cleanprompt.SessionStore.html#scikitplot.cleanprompt.SessionStore "scikitplot.cleanprompt.SessionStore") | Bounded, expiring, server-side store of vaults. |
 | [`create_app`](../modules/generated/scikitplot.cleanprompt.create_app.html#scikitplot.cleanprompt.create_app "scikitplot.cleanprompt.create_app") | Build the Flask application. |
 
-## Capability[#](#capability "Link to this heading")
+## Capability
 
 |  |  |
 | --- | --- |
@@ -106,14 +106,14 @@ Each is a checked-in regression test, not a claim.
 | [`probe`](../modules/generated/scikitplot.cleanprompt.probe.html#scikitplot.cleanprompt.probe "scikitplot.cleanprompt.probe") | Report whether one optional tier is usable. |
 | [`require`](../modules/generated/scikitplot.cleanprompt.require.html#scikitplot.cleanprompt.require "scikitplot.cleanprompt.require") | Return the report for `tier`, raising when it is not usable. |
 
-## Custom Domain and Point[#](#custom-domain-and-point "Link to this heading")
+## Custom Domain and Point
 
 |  |  |
 | --- | --- |
 | [`load_custom`](../modules/generated/scikitplot.cleanprompt.load_custom.html#scikitplot.cleanprompt.load_custom "scikitplot.cleanprompt.load_custom") | Load user definitions from one or more files into a catalog of their own. |
 | [`with_custom`](../modules/generated/scikitplot.cleanprompt.with_custom.html#scikitplot.cleanprompt.with_custom "scikitplot.cleanprompt.with_custom") | Return the built-in catalog with custom definitions merged in. |
 
-## Detector Registry[#](#detector-registry "Link to this heading")
+## Detector Registry
 
 |  |  |
 | --- | --- |
@@ -123,7 +123,7 @@ Each is a checked-in regression test, not a claim.
 | [`RegexDetector`](../modules/generated/scikitplot.cleanprompt.RegexDetector.html#scikitplot.cleanprompt.RegexDetector "scikitplot.cleanprompt.RegexDetector") | Detector backed by one entry of the pattern library. |
 | [`default_registry`](../modules/generated/scikitplot.cleanprompt.default_registry.html#scikitplot.cleanprompt.default_registry "scikitplot.cleanprompt.default_registry") | Build a registry from the pattern library, plus optional literal terms. |
 
-## Diagnosis[#](#diagnosis "Link to this heading")
+## Diagnosis
 
 |  |  |
 | --- | --- |
@@ -136,7 +136,7 @@ Each is a checked-in regression test, not a claim.
 | [`CoverageRow`](../modules/generated/scikitplot.cleanprompt.CoverageRow.html#scikitplot.cleanprompt.CoverageRow "scikitplot.cleanprompt.CoverageRow") | What covers one detection kind, and what happens to its values. |
 | [`coverage_matrix`](../modules/generated/scikitplot.cleanprompt.coverage_matrix.html#scikitplot.cleanprompt.coverage_matrix "scikitplot.cleanprompt.coverage_matrix") | Return one row per detection kind, derived from the live registries. |
 
-## Redactor[#](#redactor "Link to this heading")
+## Redactor
 
 |  |  |
 | --- | --- |
@@ -145,7 +145,7 @@ Each is a checked-in regression test, not a claim.
 | [`resolve_spans`](../modules/generated/scikitplot.cleanprompt.resolve_spans.html#scikitplot.cleanprompt.resolve_spans "scikitplot.cleanprompt.resolve_spans") | Reduce possibly overlapping spans to a disjoint, ascending sequence. |
 | [`restore`](../modules/generated/scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore "scikitplot.cleanprompt.restore") | Replace placeholders in `text` with the values held in `vault`. |
 
-## Engines Named-entity[#](#engines-named-entity "Link to this heading")
+## Engines Named-entity
 
 |  |  |
 | --- | --- |
@@ -162,20 +162,20 @@ Each is a checked-in regression test, not a claim.
 | [`EngineReadiness`](../modules/generated/scikitplot.cleanprompt.EngineReadiness.html#scikitplot.cleanprompt.EngineReadiness "scikitplot.cleanprompt.EngineReadiness") | Whether one engine can run here, now, and if not, the one step that fixes it. |
 | [`engine_readiness`](../modules/generated/scikitplot.cleanprompt.engine_readiness.html#scikitplot.cleanprompt.engine_readiness "scikitplot.cleanprompt.engine_readiness") | Decide whether one engine can run for a language, and how to fix it if not. |
 
-## Format Spec[#](#format-spec "Link to this heading")
+## Format Spec
 
 |  |  |
 | --- | --- |
 | [`FormatSpec`](../modules/generated/scikitplot.cleanprompt.FormatSpec.html#scikitplot.cleanprompt.FormatSpec "scikitplot.cleanprompt.FormatSpec") | One validated file format. |
 
-## Guard Spec[#](#guard-spec "Link to this heading")
+## Guard Spec
 
 |  |  |
 | --- | --- |
 | [`Guard`](../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") | Encode what goes to a model, check it, and decode what comes back. |
 | [`StreamDecoder`](../modules/generated/scikitplot.cleanprompt.StreamDecoder.html#scikitplot.cleanprompt.StreamDecoder "scikitplot.cleanprompt.StreamDecoder") | Decode a model's reply as it streams in, never splitting a label. |
 
-## Language Spec[#](#language-spec "Link to this heading")
+## Language Spec
 
 |  |  |
 | --- | --- |
@@ -188,13 +188,13 @@ Each is a checked-in regression test, not a claim.
 | [`resolve_model`](../modules/generated/scikitplot.cleanprompt.resolve_model.html#scikitplot.cleanprompt.resolve_model "scikitplot.cleanprompt.resolve_model") | Resolve a language and size into a spaCy model name. |
 | [`supported_languages`](../modules/generated/scikitplot.cleanprompt.supported_languages.html#scikitplot.cleanprompt.supported_languages "scikitplot.cleanprompt.supported_languages") | Return every language code with a dedicated model. |
 
-## Mcp Server[#](#mcp-server "Link to this heading")
+## Mcp Server
 
 |  |  |
 | --- | --- |
 | [`McpServer`](../modules/generated/scikitplot.cleanprompt.McpServer.html#scikitplot.cleanprompt.McpServer "scikitplot.cleanprompt.McpServer") | Answer MCP requests with cleanprompt tools. |
 
-## Ner Detector[#](#ner-detector "Link to this heading")
+## Ner Detector
 
 |  |  |
 | --- | --- |
@@ -203,7 +203,7 @@ Each is a checked-in regression test, not a claim.
 | [`NerDetector`](../modules/generated/scikitplot.cleanprompt.NerDetector.html#scikitplot.cleanprompt.NerDetector "scikitplot.cleanprompt.NerDetector") | Detect named entities with a spaCy pipeline. |
 | [`spacy_detector`](../modules/generated/scikitplot.cleanprompt.spacy_detector.html#scikitplot.cleanprompt.spacy_detector "scikitplot.cleanprompt.spacy_detector") | Build a [`NerDetector`](../modules/generated/scikitplot.cleanprompt.NerDetector.html#scikitplot.cleanprompt.NerDetector "scikitplot.cleanprompt.NerDetector"). |
 
-## Nltk Detector[#](#nltk-detector "Link to this heading")
+## Nltk Detector
 
 |  |  |
 | --- | --- |
@@ -211,7 +211,7 @@ Each is a checked-in regression test, not a claim.
 | [`nltk_detector`](../modules/generated/scikitplot.cleanprompt.nltk_detector.html#scikitplot.cleanprompt.nltk_detector "scikitplot.cleanprompt.nltk_detector") | Build an [`NltkDetector`](../modules/generated/scikitplot.cleanprompt.NltkDetector.html#scikitplot.cleanprompt.NltkDetector "scikitplot.cleanprompt.NltkDetector"). |
 | [`corpora_status`](../modules/generated/scikitplot.cleanprompt.corpora_status.html#scikitplot.cleanprompt.corpora_status "scikitplot.cleanprompt.corpora_status") | Report whether NLTK's data packages are present. |
 
-## Pack Pattern Detector[#](#pack-pattern-detector "Link to this heading")
+## Pack Pattern Detector
 
 |  |  |
 | --- | --- |
@@ -219,7 +219,7 @@ Each is a checked-in regression test, not a claim.
 | [`PackError`](../modules/generated/scikitplot.cleanprompt.PackError.html#scikitplot.cleanprompt.PackError "scikitplot.cleanprompt.PackError") | A pack document is invalid. |
 | [`PackSpec`](../modules/generated/scikitplot.cleanprompt.PackSpec.html#scikitplot.cleanprompt.PackSpec "scikitplot.cleanprompt.PackSpec") | One validated pack. |
 
-## Pattern Spec[#](#pattern-spec "Link to this heading")
+## Pattern Spec
 
 |  |  |
 | --- | --- |
@@ -231,14 +231,14 @@ Each is a checked-in regression test, not a claim.
 | [`PatternRiskWarning`](../modules/generated/scikitplot.cleanprompt.PatternRiskWarning.html#scikitplot.cleanprompt.PatternRiskWarning "scikitplot.cleanprompt.PatternRiskWarning") | A pack pattern has a shape that can backtrack catastrophically. |
 | [`analyse_pattern`](../modules/generated/scikitplot.cleanprompt.analyse_pattern.html#scikitplot.cleanprompt.analyse_pattern "scikitplot.cleanprompt.analyse_pattern") | Report the shapes in `source` that can backtrack catastrophically. |
 
-## Plan Spec[#](#plan-spec "Link to this heading")
+## Plan Spec
 
 |  |  |
 | --- | --- |
 | [`CleanPlan`](../modules/generated/scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt.CleanPlan") | Everything a cleaner needs to know, and nothing it discovers. |
 | [`FluentCleanPrompt`](../modules/generated/scikitplot.cleanprompt.FluentCleanPrompt.html#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt.FluentCleanPrompt") | Build a [`CleanPlan`](../modules/generated/scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt.CleanPlan") one decision at a time. |
 
-## Policy Spec[#](#policy-spec "Link to this heading")
+## Policy Spec
 
 |  |  |
 | --- | --- |
@@ -252,7 +252,7 @@ Each is a checked-in regression test, not a claim.
 | [`RedactionPolicy`](../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy") | Complete, declarative configuration for a redaction pass. |
 | [`TagStyle`](../modules/generated/scikitplot.cleanprompt.TagStyle.html#scikitplot.cleanprompt.TagStyle "scikitplot.cleanprompt.TagStyle") | The placeholder grammar. |
 
-## Render Helper[#](#render-helper "Link to this heading")
+## Render Helper
 
 |  |  |
 | --- | --- |
@@ -262,7 +262,7 @@ Each is a checked-in regression test, not a claim.
 | [`should_colorize`](../modules/generated/scikitplot.cleanprompt.should_colorize.html#scikitplot.cleanprompt.should_colorize "scikitplot.cleanprompt.should_colorize") | Decide whether to emit terminal colour. |
 | [`summary_table`](../modules/generated/scikitplot.cleanprompt.summary_table.html#scikitplot.cleanprompt.summary_table "scikitplot.cleanprompt.summary_table") | Render a table of what was redacted. |
 
-## Runtime Helper[#](#runtime-helper "Link to this heading")
+## Runtime Helper
 
 |  |  |
 | --- | --- |
@@ -270,13 +270,13 @@ Each is a checked-in regression test, not a claim.
 | [`Encoded`](../modules/generated/scikitplot.cleanprompt.Encoded.html#scikitplot.cleanprompt.Encoded "scikitplot.cleanprompt.Encoded") | One encoded input: safe text and a report. |
 | [`Item`](../modules/generated/scikitplot.cleanprompt.Item.html#scikitplot.cleanprompt.Item "scikitplot.cleanprompt.Item") | What happened to one file of a folder or archive. |
 
-## Vault[#](#vault "Link to this heading")
+## Vault
 
 |  |  |
 | --- | --- |
 | [`Vault`](../modules/generated/scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") | A closed mapping from placeholder label to original secret. |
 
-## Vault Encryption[#](#vault-encryption "Link to this heading")
+## Vault Encryption
 
 |  |  |
 | --- | --- |
@@ -284,7 +284,7 @@ Each is a checked-in regression test, not a claim.
 | [`encrypt_mapping`](../modules/generated/scikitplot.cleanprompt.encrypt_mapping.html#scikitplot.cleanprompt.encrypt_mapping "scikitplot.cleanprompt.encrypt_mapping") | Encrypt every value of `mapping`, leaving the labels in the clear. |
 | [`new_key`](../modules/generated/scikitplot.cleanprompt.new_key.html#scikitplot.cleanprompt.new_key "scikitplot.cleanprompt.new_key") | Generate a fresh vault key. |
 
-## Results and Types[#](#results-and-types "Link to this heading")
+## Results and Types
 
 |  |  |
 | --- | --- |
@@ -295,9 +295,9 @@ Each is a checked-in regression test, not a claim.
 | [`Stats`](../modules/generated/scikitplot.cleanprompt.Stats.html#scikitplot.cleanprompt.Stats "scikitplot.cleanprompt.Stats") | Counters describing one redaction pass. |
 | [`as_dict`](../modules/generated/scikitplot.cleanprompt.as_dict.html#scikitplot.cleanprompt.as_dict "scikitplot.cleanprompt.as_dict") | Return a JSON-safe, secret-free dictionary for a result object. |
 
-## Errors and Warnings[#](#errors-and-warnings "Link to this heading")
+## Errors and Warnings
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of CleanPromptError](../_images/inheritance-b49e5913c5e564208f4d7f0a6240506ebe5c29fa.png)
 
@@ -328,7 +328,7 @@ Class inheritance
 | [`PolicyError`](../modules/generated/scikitplot.cleanprompt.PolicyError.html#scikitplot.cleanprompt.PolicyError "scikitplot.cleanprompt.PolicyError") | A [`RedactionPolicy`](../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") is invalid. |
 | [`RestorationError`](../modules/generated/scikitplot.cleanprompt.RestorationError.html#scikitplot.cleanprompt.RestorationError "scikitplot.cleanprompt.RestorationError") | A placeholder in the text cannot be restored from the supplied vault. |
 
-## Logging and Audit[#](#logging-and-audit "Link to this heading")
+## Logging and Audit
 
 |  |  |
 | --- | --- |
@@ -343,7 +343,7 @@ Class inheritance
 | [`log_level_from_env`](../modules/generated/scikitplot.cleanprompt.log_level_from_env.html#scikitplot.cleanprompt.log_level_from_env "scikitplot.cleanprompt.log_level_from_env") | Return the log level named by the environment, or `default`. |
 | [`redacting`](../modules/generated/scikitplot.cleanprompt.redacting.html#scikitplot.cleanprompt.redacting "scikitplot.cleanprompt.redacting") | Scrub known secrets from log records for the duration of a block. |
 
-## Pattern Catalog and Surrogate Sets[#](#pattern-catalog-and-surrogate-sets "Link to this heading")
+## Pattern Catalog and Surrogate Sets
 
 |  |  |
 | --- | --- |
@@ -352,7 +352,7 @@ Class inheritance
 | [`SurrogateSet`](../modules/generated/scikitplot.cleanprompt.SurrogateSet.html#scikitplot.cleanprompt.SurrogateSet "scikitplot.cleanprompt.SurrogateSet") | A validated set of invented names. |
 | [`load_surrogate_set`](../modules/generated/scikitplot.cleanprompt.load_surrogate_set.html#scikitplot.cleanprompt.load_surrogate_set "scikitplot.cleanprompt.load_surrogate_set") | Read and validate a surrogate set from a `.yaml`, `.yml` or `.json` file. |
 
-## Corpus Integration[#](#corpus-integration "Link to this heading")
+## Corpus Integration
 
 |  |  |
 | --- | --- |

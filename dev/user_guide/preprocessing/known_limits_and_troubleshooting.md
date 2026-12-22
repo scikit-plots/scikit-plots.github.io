@@ -1,4 +1,4 @@
-# Known limits and troubleshooting[#](#known-limits-and-troubleshooting "Link to this heading")
+# Known limits and troubleshooting
 
 Train/test columns differ
 :   Fit once on training data and transform every later split with the same

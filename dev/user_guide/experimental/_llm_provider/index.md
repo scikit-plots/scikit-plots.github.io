@@ -1,4 +1,4 @@
-# LLM Provider (experimental)[#](#llm-provider-experimental "Link to this heading")
+# LLM Provider (experimental)
 
 This module contains functions related to `llm_provider` (Large Language Models).
 

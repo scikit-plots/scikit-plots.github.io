@@ -1,9 +1,9 @@
-# [Docker Containerization Guidelines](#id2)[#](#docker-containerization-guidelines "Link to this heading")
+# [Docker Containerization Guidelines](#id2)
 
 > **Important**
 > By default, all Docker containers are pre-configured and ready to use.
 
-The ****editable development version**** of `scikit-plots` is already installed,
+The **editable development version** of `scikit-plots` is already installed,
 so you can verify the installation immediately by running:
 
 ```
@@ -11,7 +11,7 @@ scikitplot -V
 
 ```
 > **Important**
-> Once the ****Docker environment**** is ready to use, you can proceed to the
+> Once the **Docker environment** is ready to use, you can proceed to the
 quickstart section to verify the build:
 
 See [Checking the scikit-plots build](guide_qu_contribute.html#contributing-check-build).
@@ -22,46 +22,46 @@ See [Checking the scikit-plots build](guide_qu_contribute.html#contributing-chec
 * [🐋 docker/README.md](https://github.com/scikit-plots/scikit-plots/blob/main/docker/README.md)
 * [💡 bash-first-run-notice.txt](https://github.com/scikit-plots/scikit-plots/blob/main/docker/scripts/bash-first-run-notice.txt)
 
-## [🐋 Docker Containerization](#id3)[#](#docker-containerization "Link to this heading")
+## [🐋 Docker Containerization](#id3)
 
 💡 Work on Docker Desktop or Github Codespaces
 
 Here’s how containerization works:
 
-* ****Isolation****: Containers run independently of each other and the host system, ensuring that they don’t interfere with other applications or containers.
-* ****Portability****: Since containers include everything the application needs to run, they can be moved between different environments (like from development to production) without any compatibility issues.
-* ****Efficiency****: Containers are more lightweight than virtual machines (VMs) because they share the host OS’s kernel rather than running their own separate operating system. This makes them faster and more resource-efficient.
-* ****Consistency****: The application inside the container runs the same way regardless of where it’s deployed, ensuring consistency across environments.
+* **Isolation**: Containers run independently of each other and the host system, ensuring that they don’t interfere with other applications or containers.
+* **Portability**: Since containers include everything the application needs to run, they can be moved between different environments (like from development to production) without any compatibility issues.
+* **Efficiency**: Containers are more lightweight than virtual machines (VMs) because they share the host OS’s kernel rather than running their own separate operating system. This makes them faster and more resource-efficient.
+* **Consistency**: The application inside the container runs the same way regardless of where it’s deployed, ensuring consistency across environments.
 
-## [Docker Bind-Mount Performance & Consistency Options](#id4)[#](#docker-bind-mount-performance-consistency-options "Link to this heading")
+## [Docker Bind-Mount Performance & Consistency Options](#id4)
 
-Docker Bind-Mount Consistency & Modern Alternatives[#](#id1 "Link to this table")
-
-
+Docker Bind-Mount Consistency & Modern Alternatives
 
 
 
 
 
-| Feature | `:consistent` (Default) | `:cached` (Legacy) | `:delegated` (Legacy) | ****VirtioFS / Sync Shares**** (Modern) |
+
+
+| Feature | `:consistent` (Default) | `:cached` (Legacy) | `:delegated` (Legacy) | **VirtioFS / Sync Shares** (Modern) |
 | --- | --- | --- | --- | --- |
-| ****Who is the boss?**** | ****Both**** (Strict 1:1 sync) | ****Your computer (Host)**** | ****The Docker container**** | ****Automatic**** (Engine-managed) |
-| ****Use it when…**** | You need strict sync—or want to bypass Synchronized File Shares. | Legacy macOS setups where Docker mostly ****reads**** host code. | Legacy macOS setups where Docker ****writes**** heavy build/test files. | Any modern Docker Desktop setup (VirtioFS is default; Sync Shares for huge repos). |
-| ****Biggest Pro**** | Guaranteed real-time sync; zero stale data. | Faster host-to-container reads on older Docker versions. | Faster container writes/compiles on older Docker versions. | Near-native speed without per-mount flag tuning; supports `.syncignore`. |
-| ****Biggest Con**** | Slowest I/O over VM boundary; disables Sync Shares. | Ignored by modern VirtioFS; slight delay seeing host edits. | Ignored by modern VirtioFS; risk of lost writes on crash. | Synchronized File Shares requires a paid Docker subscription (Pro/Team/Business). |
+| **Who is the boss?** | **Both** (Strict 1:1 sync) | **Your computer (Host)** | **The Docker container** | **Automatic** (Engine-managed) |
+| **Use it when…** | You need strict sync—or want to bypass Synchronized File Shares. | Legacy macOS setups where Docker mostly **reads** host code. | Legacy macOS setups where Docker **writes** heavy build/test files. | Any modern Docker Desktop setup (VirtioFS is default; Sync Shares for huge repos). |
+| **Biggest Pro** | Guaranteed real-time sync; zero stale data. | Faster host-to-container reads on older Docker versions. | Faster container writes/compiles on older Docker versions. | Near-native speed without per-mount flag tuning; supports `.syncignore`. |
+| **Biggest Con** | Slowest I/O over VM boundary; disables Sync Shares. | Ignored by modern VirtioFS; slight delay seeing host edits. | Ignored by modern VirtioFS; risk of lost writes on crash. | Synchronized File Shares requires a paid Docker subscription (Pro/Team/Business). |
 
 > **Note**
-> No new consistency flags exist beyond `:consistent`, `:cached`, and `:delegated`. On modern Docker Desktop (VirtioFS), `:cached` and `:delegated` are no-ops kept only for backward compatibility—omit them and use ****named volumes**** for heavy folders like `node_modules`.
+> No new consistency flags exist beyond `:consistent`, `:cached`, and `:delegated`. On modern Docker Desktop (VirtioFS), `:cached` and `:delegated` are no-ops kept only for backward compatibility—omit them and use **named volumes** for heavy folders like `node_modules`.
 
-## [🏷️ Github Codespaces Guide](#id5)[#](#github-codespaces-guide "Link to this heading")
+## [🏷️ Github Codespaces Guide](#id5)
 
 (Connect IDE Interface Vscode or Jupyter Notebook)
 
-****👉 (recommended) Choose (recommended) not (default) Option for best practise:****
+**👉 (recommended) Choose (recommended) not (default) Option for best practise:**
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=889608023&skip_quickstart=true&machine=basicLinux32gb&devcontainer_path=.devcontainer%2Fscikit-plots_latest-jupyter%2Fdevcontainer.json&geo=EuropeWest)
 
-****Step by step:****
+**Step by step:**
 
 ![](https://docs.github.com/assets/cb-49943/mw-1440/images/help/codespaces/who-will-pay.webp)
   
@@ -69,7 +69,7 @@ Docker Bind-Mount Consistency & Modern Alternatives[#](#id1 "Link to this table"
   
 ![](https://docs.github.com/assets/cb-66206/mw-1440/images/help/codespaces/advanced-options.webp)
 
-## [🏷️ Docker Desktop Guide](#id6)[#](#docker-desktop-guide "Link to this heading")
+## [🏷️ Docker Desktop Guide](#id6)
 
 ```
 ## Forked repo: https://github.com/scikit-plots/scikit-plots.git
@@ -87,9 +87,9 @@ This repository contains Docker & Docker Compose configurations for running Jupy
 
 You can run containers with either host-installed CUDA or pre-installed CUDA inside the container.
 
-## [🐳 Docker Compose Quickstart Guide](#id7)[#](#docker-compose-quickstart-guide "Link to this heading")
+## [🐳 Docker Compose Quickstart Guide](#id7)
 
-### (Optionally) 📦 Prebuilt Image from Docker Hub[#](#optionally-prebuilt-image-from-docker-hub "Link to this heading")
+### (Optionally) 📦 Prebuilt Image from Docker Hub
 
 > **See also**
 > You can use the prebuilt image directly from Docker Hub:
@@ -101,7 +101,7 @@ docker run -it --rm scikitplot/scikit-plots bash
 
 ```
 
-### 🏷️ Using Docker Compose: The easiest way to launch the environment.[#](#using-docker-compose-the-easiest-way-to-launch-the-environment "Link to this heading")
+### 🏷️ Using Docker Compose: The easiest way to launch the environment.
 
 ▶️ Run Docker Env Jupyter Notebook (CPU only)
 
@@ -124,11 +124,11 @@ docker compose up --build app_nvidia_internal_gpu_driver
 
 ```
 
-### ▶️ Run Docker Env Jupyter Notebook by VS Code[#](#run-docker-env-jupyter-notebook-by-vs-code "Link to this heading")
+### ▶️ Run Docker Env Jupyter Notebook by VS Code
 
 ![Docker Compose IntelliSense](https://code.visualstudio.com/assets/docs/containers/overview/select-subset.gif)
 
-### ▶️ Connect Docker Container Especially When `Docker-GUI dont available`[#](#connect-docker-container-especially-when-docker-gui-dont-available "Link to this heading")
+### ▶️ Connect Docker Container Especially When `Docker-GUI dont available`
 
 ```
 # docker-compose up --build scikit-plots_latest-jupyter
@@ -139,7 +139,7 @@ docker exec -it CONTAINER_ID_OR_NAME bash  # Connect interactive terminal
 
 ```
 
-### ▶️ Run setup\_vscode\_extensions.sh[#](#run-setup-vscode-extensions-sh "Link to this heading")
+### ▶️ Run setup\_vscode\_extensions.sh
 
 ```
 ## (Optionally) Install common vscode extensions
@@ -149,11 +149,12 @@ bash docker/scripts/setup_vscode_extensions.sh  # (not needed every time)
 
 ```
 
-### ▶️ Run post\_create\_commands.sh[#](#run-post-create-commands-sh "Link to this heading")
+### ▶️ Run post\_create\_commands.sh
 
 [“See Also: bash-first-run-notice.txt”](https://github.com/scikit-plots/scikit-plots/blob/main/docker/scripts/bash-first-run-notice.txt)
 
-bash-first-run-notice.txt[#](#bash-first-run-notice.txt "Link to this dropdown")
+**bash-first-run-notice.txt**
+
 ```
 👋  Welcome to the `scikit-plots` Dev Environment (Docker / Codespaces)
 
@@ -285,14 +286,14 @@ bash-first-run-notice.txt[#](#bash-first-run-notice.txt "Link to this dropdown")
 
 ```
 
-### 🚯 Stop Containers[#](#stop-containers "Link to this heading")
+### 🚯 Stop Containers
 
 ```
 docker compose down
 
 ```
 
-## [🐳 Docker Compose Configuration](#id8)[#](#docker-compose-configuration "Link to this heading")
+## [🐳 Docker Compose Configuration](#id8)
 
 This project is based on Docker Compose and includes multiple services:
 
@@ -326,7 +327,7 @@ Requires NVIDIA runtime (–runtime=nvidia)
 
 Runs on port `8890`
 
-## [🛠️ Custom Docker Commands](#id9)[#](#custom-docker-commands "Link to this heading")
+## [🛠️ Custom Docker Commands](#id9)
 
 If you need more control, you can use Docker CLI commands.
 
@@ -345,7 +346,7 @@ docker exec -it <container_id> nvidia-smi
 
 ```
 
-## [📂 Folder Structure](#id10)[#](#folder-structure "Link to this heading")
+## [📂 Folder Structure](#id10)
 
 ```
 docker/
@@ -357,7 +358,7 @@ docker/
 
 ```
 
-## [🖥️ Useful References](#id11)[#](#useful-references "Link to this heading")
+## [🖥️ Useful References](#id11)
 
 📚 [Jupyter Docker Stacks: Read the Docs](https://jupyter-docker-stacks.readthedocs.io/en/latest/)
 

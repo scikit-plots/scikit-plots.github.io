@@ -1,10 +1,8 @@
-# TaskLevelStatusMessage[#](#tasklevelstatusmessage "Link to this heading")
+# TaskLevelStatusMessage
 
-scikitplot.logging.TaskLevelStatusMessage(**msg**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1554)[#](#scikitplot.logging.TaskLevelStatusMessage "Link to this definition")
+scikitplot.logging.TaskLevelStatusMessage(*msg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1554)
 :   Compatibility wrapper for legacy call sites.
 
     Parameters:
-    :   ****msg****str
+    :   **msg**str
         :   Message to log.
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.logging.TaskLevelStatusMessage.rst)[Show Source](../../_sources/modules/generated/scikitplot.logging.TaskLevelStatusMessage.rst.txt)

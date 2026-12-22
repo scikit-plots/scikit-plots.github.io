@@ -1,22 +1,22 @@
-# bayesian\_blocks[#](#bayesian-blocks "Link to this heading")
+# bayesian\_blocks
 
-scikitplot.stats.bayesian\_blocks(**t**, **x=None**, **sigma=None**, **fitness='events'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L71)[#](#scikitplot.stats.bayesian_blocks "Link to this definition")
+scikitplot.stats.bayesian\_blocks(*t*, *x=None*, *sigma=None*, *fitness='events'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L71)
 :   Compute optimal segmentation of data with Scargle’s Bayesian Blocks.
 
     This is a flexible implementation of the Bayesian Blocks algorithm
     described in Scargle 2013 [[1]](#refb3b6bccc47-1).
 
     Parameters:
-    :   ****t****array-like
+    :   **t**array-like
         :   data times (one dimensional, length N)
 
-        ****x****array-like, optional
+        **x**array-like, optional
         :   data values
 
-        ****sigma****array-like or float, optional
+        **sigma**array-like or float, optional
         :   data errors
 
-        ****fitness****str or object
+        **fitness**str or object
         :   the fitness function to use for the model.
             If a string, the following options are supported:
 
@@ -42,19 +42,19 @@ scikitplot.stats.bayesian\_blocks(**t**, **x=None**, **sigma=None**, **fitness='
             Alternatively, the fitness parameter can be an instance of
             [`FitnessFunc`](scikitplot.stats.FitnessFunc.html#scikitplot.stats.FitnessFunc "scikitplot.stats.FitnessFunc") or a subclass thereof.
 
-        ****\*\*kwargs****
+        **\*\*kwargs**
         :   any additional keyword arguments will be passed to the specified
             [`FitnessFunc`](scikitplot.stats.FitnessFunc.html#scikitplot.stats.FitnessFunc "scikitplot.stats.FitnessFunc") derived class.
 
     Returns:
-    :   ****edges****ndarray
+    :   **edges**ndarray
         :   array containing the (N+1) edges defining the N bins
 
     Parameters:
-    :   * ****t**** (**ArrayLike**)
-        * ****x**** (**ArrayLike** **|** **None**)
-        * ****sigma**** (**ArrayLike** **|** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****fitness**** (**Literal****[****'events'****,** **'regular\_events'****,** **'measures'****]** **|** **FitnessFunc**)
+    :   * **t** (*ArrayLike*)
+        * **x** (*ArrayLike* *|* *None*)
+        * **sigma** (*ArrayLike* *|* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **fitness** (*Literal**[**'events'**,* *'regular\_events'**,* *'measures'**]* *|* *FitnessFunc*)
 
     Return type:
     :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
@@ -63,7 +63,7 @@ scikitplot.stats.bayesian\_blocks(**t**, **x=None**, **sigma=None**, **fitness='
     > [`astropy.stats.histogram`](https://docs.astropy.org/en/latest/api/astropy.stats.histogram.html#astropy.stats.histogram "(in Astropy v9.0)")
     :   compute a histogram using bayesian blocks
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -82,9 +82,7 @@ scikitplot.stats.bayesian\_blocks(**t**, **x=None**, **sigma=None**, **fitness='
     straight lines. J. Amer. Statist. Assoc. 64, 1079–1084.
     <https://www.tandfonline.com/doi/abs/10.1080/01621459.1969.10501038>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Event data:
 
@@ -124,4 +122,3 @@ scikitplot.stats.bayesian\_blocks(**t**, **x=None**, **sigma=None**, **fitness='
     >>> edges = bayesian_blocks(t, x_obs, sigma, fitness='measures')
 
     ```
-    Go BackOpen In Tab

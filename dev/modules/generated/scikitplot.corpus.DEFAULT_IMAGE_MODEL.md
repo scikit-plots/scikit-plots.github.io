@@ -1,6 +1,6 @@
-# DEFAULT\_IMAGE\_MODEL[#](#default-image-model "Link to this heading")
+# DEFAULT\_IMAGE\_MODEL
 
-scikitplot.corpus.DEFAULT\_IMAGE\_MODEL = 'openai/clip-vit-base-patch32'[#](#scikitplot.corpus.DEFAULT_IMAGE_MODEL "Link to this definition")
+scikitplot.corpus.DEFAULT\_IMAGE\_MODEL = 'openai/clip-vit-base-patch32'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

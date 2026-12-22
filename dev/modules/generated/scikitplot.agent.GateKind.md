@@ -1,38 +1,38 @@
-# GateKind[#](#gatekind "Link to this heading")
+# GateKind
 
-class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L49)[#](#scikitplot.agent.GateKind "Link to this definition")
+class scikitplot.agent.GateKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L49)
 :   The five gates, in the order an action passes them.
 
-    APPROVAL = 'approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L)[#](#scikitplot.agent.GateKind.APPROVAL "Link to this definition")
+    APPROVAL = 'approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
 
-    BUDGET = 'budget'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L)[#](#scikitplot.agent.GateKind.BUDGET "Link to this definition")
+    BUDGET = 'budget'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
 
-    PERMISSIONS = 'permissions'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L)[#](#scikitplot.agent.GateKind.PERMISSIONS "Link to this definition")
+    PERMISSIONS = 'permissions'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
 
-    SCOPE = 'scope'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L)[#](#scikitplot.agent.GateKind.SCOPE "Link to this definition")
+    SCOPE = 'scope'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
 
-    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_policy.py#L)[#](#scikitplot.agent.GateKind.VALIDATION "Link to this definition")
+    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
 
-    capitalize(**/**)[#](#scikitplot.agent.GateKind.capitalize "Link to this definition")
+    capitalize(*/*)
     :   Return a capitalized version of the string.
 
         More specifically, make the first character have upper case and the rest lower
         case.
 
-    casefold(**/**)[#](#scikitplot.agent.GateKind.casefold "Link to this definition")
+    casefold(*/*)
     :   Return a version of the string suitable for caseless comparisons.
 
-    center(**width**, **fillchar=' '**, **/**)[#](#scikitplot.agent.GateKind.center "Link to this definition")
+    center(*width*, *fillchar=' '*, */*)
     :   Return a centered string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    count(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.agent.GateKind.count "Link to this definition")
+    count(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the number of non-overlapping occurrences of substring sub in
         string S[start:end]. Optional arguments start and end are
         interpreted as in slice notation.
 
-    encode(**/**, **encoding='utf-8'**, **errors='strict'**)[#](#scikitplot.agent.GateKind.encode "Link to this definition")
+    encode(*/*, *encoding='utf-8'*, *errors='strict'*)
     :   Encode the string using the codec registered for encoding.
 
         encoding
@@ -45,111 +45,111 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
             ‘xmlcharrefreplace’ as well as any other name registered with
             codecs.register\_error that can handle UnicodeEncodeErrors.
 
-    endswith(**suffix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.agent.GateKind.endswith "Link to this definition")
+    endswith(*suffix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S ends with the specified suffix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         suffix can also be a tuple of strings to try.
 
-    expandtabs(**/**, **tabsize=8**)[#](#scikitplot.agent.GateKind.expandtabs "Link to this definition")
+    expandtabs(*/*, *tabsize=8*)
     :   Return a copy where all tab characters are expanded using spaces.
 
         If tabsize is not given, a tab size of 8 characters is assumed.
 
-    find(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.agent.GateKind.find "Link to this definition")
+    find(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    format(**\*args**, **\*\*kwargs**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.agent.GateKind.format "Link to this definition")
+    format(*\*args*, *\*\*kwargs*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from args and kwargs.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    format\_map(**mapping**) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.agent.GateKind.format_map "Link to this definition")
+    format\_map(*mapping*) → [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return a formatted version of S, using substitutions from mapping.
         The substitutions are identified by braces (‘{’ and ‘}’).
 
-    index(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.agent.GateKind.index "Link to this definition")
+    index(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the lowest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    isalnum(**/**)[#](#scikitplot.agent.GateKind.isalnum "Link to this definition")
+    isalnum(*/*)
     :   Return True if the string is an alpha-numeric string, False otherwise.
 
         A string is alpha-numeric if all characters in the string are alpha-numeric and
         there is at least one character in the string.
 
-    isalpha(**/**)[#](#scikitplot.agent.GateKind.isalpha "Link to this definition")
+    isalpha(*/*)
     :   Return True if the string is an alphabetic string, False otherwise.
 
         A string is alphabetic if all characters in the string are alphabetic and there
         is at least one character in the string.
 
-    isascii(**/**)[#](#scikitplot.agent.GateKind.isascii "Link to this definition")
+    isascii(*/*)
     :   Return True if all characters in the string are ASCII, False otherwise.
 
         ASCII characters have code points in the range U+0000-U+007F.
         Empty string is ASCII too.
 
-    isdecimal(**/**)[#](#scikitplot.agent.GateKind.isdecimal "Link to this definition")
+    isdecimal(*/*)
     :   Return True if the string is a decimal string, False otherwise.
 
         A string is a decimal string if all characters in the string are decimal and
         there is at least one character in the string.
 
-    isdigit(**/**)[#](#scikitplot.agent.GateKind.isdigit "Link to this definition")
+    isdigit(*/*)
     :   Return True if the string is a digit string, False otherwise.
 
         A string is a digit string if all characters in the string are digits and there
         is at least one character in the string.
 
-    isidentifier(**/**)[#](#scikitplot.agent.GateKind.isidentifier "Link to this definition")
+    isidentifier(*/*)
     :   Return True if the string is a valid Python identifier, False otherwise.
 
         Call keyword.iskeyword(s) to test whether string s is a reserved identifier,
         such as “def” or “class”.
 
-    islower(**/**)[#](#scikitplot.agent.GateKind.islower "Link to this definition")
+    islower(*/*)
     :   Return True if the string is a lowercase string, False otherwise.
 
         A string is lowercase if all cased characters in the string are lowercase and
         there is at least one cased character in the string.
 
-    isnumeric(**/**)[#](#scikitplot.agent.GateKind.isnumeric "Link to this definition")
+    isnumeric(*/*)
     :   Return True if the string is a numeric string, False otherwise.
 
         A string is numeric if all characters in the string are numeric and there is at
         least one character in the string.
 
-    isprintable(**/**)[#](#scikitplot.agent.GateKind.isprintable "Link to this definition")
+    isprintable(*/*)
     :   Return True if all characters in the string are printable, False otherwise.
 
         A character is printable if repr() may use it in its output.
 
-    isspace(**/**)[#](#scikitplot.agent.GateKind.isspace "Link to this definition")
+    isspace(*/*)
     :   Return True if the string is a whitespace string, False otherwise.
 
         A string is whitespace if all characters in the string are whitespace and there
         is at least one character in the string.
 
-    istitle(**/**)[#](#scikitplot.agent.GateKind.istitle "Link to this definition")
+    istitle(*/*)
     :   Return True if the string is a title-cased string, False otherwise.
 
         In a title-cased string, upper- and title-case characters may only
         follow uncased characters and lowercase characters only cased ones.
 
-    isupper(**/**)[#](#scikitplot.agent.GateKind.isupper "Link to this definition")
+    isupper(*/*)
     :   Return True if the string is an uppercase string, False otherwise.
 
         A string is uppercase if all cased characters in the string are uppercase and
         there is at least one cased character in the string.
 
-    join(**iterable**, **/**)[#](#scikitplot.agent.GateKind.join "Link to this definition")
+    join(*iterable*, */*)
     :   Concatenate any number of strings.
 
         The string whose method is called is inserted in between each given string.
@@ -157,20 +157,20 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
 
         Example: ‘.’.join([‘ab’, ‘pq’, ‘rs’]) -> ‘ab.pq.rs’
 
-    ljust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.agent.GateKind.ljust "Link to this definition")
+    ljust(*width*, *fillchar=' '*, */*)
     :   Return a left-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    lower(**/**)[#](#scikitplot.agent.GateKind.lower "Link to this definition")
+    lower(*/*)
     :   Return a copy of the string converted to lowercase.
 
-    lstrip(**chars=None**, **/**)[#](#scikitplot.agent.GateKind.lstrip "Link to this definition")
+    lstrip(*chars=None*, */*)
     :   Return a copy of the string with leading whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    partition(**sep**, **/**)[#](#scikitplot.agent.GateKind.partition "Link to this definition")
+    partition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string. If the separator is found,
@@ -180,20 +180,20 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
         If the separator is not found, returns a 3-tuple containing the original string
         and two empty strings.
 
-    removeprefix(**prefix**, **/**)[#](#scikitplot.agent.GateKind.removeprefix "Link to this definition")
+    removeprefix(*prefix*, */*)
     :   Return a str with the given prefix string removed if present.
 
         If the string starts with the prefix string, return string[len(prefix):].
         Otherwise, return a copy of the original string.
 
-    removesuffix(**suffix**, **/**)[#](#scikitplot.agent.GateKind.removesuffix "Link to this definition")
+    removesuffix(*suffix*, */*)
     :   Return a str with the given suffix string removed if present.
 
         If the string ends with the suffix string and that suffix is not empty,
         return string[:-len(suffix)]. Otherwise, return a copy of the original
         string.
 
-    replace(**old**, **new**, **count=-1**, **/**)[#](#scikitplot.agent.GateKind.replace "Link to this definition")
+    replace(*old*, *new*, *count=-1*, */*)
     :   Return a copy with all occurrences of substring old replaced by new.
 
         > count
@@ -203,26 +203,26 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
         If the optional argument count is given, only the first count occurrences are
         replaced.
 
-    rfind(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.agent.GateKind.rfind "Link to this definition")
+    rfind(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Return -1 on failure.
 
-    rindex(**sub**[, **start**[, **end**]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.agent.GateKind.rindex "Link to this definition")
+    rindex(*sub*[, *start*[, *end*]]) → [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Return the highest index in S where substring sub is found,
         such that sub is contained within S[start:end]. Optional
         arguments start and end are interpreted as in slice notation.
 
         Raises ValueError when the substring is not found.
 
-    rjust(**width**, **fillchar=' '**, **/**)[#](#scikitplot.agent.GateKind.rjust "Link to this definition")
+    rjust(*width*, *fillchar=' '*, */*)
     :   Return a right-justified string of length width.
 
         Padding is done using the specified fill character (default is a space).
 
-    rpartition(**sep**, **/**)[#](#scikitplot.agent.GateKind.rpartition "Link to this definition")
+    rpartition(*sep*, */*)
     :   Partition the string into three parts using the given separator.
 
         This will search for the separator in the string, starting at the end. If
@@ -232,7 +232,7 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
         If the separator is not found, returns a 3-tuple containing two empty strings
         and the original string.
 
-    rsplit(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.agent.GateKind.rsplit "Link to this definition")
+    rsplit(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -248,12 +248,12 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
 
         Splitting starts at the end of the string and works to the front.
 
-    rstrip(**chars=None**, **/**)[#](#scikitplot.agent.GateKind.rstrip "Link to this definition")
+    rstrip(*chars=None*, */*)
     :   Return a copy of the string with trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    split(**/**, **sep=None**, **maxsplit=-1**)[#](#scikitplot.agent.GateKind.split "Link to this definition")
+    split(*/*, *sep=None*, *maxsplit=-1*)
     :   Return a list of the substrings in the string, using sep as the separator string.
 
         > sep
@@ -273,33 +273,33 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
         delimited. With natural text that includes punctuation, consider using
         the regular expression module.
 
-    splitlines(**/**, **keepends=False**)[#](#scikitplot.agent.GateKind.splitlines "Link to this definition")
+    splitlines(*/*, *keepends=False*)
     :   Return a list of the lines in the string, breaking at line boundaries.
 
         Line breaks are not included in the resulting list unless keepends is given and
         true.
 
-    startswith(**prefix**[, **start**[, **end**]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.agent.GateKind.startswith "Link to this definition")
+    startswith(*prefix*[, *start*[, *end*]]) → [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return True if S starts with the specified prefix, False otherwise.
         With optional start, test S beginning at that position.
         With optional end, stop comparing S at that position.
         prefix can also be a tuple of strings to try.
 
-    strip(**chars=None**, **/**)[#](#scikitplot.agent.GateKind.strip "Link to this definition")
+    strip(*chars=None*, */*)
     :   Return a copy of the string with leading and trailing whitespace removed.
 
         If chars is given and not None, remove characters in chars instead.
 
-    swapcase(**/**)[#](#scikitplot.agent.GateKind.swapcase "Link to this definition")
+    swapcase(*/*)
     :   Convert uppercase characters to lowercase and lowercase characters to uppercase.
 
-    title(**/**)[#](#scikitplot.agent.GateKind.title "Link to this definition")
+    title(*/*)
     :   Return a version of the string where each word is titlecased.
 
         More specifically, words start with uppercased characters and all remaining
         cased characters have lower case.
 
-    translate(**table**, **/**)[#](#scikitplot.agent.GateKind.translate "Link to this definition")
+    translate(*table*, */*)
     :   Replace each character in the string using the given translation table.
 
         > table
@@ -310,10 +310,10 @@ class scikitplot.agent.GateKind(**\*values**)[[source]](https://github.com/sciki
         dictionary or list. If this operation raises LookupError, the character is
         left untouched. Characters mapped to None are deleted.
 
-    upper(**/**)[#](#scikitplot.agent.GateKind.upper "Link to this definition")
+    upper(*/*)
     :   Return a copy of the string converted to uppercase.
 
-    zfill(**width**, **/**)[#](#scikitplot.agent.GateKind.zfill "Link to this definition")
+    zfill(*width*, */*)
     :   Pad a numeric string with zeros on the left, to fill a field of the given width.
 
         The string is never truncated.

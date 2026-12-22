@@ -1,6 +1,6 @@
-# Ranking and matching[#](#ranking-and-matching "Link to this heading")
+# Ranking and matching
 
-## Stable ranking[#](#stable-ranking "Link to this heading")
+## Stable ranking
 
 [`rank`](../../modules/generated/scikitplot.levenshtein.rank.html#scikitplot.levenshtein.rank "scikitplot.levenshtein.rank") orders results by:
 
@@ -21,7 +21,7 @@ assert [item.choice for item in result] == ["cat", "bat", "hat"]
 
 ```
 
-## Limit[#](#limit "Link to this heading")
+## Limit
 
 `limit` bounds the number of returned matches.
 
@@ -30,7 +30,7 @@ matches rather than materializing a complete match list before truncation.
 
 `limit=0` is special: it returns immediately and does not consume a generator.
 
-## Score cutoff[#](#score-cutoff "Link to this heading")
+## Score cutoff
 
 `score_cutoff` is normalized similarity in `[0, 1]`:
 
@@ -46,11 +46,11 @@ rank(
 Only matches at or above the threshold remain.
 
 > **Important**
-> The cutoff is currently a ****semantic post-computation filter****. It does not
+> The cutoff is currently a **semantic post-computation filter**. It does not
 promise backend-native early termination. That distinction keeps behavior
 identical across internal, RapidFuzz and pure-Python implementations.
 
-## Custom extraction with `key`[#](#custom-extraction-with-key "Link to this heading")
+## Custom extraction with `key`
 
 Use `key` when choices are objects or when preprocessing is application
 policy:
@@ -72,7 +72,7 @@ matches = rank(
 This is intentionally explicit; the distance functions themselves do no hidden
 preprocessing.
 
-## Closest[#](#closest "Link to this heading")
+## Closest
 
 [`closest`](../../modules/generated/scikitplot.levenshtein.closest.html#scikitplot.levenshtein.closest "scikitplot.levenshtein.closest") is equivalent to ranking with `limit=1`.
 

@@ -1,6 +1,6 @@
-# cython\_cpp\_prereqs[#](#cython-cpp-prereqs "Link to this heading")
+# cython\_cpp\_prereqs
 
-scikitplot.cython.cython\_cpp\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L557)[#](#scikitplot.cython.cython_cpp_prereqs "Link to this definition")
+scikitplot.cython.cython\_cpp\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L557)
 :   Check prerequisites compile C++ via Cython.
 
     Requires Cython only. NumPy is optional; setuptools is optional (the
@@ -12,21 +12,19 @@ scikitplot.cython.cython\_cpp\_prereqs()[[source]](https://github.com/scikit-plo
         :   Keys: `cython`. Each value is a dict with `ok: bool`.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Newbie user note****: install Cython with `pip install Cython`.
+    **Newbie user note**: install Cython with `pip install Cython`.
     You also need a working C++ compiler (`gcc`/`g++` on Linux,
     Xcode on macOS, MSVC on Windows).
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> result = cython_cpp_prereqs()
     >>> "cython" in result
     True
 
     ```
-    Go BackOpen In Tab

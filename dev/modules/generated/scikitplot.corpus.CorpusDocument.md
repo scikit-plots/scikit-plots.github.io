@@ -1,6 +1,6 @@
-# CorpusDocument[#](#corpusdocument "Link to this heading")
+# CorpusDocument
 
-class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_index**, **text**, **section\_type=SectionType.TEXT**, **chunking\_strategy=ChunkingStrategy.NONE**, **language=None**, **char\_start=None**, **char\_end=None**, **embedding=None**, **modality=<factory>**, **raw\_bytes=None**, **raw\_tensor=None**, **raw\_shape=None**, **raw\_dtype=None**, **frame\_index=None**, **content\_hash=None**, **metadata=<factory>**, **source\_type=SourceType.UNKNOWN**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **url=None**, **doi=None**, **isbn=None**, **page\_number=None**, **paragraph\_index=None**, **line\_number=None**, **parent\_doc\_id=None**, **embedding\_manifest\_id=None**, **act=None**, **scene\_number=None**, **timecode\_start=None**, **timecode\_end=None**, **confidence=None**, **ocr\_engine=None**, **bbox=None**, **raw\_text=None**, **normalized\_text=None**, **tokens=None**, **lemmas=None**, **stems=None**, **keywords=None**, **script=None**, **script\_direction=None**, **grapheme\_count=None**, **codepoint\_count=None**, **is\_mixed\_script=None**, **script\_spans=None**, **chunking\_unit=None**, **semanteme\_count=None**, **morphemes=None**, **determinative\_groups=None**, **script\_model\_version=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument "Link to this definition")
+class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *modality=<factory>*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *metadata=<factory>*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *raw\_text=None*, *normalized\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
 :   Canonical representation of a single text chunk in a processed corpus.
 
     A `CorpusDocument` is the unit of data that flows between every stage of
@@ -8,138 +8,138 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
     accept or reject them, embedders enrich them, and exporters serialise them.
 
     Parameters:
-    :   ****doc\_id****str
+    :   **doc\_id**str
         :   Stable identifier. Generated deterministically, as 64 lowercase hex
             characters, from `(source_type, input_path, chunk_index,
             full_content_hash)` via [`make_doc_id`](#scikitplot.corpus.CorpusDocument.make_doc_id "scikitplot.corpus.CorpusDocument.make_doc_id") (id schema v3) if not
             supplied; a build with `doc_id_scheme="uuid7"` assigns an RFC 9562
             UUIDv7 in canonical text form instead. Must be non-empty.
 
-        ****input\_path****str
+        **input\_path**str
         :   Name or relative path of the original source file. Must be non-empty.
-            Set from `input_path.name` by readers; do ****not**** include absolute
+            Set from `input_path.name` by readers; do **not** include absolute
             paths to keep corpora portable across machines.
 
-        ****chunk\_index****int
+        **chunk\_index**int
         :   Zero-based ordinal of this chunk within the source document. Must be
             >= 0. Unique per `(input_path, chunking_strategy)` pair.
 
-        ****text****str
+        **text**str
         :   Cleaned, segmented text content of this chunk. Must be non-empty after
             stripping whitespace.
 
-        ****section\_type****SectionType, optional
+        **section\_type**SectionType, optional
         :   Semantic role of this chunk within its source document. Default:
             `SectionType.TEXT`.
 
-        ****chunking\_strategy****ChunkingStrategy, optional
+        **chunking\_strategy**ChunkingStrategy, optional
         :   Strategy used to produce this chunk. Default:
             `ChunkingStrategy.NONE` (whole document, no splitting applied).
 
-        ****language****str or None, optional
+        **language**str or None, optional
         :   ISO 639-1 language code. Default: `None`.
 
-        ****char\_start****int or None, optional
+        **char\_start**int or None, optional
         :   Character offset of chunk start within the original document. Default:
             `None`.
 
-        ****char\_end****int or None, optional
+        **char\_end**int or None, optional
         :   Character offset of chunk end (exclusive). Default: `None`.
 
-        ****embedding****array-like or None, optional
+        **embedding**array-like or None, optional
         :   Dense vector representation of `text`. Stored as `Any` at runtime;
             the `.pyi` stub provides `NDArray[float32]` for type checkers.
             Default: `None`.
 
-        ****metadata****dict, optional
+        **metadata**dict, optional
         :   Open-ended key-value store for truly ad-hoc or format-specific fields
             (ISBN edition, translator, speaker, etc.). All keys must be strings.
             Default: empty dict.
 
-        ****source\_type****SourceType, optional
+        **source\_type**SourceType, optional
         :   Kind of source (BOOK, MOVIE, RESEARCH, WIKI, …). Used as a typed
             pre-filter column. Default: `SourceType.UNKNOWN`.
 
-        ****source\_title****str or None, optional
+        **source\_title**str or None, optional
         :   Title of the source work. Default: `None`.
 
-        ****source\_author****str or None, optional
+        **source\_author**str or None, optional
         :   Primary author. Default: `None`.
 
-        ****source\_date****str or None, optional
+        **source\_date**str or None, optional
         :   Publication date in ISO 8601 format. Default: `None`.
 
-        ****collection\_id****str or None, optional
+        **collection\_id**str or None, optional
         :   Identifier grouping related sources into one corpus. Default: `None`.
 
-        ****url****str or None, optional
+        **url**str or None, optional
         :   Source URL for web-fetched documents. Default: `None`.
 
-        ****doi****str or None, optional
+        **doi**str or None, optional
         :   Digital Object Identifier. Default: `None`.
 
-        ****isbn****str or None, optional
+        **isbn**str or None, optional
         :   International Standard Book Number. Default: `None`.
 
-        ****page\_number****int or None, optional
+        **page\_number**int or None, optional
         :   Zero-based page index. Default: `None`.
 
-        ****paragraph\_index****int or None, optional
+        **paragraph\_index**int or None, optional
         :   Zero-based paragraph index within the page or document. Default:
             `None`.
 
-        ****line\_number****int or None, optional
+        **line\_number**int or None, optional
         :   Zero-based line number. Default: `None`.
 
-        ****parent\_doc\_id****str or None, optional
+        **parent\_doc\_id**str or None, optional
         :   doc\_id of the parent chunk when this is a sub-division. Default:
             `None`.
 
-        ****embedding\_manifest\_id****str or None, optional
+        **embedding\_manifest\_id**str or None, optional
         :   Fingerprint of the embedding generation that produced `embedding`.
             Default: `None`.
 
-        ****act****int or None, optional
+        **act**int or None, optional
         :   Act number (one-based) in a dramatic source. Default: `None`.
 
-        ****scene\_number****int or None, optional
+        **scene\_number**int or None, optional
         :   Scene number (one-based) within an act. Default: `None`.
 
-        ****timecode\_start****float or None, optional
+        **timecode\_start**float or None, optional
         :   Start timecode in seconds (>= 0). Default: `None`.
 
-        ****timecode\_end****float or None, optional
+        **timecode\_end**float or None, optional
         :   End timecode in seconds (>= timecode\_start). Default: `None`.
 
-        ****confidence****float or None, optional
+        **confidence**float or None, optional
         :   OCR or ASR confidence in [0.0, 1.0]. Default: `None`.
 
-        ****ocr\_engine****str or None, optional
+        **ocr\_engine**str or None, optional
         :   Name of the OCR engine used. Default: `None`.
 
-        ****bbox****tuple of float or None, optional
+        **bbox**tuple of float or None, optional
         :   Bounding box (x0, y0, x1, y1). Must be a 4-tuple of floats. Default:
             `None`.
 
-        ****normalized\_text****str or None, optional
+        **normalized\_text**str or None, optional
         :   Normalised text used by the embedding engine. Default: `None`.
 
-        ****tokens****list of str or None, optional
+        **tokens**list of str or None, optional
         :   Tokenised word list (not included in repr or equality). Default:
             `None`.
 
-        ****lemmas****list of str or None, optional
+        **lemmas**list of str or None, optional
         :   Lemmatised tokens (not included in repr or equality). Default: `None`.
 
-        ****stems****list of str or None, optional
+        **stems**list of str or None, optional
         :   Stemmed tokens (not included in repr or equality). Default: `None`.
 
-        ****keywords****list of str or None, optional
+        **keywords**list of str or None, optional
         :   Extracted keyphrases (not included in repr or equality). Default:
             `None`.
 
     Attributes:
-    :   ****REQUIRED\_FIELDS****tuple of str
+    :   **REQUIRED\_FIELDS**tuple of str
         :   Class-level tuple of field names that must be non-empty/non-negative
             for [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") to pass.
 
@@ -148,61 +148,61 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         :   If [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") is called and any invariant is violated.
 
     Parameters:
-    :   * ****doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****chunk\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****section\_type**** ([**SectionType**](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
-        * ****chunking\_strategy**** ([**ChunkingStrategy**](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy"))
-        * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****char\_start**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****char\_end**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****embedding**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") **|** **None**)
-        * ****modality**** ([**Modality**](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality"))
-        * ****raw\_bytes**** ([**bytes**](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") **|** **None**)
-        * ****raw\_tensor**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****raw\_shape**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-        * ****raw\_dtype**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****frame\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****content\_hash**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
-        * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****source\_date**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****doi**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****isbn**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****page\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****paragraph\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****line\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****parent\_doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****embedding\_manifest\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****act**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****scene\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****timecode\_start**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****timecode\_end**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****confidence**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****ocr\_engine**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****bbox**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
-        * ****raw\_text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****normalized\_text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****tokens**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****lemmas**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****stems**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****keywords**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****script**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****script\_direction**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****grapheme\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****codepoint\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****is\_mixed\_script**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-        * ****script\_spans**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") **|** **None**)
-        * ****chunking\_unit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****semanteme\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****morphemes**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****determinative\_groups**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") **|** **None**)
-        * ****script\_model\_version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **chunk\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **section\_type** ([*SectionType*](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
+        * **chunking\_strategy** ([*ChunkingStrategy*](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy"))
+        * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **char\_start** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **char\_end** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **embedding** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") *|* *None*)
+        * **modality** ([*Modality*](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality"))
+        * **raw\_bytes** ([*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") *|* *None*)
+        * **raw\_tensor** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **raw\_shape** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+        * **raw\_dtype** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **frame\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **content\_hash** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
+        * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **source\_date** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **doi** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **isbn** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **page\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **paragraph\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **line\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **parent\_doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **embedding\_manifest\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **act** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **scene\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **timecode\_start** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **timecode\_end** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **confidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **ocr\_engine** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **bbox** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *None*)
+        * **raw\_text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **normalized\_text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **tokens** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **lemmas** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **stems** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **keywords** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **script** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **script\_direction** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **grapheme\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **codepoint\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **is\_mixed\_script** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+        * **script\_spans** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") *|* *None*)
+        * **chunking\_unit** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **semanteme\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **morphemes** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **determinative\_groups** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") *|* *None*)
+        * **script\_model\_version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     > **See also**
     > [`scikitplot.corpus._base.DocumentReader`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader")
@@ -211,23 +211,21 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
     [`scikitplot.corpus._pipeline.CorpusPipeline`](scikitplot.corpus.CorpusPipeline.html#scikitplot.corpus.CorpusPipeline "scikitplot.corpus._pipeline.CorpusPipeline")
     :   Orchestrates the full flow.
 
-    Notes
+    **Notes**
 
-    ****Immutability convention:**** `CorpusDocument` is a mutable dataclass for
+    **Immutability convention:** `CorpusDocument` is a mutable dataclass for
     performance, but pipeline stages must not mutate documents in-place after
     yielding them. Use [`replace`](#scikitplot.corpus.CorpusDocument.replace "scikitplot.corpus.CorpusDocument.replace") to create modified copies.
 
-    ****Embedding storage:**** When exporting to CSV or JSON, the embedding array
+    **Embedding storage:** When exporting to CSV or JSON, the embedding array
     is serialised as a flat list of floats. When exporting to Parquet or
     HuggingFace format, the array is stored natively.
 
-    ****NLP list fields**** (`tokens`, `lemmas`, `stems`, `keywords`) are
+    **NLP list fields** (`tokens`, `lemmas`, `stems`, `keywords`) are
     excluded from `__repr__` and equality comparisons because they are large
     derived views of `text`.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Creating from factory with auto-generated id:
 
@@ -256,12 +254,11 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
     True
 
     ```
-    Go BackOpen In Tab
 
-    REQUIRED\_FIELDS: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('doc\_id', 'input\_path')[#](#scikitplot.corpus.CorpusDocument.REQUIRED_FIELDS "Link to this definition")
+    REQUIRED\_FIELDS: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('doc\_id', 'input\_path')
     :   Fields that must be non-empty strings for [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") to pass.
 
-        Notes
+        **Notes**
 
         `text` is intentionally excluded from this tuple. For TEXT-modality
         documents, `validate()` enforces non-empty text directly. For
@@ -269,33 +266,33 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         may legitimately be `None` — the document carries its content in
         `raw_tensor` or `raw_bytes` instead.
 
-    act: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.act "Link to this definition")
+    act: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Act number (one-based) in a dramatic source.
 
-    bbox: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.bbox "Link to this definition")
+    bbox: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Bounding box `(x0, y0, x1, y1)` of the text region in page coordinates.
 
         All four values are floats. Invariants enforced by [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate"):
         `x0 < x1` (non-zero width) and `y0 < y1` (non-zero height).
         `None` for documents without a spatial layout (plain text, audio, etc.).
 
-    property char\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.CorpusDocument.char_count "Link to this definition")
+    property char\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Length of [`text`](#scikitplot.corpus.CorpusDocument.text "scikitplot.corpus.CorpusDocument.text") in characters.
 
         Returns:
         :   int
             :   Character count.
 
-    char\_end: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.char_end "Link to this definition")
+    char\_end: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Character offset of chunk end (exclusive) in source, or `None`.
 
-    char\_start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.char_start "Link to this definition")
+    char\_start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Character offset of chunk start in source, or `None`.
 
-    chunk\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.chunk_index "Link to this definition")
+    chunk\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   Zero-based position of this chunk within the source document.
 
-    chunking\_strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L)[#](#scikitplot.corpus.CorpusDocument.chunking_strategy "Link to this definition")
+    chunking\_strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
     :   [`ChunkingStrategy.NONE`](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy.NONE "scikitplot.corpus.ChunkingStrategy.NONE").
 
         Set explicitly by chunkers when they produce sub-chunks from a raw document.
@@ -306,7 +303,7 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         Type:
         :   Strategy used to produce this chunk. Default
 
-    chunking\_unit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.chunking_unit "Link to this definition")
+    chunking\_unit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Granularity at which this chunk was produced.
 
         One of `"sentence"`, `"paragraph"`, `"word"`,
@@ -314,23 +311,23 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         `"character"`, `"fixed_window"`. `None` for legacy chunks
         produced before this field was introduced.
 
-    codepoint\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.codepoint_count "Link to this definition")
+    codepoint\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Number of Unicode codepoints in [`text`](#scikitplot.corpus.CorpusDocument.text "scikitplot.corpus.CorpusDocument.text").
 
         Equal to `len(text)`. Stored explicitly so downstream consumers can
         compare grapheme vs. codepoint lengths without re-reading the text.
         `None` if not computed.
 
-    collection\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.collection_id "Link to this definition")
+    collection\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Identifier grouping related sources into one corpus.
 
-    confidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.confidence "Link to this definition")
+    confidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   OCR or ASR confidence score in [0.0, 1.0].
 
-    content\_hash: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.content_hash "Link to this definition")
+    content\_hash: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   SHA-256 hex digest (64 chars) of canonical content. Dedup key.
 
-    classmethod create(**input\_path**, **chunk\_index**, **text**, **section\_type=SectionType.TEXT**, **chunking\_strategy=ChunkingStrategy.NONE**, **language=None**, **char\_start=None**, **char\_end=None**, **embedding=None**, **metadata=None**, **doc\_id=None**, **source\_type=SourceType.UNKNOWN**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **url=None**, **doi=None**, **isbn=None**, **page\_number=None**, **paragraph\_index=None**, **line\_number=None**, **parent\_doc\_id=None**, **embedding\_manifest\_id=None**, **act=None**, **scene\_number=None**, **timecode\_start=None**, **timecode\_end=None**, **confidence=None**, **ocr\_engine=None**, **bbox=None**, **normalized\_text=None**, **raw\_text=None**, **tokens=None**, **lemmas=None**, **stems=None**, **keywords=None**, **modality=None**, **raw\_bytes=None**, **raw\_tensor=None**, **raw\_shape=None**, **raw\_dtype=None**, **frame\_index=None**, **content\_hash=None**, **script=None**, **script\_direction=None**, **grapheme\_count=None**, **codepoint\_count=None**, **is\_mixed\_script=None**, **script\_spans=None**, **chunking\_unit=None**, **semanteme\_count=None**, **morphemes=None**, **determinative\_groups=None**, **script\_model\_version=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2061)[#](#scikitplot.corpus.CorpusDocument.create "Link to this definition")
+    classmethod create(*input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *metadata=None*, *doc\_id=None*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *normalized\_text=None*, *raw\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *modality=None*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2061)
     :   Validate factory constructor for [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument").
 
         Preferred over direct dataclass instantiation because it
@@ -338,113 +335,113 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") before returning.
 
         Parameters:
-        :   ****input\_path****str
+        :   **input\_path**str
             :   Name of the source file.
 
-            ****chunk\_index****int
+            **chunk\_index**int
             :   Zero-based chunk position.
 
-            ****text****str
+            **text**str
             :   Text content of the chunk.
 
-            ****section\_type****SectionType, optional
+            **section\_type**SectionType, optional
             :   Semantic section label. Default: `SectionType.TEXT`.
 
-            ****chunking\_strategy****ChunkingStrategy, optional
+            **chunking\_strategy**ChunkingStrategy, optional
             :   Segmentation strategy used. Default: `ChunkingStrategy.NONE`.
 
-            ****language****str or None, optional
+            **language**str or None, optional
             :   ISO 639-1 language code. Default: `None`.
 
-            ****char\_start****int or None, optional
+            **char\_start**int or None, optional
             :   Character start offset. Default: `None`.
 
-            ****char\_end****int or None, optional
+            **char\_end**int or None, optional
             :   Character end offset (exclusive). Default: `None`.
 
-            ****embedding****array-like or None, optional
+            **embedding**array-like or None, optional
             :   Pre-computed embedding vector. Default: `None`.
 
-            ****metadata****dict or None, optional
+            **metadata**dict or None, optional
             :   Ad-hoc metadata. `None` is treated as empty dict. Default:
                 `None`.
 
-            ****doc\_id****str or None, optional
+            **doc\_id**str or None, optional
             :   Explicit document id. Auto-generated if `None`. Default: `None`.
 
-            ****source\_type****SourceType, optional
+            **source\_type**SourceType, optional
             :   Kind of source. Default: `SourceType.UNKNOWN`.
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Title of the source work. Default: `None`.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Primary author. Default: `None`.
 
-            ****source\_date****str or None, optional
+            **source\_date**str or None, optional
             :   Publication date (ISO 8601). Default: `None`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Corpus collection identifier. Default: `None`.
 
-            ****url****str or None, optional
+            **url**str or None, optional
             :   Source URL. Default: `None`.
 
-            ****doi****str or None, optional
+            **doi**str or None, optional
             :   Digital Object Identifier. Default: `None`.
 
-            ****isbn****str or None, optional
+            **isbn**str or None, optional
             :   International Standard Book Number. Default: `None`.
 
-            ****page\_number****int or None, optional
+            **page\_number**int or None, optional
             :   Zero-based page index. Default: `None`.
 
-            ****paragraph\_index****int or None, optional
+            **paragraph\_index**int or None, optional
             :   Zero-based paragraph index. Default: `None`.
 
-            ****line\_number****int or None, optional
+            **line\_number**int or None, optional
             :   Zero-based line number. Default: `None`.
 
-            ****parent\_doc\_id****str or None, optional
+            **parent\_doc\_id**str or None, optional
             :   doc\_id of parent chunk. Default: `None`.
 
-            ****embedding\_manifest\_id****str or None, optional
+            **embedding\_manifest\_id**str or None, optional
             :   Fingerprint of the embedding generation. Default: `None`.
 
-            ****act****int or None, optional
+            **act**int or None, optional
             :   Act number (one-based). Default: `None`.
 
-            ****scene\_number****int or None, optional
+            **scene\_number**int or None, optional
             :   Scene number (one-based). Default: `None`.
 
-            ****timecode\_start****float or None, optional
+            **timecode\_start**float or None, optional
             :   Start timecode in seconds (>= 0). Default: `None`.
 
-            ****timecode\_end****float or None, optional
+            **timecode\_end**float or None, optional
             :   End timecode in seconds. Default: `None`.
 
-            ****confidence****float or None, optional
+            **confidence**float or None, optional
             :   OCR/ASR confidence in [0.0, 1.0]. Default: `None`.
 
-            ****ocr\_engine****str or None, optional
+            **ocr\_engine**str or None, optional
             :   OCR engine name. Default: `None`.
 
-            ****bbox****tuple of float or None, optional
+            **bbox**tuple of float or None, optional
             :   Bounding box (x0, y0, x1, y1). Default: `None`.
 
-            ****normalized\_text****str or None, optional
+            **normalized\_text**str or None, optional
             :   Pre-normalised text. Default: `None`.
 
-            ****tokens****list of str or None, optional
+            **tokens**list of str or None, optional
             :   Tokenised words. Default: `None`.
 
-            ****lemmas****list of str or None, optional
+            **lemmas**list of str or None, optional
             :   Lemmatised tokens. Default: `None`.
 
-            ****stems****list of str or None, optional
+            **stems**list of str or None, optional
             :   Stemmed tokens. Default: `None`.
 
-            ****keywords****list of str or None, optional
+            **keywords**list of str or None, optional
             :   Extracted keyphrases. Default: `None`.
 
         Returns:
@@ -456,68 +453,67 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   If any invariant from [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") is violated.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****chunk\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****section\_type**** ([**SectionType**](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
-            * ****chunking\_strategy**** ([**ChunkingStrategy**](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy"))
-            * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****char\_start**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****char\_end**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****embedding**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") **|** **None**)
-            * ****metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-            * ****doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_date**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****doi**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****isbn**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****page\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****paragraph\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****line\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****parent\_doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****embedding\_manifest\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****act**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****scene\_number**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****timecode\_start**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-            * ****timecode\_end**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-            * ****confidence**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-            * ****ocr\_engine**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****bbox**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**,** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]** **|** **None**)
-            * ****normalized\_text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****raw\_text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****tokens**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****lemmas**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****stems**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****keywords**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****modality**** ([**Modality**](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality") **|** **None**)
-            * ****raw\_bytes**** ([**bytes**](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") **|** **None**)
-            * ****raw\_tensor**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****raw\_shape**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-            * ****raw\_dtype**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****frame\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****content\_hash**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****script**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****script\_direction**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****grapheme\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****codepoint\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****is\_mixed\_script**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-            * ****script\_spans**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") **|** **None**)
-            * ****chunking\_unit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****semanteme\_count**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****morphemes**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****determinative\_groups**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") **|** **None**)
-            * ****script\_model\_version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **chunk\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **section\_type** ([*SectionType*](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType"))
+            * **chunking\_strategy** ([*ChunkingStrategy*](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy"))
+            * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **char\_start** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **char\_end** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **embedding** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") *|* *None*)
+            * **metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+            * **doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_date** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **doi** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **isbn** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **page\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **paragraph\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **line\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **parent\_doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **embedding\_manifest\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **act** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **scene\_number** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **timecode\_start** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+            * **timecode\_end** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+            * **confidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+            * **ocr\_engine** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **bbox** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*,* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]* *|* *None*)
+            * **normalized\_text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **raw\_text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **tokens** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **lemmas** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **stems** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **keywords** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **modality** ([*Modality*](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality") *|* *None*)
+            * **raw\_bytes** ([*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") *|* *None*)
+            * **raw\_tensor** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **raw\_shape** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+            * **raw\_dtype** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **frame\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **content\_hash** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **script** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **script\_direction** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **grapheme\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **codepoint\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **is\_mixed\_script** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+            * **script\_spans** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") *|* *None*)
+            * **chunking\_unit** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **semanteme\_count** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **morphemes** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **determinative\_groups** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") *|* *None*)
+            * **script\_model\_version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**CorpusDocument**](#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
+        :   [*CorpusDocument*](#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create(
         ...     input_path="corpus.txt",
@@ -531,9 +527,8 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         False
 
         ```
-        Go BackOpen In Tab
 
-    determinative\_groups: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.determinative_groups "Link to this definition")
+    determinative\_groups: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   list of determinative group dicts.
 
         Each element is a dict:
@@ -552,19 +547,19 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         Type:
         :   For Egyptian hieroglyphic chunks
 
-    doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.doc_id "Link to this definition")
+    doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   64 hex characters (sha256 scheme) or a UUIDv7.
 
         Type:
         :   Stable identifier
 
-    doi: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.doi "Link to this definition")
+    doi: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Digital Object Identifier of the source.
 
-    embedding: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.embedding "Link to this definition")
+    embedding: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Dense vector embedding, or `None` if not yet computed.
 
-    embedding\_manifest\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.embedding_manifest_id "Link to this definition")
+    embedding\_manifest\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Fingerprint of the [`EmbeddingManifest`](scikitplot.corpus.EmbeddingManifest.html#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus.EmbeddingManifest") that produced `embedding`.
 
         `None` when the document has no embedding, or when it was embedded by code
@@ -573,17 +568,17 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         as though they shared a space. The reference is stored rather than the whole
         manifest, because one manifest describes a whole generation.
 
-    frame\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.frame_index "Link to this definition")
+    frame\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   `None`.
 
         Type:
         :   Zero-based frame index in a video or multi-frame image. Default
 
-    classmethod from\_dict(**data**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2675)[#](#scikitplot.corpus.CorpusDocument.from_dict "Link to this definition")
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2675)
     :   Reconstruct a [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") from a plain dictionary.
 
         Parameters:
-        :   ****data****dict
+        :   **data**dict
             :   Dictionary as returned by [`to_dict`](#scikitplot.corpus.CorpusDocument.to_dict "scikitplot.corpus.CorpusDocument.to_dict"). Enum fields are
                 coerced from string values. `bbox` is restored from list to
                 tuple. `metadata` defaults to empty dict if absent.
@@ -597,14 +592,13 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   If required fields are missing or values are invalid.
 
         Parameters:
-        :   ****data**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]**)
+        :   **data** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]*)
 
         Return type:
         :   Self
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
         >>> d = doc.to_dict()
@@ -613,9 +607,8 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         True
 
         ```
-        Go BackOpen In Tab
 
-    grapheme\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.grapheme_count "Link to this definition")
+    grapheme\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Number of grapheme clusters in [`text`](#scikitplot.corpus.CorpusDocument.text "scikitplot.corpus.CorpusDocument.text").
 
         This is the correct user-perceived character count as defined by
@@ -624,54 +617,52 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         [`GraphemeClusterNormalizer`](scikitplot.corpus.GraphemeClusterNormalizer.html#scikitplot.corpus.GraphemeClusterNormalizer "scikitplot.corpus._normalizers._normalizer.GraphemeClusterNormalizer") has not
         been applied.
 
-    property has\_embedding: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[#](#scikitplot.corpus.CorpusDocument.has_embedding "Link to this definition")
+    property has\_embedding: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return `True` if an embedding has been attached to this document.
 
         Returns:
         :   bool
             :   `True` when `embedding` is not `None`.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
         >>> doc.has_embedding
         False
 
         ```
-        Go BackOpen In Tab
 
-    input\_path: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.input_path "Link to this definition")
+    input\_path: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   Name of the original source file (not an absolute path).
 
-    is\_mixed\_script: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.is_mixed_script "Link to this definition")
+    is\_mixed\_script: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   `True` if the chunk contains codepoints from more than one Unicode
         script block above a noise threshold. `None` if not analysed.
 
-    isbn: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.isbn "Link to this definition")
+    isbn: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   International Standard Book Number of the source.
 
-    keywords: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.keywords "Link to this definition")
+    keywords: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Extracted keyphrases for topic-level matching.
 
-    language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.language "Link to this definition")
+    language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   ISO 639-1 language code, or `None` if unknown.
 
-    lemmas: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.lemmas "Link to this definition")
+    lemmas: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Lemmatised token list.
 
-    line\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.line_number "Link to this definition")
+    line\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Zero-based line number within the document.
 
-    static make\_content\_hash(**text=None**, **raw\_bytes=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2022)[#](#scikitplot.corpus.CorpusDocument.make_content_hash "Link to this definition")
+    static make\_content\_hash(*text=None*, *raw\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2022)
     :   Compute the 64-character SHA-256 hex digest used for deduplication.
 
         Parameters:
-        :   ****text****str or None
+        :   **text**str or None
             :   Text content. Used when `raw_bytes` is `None`.
 
-            ****raw\_bytes****bytes or None
+            **raw\_bytes**bytes or None
             :   Raw media bytes. Preferred over `text` when set.
 
         Returns:
@@ -679,47 +670,47 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   The full 64-character lowercase hex SHA-256 digest.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****raw\_bytes**** ([**bytes**](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") **|** **None**)
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **raw\_bytes** ([*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         Both inputs `None` returns the fixed sentinel `"0" * 64` so that
         `content_hash` is always populated and the dedup logic is
         deterministic. An empty string or `b""` is hashed like any other
         content.
 
-        ****R2-3:**** the digest is no longer truncated to 32 characters; hashes
+        **R2-3:** the digest is no longer truncated to 32 characters; hashes
         recorded before (checkpoints, exports) do not match and are refused
         with their payloads by [`from_dict`](#scikitplot.corpus.CorpusDocument.from_dict "scikitplot.corpus.CorpusDocument.from_dict").
 
-    classmethod make\_doc\_id(**input\_path**, **chunk\_index**, **text**, **source\_type=SourceType.UNKNOWN**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1922)[#](#scikitplot.corpus.CorpusDocument.make_doc_id "Link to this definition")
+    classmethod make\_doc\_id(*input\_path*, *chunk\_index*, *text*, *source\_type=SourceType.UNKNOWN*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1922)
     :   Compute a deterministic 64-character hex document identifier (v3).
 
         The id is the full SHA-256 hex digest of
         `"{schema}:{source_type}:{input_path}:{chunk_index}:{content_hash}"`,
-        where `content_hash` is the ****full-content**** digest from
+        where `content_hash` is the **full-content** digest from
         [`make_content_hash`](#scikitplot.corpus.CorpusDocument.make_content_hash "scikitplot.corpus.CorpusDocument.make_content_hash"). Identical inputs always produce the same id;
         any difference in the text (anywhere, not just the first 64 characters)
         produces a different id.
 
         Parameters:
-        :   ****input\_path****str
+        :   **input\_path**str
             :   Name of the source file (not a full path).
 
-            ****chunk\_index****int
+            **chunk\_index**int
             :   Zero-based chunk position within the document.
 
-            ****text****str
-            :   Text content of the chunk. The ****entire**** text is hashed via
+            **text**str
+            :   Text content of the chunk. The **entire** text is hashed via
                 [`make_content_hash`](#scikitplot.corpus.CorpusDocument.make_content_hash "scikitplot.corpus.CorpusDocument.make_content_hash"); `None` (raw-media chunks) maps to the
                 fixed sentinel content hash, so such chunks stay unique per
                 `(source_type, input_path, chunk_index)`.
 
-            ****source\_type****SourceType, optional
+            **source\_type**SourceType, optional
             :   Source kind. Including this in the hash preimage prevents
                 collisions when a BOOK chapter and a MOVIE subtitle share the
                 same filename, chunk index, and text (Issue S-7).
@@ -730,27 +721,27 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   64-character lowercase hexadecimal string.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****chunk\_index**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **chunk\_index** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
-        ****CORPUS-ID-001:**** earlier versions hashed only `text[:64]`, so two
+        **CORPUS-ID-001:** earlier versions hashed only `text[:64]`, so two
         distinct texts sharing a 64-character opening received the same id and
         could overwrite / deduplicate / cache each other. v2 hashes full
         content. This is a one-time breaking change: corpora built before v2
         must be re-indexed (their ids differ).
 
-        ****v3 (R2-3, decision D3):**** the id is the full 256-bit digest; v2 kept
+        **v3 (R2-3, decision D3):** the id is the full 256-bit digest; v2 kept
         16 hex characters (64 bits). Corpora built before v3 must be rebuilt:
         their ids differ, and [`from_dict`](#scikitplot.corpus.CorpusDocument.from_dict "scikitplot.corpus.CorpusDocument.from_dict") refuses their payloads.
 
-        ****Collision bound (P-I0-11 / finding O-12).**** By the birthday bound
+        **Collision bound (P-I0-11 / finding O-12).** By the birthday bound
         the chance that `n` distinct documents share an id is at most
         `n**2 / 2**257`:
 
@@ -762,15 +753,14 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
 
         The 64-bit v2 prefix gave 2.7e-2 at 1e9 documents.
 
-        ****Other scheme.**** This method is the `"sha256"` scheme. A build with
+        **Other scheme.** This method is the `"sha256"` scheme. A build with
         `doc_id_scheme="uuid7"` names its documents with
         [`uuid7`](scikitplot.corpus.uuid7.html#scikitplot.corpus.uuid7 "scikitplot.corpus.uuid7") instead (see
         [`assign_doc_ids`](scikitplot.corpus.assign_doc_ids.html#scikitplot.corpus.assign_doc_ids "scikitplot.corpus.assign_doc_ids")); `content_hash` stays this
         content’s SHA-256 under both schemes.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> len(CorpusDocument.make_doc_id("file.txt", 0, "Hello world."))
         64
@@ -785,59 +775,58 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         True
 
         ```
-        Go BackOpen In Tab
 
-    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.metadata "Link to this definition")
+    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   Truly ad-hoc format-specific metadata.
 
-    modality: [Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.modality "Link to this definition")
+    modality: [Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   [`Modality.TEXT`](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality.TEXT "scikitplot.corpus.Modality.TEXT").
 
         Type:
         :   Primary content modality. Default
 
-    morphemes: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.morphemes "Link to this definition")
+    morphemes: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Morpheme list if `MORPHOLOGICAL` or `HYBRID` backend was used.
 
         Excluded from `repr` and equality comparisons (like `tokens` /
         `lemmas`). `None` if semantic chunking was not applied or a
         non-morphological backend was selected.
 
-    normalized\_text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.normalized_text "Link to this definition")
+    normalized\_text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Normalised text used by the embedding engine.
 
-    ocr\_engine: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.ocr_engine "Link to this definition")
+    ocr\_engine: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Name of the OCR engine used.
 
-    page\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.page_number "Link to this definition")
+    page\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Zero-based page index within the source document.
 
-    paragraph\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.paragraph_index "Link to this definition")
+    paragraph\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Zero-based paragraph index within the page or document.
 
-    parent\_doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.parent_doc_id "Link to this definition")
+    parent\_doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    raw\_bytes: [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.raw_bytes "Link to this definition")
+    raw\_bytes: [bytes](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Raw encoded media bytes (e.g. JPEG bytes). `None` for text-only.
 
-    raw\_dtype: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.raw_dtype "Link to this definition")
+    raw\_dtype: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   `None`.
 
         Type:
         :   String dtype of `raw_tensor` (e.g. `"uint8"`). Default
 
-    raw\_shape: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.raw_shape "Link to this definition")
+    raw\_shape: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   `None`.
 
         Type:
         :   Shape of `raw_tensor` as a plain Python tuple. Default
 
-    raw\_tensor: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.raw_tensor "Link to this definition")
+    raw\_tensor: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
     :   Decoded media array ready for model input. Shape conventions:
         image `(H,W,C)` uint8; audio `(samples,)` float32;
         video `(T,H,W,C)` uint8. `None` for text-only.
 
-    raw\_text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.raw_text "Link to this definition")
+    raw\_text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Verbatim source text before any normalisation or NLP processing.
 
         Populated by every reader in the corpus pipeline so that the
@@ -880,7 +869,7 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
 
         ```
 
-        Notes
+        **Notes**
 
         For multilingual images, accuracy requires Tesseract to be invoked with
         the correct `ocr_lang` string (e.g. `"eng+deu+ara+heb+tur+ell"`).
@@ -889,12 +878,12 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         lookalikes. `raw_text` then reflects that garbled output, NOT the
         original script — the problem belongs to the pipeline caller, not here.
 
-    replace(**\*\*changes**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2329)[#](#scikitplot.corpus.CorpusDocument.replace "Link to this definition")
+    replace(*\*\*changes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2329)
     :   Return a new [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") with the specified fields
         replaced.
 
         Parameters:
-        :   ****\*\*changes****Any
+        :   **\*\*changes**Any
             :   Field names and new values. Only fields defined on
                 [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") are accepted.
 
@@ -907,14 +896,13 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   If an unknown field name is given.
 
         Parameters:
-        :   ****changes**** (**Any**)
+        :   **changes** (*Any*)
 
         Return type:
         :   Self
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import numpy as np
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
@@ -925,25 +913,24 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         False
 
         ```
-        Go BackOpen In Tab
 
-    scene\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.scene_number "Link to this definition")
+    scene\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Scene number (one-based) within an act.
 
-    script: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.script "Link to this definition")
+    script: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Dominant script of this chunk.
 
         Set to a [`ScriptType`](scikitplot.corpus.ScriptType.html#scikitplot.corpus.ScriptType "scikitplot.corpus._chunkers._custom_tokenizer.ScriptType") value string
         (e.g. `"latin"`, `"arabic"`, `"han"`). `None` if the chunker was
         script-unaware or no script was detected.
 
-    script\_direction: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.script_direction "Link to this definition")
+    script\_direction: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Writing direction of the dominant script.
 
         One of `"ltr"` (left-to-right), `"rtl"` (right-to-left), or
         `"ttb"` (top-to-bottom, traditional Mongolian). `None` if not detected.
 
-    script\_model\_version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.script_model_version "Link to this definition")
+    script\_model\_version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Version of the embedding or dictionary model used during semantic
         chunking.
 
@@ -953,7 +940,7 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         `None` when the `MORPHOLOGICAL` backend was used (always idempotent)
         or when semantic chunking was not applied.
 
-    script\_spans: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.script_spans "Link to this definition")
+    script\_spans: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   list of ScriptSpan dicts.
 
         Each element is a dict:
@@ -976,44 +963,44 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         Type:
         :   For mixed-script chunks
 
-    section\_type: [SectionType](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType") = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L)[#](#scikitplot.corpus.CorpusDocument.section_type "Link to this definition")
+    section\_type: [SectionType](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType") = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
     :   Semantic role of this chunk.
 
-    semanteme\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.semanteme_count "Link to this definition")
+    semanteme\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Number of semantemes identified in this chunk.
 
         Set by [`SemanticChunker`](scikitplot.corpus.SemanticChunker.html#scikitplot.corpus.SemanticChunker "scikitplot.corpus._chunkers._semantic.SemanticChunker") only.
         `None` if semantic chunking was not used.
 
-    source\_author: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.source_author "Link to this definition")
+    source\_author: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Primary author of the source.
 
-    source\_date: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.source_date "Link to this definition")
+    source\_date: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Publication or creation date in ISO 8601 format.
 
-    source\_title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.source_title "Link to this definition")
+    source\_title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Title of the source work.
 
-    source\_type: [SourceType](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L)[#](#scikitplot.corpus.CorpusDocument.source_type "Link to this definition")
+    source\_type: [SourceType](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
     :   Kind of source (BOOK, MOVIE, RESEARCH, WIKI, …).
 
-    stems: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.stems "Link to this definition")
+    stems: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Stemmed token list.
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1080)[#](#scikitplot.corpus.CorpusDocument.text "Link to this definition")
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
     :   Cleaned, segmented text content.
 
-    timecode\_end: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.timecode_end "Link to this definition")
+    timecode\_end: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   End timecode in seconds.
 
-    timecode\_start: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.timecode_start "Link to this definition")
+    timecode\_start: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Start timecode in seconds for subtitle / video / audio sources.
 
-    to\_dict(**\***, **include\_embedding=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2386)[#](#scikitplot.corpus.CorpusDocument.to_dict "Link to this definition")
+    to\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2386)
     :   Serialise to a plain Python dictionary.
 
         Parameters:
-        :   ****include\_embedding****bool, optional
+        :   **include\_embedding**bool, optional
             :   When `True`, include the `embedding` field serialised as a
                 flat list of floats (if present). Default: `False` — embeddings
                 are excluded to keep dicts JSON-safe by default.
@@ -1025,20 +1012,19 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
                 `metadata` is a shallow copy.
 
         Parameters:
-        :   ****include\_embedding**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   **include\_embedding** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        This method does ****not**** call [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") — it is designed to
+        This method does **not** call [`validate`](#scikitplot.corpus.CorpusDocument.validate "scikitplot.corpus.CorpusDocument.validate") — it is designed to
         be fast and usable even on partially-constructed documents during
         debugging.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
         >>> d = doc.to_dict()
@@ -1048,9 +1034,8 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         'unknown'
 
         ```
-        Go BackOpen In Tab
 
-    to\_flat\_dict(**\***, **include\_embedding=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2508)[#](#scikitplot.corpus.CorpusDocument.to_flat_dict "Link to this definition")
+    to\_flat\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2508)
     :   Serialise to a flat dictionary with metadata fields promoted to the
         top level.
 
@@ -1059,7 +1044,7 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         the same key name.
 
         Parameters:
-        :   ****include\_embedding****bool, optional
+        :   **include\_embedding**bool, optional
             :   When `True`, include `embedding` as a list of floats.
                 Default: `False`.
 
@@ -1068,18 +1053,17 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   Flat dict suitable for a single row in a tabular export.
 
         Parameters:
-        :   ****include\_embedding**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   **include\_embedding** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
         Metadata key collisions with core fields are logged as warnings.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create(
         ...     "f.txt", 0, "Hello.", metadata={"custom_key": "v"}
@@ -1089,13 +1073,12 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         'v'
 
         ```
-        Go BackOpen In Tab
 
-    to\_pandas\_row(**\***, **include\_embedding=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2552)[#](#scikitplot.corpus.CorpusDocument.to_pandas_row "Link to this definition")
+    to\_pandas\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2552)
     :   Return a dict formatted for a single row in a `pandas.DataFrame`.
 
         Parameters:
-        :   ****include\_embedding****bool, optional
+        :   **include\_embedding**bool, optional
             :   When `True`, include the embedding as a numpy array (not a
                 list), allowing `pandas` to store it as an object column.
                 Default: `False`.
@@ -1106,14 +1089,13 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
                 present and `include_embedding=True`.
 
         Parameters:
-        :   ****include\_embedding**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   **include\_embedding** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import pandas as pd
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
@@ -1122,13 +1104,12 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         'Hello.'
 
         ```
-        Go BackOpen In Tab
 
-    to\_polars\_row(**\***, **include\_embedding=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L2582)[#](#scikitplot.corpus.CorpusDocument.to_polars_row "Link to this definition")
+    to\_polars\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2582)
     :   Return a dict formatted for a single row in a `polars.DataFrame`.
 
         Parameters:
-        :   ****include\_embedding****bool, optional
+        :   **include\_embedding**bool, optional
             :   When `True`, include the embedding as a list of floats (polars
                 does not accept numpy arrays directly in dict-based construction).
                 Default: `False`.
@@ -1138,14 +1119,13 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
             :   Row dict. Embedding serialised as `list[float]` when present.
 
         Parameters:
-        :   ****include\_embedding**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   **include\_embedding** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import polars as pl
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello.")
@@ -1153,15 +1133,14 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         'Hello.'
 
         ```
-        Go BackOpen In Tab
 
-    tokens: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.tokens "Link to this definition")
+    tokens: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Whitespace-tokenised word list for STRICT / KEYWORD matching.
 
-    url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CorpusDocument.url "Link to this definition")
+    url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Source URL for web-fetched documents.
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_schema.py#L1689)[#](#scikitplot.corpus.CorpusDocument.validate "Link to this definition")
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1689)
     :   Assert that all invariants hold. Raises on the first violation.
 
         Raises:
@@ -1178,15 +1157,14 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Call `validate()` explicitly after constructing a document via the
         dataclass constructor. The [`create`](#scikitplot.corpus.CorpusDocument.create "scikitplot.corpus.CorpusDocument.create") factory calls it
         automatically.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create("f.txt", 0, "Hello world.")
         >>> doc.validate()  # no exception
@@ -1202,27 +1180,24 @@ class scikitplot.corpus.CorpusDocument(**doc\_id**, **input\_path**, **chunk\_in
         ValueError: CorpusDocument.doc_id must be a non-empty string; got ''
 
         ```
-        Go BackOpen In Tab
 
-    property word\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[#](#scikitplot.corpus.CorpusDocument.word_count "Link to this definition")
+    property word\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of whitespace-delimited tokens in [`text`](#scikitplot.corpus.CorpusDocument.text "scikitplot.corpus.CorpusDocument.text").
 
         Returns:
         :   int
             :   Token count; 0 for empty text.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> doc = CorpusDocument.create("f.txt", 0, "One two three.")
         >>> doc.word_count
         3
 
         ```
-        Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_packs_formats_script_thumb.png)
 

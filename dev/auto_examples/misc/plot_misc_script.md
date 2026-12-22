@@ -2,12 +2,12 @@
 > [Go to the end](#sphx-glr-download-auto-examples-misc-plot-misc-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Misc Showcase[#](#misc-showcase "Link to this heading")
+# Misc Showcase
 
 This gallery example demonstrates the
  module.
 
-## Imports[#](#imports "Link to this heading")
+## Imports
 
 ```
 from scikitplot.misc import (
@@ -47,9 +47,9 @@ fig = plot_overlapping_colors()
 
 Tags: [plot-type: barh](../../_tags/plot-type-barh.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.391 seconds)
+**Total running time of the script:** (0 minutes 1.391 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo16.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/misc/plot_misc_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo16.svg)](../../lite/lab/index.html?path=auto_examples/misc/plot_misc_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo17.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/misc/plot_misc_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo17.svg)](../../lite/lab/index.html?path=auto_examples/misc/plot_misc_script.ipynb)
 
 [`Download Jupyter notebook: plot_misc_script.ipynb`](../../_downloads/e71085dfe27337a86e3061926186c620/plot_misc_script.ipynb)
 
@@ -57,7 +57,7 @@ Tags: [plot-type: barh](../../_tags/plot-type-barh.html) [plot-type: text](../..
 
 [`Download zipped: plot_misc_script.zip`](../../_downloads/5dbae822e2c247f22d27eb7ca08b3ac0/plot_misc_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_residuals_distribution_script_thumb.png)
 

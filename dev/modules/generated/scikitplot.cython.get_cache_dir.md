@@ -1,10 +1,10 @@
-# get\_cache\_dir[#](#get-cache-dir "Link to this heading")
+# get\_cache\_dir
 
-scikitplot.cython.get\_cache\_dir(**cache\_dir=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_public.py#L289)[#](#scikitplot.cython.get_cache_dir "Link to this definition")
+scikitplot.cython.get\_cache\_dir(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L289)
 :   Resolve (and create) the cache root directory.
 
     Parameters:
-    :   ****cache\_dir****str or pathlib.Path or None, default=None
+    :   **cache\_dir**str or pathlib.Path or None, default=None
         :   Cache root directory override. If None, uses environment override or a
             default cache location.
 
@@ -13,12 +13,12 @@ scikitplot.cython.get\_cache\_dir(**cache\_dir=None**)[[source]](https://github.
         :   Cache root directory.
 
     Parameters:
-    :   ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

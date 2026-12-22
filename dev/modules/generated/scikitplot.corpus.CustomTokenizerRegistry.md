@@ -1,6 +1,6 @@
-# CustomTokenizerRegistry[#](#customtokenizerregistry "Link to this heading")
+# CustomTokenizerRegistry
 
-class scikitplot.corpus.CustomTokenizerRegistry(**kind**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L642)[#](#scikitplot.corpus.CustomTokenizerRegistry "Link to this definition")
+class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L642)
 :   Thread-safe module-level registry for named custom components.
 
     Each registry holds a `dict[str, Protocol]` accessible via module-level
@@ -15,23 +15,23 @@ class scikitplot.corpus.CustomTokenizerRegistry(**kind**)[[source]](https://gith
         :   [`get`](#scikitplot.corpus.CustomTokenizerRegistry.get "scikitplot.corpus.CustomTokenizerRegistry.get") raises `KeyError` when the name is not registered.
 
     Parameters:
-    :   ****kind**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **kind** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
-    ****User note:**** Register all custom components at application startup, before
+    **User note:** Register all custom components at application startup, before
     spawning worker threads, to avoid any lock contention in hot paths.
 
-    ****Developer note:**** [`threading.RLock`](https://docs.python.org/3/library/threading.html#threading.RLock "(in Python v3.15)") (reentrant) is used instead of
+    **Developer note:** [`threading.RLock`](https://docs.python.org/3/library/threading.html#threading.RLock "(in Python v3.15)") (reentrant) is used instead of
     [`threading.Lock`](https://docs.python.org/3/library/threading.html#threading.Lock "(in Python v3.15)") so that the same thread can call `register` from
     within a `get` callback without deadlocking. This is safe on CPython,
     PyPy, and GraalPy.
 
-    get(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L714)[#](#scikitplot.corpus.CustomTokenizerRegistry.get "Link to this definition")
-    :   Retrieve the component registered under **name**.
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L714)
+    :   Retrieve the component registered under *name*.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   Registry key.
 
         Returns:
@@ -40,15 +40,15 @@ class scikitplot.corpus.CustomTokenizerRegistry(**kind**)[[source]](https://gith
 
         Raises:
         :   KeyError
-            :   If **name** has not been registered.
+            :   If *name* has not been registered.
 
         Parameters:
-        :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+        :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L741)[#](#scikitplot.corpus.CustomTokenizerRegistry.names "Link to this definition")
+    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L741)
     :   Return all registered names.
 
         Returns:
@@ -58,26 +58,26 @@ class scikitplot.corpus.CustomTokenizerRegistry(**kind**)[[source]](https://gith
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    register(**name**, **instance**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L673)[#](#scikitplot.corpus.CustomTokenizerRegistry.register "Link to this definition")
-    :   Register **instance** under **name**.
+    register(*name*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L673)
+    :   Register *instance* under *name*.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   Registry key. Must be a non-empty string.
 
-            ****instance****object
+            **instance**object
             :   The component instance to register.
 
         Raises:
         :   TypeError
-            :   If **name** is not a str.
+            :   If *name* is not a str.
 
             ValueError
-            :   If **name** is empty.
+            :   If *name* is empty.
 
         Parameters:
-        :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****instance**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **instance** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   None

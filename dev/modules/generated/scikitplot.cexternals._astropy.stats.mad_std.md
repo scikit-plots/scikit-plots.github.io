@@ -1,6 +1,6 @@
-# mad\_std[#](#mad-std "Link to this heading")
+# mad\_std
 
-scikitplot.cexternals.\_astropy.stats.mad\_std(**data**, **axis=None**, **func=None**, **ignore\_nan=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L892)[#](#scikitplot.cexternals._astropy.stats.mad_std "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.mad\_std(*data*, *axis=None*, *func=None*, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L892)
 :   Calculate a robust standard deviation using the [median absolute deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation).
 
     The standard deviation estimator is given by:
@@ -12,35 +12,35 @@ scikitplot.cexternals.\_astropy.stats.mad\_std(**data**, **axis=None**, **func=N
     distribution function evaluated at probability \(P = 3/4\).
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   Data array or object that can be converted to an array.
 
-        ****axis****None, int, or tuple of int, optional
+        **axis**None, int, or tuple of int, optional
         :   The axis or axes along which the robust standard deviations are
             computed. The default (`None`) is to compute the robust
             standard deviation of the flattened array.
 
-        ****func****callable, optional
+        **func**callable, optional
         :   The function used to compute the median. Defaults to `numpy.ma.median`
             for masked arrays, otherwise to `numpy.median`.
 
-        ****ignore\_nan****bool, optional
+        **ignore\_nan**bool, optional
         :   Ignore NaN values (treat them as if they are not in the array) when
             computing the median. This will use `numpy.ma.median` if `axis` is
             specified, or `numpy.nanmedian` if `axis=None` and numpy’s version is
             >1.10 because nanmedian is slightly faster in this case.
 
     Returns:
-    :   ****mad\_std****float or `~numpy.ndarray`
+    :   **mad\_std**float or `~numpy.ndarray`
         :   The robust standard deviation of the input data. If `axis` is
             `None` then a scalar will be returned, otherwise a
             `~numpy.ndarray` will be returned.
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** **...****]** **|** **None**)
-        * ****func**** (**Callable** **|** **None**)
-        * ****ignore\_nan**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *...**]* *|* *None*)
+        * **func** (*Callable* *|* *None*)
+        * **ignore\_nan** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
@@ -48,9 +48,8 @@ scikitplot.cexternals.\_astropy.stats.mad\_std(**data**, **axis=None**, **func=N
     > **See also**
     > [`biweight_midvariance`](scikitplot.cexternals._astropy.stats.biweight_midvariance.html#scikitplot.cexternals._astropy.stats.biweight_midvariance "scikitplot.cexternals._astropy.stats.biweight_midvariance"), [`biweight_midcovariance`](scikitplot.cexternals._astropy.stats.biweight_midcovariance.html#scikitplot.cexternals._astropy.stats.biweight_midcovariance "scikitplot.cexternals._astropy.stats.biweight_midcovariance"), [`median_absolute_deviation`](scikitplot.cexternals._astropy.stats.median_absolute_deviation.html#scikitplot.cexternals._astropy.stats.median_absolute_deviation "scikitplot.cexternals._astropy.stats.median_absolute_deviation")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from astropy.stats import mad_std
@@ -60,4 +59,3 @@ scikitplot.cexternals.\_astropy.stats.mad\_std(**data**, **axis=None**, **func=N
     1.984147963351707
 
     ```
-    Go BackOpen In Tab

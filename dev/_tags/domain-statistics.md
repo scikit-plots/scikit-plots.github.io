@@ -1,4 +1,4 @@
-# My tags: domain: statistics[#](#my-tags-domain-statistics "Link to this heading")
+# My tags: domain: statistics
 
 With this tag
 

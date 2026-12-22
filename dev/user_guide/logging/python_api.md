@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 The public facade re-exports common stdlib logging types/constants together with
 Scikit-Plots helpers.

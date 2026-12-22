@@ -1,4 +1,4 @@
-# Data semantics and styling[#](#data-semantics-and-styling "Link to this heading")
+# Data semantics and styling
 
 These functions deliberately accept seaborn-style arguments, but the wrapper
 owns model-specific preprocessing before delegating to plotting machinery.

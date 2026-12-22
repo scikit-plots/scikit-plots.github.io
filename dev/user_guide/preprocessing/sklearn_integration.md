@@ -1,4 +1,4 @@
-# Scikit-learn integration[#](#scikit-learn-integration "Link to this heading")
+# Scikit-learn integration
 
 Both encoders follow estimator conventions closely enough to participate in
 pipeline-style workflows. Keep the encoder inside the fitted preprocessing

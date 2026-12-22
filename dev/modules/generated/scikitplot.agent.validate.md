@@ -1,13 +1,13 @@
-# validate[#](#validate "Link to this heading")
+# validate
 
-scikitplot.agent.validate(**schema**, **instance**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/agent/_schema.py#L248)[#](#scikitplot.agent.validate "Link to this definition")
+scikitplot.agent.validate(*schema*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_schema.py#L248)
 :   Return the reasons `instance` does not match `schema`.
 
     Parameters:
-    :   ****schema****mapping
+    :   **schema**mapping
         :   A schema accepted by [`check_schema`](scikitplot.agent.check_schema.html#scikitplot.agent.check_schema "scikitplot.agent.check_schema").
 
-        ****instance****object
+        **instance**object
         :   A plain JSON value.
 
     Returns:
@@ -17,15 +17,14 @@ scikitplot.agent.validate(**schema**, **instance**)[[source]](https://github.com
             `MAX_REPORTED` are listed, then how many more there were.
 
     Parameters:
-    :   * ****schema**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****instance**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **schema** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **instance** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
     :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.agent._schema import validate
     >>> schema = {
@@ -40,4 +39,3 @@ scikitplot.agent.validate(**schema**, **instance**)[[source]](https://github.com
     ['/k: 0 is less than the minimum 1', "/: property 'x' is not allowed"]
 
     ```
-    Go BackOpen In Tab

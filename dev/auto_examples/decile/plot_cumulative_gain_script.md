@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decile-plot-cumulative-gain-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_cumulative\_gain with examples[#](#plot-cumulative-gain-with-examples "Link to this heading")
+# plot\_cumulative\_gain with examples
 
 An example showing the [`plot_cumulative_gain`](../../modules/generated/scikitplot.decile.kds.plot_cumulative_gain.html#scikitplot.decile.kds.plot_cumulative_gain "scikitplot.decile.kds.plot_cumulative_gain") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -55,7 +55,7 @@ ax = sp.kds.plot_cumulative_gain(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 2.165 seconds)
+**Total running time of the script:** (0 minutes 2.165 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_cumulative_gain_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_cumulative_gain_script.ipynb)
 
@@ -65,7 +65,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_cumulative_gain_script.zip`](../../_downloads/52d917888fe1e58549978ca7db0431a7/plot_cumulative_gain_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_ks_statistic_script_thumb.png)
 

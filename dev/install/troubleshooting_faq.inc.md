@@ -1,6 +1,6 @@
-# Troubleshooting[#](#troubleshooting "Link to this heading")
+# Troubleshooting
 
-## `Illegal instruction` on import, and the CPU a build needs[#](#illegal-instruction-on-import-and-the-cpu-a-build-needs "Link to this heading")
+## `Illegal instruction` on import, and the CPU a build needs
 
 A Python process (or a notebook kernel) that ends with `Illegal
 instruction` (`SIGILL`, return code `-4` in Python, `132` in a shell)
@@ -10,14 +10,14 @@ the CPU instructions.
 
 What each build needs:
 
-* ****Wheels**** need what NumPy’s own wheels need: on x86\_64 the
+* **Wheels** need what NumPy’s own wheels need: on x86\_64 the
   `x86-64-v2` level (SSE4.2 and POPCNT, every CPU since about 2009), on
   aarch64 ASIMD, on ppc64le VSX2. Older releases were compiled with
   `-march=native` and could need the build machine’s AVX-512; upgrade, or
   build from source.
-* ****A source build**** compiles for the same baseline by default, so it can be
+* **A source build** compiles for the same baseline by default, so it can be
   copied to another machine (a Docker image, a cluster node).
-* ****The fastest local build**** uses every feature of the machine that builds
+* **The fastest local build** uses every feature of the machine that builds
   it. It must only run on that machine, or on one with the same CPU:
 
   ```
@@ -26,7 +26,7 @@ What each build needs:
   pip install . -Csetup-args=-Dc_args=-march=native -Csetup-args=-Dcpp_args=-march=native
 
   ```
-* ****A known fleet**** of machines can share a fixed level, for example
+* **A known fleet** of machines can share a fixed level, for example
   x86-64-v3 (AVX2, FMA; Intel Haswell, AMD Zen and newer):
 
   ```
@@ -47,7 +47,7 @@ OPENBLAS_CORETYPE=Nehalem qemu-x86_64 -cpu Nehalem "$(which python)" \
 
 ```
 
-## Obtaining Matplotlib version[#](#obtaining-matplotlib-version "Link to this heading")
+## Obtaining Matplotlib version
 
 To find out your Matplotlib version number, import it and print the
 `__version__` attribute:
@@ -59,7 +59,7 @@ To find out your Matplotlib version number, import it and print the
 
 ```
 
-## `matplotlib` install location[#](#matplotlib-install-location "Link to this heading")
+## `matplotlib` install location
 
 You can find what directory Matplotlib is installed in by importing it
 and printing the `__file__` attribute:
@@ -71,12 +71,12 @@ and printing the `__file__` attribute:
 
 ```
 
-## `matplotlib` configuration and cache directory locations[#](#matplotlib-configuration-and-cache-directory-locations "Link to this heading")
+## `matplotlib` configuration and cache directory locations
 
 Each user has a Matplotlib configuration directory which may contain a
-[matplotlibrc](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") file. To
+[matplotlibrc](https://matplotlib.org/devdocs/users/explain/customizing.html#customizing-with-matplotlibrc-files "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") file. To
 locate your `matplotlib/` configuration directory, use
-[`matplotlib.get_configdir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_configdir "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"):
+[`matplotlib.get_configdir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_configdir "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"):
 
 ```
 >>> import matplotlib as mpl
@@ -90,7 +90,7 @@ On Unix-like systems, this directory is generally located in your
 
 In addition, users have a cache directory. On Unix-like systems, this is
 separate from the configuration directory by default. To locate your
-`.cache/` directory, use [`matplotlib.get_cachedir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_cachedir "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"):
+`.cache/` directory, use [`matplotlib.get_cachedir`](https://matplotlib.org/devdocs/api/matplotlib_configuration_api.html#matplotlib.get_cachedir "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"):
 
 ```
 >>> import matplotlib as mpl
@@ -115,6 +115,6 @@ directory by default:
 If you would like to use a different configuration directory, you can
 do so by specifying the location in your [`MPLCONFIGDIR`](environment_variables_faq.html#envvar-MPLCONFIGDIR)
 environment variable – see
-[Setting environment variables in Linux and macOS](https://matplotlib.org/devdocs/install/environment_variables_faq.html#setting-linux-macos-environment-variables "(in Matplotlib v3.12.0.dev1011+gc33d6e544)"). Note that
+[Setting environment variables in Linux and macOS](https://matplotlib.org/devdocs/install/environment_variables_faq.html#setting-linux-macos-environment-variables "(in Matplotlib v3.12.0.dev1094+gf0f561f78)"). Note that
 [`MPLCONFIGDIR`](environment_variables_faq.html#envvar-MPLCONFIGDIR) sets the location of both the configuration
 directory and the cache directory.

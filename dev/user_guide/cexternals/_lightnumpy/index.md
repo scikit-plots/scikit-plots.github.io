@@ -1,4 +1,4 @@
-# LightNumPy (experimental)[#](#lightnumpy-experimental "Link to this heading")
+# LightNumPy (experimental)
 
 A lightweight version of NumPy or Cupy (or similar functionality).
 See [`_numcpp`](../../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals._numcpp "scikitplot.cexternals._numcpp") and [`nc`](../../../apis/scikitplot.nc.html#module-scikitplot.nc "scikitplot.nc").

@@ -1,6 +1,6 @@
-# Deployment and operations[#](#deployment-and-operations "Link to this heading")
+# Deployment and operations
 
-## Local stdio[#](#local-stdio "Link to this heading")
+## Local stdio
 
 The default CLI transport is suitable for a local MCP client that launches the
 server as a subprocess:
@@ -13,7 +13,7 @@ python -m scikitplot.mcp
 In this mode the process waits for an MCP client on standard input/output. Use
 `--self-test` when you only want to validate corpus/retrieval behavior.
 
-## Local HTTP[#](#local-http "Link to this heading")
+## Local HTTP
 
 Use Streamable HTTP when a local service needs an HTTP endpoint:
 
@@ -28,7 +28,7 @@ endpoint; `--self-test` is the stronger retrieval/corpus check. A healthy HTTP
 route does not prove that the intended corpus is loaded or that search quality is
 correct.
 
-## Docker[#](#docker "Link to this heading")
+## Docker
 
 `--docker` selects container-oriented defaults. For local development, publish
 the container port only on host loopback when possible:
@@ -38,11 +38,11 @@ docker run --rm -p 127.0.0.1:8000:8000 scikitplot-mcp:latest
 
 ```
 
-The Docker profile does ****not**** provide authentication, authorization, TLS,
+The Docker profile does **not** provide authentication, authorization, TLS,
 firewall policy, or per-user quotas. For production images install a built wheel
 in a clean runtime stage rather than relying on an editable source-tree install.
 
-## Remote/team clients[#](#remote-team-clients "Link to this heading")
+## Remote/team clients
 
 Treat remote MCP like any other network service:
 
@@ -66,7 +66,7 @@ process. The CLI refuses an ordinary unauthenticated non-local bind unless the
 operator makes that choice explicitly; that override is not a substitute for a
 production security layer.
 
-## Operational controls[#](#operational-controls "Link to this heading")
+## Operational controls
 
 Common controls include host/port/path, health path, maximum concurrency,
 request-body limits, stateful HTTP, and log level. Keep those deployment controls

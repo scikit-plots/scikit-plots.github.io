@@ -1,4 +1,4 @@
-# My tags: model-workflow: lean[#](#my-tags-model-workflow-lean "Link to this heading")
+# My tags: model-workflow: lean
 
 With this tag
 

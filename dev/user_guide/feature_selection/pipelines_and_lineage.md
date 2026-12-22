@@ -1,6 +1,6 @@
-# Pipelines and lineage[#](#pipelines-and-lineage "Link to this heading")
+# Pipelines and lineage
 
-## Route columns by what they are[#](#route-columns-by-what-they-are "Link to this heading")
+## Route columns by what they are
 
 [`FeatureColumnSelector`](../../modules/generated/scikitplot.feature_selection.FeatureColumnSelector.html#scikitplot.feature_selection.FeatureColumnSelector "scikitplot.feature_selection.FeatureColumnSelector") is a `ColumnTransformer` column selector. It
 profiles the frame it is given at fit time, which inside cross-validation is
@@ -37,7 +37,7 @@ training schema inside the pipeline, and [`FeatureRenamer`](../../modules/genera
 rename plan (mapping, list, callable or `"col-{index}"` template) frozen at
 fit time.
 
-## Trace what happened[#](#trace-what-happened "Link to this heading")
+## Trace what happened
 
 ```
 from scikitplot.feature_selection import trace_pipeline
@@ -70,7 +70,7 @@ if it also has `transform`; pass `trace_final=True` to trace it. Give your own t
 a `get_feature_lineage(input_features)` method returning a
 [`FeatureMapping`](../../modules/generated/scikitplot.feature_selection.FeatureMapping.html#scikitplot.feature_selection.FeatureMapping "scikitplot.feature_selection.FeatureMapping") to make it exact.
 
-## Importances per raw column[#](#importances-per-raw-column "Link to this heading")
+## Importances per raw column
 
 ```
 import numpy as np

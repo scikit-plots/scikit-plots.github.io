@@ -1,22 +1,22 @@
-# MongolianStrategy[#](#mongolianstrategy "Link to this heading")
+# MongolianStrategy
 
-class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L1281)[#](#scikitplot.corpus.MongolianStrategy "Link to this definition")
+class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1281)
 :   Traditional Mongolian segmentation strategy.
 
     Traditional Mongolian is stored left-to-right and rendered top-to-bottom.
     Word boundaries are marked by Unicode whitespace.
 
     Parameters:
-    :   ****(none)****
+    :   **(none)**
 
-    segment(**span**, **config**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L1292)[#](#scikitplot.corpus.MongolianStrategy.segment "Link to this definition")
-    :   Segment Mongolian **span** by whitespace.
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1292)
+    :   Segment Mongolian *span* by whitespace.
 
         Parameters:
-        :   ****span****ScriptSpan
+        :   **span**ScriptSpan
             :   Mongolian script span.
 
-            ****config****WritingSystemAdapterConfig
+            **config**WritingSystemAdapterConfig
             :   Adapter configuration.
 
         Returns:
@@ -24,8 +24,8 @@ class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-pl
             :   Word chunks (whitespace-delimited).
 
         Parameters:
-        :   * ****span**** ([**ScriptSpan**](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
-            * ****config**** ([**WritingSystemAdapterConfig**](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
+        :   * **span** ([*ScriptSpan*](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
+            * **config** ([*WritingSystemAdapterConfig*](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]

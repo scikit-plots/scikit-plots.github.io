@@ -1,4 +1,4 @@
-# Misc[#](#misc "Link to this heading")
+# Misc
 
 Examples related to the `misc` submodule.
 

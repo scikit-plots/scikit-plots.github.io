@@ -1,9 +1,9 @@
-# ConfigConflictError[#](#configconflicterror "Link to this heading")
+# ConfigConflictError
 
-exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_plan.py#L141)[#](#scikitplot.corpus.ConfigConflictError "Link to this definition")
+exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L141)
 :   Raised when one domain is configured twice without an explicit intent.
 
-    Notes
+    **Notes**
 
     A subclass of [`ValueError`](https://docs.python.org/3/builtins/exceptions.html#ValueError "(in Python v3.15)") so existing handlers still catch it, while
     callers can react specifically to a configuration conflict.

@@ -1,10 +1,10 @@
-# get\_workflow\_path[#](#get-workflow-path "Link to this heading")
+# get\_workflow\_path
 
-scikitplot.cython.get\_workflow\_path(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L827)[#](#scikitplot.cython.get_workflow_path "Link to this definition")
+scikitplot.cython.get\_workflow\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L827)
 :   Resolve a workflow name to its on-disk folder path.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Workflow folder name.
 
     Returns:
@@ -16,7 +16,7 @@ scikitplot.cython.get\_workflow\_path(**name**)[[source]](https://github.com/sci
         :   If the workflow does not exist.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")

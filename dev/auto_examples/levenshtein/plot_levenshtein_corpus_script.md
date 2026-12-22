@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-levenshtein-plot-levenshtein-corpus-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Use Levenshtein with Corpus[#](#use-levenshtein-with-corpus "Link to this heading")
+# Use Levenshtein with Corpus
 
 Rank Corpus documents by edit distance. Corpus owns the adapter,
 [`scikitplot.corpus.make_levenshtein_ranker`](../../modules/generated/scikitplot.corpus.make_levenshtein_ranker.html#scikitplot.corpus.make_levenshtein_ranker "scikitplot.corpus.make_levenshtein_ranker"), so the Levenshtein facade
@@ -44,9 +44,9 @@ for hit in hits:
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_corpus_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_corpus_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo14.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_corpus_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo14.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_corpus_script.ipynb)
 
 [`Download Jupyter notebook: plot_levenshtein_corpus_script.ipynb`](../../_downloads/70a048893ca8b85d7a307cf7428709e6/plot_levenshtein_corpus_script.ipynb)
 
@@ -54,7 +54,7 @@ for hit in hits:
 
 [`Download zipped: plot_levenshtein_corpus_script.zip`](../../_downloads/f0c6e6846211da16c82ac09cf9a233f3/plot_levenshtein_corpus_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_levenshtein_script_thumb.png)
 

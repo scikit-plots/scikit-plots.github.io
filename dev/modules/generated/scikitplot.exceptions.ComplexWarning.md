@@ -1,6 +1,6 @@
-# ComplexWarning[#](#complexwarning "Link to this heading")
+# ComplexWarning
 
-exception scikitplot.exceptions.ComplexWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L125)[#](#scikitplot.exceptions.ComplexWarning "Link to this definition")
+exception scikitplot.exceptions.ComplexWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L125)
 :   The warning raised when casting a complex dtype to a real dtype.
 
     As implemented, casting a complex number to a real discards its imaginary

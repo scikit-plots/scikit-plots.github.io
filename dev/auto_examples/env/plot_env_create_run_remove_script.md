@@ -2,10 +2,10 @@
 > [Go to the end](#sphx-glr-download-auto-examples-env-plot-env-create-run-remove-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build, Use and Remove an Environment, Idempotently[#](#build-use-and-remove-an-environment-idempotently "Link to this heading")
+# Build, Use and Remove an Environment, Idempotently
 
 `create` runs exactly the plan you would have seen with `plan`, then
-writes a **receipt** into the environment. Run it again with the same request
+writes a *receipt* into the environment. Run it again with the same request
 and nothing happens. This example builds a real `venv` environment from
 the standard library (no network), and shows the whole life cycle:
 
@@ -20,7 +20,7 @@ the standard library (no network), and shows the whole life cycle:
 
 ```
 
-## A temporary home[#](#a-temporary-home "Link to this heading")
+## A temporary home
 
 ```
 import json
@@ -47,7 +47,7 @@ def show(text):
 
 ```
 
-## Create[#](#create "Link to this heading")
+## Create
 
 ```
 $ scikitplot env create -p <tmp>/demo --backend venv --verify-import json \
@@ -93,7 +93,7 @@ plan.finished
 
 ```
 
-## Create again: nothing to do[#](#create-again-nothing-to-do "Link to this heading")
+## Create again: nothing to do
 
 The receipt records what the environment contains (packages, sources and
 their hashes, Python, backend). The same request finds it up to date and
@@ -124,7 +124,7 @@ up to date: True
 
 ```
 
-## Run a command inside it[#](#run-a-command-inside-it "Link to this heading")
+## Run a command inside it
 
 ```
 $ scikitplot env run -p <tmp>/demo -- python -c "import sys; print(sys.prefix)"
@@ -155,7 +155,7 @@ sys.prefix inside: <tmp>/demo
 
 ```
 
-## Remove it: an explicit approval[#](#remove-it-an-explicit-approval "Link to this heading")
+## Remove it: an explicit approval
 
 Deleting a directory is never implied. Without approval `remove` refuses
 before touching anything, and says how to approve:
@@ -197,7 +197,7 @@ removed: True | still there: False
 
 Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html)
 
-****Total running time of the script:**** (0 minutes 3.170 seconds)
+**Total running time of the script:** (0 minutes 3.170 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo9.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/env/plot_env_create_run_remove_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo9.svg)](../../lite/lab/index.html?path=auto_examples/env/plot_env_create_run_remove_script.ipynb)
 
@@ -207,7 +207,7 @@ Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: tex
 
 [`Download zipped: plot_env_create_run_remove_script.zip`](../../_downloads/24ca640323cf5efc920f4ffd6e996617/plot_env_create_run_remove_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_env_plan_script_thumb.png)
 

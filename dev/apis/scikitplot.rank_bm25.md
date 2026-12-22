@@ -1,4 +1,4 @@
-# scikitplot.rank\_bm25[#](#module-scikitplot.rank_bm25 "Link to this heading")
+# scikitplot.rank\_bm25
 
 Various BM25 algorithms for document ranking.
 
@@ -20,9 +20,7 @@ The algorithms implemented are:
 > **See also**
 > * [dorianbrown/rank\_bm25](https://github.com/dorianbrown/rank_bm25)
 
-Examples
-
-Try it in your browser!
+**Examples**
 
 Build an index over tokenised documents:
 
@@ -89,11 +87,10 @@ from the collection:
 ['b']
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [BM25 lexical ranking](../user_guide/rank_bm25/index.html#id1) section for further details.
+**User guide.** See the [BM25 lexical ranking](../user_guide/rank_bm25/index.html#id1) section for further details.
 
-## Identities for a lexical build[#](#rank-bm25-ref-identities-for-a-lexical-build "Link to this heading")
+## Identities for a lexical build
 
 |  |  |
 | --- | --- |
@@ -102,7 +99,7 @@ Go BackOpen In Tab
 | [`Recipe`](../modules/generated/scikitplot.rank_bm25.Recipe.html#scikitplot.rank_bm25.Recipe "scikitplot.rank_bm25.Recipe") | A named, versioned scoring formula. |
 | [`lexical_identity`](../modules/generated/scikitplot.rank_bm25.lexical_identity.html#scikitplot.rank_bm25.lexical_identity "scikitplot.rank_bm25.lexical_identity") | Return the identity of a lexical build. |
 
-## BM25 Variations[#](#bm25-variations "Link to this heading")
+## BM25 Variations
 
 |  |  |
 | --- | --- |
@@ -117,14 +114,14 @@ Go BackOpen In Tab
 | [`BM25NonNegIdf`](../modules/generated/scikitplot.rank_bm25.BM25NonNegIdf.html#scikitplot.rank_bm25.BM25NonNegIdf "scikitplot.rank_bm25.BM25NonNegIdf") |  |
 | [`BM25SmoothIdf`](../modules/generated/scikitplot.rank_bm25.BM25SmoothIdf.html#scikitplot.rank_bm25.BM25SmoothIdf "scikitplot.rank_bm25.BM25SmoothIdf") |  |
 
-## Score calibration[#](#score-calibration "Link to this heading")
+## Score calibration
 
 |  |  |
 | --- | --- |
 | [`CALIBRATION_METHODS`](../modules/generated/scikitplot.rank_bm25.CALIBRATION_METHODS.html#scikitplot.rank_bm25.CALIBRATION_METHODS "scikitplot.rank_bm25.CALIBRATION_METHODS") | Built-in immutable sequence. |
 | [`ScoreCalibrator`](../modules/generated/scikitplot.rank_bm25.ScoreCalibrator.html#scikitplot.rank_bm25.ScoreCalibrator "scikitplot.rank_bm25.ScoreCalibrator") | Monotone map from BM25 scores to probabilities of relevance. |
 
-## Validation[#](#validation "Link to this heading")
+## Validation
 
 |  |  |
 | --- | --- |

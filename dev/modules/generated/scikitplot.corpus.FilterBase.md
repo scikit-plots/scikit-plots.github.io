@@ -1,6 +1,6 @@
-# FilterBase[#](#filterbase "Link to this heading")
+# FilterBase
 
-class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L663)[#](#scikitplot.corpus.FilterBase "Link to this definition")
+class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L663)
 :   Abstract base class for corpus document filters.
 
     A filter receives a fully-constructed [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
@@ -21,14 +21,12 @@ class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/sci
     `scikitplot.corpus._filters.SectionFilter`
     :   Filter by SectionType membership.
 
-    Notes
+    **Notes**
 
-    Filters must be ****side-effect free**** — calling `include()` must not
+    Filters must be **side-effect free** — calling `include()` must not
     modify the document or any shared state.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Implementing a length filter:
 
@@ -41,13 +39,12 @@ class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/sci
     ...         return len(doc.text) >= self.min_chars
 
     ```
-    Go BackOpen In Tab
 
-    abstractmethod include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L698)[#](#scikitplot.corpus.FilterBase.include "Link to this definition")
+    abstractmethod include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L698)
     :   Return `True` if `doc` should be included in the corpus.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
             :   Document to evaluate. Must be a valid, validated instance.
 
         Returns:
@@ -55,19 +52,19 @@ class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/sci
             :   `True` to include; `False` to discard.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-        Notes
+        **Notes**
 
         Must never raise for a valid `CorpusDocument`. Unexpected input\_path
         should return `False` defensively rather than raising, unless the
         error indicates a programming error (e.g. `None` passed instead of
         a document).
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_hamlet_custom_components_script_thumb.png)
 

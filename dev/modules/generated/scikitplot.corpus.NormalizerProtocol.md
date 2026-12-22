@@ -1,13 +1,13 @@
-# NormalizerProtocol[#](#normalizerprotocol "Link to this heading")
+# NormalizerProtocol
 
-class scikitplot.corpus.NormalizerProtocol(**\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_types.py#L835)[#](#scikitplot.corpus.NormalizerProtocol "Link to this definition")
+class scikitplot.corpus.NormalizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L835)
 :   Structural interface every text normaliser must satisfy.
 
-    normalize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_types.py#L839)[#](#scikitplot.corpus.NormalizerProtocol.normalize "Link to this definition")
-    :   Apply normalisation to **text**.
+    normalize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L839)
+    :   Apply normalisation to *text*.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw input text.
 
         Returns:
@@ -15,16 +15,16 @@ class scikitplot.corpus.NormalizerProtocol(**\*args**, **\*\*kwargs**)[[source]]
             :   Normalised text.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    normalize\_batch(**texts**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_types.py#L854)[#](#scikitplot.corpus.NormalizerProtocol.normalize_batch "Link to this definition")
+    normalize\_batch(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L854)
     :   Apply normalisation to a list of texts.
 
         Parameters:
-        :   ****texts****list[str]
+        :   **texts**list[str]
             :   Input texts.
 
         Returns:
@@ -32,7 +32,7 @@ class scikitplot.corpus.NormalizerProtocol(**\*args**, **\*\*kwargs**)[[source]]
             :   Normalised texts.
 
         Parameters:
-        :   ****texts**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   **texts** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

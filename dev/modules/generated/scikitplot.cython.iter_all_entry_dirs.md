@@ -1,10 +1,10 @@
-# iter\_all\_entry\_dirs[#](#iter-all-entry-dirs "Link to this heading")
+# iter\_all\_entry\_dirs
 
-scikitplot.cython.iter\_all\_entry\_dirs(**cache\_root**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_cache.py#L537)[#](#scikitplot.cython.iter_all_entry_dirs "Link to this definition")
+scikitplot.cython.iter\_all\_entry\_dirs(*cache\_root*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L537)
 :   Return all cache entry directories whose name is a valid cache key.
 
     Parameters:
-    :   ****cache\_root****str or pathlib.Path or None
+    :   **cache\_root**str or pathlib.Path or None
         :   Cache root.
 
     Returns:
@@ -12,12 +12,12 @@ scikitplot.cython.iter\_all\_entry\_dirs(**cache\_root**)[[source]](https://gith
         :   Entry directory paths, sorted by name for deterministic ordering.
 
     Parameters:
-    :   ****cache\_root**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   **cache\_root** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     A `list` is returned rather than a generator so that callers can iterate
     the result multiple times safely (e.g., once for stats and once for GC).

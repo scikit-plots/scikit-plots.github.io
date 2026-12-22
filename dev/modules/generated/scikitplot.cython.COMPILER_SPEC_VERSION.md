@@ -1,6 +1,6 @@
-# COMPILER\_SPEC\_VERSION[#](#compiler-spec-version "Link to this heading")
+# COMPILER\_SPEC\_VERSION
 
-scikitplot.cython.COMPILER\_SPEC\_VERSION = 1[#](#scikitplot.cython.COMPILER_SPEC_VERSION "Link to this definition")
+scikitplot.cython.COMPILER\_SPEC\_VERSION = 1
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

@@ -1,17 +1,17 @@
-# require\_count[#](#require-count "Link to this heading")
+# require\_count
 
-scikitplot.rank\_bm25.require\_count(**value**, **\***, **maximum=None**, **name='count'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_validation.py#L132)[#](#scikitplot.rank_bm25.require_count "Link to this definition")
+scikitplot.rank\_bm25.require\_count(*value*, *\**, *maximum=None*, *name='count'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_validation.py#L132)
 :   Return `value` as a non-negative count within its declared maximum.
 
     Parameters:
-    :   ****value****object
+    :   **value**object
         :   Candidate count.
 
-        ****maximum****int or None, optional
+        **maximum**int or None, optional
         :   Declared ceiling. `None` means the caller declares no ceiling, which
             is not the same as a ceiling of zero.
 
-        ****name****str, optional
+        **name**str, optional
         :   Parameter name as the calling function spells it.
 
     Returns:
@@ -26,16 +26,15 @@ scikitplot.rank\_bm25.require\_count(**value**, **\***, **maximum=None**, **name
         :   If the count is negative, or above `maximum`.
 
     Parameters:
-    :   * ****value**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****maximum**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **maximum** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> require_count(5, maximum=20)
     5
@@ -45,4 +44,3 @@ scikitplot.rank\_bm25.require\_count(**value**, **\***, **maximum=None**, **name
     ValueError: count -1 must be zero or greater.
 
     ```
-    Go BackOpen In Tab

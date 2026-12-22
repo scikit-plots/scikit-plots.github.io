@@ -1,6 +1,6 @@
-# PybindCompiler[#](#pybindcompiler "Link to this heading")
+# PybindCompiler
 
-class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L965)[#](#scikitplot.cython.PybindCompiler "Link to this definition")
+class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L965)
 :   Built-in custom compiler: pybind11-only projects.
 
     This compiler wraps the standard Cython+setuptools pipeline but
@@ -8,12 +8,12 @@ class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots
     `language="c++"`.
 
     Attributes:
-    :   ****name****str
+    :   **name**str
         :   Always `"custom_pybind11"`.
 
-    Notes
+    **Notes**
 
-    ****Master user note****: register and use this compiler when building
+    **Master user note**: register and use this compiler when building
     pybind11 extension modules without Cython `.pyx` files. You write
     standard C++ with pybind11 macros; this compiler handles the rest:
 
@@ -27,9 +27,8 @@ class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots
     The compiler requires `pybind11` to be importable. Check with
     [`pybind11_only_prereqs`](scikitplot.cython.pybind11_only_prereqs.html#scikitplot.cython.pybind11_only_prereqs "scikitplot.cython.pybind11_only_prereqs").
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> pc = PybindCompiler()
     >>> pc.name
@@ -38,31 +37,30 @@ class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots
     True
 
     ```
-    Go BackOpen In Tab
 
-    \_\_call\_\_(**source**, **\***, **build\_dir**, **module\_name**, **include\_dirs=None**, **extra\_compile\_args=None**, **extra\_link\_args=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L1012)[#](#scikitplot.cython.PybindCompiler.__call__ "Link to this definition")
+    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1012)
     :   Compile a pybind11 C++ extension from source text.
 
         Parameters:
-        :   ****source****str
+        :   **source**str
             :   C++ source code with pybind11 bindings.
 
-            ****build\_dir****pathlib.Path
+            **build\_dir**pathlib.Path
             :   Output directory.
 
-            ****module\_name****str
+            **module\_name**str
             :   Python module name for the compiled extension.
 
-            ****include\_dirs****sequence of path-like or None
+            **include\_dirs**sequence of path-like or None
             :   Additional include directories (pybind11 headers added automatically).
 
-            ****extra\_compile\_args****sequence of str or None
+            **extra\_compile\_args**sequence of str or None
             :   Additional C++ compiler flags (`-std=c++17` added by default).
 
-            ****extra\_link\_args****sequence of str or None
+            **extra\_link\_args**sequence of str or None
             :   Additional linker flags.
 
-            ****\*\*kwargs****
+            **\*\*kwargs**
             :   Ignored extra arguments for forward compatibility.
 
         Returns:
@@ -77,21 +75,21 @@ class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots
             :   If compilation fails.
 
         Parameters:
-        :   * ****source**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****build\_dir**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****module\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****include\_dirs**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]** **|** **None**)
-            * ****extra\_compile\_args**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****extra\_link\_args**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **source** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **build\_dir** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **module\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **include\_dirs** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]* *|* *None*)
+            * **extra\_compile\_args** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **extra\_link\_args** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    property capabilities: [CompilerCapabilities](scikitplot.cython.CompilerCapabilities.html#scikitplot.cython.CompilerCapabilities "scikitplot.cython._custom_compiler.CompilerCapabilities")[#](#scikitplot.cython.PybindCompiler.capabilities "Link to this definition")
+    property capabilities: [CompilerCapabilities](scikitplot.cython.CompilerCapabilities.html#scikitplot.cython.CompilerCapabilities "scikitplot.cython._custom_compiler.CompilerCapabilities")
     :   C++/pybind11, requires a C++ toolchain.
 
         Type:
         :   Declared capabilities
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'custom\_pybind11'[#](#scikitplot.cython.PybindCompiler.name "Link to this definition")
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'custom\_pybind11'

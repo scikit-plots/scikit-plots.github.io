@@ -1,4 +1,4 @@
-# Profiles and toolchains[#](#profiles-and-toolchains "Link to this heading")
+# Profiles and toolchains
 
 Profiles are named build defaults; capabilities describe what the current
 runtime can actually support. Keep those concepts separate.

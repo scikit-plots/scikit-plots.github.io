@@ -1,10 +1,10 @@
-# validate\_filter[#](#validate-filter "Link to this heading")
+# validate\_filter
 
-scikitplot.corpus.validate\_filter(**expression**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_filters.py#L776)[#](#scikitplot.corpus.validate_filter "Link to this definition")
+scikitplot.corpus.validate\_filter(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L776)
 :   Return `expression` checked and frozen to the JSON-able form.
 
     Parameters:
-    :   ****expression****Filter or mapping
+    :   **expression**Filter or mapping
         :   A filter expression, or its JSON form.
 
     Returns:
@@ -22,7 +22,7 @@ scikitplot.corpus.validate\_filter(**expression**)[[source]](https://github.com/
         :   As [`filter_from_dict`](scikitplot.corpus.filter_from_dict.html#scikitplot.corpus.filter_from_dict "scikitplot.corpus.filter_from_dict") and [`filter_to_dict`](scikitplot.corpus.filter_to_dict.html#scikitplot.corpus.filter_to_dict "scikitplot.corpus.filter_to_dict").
 
     Parameters:
-    :   ****expression**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   **expression** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [**Filter**](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter")
+    :   [*Filter*](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter")

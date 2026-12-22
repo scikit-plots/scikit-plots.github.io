@@ -1,4 +1,4 @@
-# Keras architecture visualization[#](#keras-architecture-visualization "Link to this heading")
+# Keras architecture visualization
 
 `scikitplot.visualkeras` renders Keras/TensorFlow model structure as a layered architecture diagram, a graph/connectivity diagram, a graph-aware functional diagram or a LeNet-style feature-map diagram. It is the upstream visualkeras project, vendored behind the Scikit-Plots namespace.
 
@@ -38,18 +38,18 @@ Unsupported layer shapes, Keras-version differences, fonts/output files, and lar
 
 [Troubleshooting](troubleshooting.html#visualkeras-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Visualkeras](../../auto_examples/visualkeras/index.html#visualkeras-examples) for executable examples that accompany this guide.
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading
 
 > **See also**
 > * [paulgavrikov/visualkeras](https://github.com/paulgavrikov/visualkeras)

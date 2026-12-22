@@ -1,14 +1,14 @@
-# CustomEnricherConfig[#](#customenricherconfig "Link to this heading")
+# CustomEnricherConfig
 
-class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custom\_lemmatizer=None**, **custom\_stemmer=None**, **custom\_keyword\_extractor=None**, **custom\_stopwords=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L546)[#](#scikitplot.corpus.CustomEnricherConfig "Link to this definition")
+class scikitplot.corpus.CustomEnricherConfig(*custom\_tokenizer=None*, *custom\_lemmatizer=None*, *custom\_stemmer=None*, *custom\_keyword\_extractor=None*, *custom\_stopwords=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L546)
 :   Custom backend callables for [`CustomNLPEnricher`](scikitplot.corpus.CustomNLPEnricher.html#scikitplot.corpus.CustomNLPEnricher "scikitplot.corpus.CustomNLPEnricher").
 
-    Every field is optional. When set it ****replaces**** the corresponding
+    Every field is optional. When set it **replaces** the corresponding
     built-in backend in `NLPEnricher`.
     `None` means “use the built-in backend from `EnricherConfig`”.
 
     Parameters:
-    :   ****custom\_tokenizer****callable or None, optional
+    :   **custom\_tokenizer**callable or None, optional
         :   Replaces the built-in tokenizer. Signature:
 
             ```
@@ -16,7 +16,7 @@ class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custo
 
             ```
 
-        ****custom\_lemmatizer****callable or None, optional
+        **custom\_lemmatizer**callable or None, optional
         :   Replaces the built-in lemmatizer. Signature:
 
             ```
@@ -24,7 +24,7 @@ class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custo
 
             ```
 
-        ****custom\_stemmer****callable or None, optional
+        **custom\_stemmer**callable or None, optional
         :   Replaces the built-in stemmer. Signature:
 
             ```
@@ -32,7 +32,7 @@ class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custo
 
             ```
 
-        ****custom\_keyword\_extractor****callable or None, optional
+        **custom\_keyword\_extractor**callable or None, optional
         :   Replaces the built-in keyword extractor. Signature:
 
             ```
@@ -43,28 +43,26 @@ class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custo
 
             ```
 
-        ****custom\_stopwords****frozenset[str] or None, optional
+        **custom\_stopwords**frozenset[str] or None, optional
         :   Replaces the built-in stopword set used by `_filter_tokens`.
             When `None` the built-in NLTK / fallback set is used.
 
     Parameters:
-    :   * ****custom\_tokenizer**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]** **|** **None**)
-        * ****custom\_lemmatizer**** (**Callable****[****[**[**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]** **|** **None**)
-        * ****custom\_stemmer**** (**Callable****[****[**[**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]** **|** **None**)
-        * ****custom\_keyword\_extractor**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]** **|** **None**)
-        * ****custom\_stopwords**** ([**frozenset**](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+    :   * **custom\_tokenizer** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]* *|* *None*)
+        * **custom\_lemmatizer** (*Callable**[**[*[*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]* *|* *None*)
+        * **custom\_stemmer** (*Callable**[**[*[*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]* *|* *None*)
+        * **custom\_keyword\_extractor** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]* *|* *None*)
+        * **custom\_stopwords** ([*frozenset*](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User note:**** Pass a [`CustomEnricherConfig`](#scikitplot.corpus.CustomEnricherConfig "scikitplot.corpus.CustomEnricherConfig") together with the
+    **User note:** Pass a [`CustomEnricherConfig`](#scikitplot.corpus.CustomEnricherConfig "scikitplot.corpus.CustomEnricherConfig") together with the
     standard `EnricherConfig` to
     [`CustomNLPEnricher`](scikitplot.corpus.CustomNLPEnricher.html#scikitplot.corpus.CustomNLPEnricher "scikitplot.corpus.CustomNLPEnricher"). Built-in fields (`tokenizer`,
     `lemmatizer`, etc.) in `EnricherConfig`
     are still honoured for any stage that has no custom callable.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Replace keyword extraction with a KeyBERT-based extractor:
 
@@ -80,14 +78,13 @@ class scikitplot.corpus.CustomEnricherConfig(**custom\_tokenizer=None**, **custo
     enricher = CustomNLPEnricher(custom_config=ccfg)
 
     ```
-    Go BackOpen In Tab
 
-    custom\_keyword\_extractor: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CustomEnricherConfig.custom_keyword_extractor "Link to this definition")
+    custom\_keyword\_extractor: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_lemmatizer: Callable[[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CustomEnricherConfig.custom_lemmatizer "Link to this definition")
+    custom\_lemmatizer: Callable[[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_stemmer: Callable[[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CustomEnricherConfig.custom_stemmer "Link to this definition")
+    custom\_stemmer: Callable[[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_stopwords: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CustomEnricherConfig.custom_stopwords "Link to this definition")
+    custom\_stopwords: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_tokenizer: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CustomEnricherConfig.custom_tokenizer "Link to this definition")
+    custom\_tokenizer: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

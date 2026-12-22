@@ -1,6 +1,6 @@
-# pybind11\_include[#](#pybind11-include "Link to this heading")
+# pybind11\_include
 
-scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L687)[#](#scikitplot.cython.pybind11_include "Link to this definition")
+scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L687)
 :   Return the pybind11 include directory, or `None` if not installed.
 
     Returns:
@@ -9,11 +9,11 @@ scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/
             is not importable.
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | None
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | None
 
-    Notes
+    **Notes**
 
-    ****User note****: pass the result to `include_dirs`:
+    **User note**: pass the result to `include_dirs`:
 
     ```
     inc = pybind11_include()
@@ -23,13 +23,11 @@ scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> p = pybind11_include()
     >>> p is None or p.is_dir()
     True
 
     ```
-    Go BackOpen In Tab

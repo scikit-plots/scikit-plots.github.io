@@ -1,4 +1,4 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 Configuration and project
 :   `SessionConfig`, `ServerConfig`, `ProjectConfig`, project-marker and

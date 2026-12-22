@@ -1,10 +1,10 @@
-# SentenceChunker[#](#sentencechunker "Link to this heading")
+# SentenceChunker
 
-class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_sentence.py#L597)[#](#scikitplot.corpus.SentenceChunker "Link to this definition")
+class scikitplot.corpus.SentenceChunker(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L597)
 :   Split a document into sentence-level `Chunk` objects.
 
     Parameters:
-    :   ****config****str or SentenceChunkerConfig or None, optional
+    :   **config**str or SentenceChunkerConfig or None, optional
         :   Three accepted forms:
 
             `None` (default)
@@ -28,25 +28,23 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
 
     Raises:
     :   TypeError
-        :   If **config** is not `str`, [`SentenceChunkerConfig`](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus.SentenceChunkerConfig"), or `None`.
+        :   If *config* is not `str`, [`SentenceChunkerConfig`](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus.SentenceChunkerConfig"), or `None`.
 
         ValueError
         :   If the resolved configuration is invalid (negative lengths, missing
             model name for SPACY backend, etc.).
 
     Parameters:
-    :   ****config**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**SentenceChunkerConfig**](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus.SentenceChunkerConfig") **|** **None**)
+    :   **config** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*SentenceChunkerConfig*](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus.SentenceChunkerConfig") *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****spaCy model caching**** — the loaded `nlp` object is stored in
+    **spaCy model caching** — the loaded `nlp` object is stored in
     `self._nlp_cache` (a plain `dict`) keyed by model name. The cache
     is passed into `_split_spacy` on every call, so `spacy.load`
     is invoked at most once per model per chunker instance.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Default REGEX backend:
 
@@ -79,24 +77,23 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
     >>> chunker = SentenceChunker(cfg)
 
     ```
-    Go BackOpen In Tab
 
-    attach\_embedding(**chunk**, **vector**, **\***, **model\_name=None**, **model\_version=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)[#](#scikitplot.corpus.SentenceChunker.attach_embedding "Link to this definition")
+    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
     :   Return a new `Chunk` with an embedding attached.
 
         Does NOT mutate the original `Chunk` (frozen dataclass).
 
         Parameters:
-        :   ****chunk****Chunk
+        :   **chunk**Chunk
             :   Any chunk produced by this chunker.
 
-            ****vector****list[float]
+            **vector**list[float]
             :   Dense embedding vector.
 
-            ****model\_name****str, optional
+            **model\_name**str, optional
             :   Encoder model name.
 
-            ****model\_version****str, optional
+            **model\_version**str, optional
             :   Encoder model version.
 
         Returns:
@@ -106,41 +103,41 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
                 compatibility with `EmbeddedChunk`.
 
         Parameters:
-        :   * ****chunk**** ([**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk"))
-            * ****vector**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****model\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****model\_version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **chunk** ([*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk"))
+            * **vector** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
+            * **model\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **model\_version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")
+        :   [*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")
 
-        Notes
+        **Notes**
 
-        ****User note:**** For batch embedding, use
+        **User note:** For batch embedding, use
         [`attach_embedding_batch`](#scikitplot.corpus.SentenceChunker.attach_embedding_batch "scikitplot.corpus.SentenceChunker.attach_embedding_batch") which avoids per-chunk dict copies.
 
-        ****Developer note:**** Two embedding locations are written:
+        **Developer note:** Two embedding locations are written:
 
         1. `chunk.metadata["embedding"]` — top-level key compatible with
            `EmbeddedChunk` and vector store adapters.
         2. `chunk.metadata["multilang"]["embedding"]` — inside the
            multilang bundle for model provenance tracking.
 
-    attach\_embedding\_batch(**chunks**, **vectors**, **\***, **model\_name=None**, **model\_version=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)[#](#scikitplot.corpus.SentenceChunker.attach_embedding_batch "Link to this definition")
+    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
     :   Return a new list of chunks with embeddings attached.
 
         Parameters:
-        :   ****chunks****list[Chunk]
+        :   **chunks**list[Chunk]
             :   Chunks from this chunker.
 
-            ****vectors****list[list[float]]
+            **vectors**list[list[float]]
             :   One embedding vector per chunk. Must have same length as
                 `chunks`.
 
-            ****model\_name****str, optional
+            **model\_name**str, optional
             :   Encoder model name.
 
-            ****model\_version****str, optional
+            **model\_version**str, optional
             :   Encoder model version.
 
         Returns:
@@ -152,25 +149,25 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
             :   If `len(chunks) != len(vectors)`.
 
         Parameters:
-        :   * ****chunks**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")**]**)
-            * ****vectors**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]****]**)
-            * ****model\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****model\_version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **chunks** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")*]*)
+            * **vectors** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]**]*)
+            * **model\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **model\_version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
 
-    chunk(**text**, **doc\_id=None**, **extra\_metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_sentence.py#L830)[#](#scikitplot.corpus.SentenceChunker.chunk "Link to this definition")
-    :   Split **text** into sentence-level chunks.
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L830)
+    :   Split *text* into sentence-level chunks.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw document text.
 
-            ****doc\_id****str, optional
+            **doc\_id**str, optional
             :   Document identifier stored in chunk metadata.
 
-            ****extra\_metadata****dict[str, Any], optional
+            **extra\_metadata**dict[str, Any], optional
             :   Additional key/value pairs merged into the result metadata.
 
         Returns:
@@ -179,30 +176,30 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
 
         Raises:
         :   TypeError
-            :   If **text** is not a `str`.
+            :   If *text* is not a `str`.
 
             ValueError
-            :   If **text** is empty or whitespace-only.
+            :   If *text* is empty or whitespace-only.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****doc\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****extra\_metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **doc\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **extra\_metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
 
         Return type:
-        :   [**ChunkResult**](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
+        :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(**texts**, **doc\_ids=None**, **extra\_metadata=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_sentence.py#L979)[#](#scikitplot.corpus.SentenceChunker.chunk_batch "Link to this definition")
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L979)
     :   Chunk a list of documents.
 
         Parameters:
-        :   ****texts****list[str]
+        :   **texts**list[str]
             :   Input documents.
 
-            ****doc\_ids****list[str], optional
+            **doc\_ids**list[str], optional
             :   Parallel document identifiers.
 
-            ****extra\_metadata****dict[str, Any], optional
+            **extra\_metadata**dict[str, Any], optional
             :   Shared metadata merged into every result.
 
         Returns:
@@ -211,29 +208,29 @@ class scikitplot.corpus.SentenceChunker(**config=None**)[[source]](https://githu
 
         Raises:
         :   TypeError
-            :   If **texts** is not a list.
+            :   If *texts* is not a list.
 
             ValueError
-            :   If **doc\_ids** length does not match **texts** length.
+            :   If *doc\_ids* length does not match *texts* length.
 
         Parameters:
-        :   * ****texts**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****doc\_ids**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****extra\_metadata**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+        :   * **texts** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **doc\_ids** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **extra\_metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**ChunkResult**](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")]
 
-    property config: [SentenceChunkerConfig](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus._chunkers._sentence.SentenceChunkerConfig")[#](#scikitplot.corpus.SentenceChunker.config "Link to this definition")
+    property config: [SentenceChunkerConfig](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus._chunkers._sentence.SentenceChunkerConfig")
     :   The resolved [`SentenceChunkerConfig`](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus.SentenceChunkerConfig") for this instance.
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_sentence.py#L276)[#](#scikitplot.corpus.SentenceChunker.config_class "Link to this definition")
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L276)
     :   alias of [`SentenceChunkerConfig`](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig "scikitplot.corpus._chunkers._sentence.SentenceChunkerConfig")
 
-    text\_is\_source\_slice = True[#](#scikitplot.corpus.SentenceChunker.text_is_source_slice "Link to this definition")
+    text\_is\_source\_slice = True
     :   Whether each chunk’s text is `source[context_span]` (R3-3).
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

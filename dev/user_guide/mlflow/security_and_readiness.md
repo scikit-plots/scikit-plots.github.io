@@ -1,6 +1,6 @@
-# Security and readiness[#](#security-and-readiness "Link to this heading")
+# Security and readiness
 
-## Security policy[#](#security-policy "Link to this heading")
+## Security policy
 
 The module exposes `SecurityPolicy` and two ready-made policies,
 `DEFAULT_SECURITY_POLICY` for shared environments and
@@ -31,7 +31,7 @@ While a policy is active, it is checked at two points:
 
 * `session()` checks the `SessionConfig` (tracking and registry URIs,
   the `env_file` path and the variables it sets, and `extra_env`), the
-  `ServerConfig` when `start_server=True`, and `allow_spawn_server` **before** it changes the
+  `ServerConfig` when `start_server=True`, and `allow_spawn_server` *before* it changes the
   environment, imports MLflow or starts a process. After resolving URIs it
   checks them again, because a URI can also come from
   `MLFLOW_TRACKING_URI` or the env file.
@@ -42,7 +42,7 @@ A rejected value raises `SecurityPolicyViolationError` (a
 `PermissionError`) naming the field and the policy setting, and the
 environment is left unchanged.
 
-### Scope of a policy[#](#scope-of-a-policy "Link to this heading")
+### Scope of a policy
 
 `set_security_policy` sets the process-wide policy: every thread and asyncio
 task sees it outside a `security_policy` block. A `security_policy` block
@@ -53,7 +53,7 @@ thread or a thread pool from inside a block sees the process-wide policy, not
 the block’s: set the policy process-wide for such work, or run it with
 `contextvars.copy_context().run` to carry the block along.
 
-## Readiness[#](#readiness "Link to this heading")
+## Readiness
 
 Readiness has several layers: MLflow package installed, CLI flags compatible,
 store paths usable, server process started, and tracking endpoint ready. Report

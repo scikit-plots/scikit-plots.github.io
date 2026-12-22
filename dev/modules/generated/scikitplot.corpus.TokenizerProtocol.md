@@ -1,6 +1,6 @@
-# TokenizerProtocol[#](#tokenizerprotocol "Link to this heading")
+# TokenizerProtocol
 
-class scikitplot.corpus.TokenizerProtocol(**\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L215)[#](#scikitplot.corpus.TokenizerProtocol "Link to this definition")
+class scikitplot.corpus.TokenizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L215)
 :   Structural protocol for word tokenizers.
 
     Any object with a `tokenize(text: str) -> list[str]` method satisfies
@@ -9,11 +9,10 @@ class scikitplot.corpus.TokenizerProtocol(**\*args**, **\*\*kwargs**)[[source]](
     fast tokenizers, and plain callable wrappers via [`FunctionTokenizer`](scikitplot.corpus.FunctionTokenizer.html#scikitplot.corpus.FunctionTokenizer "scikitplot.corpus.FunctionTokenizer").
 
     Parameters:
-    :   ****(none at construction time — protocols define the \*call\* interface)****
+    :   **(none at construction time — protocols define the \*call\* interface)**
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> class MyTok:
     ...     def tokenize(self, text: str) -> list:
@@ -22,13 +21,12 @@ class scikitplot.corpus.TokenizerProtocol(**\*args**, **\*\*kwargs**)[[source]](
     True
 
     ```
-    Go BackOpen In Tab
 
-    tokenize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L237)[#](#scikitplot.corpus.TokenizerProtocol.tokenize "Link to this definition")
-    :   Tokenize **text** into a list of token strings.
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L237)
+    :   Tokenize *text* into a list of token strings.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Raw input text.
 
         Returns:
@@ -36,7 +34,7 @@ class scikitplot.corpus.TokenizerProtocol(**\*args**, **\*\*kwargs**)[[source]](
             :   Token list. Empty list for empty input.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]

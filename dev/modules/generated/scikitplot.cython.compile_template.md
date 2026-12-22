@@ -1,16 +1,16 @@
-# compile\_template[#](#compile-template "Link to this heading")
+# compile\_template
 
-scikitplot.cython.compile\_template(**template\_id**, **\***, **module\_name=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L781)[#](#scikitplot.cython.compile_template "Link to this definition")
+scikitplot.cython.compile\_template(*template\_id*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L781)
 :   Compile and import a Cython template and return the loaded module.
 
     Parameters:
-    :   ****template\_id****str
+    :   **template\_id**str
         :   Template ID.
 
-        ****module\_name****str or None, default=None
+        **module\_name**str or None, default=None
         :   Compiled module name override.
 
-        ****\*\*kwargs****
+        **\*\*kwargs**
         :   Passed to [`compile_template_result`](scikitplot.cython.compile_template_result.html#scikitplot.cython.compile_template_result "scikitplot.cython.compile_template_result").
 
     Returns:
@@ -18,11 +18,11 @@ scikitplot.cython.compile\_template(**template\_id**, **\***, **module\_name=Non
         :   Loaded module.
 
     Parameters:
-    :   * ****template\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****module\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **template\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **module\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cython_template_thumb.png)
 

@@ -1,6 +1,6 @@
-# MULTILINGUAL\_MODEL[#](#multilingual-model "Link to this heading")
+# MULTILINGUAL\_MODEL
 
-scikitplot.cleanprompt.MULTILINGUAL\_MODEL = 'xx\_ent\_wiki\_sm'[#](#scikitplot.cleanprompt.MULTILINGUAL_MODEL "Link to this definition")
+scikitplot.cleanprompt.MULTILINGUAL\_MODEL = 'xx\_ent\_wiki\_sm'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

@@ -1,6 +1,6 @@
-# ChunkedTextList[#](#chunkedtextlist "Link to this heading")
+# ChunkedTextList
 
-class scikitplot.corpus.ChunkedTextList(**pairs**, **chunk\_metadata\_list**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65)[#](#scikitplot.corpus.ChunkedTextList "Link to this definition")
+class scikitplot.corpus.ChunkedTextList(*pairs*, *chunk\_metadata\_list*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65)
 :   A `list` subclass that carries per-chunk metadata alongside `(int, str)` pairs.
 
     Returned by every [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge") subclass in place of a plain
@@ -13,29 +13,28 @@ class scikitplot.corpus.ChunkedTextList(**pairs**, **chunk\_metadata\_list**)[[s
     contract.
 
     Parameters:
-    :   ****pairs****list[tuple[int, str]]
+    :   **pairs**list[tuple[int, str]]
         :   The `(char_start, chunk_text)` tuples (standard contract).
 
-        ****chunk\_metadata\_list****list[dict]
-        :   One metadata dict per pair. Must have the same length as **pairs**.
+        **chunk\_metadata\_list**list[dict]
+        :   One metadata dict per pair. Must have the same length as *pairs*.
             Each dict is `chunk.metadata` from the inner [`Chunk`](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk").
 
     Parameters:
-    :   * ****pairs**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****]**)
-        * ****chunk\_metadata\_list**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** **Any****]****]**)
+    :   * **pairs** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**]*)
+        * **chunk\_metadata\_list** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *Any**]**]*)
 
-    Notes
+    **Notes**
 
-    ****Developer note:**** Callers that only do `for start, text in sub_chunks`
+    **Developer note:** Callers that only do `for start, text in sub_chunks`
     are unaffected — they never see `chunk_metadata_list`. Only
     `_base.DocumentReader.get_documents` inspects this attribute.
 
     Idempotency: `ChunkedTextList` is constructed once per `chunk()`
     call and never mutated after construction.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> cl = ChunkedTextList([(0, "Hello")], [{"multilang": {"script": "latin"}}])
     >>> for start, text in cl:
@@ -45,45 +44,44 @@ class scikitplot.corpus.ChunkedTextList(**pairs**, **chunk\_metadata\_list**)[[s
     'latin'
 
     ```
-    Go BackOpen In Tab
 
-    append(**object**, **/**)[#](#scikitplot.corpus.ChunkedTextList.append "Link to this definition")
+    append(*object*, */*)
     :   Append object to the end of the list.
 
-    clear(**/**)[#](#scikitplot.corpus.ChunkedTextList.clear "Link to this definition")
+    clear(*/*)
     :   Remove all items from list.
 
-    copy(**/**)[#](#scikitplot.corpus.ChunkedTextList.copy "Link to this definition")
+    copy(*/*)
     :   Return a shallow copy of the list.
 
-    count(**value**, **/**)[#](#scikitplot.corpus.ChunkedTextList.count "Link to this definition")
+    count(*value*, */*)
     :   Return number of occurrences of value.
 
-    extend(**iterable**, **/**)[#](#scikitplot.corpus.ChunkedTextList.extend "Link to this definition")
+    extend(*iterable*, */*)
     :   Extend list by appending elements from the iterable.
 
-    index(**value**, **start=0**, **stop=sys.maxsize**, **/**)[#](#scikitplot.corpus.ChunkedTextList.index "Link to this definition")
+    index(*value*, *start=0*, *stop=sys.maxsize*, */*)
     :   Return first index of value.
 
         Raises ValueError if the value is not present.
 
-    insert(**index**, **object**, **/**)[#](#scikitplot.corpus.ChunkedTextList.insert "Link to this definition")
+    insert(*index*, *object*, */*)
     :   Insert object before index.
 
-    pop(**index=-1**, **/**)[#](#scikitplot.corpus.ChunkedTextList.pop "Link to this definition")
+    pop(*index=-1*, */*)
     :   Remove and return item at index (default last).
 
         Raises IndexError if list is empty or index is out of range.
 
-    remove(**value**, **/**)[#](#scikitplot.corpus.ChunkedTextList.remove "Link to this definition")
+    remove(*value*, */*)
     :   Remove first occurrence of value.
 
         Raises ValueError if the value is not present.
 
-    reverse(**/**)[#](#scikitplot.corpus.ChunkedTextList.reverse "Link to this definition")
-    :   Reverse **IN PLACE**.
+    reverse(*/*)
+    :   Reverse *IN PLACE*.
 
-    sort(**\***, **key=None**, **reverse=False**)[#](#scikitplot.corpus.ChunkedTextList.sort "Link to this definition")
+    sort(*\**, *key=None*, *reverse=False*)
     :   Sort the list in ascending order and return None.
 
         The sort is in-place (i.e. the list itself is modified) and stable (i.e. the

@@ -1,4 +1,4 @@
-# plot\_directive[#](#plot-directive "Link to this heading")
+# plot\_directive
 
 A directive for including a Matplotlib plot in a Sphinx document.
 
@@ -10,7 +10,7 @@ to a high-res .png and .pdf. In LaTeX output, it will include a .pdf.
 
 The plot content may be defined in one of three ways:
 
-1. ****A path to a source file**** as the argument to the directive:
+1. **A path to a source file** as the argument to the directive:
 
    ```
    .. plot:: path/to/plot.py
@@ -34,7 +34,7 @@ The plot content may be defined in one of three ways:
    .. plot:: path/to/plot.py plot_function1
 
    ```
-2. Included as ****inline content**** to the directive:
+2. Included as **inline content** to the directive:
 
    ```
    .. plot::
@@ -44,7 +44,7 @@ The plot content may be defined in one of three ways:
       plt.title("A plotting example")
 
    ```
-3. Using ****doctest**** syntax:
+3. Using **doctest** syntax:
 
    ```
    .. plot::
@@ -168,9 +168,9 @@ plot\_srcset
     e.g. [“2.0x”, “1.5x”]. “2.0x” will create a png with the default “png”
     resolution from plot\_formats, multiplied by 2. If plot\_srcset is
     specified, the plot directive uses the
-    [matplotlib.sphinxext.figmpl\_directive](https://matplotlib.org/devdocs/api/sphinxext_figmpl_directive_api.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+    [matplotlib.sphinxext.figmpl\_directive](https://matplotlib.org/devdocs/api/sphinxext_figmpl_directive_api.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
     (instead of the usual figure directive) in the intermediary rst file that is generated.
-    The plot\_srcset option is incompatible with **singlehtml** builds, and an
+    The plot\_srcset option is incompatible with *singlehtml* builds, and an
     error will be raised.
 
 Notes on how it works:
@@ -181,6 +181,6 @@ build directory under a subdirectory named `plot_directive`. It then creates
 an intermediate rst file that calls a `.. figure:` directive (or
 `.. figmpl::` directive if `plot_srcset` is being used) and has links to
 the `*.png` files in the `plot_directive` directory. These translations can
-be customized by changing the **plot\_template**. See the source of
-[matplotlib.sphinxext.plot\_directive](https://matplotlib.org/devdocs/api/sphinxext_plot_directive_api.html "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
-for the templates defined in **TEMPLATE** and **TEMPLATE\_SRCSET**.
+be customized by changing the *plot\_template*. See the source of
+[matplotlib.sphinxext.plot\_directive](https://matplotlib.org/devdocs/api/sphinxext_plot_directive_api.html "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
+for the templates defined in *TEMPLATE* and *TEMPLATE\_SRCSET*.

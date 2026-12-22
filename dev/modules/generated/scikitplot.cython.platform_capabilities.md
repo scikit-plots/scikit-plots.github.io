@@ -1,6 +1,6 @@
-# platform\_capabilities[#](#platform-capabilities "Link to this heading")
+# platform\_capabilities
 
-scikitplot.cython.platform\_capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_profiles.py#L257)[#](#scikitplot.cython.platform_capabilities "Link to this definition")
+scikitplot.cython.platform\_capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L257)
 :   Return the [`PlatformCapabilities`](scikitplot.cython.PlatformCapabilities.html#scikitplot.cython.PlatformCapabilities "scikitplot.cython.PlatformCapabilities") contract for this process.
 
     Browser/WASM is detected via [`sys.platform`](https://docs.python.org/3/library/sys.html#sys.platform "(in Python v3.15)") (`"emscripten"` or a
@@ -12,7 +12,7 @@ scikitplot.cython.platform\_capabilities()[[source]](https://github.com/scikit-p
         :   The capability contract for the current runtime.
 
     Return type:
-    :   [**PlatformCapabilities**](scikitplot.cython.PlatformCapabilities.html#scikitplot.cython.PlatformCapabilities "scikitplot.cython._profiles.PlatformCapabilities")
+    :   [*PlatformCapabilities*](scikitplot.cython.PlatformCapabilities.html#scikitplot.cython.PlatformCapabilities "scikitplot.cython._profiles.PlatformCapabilities")
 
     > **See also**
     > [`PlatformCapabilities`](scikitplot.cython.PlatformCapabilities.html#scikitplot.cython.PlatformCapabilities "scikitplot.cython.PlatformCapabilities")

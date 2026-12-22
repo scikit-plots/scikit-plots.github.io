@@ -1,6 +1,6 @@
-# devel\_cython[#](#devel-cython "Link to this heading")
+# devel\_cython
 
-## Devel: directives[#](#devel-directives "Link to this heading")
+## Devel: directives
 
 Explicit compiler directives + axpy.
 
@@ -26,7 +26,7 @@ def axpy(double a, double[:] x, double[:] y):
 
 ```
 
-## cdef class Counter[#](#cdef-class-counter "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3
@@ -48,7 +48,7 @@ cdef class Counter:
 
 ```
 
-## cdef class Counter[#](#id1 "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3
@@ -70,7 +70,7 @@ cdef class Counter:
 
 ```
 
-## cdef class Counter[#](#id2 "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3
@@ -92,7 +92,7 @@ cdef class Counter:
 
 ```
 
-## cdef class Counter[#](#id3 "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3

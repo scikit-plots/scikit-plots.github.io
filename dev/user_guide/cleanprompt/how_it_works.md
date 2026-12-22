@@ -1,4 +1,4 @@
-# How it works[#](#how-it-works "Link to this heading")
+# How it works
 
 A redaction is four steps, and the last one happens after the model has
 answered:
@@ -8,33 +8,33 @@ detect ── resolve ── assign ── rewrite ──▶ [ the model ] ─�
 
 ```
 
-Each step is shaped by one question: **can this step return successfully while
-having hidden less than it claims?** A privacy tool that silently does less is
+Each step is shaped by one question: *can this step return successfully while
+having hidden less than it claims?* A privacy tool that silently does less is
 worse than one that refuses, because the caller sends the result.
 
-## 1. Detect[#](#detect "Link to this heading")
+## 1. Detect
 
-Every detector reads the ****original text**** and reports **spans**: a start, an
+Every detector reads the **original text** and reports *spans*: a start, an
 end, a category (`EMAIL`, `PHONE`, `PERSON` …) and the matched value.
 No detector ever sees text another stage has already rewritten; that is how a
 placeholder never ends up inside another placeholder.
 
 Three kinds of detector contribute:
 
-****Structural patterns.**** Curated regular expressions, each with a written
+**Structural patterns.** Curated regular expressions, each with a written
 intent, positive and negative examples that the test suite executes, and — where
 a shape is not enough — a small validator: a card number must also pass the
 Luhn check, an IBAN the mod-97 check, an IPv4 address must have octets in
 range. `python -m scikitplot.cleanprompt kinds` lists them.
 
-****Exact terms.**** Anything you name with `hide=` / `--hide` is found
+**Exact terms.** Anything you name with `hide=` / `--hide` is found
 wherever it occurs.
 
-****Entity engines**** (optional). spaCy or NLTK recognise names, organisations,
+**Entity engines** (optional). spaCy or NLTK recognise names, organisations,
 places and similar categories no regular expression can.
 [Names, organisations and places](entity_detection.html#cleanprompt-entity-detection) covers them.
 
-### A second reading: the detection view[#](#a-second-reading-the-detection-view "Link to this heading")
+### A second reading: the detection view
 
 A value can be written so it reads the same to a person — and to a language
 model — while a pattern no longer matches it: an invisible zero-width space
@@ -52,7 +52,7 @@ restored    mail ada<ZWSP>@example.com      (exactly as written)
 ```
 
 Structural and exact-term detectors therefore read the text twice: as written,
-and through a ****view**** in which every Unicode **format** character (zero-width
+and through a **view** in which every Unicode *format* character (zero-width
 spaces and joiners, the word joiner, the byte-order mark, the soft hyphen,
 bidirectional controls, tag characters) is removed and every other non-ASCII
 character is folded to its single-character compatibility form (full-width
@@ -71,7 +71,7 @@ Only detectors whose results depend on nothing but the text they are given
 read the view — structural patterns, pack patterns and exact terms. Entity
 engines read the original only, and so do the detectors a structured format
 builds from a document’s layout (fields, regions, JSON tokens), because their
-positions were computed from the original. Field **names** are read through the
+positions were computed from the original. Field *names* are read through the
 same view, so a header written `n<ZWSP>ame` still names the `name` field.
 
 Formats whose names are found inside a line (variable names, code identifiers)
@@ -82,17 +82,17 @@ and line breaks. Each field found there is mapped back onto the original, so
 come from the original. JSON string values are scanned through the full view
 and then kept inside their quotes.
 
-## 2. Resolve[#](#resolve "Link to this heading")
+## 2. Resolve
 
 Detectors disagree, and their spans overlap. When two spans overlap only
-partly, they are ****merged into one span over their full extent****. Dropping the
+partly, they are **merged into one span over their full extent**. Dropping the
 loser would leave the characters only it covered in the output, which is a
 disclosure; merging is coarser — two values can become one placeholder — but it
 cannot leak, and it round-trips exactly. When one span contains another, the
 outer one wins. [`OverlapStrategy`](../../modules/generated/scikitplot.cleanprompt.OverlapStrategy.html#scikitplot.cleanprompt.OverlapStrategy "scikitplot.cleanprompt.OverlapStrategy") makes the arbitration explicit, and
 its strict mode turns any overlap into an error.
 
-## 3. Assign[#](#assign "Link to this heading")
+## 3. Assign
 
 Each distinct value gets one label, numbered per category in order of first
 appearance: `[EMAIL-1]`, `[EMAIL-2]`, `[PERSON-1]`. The same value gets
@@ -107,14 +107,14 @@ spaCy says `ORG` where NLTK says `ORGANIZATION`, and without the
 normalisation a vault written with one engine would not restore under the
 other.
 
-## 4. Rewrite[#](#rewrite "Link to this heading")
+## 4. Rewrite
 
 One pass over the original text replaces every resolved span with its label.
 The result is a [`RedactionResult`](../../modules/generated/scikitplot.cleanprompt.RedactionResult.html#scikitplot.cleanprompt.RedactionResult "scikitplot.cleanprompt.RedactionResult") whose `text` is safe to send and
 whose `vault` is not. They are different types precisely so that no
 serializer can emit both by accident.
 
-## 5. Restore[#](#restore "Link to this heading")
+## 5. Restore
 
 The hop to the model is the one step this library does not control, and a
 language model rewrites what it is given. Replies come back with
@@ -122,7 +122,7 @@ language model rewrites what it is given. Replies come back with
 label wrapped across a line.
 
 [`restore`](../../modules/generated/scikitplot.cleanprompt.restore.html#scikitplot.cleanprompt.restore "scikitplot.cleanprompt.restore") and [`decode`](../../modules/generated/scikitplot.cleanprompt.decode.html#scikitplot.cleanprompt.decode "scikitplot.cleanprompt.decode") therefore recognise a bounded set of such
-rewrites — and act on one ****only**** when it resolves to a label the vault
+rewrites — and act on one **only** when it resolves to a label the vault
 actually holds, so ordinary bracketed text such as `[note 2]` is left
 alone. Every repair is reported. `decode --exact` on the command line, or
 `lenient=False` in Python, restores only the exact issued spelling. A
@@ -137,7 +137,7 @@ message that matches a label issued earlier is hidden as a value of its own,
 so it too comes back as written, and a model’s rewrite of the earlier label
 is still repaired.
 
-## Placeholders or surrogates[#](#placeholders-or-surrogates "Link to this heading")
+## Placeholders or surrogates
 
 `placeholder` is the default style: stable bracket tokens such as
 `[EMAIL-1]` make it obvious that the text was transformed, and they cannot be
@@ -152,18 +152,18 @@ fiction block for telephone numbers). Credentials and identifiers —
 `CREDIT_CARD`, `IBAN`, `SSN_US`, `AWS_ACCESS_KEY`, `JWT`,
 `PRIVATE_KEY`, `MAC`, `IPV4`, `IPV6` — and `NORP` keep their
 placeholders: a plausible card number or key can be mistaken for real, acted
-on, or by chance **be** real.
+on, or by chance *be* real.
 
 A stand-in is never one that already occurs in the text, one already issued,
 or one that contains a value the conversation holds; after a bounded search it
 falls back to a placeholder. The style is part of the placeholder grammar, so
 a vault written in one style is refused, not half-read, by the other.
 
-### Your own invented names[#](#your-own-invented-names "Link to this heading")
+### Your own invented names
 
 The built-in names are English-sounding. `Marion Holt` in a Finnish or
-Turkish paragraph reads oddly, and a model may comment on it. A ****surrogate
-set**** is a small file with your own lists:
+Turkish paragraph reads oddly, and a model may comment on it. A **surrogate
+set** is a small file with your own lists:
 
 ```
 # nordic.yaml
@@ -204,7 +204,7 @@ cleanprompt encode --ner --style surrogate --surrogates nordic.yaml \
   pattern would detect, since the next encode would hide the stand-in
   itself. Combined names (`Aino Halvorsen`) are checked again when they
   are issued.
-* ****Keep ordinary words out with**** `avoid`. `decode` restores a
+* **Keep ordinary words out with** `avoid`. `decode` restores a
   stand-in wherever it appears in the reply, so an entry such as `The` or
   `Ash` would turn every `The` in the model’s answer into your value.
   List the words of your language and domain under `avoid`: an entry
@@ -227,9 +227,9 @@ cleanprompt encode --ner --style surrogate --surrogates nordic.yaml \
   default), pass the same `--style` and set again: appending with another
   style or set is refused, so one vault never mixes two kinds of stand-in.
 
-### One action per kind[#](#one-action-per-kind "Link to this heading")
+### One action per kind
 
-The style applies to every kind. An ****action**** overrides it for one kind:
+The style applies to every kind. An **action** overrides it for one kind:
 
 `tokenize`
 :   a placeholder (`[EMAIL-1]`), whatever the style;
@@ -239,7 +239,7 @@ The style applies to every kind. An ****action**** overrides it for one kind:
 
 `report`
 :   leave the value where it is and list it: for detections you want to see
-    before deciding, such as a noisy pattern. The text is ****not**** safe to
+    before deciding, such as a noisy pattern. The text is **not** safe to
     send: a run prints an `ALERT`, `doctor` lists the kind as a blind spot,
     and [`Guard`](../../modules/generated/scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard") and the MCP server refuse to send it unless you
     `allow` the value;
@@ -266,15 +266,15 @@ strictest wins: `block`, then hiding (`tokenize` or `surrogate`), then
 `report`. Between the two hiding actions the merged value’s own kind
 decides, as the style does.
 
-## Coverage[#](#coverage "Link to this heading")
+## Coverage
 
 Which surface finds each kind of value, generated from the library’s own
-registries, so it cannot drift from what the code does. **Default** means the
+registries, so it cannot drift from what the code does. *Default* means the
 kind is found without choosing a pack or narrowing the kinds: a core pattern
 that runs by default, or an entity label the engines report by default (the
 engines themselves need the `ner` or `nltk` tier). A pack’s patterns and
 fields run when the pack is selected (`--pack`, or `auto` for the
-formats that ask for it). **Stand-in** means `--style surrogate` and the
+formats that ask for it). *Stand-in* means `--style surrogate` and the
 `surrogate` action can replace it with an invented value; every other kind
 gets a placeholder.
 
@@ -368,7 +368,7 @@ python -m scikitplot.cleanprompt kinds --matrix --action PHONE=report --format j
 | `VIN` | pattern in `vehicle`; field in `vehicle` |  |  |
 | `WORK_OF_ART` | entity engine | yes |  |
 
-## The guarantees, in plain words[#](#the-guarantees-in-plain-words "Link to this heading")
+## The guarantees, in plain words
 
 Nine core runtime invariants hold for every redaction, and the test suite and
 probes measure them on randomised documents:
@@ -385,5 +385,5 @@ probes measure them on randomised documents:
 | Bounded | input size, span count and pattern count are limited by the policy; exceeding a limit raises, it never truncates silently |
 | Value identity | equal values get one label; different values never share one |
 
-These are guarantees about ****detected values****. They do not make an inactive
+These are guarantees about **detected values**. They do not make an inactive
 detector detect anything; see [What it protects, and what it does not](security_and_limits.html#cleanprompt-security).

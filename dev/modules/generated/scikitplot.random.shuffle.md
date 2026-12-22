@@ -1,15 +1,14 @@
-# shuffle[#](#shuffle "Link to this heading")
+# shuffle
 
-scikitplot.random.shuffle(**self**, **x**)[#](#scikitplot.random.shuffle "Link to this definition")
+scikitplot.random.shuffle(*self*, *x*)
 :   Shuffle array in-place (Fisher-Yates algorithm).
 
     Parameters:
-    :   ****x****ndarray
+    :   **x**ndarray
         :   Array to shuffle
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> gen = KissGenerator(42)
     >>> arr = np.arange(10)
@@ -17,4 +16,3 @@ scikitplot.random.shuffle(**self**, **x**)[#](#scikitplot.random.shuffle "Link t
     >>> print(arr)  # shuffled
 
     ```
-    Go BackOpen In Tab

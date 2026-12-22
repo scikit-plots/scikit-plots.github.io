@@ -1,6 +1,6 @@
-# hard\_python[#](#hard-python "Link to this heading")
+# hard\_python
 
-## CLI skeleton[#](#cli-skeleton "Link to this heading")
+## CLI skeleton
 
 Executable-friendly Python CLI structure.
 
@@ -36,7 +36,7 @@ if __name__ == "__main__":
 
 ```
 
-## Hard: thread map[#](#hard-thread-map "Link to this heading")
+## Hard: thread map
 
 ThreadPoolExecutor map pattern.
 
@@ -63,7 +63,7 @@ def thread_map(
 
 ```
 
-## Quantile sketch interface (Python)[#](#quantile-sketch-interface-python "Link to this heading")
+## Quantile sketch interface (Python)
 
 Template interface stub for advanced sketches.
 
@@ -91,7 +91,7 @@ class QuantileSketch:
 
 ```
 
-## Stable softmax (Python)[#](#stable-softmax-python "Link to this heading")
+## Stable softmax (Python)
 
 ```
 """Stable softmax (numerical stability)."""
@@ -110,7 +110,7 @@ def softmax(x: Sequence[float]) -> list[float]:
 
 ```
 
-## Stable softmax (Python)[#](#id1 "Link to this heading")
+## Stable softmax (Python)
 
 ```
 """Stable softmax (numerical stability)."""

@@ -1,26 +1,26 @@
-# LimitExceededError[#](#limitexceedederror "Link to this heading")
+# LimitExceededError
 
-exception scikitplot.cleanprompt.LimitExceededError(**message**, **limit\_name**, **limit**, **actual**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L154)[#](#scikitplot.cleanprompt.LimitExceededError "Link to this definition")
+exception scikitplot.cleanprompt.LimitExceededError(*message*, *limit\_name*, *limit*, *actual*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L154)
 :   A policy limit was exceeded.
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   Human-readable description.
 
-        ****limit\_name****str
+        **limit\_name**str
         :   Which limit was hit, for example `"max_input_chars"`.
 
-        ****limit****int
+        **limit**int
         :   The configured bound.
 
-        ****actual****int
+        **actual**int
         :   The observed value.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****limit\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****limit**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****actual**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **limit\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **limit** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **actual** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   None
@@ -29,10 +29,10 @@ exception scikitplot.cleanprompt.LimitExceededError(**message**, **limit\_name**
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****limit\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****limit**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****actual**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **limit\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **limit** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **actual** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   None

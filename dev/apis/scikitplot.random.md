@@ -1,4 +1,4 @@
-# scikitplot.random[#](#module-scikitplot.random "Link to this heading")
+# scikitplot.random
 
 Random Number Generation (Numpy-Like [`Generator`](https://numpy.org/devdocs/reference/random/generator.html#numpy.random.Generator "(in NumPy v2.7.dev0)")) [[1]](#r1ee9154da2eb-1) [[2]](#r1ee9154da2eb-2) [[3]](#r1ee9154da2eb-3).
 
@@ -7,7 +7,7 @@ Use `default_rng()` to create a `Generator` and call its methods.
 > **See also**
 > * <https://de.wikipedia.org/wiki/KISS_(Zufallszahlengenerator>)
 
-References
+**References**
 
 [[1](#id1)]
 
@@ -25,9 +25,8 @@ Bioinformatics Applications.”
 NumPy Development Team. “Random Generator.”
 <https://numpy.org/doc/stable/reference/random/generator.html>
 
-Examples
+**Examples**
 
-Try it in your browser!
 ```
 >>> from scikitplot.random import default_rng, kiss_context
 >>> rng = default_rng(42)
@@ -45,15 +44,14 @@ Context manager
 ...     data = rng.random(1000)
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
+**User guide.** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
 
-## Random Number Generation (Numpy-Like [`Generator`](https://numpy.org/devdocs/reference/random/generator.html#numpy.random.Generator "(in NumPy v2.7.dev0)")).[#](#random-number-generation-numpy-like-generator "Link to this heading")
+## Random Number Generation (Numpy-Like [`Generator`](https://numpy.org/devdocs/reference/random/generator.html#numpy.random.Generator "(in NumPy v2.7.dev0)")).
 
-****User guide.**** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
+**User guide.** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of Kiss32Random, Kiss64Random, KissSeedSequence, KissBitGenerator, KissGenerator, KissRandomState](../_images/inheritance-1afc048cd6b3769c9971dbbea2db15804738806e.png)
 
@@ -76,9 +74,9 @@ Class inheritance
 | [`default_rng`](../modules/generated/scikitplot.random.default_rng.html#scikitplot.random.default_rng "scikitplot.random.default_rng") | Create default KISS random number generator. |
 | [`kiss_context`](../modules/generated/scikitplot.random.kiss_context.html#scikitplot.random.kiss_context "scikitplot.random.kiss_context") | Context manager for temporary RNG. |
 
-## `KissGenerator` Distribution Methods[#](#kissgenerator-distribution-methods "Link to this heading")
+## `KissGenerator` Distribution Methods
 
-****User guide.**** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
+**User guide.** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
 
 |  |  |
 | --- | --- |

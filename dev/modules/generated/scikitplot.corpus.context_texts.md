@@ -1,15 +1,15 @@
-# context\_texts[#](#context-texts "Link to this heading")
+# context\_texts
 
-scikitplot.corpus.context\_texts(**contexts**, **\***, **label='contexts'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_judge.py#L399)[#](#scikitplot.corpus.context_texts "Link to this definition")
+scikitplot.corpus.context\_texts(*contexts*, *\**, *label='contexts'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L399)
 :   Return the texts of retrieved contexts, in order.
 
     Parameters:
-    :   ****contexts****iterable
+    :   **contexts**iterable
         :   Strings, search hits (`hit.doc.text`), documents (`doc.text`) or
             mappings with a `"text"` key. A single `str` is refused: it would
             otherwise be read one character at a time.
 
-        ****label****str, default=”contexts”
+        **label**str, default=”contexts”
         :   Name used in error messages.
 
     Returns:
@@ -20,18 +20,16 @@ scikitplot.corpus.context\_texts(**contexts**, **\***, **label='contexts'**)[[so
         :   For a `str`, a non-iterable, or an item without text.
 
     Parameters:
-    :   * ****contexts**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****label**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **contexts** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **label** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> context_texts(["Paris is in France.", {"text": "Lyon too."}])
     ('Paris is in France.', 'Lyon too.')
 
     ```
-    Go BackOpen In Tab

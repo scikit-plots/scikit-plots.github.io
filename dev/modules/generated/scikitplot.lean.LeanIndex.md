@@ -1,6 +1,6 @@
-# LeanIndex[#](#leanindex "Link to this heading")
+# LeanIndex
 
-class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **max\_scope\_depth=256**, **max\_file\_bytes=52428800**, **suffix='unique'**, **visibility='imports'**, **source\_root=None**, **graph='python'**, **workers=1**, **keep\_shapes=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L604)[#](#scikitplot.lean.LeanIndex "Link to this definition")
+class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_scope\_depth=256*, *max\_file\_bytes=52428800*, *suffix='unique'*, *visibility='imports'*, *source\_root=None*, *graph='python'*, *workers=1*, *keep\_shapes=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L604)
 :   Declarations of a Lean project, their audit flags and the names they use.
 
     Build one with [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") (or [`add_file`](#scikitplot.lean.LeanIndex.add_file "scikitplot.lean.LeanIndex.add_file") per file), then
@@ -8,26 +8,26 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
     Both return JSON-ready dicts; [`render`](#scikitplot.lean.LeanIndex.render "scikitplot.lean.LeanIndex.render") turns either into Markdown.
 
     Parameters:
-    :   ****dialect****{“lean4”, “lean3”}, optional
+    :   **dialect**{“lean4”, “lean3”}, optional
         :   As for [`LeanReader`](scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader"). Default: `"lean4"`.
 
-        ****commands****collection of str, optional
+        **commands**collection of str, optional
         :   Command keywords a project defines, as for `LeanReader`.
 
-        ****max\_scope\_depth****int, optional
+        **max\_scope\_depth**int, optional
         :   As for `LeanReader`; a file nesting deeper is listed as skipped.
             Default: 256.
 
-        ****max\_file\_bytes****int, optional
+        **max\_file\_bytes**int, optional
         :   Larger files are listed as skipped. Default: 50 MB.
 
-        ****suffix****{“unique”, “none”}, optional
+        **suffix**{“unique”, “none”}, optional
         :   How a dotted name that matches no full name is still linked:
             `"unique"` (default) links `h.myLemma` to the one declaration
             whose last component is `myLemma`, the usual reading of dot
             notation; `"none"` links full names only.
 
-        ****visibility****{“imports”, “all”}, optional
+        **visibility**{“imports”, “all”}, optional
         :   Which declarations a name can link to. `"imports"` (default):
             those of the same file and of the files it imports, directly or
             through others, as Lean sees them; a file with a project import
@@ -35,27 +35,27 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
             links too much, never too little. `"all"`: every declaration of
             the index, as text alone suggests.
 
-        ****source\_root****str or None, optional
+        **source\_root**str or None, optional
         :   The folder, relative to the labels, that module names start from
             (`"src"`; `""` for the index root). Files outside it provide
             no module. `None` (default) finds it from the imports; see
             `_module_files`. Set it when a small project’s only imports
             could name either a dependency or a project file.
 
-        ****graph****{“python”, “numpy”, “scipy”}, optional
+        **graph**{“python”, “numpy”, “scipy”}, optional
         :   How the whole-graph steps run. `"python"` (default): the standard
             library. `"numpy"`: once a step needs every edge (`summary`,
             `discover`, `export`), the edges are packed into two NumPy
             arrays (about six times less memory than one array per
             declaration) and use counts and breadth-first searches run
             vectorised. `"scipy"`: packed as for `"numpy"`, the
-            breadth-first searches in [`scipy.sparse.csgraph`](https://scipy.github.io/devdocs/reference/sparse.csgraph.html#module-scipy.sparse.csgraph "(in SciPy v2.0.0.dev)") (a fixed cost
+            breadth-first searches in [`scipy.sparse.csgraph`](https://scipy.github.io/devdocs/reference/sparse.csgraph.html#module-scipy.sparse.csgraph "(in SciPy v2.1.0.dev)") (a fixed cost
             of milliseconds per search: for benchmarking, and for closures of
             hundreds of thousands of declarations). Reports are identical for
             all three; name resolution, most of the time on real projects, is
             the same in all of them.
 
-        ****workers****int or None, optional
+        **workers**int or None, optional
         :   Processes that resolve names when a step needs every edge
             (`summary`, `discover`, `export`): `1` (default) resolves
             them here, `None` uses every CPU. Used on Linux, where forked
@@ -64,7 +64,7 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
             resolved here. Every report is the same for any number of workers.
             [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") also reads files with its `workers`.
 
-        ****keep\_shapes****bool, optional
+        **keep\_shapes**bool, optional
         :   Keep each result’s statement shape (its tokens, numbered) besides
             its digest, so [`near_duplicates`](#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates") reads no file and works on a
             snapshot without its files. `False` (default) keeps the digest
@@ -81,24 +81,24 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
             allows, not only its CPUs.
 
     Parameters:
-    :   * ****dialect**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****commands**** (**Iterable****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****max\_scope\_depth**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****max\_file\_bytes**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****suffix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****visibility**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****source\_root**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****graph**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****workers**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****keep\_shapes**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **dialect** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **commands** (*Iterable**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **max\_scope\_depth** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **max\_file\_bytes** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **suffix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **visibility** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **source\_root** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **graph** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **workers** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **keep\_shapes** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     > **See also**
     > [`scikitplot.corpus.LeanReader`](scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader")
     :   The chunks this index is built from.
 
-    Notes
+    **Notes**
 
-    ****How a name is resolved****, as Lean looks a name up: in the
+    **How a name is resolved**, as Lean looks a name up: in the
     declaration’s namespace and each enclosing one, innermost first, then
     in each namespace open for it (`_root_.` skips all of that). A name
     that matches nothing is tried again without its last components, for
@@ -113,32 +113,31 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
     every declaration it could be naming: it may hold too much, never too
     little of what the text names.
 
-    ****What a text index cannot see.**** Lean finds instances, `@[simp]`
+    **What a text index cannot see.** Lean finds instances, `@[simp]`
     lemmas, coercions and notation without their names appearing in the
     proof, and macros and metaprograms can create declarations under names
     no source line spells. A dossier lists every flagged declaration of
     those kinds in the project as an implicit risk rather than assume it
     unused.
 
-    ****Statement versus proof.**** A theorem’s statement is read with
+    **Statement versus proof.** A theorem’s statement is read with
     `LeanReader(proofs="drop")`; the project definitions it names, and the
     definitions those name in turn, are what the claim means, and a
     dossier quotes each. Names a statement binds (`(s : Real)`, `∀ n`)
     are left out; names found nowhere in the project come from its
     dependencies and are listed as external.
 
-    ****Memory and time.**** Per declaration the index keeps a few integers and
+    **Memory and time.** Per declaration the index keeps a few integers and
     the names its code uses (interned strings); names are resolved only for
     the declarations a dossier reaches, once each. A file is read twice at
     most: once to index it, once more to quote it.
 
-    ****Developer note.**** Edges use the vocabulary of
+    **Developer note.** Edges use the vocabulary of
     `scikitplot.corpus._graph` (`RELATION`, `TRUST`): relation `references`, trust
     `extracted` (a deterministic extractor), producer `PRODUCER`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.lean import LeanIndex
     >>> index = LeanIndex.from_folder("MyProject")
@@ -148,13 +147,12 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
     >>> print(LeanIndex.render(report))
 
     ```
-    Go BackOpen In Tab
 
-    add\_chunks(**chunks**, **\***, **label**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L1499)[#](#scikitplot.lean.LeanIndex.add_chunks "Link to this definition")
+    add\_chunks(*chunks*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1499)
     :   Index the chunks [`LeanReader`](scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") made of one file.
 
         Parameters:
-        :   ****chunks****iterable of dict
+        :   **chunks**iterable of dict
             :   Raw chunks read with `references=True`, `statements=True`
                 and `lines_per_chunk=None` (`proofs="keep"`, the default),
                 for example from a file inside an archive, and with
@@ -163,47 +161,47 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
                 `statement` give results without a statement shape, so
                 [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") cannot group them.
 
-            ****label****str
+            **label**str
             :   How reports name the file.
 
         Parameters:
-        :   * ****chunks**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****]**)
-            * ****label**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **chunks** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]**]*)
+            * **label** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Parts of one long declaration (`part` 2, 3, …) join their first
         part. The chunks’ `source_problems` are the file’s. Without a file
         on disk, reports give locations but no text.
 
-    add\_file(**path**, **\***, **label=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L1310)[#](#scikitplot.lean.LeanIndex.add_file "Link to this definition")
+    add\_file(*path*, *\**, *label=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1310)
     :   Index one `.lean` file.
 
         Parameters:
-        :   ****path****str or pathlib.Path
+        :   **path**str or pathlib.Path
             :   The file.
 
-            ****label****str or None, optional
-            :   How reports name it (default: **path** as given); a relative
+            **label**str or None, optional
+            :   How reports name it (default: *path* as given); a relative
                 path makes reports the same on every machine.
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****label**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **label** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         A file larger than `max_file_bytes`, or nesting deeper than
         `max_scope_depth`, is listed in the summary as skipped, with the
         reason, and indexing goes on.
 
-    add\_folder(**folder**, **\***, **name**, **include\_hidden=False**, **learn\_commands=True**, **source\_root=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L968)[#](#scikitplot.lean.LeanIndex.add_folder "Link to this definition")
+    add\_folder(*folder*, *\**, *name*, *include\_hidden=False*, *learn\_commands=True*, *source\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L968)
     :   Add a project’s files as a layer over what the index holds.
 
         Load a dependency’s saved index once (mathlib, say), then add each
@@ -212,37 +210,37 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         their proofs through both, without reading the dependency again.
 
         Parameters:
-        :   ****folder****str or pathlib.Path
+        :   **folder**str or pathlib.Path
             :   The project’s root, as for [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder").
 
-            ****name****str
+            **name**str
             :   The layer’s name: letters, digits, `_`, `-` and `.`. Its
                 files are labelled `name:path` (`pfr:PFR/Main.lean`), so two
                 projects’ files never share a label.
 
-            ****include\_hidden****bool, optional
+            **include\_hidden**bool, optional
             :   As for [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder"). Default: `False`.
 
-            ****learn\_commands****bool, optional
+            **learn\_commands**bool, optional
             :   Learn the commands the project’s own files define (they apply to
                 the project’s files, never to the layers below, which cannot
                 import it). Default: `True`.
 
-            ****source\_root****str or None, optional
-            :   The folder, under **folder**, that the project’s module names start
+            **source\_root**str or None, optional
+            :   The folder, under *folder*, that the project’s module names start
                 from; `None` (default) finds it from the imports, per layer.
 
         Raises:
         :   ValueError
-            :   If **folder** is not a folder, **name** is not a valid layer name or
+            :   If *folder* is not a folder, *name* is not a valid layer name or
                 is taken, or reading a file fails as in [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder").
 
         Parameters:
-        :   * ****folder**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****include\_hidden**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****learn\_commands**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****source\_root**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **folder** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **include\_hidden** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **learn\_commands** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **source\_root** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   None
@@ -251,32 +249,32 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         > [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load")
         :   Read a saved index, to add layers over.
 
-        Notes
+        **Notes**
 
-        ****User.**** Lean gives every module one name across all packages: a
+        **User.** Lean gives every module one name across all packages: a
         module two layers provide is resolved to the lower layer’s file and
         listed in the summary (`imports.module_clashes`), since Lean would
         refuse to build them together. Files are read with the index’s
         `workers`.
 
-    commands(**layer=''**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L1417)[#](#scikitplot.lean.LeanIndex.commands "Link to this definition")
+    commands(*layer=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1417)
     :   Return the command keywords the files of one layer are read with.
 
         Parameters:
-        :   ****layer****str, optional
+        :   **layer**str, optional
             :   The layer ([`add_folder`](#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder"); `""`, the default, is the first).
 
         Returns:
         :   frozenset of str
             :   The `commands` given to the index and those learned from the
-                files of **layer** and the layers below it (`learn_commands`).
+                files of *layer* and the layers below it (`learn_commands`).
 
         Raises:
         :   ValueError
-            :   If **layer** names no layer.
+            :   If *layer* names no layer.
 
         Parameters:
-        :   ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
@@ -288,33 +286,33 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         [`add_chunks`](#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks")
         :   Index chunks read with these commands.
 
-        Notes
+        **Notes**
 
-        ****User.**** Pass them as `commands` to
+        **User.** Pass them as `commands` to
         [`scikitplot.corpus.LeanReader`](scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") to read a file as the index
         reads it: chunks read so give [`add_chunks`](#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks") the index
         [`add_file`](#scikitplot.lean.LeanIndex.add_file "scikitplot.lean.LeanIndex.add_file") gives.
 
-    discover(**\***, **top=50**, **min\_instances=2**, **patterns=True**, **layer=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3001)[#](#scikitplot.lean.LeanIndex.discover "Link to this definition")
+    discover(*\**, *top=50*, *min\_instances=2*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3001)
     :   Return the candidates a development implies: rules, patterns, claims, anomalies.
 
         Parameters:
-        :   ****top****int, optional
+        :   **top**int, optional
             :   Most items listed per section (each section keeps its full
                 count). Default: 50.
 
-            ****min\_instances****int, optional
+            **min\_instances**int, optional
             :   Fewest theorems of one statement shape that make a pattern.
                 Default: 2.
 
-            ****patterns****bool, optional
+            **patterns**bool, optional
             :   Group results by statement shape and list the `Prop`
                 definitions, both recorded while the files were indexed (no
                 file is read again). `False` leaves them out: no statement
                 shapes, no claim definitions, no `same_statement` on parallel
                 declarations. Default: `True`.
 
-            ****layer****str or None, optional
+            **layer**str or None, optional
             :   List only the declarations of this layer’s files
                 ([`add_folder`](#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder"); `""` is the first). Uses are still counted
                 from every layer: a dependency’s theorem the project names is
@@ -347,44 +345,44 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **top** or **min\_instances** is not a positive integer, or
-                **layer** names no layer.
+            :   If *top* or *min\_instances* is not a positive integer, or
+                *layer* names no layer.
 
         Parameters:
-        :   * ****top**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****min\_instances**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****patterns**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **top** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **min\_instances** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **patterns** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
         > **See also**
         > [`export`](#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export")
         :   The same, written as documents for people and models.
 
-        Notes
+        **Notes**
 
-        ****User.**** Every item is a candidate chosen by a stated rule, with
+        **User.** Every item is a candidate chosen by a stated rule, with
         its `file` and lines: a pattern is not proved general by having
         instances, an anomaly is a question, not a fault. Lean’s kernel
         decides proofs.
 
-        ****Developer.**** Lexical and deterministic: the same files give the
+        **Developer.** Lexical and deterministic: the same files give the
         same report. One pass over the edges counts uses. Shapes are
         16-byte digests taken while indexing, so discovery reads no file
         except to quote the statements of the items it lists; a file gone
         since indexing leaves its items listed without a quote.
 
-    dossier(**target**, **\***, **max\_items=50**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L2635)[#](#scikitplot.lean.LeanIndex.dossier "Link to this definition")
+    dossier(*target*, *\**, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2635)
     :   Gather the evidence on one declaration: its statement, its dependencies, its risks.
 
         Parameters:
-        :   ****target****str
+        :   **target**str
             :   The declaration: its full name, or its last components when
                 those name exactly one declaration.
 
-            ****max\_items****int, optional
+            **max\_items**int, optional
             :   Most items listed per finding (counts are always complete).
                 Default: 50.
 
@@ -396,21 +394,21 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
                 `red_flags` with their paths), `implicit_risks`,
                 `checks` (each with `status` `pass`, `review`,
                 `fail` or `not_checked`), `verdict` and `kernel_steps`.
-                When **target** names no declaration, or several, `matches`
+                When *target* names no declaration, or several, `matches`
                 lists them and nothing else is filled in.
 
         Parameters:
-        :   * ****target**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****max\_items**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **target** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **max\_items** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    export(**folder**, **\***, **targets=()**, **top=50**, **patterns=True**, **layer=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3164)[#](#scikitplot.lean.LeanIndex.export "Link to this definition")
+    export(*folder*, *\**, *targets=()*, *top=50*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3164)
     :   Write helper documents on the project, for people, models and corpora.
 
         Parameters:
-        :   ****folder****str or pathlib.Path
+        :   **folder**str or pathlib.Path
             :   Where to write; created if missing. Files already there under
                 the same names are replaced, each atomically. The export records
                 what it wrote in `.lean-export.json`; the next export into the
@@ -418,23 +416,23 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
                 writes (an old target’s dossier), and never any other file, so
                 exporting twice leaves the folder as one export would.
 
-            ****targets****sequence of str, optional
+            **targets**sequence of str, optional
             :   Declarations to write a dossier on, besides the headline
                 results. Default: none.
 
-            ****top****int, optional
+            **top**int, optional
             :   As for [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"). Default: 50.
 
-            ****patterns****bool, optional
+            **patterns**bool, optional
             :   As for [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"). Default: `True`.
 
-            ****layer****str or None, optional
+            **layer**str or None, optional
             :   As for [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") and [`summary`](#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"): documents on one
                 layer’s files. Default: `None` (every file).
 
         Returns:
         :   list of str
-            :   The files written, relative to **folder**, in writing order:
+            :   The files written, relative to *folder*, in writing order:
                 `README.md` (what each file holds and how items are chosen),
                 `summary.md`/`.json`, `discovery.json`, `rules.md`,
                 `patterns.md`, `claims.md`, `anomalies.md`,
@@ -444,14 +442,14 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **folder** exists and is not a folder, or an option is invalid.
+            :   If *folder* exists and is not a folder, or an option is invalid.
 
         Parameters:
-        :   * ****folder**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****targets**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****top**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****patterns**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **folder** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **targets** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **top** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **patterns** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
@@ -459,11 +457,11 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         > **See also**
         > [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"), [`dossier`](#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier"), [`summary`](#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary")
 
-    find(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L2451)[#](#scikitplot.lean.LeanIndex.find "Link to this definition")
-    :   Return the declarations named **name**, or whose name ends with `.name`.
+    find(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2451)
+    :   Return the declarations named *name*, or whose name ends with `.name`.
 
         Parameters:
-        :   ****name****str
+        :   **name**str
             :   A full name (`Foo.bar`) or its last components (`bar`).
 
         Returns:
@@ -471,27 +469,27 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
             :   Their locations, in reading order.
 
         Parameters:
-        :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    classmethod from\_folder(**folder**, **\***, **include\_hidden=False**, **learn\_commands=True**, **workers=1**, **\*\*options**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L904)[#](#scikitplot.lean.LeanIndex.from_folder "Link to this definition")
-    :   Index every `.lean` file under **folder**, in sorted order.
+    classmethod from\_folder(*folder*, *\**, *include\_hidden=False*, *learn\_commands=True*, *workers=1*, *\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L904)
+    :   Index every `.lean` file under *folder*, in sorted order.
 
         Parameters:
-        :   ****folder****str or pathlib.Path
+        :   **folder**str or pathlib.Path
             :   The project, or the part of it to index.
 
-            ****include\_hidden****bool, optional
+            **include\_hidden**bool, optional
             :   Also read files under a folder whose name starts with `.`,
                 such as Lake’s `.lake/packages` (the project’s dependencies,
                 often far larger than the project). Default: `False`.
                 Symbolic links to folders are never followed; a link to a file
-                is read only when it resolves inside **folder**, and is otherwise
+                is read only when it resolves inside *folder*, and is otherwise
                 listed as skipped. The same files are read on every Python.
 
-            ****workers****int or None, optional
+            **workers**int or None, optional
             :   Processes that read the files (`concurrent.futures`, standard
                 library). `1` (default) reads them here, one at a time;
                 `None` uses every CPU. Files are read independently and added
@@ -499,14 +497,14 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
                 any number of workers. Worth it for large projects: starting
                 the processes and sending the records back cost a little.
 
-            ****learn\_commands****bool, optional
+            **learn\_commands**bool, optional
             :   Before indexing, read every file for the commands the project
                 defines (`elab`, `macro` or `syntax "kw" ... : command`)
                 and treat each keyword as a command (`commands`), so an
                 invocation is a chunk of its own and the code it runs can be
                 followed. Default: `True`.
 
-            ****\*\*options****
+            **\*\*options**
             :   As for [`LeanIndex`](#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex").
 
         Returns:
@@ -514,39 +512,39 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **folder** is not a folder, or an option is invalid.
+            :   If *folder* is not a folder, or an option is invalid.
 
         Parameters:
-        :   * ****folder**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****include\_hidden**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****learn\_commands**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****workers**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-            * ****options**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **folder** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **include\_hidden** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **learn\_commands** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **workers** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+            * **options** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**LeanIndex**](#scikitplot.lean.LeanIndex "scikitplot.lean._index.LeanIndex")
+        :   [*LeanIndex*](#scikitplot.lean.LeanIndex "scikitplot.lean._index.LeanIndex")
 
-    learn\_commands(**defined**, **\***, **label**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L1351)[#](#scikitplot.lean.LeanIndex.learn_commands "Link to this definition")
+    learn\_commands(*defined*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1351)
     :   Learn the commands one file defines, as [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") learns them.
 
         Parameters:
-        :   ****defined****mapping of str to int
+        :   **defined**mapping of str to int
             :   Keyword to the line of its definition, as
                 [`defined_commands`](scikitplot.lean.defined_commands.html#scikitplot.lean.defined_commands "scikitplot.lean.defined_commands") returns them for the file’s text.
 
-            ****label****str
+            **label**str
             :   How reports name the file (the label it is added under).
 
         Raises:
         :   TypeError
-            :   If **defined** is not a mapping, or **label** is not a str.
+            :   If *defined* is not a mapping, or *label* is not a str.
 
             ValueError
             :   If a keyword is not an identifier, or a line is not an int >= 1.
 
         Parameters:
-        :   * ****defined**** ([**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]**)
-            * ****label**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **defined** ([*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]*)
+            * **label** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   None
@@ -554,9 +552,9 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         > **See also**
         > [`defined_commands`](scikitplot.lean.defined_commands.html#scikitplot.lean.defined_commands "scikitplot.lean.defined_commands"), [`commands`](#scikitplot.lean.LeanIndex.commands "scikitplot.lean.LeanIndex.commands"), [`add_chunks`](#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks")
 
-        Notes
+        **Notes**
 
-        ****User.**** To index files one at a time as [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder")
+        **User.** To index files one at a time as [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder")
         indexes a folder (the members of an archive, say): learn every
         file’s commands first, then read each file with
         `commands=index.commands()` and add it. Where a keyword is
@@ -567,14 +565,14 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         first layer’s (its definitions win over a higher layer’s); files
         already added were read without them.
 
-    classmethod load(**path**, **\***, **root=None**, **graph='python'**, **workers=1**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3272)[#](#scikitplot.lean.LeanIndex.load "Link to this definition")
+    classmethod load(*path*, *\**, *root=None*, *graph='python'*, *workers=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3272)
     :   Read an index written by [`save`](#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save").
 
         Parameters:
-        :   ****path****str or pathlib.Path
+        :   **path**str or pathlib.Path
             :   The snapshot.
 
-            ****root****str, pathlib.Path, dict or None, optional
+            **root**str, pathlib.Path, dict or None, optional
             :   The project folder the snapshot was made from. With it, reports
                 quote statements and definitions from the files inside it; a
                 label that would lead outside it is not read. With layers
@@ -582,10 +580,10 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
                 for the first). `None` (default): no file is read, and reports
                 give each item’s file and lines without its text.
 
-            ****graph****{“python”, “numpy”, “scipy”}, optional
+            **graph**{“python”, “numpy”, “scipy”}, optional
             :   As for [`LeanIndex`](#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"). Default: `"python"`.
 
-            ****workers****int or None, optional
+            **workers**int or None, optional
             :   As for [`LeanIndex`](#scikitplot.lean.LeanIndex "scikitplot.lean.LeanIndex"). Default: `1`.
 
         Returns:
@@ -603,39 +601,39 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
             :   If the file cannot be read.
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****root**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]** **|** **None**)
-            * ****graph**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****workers**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **root** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* [*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]* *|* *None*)
+            * **graph** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **workers** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**LeanIndex**](#scikitplot.lean.LeanIndex "scikitplot.lean._index.LeanIndex")
+        :   [*LeanIndex*](#scikitplot.lean.LeanIndex "scikitplot.lean._index.LeanIndex")
 
         > **See also**
         > [`save`](#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save")
         :   Write a snapshot.
 
-    near\_duplicates(**\***, **threshold=0.8**, **layer=None**, **against=None**, **min\_pairs=4**, **top=50**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3088)[#](#scikitplot.lean.LeanIndex.near_duplicates "Link to this definition")
+    near\_duplicates(*\**, *threshold=0.8*, *layer=None*, *against=None*, *min\_pairs=4*, *top=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3088)
     :   Find results whose statements are nearly the same, but not of one shape.
 
         Parameters:
-        :   ****threshold****float, optional
+        :   **threshold**float, optional
             :   Least Jaccard similarity of two statements’ sets of adjacent
                 token pairs, in (0, 1]. Statements are compared by their shapes
                 (bound names renamed in order, numerals replaced), as
                 [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") groups them. Default: 0.8.
 
-            ****layer, against****str or None, optional
-            :   Pairs with one result in layer **layer** and the other in layer
-                **against** (`""` is the first; `None`: any). A project
+            **layer, against**str or None, optional
+            :   Pairs with one result in layer *layer* and the other in layer
+                *against* (`""` is the first; `None`: any). A project
                 restating its dependency: `layer="project", against=""`.
                 Default: `None` for both.
 
-            ****min\_pairs****int, optional
+            **min\_pairs**int, optional
             :   Fewest token pairs a statement needs to be compared: in a tiny
                 statement one token decides. Default: 4.
 
-            ****top****int, optional
+            **top**int, optional
             :   Most pairs listed; `pairs` keeps the full count. Default: 50.
 
         Returns:
@@ -648,31 +646,31 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **threshold** is not in (0, 1], **min\_pairs** or **top** is not a
-                positive integer, or **layer** or **against** names no layer.
+            :   If *threshold* is not in (0, 1], *min\_pairs* or *top* is not a
+                positive integer, or *layer* or *against* names no layer.
 
         Parameters:
-        :   * ****threshold**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-            * ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****against**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****min\_pairs**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****top**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **threshold** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+            * **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **against** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **min\_pairs** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **top** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
         > **See also**
         > [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover")
         :   Results of one statement shape (`statement_shapes`).
 
-        Notes
+        **Notes**
 
-        ****User.**** Every pair at or above **threshold** is found and none
+        **User.** Every pair at or above *threshold* is found and none
         below: the search is exact, not sampled. A pair is a candidate,
         two statements to read side by side: one may generalize the other,
         restate it, or differ where it matters.
 
-        ****Developer.**** With `keep_shapes=True` the shapes kept when the
+        **Developer.** With `keep_shapes=True` the shapes kept when the
         files were read are used, and no file is read (a snapshot without
         its files is enough). Otherwise the statements are read again, as
         the index reads them, with the index’s `workers`. Either way the
@@ -681,26 +679,26 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         first (`_similar.similar_pairs`). On mathlib4 with PFR it
         compares about 200,000 statements; see the user guide for times.
 
-    refresh(**layer=''**, **\***, **folder=None**, **include\_hidden=False**, **learn\_commands=True**, **max\_items=50**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L1063)[#](#scikitplot.lean.LeanIndex.refresh "Link to this definition")
+    refresh(*layer=''*, *\**, *folder=None*, *include\_hidden=False*, *learn\_commands=True*, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1063)
     :   Read again only what changed in one layer’s folder: new, changed and gone files.
 
         Parameters:
-        :   ****layer****str, optional
+        :   **layer**str, optional
             :   The layer ([`add_folder`](#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder"); `""`, the default, is the first).
 
-            ****folder****str or pathlib.Path or None, optional
+            **folder**str or pathlib.Path or None, optional
             :   Where the layer’s files are now. `None` (default): the folder
                 it was read from, or given as `root` to [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load").
 
-            ****include\_hidden****bool, optional
+            **include\_hidden**bool, optional
             :   As for [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder"); give what the layer was read with.
                 Default: `False`.
 
-            ****learn\_commands****bool, optional
+            **learn\_commands**bool, optional
             :   As for [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder"); give what the layer was read with.
                 Default: `True`.
 
-            ****max\_items****int, optional
+            **max\_items**int, optional
             :   Most file labels listed per change. Default: 50.
 
         Returns:
@@ -712,34 +710,34 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **layer** names no layer, it has no known folder and **folder**
+            :   If *layer* names no layer, it has no known folder and *folder*
                 is not given, the folder is not a folder, a new file’s label
                 would name another layer, or the layers above must be read
                 again and one of their files has no known path.
 
         Parameters:
-        :   * ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****folder**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
-            * ****include\_hidden**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****learn\_commands**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-            * ****max\_items**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   * **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **folder** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
+            * **include\_hidden** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **learn\_commands** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+            * **max\_items** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
         > **See also**
         > [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder"), [`add_folder`](#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder"), [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load")
 
-        Notes
+        **Notes**
 
-        ****User.**** The index after a refresh is the index a new read of the
+        **User.** The index after a refresh is the index a new read of the
         same files would give, down to the bytes [`save`](#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save") writes. Every
         file of the layer is read once, for its digest (BLAKE2b, 128 bits)
         and the commands it defines; only new files and those whose digest
         changed are parsed again. A file the index skipped is always read
         again.
 
-        ****Developer.**** When the commands the layer defines change, every
+        **Developer.** When the commands the layer defines change, every
         file of the layer and of the layers above is read again: a command
         changes how the files that can use it are split. Otherwise the
         stale files are dropped (`_drop_files`, one renumbering) and
@@ -752,55 +750,54 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         the folder again; on 175,187 files, 13 s with nothing changed
         against 222 s.
 
-    static render(**report**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3323)[#](#scikitplot.lean.LeanIndex.render "Link to this definition")
+    static render(*report*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3323)
     :   Render a report of [`summary`](#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`dossier`](#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier"), [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"), [`refresh`](#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") or [`near_duplicates`](#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates") as Markdown.
 
         Every item keeps its `file:line`, so the text is as checkable as
         the data.
 
         Parameters:
-        :   ****report**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   **report** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    save(**path**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L3225)[#](#scikitplot.lean.LeanIndex.save "Link to this definition")
+    save(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3225)
     :   Write the index to one file, to load back with [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load").
 
         Parameters:
-        :   ****path****str or pathlib.Path
+        :   **path**str or pathlib.Path
             :   The file to write (replaced atomically if it exists); its folder
                 is made if needed.
 
         Returns:
         :   pathlib.Path
-            :   **path**.
+            :   *path*.
 
         Raises:
         :   ValueError
-            :   If **path** is a folder.
+            :   If *path* is a folder.
 
         Parameters:
-        :   ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        :   **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
         > **See also**
         > [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load")
         :   Read a saved index.
 
-        Notes
+        **Notes**
 
-        ****User.**** A snapshot holds the index, not its caches, in the format
+        **User.** A snapshot holds the index, not its caches, in the format
         `lean.index.snapshot/1`: numbers and text only, nothing that runs
         when loaded, with a checksum. The same files give the same bytes,
         whatever order they were added in. Files are named by label, not
         by path, so a snapshot can be moved and shared.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import tempfile, pathlib
         >>> from scikitplot.lean import LeanIndex
@@ -812,17 +809,16 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
         't'
 
         ```
-        Go BackOpen In Tab
 
-    summary(**\***, **max\_items=50**, **layer=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/lean/_index.py#L2468)[#](#scikitplot.lean.LeanIndex.summary "Link to this definition")
+    summary(*\**, *max\_items=50*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2468)
     :   Describe the project: sizes, kinds, flags, duplicates, imports, extensions, problems.
 
         Parameters:
-        :   ****max\_items****int, optional
+        :   **max\_items**int, optional
             :   Most examples listed per finding; every list says how many there
                 are in all, and whether it was cut. Default: 50.
 
-            ****layer****str or None, optional
+            **layer**str or None, optional
             :   Describe only the files of this layer ([`add_folder`](#scikitplot.lean.LeanIndex.add_folder "scikitplot.lean.LeanIndex.add_folder"); `""`
                 is the first): a project without the dependencies below it.
                 `None` (default) describes every file.
@@ -834,25 +830,25 @@ class scikitplot.lean.LeanIndex(**\***, **dialect='lean4'**, **commands=()**, **
 
         Raises:
         :   ValueError
-            :   If **max\_items** is not a positive integer or **layer** names no
+            :   If *max\_items* is not a positive integer or *layer* names no
                 layer.
 
         Parameters:
-        :   * ****max\_items**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****layer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **max\_items** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **layer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****User.**** A layer’s summary counts and lists what its own files
+        **User.** A layer’s summary counts and lists what its own files
         hold. Names still resolve through every layer, so a duplicate
         name or a module clash is listed when one of its files is in the
         layer, with all of its places, and a missing module when a file of
         the layer imports it.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_lean_reader_script_thumb.png)
 

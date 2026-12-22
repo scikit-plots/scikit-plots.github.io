@@ -1,6 +1,6 @@
-# template\_root[#](#template-root "Link to this heading")
+# template\_root
 
-scikitplot.cython.template\_root()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L433)[#](#scikitplot.cython.template_root "Link to this definition")
+scikitplot.cython.template\_root()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L433)
 :   Return the on-disk template root directory.
 
     Returns:
@@ -8,6 +8,4 @@ scikitplot.cython.template\_root()[[source]](https://github.com/scikit-plots/sci
         :   Template root directory.
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.cython.template_root.rst)[Show Source](../../_sources/modules/generated/scikitplot.cython.template_root.rst.txt)
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")

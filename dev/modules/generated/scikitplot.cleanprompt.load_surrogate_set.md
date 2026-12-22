@@ -1,10 +1,10 @@
-# load\_surrogate\_set[#](#load-surrogate-set "Link to this heading")
+# load\_surrogate\_set
 
-scikitplot.cleanprompt.load\_surrogate\_set(**path**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_surrogate_sets.py#L724)[#](#scikitplot.cleanprompt.load_surrogate_set "Link to this definition")
+scikitplot.cleanprompt.load\_surrogate\_set(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L724)
 :   Read and validate a surrogate set from a `.yaml`, `.yml` or `.json` file.
 
     Parameters:
-    :   ****path****path-like
+    :   **path**path-like
         :   The set file. YAML needs PyYAML; JSON needs nothing.
 
     Returns:
@@ -19,12 +19,12 @@ scikitplot.cleanprompt.load\_surrogate\_set(**path**)[[source]](https://github.c
         :   If the file is missing, too large, or of an unknown type.
 
     Parameters:
-    :   ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+    :   **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
 
     Return type:
-    :   [**SurrogateSet**](scikitplot.cleanprompt.SurrogateSet.html#scikitplot.cleanprompt.SurrogateSet "scikitplot.cleanprompt._surrogate_sets.SurrogateSet")
+    :   [*SurrogateSet*](scikitplot.cleanprompt.SurrogateSet.html#scikitplot.cleanprompt.SurrogateSet "scikitplot.cleanprompt._surrogate_sets.SurrogateSet")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 

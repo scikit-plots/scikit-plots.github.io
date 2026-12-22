@@ -1,6 +1,6 @@
-# Troubleshooting and questions[#](#troubleshooting-and-questions "Link to this heading")
+# Troubleshooting and questions
 
-## When output is surprising[#](#when-output-is-surprising "Link to this heading")
+## When output is surprising
 
 Debug the boundary in this order:
 
@@ -22,67 +22,67 @@ Debug the boundary in this order:
 machine-readable diagnostics; human-readable output is intended for terminal
 use.
 
-## Questions[#](#questions "Link to this heading")
+## Questions
 
-****I installed spaCy and ``–ner`` still fails.****
+**I installed spaCy and ``–ner`` still fails.**
 :   Installing the package is the first of two steps; the model is the second.
     The error names it — for English, `python -m spacy download
     en_core_web_sm`. `doctor --ner` shows `assets_ready: false` until it
     is there.
 
-****I downloaded NLTK’s data and it still says a package is missing.****
+**I downloaded NLTK’s data and it still says a package is missing.**
 :   NLTK 3.9 moved its tagger and chunker to new data packages
     (`averaged_perceptron_tagger_eng`, `maxent_ne_chunker_tab`). Older
     packages on disk are found but cannot be loaded by a newer NLTK. Run the
     exact command in the error; it names both the new and the old package for
     every missing group.
 
-****NLTK’s download fails with a “proxied fetch” message.****
+**NLTK’s download fails with a “proxied fetch” message.**
 :   Recent NLTK releases refuse to download through a proxy unless told it is
     trusted, and their message names the setting. That decision is about your
     network; read NLTK’s message before changing it.
 
-****``auto`` chose NLTK although spaCy is installed.****
-:   `auto` picks the first engine that is **ready**. spaCy without its model is
+**``auto`` chose NLTK although spaCy is installed.**
+:   `auto` picks the first engine that is *ready*. spaCy without its model is
     not, so a ready NLTK is chosen. `doctor --ner` shows both engines’
     readiness and which one `auto` would run.
 
-****The redacted text looks unchanged.****
+**The redacted text looks unchanged.**
 :   Either there was nothing the active detectors recognise, or the relevant
     detector is off. The report says which: an empty result together with a
-    high-severity blind spot is an **alert**, not a success.
+    high-severity blind spot is an *alert*, not a success.
 
-****A value with an odd character in it was missed.****
+**A value with an odd character in it was missed.**
 :   Invisible format characters, full-width letters and Unicode spaces or
     dashes are read through the detection view, as are letters and digits of
     another script that look like ASCII ones, and email addresses may hold
     letters of any script. A disguise outside these
     ([What it protects, and what it does not](security_and_limits.html#cleanprompt-security)) needs `--hide`.
 
-****The model rewrote a placeholder and it was not restored.****
+**The model rewrote a placeholder and it was not restored.**
 :   `decode` repairs case, separator, Markdown escaping and line-wrap
     rewrites of labels the vault holds, and reports every repair. Anything
     further is listed as unresolved. `--style surrogate` avoids the problem
     for names and contact details by not sending a bracket token at all.
 
-****``–hide -secret`` is refused.****
+**``–hide -secret`` is refused.**
 :   A value that starts with a dash is written attached: `--hide=-secret`.
     A text argument that starts with a dash needs `--` in front of it.
 
-****``–form json`` is an error.****
+**``–form json`` is an error.**
 :   Long options are never abbreviated, so a script that works today keeps
     working when a later version adds an option with the same prefix.
 
-****Can I put the vault next to my files?****
+**Can I put the vault next to my files?**
 :   You can with `--vault PATH`, but the default deliberately avoids the
     working directory: a vault holds the removed values, and beside your files
     it is one `git add .` away from being committed.
 
-****``flask –debug`` is refused in my container.****
+**``flask –debug`` is refused in my container.**
 :   By design. The debugger runs code typed into the browser, and the page has
     no authentication. Use `--debug` on `127.0.0.1` only.
 
-****A custom pattern made a run hang.****
+**A custom pattern made a run hang.**
 :   Python’s regular expressions backtrack, and a pattern with nested
     repetition can take exponential time on a near-match. Such patterns are
     reported when they load; `cleanprompt packs --pack-file FILE --check`
@@ -90,12 +90,12 @@ use.
     from hanging whatever the pattern, set `--pattern-timeout SECONDS`
     (needs `regex`; [A time limit for custom patterns](files_and_packs.html#cleanprompt-pattern-timeout)).
 
-****A run stops with ``PatternTimeoutError``.****
+**A run stops with ``PatternTimeoutError``.**
 :   That document was not cleaned, and nothing from it was written. Rewrite
     the named pattern (`packs --check` suggests how), raise the limit, or
     leave the pack out of the run.
 
-****A ``warning: … nested-quantifier`` line appears when my pack loads.****
+**A ``warning: … nested-quantifier`` line appears when my pack loads.**
 :   The pack loaded and the run continues; the warning goes to standard
     error, so standard output is unchanged. Rewrite the pattern as the
     warning suggests. If you are sure its inputs are safe, mark it
@@ -103,25 +103,25 @@ use.
     `--pattern-risk ignore` to silence the check for one run, or
     `refuse` to make findings stop the run.
 
-****``–surrogates`` is refused.****
+**``–surrogates`` is refused.**
 :   It needs `--style surrogate`; the set only changes which names are used.
     A set that lists `EMAIL`, `PHONE`, `URL` or a credential kind is
     refused because those forms are fixed ([Your own invented names](how_it_works.html#cleanprompt-surrogate-sets)).
 
-****A set entry “is listed under avoid”.****
+**A set entry “is listed under avoid”.**
 :   The entry equals a word in the set’s own `avoid` list, ignoring case
     and separators, so `decode` would rewrite that word wherever the reply
     used it. Remove the entry or the word. A run that issues fewer stand-ins
     than expected may be skipping avoided combined names or built-in names;
     the remaining values get placeholders.
 
-****Encoding says “Appending would mix two kinds of stand-in”.****
+**Encoding says “Appending would mix two kinds of stand-in”.**
 :   The vault was written with another `--style` or surrogate set; the
     message names it. Pass the same options again, or start a new vault with
     `--vault-mode overwrite` or another `--vault`. Decoding never needs
     the set file.
 
-## Examples and API reference[#](#examples-and-api-reference "Link to this heading")
+## Examples and API reference
 
 The executable gallery is a learning path covering the base API, the command
 line, notebooks and modules, policies, encryption, packs and formats, batch

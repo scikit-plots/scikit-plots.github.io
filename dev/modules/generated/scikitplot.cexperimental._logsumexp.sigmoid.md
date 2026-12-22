@@ -1,6 +1,6 @@
-# sigmoid[#](#sigmoid "Link to this heading")
+# sigmoid
 
-scikitplot.cexperimental.\_logsumexp.sigmoid(**x**, **axis=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexperimental/_logsumexp.py#L19)[#](#scikitplot.cexperimental._logsumexp.sigmoid "Link to this definition")
+scikitplot.cexperimental.\_logsumexp.sigmoid(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L19)
 :   Compute the sigmoid function for the input array `x`.
 
     The sigmoid function is defined as:
@@ -14,11 +14,11 @@ scikitplot.cexperimental.\_logsumexp.sigmoid(**x**, **axis=None**)[[source]](htt
     Added in version 0.3.9.
 
     Parameters:
-    :   ****x****array-like
+    :   **x**array-like
         :   Input array for which to compute the sigmoid. This can be a list,
             numpy array, or any array-like structure.
 
-        ****axis****int or None, optional
+        **axis**int or None, optional
         :   Axis or axes along which to compute the sigmoid. If None, the sigmoid
             will be computed over the entire array. The default is None.
 
@@ -26,9 +26,8 @@ scikitplot.cexperimental.\_logsumexp.sigmoid(**x**, **axis=None**)[[source]](htt
     :   numpy.ndarray
         :   The sigmoid of each element in `x`, with the same shape as `x`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from scikitplot.cexperimental._logsumexp import sigmoid
@@ -37,4 +36,3 @@ scikitplot.cexperimental.\_logsumexp.sigmoid(**x**, **axis=None**)[[source]](htt
     array([0.5       , 0.7310586 , 0.88079708])
 
     ```
-    Go BackOpen In Tab

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-clustering-plot-silhouette-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_silhouette with examples[#](#plot-silhouette-with-examples "Link to this heading")
+# plot\_silhouette with examples
 
 An example showing the [`plot_silhouette`](../../modules/generated/scikitplot.api.metrics.plot_silhouette.html#scikitplot.api.metrics.plot_silhouette "scikitplot.api.metrics.plot_silhouette") function
 used by a scikit-learn clusterer.
@@ -13,7 +13,7 @@ used by a scikit-learn clusterer.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.cluster import KMeans
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -52,7 +52,7 @@ cluster_labels = model.fit_predict(X_train)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -71,7 +71,7 @@ ax = sp.metrics.plot_silhouette(
 
 Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: bar](../../_tags/plot-type-bar.html) [plot-type: silhouette](../../_tags/plot-type-silhouette.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.273 seconds)
+**Total running time of the script:** (0 minutes 0.273 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo4.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/clustering/plot_silhouette_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo4.svg)](../../lite/lab/index.html?path=auto_examples/clustering/plot_silhouette_script.ipynb)
 
@@ -81,7 +81,7 @@ Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-wo
 
 [`Download zipped: plot_silhouette_script.zip`](../../_downloads/4179b53cf53ff8a8bcdee839d9328740/plot_silhouette_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_elbow_script_thumb.png)
 

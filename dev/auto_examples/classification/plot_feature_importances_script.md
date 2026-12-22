@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-classification-plot-feature-importances-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_feature\_importances with examples[#](#plot-feature-importances-with-examples "Link to this heading")
+# plot\_feature\_importances with examples
 
 An example showing the [`plot_feature_importances`](../../modules/generated/scikitplot.api.estimators.plot_feature_importances.html#scikitplot.api.estimators.plot_feature_importances "scikitplot.api.estimators.plot_feature_importances") function
 used by a scikit-learn classifier.
@@ -13,7 +13,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -50,7 +50,7 @@ model = RandomForestClassifier(random_state=0).fit(X_train, y_train)
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -74,7 +74,7 @@ in this example:
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: bar](../../_tags/plot-type-bar.html) [plot-type: eval](../../_tags/plot-type-eval.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.597 seconds)
+**Total running time of the script:** (0 minutes 0.597 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo2.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/classification/plot_feature_importances_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo2.svg)](../../lite/lab/index.html?path=auto_examples/classification/plot_feature_importances_script.ipynb)
 
@@ -84,7 +84,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_feature_importances_script.zip`](../../_downloads/a95d7143f8c619ed005b5a91e15b7140/plot_feature_importances_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_silhouette_script_thumb.png)
 

@@ -1,5 +1,3 @@
-# Python API[#](#python-api "Link to this heading")
+# Python API
 
 User Note.
-
-[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/user_guide/memmap/python_api.rst)[Show Source](../../_sources/user_guide/memmap/python_api.rst.txt)

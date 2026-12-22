@@ -1,6 +1,6 @@
-# c\_api\_prereqs[#](#c-api-prereqs "Link to this heading")
+# c\_api\_prereqs
 
-scikitplot.cython.c\_api\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L650)[#](#scikitplot.cython.c_api_prereqs "Link to this definition")
+scikitplot.cython.c\_api\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L650)
 :   Check prerequisites own custom C-API.
 
     Validates Cython (for `.pyx` transpilation), NumPy (for
@@ -12,21 +12,19 @@ scikitplot.cython.c\_api\_prereqs()[[source]](https://github.com/scikit-plots/sc
         :   Keys: `cython`, `numpy`, `setuptools`.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Master user note****: use [`collect_c_api_sources`](scikitplot.cython.collect_c_api_sources.html#scikitplot.cython.collect_c_api_sources "scikitplot.cython.collect_c_api_sources") to glob C
+    **Master user note**: use [`collect_c_api_sources`](scikitplot.cython.collect_c_api_sources.html#scikitplot.cython.collect_c_api_sources "scikitplot.cython.collect_c_api_sources") to glob C
     source trees. Pass the result as `extra_sources` to
     [`scikitplot.cython.compile_and_load`](scikitplot.cython.compile_and_load.html#scikitplot.cython.compile_and_load "scikitplot.cython.compile_and_load").
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> result = c_api_prereqs()
     >>> all(k in result for k in ("cython", "numpy", "setuptools"))
     True
 
     ```
-    Go BackOpen In Tab

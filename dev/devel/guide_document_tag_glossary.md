@@ -1,13 +1,13 @@
-# [Tag Glossary](#id1)[#](#tag-glossary "Link to this heading")
+# [Tag Glossary](#id1)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 
-## [API tags: what content from the API reference is in the example?](#id2)[#](#api-tags-what-content-from-the-api-reference-is-in-the-example "Link to this heading")
+## [API tags: what content from the API reference is in the example?](#id2)
 
 | `tag` | use case |
 | --- | --- |
-| ****Primary or relevant plot component**** | |
+| **Primary or relevant plot component** | |
 | `component: axes` | remarkable or very clear use of component |
 | `component: axis` |  |
 | `component: marker` |  |
@@ -23,7 +23,7 @@
 | `component: error` |  |
 | `component: animation` |  |
 |  |  |
-| ****Styling**** | |
+| **Styling** | |
 | Use these tags when plot contains a teachable example | |
 | `styling: color` |  |
 | `styling: shape` |  |
@@ -35,7 +35,7 @@
 | `styling: small-multiples` |  |
 | `styling: conditional` | styling is determined programmatically by a condition being met |
 |  |  |
-| ****Interactivity**** | |
+| **Interactivity** | |
 | `interactivity: event handling` |  |
 | `interactivity: click` |  |
 | `interactivity: mouseover` |  |
@@ -45,7 +45,7 @@
 | `interactivity: drag` |  |
 | `interactivity: scroll` |  |
 |  |  |
-| ****Plot Type**** | |
+| **Plot Type** | |
 | `plot-type: bar` | example contains a bar plot |
 | `plot-type: line` | example contains a line plot |
 | `plot-type: pie` | example contains a pie plot |
@@ -55,7 +55,7 @@
 | `plot-type: specialty` |  |
 | `plot-type: scatter` |  |
 
-## [Structural tags: what format is the example? What context can we provide?](#id3)[#](#structural-tags-what-format-is-the-example-what-context-can-we-provide "Link to this heading")
+## [Structural tags: what format is the example? What context can we provide?](#id3)
 
 | `tag` | use case |
 | --- | --- |
@@ -69,7 +69,7 @@
 | `purpose: fun` | just for fun! |
 | `purpose: showcase` | good showcase example |
 
-## [Domain tags: what discipline(s) might seek this example consistently?](#id4)[#](#domain-tags-what-discipline-s-might-seek-this-example-consistently "Link to this heading")
+## [Domain tags: what discipline(s) might seek this example consistently?](#id4)
 
 It’s futile to draw fences around “who owns what”, and that’s not the point of domain
 tags. See below for a list of existing domain tags. If you don’t see the one you’re
@@ -84,7 +84,7 @@ looking for and you think it should exist, consider proposing it.
 | `domain: oceanography` |  |
 | `domain: signal-processing` |  |
 
-## [Internal tags: what information is helpful for maintainers or contributors?](#id5)[#](#internal-tags-what-information-is-helpful-for-maintainers-or-contributors "Link to this heading")
+## [Internal tags: what information is helpful for maintainers or contributors?](#id5)
 
 These tags should be used only for development purposes; therefore please add them
 separately behind a version guard:

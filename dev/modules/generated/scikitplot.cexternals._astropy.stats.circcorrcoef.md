@@ -1,47 +1,47 @@
-# circcorrcoef[#](#circcorrcoef "Link to this heading")
+# circcorrcoef
 
-scikitplot.cexternals.\_astropy.stats.circcorrcoef(**alpha**, **beta**, **axis=None**, **weights\_alpha=None**, **weights\_beta=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/circstats.py#L338)[#](#scikitplot.cexternals._astropy.stats.circcorrcoef "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circcorrcoef(*alpha*, *beta*, *axis=None*, *weights\_alpha=None*, *weights\_beta=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L338)
 :   Computes the circular correlation coefficient between two array of
     circular data.
 
     Parameters:
-    :   ****alpha****ndarray or `~astropy.units.Quantity`
+    :   **alpha**ndarray or `~astropy.units.Quantity`
         :   Array of circular (directional) data, which is assumed to be in
             radians whenever `data` is `numpy.ndarray`.
 
-        ****beta****ndarray or `~astropy.units.Quantity`
+        **beta**ndarray or `~astropy.units.Quantity`
         :   Array of circular (directional) data, which is assumed to be in
             radians whenever `data` is `numpy.ndarray`.
 
-        ****axis****int, optional
+        **axis**int, optional
         :   Axis along which circular correlation coefficients are computed.
             The default is the compute the circular correlation coefficient of the
             flattened array.
 
-        ****weights\_alpha****numpy.ndarray, optional
+        **weights\_alpha**numpy.ndarray, optional
         :   In case of grouped data, the i-th element of `weights_alpha`
             represents a weighting factor for each group such that
             `sum(weights_alpha, axis)` equals the number of observations.
             See [[1]](#r8328030b8054-1), remark 1.4, page 22, for detailed explanation.
 
-        ****weights\_beta****numpy.ndarray, optional
+        **weights\_beta**numpy.ndarray, optional
         :   See description of `weights_alpha`.
 
     Returns:
-    :   ****rho****ndarray or `~astropy.units.Quantity` [‘dimensionless’]
+    :   **rho**ndarray or `~astropy.units.Quantity` [‘dimensionless’]
         :   Circular correlation coefficient.
 
     Parameters:
-    :   * ****alpha**** (**NDArray** **|** **Quantity**)
-        * ****beta**** (**NDArray** **|** **Quantity**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****weights\_alpha**** (**NDArray** **|** **None**)
-        * ****weights\_beta**** (**NDArray** **|** **None**)
+    :   * **alpha** (*NDArray* *|* *Quantity*)
+        * **beta** (*NDArray* *|* *Quantity*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **weights\_alpha** (*NDArray* *|* *None*)
+        * **weights\_beta** (*NDArray* *|* *None*)
 
     Return type:
     :   NDArray | Quantity
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -54,9 +54,8 @@ scikitplot.cexternals.\_astropy.stats.circcorrcoef(**alpha**, **beta**, **axis=N
     Circular Statistics (2001)’”. 2015.
     <<https://cran.r-project.org/web/packages/CircStats/CircStats.pdf>>
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from astropy.stats import circcorrcoef
@@ -70,4 +69,3 @@ scikitplot.cexternals.\_astropy.stats.circcorrcoef(**alpha**, **beta**, **axis=N
     <Quantity 0.2704648826748831>
 
     ```
-    Go BackOpen In Tab

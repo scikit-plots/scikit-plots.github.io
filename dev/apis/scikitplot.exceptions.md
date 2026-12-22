@@ -1,9 +1,9 @@
-# scikitplot.exceptions[#](#module-scikitplot.exceptions "Link to this heading")
+# scikitplot.exceptions
 
 Custom warnings and errors used across scikit-plots.
 
 This module contains errors/exceptions and warnings of general use for
-scikit-plots. Exceptions that are specific to a given subpackage should **not** be
+scikit-plots. Exceptions that are specific to a given subpackage should *not* be
 here, but rather in the particular subpackage.
 
 The builtin warning hierarchy is:
@@ -16,11 +16,11 @@ Warning
 
 ```
 
-Notes
+**Notes**
 
-****Developer notes****
+**Developer notes**
 
-* Do **not** import this module from `__init__.py` before it has been fully
+* Do *not* import this module from `__init__.py` before it has been fully
   bootstrapped. The `_is_loaded` guard prevents accidental re-import, which
   would create duplicate class identities and break `isinstance` checks across
   reload boundaries.
@@ -30,9 +30,9 @@ Notes
   the JSON payload; callers must not assume a particular type.
 * `__getattr__` at module scope handles the deprecated `ErfaError` /
   `ErfaWarning` aliases. `stacklevel=2` ensures the warning frame points
-  at the **caller** rather than at the `__getattr__` body itself.
+  at the *caller* rather than at the `__getattr__` body itself.
 
-## Errors[#](#errors "Link to this heading")
+## Errors
 
 |  |  |
 | --- | --- |
@@ -46,7 +46,7 @@ Notes
 | [`ScikitplotTraceDataCorrupted`](../modules/generated/scikitplot.exceptions.ScikitplotTraceDataCorrupted.html#scikitplot.exceptions.ScikitplotTraceDataCorrupted "scikitplot.exceptions.ScikitplotTraceDataCorrupted") | Exception thrown when trace data is corrupted. |
 | [`ScikitplotTraceDataNotFound`](../modules/generated/scikitplot.exceptions.ScikitplotTraceDataNotFound.html#scikitplot.exceptions.ScikitplotTraceDataNotFound "scikitplot.exceptions.ScikitplotTraceDataNotFound") | Exception thrown when trace data is not found. |
 
-## Numerical errors[#](#numerical-errors "Link to this heading")
+## Numerical errors
 
 |  |  |
 | --- | --- |
@@ -54,7 +54,7 @@ Notes
 | [`DTypePromotionError`](../modules/generated/scikitplot.exceptions.DTypePromotionError.html#scikitplot.exceptions.DTypePromotionError "scikitplot.exceptions.DTypePromotionError") | Multiple DTypes could not be converted to a common one. |
 | [`TooHardError`](../modules/generated/scikitplot.exceptions.TooHardError.html#scikitplot.exceptions.TooHardError "scikitplot.exceptions.TooHardError") | `max_work` was exceeded. |
 
-## Warnings[#](#warnings "Link to this heading")
+## Warnings
 
 |  |  |
 | --- | --- |

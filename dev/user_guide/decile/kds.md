@@ -1,4 +1,4 @@
-# KDS functions[#](#kds-functions "Link to this heading")
+# KDS functions
 
 The `scikitplot.decile.kds` namespace provides array-oriented decile
 statistics and plots.

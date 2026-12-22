@@ -1,22 +1,22 @@
-# EthiopicStrategy[#](#ethiopicstrategy "Link to this heading")
+# EthiopicStrategy
 
-class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L1173)[#](#scikitplot.corpus.EthiopicStrategy "Link to this definition")
+class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1173)
 :   Ethiopic (Amharic, Tigrinya) segmentation strategy.
 
     Sentence boundary: `።` (U+1362 Ethiopic Full Stop).
     Word boundary: Unicode whitespace.
 
     Parameters:
-    :   ****(none)****
+    :   **(none)**
 
-    segment(**span**, **config**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_writing_system.py#L1186)[#](#scikitplot.corpus.EthiopicStrategy.segment "Link to this definition")
-    :   Segment Ethiopic **span** by sentence or word.
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1186)
+    :   Segment Ethiopic *span* by sentence or word.
 
         Parameters:
-        :   ****span****ScriptSpan
+        :   **span**ScriptSpan
             :   Ethiopic script span.
 
-            ****config****WritingSystemAdapterConfig
+            **config**WritingSystemAdapterConfig
             :   Adapter configuration.
 
         Returns:
@@ -24,8 +24,8 @@ class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plo
             :   Sentence or word chunks.
 
         Parameters:
-        :   * ****span**** ([**ScriptSpan**](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
-            * ****config**** ([**WritingSystemAdapterConfig**](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
+        :   * **span** ([*ScriptSpan*](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSpan"))
+            * **config** ([*WritingSystemAdapterConfig*](scikitplot.corpus.WritingSystemAdapterConfig.html#scikitplot.corpus.WritingSystemAdapterConfig "scikitplot.corpus._chunkers._writing_system.WritingSystemAdapterConfig"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Chunk**](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]

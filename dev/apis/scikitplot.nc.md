@@ -1,4 +1,4 @@
-# scikitplot.nc[#](#module-scikitplot.nc "Link to this heading")
+# scikitplot.nc
 
 NumCpp: A Templatized Header Only C++ Library with Implementation of the Python NumPy-Compatible API.
 
@@ -16,15 +16,15 @@ Compilers:
 > **See also**
 > * [dpilger26/NumCpp](https://github.com/dpilger26/NumCpp)
 
-****User guide.**** See the [Nc (NumCpp)](../user_guide/nc/index.html#nc-index) section for further details.
+**User guide.** See the [Nc (NumCpp)](../user_guide/nc/index.html#nc-index) section for further details.
 
-## NumCpp Library Header[#](#numcpp-library-header "Link to this heading")
+## NumCpp Library Header
 
 |  |  |
 | --- | --- |
 | [`get_include`](../modules/generated/scikitplot.nc.get_include.html#scikitplot.nc.get_include "scikitplot.nc.get_include") | Return the absolute path to the NumCpp C++ headers include directory. |
 
-## Linear Algebra Functions[#](#linear-algebra-functions "Link to this heading")
+## Linear Algebra Functions
 
 |  |  |
 | --- | --- |

@@ -1,4 +1,4 @@
-# [Development Details Guidelines](#id5)[#](#development-details-guidelines "Link to this heading")
+# [Development Details Guidelines](#id5)
 
 > **Template**
 > Template for further usage, template belong to [astropy](https://docs.astropy.org/en/latest/development/development_details.html#).
@@ -6,7 +6,7 @@
 This document contains somewhat-independent sections that provide details on
 topics covered in the [Quickstart Contributing Guidelines](guide_qu_contribute.html#quickstart-contributing) guide.
 
-## [Pre-commit](#id6)[#](#pre-commit "Link to this heading")
+## [Pre-commit](#id6)
 
 All of the coding style checks described in [Coding Style/Conventions](guide_code.html#code-style) or [PEP8, as enforced by flake8](guide_code_style_write.html#code-style-write) can be performed automatically
 when you make a git commit using our provided [pre-commit hook](https://pre-commit.com/)
@@ -27,7 +27,7 @@ conda install pre-commit
 
 ```
 
-This next command needs be done by installing `pre-commit` in the ****root****
+This next command needs be done by installing `pre-commit` in the **root**
 of your astropy repository by running:
 
 ```
@@ -75,7 +75,7 @@ Again, this will automatically apply the necessary changes to your code if possi
 you with fixing any issues with your code style, see [Fixing coding style issues](maintainers/maintainer_workflow.html#pre-commit-bot) for details
 on how to use this bot.
 
-## [The editing workflow](#id7)[#](#the-editing-workflow "Link to this heading")
+## [The editing workflow](#id7)
 
 Conceptually, you will:
 
@@ -88,14 +88,14 @@ Conceptually, you will:
 6. Commit your changes in [git](https://git-scm.com/).
 7. Repeat as necessary.
 
-### In more detail[#](#in-more-detail "Link to this heading")
+### In more detail
 
 1. Make some changes to one or more files. You should follow the Astropy
    [Coding Guidelines](guide_code.html#code-guide). Each logical set of changes should be treated as one
    commit. For example, if you are fixing a known bug in Astropy and notice
    a different bug while implementing your fix, implement the fix to that new
    bug as a different set of changes.
-2. Test that your changes do not lead to **regressions**, i.e. that your
+2. Test that your changes do not lead to *regressions*, i.e. that your
    changes do not break existing code, by running the Astropy tests
    as described in [Testing Guidelines](guide_test.html#testing-guidelines).
 3. Make sure your code includes appropriate docstrings, in the
@@ -136,7 +136,7 @@ Conceptually, you will:
    your changes into a few, smaller, commits rather than one large commit
    that does many things at once. Repeat the steps above as necessary!
 
-## [Add a changelog entry](#id8)[#](#add-a-changelog-entry "Link to this heading")
+## [Add a changelog entry](#id8)
 
 Add a changelog fragment briefly describing the change you made by creating
 a new file in `docs/changes/<sub-package>/`. The file should be named like
@@ -159,7 +159,7 @@ being ignored when none was present in the FITS file.
 ```
 
 If you are opening a new pull request, you may not know its number yet, but you
-can add it **after** you make the pull request. If you’re not sure where to
+can add it *after* you make the pull request. If you’re not sure where to
 put the changelog entry, wait at least until a maintainer has reviewed your
 PR and assigned it to a milestone.
 
@@ -170,9 +170,9 @@ may not be valid in a future version of Astropy. However, use of
 double-backticks for monospace rendering of module/class/function/argument
 names and the like is encouraged.
 
-## [Make a pull request](#id9)[#](#make-a-pull-request "Link to this heading")
+## [Make a pull request](#id9)
 
-A **pull request** on GitHub is a request to merge the changes you have made into
+A *pull request* on GitHub is a request to merge the changes you have made into
 another repository.
 
 You can follow the steps outlined in the GitHub documentation [Creating
@@ -208,7 +208,7 @@ it into Astropy:
    should also use `[ci skip]` or `[skip ci]` directive in your commit message.
    For usage of pre-commit hooks and directives, see [Pre-commit](#pre-commit) and [Fixing coding style issues](maintainers/maintainer_workflow.html#pre-commit-bot).
 
-## [Do Not Create a Merge Commit](#id10)[#](#do-not-create-a-merge-commit "Link to this heading")
+## [Do Not Create a Merge Commit](#id10)
 
 If your branch associated with the pull request falls behind the `main`
 branch of [astropy/astropy](https://github.com/astropy/astropy), GitHub might offer you the option
@@ -221,16 +221,16 @@ Instead, in your local checkout, do a `fetch` and then a `rebase`, and
 resolve conflicts as necessary. See [Rebase if necessary](#rebase) and [How to rebase](#howto-rebase)
 for further information.
 
-## [Rebase if necessary](#id11)[#](#rebase-if-necessary "Link to this heading")
+## [Rebase if necessary](#id11)
 
 Rebasing means taking your changes and applying them to the latest
 version of the `main` branch of the official `astropy` repository as though that was the
 version you had originally branched from. Each individual commit remains
 visible, but with new commit hashes.
 
-### When to rebase[#](#when-to-rebase "Link to this heading")
+### When to rebase
 
-Pull requests ****must**** be rebased (but not necessarily squashed to a single
+Pull requests **must** be rebased (but not necessarily squashed to a single
 commit) if at least one of the following conditions is met:
 
 * There are conflicts with `main`.
@@ -239,7 +239,7 @@ commit) if at least one of the following conditions is met:
 * There are merge commits from `astropy/main` in the PR commit history (merge
   commits from PRs to the user’s fork are fine).
 
-### How to rebase[#](#how-to-rebase "Link to this heading")
+### How to rebase
 
 It is easier to make mistakes rebasing than other areas of [git](https://git-scm.com/), so before you
 start make a branch to serve as a backup copy of your work:
@@ -277,27 +277,27 @@ git rebase upstream/main
 
 ```
 
-You are more likely to run into **conflicts** here — places where the changes you made
+You are more likely to run into *conflicts* here — places where the changes you made
 conflict with changes that someone else made — than anywhere else. Ask for help if you
 need it. Instructions are available on how to [resolve merge conflicts after a Git
 rebase](https://help.github.com/en/articles/resolving-merge-conflicts-after-a-git-rebase).
 
-## [Squash if necessary](#id12)[#](#squash-if-necessary "Link to this heading")
+## [Squash if necessary](#id12)
 
 Squashing refers to combining multiple commits into a single commit. This can be done
 using the `git rebase` command or via [Github ‘Squash and merge’](maintainers/maintainer_workflow.html#github-squash-and-merge).
 
 An Astropy maintainer will be happy to guide you through this process.
 
-### When to squash[#](#when-to-squash "Link to this heading")
+### When to squash
 
 If a pull request contains commits with large (approximately > 10KB) intermediate
 changes which are ultimately removed or modified in the PR, the intermediate diffs
-****must**** be squashed. An example is adding a large data file in one commit and then
+**must** be squashed. An example is adding a large data file in one commit and then
 removing it in a subsequent commit. The goal is to avoid an unnecessary increase in the
 size of the `astropy` repository.
 
-Squashing commits is ****encouraged**** when there are numerous commits which do not add
+Squashing commits is **encouraged** when there are numerous commits which do not add
 value to the commit history. Most small to medium pull requests can be done with a few
 commits. Some large or intricate pull requests may require more commits to capture the
 logical progression of the changes.
@@ -313,7 +313,7 @@ Commits that are good candidates for squashing include but not limited to:
 * Fixes of typos, linting fixes, or other inconsequential changes.
 * Commit messages that violate the code of conduct.
 
-### How to squash[#](#how-to-squash "Link to this heading")
+### How to squash
 
 In many cases, squashing can be done by a maintainer using the [Github ‘Squash and merge’](maintainers/maintainer_workflow.html#github-squash-and-merge) button on
 the GitHub pull request page. If this is not possible, we typically squash using [git
@@ -330,7 +330,7 @@ The last command will open an editor with all your commits, allowing you to
 squash several commits together, rename them, etc. Helpfully, the file you are
 editing has the instructions on what to do.
 
-## [How to push](#id13)[#](#how-to-push "Link to this heading")
+## [How to push](#id13)
 
 After using `git rebase` you will still need to push your changes to
 GitHub so that they are visible to others and the pull request can be
@@ -353,7 +353,7 @@ git branch -D tmp
 
 ```
 
-## [Troubleshooting the build](#id14)[#](#troubleshooting-the-build "Link to this heading")
+## [Troubleshooting the build](#id14)
 
 If when building you get an error directing use of option `-std=c99` or
 `-std=gnu99`, you can try installing with:
@@ -365,7 +365,7 @@ CFLAGS='-std=c99' python -m pip install --editable .
 
 This is necessary for use with CentOS7.
 
-## [External C Libraries](#id15)[#](#external-c-libraries "Link to this heading")
+## [External C Libraries](#id15)
 
 The `astropy` source ships with the C source code of a number of
 libraries. By default, these internal copies are used to build

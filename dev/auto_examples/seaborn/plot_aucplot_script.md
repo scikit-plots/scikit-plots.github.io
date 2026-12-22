@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-seaborn-plot-aucplot-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_aucplot\_script with examples[#](#plot-aucplot-script-with-examples "Link to this heading")
+# plot\_aucplot\_script with examples
 
 An example showing the [`aucplot`](../../modules/generated/scikitplot.seaborn.aucplot.html#scikitplot.seaborn.aucplot "scikitplot.seaborn.aucplot") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -194,9 +194,9 @@ for i in range(2):
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: auc](../../_tags/plot-type-auc.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.752 seconds)
+**Total running time of the script:** (0 minutes 0.752 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo23.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/seaborn/plot_aucplot_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo23.svg)](../../lite/lab/index.html?path=auto_examples/seaborn/plot_aucplot_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo24.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/seaborn/plot_aucplot_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo24.svg)](../../lite/lab/index.html?path=auto_examples/seaborn/plot_aucplot_script.ipynb)
 
 [`Download Jupyter notebook: plot_aucplot_script.ipynb`](../../_downloads/2675b4a92af45095ed1ba46bdf8583e4/plot_aucplot_script.ipynb)
 
@@ -204,7 +204,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_aucplot_script.zip`](../../_downloads/2143622a646dbd845650f928ccebb2dc/plot_aucplot_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_decileplot_script_thumb.png)
 

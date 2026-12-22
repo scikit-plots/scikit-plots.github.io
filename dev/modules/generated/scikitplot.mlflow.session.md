@@ -1,16 +1,16 @@
-# session[#](#session "Link to this heading")
+# session
 
-scikitplot.mlflow.session(**\***, **config=None**, **server=None**, **start\_server=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_session.py#L326)[#](#scikitplot.mlflow.session "Link to this definition")
+scikitplot.mlflow.session(*\**, *config=None*, *server=None*, *start\_server=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L326)
 :   Create a strict, context-managed MLflow session.
 
     Parameters:
-    :   ****config****SessionConfig or None, default=None
+    :   **config**SessionConfig or None, default=None
         :   Session-level configuration (URIs, `.env`, extra env, timeouts, defaults).
 
-        ****server****ServerConfig or None, default=None
+        **server**ServerConfig or None, default=None
         :   Server configuration for managed server mode.
 
-        ****start\_server****bool, default=False
+        **start\_server**bool, default=False
         :   If True, spawns an ephemeral `mlflow server` subprocess and tears it down on exit.
 
     Returns:
@@ -38,13 +38,13 @@ scikitplot.mlflow.session(**\***, **config=None**, **server=None**, **start\_ser
             but the experiment does not exist (strict fail).
 
     Parameters:
-    :   * ****config**** ([**SessionConfig**](scikitplot.mlflow.SessionConfig.html#scikitplot.mlflow.SessionConfig "scikitplot.mlflow._config.SessionConfig") **|** **None**)
-        * ****server**** ([**ServerConfig**](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow._config.ServerConfig") **|** **None**)
-        * ****start\_server**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **config** ([*SessionConfig*](scikitplot.mlflow.SessionConfig.html#scikitplot.mlflow.SessionConfig "scikitplot.mlflow._config.SessionConfig") *|* *None*)
+        * **server** ([*ServerConfig*](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow._config.ServerConfig") *|* *None*)
+        * **start\_server** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [**Generator**](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[**MlflowHandle**](scikitplot.mlflow.MlflowHandle.html#scikitplot.mlflow.MlflowHandle "scikitplot.mlflow._session.MlflowHandle"), None, None]
+    :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[*MlflowHandle*](scikitplot.mlflow.MlflowHandle.html#scikitplot.mlflow.MlflowHandle "scikitplot.mlflow._session.MlflowHandle"), None, None]
 
-    Notes
+    **Notes**
 
     Environment is restored exactly on exit.

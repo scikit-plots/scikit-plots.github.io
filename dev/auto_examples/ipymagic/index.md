@@ -1,4 +1,4 @@
-# IPyMagic[#](#ipymagic "Link to this heading")
+# IPyMagic
 
 Examples for [`_ipymagic`](../../apis/scikitplot._ipymagic.html#module-scikitplot._ipymagic "scikitplot._ipymagic"), the notebook frontend of
 scikit-plots: every `scikitplot` command and a profiler as IPython magics,
@@ -16,7 +16,7 @@ in Jupyter, JupyterLab, VS Code, Colab or terminal IPython.
 | `%scikitplot_profile STMT` / `%%scikitplot_profile` + cell | profiles the code; returns a [`ProfileResult`](../../modules/generated/scikitplot._ipymagic.ProfileResult.html#scikitplot._ipymagic.ProfileResult "scikitplot._ipymagic.ProfileResult") |
 | `%scikitplot_config key=value ...` | session settings ([`MagicSettings`](../../modules/generated/scikitplot._ipymagic.MagicSettings.html#scikitplot._ipymagic.MagicSettings "scikitplot._ipymagic.MagicSettings")) |
 
-****How to read these examples.**** A gallery page runs as a plain Python script,
+**How to read these examples.** A gallery page runs as a plain Python script,
 where magics do not exist. Each step therefore shows the magic in an
 `ipython` block, then runs the very same thing with the Python function the
 magic calls ([`run_command`](../../modules/generated/scikitplot._ipymagic.run_command.html#scikitplot._ipymagic.run_command "scikitplot._ipymagic.run_command"), [`profile_code`](../../modules/generated/scikitplot._ipymagic.profile_code.html#scikitplot._ipymagic.profile_code "scikitplot._ipymagic.profile_code")). In the Jupyter

@@ -1,6 +1,6 @@
-# jackknife\_resampling[#](#jackknife-resampling "Link to this heading")
+# jackknife\_resampling
 
-scikitplot.cexternals.\_astropy.stats.jackknife\_resampling(**data**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/jackknife.py#L20)[#](#scikitplot.cexternals._astropy.stats.jackknife_resampling "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.jackknife\_resampling(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/jackknife.py#L20)
 :   Performs jackknife resampling on numpy arrays.
 
     Jackknife resampling is a technique to generate ‘n’ deterministic samples
@@ -11,22 +11,22 @@ scikitplot.cexternals.\_astropy.stats.jackknife\_resampling(**data**)[[source]](
     intervals.
 
     Parameters:
-    :   ****data****ndarray
+    :   **data**ndarray
         :   Original sample (1-D array) from which the jackknife resamples will be
             generated.
 
     Returns:
-    :   ****resamples****ndarray
+    :   **resamples**ndarray
         :   The i-th row is the i-th jackknife sample, i.e., the original sample
             with the i-th measurement deleted.
 
     Parameters:
-    :   ****data**** (**NDArray****[****DT****]**)
+    :   **data** (*NDArray**[**DT**]*)
 
     Return type:
     :   NDArray[DT]
 
-    References
+    **References**
 
     [1]
 

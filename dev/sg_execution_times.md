@@ -1,6 +1,6 @@
-# Computation times[#](#computation-times "Link to this heading")
+# Computation times
 
-****12:53.133**** total execution time for 103 files ****from all galleries****:
+**12:53.133** total execution time for 103 files **from all galleries**:
 
 | Example | Time | Mem (MB) |
 | --- | --- | --- |

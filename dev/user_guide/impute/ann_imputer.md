@@ -1,11 +1,11 @@
-# ANNImputer[#](#annimputer "Link to this heading")
+# ANNImputer
 
 `ANNImputer` builds an approximate vector index and retrieves candidate
 neighbors to fill missing features. The implementation supports Annoy and
 Voyager-oriented paths and exposes controls such as `n_neighbors`, `metric`,
 `n_trees`, `search_k`, weighting, initial strategy, and on-disk index build.
 
-## Approximation and preprocessing[#](#approximation-and-preprocessing "Link to this heading")
+## Approximation and preprocessing
 
 Rows with missing values still need a query representation suitable for the
 selected vector backend. Initial imputation/normalization choices therefore

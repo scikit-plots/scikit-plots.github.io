@@ -1,14 +1,14 @@
-# PipelineHooks[#](#pipelinehooks "Link to this heading")
+# PipelineHooks
 
-class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_hook=None**, **post\_filter\_hook=None**, **post\_embed\_hook=None**, **pre\_export\_hook=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L870)[#](#scikitplot.corpus.PipelineHooks "Link to this definition")
+class scikitplot.corpus.PipelineHooks(*pre\_read\_hook=None*, *post\_read\_hook=None*, *post\_filter\_hook=None*, *post\_embed\_hook=None*, *pre\_export\_hook=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L870)
 :   Lifecycle callbacks for [`HookableCorpusPipeline`](scikitplot.corpus.HookableCorpusPipeline.html#scikitplot.corpus.HookableCorpusPipeline "scikitplot.corpus.HookableCorpusPipeline").
 
     Every hook is optional (`None` = no-op). Hooks are called in the order
     listed here, at the pipeline stages indicated.
 
     Parameters:
-    :   ****pre\_read\_hook****callable or None, optional
-        :   Called ****before**** the reader iterates a source. Receives the
+    :   **pre\_read\_hook**callable or None, optional
+        :   Called **before** the reader iterates a source. Receives the
             source label string. Signature:
 
             ```
@@ -16,8 +16,8 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
 
             ```
 
-        ****post\_read\_hook****callable or None, optional
-        :   Called ****after**** all documents have been read (before embedding).
+        **post\_read\_hook**callable or None, optional
+        :   Called **after** all documents have been read (before embedding).
             Receives the source label and the collected document list.
             May return a modified document list or `None` (no modification).
             Signature:
@@ -30,9 +30,9 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
 
             ```
 
-        ****post\_filter\_hook****callable or None, optional
+        **post\_filter\_hook**callable or None, optional
         :   Called after the built-in filter stage (inside the reader’s
-            `get_documents()`). This hook runs ****per-document**** as a
+            `get_documents()`). This hook runs **per-document** as a
             final inclusion gate — return `True` to keep, `False` to discard.
             Signature:
 
@@ -41,8 +41,8 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
 
             ```
 
-        ****post\_embed\_hook****callable or None, optional
-        :   Called ****after**** embedding is complete. Receives `(source, documents)`
+        **post\_embed\_hook**callable or None, optional
+        :   Called **after** embedding is complete. Receives `(source, documents)`
             and may return a modified list or `None`.
             Signature:
 
@@ -54,8 +54,8 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
 
             ```
 
-        ****pre\_export\_hook****callable or None, optional
-        :   Called ****before**** exporting documents to disk. May return a
+        **pre\_export\_hook**callable or None, optional
+        :   Called **before** exporting documents to disk. May return a
             modified document list or `None`.
             Signature:
 
@@ -68,21 +68,19 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
             ```
 
     Parameters:
-    :   * ****pre\_read\_hook**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** **None****]** **|** **None**)
-        * ****post\_read\_hook**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]** **|** **None****]** **|** **None**)
-        * ****post\_filter\_hook**** (**Callable****[****[****Any****]****,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")**]** **|** **None**)
-        * ****post\_embed\_hook**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]** **|** **None****]** **|** **None**)
-        * ****pre\_export\_hook**** (**Callable****[****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]****]****,** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[****Any****]** **|** **None****]** **|** **None**)
+    :   * **pre\_read\_hook** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* *None**]* *|* *None*)
+        * **post\_read\_hook** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]* *|* *None**]* *|* *None*)
+        * **post\_filter\_hook** (*Callable**[**[**Any**]**,* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
+        * **post\_embed\_hook** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]* *|* *None**]* *|* *None*)
+        * **pre\_export\_hook** (*Callable**[**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]**]**,* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[**Any**]* *|* *None**]* *|* *None*)
 
-    Notes
+    **Notes**
 
-    ****User note:**** Hooks are called with minimal overhead — only non-`None`
+    **User note:** Hooks are called with minimal overhead — only non-`None`
     hooks incur a function call. Hook exceptions are caught and logged as
     warnings; they never abort the pipeline run.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Log progress and filter by source-type in post\_read:
 
@@ -104,14 +102,13 @@ class scikitplot.corpus.PipelineHooks(**pre\_read\_hook=None**, **post\_read\_ho
     pipeline = HookableCorpusPipeline(hooks=hooks)
 
     ```
-    Go BackOpen In Tab
 
-    post\_embed\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PipelineHooks.post_embed_hook "Link to this definition")
+    post\_embed\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    post\_filter\_hook: Callable[[Any], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PipelineHooks.post_filter_hook "Link to this definition")
+    post\_filter\_hook: Callable[[Any], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    post\_read\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PipelineHooks.post_read_hook "Link to this definition")
+    post\_read\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    pre\_export\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PipelineHooks.pre_export_hook "Link to this definition")
+    pre\_export\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    pre\_read\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PipelineHooks.pre_read_hook "Link to this definition")
+    pre\_read\_hook: Callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

@@ -1,4 +1,4 @@
-# scikitplot.memmap[#](#module-scikitplot.memmap "Link to this heading")
+# scikitplot.memmap
 
 MemMap: file-backed or anonymous memory mapping.
 
@@ -25,13 +25,13 @@ management.
 > **See also**
 > * <https://docs.python.org/3/library/multiprocessing.shared_memory.html>
 
-****User guide.**** See the [Memory mapping](../user_guide/memmap/index.html#memmap-index) section for further details.
+**User guide.** See the [Memory mapping](../user_guide/memmap/index.html#memmap-index) section for further details.
 
-## MemMap: file-backed or anonymous memory mapping.[#](#memmap-file-backed-or-anonymous-memory-mapping "Link to this heading")
+## MemMap: file-backed or anonymous memory mapping.
 
-****User guide.**** See the [Memory mapping](../user_guide/memmap/index.html#memmap-index) section for further details.
+**User guide.** See the [Memory mapping](../user_guide/memmap/index.html#memmap-index) section for further details.
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of MemoryMap](../_images/inheritance-91939b8fa837238ad34b831e4acc6d696114ea61.png)
 

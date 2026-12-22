@@ -1,6 +1,6 @@
-# DEFAULT\_PROJECT\_MARKERS[#](#default-project-markers "Link to this heading")
+# DEFAULT\_PROJECT\_MARKERS
 
-scikitplot.mlflow.DEFAULT\_PROJECT\_MARKERS = ('.git', 'configs', 'configs/mlflow.toml', 'Makefile', 'pyproject.toml', 'README', 'README.txt', 'README.md', 'README.rst')[#](#scikitplot.mlflow.DEFAULT_PROJECT_MARKERS "Link to this definition")
+scikitplot.mlflow.DEFAULT\_PROJECT\_MARKERS = ('.git', 'configs', 'configs/mlflow.toml', 'Makefile', 'pyproject.toml', 'README', 'README.txt', 'README.md', 'README.rst')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.
@@ -8,7 +8,7 @@ scikitplot.mlflow.DEFAULT\_PROJECT\_MARKERS = ('.git', 'configs', 'configs/mlflo
 
     If the argument is a tuple, the return value is the same object.
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_mlflow_thumb.png)
 

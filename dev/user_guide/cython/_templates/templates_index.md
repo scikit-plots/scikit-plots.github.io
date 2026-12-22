@@ -1,4 +1,4 @@
-# Cython templates[#](#cython-templates "Link to this heading")
+# Cython templates
 
 * [basic\_cython](templates_basic_cython.html)
   * [Basic: typed square](templates_basic_cython.html#basic-typed-square)

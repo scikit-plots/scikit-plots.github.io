@@ -1,6 +1,6 @@
-# supported\_languages[#](#supported-languages "Link to this heading")
+# supported\_languages
 
-scikitplot.cleanprompt.supported\_languages()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_languages.py#L162)[#](#scikitplot.cleanprompt.supported_languages "Link to this definition")
+scikitplot.cleanprompt.supported\_languages()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L162)
 :   Return every language code with a dedicated model.
 
     Returns:
@@ -11,17 +11,15 @@ scikitplot.cleanprompt.supported\_languages()[[source]](https://github.com/sciki
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> "en" in supported_languages() and "de" in supported_languages()
     True
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_moderate_script_thumb.png)
 

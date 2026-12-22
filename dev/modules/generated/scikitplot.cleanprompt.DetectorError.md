@@ -1,19 +1,19 @@
-# DetectorError[#](#detectorerror "Link to this heading")
+# DetectorError
 
-exception scikitplot.cleanprompt.DetectorError(**message**, **detector**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L79)[#](#scikitplot.cleanprompt.DetectorError "Link to this definition")
+exception scikitplot.cleanprompt.DetectorError(*message*, *detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L79)
 :   A detector raised while scanning.
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   Human-readable description.
 
-        ****detector****str
+        **detector**str
         :   Name of the detector that failed. Carried separately so a caller can
             disable exactly that detector and retry.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****detector**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **detector** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   None
@@ -22,8 +22,8 @@ exception scikitplot.cleanprompt.DetectorError(**message**, **detector**)[[sourc
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****detector**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **detector** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
     :   None

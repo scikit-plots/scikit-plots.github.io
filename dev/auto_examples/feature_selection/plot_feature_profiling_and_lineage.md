@@ -2,18 +2,18 @@
 > [Go to the end](#sphx-glr-download-auto-examples-feature-selection-plot-feature-profiling-and-lineage-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Profile, route, trace and monitor wide tables[#](#profile-route-trace-and-monitor-wide-tables "Link to this heading")
+# Profile, route, trace and monitor wide tables
 
 A walk through the three questions [`scikitplot.feature_selection`](../../apis/scikitplot.feature_selection.html#module-scikitplot.feature_selection "scikitplot.feature_selection")
 answers for a table with many columns:
 
-1. **What is each feature?** – [`profile_features`](../../modules/generated/scikitplot.feature_selection.profile_features.html#scikitplot.feature_selection.profile_features "scikitplot.feature_selection.profile_features") fits a
+1. *What is each feature?* – [`profile_features`](../../modules/generated/scikitplot.feature_selection.profile_features.html#scikitplot.feature_selection.profile_features "scikitplot.feature_selection.profile_features") fits a
    [`FeatureSchema`](../../modules/generated/scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection.FeatureSchema") on the training split.
-2. **What happened to each feature in the pipeline?** –
+2. *What happened to each feature in the pipeline?* –
    [`trace_pipeline`](../../modules/generated/scikitplot.feature_selection.trace_pipeline.html#scikitplot.feature_selection.trace_pipeline "scikitplot.feature_selection.trace_pipeline") reads the fitted pipeline, and
    [`FeatureLineage.attribute`](../../modules/generated/scikitplot.feature_selection.FeatureLineage.html#scikitplot.feature_selection.FeatureLineage.attribute "scikitplot.feature_selection.FeatureLineage.attribute") sums one-hot importances back to raw
    columns.
-3. **Has it drifted?** – [`ReferenceProfile`](../../modules/generated/scikitplot.feature_selection.ReferenceProfile.html#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection.ReferenceProfile") freezes the training
+3. *Has it drifted?* – [`ReferenceProfile`](../../modules/generated/scikitplot.feature_selection.ReferenceProfile.html#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection.ReferenceProfile") freezes the training
    distribution and compares later data with it.
 
 ```
@@ -22,7 +22,7 @@ answers for a table with many columns:
 
 ```
 
-## A synthetic customer table[#](#a-synthetic-customer-table "Link to this heading")
+## A synthetic customer table
 
 ```
 import matplotlib.pyplot as plt
@@ -63,7 +63,7 @@ X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)
 
 ```
 
-## 1. What is each feature?[#](#what-is-each-feature "Link to this heading")
+## 1. What is each feature?
 
 Fit on the training split only; thresholds come from the policy.
 
@@ -122,7 +122,7 @@ recommend_treatments(schema)[["kind", "steps"]]
 | segment | binary | (OrdinalEncoder(),) |
 | constant | numeric\_discrete | (drop,) |
 
-## Route columns into a pipeline by their assessments[#](#route-columns-into-a-pipeline-by-their-assessments "Link to this heading")
+## Route columns into a pipeline by their assessments
 
 ```
 pre = ColumnTransformer(
@@ -164,7 +164,7 @@ test accuracy: 0.788
 
 ```
 
-## 2. What happened to each feature?[#](#what-happened-to-each-feature "Link to this heading")
+## 2. What happened to each feature?
 
 ```
 lineage = trace_pipeline(model, X=X_train.head(100))
@@ -229,7 +229,7 @@ fig.tight_layout()
 ```
 ![Random-forest importance per raw feature](../../_images/sphx_glr_plot_feature_profiling_and_lineage_001.png)
 
-## 3. Has it drifted?[#](#has-it-drifted "Link to this heading")
+## 3. Has it drifted?
 
 ```
 reference = ReferenceProfile.fit(X_train, schema)
@@ -250,7 +250,7 @@ reference.drift(later)[["feature", "kind", "psi", "missing_delta", "status"]]
   
   
 
-****Total running time of the script:**** (0 minutes 0.506 seconds)
+**Total running time of the script:** (0 minutes 0.506 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo10.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/feature_selection/plot_feature_profiling_and_lineage.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo10.svg)](../../lite/lab/index.html?path=auto_examples/feature_selection/plot_feature_profiling_and_lineage.ipynb)
 
@@ -260,7 +260,7 @@ reference.drift(later)[["feature", "kind", "psi", "missing_delta", "status"]]
 
 [`Download zipped: plot_feature_profiling_and_lineage.zip`](../../_downloads/f3bb795a46d59475de9de7587e8404f0/plot_feature_profiling_and_lineage.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

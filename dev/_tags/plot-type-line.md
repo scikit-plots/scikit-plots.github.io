@@ -1,4 +1,4 @@
-# My tags: plot-type: line[#](#my-tags-plot-type-line "Link to this heading")
+# My tags: plot-type: line
 
 With this tag
 

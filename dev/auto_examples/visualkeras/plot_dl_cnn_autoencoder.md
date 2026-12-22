@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-visualkeras-plot-dl-cnn-autoencoder-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# visualkeras: autoencoder example[#](#visualkeras-autoencoder-example "Link to this heading")
+# visualkeras: autoencoder example
 
 An example showing the [`visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") function
 used by a [`tf.keras.Model`](https://www.tensorflow.org/api_docs/python/tf/keras/Model "(in TensorFlow v2.8)") model.
@@ -197,9 +197,9 @@ _show(img_autoencoder_text)
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model building](../../_tags/model-workflow-model-building.html) [plot-type: visualkeras](../../_tags/plot-type-visualkeras.html) [domain: neural network](../../_tags/domain-neural-network.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.961 seconds)
+**Total running time of the script:** (0 minutes 0.961 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo25.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_autoencoder.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo25.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_autoencoder.ipynb)
+[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/visualkeras/plot_dl_cnn_autoencoder.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/visualkeras/plot_dl_cnn_autoencoder.ipynb)
 
 [`Download Jupyter notebook: plot_dl_cnn_autoencoder.ipynb`](../../_downloads/4b39177cebfb444bcef8c65926866a31/plot_dl_cnn_autoencoder.ipynb)
 
@@ -207,7 +207,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_dl_cnn_autoencoder.zip`](../../_downloads/f4553af3684ce5ddd08eb703889cc887/plot_dl_cnn_autoencoder.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_dl_ann_conv_dense_thumb.png)
 

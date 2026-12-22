@@ -1,6 +1,6 @@
-# tweedie[#](#tweedie "Link to this heading")
+# tweedie
 
-scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweedie\_dist.tweedie\_gen object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_tweedie/_tweedie_dist.py#L)[#](#scikitplot.externals._tweedie.tweedie "Link to this definition")
+scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweedie\_dist.tweedie\_gen object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_tweedie/_tweedie_dist.py#L)
 :   An instance of [`tweedie_gen`](scikitplot.externals._tweedie.tweedie_gen.html#scikitplot.externals._tweedie.tweedie_gen "scikitplot.externals._tweedie.tweedie_gen"), providing Tweedie distribution functionality.
 
     This instance provides:
@@ -21,22 +21,20 @@ scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweed
     * `1 < p < 2`: Compound Poisson-Gamma distribution
 
     Parameters:
-    :   ****p****float
+    :   **p**float
         :   Tweedie power parameter.
 
-        ****mu****float
+        **mu**float
         :   Mean or location parameter.
 
-        ****phi****float
+        **phi**float
         :   Dispersion parameter, controlling the variance of the distribution.
 
     > **See also**
     > [`tweedie_gen`](scikitplot.externals._tweedie.tweedie_gen.html#scikitplot.externals._tweedie.tweedie_gen "scikitplot.externals._tweedie.tweedie_gen")
     :   A Tweedie continuous random variable.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Compute the pdf and cdf at a given point:
 
@@ -64,10 +62,10 @@ scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweed
 
     ```
     ```
-    array([1.89015593, 0.60433401, 0.        , 1.30142753, 0.        ,
-           1.87413537, 1.33601991, 2.79557967, 0.66577561, 1.17162015,
-           0.56197699, 1.05422889, 0.        , 1.04640883, 1.33789892,
-           0.11573975])
+    array([0.        , 0.47724302, 0.13075685, 0.1207571 , 0.22280547,
+           1.97562671, 0.82692785, 5.95527923, 0.10190227, 0.43870544,
+           2.51747364, 0.8575562 , 0.66141752, 1.32845282, 0.30236994,
+           1.27006687])
 
     ```
 
@@ -91,6 +89,3 @@ scikitplot.externals.\_tweedie.tweedie = <scikitplot.externals.\_tweedie.\_tweed
     ([`Source code`](../../_downloads/637c2552e076b53b0ebfa0573e1abbeb/scikitplot-externals-_tweedie-tweedie-1.py), [`png`](../../_downloads/c42fb8be7ece17a106c1124dbe612404/scikitplot-externals-_tweedie-tweedie-1.png))
 
     ![../../_images/scikitplot-externals-_tweedie-tweedie-1.png](../../_images/scikitplot-externals-_tweedie-tweedie-1.png)
-    Go BackOpen In Tab
-
-Make live

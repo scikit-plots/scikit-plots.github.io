@@ -1,4 +1,4 @@
-# Decile[#](#decile "Link to this heading")
+# Decile
 
 Examples related to the [`decile`](../../apis/scikitplot.decile.html#module-scikitplot.decile "scikitplot.decile") submodule with e.g. [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)") instance.
 

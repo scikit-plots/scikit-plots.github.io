@@ -1,4 +1,4 @@
-# Mission Statement[#](#mission-statement "Link to this heading")
+# Mission Statement
 
 Insight at a Glance.
 

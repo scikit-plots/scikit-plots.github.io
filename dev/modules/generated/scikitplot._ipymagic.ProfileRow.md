@@ -1,58 +1,58 @@
-# ProfileRow[#](#profilerow "Link to this heading")
+# ProfileRow
 
-class scikitplot.\_ipymagic.ProfileRow(**ncalls**, **primitive\_calls**, **tottime**, **cumtime**, **file**, **line**, **function**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow "Link to this definition")
+class scikitplot.\_ipymagic.ProfileRow(*ncalls*, *primitive\_calls*, *tottime*, *cumtime*, *file*, *line*, *function*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 :   One function of a profile.
 
     Parameters:
-    :   ****ncalls****int
+    :   **ncalls**int
         :   Calls, recursive ones included.
 
-        ****primitive\_calls****int
+        **primitive\_calls**int
         :   Calls that were not recursive.
 
-        ****tottime****float
+        **tottime**float
         :   Seconds in the function itself.
 
-        ****cumtime****float
+        **cumtime**float
         :   Seconds in the function and everything it called.
 
-        ****file****str
+        **file**str
         :   Source file (`"~"` for built-ins).
 
-        ****line****int
+        **line**int
         :   First line.
 
-        ****function****str
+        **function**str
         :   Function name.
 
     Parameters:
-    :   * ****ncalls**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****primitive\_calls**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****tottime**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****cumtime**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****file**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****line**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****function**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **ncalls** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **primitive\_calls** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **tottime** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **cumtime** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **file** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **line** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **function** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    cumtime: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.cumtime "Link to this definition")
+    cumtime: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.file "Link to this definition")
+    file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    function: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.function "Link to this definition")
+    function: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    line: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.line "Link to this definition")
+    line: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    property location: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot._ipymagic.ProfileRow.location "Link to this definition")
+    property location: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   `file:line(function)`, as [`pstats`](https://docs.python.org/3/library/pstats.html#module-pstats "(in Python v3.15)") writes it.
 
         Type:
         :   Where the function is
 
-    ncalls: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.ncalls "Link to this definition")
+    ncalls: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    primitive\_calls: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.primitive_calls "Link to this definition")
+    primitive\_calls: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L165)[#](#scikitplot._ipymagic.ProfileRow.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L165)
     :   Return the row as plain data.
 
         Returns:
@@ -60,6 +60,6 @@ class scikitplot.\_ipymagic.ProfileRow(**ncalls**, **primitive\_calls**, **totti
             :   Every field.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    tottime: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_results.py#L127)[#](#scikitplot._ipymagic.ProfileRow.tottime "Link to this definition")
+    tottime: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_results.py#L127)

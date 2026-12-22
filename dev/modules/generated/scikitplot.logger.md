@@ -1,14 +1,14 @@
-# logger[#](#logger "Link to this heading")
+# logger
 
 [`logging`](../../apis/scikitplot.logging.html#module-scikitplot.logging "scikitplot.logging") (alias, [`logger`](#module-scikitplot.logger "scikitplot.logger")) module provide unified both Python [`logging`](https://docs.python.org/3/library/logging.html#module-logging "(in Python v3.15)") and [`logging.Logger`](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger") utilities.
 
-View aliases[#](#view-aliases "Link to this dropdown")
+**View aliases**
 
-****Main aliases****
+**Main aliases**
 
 `scikitplot.logging`
 
-****Compat aliases****
+**Compat aliases**
 
 `scikitplot.logger`
 
@@ -29,7 +29,7 @@ Module Dependencies:
 > **See also**
 > * [python/cpython](https://github.com/python/cpython/blob/main/Lib/logging/__init__.py)
 
-References
+**References**
 
 [[1](#id1)]
 

@@ -1,9 +1,9 @@
-# [Maintainer Guidelines](#id14)[#](#maintainer-guidelines "Link to this heading")
+# [Maintainer Guidelines](#id14)
 
 > **Template**
 > Template for further usage, template belong to scikit-learn.
 
-## [Releasing](#id15)[#](#releasing "Link to this heading")
+## [Releasing](#id15)
 
 This section is about preparing a major/minor release, a release candidate (RC), or a
 bug-fix release. We follow [PEP440](https://www.python.org/dev/peps/pep-0440/) for
@@ -18,39 +18,39 @@ We adopted the following release schedule:
 * Bug-fix releases are done as needed between major/minor releases and only apply to
   the last stable version. These releases are numbered `X.Y.Z`.
 
-Preparation
+**Preparation**
 
 * Confirm that all blockers tagged for the milestone have been resolved, and that other
   issues tagged for the milestone can be postponed.
 * Make sure the deprecations, FIXMEs, and TODOs tagged for the release have been taken
   care of.
-* For major/minor final releases, make sure that a **Release Highlights** page has been
+* For major/minor final releases, make sure that a *Release Highlights* page has been
   done as a runnable example and check that its HTML rendering looks correct. It should
   be linked from the what’s new file for the new version of scikit-learn.
 
-Permissions
+**Permissions**
 
-* The release manager must be a ****maintainer**** of the
+* The release manager must be a **maintainer** of the
   [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) repository to be able to publish on
   `pypi.org` and `test.pypi.org` (via a manual trigger of a dedicated Github Actions
   workflow).
-* The release manager must be a ****maintainer**** of the
+* The release manager must be a **maintainer** of the
   [conda-forge/scikit-learn-feedstock](https://github.com/conda-forge/scikit-learn-feedstock) repository to be able to publish
   on `conda-forge`. This can be changed by editing the `recipe/meta.yaml` file in the
   first release pull request.
 
-### Reference Steps[#](#reference-steps "Link to this heading")
+### Reference Steps
 
-Major/Minor RC
+**Major/Minor RC**
 
 Suppose that we are preparing the release `0.5.0rc1`.
 
-The first RC ideally counts as a ****feature freeze****. Each coming release candidate
+The first RC ideally counts as a **feature freeze**. Each coming release candidate
 and the final release afterwards should include only minor documentation changes
 and bug fixes. Any major enhancement or new feature should be excluded.
 
 * Create the release branch `0.5.X` directly in the main repository,
-  where `X` is really the letter X, ****not a placeholder****. The development for the
+  where `X` is really the letter X, **not a placeholder**. The development for the
   final and subsequent bug-fix releases of `0.5` should also happen
   under this branch with different tags.
 
@@ -117,7 +117,7 @@ and bug fixes. Any major enhancement or new feature should be excluded.
   In addition if on merging, the last commit, containing the `[cd build]` marker,
   is empty, the CD jobs won’t be triggered. In this case, you can directly push
   a commit with the marker in the `0.5.X` branch to trigger them.
-* If the steps above went fine, proceed ****with caution**** to create a new tag for the
+* If the steps above went fine, proceed **with caution** to create a new tag for the
   release. This should be done only when you are almost certain that the release is
   ready, since adding a new tag to the main repository can trigger certain automated
   processes.
@@ -138,10 +138,10 @@ and bug fixes. Any major enhancement or new feature should be excluded.
   again, but this time to upload the artifacts to the real <https://pypi.org/>. To do
   so, replace `testpypi` with `pypi` in the “Run workflow” form.
 
-  ****Alternatively****, it is possible to collect locally the generated binary wheel
+  **Alternatively**, it is possible to collect locally the generated binary wheel
   packages and source tarball and upload them all to PyPI.
 
-  Uploading artifacts from local[#](#uploading-artifacts-from-local "Link to this dropdown")
+  **Uploading artifacts from local**
 
   Check out at the release tag and run the following commands.
 
@@ -174,7 +174,7 @@ and bug fixes. Any major enhancement or new feature should be excluded.
 
   ```
 
-Major/Minor Final
+**Major/Minor Final**
 
 Suppose that we are preparing the release `0.5.0`.
 
@@ -191,13 +191,13 @@ Suppose that we are preparing the release `0.5.0`.
   rebase with at least someone else (to not forget something and to avoid doubts).
 
   * Do not remove lines but drop commit by replacing `pick` with `drop`.
-  * Commits to pick for a bug-fix release are **generally** prefixed with `FIX`, `CI`,
+  * Commits to pick for a bug-fix release are *generally* prefixed with `FIX`, `CI`,
     and `DOC`. They should at least include all the commits of the merged PRs that
     were milestoned for this release.
-  * Commits to `drop` for a bug-fix release are **generally** prefixed with `FEAT`,
+  * Commits to `drop` for a bug-fix release are *generally* prefixed with `FEAT`,
     `MAINT`, `ENH`, and `API`. Reasons for not including them is to prevent change
     of behavior (which should only happen in major/minor releases).
-  * After having dropped or picked commits, ****do not exit**** but paste the content of
+  * After having dropped or picked commits, **do not exit** but paste the content of
     the `git-rebase-todo` message in the PR. This file is located at
     `.git/rebase-merge/git-rebase-todo`.
   * Save and exit to start the interactive rebase. Resolve merge conflicts when
@@ -254,7 +254,7 @@ Suppose that we are preparing the release `0.5.0`.
   In addition if on merging, the last commit, containing the `[cd build]` marker,
   is empty, the CD jobs won’t be triggered. In this case, you can directly push
   a commit with the marker in the `0.5.X` branch to trigger them.
-* If the steps above went fine, proceed ****with caution**** to create a new tag for the
+* If the steps above went fine, proceed **with caution** to create a new tag for the
   release. This should be done only when you are almost certain that the release is
   ready, since adding a new tag to the main repository can trigger certain automated
   processes.
@@ -275,10 +275,10 @@ Suppose that we are preparing the release `0.5.0`.
   again, but this time to upload the artifacts to the real <https://pypi.org/>. To do
   so, replace `testpypi` with `pypi` in the “Run workflow” form.
 
-  ****Alternatively****, it is possible to collect locally the generated binary wheel
+  **Alternatively**, it is possible to collect locally the generated binary wheel
   packages and source tarball and upload them all to PyPI.
 
-  Uploading artifacts from local[#](#uploading-artifacts-from-local-2 "Link to this dropdown")
+  **Uploading artifacts from local**
 
   Check out at the release tag and run the following commands.
 
@@ -372,7 +372,7 @@ Suppose that we are preparing the release `0.5.0`.
   is available both on PyPI and conda-forge and once the website is up to date.
 * Update `SECURITY.md` to reflect the latest supported version `0.5.0`.
 
-Bug-fix
+**Bug-fix**
 
 Suppose that we are preparing the release `0.4.1`.
 
@@ -389,13 +389,13 @@ Suppose that we are preparing the release `0.4.1`.
   rebase with at least someone else (to not forget something and to avoid doubts).
 
   * Do not remove lines but drop commit by replacing `pick` with `drop`.
-  * Commits to pick for a bug-fix release are **generally** prefixed with `FIX`, `CI`,
+  * Commits to pick for a bug-fix release are *generally* prefixed with `FIX`, `CI`,
     and `DOC`. They should at least include all the commits of the merged PRs that
     were milestoned for this release.
-  * Commits to `drop` for a bug-fix release are **generally** prefixed with `FEAT`,
+  * Commits to `drop` for a bug-fix release are *generally* prefixed with `FEAT`,
     `MAINT`, `ENH`, and `API`. Reasons for not including them is to prevent change
     of behavior (which should only happen in major/minor releases).
-  * After having dropped or picked commits, ****do not exit**** but paste the content of
+  * After having dropped or picked commits, **do not exit** but paste the content of
     the `git-rebase-todo` message in the PR. This file is located at
     `.git/rebase-merge/git-rebase-todo`.
   * Save and exit to start the interactive rebase. Resolve merge conflicts when
@@ -451,7 +451,7 @@ Suppose that we are preparing the release `0.4.1`.
   In addition if on merging, the last commit, containing the `[cd build]` marker,
   is empty, the CD jobs won’t be triggered. In this case, you can directly push
   a commit with the marker in the `0.4.X` branch to trigger them.
-* If the steps above went fine, proceed ****with caution**** to create a new tag for the
+* If the steps above went fine, proceed **with caution** to create a new tag for the
   release. This should be done only when you are almost certain that the release is
   ready, since adding a new tag to the main repository can trigger certain automated
   processes.
@@ -472,10 +472,10 @@ Suppose that we are preparing the release `0.4.1`.
   again, but this time to upload the artifacts to the real <https://pypi.org/>. To do
   so, replace `testpypi` with `pypi` in the “Run workflow” form.
 
-  ****Alternatively****, it is possible to collect locally the generated binary wheel
+  **Alternatively**, it is possible to collect locally the generated binary wheel
   packages and source tarball and upload them all to PyPI.
 
-  Uploading artifacts from local[#](#uploading-artifacts-from-local-3 "Link to this dropdown")
+  **Uploading artifacts from local**
 
   Check out at the release tag and run the following commands.
 
@@ -550,7 +550,7 @@ Suppose that we are preparing the release `0.4.1`.
   is available both on PyPI and conda-forge and once the website is up to date.
 * Update `SECURITY.md` to reflect the latest supported version `0.4.1`.
 
-## [Updating Authors List](#id16)[#](#updating-authors-list "Link to this heading")
+## [Updating Authors List](#id16)
 
 This section is about updating [Sphinx authors](https://www.sphinx-doc.org/en/master/authors.html#authors "(in Sphinx v9.3.0)"). First create a [classic token on GitHub](https://github.com/settings/tokens/new) with the `read:org` permission. Then run the
 following script and enter the token when prompted:
@@ -561,7 +561,7 @@ make authors  # Enter the token when prompted
 
 ```
 
-## [Merging Pull Requests](#id17)[#](#merging-pull-requests "Link to this heading")
+## [Merging Pull Requests](#id17)
 
 Individual commits are squashed when a PR is merged on GitHub. Before merging:
 
@@ -575,7 +575,7 @@ Individual commits are squashed when a PR is merged on GitHub. Before merging:
   Whether code contributions are significantly enough to merit co-authorship is left to
   the maintainer’s discretion, same as for the what’s new entry.
 
-## [The `scikit-plots.github.io` Website](#id18)[#](#the-scikit-plots-github-io-website "Link to this heading")
+## [The `scikit-plots.github.io` Website](#id18)
 
 The scikit-learn website (<https://scikit-learn.org>) is hosted on GitHub, but should
 rarely be updated manually by pushing to the
@@ -583,7 +583,7 @@ rarely be updated manually by pushing to the
 made by pushing to `main` (for `/dev`) or a release branch `A.B.X`, from which Circle CI
 builds and uploads the documentation automatically.
 
-## [Experimental Features](#id19)[#](#experimental-features "Link to this heading")
+## [Experimental Features](#id19)
 
 The [`sklearn.experimental`](https://scikit-learn.org/dev/api/sklearn.experimental.html#module-sklearn.experimental "(in scikit-learn v1.11)") module was introduced in 0.21 and contains
 experimental features and estimators that are subject to change without
@@ -623,7 +623,7 @@ from sklearn.impute import IterativeImputer
 
 For the docs to render properly, please also import `enable_my_experimental_feature` in
 `doc/conf.py`, otherwise sphinx will not be able to detect and import the corresponding
-modules. Note that using `from sklearn.experimental import *` ****does not work****.
+modules. Note that using `from sklearn.experimental import *` **does not work**.
 
 > **Note**
 > Some experimental classes and functions may not be included in the

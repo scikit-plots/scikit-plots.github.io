@@ -1,9 +1,9 @@
-# CacheError[#](#cacheerror "Link to this heading")
+# CacheError
 
-exception scikitplot.corpus.CacheError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_llm.py#L153)[#](#scikitplot.corpus.CacheError "Link to this definition")
+exception scikitplot.corpus.CacheError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L153)
 :   The response cache failed (a configuration problem, not a model failure).
 
-    Notes
+    **Notes**
 
     A `shelve` file opened on Python 3.13 or later uses SQLite, whose
     connection works only in the thread that opened it; with `n_jobs > 1`

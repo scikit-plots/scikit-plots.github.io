@@ -1,6 +1,6 @@
-# asr\_segment\_metadata[#](#asr-segment-metadata "Link to this heading")
+# asr\_segment\_metadata
 
-scikitplot.corpus.asr\_segment\_metadata(**segment**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_whisper.py#L259)[#](#scikitplot.corpus.asr_segment_metadata "Link to this definition")
+scikitplot.corpus.asr\_segment\_metadata(*segment*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_whisper.py#L259)
 :   Return user/backend metadata without allowing core-field shadowing.
 
     Custom ASR backends may attach provider-specific information to a segment.
@@ -10,7 +10,7 @@ scikitplot.corpus.asr\_segment\_metadata(**segment**)[[source]](https://github.c
     provenance.
 
     Parameters:
-    :   ****segment**** ([**Mapping**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+    :   **segment** ([*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]

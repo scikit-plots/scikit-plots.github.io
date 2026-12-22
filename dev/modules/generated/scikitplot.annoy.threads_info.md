@@ -1,6 +1,6 @@
-# threads\_info[#](#threads-info "Link to this heading")
+# threads\_info
 
-scikitplot.annoy.threads\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/annoy/_threads.py#L277)[#](#scikitplot.annoy.threads_info "Link to this definition")
+scikitplot.annoy.threads\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_threads.py#L277)
 :   Describe what decides the number of threads in this process.
 
     Returns:
@@ -25,15 +25,13 @@ scikitplot.annoy.threads\_info()[[source]](https://github.com/scikit-plots/sciki
         :   If the environment variable holds something that is not a mode.
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> info = threads_info()
     >>> info["env"], info["modes"]
     ('SKPLT_ANNOY_THREADS', ('auto', 'single', 'multi'))
 
     ```
-    Go BackOpen In Tab

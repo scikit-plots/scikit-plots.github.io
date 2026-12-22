@@ -1,16 +1,16 @@
-# session\_from\_toml[#](#session-from-toml "Link to this heading")
+# session\_from\_toml
 
-scikitplot.mlflow.session\_from\_toml(**toml\_path**, **\***, **profile='local'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_session.py#L526)[#](#scikitplot.mlflow.session_from_toml "Link to this definition")
+scikitplot.mlflow.session\_from\_toml(*toml\_path*, *\**, *profile='local'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L526)
 :   Create an MLflow session using a shared project TOML config.
 
-    Notes
+    **Notes**
 
     TOML reading is supported via stdlib `tomllib` (Python 3.11+).
     TOML writing is not supported in stdlib; use YAML if you need read/write.
 
     Parameters:
-    :   * ****toml\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****profile**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **toml\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * **profile** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**Generator**](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[**MlflowHandle**](scikitplot.mlflow.MlflowHandle.html#scikitplot.mlflow.MlflowHandle "scikitplot.mlflow._session.MlflowHandle"), None, None]
+    :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[*MlflowHandle*](scikitplot.mlflow.MlflowHandle.html#scikitplot.mlflow.MlflowHandle "scikitplot.mlflow._session.MlflowHandle"), None, None]

@@ -1,6 +1,6 @@
-# NormalizationPipeline[#](#normalizationpipeline "Link to this heading")
+# NormalizationPipeline
 
-class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L759)[#](#scikitplot.corpus.NormalizationPipeline "Link to this definition")
+class scikitplot.corpus.NormalizationPipeline(*steps*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L759)
 :   Apply a sequence of normalisers in order.
 
     Each normaliser in the pipeline receives the output of the previous
@@ -11,7 +11,7 @@ class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://githu
     document either way.
 
     Parameters:
-    :   ****steps****sequence of NormalizerBase
+    :   **steps**sequence of NormalizerBase
         :   Ordered list of normalisers to apply.
 
     Raises:
@@ -19,11 +19,10 @@ class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://githu
         :   If `steps` is empty.
 
     Parameters:
-    :   ****steps**** (**Sequence****[**[**NormalizerBase**](scikitplot.corpus.NormalizerBase.html#scikitplot.corpus.NormalizerBase "scikitplot.corpus.NormalizerBase")**]**)
+    :   **steps** (*Sequence**[*[*NormalizerBase*](scikitplot.corpus.NormalizerBase.html#scikitplot.corpus.NormalizerBase "scikitplot.corpus.NormalizerBase")*]*)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> pipeline = NormalizationPipeline(
     ...     [
@@ -35,40 +34,39 @@ class scikitplot.corpus.NormalizationPipeline(**steps**)[[source]](https://githu
     >>> result = pipeline.normalize_doc(doc)
 
     ```
-    Go BackOpen In Tab
 
-    normalize\_batch(**docs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L832)[#](#scikitplot.corpus.NormalizationPipeline.normalize_batch "Link to this definition")
+    normalize\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L832)
     :   Apply the pipeline to a list of documents.
 
         Parameters:
-        :   ****docs****list[CorpusDocument]
+        :   **docs**list[CorpusDocument]
 
         Returns:
         :   list[CorpusDocument]
 
         Parameters:
-        :   ****docs**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")**]**)
+        :   **docs** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")*]*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")]
 
-    normalize\_doc(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_normalizers/_normalizer.py#L803)[#](#scikitplot.corpus.NormalizationPipeline.normalize_doc "Link to this definition")
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L803)
     :   Apply all normalisers in order.
 
         Parameters:
-        :   ****doc****CorpusDocument
+        :   **doc**CorpusDocument
 
         Returns:
         :   CorpusDocument
             :   Document after all normalisation stages.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument"))
 
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

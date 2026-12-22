@@ -1,74 +1,74 @@
-# PointMeasures[#](#pointmeasures "Link to this heading")
+# PointMeasures
 
-class scikitplot.stats.PointMeasures(**p0=0.05**, **gamma=None**, **ncp\_prior=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L568)[#](#scikitplot.stats.PointMeasures "Link to this definition")
+class scikitplot.stats.PointMeasures(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L568)
 :   Bayesian blocks fitness for point measures.
 
     Parameters:
-    :   ****p0****float, optional
+    :   **p0**float, optional
         :   False alarm probability, used to compute the prior on \(N\_{\rm
             blocks}\) (see eq. 21 of Scargle 2013). If gamma is specified, p0 is
             ignored.
 
-        ****gamma****float, optional
+        **gamma**float, optional
         :   If specified, then use this gamma to compute the general prior form,
             \(p \sim {\tt gamma}^{N\_{\rm blocks}}\). If gamma is specified, p0
             is ignored.
 
-        ****ncp\_prior****float, optional
+        **ncp\_prior**float, optional
         :   If specified, use the value of `ncp_prior` to compute the prior as
             above, using the definition \({\tt ncp\\_prior} = -\ln({\tt
             gamma})\). If `ncp_prior` is specified, `gamma` and `p0` are
             ignored.
 
     Parameters:
-    :   * ****p0**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****gamma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****ncp\_prior**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **p0** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **gamma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **ncp\_prior** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
-    compute\_ncp\_prior(**N**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)[#](#scikitplot.stats.PointMeasures.compute_ncp_prior "Link to this definition")
+    compute\_ncp\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)
     :   If `ncp_prior` is not explicitly defined, compute it from `gamma`
         or `p0`.
 
         Parameters:
-        :   ****N**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **N** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    fit(**t**, **x=None**, **sigma=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)[#](#scikitplot.stats.PointMeasures.fit "Link to this definition")
+    fit(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)
     :   Fit the Bayesian Blocks model given the specified fitness function.
 
         Parameters:
-        :   ****t****array-like
+        :   **t**array-like
             :   data times (one dimensional, length N)
 
-            ****x****array-like, optional
+            **x**array-like, optional
             :   data values
 
-            ****sigma****array-like or float, optional
+            **sigma**array-like or float, optional
             :   data errors
 
         Returns:
-        :   ****edges****ndarray
+        :   **edges**ndarray
             :   array containing the (M+1) edges defining the M optimal bins
 
         Parameters:
-        :   * ****t**** (**ArrayLike**)
-            * ****x**** (**ArrayLike** **|** **None**)
-            * ****sigma**** (**ArrayLike** **|** [**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+        :   * **t** (*ArrayLike*)
+            * **x** (*ArrayLike* *|* *None*)
+            * **sigma** (*ArrayLike* *|* [*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    fitness(**a\_k**, **b\_k**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L596)[#](#scikitplot.stats.PointMeasures.fitness "Link to this definition")
+    fitness(*a\_k*, *b\_k*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L596)
     :   Parameters:
-        :   * ****a\_k**** (**NDArray****[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
-            * ****b\_k**** (**ArrayLike**)
+        :   * **a\_k** (*NDArray**[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
+            * **b\_k** (*ArrayLike*)
 
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    p0\_prior(**N**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)[#](#scikitplot.stats.PointMeasures.p0_prior "Link to this definition")
+    p0\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)
     :   Empirical prior, parametrized by the false alarm probability `p0`.
 
         See eq. 21 in Scargle (2013).
@@ -78,32 +78,32 @@ class scikitplot.stats.PointMeasures(**p0=0.05**, **gamma=None**, **ncp\_prior=N
         from <https://arxiv.org/abs/1304.2818>
 
         Parameters:
-        :   ****N**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **N** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    validate\_input(**t**, **x**, **sigma**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L600)[#](#scikitplot.stats.PointMeasures.validate_input "Link to this definition")
+    validate\_input(*t*, *x*, *sigma*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L600)
     :   Validate inputs to the model.
 
         Parameters:
-        :   ****t****array-like
+        :   **t**array-like
             :   times of observations
 
-            ****x****array-like, optional
+            **x**array-like, optional
             :   values observed at each time
 
-            ****sigma****float or array-like, optional
+            **sigma**float or array-like, optional
             :   errors in values x
 
         Returns:
-        :   ****t, x, sigma****array-like, float
+        :   **t, x, sigma**array-like, float
             :   validated and perhaps modified versions of inputs
 
         Parameters:
-        :   * ****t**** (**ArrayLike**)
-            * ****x**** (**ArrayLike** **|** **None**)
-            * ****sigma**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **ArrayLike** **|** **None**)
+        :   * **t** (*ArrayLike*)
+            * **x** (*ArrayLike* *|* *None*)
+            * **sigma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *ArrayLike* *|* *None*)
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")], NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")], NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]]

@@ -1,6 +1,6 @@
-# ModuleDeprecationWarning[#](#moduledeprecationwarning "Link to this heading")
+# ModuleDeprecationWarning
 
-exception scikitplot.exceptions.ModuleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L293)[#](#scikitplot.exceptions.ModuleDeprecationWarning "Link to this definition")
+exception scikitplot.exceptions.ModuleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L293)
 :   Module deprecation warning.
 
     > **Warning**

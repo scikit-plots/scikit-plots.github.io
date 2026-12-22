@@ -1,4 +1,4 @@
-# [Getting Started Contributing Guidelines](#id11)[#](#getting-started-contributing-guidelines "Link to this heading")
+# [Getting Started Contributing Guidelines](#id11)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
@@ -13,17 +13,17 @@ You want to tell us about it — best of all!
 Below, you can find a number of ways to contribute, and how to connect with the
 scikit-plots community.
 
-## [Ways to contribute](#id12)[#](#ways-to-contribute "Link to this heading")
+## [Ways to contribute](#id12)
 
-Do I really have something to contribute to scikit-plots?[#](#do-i-really-have-something-to-contribute-to-scikit-plots? "Link to this dropdown")
+**Do I really have something to contribute to scikit-plots?**
 
 100% yes! There are so many ways to contribute to our community. Take a look
 at the following sections to learn more.
 
 There are a few typical new contributor profiles:
 
-* ****You are a scikit-plots user, and you see a bug, a potential improvement, or
-  something that annoys you, and you can fix it.****
+* **You are a scikit-plots user, and you see a bug, a potential improvement, or
+  something that annoys you, and you can fix it.**
 
   You can search our issue tracker for an existing issue that describes your problem or
   open a new issue to inform us of the problem you observed and discuss the best approach
@@ -31,9 +31,9 @@ There are a few typical new contributor profiles:
   communication, educational content), you can also reach out to us on [gitter](https://gitter.im/matplotlib/matplotlib),
   [Discourse](https://discourse.scikit-plots.org/) or attend any of our [community
   meetings](https://scientific-python.org/calendars).
-* ****You are not a regular scikit-plots user but a domain expert: you know about
+* **You are not a regular scikit-plots user but a domain expert: you know about
   visualization, 3D plotting, design, technical writing, statistics, or some
-  other field where scikit-plots could be improved.****
+  other field where scikit-plots could be improved.**
 
   Awesome — you have a focus on a specific application and domain and can
   start there. In this case, maintainers can help you figure out the best
@@ -44,12 +44,12 @@ There are a few typical new contributor profiles:
   and request early feedback on whatever you are working on, but you should be
   aware that maintainers may not review your contribution unless it has the
   “Ready to review” state on GitHub.
-* ****You are new to scikit-plots, both as a user and contributor, and want to start
-  contributing but have yet to develop a particular interest.****
+* **You are new to scikit-plots, both as a user and contributor, and want to start
+  contributing but have yet to develop a particular interest.**
 
   Having some previous experience or relationship with the library can be very
   helpful when making open-source contributions. It helps you understand why
-  things are the way they are and how they **should** be. Having first-hand
+  things are the way they are and how they *should* be. Having first-hand
   experience and context is valuable both for what you can bring to the
   conversation (and given the breadth of scikit-plots’s usage, there is a good
   chance it is a unique context in any given conversation) and make it easier to
@@ -62,7 +62,7 @@ There are a few typical new contributor profiles:
   and gaining context on this area by reading the issues and pull requests
   touching these subjects is a reasonable approach.
 
-### Code[#](#code "Link to this heading")
+### Code
 
 You want to implement a feature or fix a bug or help with maintenance - much
 appreciated! Our library source code is found in:
@@ -75,14 +75,14 @@ Because many people use and work on Matplotlib, we have guidelines for keeping
 our code consistent and mitigating the impact of changes.
 
 * [Code Style and Writing Guidelines](guide_code_style_write.html#coding-guidelines)
-* [API guidelines](https://matplotlib.org/devdocs/devel/api_changes.html#api-changes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+* [API guidelines](https://matplotlib.org/devdocs/devel/api_changes.html#api-changes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 * [Pull Request Guidelines](guide_pr.html#pr-guidelines)
 
 Code is contributed through pull requests, so we recommend that you start at
 [Start a pull request](#how-to-pull-request) If you get stuck, please reach out on the
 [Contributor incubator](#contributor-incubator)
 
-### Documentation[#](#documentation "Link to this heading")
+### Documentation
 
 You, as an end-user of Matplotlib can make a valuable contribution because you can
 more clearly see the potential for improvement than a core developer. For example,
@@ -90,8 +90,8 @@ you can:
 
 * Fix a typo
 * Clarify a docstring
-* Write or update an [example plot](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
-* Write or update a comprehensive [tutorial](https://matplotlib.org/devdocs/tutorials/index.html#tutorials "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+* Write or update an [example plot](https://matplotlib.org/devdocs/gallery/index.html#gallery "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
+* Write or update a comprehensive [tutorial](https://matplotlib.org/devdocs/tutorials/index.html#tutorials "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
 Our code is documented inline in the source code files in `matplotlib/lib`.
 Our website structure mirrors our folder structure, meaning that a narrative
@@ -131,7 +131,7 @@ at [Start a pull request](#how-to-pull-request). If that feels intimidating, we 
 [open an issue](https://github.com/matplotlib/matplotlib/issues/new?assignees=&labels=Documentation&projects=&template=documentation.yml&title=%5BDoc%5D%3A+) describing what improvements you would make. If you get stuck,
 please reach out on the [Contributor incubator](#contributor-incubator)
 
-### Triage[#](#triage "Link to this heading")
+### Triage
 
 We appreciate your help keeping the [issue tracker](https://github.com/matplotlib/matplotlib/issues)
 organized because it is our centralized location for feature requests,
@@ -148,10 +148,10 @@ Our triage process is discussed in detail in [Bug Triaging and Issue Curation Gu
 If you have any questions about the process, please reach out on the
 [Contributor incubator](#contributor-incubator)
 
-### Community[#](#community "Link to this heading")
+### Community
 
 Matplotlib’s community is built by its members, if you would like to help out
-see our [Community management guide](https://matplotlib.org/devdocs/devel/communication_guide.html#communications-guidelines "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+see our [Community management guide](https://matplotlib.org/devdocs/devel/communication_guide.html#communications-guidelines "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 
 It helps us if you spread the word: reference the project from your blog
 and articles or link to it from your website!
@@ -162,7 +162,7 @@ please cite us following the [Citing scikit-plots Guidelines](../project/citing.
 If you have developed an extension to Matplotlib, please consider adding it to our
 [third party package](https://github.com/matplotlib/mpl-third-party) list.
 
-## [Restrictions on Generative AI Usage](#id13)[#](#restrictions-on-generative-ai-usage "Link to this heading")
+## [Restrictions on Generative AI Usage](#id13)
 
 We expect authentic engagement in our community. Be wary of posting output
 from Large Language Models or similar generative AI as comments on GitHub or
@@ -171,7 +171,7 @@ If you use generative AI tools as an aid in developing code or documentation
 changes, ensure that you fully understand the proposed changes and can explain
 why they are the correct approach and an improvement to the current state.
 
-## [New contributors](#id14)[#](#new-contributors "Link to this heading")
+## [New contributors](#id14)
 
 Everyone comes to the project from a different place — in terms of experience
 and interest — so there is no one-size-fits-all path to getting involved. We
@@ -179,7 +179,7 @@ recommend looking at existing issue or pull request discussions, and following
 the conversations during pull request reviews to get context. Or you can
 deep-dive into a subset of the code-base to understand what is going on.
 
-### New contributors meeting[#](#new-contributors-meeting "Link to this heading")
+### New contributors meeting
 
 Once a month, we host a meeting to discuss topics that interest new
 contributors. Anyone can attend, present, or sit in and listen to the call.
@@ -193,7 +193,7 @@ questions you might have, and to get to know a few of the people behind the
 GitHub handles 😉. You can reach out to us on [gitter](https://gitter.im/matplotlib/matplotlib) for any clarifications or
 suggestions. We ❤ feedback!
 
-### Contributor incubator[#](#contributor-incubator "Link to this heading")
+### Contributor incubator
 
 The incubator is our non-public communication channel for new contributors. It
 is a private [gitter](https://gitter.im/matplotlib/matplotlib) (chat) room moderated by core Matplotlib developers where
@@ -206,7 +206,7 @@ documentation or a blog post, how to get involved in community work, or get a
 To join, please go to our public [community](https://gitter.im/matplotlib/community) channel, and ask to be added to
 `#incubator`. One of our core developers will see your message and will add you.
 
-### Good first issues[#](#good-first-issues "Link to this heading")
+### Good first issues
 
 While any contributions are welcome, we have marked some issues as
 particularly suited for new contributors by the label [good first issue](https://github.com/matplotlib/matplotlib/labels/good%20first%20issue). These
@@ -225,7 +225,7 @@ though not necessarily all at the same time:
 * It involves Python features such as decorators and context managers, which
   have subtleties due to our implementation decisions.
 
-### First contributions[#](#first-contributions "Link to this heading")
+### First contributions
 
 If this is your first open source contribution, or your first time contributing to Matplotlib,
 and you need help or guidance finding a good first issue, look no further. This section will
@@ -245,7 +245,8 @@ guide you through each step:
    and ensure you understand/are able to complete the template when you open your pull request.
    Additional information can be found in the [pull request guidelines](https://matplotlib.org/devdocs/devel/pr_guide.html).
 
-[Pull request template](https://github.com/scikit-plots/scikit-plots/blob/main/.github/PULL_REQUEST_TEMPLATE.md)[#](#pull-request-template "Link to this dropdown")
+**Pull request template**
+
 ```
 <!-- These comments are hidden when you submit the pull request,
 so you do not need to remove them!
@@ -303,16 +304,16 @@ to hear back on your PR.-->
 
 ```
 
-## [Get connected](#id15)[#](#get-connected "Link to this heading")
+## [Get connected](#id15)
 
 When in doubt, we recommend going together! Get connected with our community of
 active contributors, many of whom felt just like you when they started out and
 are happy to welcome you and support you as you get to know how we work, and
-where things are. You can reach out on any of our [Official project platforms](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1011+gc33d6e544)").
+where things are. You can reach out on any of our [Official project platforms](https://matplotlib.org/devdocs/devel/communication_guide.html#communication-channels "(in Matplotlib v3.12.0.dev1094+gf0f561f78)").
 For development questions we recommend reaching out on our development [gitter](https://gitter.im/matplotlib/matplotlib)
 chat room and for community questions reach out at [community](https://gitter.im/matplotlib/community).
 
-## [Choose an issue](#id16)[#](#choose-an-issue "Link to this heading")
+## [Choose an issue](#id16)
 
 In general, the Matplotlib project does not assign issues. Issues are
 “assigned” or “claimed” by opening a PR; there is no other assignment
@@ -324,21 +325,21 @@ a new PR; duplicate PRs are subject to being closed. However, if the existing
 PR is an outline, unlikely to work, or stalled, and the original author is
 unresponsive, feel free to open a new PR referencing the old one.
 
-## [Start a pull request](#id17)[#](#start-a-pull-request "Link to this heading")
+## [Start a pull request](#id17)
 
 The preferred way to contribute to Matplotlib is to fork the [main
 repository](https://github.com/matplotlib/matplotlib/) on GitHub,
 then submit a “pull request” (PR). To work on a a pull request:
 
-1. ****First**** set up a development environment, either by cloning a copy of the
+1. **First** set up a development environment, either by cloning a copy of the
    Matplotlib repository to your own computer or by using Github codespaces, by
    following the instructions in [Development Setup Guidelines](guide_devel_setup.html#installing-for-devs)
-2. ****Then**** start solving the issue, following the guidance in
+2. **Then** start solving the issue, following the guidance in
    [development workflow](guide_devel_workflow.html#development-workflow)
-3. ****As part of verifying your changes**** check that your contribution meets
+3. **As part of verifying your changes** check that your contribution meets
    the [pull request guidelines](guide_pr.html#pr-author-guidelines)
    and then [open a pull request](guide_devel_workflow.html#open-pull-request).
-4. ****Finally**** follow up with maintainers on the PR if waiting more than a few days for
+4. **Finally** follow up with maintainers on the PR if waiting more than a few days for
    feedback. [Update the pull request](guide_devel_workflow.html#update-pull-request) as needed.
 
 If you have questions of any sort, reach out on the [Contributor incubator](#contributor-incubator) and join

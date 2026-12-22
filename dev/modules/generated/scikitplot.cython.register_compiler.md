@@ -1,14 +1,14 @@
-# register\_compiler[#](#register-compiler "Link to this heading")
+# register\_compiler
 
-scikitplot.cython.register\_compiler(**compiler**, **\***, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L441)[#](#scikitplot.cython.register_compiler "Link to this definition")
+scikitplot.cython.register\_compiler(*compiler*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L441)
 :   Register a custom compiler in the module-level registry.
 
     Parameters:
-    :   ****compiler****CustomCompilerProtocol
+    :   **compiler**CustomCompilerProtocol
         :   Compiler to register. Must have a `name` attribute starting
             with `custom_` or `Custom`, and be callable.
 
-        ****overwrite****bool, default=False
+        **overwrite**bool, default=False
         :   Whether to overwrite an existing compiler with the same name.
 
     Raises:
@@ -19,20 +19,19 @@ scikitplot.cython.register\_compiler(**compiler**, **\***, **overwrite=False**)[
         :   If `compiler` does not satisfy the protocol.
 
     Parameters:
-    :   * ****compiler**** ([**CustomCompilerProtocol**](scikitplot.cython.CustomCompilerProtocol.html#scikitplot.cython.CustomCompilerProtocol "scikitplot.cython._custom_compiler.CustomCompilerProtocol"))
-        * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **compiler** ([*CustomCompilerProtocol*](scikitplot.cython.CustomCompilerProtocol.html#scikitplot.cython.CustomCompilerProtocol "scikitplot.cython._custom_compiler.CustomCompilerProtocol"))
+        * **overwrite** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
     Register at module-import time in a single-threaded context. The
-    registry is ****not**** thread-safe.
+    registry is **not** thread-safe.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> class custom_fast:
     ...     name = "custom_fast"
@@ -44,4 +43,3 @@ scikitplot.cython.register\_compiler(**compiler**, **\***, **overwrite=False**)[
     True
 
     ```
-    Go BackOpen In Tab

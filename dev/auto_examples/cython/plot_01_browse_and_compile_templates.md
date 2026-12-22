@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-01-browse-and-compile-templates-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Browse and compile templates[#](#browse-and-compile-templates "Link to this heading")
+# Browse and compile templates
 
 This example shows how to:
 
@@ -12,7 +12,7 @@ This example shows how to:
 * inspect the compiled module
 * handle missing templates or build prerequisites gracefully (docs-safe)
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 Templates are shipped as package data under `_templates/`. If your packaging
 configuration excludes them, this example will print a clear message and exit.
@@ -80,7 +80,7 @@ def _public_names(module: Any, limit: int = 20) -> list[str]:
 
 ```
 
-## List all available module tamplates[#](#list-all-available-module-tamplates "Link to this heading")
+## List all available module tamplates
 
 <https://scikit-plots.github.io/dev/user_guide/cython/_templates/templates_index.html>
 
@@ -96,7 +96,7 @@ First 8: ['basic_cython/t01_square_int', 'basic_cython/t02_add_float', 'basic_cy
 
 ```
 
-## Generate `python` Module from `cython`[#](#generate-python-module-from-cython "Link to this heading")
+## Generate `python` Module from `cython`
 
 ```
 # Pick a template deterministically and safely.
@@ -189,7 +189,7 @@ No demo_calls declared in template metadata; skipping execution.
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.577 seconds)
+**Total running time of the script:** (0 minutes 0.577 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_01_browse_and_compile_templates.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_01_browse_and_compile_templates.ipynb)
 
@@ -199,7 +199,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_01_browse_and_compile_templates.zip`](../../_downloads/405775fec747accaf563736a231ea973/plot_01_browse_and_compile_templates.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_05_package_examples_multimodule_thumb.png)
 

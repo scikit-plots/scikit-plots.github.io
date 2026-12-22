@@ -1,6 +1,6 @@
-# DEFAULT\_ENGINE[#](#default-engine "Link to this heading")
+# DEFAULT\_ENGINE
 
-scikitplot.cleanprompt.DEFAULT\_ENGINE = 'auto'[#](#scikitplot.cleanprompt.DEFAULT_ENGINE "Link to this definition")
+scikitplot.cleanprompt.DEFAULT\_ENGINE = 'auto'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

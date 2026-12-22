@@ -2,17 +2,17 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cleanprompt-plot-cleanprompt-moderate-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Cleanprompt Moderate: Policies, Entities, and the Vault’s Lifecycle[#](#cleanprompt-moderate-policies-entities-and-the-vault-s-lifecycle "Link to this heading")
+# Cleanprompt Moderate: Policies, Entities, and the Vault’s Lifecycle
 
 Three things separate a first use of this submodule from a considered one:
 
-1. ****What gets looked for.**** A policy is data, and a profile is a named bundle
+1. **What gets looked for.** A policy is data, and a profile is a named bundle
    of it. Widening the policy is how you stop missing things; narrowing it is
    how you stop false positives.
-2. ****What a regular expression cannot find.**** No pattern recognises a person’s
+2. **What a regular expression cannot find.** No pattern recognises a person’s
    name. Two optional entity engines can, they disagree with each other, and
-   knowing **how** they disagree is the point of this section.
-3. ****Where the removed values live, and for how long.**** The vault is the part
+   knowing *how* they disagree is the point of this section.
+3. **Where the removed values live, and for how long.** The vault is the part
    that persists, and most operational mistakes are about it.
 
 This example runs on a bare installation. The entity sections report a specific
@@ -89,7 +89,7 @@ Marion Holt at Northwind Logistics in Ankara mailed ada@example.com from 192.0.2
 
 ```
 
-## 1. A policy is data[#](#a-policy-is-data "Link to this heading")
+## 1. A policy is data
 
 [`RedactionPolicy`](../../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy") is a frozen dataclass, and
 [`evolve`](../../modules/generated/scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy.evolve "scikitplot.cleanprompt.RedactionPolicy.evolve") returns a new one rather than mutating the one
@@ -131,7 +131,7 @@ about card [PHONE-1] 4242; call [PHONE-2]
 ```
 
 Turning `CREDIT_CARD` off did not leave the card alone. It let the
-`PHONE` pattern match a **fragment** of it, and a fragment is worse than
+`PHONE` pattern match a *fragment* of it, and a fragment is worse than
 nothing: the tool reports success, the summary says two values were removed,
 and four digits of a card number go to the model anyway.
 
@@ -141,7 +141,7 @@ wins the overlap, and removing it promotes whatever was underneath. Narrow a
 policy only with `inspect` in front of you, and prefer `--allow` to
 exempt a specific surface over `--kinds` to switch a category off.
 
-## 2. Profiles: named bundles of the same data[#](#profiles-named-bundles-of-the-same-data "Link to this heading")
+## 2. Profiles: named bundles of the same data
 
 The command line takes `--profile` instead of a policy object. Three are
 built in, and they differ in exactly one dimension each — which kinds are
@@ -150,7 +150,7 @@ enabled, and whether case is significant.
 `minimal`
 :   `EMAIL`, `PHONE`, `URL`. For text you mostly trust.
 
-`balanced` **(default)**
+`balanced` *(default)*
 :   every pattern that is on by default: twelve of the thirteen.
 
 `strict`
@@ -207,7 +207,7 @@ $ cleanprompt encode --quiet --vault-mode overwrite --profile strict "Marion Hol
 
 ```
 
-## 3. What a regular expression cannot do[#](#what-a-regular-expression-cannot-do "Link to this heading")
+## 3. What a regular expression cannot do
 
 `TITLE_CASE` is a blunt instrument: it finds capitalised runs, which
 includes names and also includes the first word of a sentence. For real
@@ -248,9 +248,9 @@ auto would run: ['spacy']
 
 ```
 
-****Installed is not ready.**** An engine needs three things: its package, a
-language it can read, and its data — a spaCy **model**, or NLTK’s **data
-packages**. The commonest way entity detection fails is the package without
+**Installed is not ready.** An engine needs three things: its package, a
+language it can read, and its data — a spaCy *model*, or NLTK’s *data
+packages*. The commonest way entity detection fails is the package without
 the data, so the report shows the three separately and, where one is missing,
 the one command that supplies it. `auto` picks only an engine that is
 ready; `doctor` reports the same thing from the command line:
@@ -269,7 +269,7 @@ quietly falling back: a redaction that found nothing must never look like one
 that found nothing to find.
 
 `build_detectors(required=True)` is the check: it refuses an engine whose
-package, language or data is missing, **before** any text is read, and it is
+package, language or data is missing, *before* any text is read, and it is
 the same function `doctor`, `inspect`, [`encode`](../../modules/generated/scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") and the web app
 use, so they cannot disagree. The `try` still wraps the detection as well,
 because a model that is present can still fail to load — a damaged download,
@@ -309,10 +309,10 @@ person, the other an organisation — and `both` inherits whichever span wins
 the overlap arbitration.
 
 The label is not the point. What matters is that the value left the text in
-every case, and that the label is **stable**, so restoration puts the same
+every case, and that the label is *stable*, so restoration puts the same
 value back regardless of which engine was right about the category.
 
-## 4. Other languages[#](#other-languages "Link to this heading")
+## 4. Other languages
 
 spaCy carries models for many languages; `--lang` selects one and
 `--model-size` chooses between `sm`, `md`, `lg` and `trf`. The
@@ -373,10 +373,10 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 5. The vault: where it lives[#](#the-vault-where-it-lives "Link to this heading")
+## 5. The vault: where it lives
 
-A vault holds the removed values ****in clear text****. Its default location is
-deliberately **not** the working directory — this tool runs inside checkouts,
+A vault holds the removed values **in clear text**. Its default location is
+deliberately *not* the working directory — this tool runs inside checkouts,
 and a vault beside the input file is one `git add .` from committing the
 values you were trying not to send.
 
@@ -401,7 +401,7 @@ resolved here: <workspace>/vault.json
 
 ```
 
-## 6. The vault: append or overwrite[#](#the-vault-append-or-overwrite "Link to this heading")
+## 6. The vault: append or overwrite
 
 The two modes answer two different questions, and the commands differ in
 their defaults because they are used differently.
@@ -469,9 +469,9 @@ after overwrite: {'[EMAIL-1]': 'bob@example.com'}
 
 ```
 
-## 7. The vault: what is inside it[#](#the-vault-what-is-inside-it "Link to this heading")
+## 7. The vault: what is inside it
 
-Format 2 records the entries ****and**** an index of label/kind/ordinal. The
+Format 2 records the entries **and** an index of label/kind/ordinal. The
 index is what makes append possible: without it, a second run would renumber
 from `[EMAIL-1]` while the existing vault already used that label for
 something else, and restoration would return the wrong person’s address.
@@ -498,7 +498,7 @@ index              : [{'kind': 'EMAIL', 'label': '[EMAIL-1]', 'ordinal': 1}]
 
 ```
 
-## 8. Ending a conversation[#](#ending-a-conversation "Link to this heading")
+## 8. Ending a conversation
 
 `forget` is the counterpart to `encode`’s accumulation. Without
 `--force` it is a dry run, and it is honest about what deleting a file does
@@ -525,7 +525,7 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-## 9. Surrogates: a stand-in that reads as prose[#](#surrogates-a-stand-in-that-reads-as-prose "Link to this heading")
+## 9. Surrogates: a stand-in that reads as prose
 
 `[PERSON-1]` is unmistakable, which is its virtue and its cost: bracket
 tokens are exactly the thing a model is most likely to rewrite, and some
@@ -563,12 +563,12 @@ or a system could. Names, organisations, places, addresses, telephone
 numbers and URLs get a stand-in; credentials do not.
 
 The generated contact details are reserved forms and cannot reach anybody —
-`example.invalid` is reserved permanently by [****RFC 2606****](https://datatracker.ietf.org/doc/html/rfc2606.html) and the telephone
+`example.invalid` is reserved permanently by [**RFC 2606**](https://datatracker.ietf.org/doc/html/rfc2606.html) and the telephone
 numbers come from the North American fiction block.
 
-A stand-in is chosen from a fixed list by its ****ordinal****, never from the
+A stand-in is chosen from a fixed list by its **ordinal**, never from the
 value it replaces, and it is never one that would show a value the text
-holds. The first invented person, **Marion Holt**, was skipped because the
+holds. The first invented person, *Marion Holt*, was skipped because the
 sentence really contains a Marion Holt. The first invented address,
 `marion.holt@example.invalid`, was skipped for the same reason: written
 with a dot it is still that name (`CP-105`; before round 26 only a
@@ -598,7 +598,7 @@ no original value in the surrogate text: True
 
 ```
 
-The style is part of the ****grammar****, not of the wider policy, so a vault
+The style is part of the **grammar**, not of the wider policy, so a vault
 written in one style cannot be read as the other. That is deliberate: the
 two produce entirely different stand-ins for the same value.
 
@@ -637,9 +637,9 @@ CompletedProcess(args=['/home/circleci/.pyenv/versions/3.12.16/bin/scikitplot', 
 
 ```
 
-### Your own invented names[#](#your-own-invented-names "Link to this heading")
+### Your own invented names
 
-The built-in names are English-sounding. A ****surrogate set**** supplies your
+The built-in names are English-sounding. A **surrogate set** supplies your
 own lists, for a language or a fictional cast your team recognises. The set
 can change only names: e-mail addresses, telephone numbers and links keep
 their reserved forms, and credentials keep placeholders. The vault records
@@ -694,7 +694,7 @@ refused: kinds.EMAIL: e-mail addresses, telephone numbers and links are always b
 
 ```
 
-## 10. Cleanup[#](#cleanup "Link to this heading")
+## 10. Cleanup
 
 ```
 run("forget", "--force")
@@ -717,7 +717,7 @@ Temporary workspace cleaned: True
 
 Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 16.996 seconds)
+**Total running time of the script:** (0 minutes 16.996 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo3.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cleanprompt/plot_cleanprompt_moderate_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo3.svg)](../../lite/lab/index.html?path=auto_examples/cleanprompt/plot_cleanprompt_moderate_script.ipynb)
 
@@ -727,7 +727,7 @@ Tags: [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html)
 
 [`Download zipped: plot_cleanprompt_moderate_script.zip`](../../_downloads/9ca671704942a3a6d4801c9e8db6c1b7/plot_cleanprompt_moderate_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_cleanprompt_advanced_script_thumb.png)
 

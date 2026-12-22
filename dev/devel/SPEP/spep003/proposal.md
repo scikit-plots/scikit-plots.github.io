@@ -1,4 +1,4 @@
-# SPEP003: Pull-request and issue labeling from one policy[#](#spep003-pull-request-and-issue-labeling-from-one-policy "Link to this heading")
+# SPEP003: Pull-request and issue labeling from one policy
 
 Status:
 :   Completed
@@ -9,13 +9,13 @@ Type:
 Created:
 :   2026-10-11
 
-## [Status](#id1)[#](#status "Link to this heading")
+## [Status](#id1)
 
-****Completed****. Records: `maintenances/_repo/_maintenance/history/r31_labeling.md`
+**Completed**. Records: `maintenances/_repo/_maintenance/history/r31_labeling.md`
 and `ci15_pr_labeler.md`; PRs
 [#1141](https://github.com/scikit-plots/scikit-plots/pull/1141).
 
-## [Abstract](#id2)[#](#abstract "Link to this heading")
+## [Abstract](#id2)
 
 Labels come from one policy in `pyproject.toml`
 (`[tool.scikitplot.maintenance.labeler]`) and the release-note owners.
@@ -24,9 +24,9 @@ rules and checks every rule against the real semantics of the labeling actions.
 The labeling workflow runs on `workflow_run`, never on
 `pull_request_target`.
 
-## [Detailed description](#id3)[#](#detailed-description "Link to this heading")
+## [Detailed description](#id3)
 
-****Real cases.****
+**Real cases.**
 
 * 20 of 45 packages had no label, a `documentation` rule matched almost every
   pull request, and three title vocabularies gave one prefix two labels (`DOC`
@@ -36,7 +36,7 @@ The labeling workflow runs on `workflow_run`, never on
   no labels, including the title labels `36 - Build` and `14 - Release`
   that start wheel builds.
 
-****Design.****
+**Design.**
 
 * `.github/labeler-by-module.yml` and `.github/labeler-issue.yml` are
   generated; `.github/labeler.yml` is curated and linted (glob subset equal
@@ -49,20 +49,20 @@ The labeling workflow runs on `workflow_run`, never on
   head repository, branch and commit, and never runs its code.
   `.github/scripts/pr_labeler.cjs N` previews it read-only.
 
-## [Implementation](#id4)[#](#implementation "Link to this heading")
+## [Implementation](#id4)
 
 Generator, policy, curated rules and CI gate `pr_check_labeler.yml` (round
 31); `workflow_run` labeler, idempotent reviewer checklist, and the wiring
 check in `generate_pr_labeler.py check` (PR 1141).
 
-## [Backward compatibility](#id5)[#](#backward-compatibility "Link to this heading")
+## [Backward compatibility](#id5)
 
 Label names stay; first-time contributors’ pull requests are still labelled at
 once (`workflow_run` type `requested`). A pull request with no description
 gets no title label (a limit of `github/issue-labeler` v3.5; the run warns).
 
-## [Alternatives](#id6)[#](#alternatives "Link to this heading")
+## [Alternatives](#id6)
 
-* **Allow** `pull_request_target` **again with an Actions policy**: reopens the
+* *Allow* `pull_request_target` *again with an Actions policy*: reopens the
   trigger GitHub closed for security; left to the maintainer.
-* **Hand-maintained rules**: they drifted (the starting point of this SPEP).
+* *Hand-maintained rules*: they drifted (the starting point of this SPEP).

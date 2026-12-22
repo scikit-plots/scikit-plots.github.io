@@ -1,6 +1,6 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
-## See the plan, then build[#](#see-the-plan-then-build "Link to this heading")
+## See the plan, then build
 
 `plan` reads the request and the dependency files and prints every
 command, without changing anything:
@@ -33,7 +33,7 @@ $ scikitplot env run -n analysis -- python -c "import pandas; print(pandas.__ver
 Named environments live under `~/.scikitplot/env/envs` (`SKPLT_ENV_HOME`
 moves the whole home); `-p .venv` builds in a directory of your choice.
 
-## From Python[#](#from-python "Link to this heading")
+## From Python
 
 The functions take the same fields as keywords:
 
@@ -53,7 +53,7 @@ assert [step.id for step in plan.steps] == ["create", "verify"]
 false when there was nothing to do); `_env.remove(...)` deletes the
 environment; `_env.run(["python", "-V"], ...)` runs a command in it.
 
-## Conda packages and bootstrapping micromamba[#](#conda-packages-and-bootstrapping-micromamba "Link to this heading")
+## Conda packages and bootstrapping micromamba
 
 A Conda package (`--conda-package`) or an `environment.yml` selects
 micromamba, mamba or conda. When none is installed, the builder can install

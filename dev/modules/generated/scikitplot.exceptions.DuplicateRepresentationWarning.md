@@ -1,6 +1,6 @@
-# DuplicateRepresentationWarning[#](#duplicaterepresentationwarning "Link to this heading")
+# DuplicateRepresentationWarning
 
-exception scikitplot.exceptions.DuplicateRepresentationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L360)[#](#scikitplot.exceptions.DuplicateRepresentationWarning "Link to this definition")
+exception scikitplot.exceptions.DuplicateRepresentationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L360)
 :   A warning class indicating a representation name was already registered.
 
     Annotation:

@@ -1,13 +1,13 @@
-# capability\_snapshot[#](#capability-snapshot "Link to this heading")
+# capability\_snapshot
 
-scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **load=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_capabilities.py#L303)[#](#scikitplot.corpus.capability_snapshot "Link to this definition")
+scikitplot.corpus.capability\_snapshot(*extra\_distributions=()*, *\**, *load=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L303)
 :   Return a read-only snapshot of the runtime corpus capabilities.
 
     Parameters:
-    :   ****extra\_distributions****iterable of str, optional
+    :   **extra\_distributions**iterable of str, optional
         :   Additional distribution names to record beyond the built-in set.
 
-        ****load****bool, optional
+        **load**bool, optional
         :   `False` (default) imports no backend: one whose probe would load it
             (Annoy, which loads scikit-learn and SciPy) reports `"unknown"` /
             `"not_loaded"` unless this process already loaded it. `True`
@@ -34,16 +34,16 @@ scikitplot.corpus.capability\_snapshot(**extra\_distributions=()**, **\***, **lo
 
             `distributions`dict
             :   `{distribution: version | None}` for the relevant optional
-                packages (plus any **extra\_distributions**).
+                packages (plus any *extra\_distributions*).
 
     Parameters:
-    :   * ****extra\_distributions**** (**Iterable****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****load**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **extra\_distributions** (*Iterable**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **load** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
-    Notes
+    **Notes**
 
     Purely observational — it acquires no locks, mutates no state, and never
     raises for a missing optional component (absent components report `None` /

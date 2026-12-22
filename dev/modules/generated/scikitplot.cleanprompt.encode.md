@@ -1,52 +1,52 @@
-# encode[#](#encode "Link to this heading")
+# encode
 
-scikitplot.cleanprompt.encode(**text**, **\***, **policy=None**, **profile=None**, **hide=None**, **allow=None**, **kinds=None**, **ignore\_case=None**, **ner=False**, **engine='auto'**, **language='en'**, **model=None**, **size='sm'**, **registry=None**, **word\_boundary=False**, **suggest=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L366)[#](#scikitplot.cleanprompt.encode "Link to this definition")
+scikitplot.cleanprompt.encode(*text*, *\**, *policy=None*, *profile=None*, *hide=None*, *allow=None*, *kinds=None*, *ignore\_case=None*, *ner=False*, *engine='auto'*, *language='en'*, *model=None*, *size='sm'*, *registry=None*, *word\_boundary=False*, *suggest=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L366)
 :   Replace sensitive values in `text` with placeholders.
 
     Parameters:
-    :   ****text****str
+    :   **text**str
         :   The prompt to make safe.
 
-        ****policy****RedactionPolicy, optional
+        **policy**RedactionPolicy, optional
         :   Full policy. Overrides `profile` and the individual keywords.
 
-        ****profile****str, optional
+        **profile**str, optional
         :   Named bundle: `"minimal"`, `"balanced"` or `"strict"`.
 
-        ****hide****iterable of str, optional
+        **hide**iterable of str, optional
         :   Extra exact strings to remove.
 
-        ****allow****iterable of str, optional
+        **allow**iterable of str, optional
         :   Surfaces that must never be removed.
 
-        ****kinds****iterable of str, optional
+        **kinds**iterable of str, optional
         :   Detection kinds to enable.
 
-        ****ignore\_case****bool, optional
+        **ignore\_case**bool, optional
         :   Treat values differing only in case as one entity.
 
-        ****ner****bool, default=False
+        **ner**bool, default=False
         :   Also run named-entity detection.
 
-        ****engine****str, default=’auto’
+        **engine**str, default=’auto’
         :   `"auto"`, `"spacy"`, `"nltk"`, `"both"` or `"none"`.
 
-        ****language****str, default=’en’
+        **language**str, default=’en’
         :   Language code for the entity engine.
 
-        ****model****str, optional
+        **model**str, optional
         :   Explicit spaCy model, overriding `language` and `size`.
 
-        ****size****str, default=’sm’
+        **size**str, default=’sm’
         :   Preferred spaCy model size.
 
-        ****registry****DetectorRegistry, optional
+        **registry**DetectorRegistry, optional
         :   Detectors to use, bypassing `ner` and the engine keywords.
 
-        ****word\_boundary****bool, default=False
+        **word\_boundary**bool, default=False
         :   Whether `hide` terms match only at word boundaries.
 
-        ****suggest****bool, default=True
+        **suggest**bool, default=True
         :   Include candidate terms in the report.
 
     Returns:
@@ -64,34 +64,33 @@ scikitplot.cleanprompt.encode(**text**, **\***, **policy=None**, **profile=None*
         :   For any other configuration or limit failure.
 
     Parameters:
-    :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") **|** **None**)
-        * ****profile**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****hide**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****allow**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****kinds**** ([**Iterable**](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****ignore\_case**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
-        * ****ner**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****engine**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****model**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****size**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****registry**** ([**DetectorRegistry**](scikitplot.cleanprompt.DetectorRegistry.html#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt._detectors.DetectorRegistry") **|** **None**)
-        * ****word\_boundary**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****suggest**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") *|* *None*)
+        * **profile** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **hide** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **allow** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **kinds** ([*Iterable*](https://docs.python.org/3/library/typing.html#typing.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **ignore\_case** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+        * **ner** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **engine** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **model** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **size** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **registry** ([*DetectorRegistry*](scikitplot.cleanprompt.DetectorRegistry.html#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt._detectors.DetectorRegistry") *|* *None*)
+        * **word\_boundary** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **suggest** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [**EncodedPrompt**](scikitplot.cleanprompt.EncodedPrompt.html#scikitplot.cleanprompt.EncodedPrompt "scikitplot.cleanprompt._api.EncodedPrompt")
+    :   [*EncodedPrompt*](scikitplot.cleanprompt.EncodedPrompt.html#scikitplot.cleanprompt.EncodedPrompt "scikitplot.cleanprompt._api.EncodedPrompt")
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Send the text; keep the handle. If
-    `result.level == "alert"`, nothing was redacted **and** something was not
+    **User notes.** Send the text; keep the handle. If
+    `result.level == "alert"`, nothing was redacted *and* something was not
     looking — read the report before sending.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> safe, handle = encode("Mail ada@example.com")
     >>> safe
@@ -100,9 +99,8 @@ scikitplot.cleanprompt.encode(**text**, **\***, **policy=None**, **profile=None*
     'Reply to ada@example.com'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_advanced_script_thumb.png)
 

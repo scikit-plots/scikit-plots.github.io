@@ -1,23 +1,23 @@
-# binom\_conf\_interval[#](#binom-conf-interval "Link to this heading")
+# binom\_conf\_interval
 
-scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **confidence\_level=0.68269**, **interval='wilson'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L70)[#](#scikitplot.cexternals._astropy.stats.binom_conf_interval "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(*k*, *n*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L70)
 :   Binomial proportion confidence interval given k successes,
     n trials.
 
     Parameters:
-    :   ****k****int or numpy.ndarray
+    :   **k**int or numpy.ndarray
         :   Number of successes (0 <= `k` <= `n`).
 
-        ****n****int or numpy.ndarray
+        **n**int or numpy.ndarray
         :   Number of trials (`n` > 0). If both `k` and `n` are arrays,
             they must have the same shape.
 
-        ****confidence\_level****float, optional
+        **confidence\_level**float, optional
         :   Desired probability content of interval. Default is 0.68269,
             corresponding to 1 sigma in a 1-dimensional Gaussian distribution.
             Confidence level must be in range [0, 1].
 
-        ****interval****{‘wilson’, ‘jeffreys’, ‘flat’, ‘wald’}, optional
+        **interval**{‘wilson’, ‘jeffreys’, ‘flat’, ‘wald’}, optional
         :   Formula used for confidence interval. See notes for details. The
             `'wilson'` and `'jeffreys'` intervals generally give similar
             results, while ‘flat’ is somewhat different, especially for small
@@ -27,20 +27,20 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
             `'wilson'`.
 
     Returns:
-    :   ****conf\_interval****ndarray
+    :   **conf\_interval**ndarray
         :   `conf_interval[0]` and `conf_interval[1]` correspond to the lower
             and upper limits, respectively, for each element in `k`, `n`.
 
     Parameters:
-    :   * ****k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **NDArray**)
-        * ****n**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **NDArray**)
-        * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****interval**** (**Literal****[****'wilson'****,** **'jeffreys'****,** **'flat'****,** **'wald'****]**)
+    :   * **k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *NDArray*)
+        * **n** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *NDArray*)
+        * **confidence\_level** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **interval** (*Literal**[**'wilson'**,* *'jeffreys'**,* *'flat'**,* *'wald'**]*)
 
     Return type:
     :   NDArray
 
-    Notes
+    **Notes**
 
     In situations where a probability of success is not known, it can
     be estimated from a number of trials (n) and number of
@@ -53,7 +53,7 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
     formulas for this interval (see [[1]](#r9f14bd4a79ce-1)). Four intervals are implemented
     here:
 
-    ****1. The Wilson Interval.**** This interval, attributed to Wilson [[2]](#r9f14bd4a79ce-2),
+    **1. The Wilson Interval.** This interval, attributed to Wilson [[2]](#r9f14bd4a79ce-2),
     is given by
 
     \[CI\_{\rm Wilson} = \frac{k + \kappa^2/2}{n + \kappa^2}
@@ -62,13 +62,13 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
 
     where \(\hat{\epsilon} = k / n\) and \(\kappa\) is the
     number of standard deviations corresponding to the desired
-    confidence interval for a **normal** distribution (for example,
+    confidence interval for a *normal* distribution (for example,
     1.0 for a confidence interval of 68.269%). For a
     confidence interval of 100(1 - \(\alpha\))%,
 
     \[\kappa = \Phi^{-1}(1-\alpha/2) = \sqrt{2}{\rm erf}^{-1}(1-\alpha).\]
 
-    ****2. The Jeffreys Interval.**** This interval is derived by applying
+    **2. The Jeffreys Interval.** This interval is derived by applying
     Bayes’ theorem to the binomial distribution with the
     noninformative Jeffreys prior [[3]](#r9f14bd4a79ce-3), [[4]](#r9f14bd4a79ce-4). The noninformative Jeffreys
     prior is the Beta distribution, Beta(1/2, 1/2), which has the density
@@ -80,7 +80,7 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
     reparameterizations of the binomial proportion.
     The posterior density function is also a Beta distribution: Beta(k
     + 1/2, n - k + 1/2). The interval is then chosen so that it is
-    **equal-tailed**: Each tail (outside the interval) contains
+    *equal-tailed*: Each tail (outside the interval) contains
     \(\alpha\)/2 of the posterior probability, and the interval
     itself contains 1 - \(\alpha\). This interval must be
     calculated numerically. Additionally, when k = 0 the lower limit
@@ -89,14 +89,14 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
     and the interval itself contains 1 - \(\alpha\)/2 rather than
     the nominal 1 - \(\alpha\).
 
-    ****3. A Flat prior.**** This is similar to the Jeffreys interval,
+    **3. A Flat prior.** This is similar to the Jeffreys interval,
     but uses a flat (uniform) prior on the binomial proportion
     over the range 0 to 1 rather than the reparametrization-invariant
     Jeffreys prior. The posterior density function is a Beta distribution:
     Beta(k + 1, n - k + 1). The same comments about the nature of the
     interval (equal-tailed, etc.) also apply to this option.
 
-    ****4. The Wald Interval.**** This interval is given by
+    **4. The Wald Interval.** This interval is given by
 
     \[CI\_{\rm Wald} = \hat{\epsilon} \pm
     \kappa \sqrt{\frac{\hat{\epsilon}(1-\hat{\epsilon})}{n}}\]
@@ -111,7 +111,7 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
 
     This function requires `scipy` for all interval types.
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -136,9 +136,7 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
     Jeffreys, Harold (1998). Theory of Probability. Oxford
     University Press, 3rd edition. ISBN 978-0198503682
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Integer inputs return an array with shape (2,):
 
@@ -189,4 +187,3 @@ scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(**k**, **n**, **conf
            [ 0.66077835,  0.96433593]])
 
     ```
-    Go BackOpen In Tab

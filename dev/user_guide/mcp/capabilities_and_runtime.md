@@ -1,4 +1,4 @@
-# Capabilities and runtime[#](#capabilities-and-runtime "Link to this heading")
+# Capabilities and runtime
 
 Use `server_capabilities` for the vocabulary the server understands and
 `effective_server_capabilities` for the subset that is actually active under

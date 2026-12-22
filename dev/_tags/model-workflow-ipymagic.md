@@ -1,4 +1,4 @@
-# My tags: model-workflow: ipymagic[#](#my-tags-model-workflow-ipymagic "Link to this heading")
+# My tags: model-workflow: ipymagic
 
 With this tag
 

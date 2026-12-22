@@ -1,37 +1,37 @@
-# JsonFormatter[#](#jsonformatter "Link to this heading")
+# JsonFormatter
 
-class scikitplot.cleanprompt.JsonFormatter(**fmt=None**, **datefmt=None**, **style='%'**, **validate=True**, **\***, **defaults=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_logging.py#L295)[#](#scikitplot.cleanprompt.JsonFormatter "Link to this definition")
+class scikitplot.cleanprompt.JsonFormatter(*fmt=None*, *datefmt=None*, *style='%'*, *validate=True*, *\**, *defaults=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L295)
 :   Format a record as one JSON object per line.
 
-    Notes
+    **Notes**
 
-    ****Developer notes.**** For shipping into a log aggregator, where a text
+    **Developer notes.** For shipping into a log aggregator, where a text
     format has to be re-parsed with a regular expression. Keys are stable;
     anything a call site attaches with `extra=` is merged in, so a caller can
     add structure without a new formatter.
 
-    default\_msec\_format = '%s,%03d'[#](#scikitplot.cleanprompt.JsonFormatter.default_msec_format "Link to this definition")
+    default\_msec\_format = '%s,%03d'
 
-    default\_time\_format = '%Y-%m-%d %H:%M:%S'[#](#scikitplot.cleanprompt.JsonFormatter.default_time_format "Link to this definition")
+    default\_time\_format = '%Y-%m-%d %H:%M:%S'
 
-    format(**record**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_logging.py#L311)[#](#scikitplot.cleanprompt.JsonFormatter.format "Link to this definition")
+    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L311)
     :   Return the record as a JSON object.
 
         Parameters:
-        :   ****record**** ([**LogRecord**](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
+        :   **record** ([*LogRecord*](scikitplot.logging.LogRecord.html#scikitplot.logging.LogRecord "logging.LogRecord"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    formatException(**ei**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L649)[#](#scikitplot.cleanprompt.JsonFormatter.formatException "Link to this definition")
+    formatException(*ei*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L649)
     :   Format and return the specified exception information as a string.
 
         This default implementation just uses
         traceback.print\_exception()
 
-    formatMessage(**record**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L674)[#](#scikitplot.cleanprompt.JsonFormatter.formatMessage "Link to this definition")
+    formatMessage(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L674)
 
-    formatStack(**stack\_info**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L677)[#](#scikitplot.cleanprompt.JsonFormatter.formatStack "Link to this definition")
+    formatStack(*stack\_info*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L677)
     :   This method is provided as an extension point for specialized
         formatting of stack information.
 
@@ -41,7 +41,7 @@ class scikitplot.cleanprompt.JsonFormatter(**fmt=None**, **datefmt=None**, **sty
 
         The base implementation just returns the value passed in.
 
-    formatTime(**record**, **datefmt=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L622)[#](#scikitplot.cleanprompt.JsonFormatter.formatTime "Link to this definition")
+    formatTime(*record*, *datefmt=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L622)
     :   Return the creation time of the specified LogRecord as formatted text.
 
         This method should be called from format() by a formatter which
@@ -58,5 +58,5 @@ class scikitplot.cleanprompt.JsonFormatter(**fmt=None**, **datefmt=None**, **sty
         formatters, for example if you want all logging times to be shown in GMT,
         set the ‘converter’ attribute in the Formatter class.
 
-    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../logging/__init__.py#L668)[#](#scikitplot.cleanprompt.JsonFormatter.usesTime "Link to this definition")
+    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L668)
     :   Check if the format uses the creation time of the record.

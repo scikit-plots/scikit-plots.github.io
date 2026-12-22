@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-levenshtein-plot-levenshtein-ranking-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Rank fuzzy matches[#](#rank-fuzzy-matches "Link to this heading")
+# Rank fuzzy matches
 
 Use stable normalized-similarity ranking with a semantic cutoff.
 
@@ -49,9 +49,9 @@ print("closest:", best.choice)
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_ranking_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_ranking_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo14.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_ranking_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo14.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_ranking_script.ipynb)
 
 [`Download Jupyter notebook: plot_levenshtein_ranking_script.ipynb`](../../_downloads/233621946f9c8f67552bddb877876122/plot_levenshtein_ranking_script.ipynb)
 
@@ -59,7 +59,7 @@ print("closest:", best.choice)
 
 [`Download zipped: plot_levenshtein_ranking_script.zip`](../../_downloads/0f490842a23f12d667922297b0ab815f/plot_levenshtein_ranking_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_levenshtein_sequences_script_thumb.png)
 

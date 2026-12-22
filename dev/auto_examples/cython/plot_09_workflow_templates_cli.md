@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-09-workflow-templates-cli-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Workflow templates (train / hpo / predict) + CLI entry template[#](#workflow-templates-train-hpo-predict-cli-entry-template "Link to this heading")
+# Workflow templates (train / hpo / predict) + CLI entry template
 
 Workflow templates are shipped as package data under
 `_templates/workflow/`. They are designed to be copied into any project
@@ -21,7 +21,7 @@ it from the copied workflow directory:
 1. Single-module compile → copy artifact next to workflow → import by path.
 2. Multi-module package build → copy package folder → import via sys.path.
 
-## Notes[#](#notes "Link to this heading")
+## Notes
 
 Compilation requires a working compiler toolchain and Python headers. During
 Sphinx-Gallery builds, we skip compilation cleanly if prerequisites are missing.
@@ -43,7 +43,7 @@ from scikitplot import cython
 
 ```
 
-## Generate Workflow Package `wf_ext_pkg`[#](#generate-workflow-package-wf-ext-pkg "Link to this heading")
+## Generate Workflow Package `wf_ext_pkg`
 
 Copy template workflow in local or use exist from local folder.
 
@@ -171,7 +171,7 @@ Package extension imported from copied folder:
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.484 seconds)
+**Total running time of the script:** (0 minutes 1.484 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_09_workflow_templates_cli.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_09_workflow_templates_cli.ipynb)
 
@@ -181,7 +181,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_09_workflow_templates_cli.zip`](../../_downloads/a43f95e414feb43f130e4796b539533c/plot_09_workflow_templates_cli.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_05_package_examples_multimodule_thumb.png)
 

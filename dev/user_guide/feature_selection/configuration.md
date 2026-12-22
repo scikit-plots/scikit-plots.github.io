@@ -1,4 +1,4 @@
-# Configuration[#](#configuration "Link to this heading")
+# Configuration
 
 A [`FeaturePolicy`](../../modules/generated/scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection.FeaturePolicy") is the complete, declarative description of how to
 profile a table. Every section is optional. The same policy can be written in
@@ -47,7 +47,7 @@ policy.digest   # recorded in every schema fitted with it
 
 ```
 
-## Rules of the policy[#](#rules-of-the-policy "Link to this heading")
+## Rules of the policy
 
 * `assessments` merge over the built-in ones by name. Default parameters are
   defined once, on the providers; [`list_assessment_providers`](../../modules/generated/scikitplot.feature_selection.list_assessment_providers.html#scikitplot.feature_selection.list_assessment_providers "scikitplot.feature_selection.list_assessment_providers") shows them.
@@ -58,7 +58,7 @@ policy.digest   # recorded in every schema fitted with it
 * A column with two roles, an unknown key, `true` where a number is expected,
   or a YAML date where a name is expected are refused with [`PolicyError`](../../modules/generated/scikitplot.feature_selection.PolicyError.html#scikitplot.feature_selection.PolicyError "scikitplot.feature_selection.PolicyError").
 
-## Custom questions[#](#custom-questions "Link to this heading")
+## Custom questions
 
 Register a provider once at run time; policies refer to it by name, so no code
 is stored in a configuration file:
@@ -78,7 +78,7 @@ policy = {"assessments": {"looks_like_percentage": {"provider": "looks_like_perc
 
 ```
 
-## Pydantic[#](#pydantic "Link to this heading")
+## Pydantic
 
 The policy sections are standard dataclasses, so `pydantic.TypeAdapter` can
 validate them without an extra model; the dataclass checks still run.

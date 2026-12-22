@@ -1,33 +1,35 @@
-# [Development Setup Guidelines](#id1)[#](#development-setup-guidelines "Link to this heading")
+# [Development Setup Guidelines](#id1)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 
 To set up scikit-plots for development follow these steps:
 
-## [Fork the scikit-plots repository](#id2)[#](#fork-the-scikit-plots-repository "Link to this heading")
+## [Fork the scikit-plots repository](#id2)
 
 scikit-plots is hosted at [scikit-plots/scikit-plots.git](https://github.com/scikit-plots/scikit-plots.git). If you
 plan on solving issues or submitting pull requests to the main scikit-plots
-repository, you should first fork this repository by **clicking** the
- ****Fork**** button near the top of the [project repository](https://github.com/scikit-plots/scikit-plots) page.
+repository, you should first fork this repository by *clicking* the
+**Fork** button near the top of the [project repository](https://github.com/scikit-plots/scikit-plots) page.
 
 This creates a copy of the code under your account on the GitHub server. See [the GitHub
 documentation](https://docs.github.com/get-started/quickstart/fork-a-repo) for more details.
 
-## [Retrieve the latest version of the code](#id3)[#](#retrieve-the-latest-version-of-the-code "Link to this heading")
+## [Retrieve the latest version of the code](#id3)
 
 Now that your fork of the repository lives under your GitHub username, you can
 retrieve the most recent version of the source code with one of the following
 commands (replace `<your-username>` with your GitHub username):
 
-https
+**https**
+
 ```
 git clone https://github.com/<your-username>/scikit-plots.git
 
 ```
 
-ssh
+**ssh**
+
 ```
 git clone git@github.com:<your-username>/scikit-plots.git
 
@@ -47,13 +49,15 @@ cd scikit-plots
 
 Now set the remote name `upstream` to point to the scikit-plots main repository:
 
-https
+**https**
+
 ```
 git remote add upstream https://github.com/scikit-plots/scikit-plots.git
 
 ```
 
-ssh
+**ssh**
+
 ```
 git remote add upstream git@github.com:scikit-plots/scikit-plots.git
 
@@ -62,7 +66,7 @@ git remote add upstream git@github.com:scikit-plots/scikit-plots.git
 You can now use `upstream` to retrieve the most current snapshot of the source
 code, as described in [Development Workflow Guidelines](guide_devel_workflow.html#development-workflow).
 
-Additional `git` and `GitHub` resources[#](#additional-git-and-github-resources "Link to this dropdown")
+**AdditionalgitandGitHubresources**
 
 For more information on `git` and `GitHub`, see:
 
@@ -76,7 +80,7 @@ For more information on `git` and `GitHub`, see:
 * <https://tacaswell.github.io/think-like-git.html>
 * <https://tom.preston-werner.com/2009/05/19/the-git-parable.html>
 
-## [Create a dedicated environment](#id4)[#](#create-a-dedicated-environment "Link to this heading")
+## [Create a dedicated environment](#id4)
 
 You should set up a dedicated environment to decouple your scikit-plots
 development from other Python and scikit-plots installations on your system.
@@ -85,7 +89,7 @@ We recommend using one of the following options for a dedicated development envi
 because these options are configured to install the Python dependencies as part of their
 setup.
 
-venv environment
+**venv environment**
 
 Create a new [venv](https://docs.python.org/3/library/venv.html) environment with
 
@@ -115,8 +119,7 @@ pip install -r requirements/dev/dev-requirements.txt
 
 Remember to activate the environment whenever you start working on scikit-plots!
 
-
-conda environment
+**conda environment**
 
 Create a new [conda](https://docs.conda.io/en/latest/) environment and install the Python dependencies with
 
@@ -137,14 +140,13 @@ conda activate mpl-dev
 
 Remember to activate the environment whenever you start working on scikit-plots!
 
-
- GitHub Codespaces
+**GitHub Codespaces**
 
 [GitHub Codespaces](https://docs.github.com/codespaces) is a cloud-based
 in-browser development environment that comes with the appropriate setup to
 contribute to scikit-plots.
 
-1. Open codespaces on your fork by clicking on the green  `Code`
+1. Open codespaces on your fork by clicking on the green `Code`
    button on the GitHub web interface and selecting the `Codespaces` tab.
 2. Next, click on “Open codespaces on <your branch name>”. You will be
    able to change branches later, so you can select the default
@@ -158,7 +160,7 @@ contribute to scikit-plots.
 
    ```
 
-Remember to activate the **mpl-dev** environment whenever you start working on
+Remember to activate the *mpl-dev* environment whenever you start working on
 scikit-plots.
 
 If you need to open a GUI window with scikit-plots output on Codespaces, our
@@ -180,7 +182,7 @@ Use the “Extensions” icon in the activity bar to install the “Live Server�
 extension. Locate the `doc/build/html` folder in the Explorer, right click
 the file you want to open and select “Open with Live Server.”
 
-## [Install external dependencies](#id5)[#](#install-external-dependencies "Link to this heading")
+## [Install external dependencies](#id5)
 
 Python dependencies were installed as part of [setting up the environment](#dev-environment).
 Additionally, the following non-Python dependencies must also be installed locally:
@@ -191,7 +193,7 @@ Additionally, the following non-Python dependencies must also be installed local
 For a full list of dependencies, see [Dependencies](../install/dependencies.html#dependencies). External dependencies do not
 need to be installed when working in codespaces.
 
-## [Install scikit-plots in editable mode](#id6)[#](#install-scikit-plots-in-editable-mode "Link to this heading")
+## [Install scikit-plots in editable mode](#id6)
 
 Install scikit-plots in editable mode from the `scikit-plots` directory using the
 command
@@ -214,7 +216,7 @@ If the installation is not working, please consult the [troubleshooting guide](g
 If the guide does not offer a solution, please reach out via [chat](https://gitter.im/scikit-plots/scikit-plots)
 or [open an issue](index.html#submitting-a-bug-report).
 
-### Build options[#](#build-options "Link to this heading")
+### Build options
 
 If you are working heavily with files that need to be compiled, you may want to
 inspect the compilation log. This can be enabled by setting the environment
@@ -231,7 +233,7 @@ Meson Python [editable installs guide](https://mesonbuild.com/meson-python/how-t
 
 For a list of the other environment variables you can set before install, see [Environment variables](../install/environment_variables_faq.html#environment-variables).
 
-## [Verify the Installation](#id7)[#](#verify-the-installation "Link to this heading")
+## [Verify the Installation](#id7)
 
 Run the following command to make sure you have correctly installed scikit-plots in
 editable mode. The command should be run when the virtual environment is activated:
@@ -250,7 +252,7 @@ you are aware of the existing issues beforehand.
 * Run test cases to verify installation [Testing your code](https://docs.xarray.dev/en/stable/user-guide/testing.html#testing "(in xarray v2026.12.0)")
 * Verify documentation build [Documentation Writing Guidelines](guide_document_write.html#documenting-scikit-plots)
 
-## [Install pre-commit hooks](#id8)[#](#install-pre-commit-hooks "Link to this heading")
+## [Install pre-commit hooks](#id8)
 
 [pre-commit](https://pre-commit.com/) hooks save time in the review process by
 identifying issues with the code before a pull request is formally opened. Most
@@ -271,7 +273,7 @@ pre-commit install
 
 Hooks are run automatically after the `git commit` stage of the
 [editing workflow](guide_devel_details.html#edit-flow) or [The editing workflow](guide_devel_workflow.html#edit-flow-work). When a hook has found and fixed an error in a
-file, that file must be **staged and committed** again.
+file, that file must be *staged and committed* again.
 
 Hooks can also be run manually. All the hooks can be run, in order as
 listed in `.pre-commit-config.yaml`, against the full codebase with

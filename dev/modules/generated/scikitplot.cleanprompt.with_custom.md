@@ -1,20 +1,20 @@
-# with\_custom[#](#with-custom "Link to this heading")
+# with\_custom
 
-scikitplot.cleanprompt.with\_custom(**paths**, **conflict='error'**, **base=None**, **pattern\_risk=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_custom.py#L220)[#](#scikitplot.cleanprompt.with_custom "Link to this definition")
+scikitplot.cleanprompt.with\_custom(*paths*, *conflict='error'*, *base=None*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_custom.py#L220)
 :   Return the built-in catalog with custom definitions merged in.
 
     Parameters:
-    :   ****paths****path, iterable of paths, or None
+    :   **paths**path, iterable of paths, or None
         :   Definition files. `None` or empty returns `base` unchanged.
 
-        ****conflict****{‘error’, ‘replace’}, default=’error’
+        **conflict**{‘error’, ‘replace’}, default=’error’
         :   What to do when a custom definition differs from a built-in of the same
             name.
 
-        ****base****Catalog, optional
+        **base**Catalog, optional
         :   Defaults to `builtin_catalog`.
 
-        ****pattern\_risk****{‘warn’, ‘ignore’, ‘refuse’}, optional
+        **pattern\_risk**{‘warn’, ‘ignore’, ‘refuse’}, optional
         :   Passed to [`load_custom`](scikitplot.cleanprompt.load_custom.html#scikitplot.cleanprompt.load_custom "scikitplot.cleanprompt.load_custom").
 
     Returns:
@@ -22,17 +22,16 @@ scikitplot.cleanprompt.with\_custom(**paths**, **conflict='error'**, **base=None
         :   Validated as a whole, including every `requires`.
 
     Parameters:
-    :   * ****paths**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**Iterable**](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]** **|** **None**)
-        * ****conflict**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****base**** ([**Catalog**](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog") **|** **None**)
-        * ****pattern\_risk**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **paths** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* [*Iterable*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Iterable "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]* *|* *None*)
+        * **conflict** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **base** ([*Catalog*](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog") *|* *None*)
+        * **pattern\_risk** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Catalog**](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
+    :   [*Catalog*](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import json, tempfile, pathlib
     >>> folder = pathlib.Path(tempfile.mkdtemp())
@@ -53,4 +52,3 @@ scikitplot.cleanprompt.with\_custom(**paths**, **conflict='error'**, **base=None
     ['personal', 'hr']
 
     ```
-    Go BackOpen In Tab

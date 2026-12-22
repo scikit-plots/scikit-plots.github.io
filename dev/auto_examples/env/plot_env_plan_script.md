@@ -2,9 +2,9 @@
 > [Go to the end](#sphx-glr-download-auto-examples-env-plot-env-plan-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Plan an Environment Before Building It[#](#plan-an-environment-before-building-it "Link to this heading")
+# Plan an Environment Before Building It
 
-The first habit with `scikitplot env` is to **look before you build**.
+The first habit with `scikitplot env` is to *look before you build*.
 `plan` reads the request and the dependency files, picks a backend by
 fixed rules, and returns every command it would run, which ones use the
 network and which need an approval. It changes nothing.
@@ -20,7 +20,7 @@ network and which need an approval. It changes nothing.
 
 ```
 
-## A home for this example[#](#a-home-for-this-example "Link to this heading")
+## A home for this example
 
 Named environments live under `SKPLT_ENV_HOME`. Pointing it at a
 temporary folder keeps the example from touching `~/.scikitplot`.
@@ -46,7 +46,7 @@ def show(text):
 
 ```
 
-## Plan a venv environment[#](#plan-a-venv-environment "Link to this heading")
+## Plan a venv environment
 
 ```
 $ scikitplot env plan -p <tmp>/demo --backend venv --verify-import json
@@ -90,7 +90,7 @@ exists: False | up to date: False
 
 ```
 
-## Let the builder choose[#](#let-the-builder-choose "Link to this heading")
+## Let the builder choose
 
 With `backend="auto"` (the default) the choice follows fixed rules, in
 order ([Environment builder](../../user_guide/_env/index.html#env-index), “How it works”): a cross-build target allows only
@@ -115,7 +115,7 @@ uses network: True
 
 ```
 
-## The plan as JSON, and its digest[#](#the-plan-as-json-and-its-digest "Link to this heading")
+## The plan as JSON, and its digest
 
 ```
 $ scikitplot env plan -n analysis --package "pandas>=2" --format json
@@ -144,7 +144,7 @@ same request, same digest: True
 
 ```
 
-## A plan that is not run here[#](#a-plan-that-is-not-run-here "Link to this heading")
+## A plan that is not run here
 
 ```
 $ scikitplot env plan -n lite --target pyodide --package six
@@ -152,7 +152,7 @@ $ scikitplot env plan -n lite --target pyodide --package six
 ```
 
 Some targets are not built by running commands on this machine. For the
-browser (Pyodide: JupyterLite, PyScript) the plan carries an **artifact**
+browser (Pyodide: JupyterLite, PyScript) the plan carries an *artifact*
 instead, the code to run there:
 
 ```
@@ -195,7 +195,7 @@ anything built? False
 
 Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html)
 
-****Total running time of the script:**** (0 minutes 0.011 seconds)
+**Total running time of the script:** (0 minutes 0.011 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo9.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/env/plot_env_plan_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo9.svg)](../../lite/lab/index.html?path=auto_examples/env/plot_env_plan_script.ipynb)
 
@@ -205,7 +205,7 @@ Tags: [model-workflow: env](../../_tags/model-workflow-env.html) [plot-type: tex
 
 [`Download zipped: plot_env_plan_script.zip`](../../_downloads/418f73dfa99541fc453368e0cf14b424/plot_env_plan_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_env_config_policy_script_thumb.png)
 

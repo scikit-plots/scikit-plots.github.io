@@ -1,4 +1,4 @@
-# Scikit-plots Learn[#](#scikit-plots-learn "Link to this heading")
+# Scikit-plots Learn
 
 🌕 Learning Hub • AI-Powered ✨ — Literally an AI-powered, not AI-based,
 learning center.
@@ -8,7 +8,7 @@ discussions and curated learning resources for scikit-plots community.
 
 The Learning Hub are publicly available online on [Read The Docs](https://scikit-plots-learn.readthedocs.io).
 
-## See Also:[#](#see-also "Link to this heading")
+## See Also:
 
 * https://github.com/scikit-plots/learn
 * https://github.com/scikit-plots/scikit-plots

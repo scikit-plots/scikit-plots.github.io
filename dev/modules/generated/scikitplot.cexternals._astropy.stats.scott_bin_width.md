@@ -1,6 +1,6 @@
-# scott\_bin\_width[#](#scott-bin-width "Link to this heading")
+# scott\_bin\_width
 
-scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(**data**, **return\_bins=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/histogram.py#L177)[#](#scikitplot.cexternals._astropy.stats.scott_bin_width "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L177)
 :   Return the optimal histogram bin width using Scott’s rule.
 
     Scott’s rule is a normal reference rule: it minimizes the integrated
@@ -8,22 +8,22 @@ scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(**data**, **return\_bins
     data is approximately Gaussian.
 
     Parameters:
-    :   ****data****array-like, ndim=1
+    :   **data**array-like, ndim=1
         :   observed (one-dimensional) data
 
-        ****return\_bins****bool, optional
+        **return\_bins**bool, optional
         :   if True, then return the bin edges
 
     Returns:
-    :   ****width****float
+    :   **width**float
         :   optimal bin width using Scott’s rule
 
-        ****bins****ndarray
+        **bins**ndarray
         :   bin edges: returned if `return_bins` is True
 
     Parameters:
-    :   * ****data**** (**ArrayLike**)
-        * ****return\_bins**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") **|** **None**)
+    :   * **data** (*ArrayLike*)
+        * **return\_bins** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), NDArray]
@@ -40,7 +40,7 @@ scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(**data**, **return\_bins
 
     [`histogram`](scikitplot.cexternals._astropy.stats.histogram.html#scikitplot.cexternals._astropy.stats.histogram "scikitplot.cexternals._astropy.stats.histogram")
 
-    Notes
+    **Notes**
 
     The optimal bin width is
 
@@ -49,7 +49,7 @@ scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(**data**, **return\_bins
     where \(\sigma\) is the standard deviation of the data, and
     \(n\) is the number of data points [[1]](#r87aedc4e5d53-1).
 
-    References
+    **References**
 
     [[1](#id1)]
 

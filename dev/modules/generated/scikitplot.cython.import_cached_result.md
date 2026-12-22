@@ -1,13 +1,13 @@
-# import\_cached\_result[#](#import-cached-result "Link to this heading")
+# import\_cached\_result
 
-scikitplot.cython.import\_cached\_result(**key**, **\***, **cache\_dir=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_public.py#L682)[#](#scikitplot.cython.import_cached_result "Link to this definition")
-:   Import a cached **module** entry by cache key.
+scikitplot.cython.import\_cached\_result(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L682)
+:   Import a cached *module* entry by cache key.
 
     Parameters:
-    :   ****key****str
+    :   **key**str
         :   Cache key.
 
-        ****cache\_dir****str or pathlib.Path or None, default=None
+        **cache\_dir**str or pathlib.Path or None, default=None
         :   Cache root override.
 
     Returns:
@@ -19,13 +19,13 @@ scikitplot.cython.import\_cached\_result(**key**, **\***, **cache\_dir=None**)[[
         :   If key refers to a package entry.
 
     Parameters:
-    :   * ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   * **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**BuildResult**](scikitplot.cython.BuildResult.html#scikitplot.cython.BuildResult "scikitplot.cython._result.BuildResult")
+    :   [*BuildResult*](scikitplot.cython.BuildResult.html#scikitplot.cython.BuildResult "scikitplot.cython._result.BuildResult")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_03_cache_and_restart_reuse_thumb.png)
 

@@ -1,6 +1,6 @@
-# devel\_numcpp\_cpp\_api\_cython[#](#devel-numcpp-cpp-api-cython "Link to this heading")
+# devel\_numcpp\_cpp\_api\_cython
 
-## C++ language mode[#](#c-language-mode "Link to this heading")
+## C++ language mode
 
 Cython template that compiles in C++ mode.
 
@@ -21,7 +21,7 @@ def hypot(double a, double b):
 
 ```
 
-## C++ prefix sums (Cython)[#](#c-prefix-sums-cython "Link to this heading")
+## C++ prefix sums (Cython)
 
 C++ vector with memoryview input.
 
@@ -47,7 +47,7 @@ def prefix_sums(double[:] x):
 
 ```
 
-## Devel NumPy+C++: memoryview[#](#devel-numpy-c-memoryview "Link to this heading")
+## Devel NumPy+C++: memoryview
 
 C++ mode + memoryview + std::vector.
 
@@ -77,7 +77,7 @@ def prefix_sums(double[:] x):
 
 ```
 
-## C++ std::vector demo[#](#c-std-vector-demo "Link to this heading")
+## C++ std::vector demo
 
 ```
 # distutils: language = c++
@@ -97,7 +97,7 @@ cpdef int vector_size():
 
 ```
 
-## C++ std::vector demo[#](#id1 "Link to this heading")
+## C++ std::vector demo
 
 ```
 # distutils: language = c++

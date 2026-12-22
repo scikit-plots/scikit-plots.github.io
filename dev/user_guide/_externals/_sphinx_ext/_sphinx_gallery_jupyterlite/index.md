@@ -1,4 +1,4 @@
-# Sphinx-Gallery JupyterLite helpers[#](#sphinx-gallery-jupyterlite-helpers "Link to this heading")
+# Sphinx-Gallery JupyterLite helpers
 
 `_sphinx_gallery_jupyterlite` has two independent roles:
 
@@ -7,7 +7,7 @@
 * public helper callables used from `sphinx_gallery_conf` to prepare
   notebooks and reset optional library state between gallery examples.
 
-## Enable the release-version hook[#](#enable-the-release-version-hook "Link to this heading")
+## Enable the release-version hook
 
 ```
 extensions += [
@@ -21,7 +21,7 @@ authoritative documentation version when it is non-empty. Outside a Sphinx
 build it falls back to installed `scikit-plots` package metadata and finally
 to `"unknown"` with a warning.
 
-## Connect it to Sphinx-Gallery[#](#connect-it-to-sphinx-gallery "Link to this heading")
+## Connect it to Sphinx-Gallery
 
 The helper callables are referenced by dotted path:
 
@@ -42,7 +42,7 @@ sphinx_gallery_conf = {
 
 ```
 
-## `notebook_modification_function`[#](#notebook-modification-function "Link to this heading")
+## `notebook_modification_function`
 
 The notebook hook prepends the generated JupyterLite notebook with the
 Scikit-Plots environment/bootstrap cells needed by the current source. It
@@ -53,14 +53,14 @@ The function asserts the Sphinx-Gallery notebook-cell helper contract after
 prepending its cells so an incompatible upstream API change fails visibly
 instead of quietly producing a malformed notebook.
 
-## `reset_others`[#](#reset-others "Link to this heading")
+## `reset_others`
 
 The reset hook runs garbage collection and, when the optional libraries are
 installed, restores the library state the gallery relies on. The current
 implementation has explicit handling for scikit-learn, Plotly and PyVista.
 Missing optional packages are not treated as errors.
 
-## Customization boundary[#](#customization-boundary "Link to this heading")
+## Customization boundary
 
 The module exposes its behavior through documented module-level constants for
 package-detection tokens, HTTP setup and Pyodide base imports. Override those

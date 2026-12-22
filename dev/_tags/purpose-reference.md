@@ -1,4 +1,4 @@
-# My tags: purpose: reference[#](#my-tags-purpose-reference "Link to this heading")
+# My tags: purpose: reference
 
 With this tag
 

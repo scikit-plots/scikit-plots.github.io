@@ -1,13 +1,13 @@
-# KissRandom[#](#kissrandom "Link to this heading")
+# KissRandom
 
-scikitplot.random.KissRandom(**seed=None**, **bit\_width=None**)[#](#scikitplot.random.KissRandom "Link to this definition")
+scikitplot.random.KissRandom(*seed=None*, *bit\_width=None*)
 :   Factory function for auto-detecting 32-bit vs 64-bit RNG.
 
     Parameters:
-    :   ****seed****int or None, optional
+    :   **seed**int or None, optional
         :   Random seed
 
-        ****bit\_width****{None, ‘auto’, 32, 64}, default=None
+        **bit\_width**{None, ‘auto’, 32, 64}, default=None
         :   Bit width selection:
             - None or ‘auto’: Auto-detect based on system
             - 32: Force 32-bit
@@ -39,9 +39,8 @@ scikitplot.random.KissRandom(**seed=None**, **bit\_width=None**)[#](#scikitplot.
     [`default_rng`](scikitplot.random.default_rng.html#scikitplot.random.default_rng "scikitplot.random.default_rng")
     :   Convenience function to create generator
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> rng = KissRandom(42)  # Auto-detect
     >>> rng = KissRandom(42, bit_width=32)  # Force 32-bit
@@ -49,4 +48,3 @@ scikitplot.random.KissRandom(**seed=None**, **bit\_width=None**)[#](#scikitplot.
     >>> rng = KissRandom(42, bit_width=None)  # Auto-detect
 
     ```
-    Go BackOpen In Tab

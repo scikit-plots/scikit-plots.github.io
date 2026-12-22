@@ -1,4 +1,4 @@
-# [Bug Triaging and Issue Curation Guidelines](#id5)[#](#bug-triaging-and-issue-curation-guidelines "Link to this heading")
+# [Bug Triaging and Issue Curation Guidelines](#id5)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
@@ -16,7 +16,7 @@ the [scikit learn](https://scikit-learn.org/stable/developers/bug_triaging.html)
 and [Pandas](https://pandas.pydata.org/docs/development/maintaining.html)
 contributing guides.
 
-## [Improve issue reports](#id6)[#](#improve-issue-reports "Link to this heading")
+## [Improve issue reports](#id6)
 
 Triaging issues does not require any particular expertise in the
 internals of Matplotlib, is extremely valuable to the project, and we
@@ -44,7 +44,7 @@ The following actions are typically useful:
 * classify the issue as a feature request, a long standing bug or a
   regression
 
-Fruitful discussions
+**Fruitful discussions**
 
 Online discussions may be harder than it seems at first glance, in
 particular given that a person new to open-source may have a very
@@ -54,7 +54,7 @@ Overall, it is useful to stay positive and assume good will. [The
 following article](http://gael-varoquaux.info/programming/technical-discussions-are-hard-a-few-tips.html)
 explores how to lead online discussions in the context of open source.
 
-### Maintainers and triage team members[#](#maintainers-and-triage-team-members "Link to this heading")
+### Maintainers and triage team members
 
 In addition to the above, maintainers and the triage team can do the following
 important tasks:
@@ -63,23 +63,23 @@ important tasks:
   labels](https://github.com/matplotlib/matplotlib/labels).
 * Triage issues:
 
-  * ****reproduce the issue****, if the posted code is a bug label the issue
+  * **reproduce the issue**, if the posted code is a bug label the issue
     with “status: confirmed bug”.
-  * ****identify regressions****, determine if the reported bug used to
+  * **identify regressions**, determine if the reported bug used to
     work as expected in a recent version of Matplotlib and if so
     determine the last working version. Regressions should be
     milestoned for the next bug-fix release and may be labeled as
     “Release critical”.
-  * ****close usage questions**** and politely point the reporter to use
+  * **close usage questions** and politely point the reporter to use
     [discourse](https://discourse.matplotlib.org) or Stack Overflow
     instead and label as “community support”.
-  * ****close duplicate issues****, after checking that they are
+  * **close duplicate issues**, after checking that they are
     indeed duplicate. Ideally, the original submitter moves the
     discussion to the older, duplicate issue
-  * ****close issues that cannot be replicated****, after leaving time (at
+  * **close issues that cannot be replicated**, after leaving time (at
     least a week) to add extra information
 
-Closing issues: a tough call
+**Closing issues: a tough call**
 
 When uncertain on whether an issue should be closed or not, it is
 best to strive for consensus with the original poster, and possibly
@@ -87,12 +87,12 @@ to seek relevant expertise. However, when the issue is a usage
 question or has been considered as unclear for many years, then it
 should be closed.
 
-## [Preparing PRs for review](#id7)[#](#preparing-prs-for-review "Link to this heading")
+## [Preparing PRs for review](#id7)
 
 Reviewing code is also encouraged. Contributors and users are welcome to
 participate to the review process following our [review guidelines](guide_pr.html#pr-guidelines).
 
-## [Triage workflow](#id8)[#](#triage-workflow "Link to this heading")
+## [Triage workflow](#id8)
 
 The following workflow is a good way to approach issue triaging:
 
@@ -129,7 +129,7 @@ The following workflow is a good way to approach issue triaging:
 5. Is this a regression?
 
    While we strive for a bug-free library, regressions are the highest
-   priority. If we have broken user-code that **used to** work, we should
+   priority. If we have broken user-code that *used to* work, we should
    fix that in the next micro release!
 
    Try to determine when the regression happened by running the
@@ -164,7 +164,7 @@ The following workflow is a good way to approach issue triaging:
    An additional useful step can be to tag the corresponding module e.g.
    the “GUI/Qt” label when relevant.
 
-## [Triage team](#id9)[#](#triage-team "Link to this heading")
+## [Triage team](#id9)
 
 If you would like to join the triage team:
 

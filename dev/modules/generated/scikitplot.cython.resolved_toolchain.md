@@ -1,6 +1,6 @@
-# resolved\_toolchain[#](#resolved-toolchain "Link to this heading")
+# resolved\_toolchain
 
-scikitplot.cython.resolved\_toolchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_profiles.py#L373)[#](#scikitplot.cython.resolved_toolchain "Link to this definition")
+scikitplot.cython.resolved\_toolchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L373)
 :   Return the compiler the build backend actually selects (CYTHON-PORT-001).
 
     Returns:
@@ -9,9 +9,9 @@ scikitplot.cython.resolved\_toolchain()[[source]](https://github.com/scikit-plot
             failure it returns `ResolvedToolchain("unknown", "", "", "")`.
 
     Return type:
-    :   [**ResolvedToolchain**](scikitplot.cython.ResolvedToolchain.html#scikitplot.cython.ResolvedToolchain "scikitplot.cython._profiles.ResolvedToolchain")
+    :   [*ResolvedToolchain*](scikitplot.cython.ResolvedToolchain.html#scikitplot.cython.ResolvedToolchain "scikitplot.cython._profiles.ResolvedToolchain")
 
-    Notes
+    **Notes**
 
     Reads the configured commands from a fresh, customised distutils compiler;
     no subprocess is spawned. On Windows this reports `"msvc"` and the real

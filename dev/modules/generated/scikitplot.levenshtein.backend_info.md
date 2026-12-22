@@ -1,17 +1,17 @@
-# backend\_info[#](#backend-info "Link to this heading")
+# backend\_info
 
-scikitplot.levenshtein.backend\_info(**name='auto'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/levenshtein/_core.py#L176)[#](#scikitplot.levenshtein.backend_info "Link to this definition")
+scikitplot.levenshtein.backend\_info(*name='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L176)
 :   Return capability information for one backend.
 
     `auto` returns information for the backend that would currently be used.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**BackendInfo**](scikitplot.levenshtein.BackendInfo.html#scikitplot.levenshtein.BackendInfo "scikitplot.levenshtein._core.BackendInfo")
+    :   [*BackendInfo*](scikitplot.levenshtein.BackendInfo.html#scikitplot.levenshtein.BackendInfo "scikitplot.levenshtein._core.BackendInfo")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_levenshtein_script_thumb.png)
 

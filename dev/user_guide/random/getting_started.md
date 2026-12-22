@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 The preferred entry point mirrors NumPy’s generator style:
 
@@ -15,7 +15,7 @@ A generator is stateful: calls advance its stream. Re-create the generator with
 the same seed when you need the same initial stream rather than resetting it
 implicitly in the middle of an algorithm.
 
-## Context-managed use[#](#context-managed-use "Link to this heading")
+## Context-managed use
 
 `kiss_context(seed)` and generator context-manager support make lifetime
 explicit for code that wants a scoped stream. A context manager does not make a

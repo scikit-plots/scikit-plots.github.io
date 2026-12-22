@@ -1,10 +1,10 @@
-# get\_tokenizer[#](#get-tokenizer "Link to this heading")
+# get\_tokenizer
 
-scikitplot.corpus.get\_tokenizer(**name**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L801)[#](#scikitplot.corpus.get_tokenizer "Link to this definition")
+scikitplot.corpus.get\_tokenizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L801)
 :   Retrieve a registered tokenizer by name.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Registry key.
 
     Returns:
@@ -13,10 +13,10 @@ scikitplot.corpus.get\_tokenizer(**name**)[[source]](https://github.com/scikit-p
 
     Raises:
     :   KeyError
-        :   If **name** has not been registered.
+        :   If *name* has not been registered.
 
     Parameters:
-    :   ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [**TokenizerProtocol**](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.TokenizerProtocol")
+    :   [*TokenizerProtocol*](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus._chunkers._custom_tokenizer.TokenizerProtocol")

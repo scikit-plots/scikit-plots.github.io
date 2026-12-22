@@ -1,13 +1,13 @@
-# check\_build\_prereqs[#](#check-build-prereqs "Link to this heading")
+# check\_build\_prereqs
 
-scikitplot.cython.check\_build\_prereqs(**\***, **numpy=False**, **pybind11=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_public.py#L369)[#](#scikitplot.cython.check_build_prereqs "Link to this definition")
+scikitplot.cython.check\_build\_prereqs(*\**, *numpy=False*, *pybind11=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L369)
 :   Check whether build prerequisites are importable.
 
     Parameters:
-    :   ****numpy****bool, default=False
+    :   **numpy**bool, default=False
         :   If True, also check NumPy availability.
 
-        ****pybind11****bool, default=False
+        **pybind11**bool, default=False
         :   If True, also check pybind11 availability (Scenario 3 & 4).
 
     Returns:
@@ -16,21 +16,20 @@ scikitplot.cython.check\_build\_prereqs(**\***, **numpy=False**, **pybind11=Fals
             `pybind11`. Each value: `{"ok": bool, "version": str}`.
 
     Parameters:
-    :   * ****numpy**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****pybind11**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **numpy** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **pybind11** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****Newbie**** (Scenarios 1 & 2): run this to understand your environment.
-    ****Pro/master**** (Scenarios 3-5): use the scenario-specific helpers in
+    **Newbie** (Scenarios 1 & 2): run this to understand your environment.
+    **Pro/master** (Scenarios 3-5): use the scenario-specific helpers in
     `scikitplot.cython._custom_compiler` for targeted checks.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> result = check_build_prereqs()
     >>> "cython" in result and "setuptools" in result
@@ -40,9 +39,8 @@ scikitplot.cython.check\_build\_prereqs(**\***, **numpy=False**, **pybind11=Fals
     True
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

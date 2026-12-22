@@ -1,6 +1,6 @@
-# collect\_header\_dirs[#](#collect-header-dirs "Link to this heading")
+# collect\_header\_dirs
 
-scikitplot.cython.collect\_header\_dirs(**\*paths**, **recursive=True**, **suffixes=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L887)[#](#scikitplot.cython.collect_header_dirs "Link to this definition")
+scikitplot.cython.collect\_header\_dirs(*\*paths*, *recursive=True*, *suffixes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L887)
 :   Collect unique directories that contain C/C++ header files.
 
     This complements [`collect_c_api_sources`](scikitplot.cython.collect_c_api_sources.html#scikitplot.cython.collect_c_api_sources "scikitplot.cython.collect_c_api_sources"):
@@ -8,13 +8,13 @@ scikitplot.cython.collect\_header\_dirs(**\*paths**, **recursive=True**, **suffi
     `.h` / `.hpp` headers and return them as an `include_dirs` list.
 
     Parameters:
-    :   ****\*paths****str or os.PathLike
+    :   **\*paths**str or os.PathLike
         :   Root directories or explicit header file paths to search.
 
-        ****recursive****bool, default=True
+        **recursive**bool, default=True
         :   If `True`, subdirectories are searched recursively.
 
-        ****suffixes****frozenset[str] or None, default=None
+        **suffixes**frozenset[str] or None, default=None
         :   Override the set of header suffixes. Default accepts
             `{".h", ".hpp", ".hxx", ".hh"}`.
 
@@ -24,14 +24,14 @@ scikitplot.cython.collect\_header\_dirs(**\*paths**, **recursive=True**, **suffi
             least one header file.
 
     Parameters:
-    :   * ****paths**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**PathLike**](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****recursive**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****suffixes**** ([**frozenset**](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+    :   * **paths** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **recursive** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **suffixes** ([*frozenset*](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     User note:
 
@@ -41,9 +41,8 @@ scikitplot.cython.collect\_header\_dirs(**\*paths**, **recursive=True**, **suffi
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import tempfile, pathlib
     >>> with tempfile.TemporaryDirectory() as td:
@@ -54,4 +53,3 @@ scikitplot.cython.collect\_header\_dirs(**\*paths**, **recursive=True**, **suffi
     1
 
     ```
-    Go BackOpen In Tab

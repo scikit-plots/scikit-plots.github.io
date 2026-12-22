@@ -1,4 +1,4 @@
-# Graph view[#](#graph-view "Link to this heading")
+# Graph view
 
 `graph_view` builds a connectivity-oriented representation from the Keras
 model graph: one node per neuron of each dense or convolutional layer, joined by

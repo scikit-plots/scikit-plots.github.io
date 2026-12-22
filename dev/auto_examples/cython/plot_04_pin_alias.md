@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-cython-plot-04-pin-alias-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Pin/Alias: stable handles for cached builds[#](#pin-alias-stable-handles-for-cached-builds "Link to this heading")
+# Pin/Alias: stable handles for cached builds
 
 Pins provide a human-friendly alias for a cached build key:
 
@@ -11,7 +11,7 @@ Pins provide a human-friendly alias for a cached build key:
 
 Pins are stored per cache directory (portable and deterministic).
 
-## What this example demonstrates[#](#what-this-example-demonstrates "Link to this heading")
+## What this example demonstrates
 
 1. Compile a snippet and pin its cache key under an alias.
 2. Import again using the alias (without remembering the key).
@@ -30,7 +30,7 @@ from scikitplot import cython
 
 ```
 
-## Generate `python` Module from `python`[#](#generate-python-module-from-python "Link to this heading")
+## Generate `python` Module from `python`
 
 ```
 report = cython.check_build_prereqs(numpy=False)
@@ -125,7 +125,7 @@ After unpin, pins: {'quickstart_g': '431feaa7063234ee8a6838e76f05cb8601cb5280e03
 
 Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../../_tags/plot-type-cython.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.612 seconds)
+**Total running time of the script:** (0 minutes 0.612 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo6.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/cython/plot_04_pin_alias.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo6.svg)](../../lite/lab/index.html?path=auto_examples/cython/plot_04_pin_alias.ipynb)
 
@@ -135,7 +135,7 @@ Tags: [domain: cython](../../_tags/domain-cython.html) [plot-type: cython](../..
 
 [`Download zipped: plot_04_pin_alias.zip`](../../_downloads/d73326f7edbf37f8c71c4990cbc96cd1/plot_04_pin_alias.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

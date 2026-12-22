@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-calibration-plot-calibration-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_calibration with examples[#](#plot-calibration-with-examples "Link to this heading")
+# plot\_calibration with examples
 
 An example showing the [`plot_calibration`](../../modules/generated/scikitplot.api.metrics.plot_calibration.html#scikitplot.api.metrics.plot_calibration "scikitplot.api.metrics.plot_calibration") function
 used by a scikit-learn classifier.
@@ -16,7 +16,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.calibration import CalibratedClassifierCV
@@ -37,7 +37,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -55,7 +55,7 @@ X_train, y_train, X_val, y_val = X[:1000], y[:1000], X[1000:], y[1000:]
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -120,7 +120,7 @@ probas_dict
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -157,7 +157,7 @@ Typical Characteristics:
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [component: model](../../_tags/component-model.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: model](../../_tags/plot-type-model.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 2.545 seconds)
+**Total running time of the script:** (0 minutes 2.545 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo1.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/calibration/plot_calibration_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo1.svg)](../../lite/lab/index.html?path=auto_examples/calibration/plot_calibration_script.ipynb)
 
@@ -167,7 +167,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_calibration_script.zip`](../../_downloads/b688e2c442906cc550f40de71735b8bd/plot_calibration_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_precision_recall_script_thumb.png)
 

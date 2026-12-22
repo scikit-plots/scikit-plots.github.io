@@ -1,11 +1,11 @@
-# Runtime Cython compilation[#](#runtime-cython-compilation "Link to this heading")
+# Runtime Cython compilation
 
 `scikitplot.cython` is a runtime native-code build service: it validates
 caller-supplied Cython source, resolves a toolchain, builds in a bounded staging
 area, publishes deterministic cache entries, and imports the resulting
 extension.
 
-
+[YouTube video](https://youtu.be/rxy_9I8967Q)
 > **Important**
 > Compiling caller-supplied Cython means compiling executable native code. The
 security policy reduces accidental or disallowed build inputs; it is not a
@@ -45,10 +45,10 @@ Diagnose compiler, security, timeout, cache, and platform failures.
 
 [Troubleshooting](troubleshooting.html#cython-troubleshooting)
 
-## Template reference[#](#template-reference "Link to this heading")
+## Template reference
 
 See [Cython templates](_templates/templates_index.html) for the existing shipped template reference.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Cython](../../auto_examples/cython/index.html#cython-examples) for executable examples that accompany this guide.

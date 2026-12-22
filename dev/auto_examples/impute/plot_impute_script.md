@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-impute-plot-impute-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# annoy impute with examples[#](#annoy-impute-with-examples "Link to this heading")
+# annoy impute with examples
 
 Examples related to the [`ANNImputer`](../../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer") class
 with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LinearRegression.html#sklearn.linear_model.LinearRegression "(in scikit-learn v1.11)")) instance.
@@ -15,7 +15,7 @@ with a scikit-learn regressor (e.g., [`LinearRegression`](https://scikit-learn.o
 
 ```
 
-## Download the data and make missing values sets[#](#download-the-data-and-make-missing-values-sets "Link to this heading")
+## Download the data and make missing values sets
 
 First we download the two datasets. Diabetes dataset is shipped with
 scikit-learn. It has 442 entries, each with 10 features. California housing
@@ -184,7 +184,7 @@ time_data = np.zeros(n_size)
 
 ```
 
-### Estimate the score[#](#estimate-the-score "Link to this heading")
+### Estimate the score
 
 First, we want to estimate the score on the original data:
 
@@ -204,7 +204,7 @@ time_data[0] = T
 
 ```
 
-### Replace missing values by 0[#](#replace-missing-values-by-0 "Link to this heading")
+### Replace missing values by 0
 
 Now we will estimate the score on the data where the missing values are
 replaced by 0:
@@ -233,7 +233,7 @@ time_data[1] = T
 
 ```
 
-### Impute missing values with mean[#](#impute-missing-values-with-mean "Link to this heading")
+### Impute missing values with mean
 
 ```
 t0 = time.time()
@@ -259,7 +259,7 @@ time_data[2] = T
 
 ```
 
-### Impute missing values with median[#](#impute-missing-values-with-median "Link to this heading")
+### Impute missing values with median
 
 The median is a more
 robust estimator for data with high magnitude variables which could dominate
@@ -289,7 +289,7 @@ time_data[3] = T
 
 ```
 
-### kNN-imputation of the missing values[#](#knn-imputation-of-the-missing-values "Link to this heading")
+### kNN-imputation of the missing values
 
 [`KNNImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.KNNImputer.html#sklearn.impute.KNNImputer "(in scikit-learn v1.11)") imputes missing values using the weighted
 or unweighted mean of the desired number of nearest neighbors. If your features
@@ -323,7 +323,7 @@ time_data[4] = T
 
 ```
 
-### Iterative imputation of the missing values[#](#iterative-imputation-of-the-missing-values "Link to this heading")
+### Iterative imputation of the missing values
 
 Another option is the [`IterativeImputer`](https://scikit-learn.org/dev/modules/generated/sklearn.impute.IterativeImputer.html#sklearn.impute.IterativeImputer "(in scikit-learn v1.11)"). This uses
 round-robin regression, modeling each feature with missing values as a
@@ -361,7 +361,7 @@ time_data[5] = T
 
 ```
 
-### ANN-imputation of the missing values[#](#ann-imputation-of-the-missing-values "Link to this heading")
+### ANN-imputation of the missing values
 
 [`ANNImputer`](../../modules/generated/scikitplot.impute._ann.ANNImputer.html#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer")
 
@@ -442,7 +442,7 @@ time_data[7] = T
 
 ```
 
-## Plot the results[#](#plot-the-results "Link to this heading")
+## Plot the results
 
 Finally we are going to visualize the score:
 
@@ -549,7 +549,7 @@ neighbor retrieval and degraded imputation quality.
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: impute](../../_tags/model-workflow-impute.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (3 minutes 12.846 seconds)
+**Total running time of the script:** (3 minutes 12.846 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo11.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/impute/plot_impute_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo11.svg)](../../lite/lab/index.html?path=auto_examples/impute/plot_impute_script.ipynb)
 
@@ -559,7 +559,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_impute_script.zip`](../../_downloads/d61e852597e3141df90849ada3995295/plot_impute_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_dummy_code_encoder_thumb.png)
 

@@ -1,25 +1,25 @@
-# load\_documents[#](#load-documents "Link to this heading")
+# load\_documents
 
-scikitplot.corpus.load\_documents(**path**, **format=None**, **\***, **trusted=False**, **expected\_sha256=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_export/_export.py#L1200)[#](#scikitplot.corpus.load_documents "Link to this definition")
+scikitplot.corpus.load\_documents(*path*, *format=None*, *\**, *trusted=False*, *expected\_sha256=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_export/_export.py#L1200)
 :   Load [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") instances
     from a previously exported file.
 
     Parameters:
-    :   ****path****pathlib.Path or str
+    :   **path**pathlib.Path or str
         :   Path to the exported file.
 
-        ****format****ExportFormat, str or None, optional
+        **format**ExportFormat, str or None, optional
         :   The export format, or its string value (`"jsonl"`). When `None`,
             it is inferred from the suffix:
             `.json`, `.jsonl`/`.ndjson`, `.yaml`/`.yml`, `.toml`,
             `.pkl`/`.pickle`, `.joblib`.
 
-        ****trusted****bool, default=False
+        **trusted**bool, default=False
         :   Required for pickle and joblib, whose loading can execute code.
             JSON, JSON Lines, YAML and TOML never need it.
 
-        ****expected\_sha256****str or None, optional
-        :   When provided, the file’s SHA-256 is verified ****before**** it is
+        **expected\_sha256**str or None, optional
+        :   When provided, the file’s SHA-256 is verified **before** it is
             parsed or deserialized; a mismatch raises [`ValueError`](https://docs.python.org/3/builtins/exceptions.html#ValueError "(in Python v3.15)").
 
     Returns:
@@ -55,29 +55,28 @@ scikitplot.corpus.load\_documents(**path**, **format=None**, **\***, **trusted=F
             [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument").
 
     Parameters:
-    :   * ****path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****format**** ([**ExportFormat**](scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus._schema.ExportFormat") **|** **None**)
-        * ****trusted**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****expected\_sha256**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **format** ([*ExportFormat*](scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus._schema.ExportFormat") *|* *None*)
+        * **trusted** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **expected\_sha256** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")]
+    :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")]
 
     > **See also**
     > [`export_documents`](scikitplot.corpus.export_documents.html#scikitplot.corpus.export_documents "scikitplot.corpus.export_documents")
     :   The writer.
 
-    Notes
+    **Notes**
 
-    ****User note.**** Text formats are the safe way to keep a corpus: loading
+    **User note.** Text formats are the safe way to keep a corpus: loading
     runs no code, the files are diffable, and every field the exporter wrote
     comes back. Tabular and directory formats cannot rebuild every field
     (metadata is flattened, embeddings are dropped), so loading them is
     refused instead of returning a partial or empty result.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import tempfile
     >>> from pathlib import Path
@@ -103,4 +102,3 @@ scikitplot.corpus.load\_documents(**path**, **format=None**, **\***, **trusted=F
     ... )
 
     ```
-    Go BackOpen In Tab

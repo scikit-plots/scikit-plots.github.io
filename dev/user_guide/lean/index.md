@@ -1,4 +1,4 @@
-# Evidence on Lean projects[#](#evidence-on-lean-projects "Link to this heading")
+# Evidence on Lean projects
 
 [`scikitplot.lean`](../../apis/scikitplot.lean.html#module-scikitplot.lean "scikitplot.lean") reads a Lean 4 (or Lean 3) project from its source
 text and answers the questions a reviewer of a formal proof asks first: what
@@ -12,7 +12,7 @@ It uses the Python standard library only. To read `.lean` files as
 documents of a retrieval corpus, use [`scikitplot.corpus.LeanReader`](../../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader"),
 which is built on the same language core.
 
-## Quick start[#](#quick-start "Link to this heading")
+## Quick start
 
 ```
 from scikitplot.lean import LeanIndex
@@ -38,7 +38,7 @@ python -m scikitplot.lean path/to/project --target main_theorem --fail-on sorry
 
 ```
 
-## The reports[#](#the-reports "Link to this heading")
+## The reports
 
 `summary()`
 :   Files, lines and declarations; every audit flag with where it is;
@@ -73,7 +73,7 @@ python -m scikitplot.lean path/to/project --target main_theorem --fail-on sorry
 Reports are JSON-ready and deterministic: the same files give the same
 report, in any order of adding files and queries.
 
-## Policies[#](#policies "Link to this heading")
+## Policies
 
 `visibility="imports"` (default)
 :   A name links only into its own file and the files it imports, as Lean
@@ -104,7 +104,7 @@ Limits
 :   One of [`AUDIT_FLAGS`](../../modules/generated/scikitplot.lean.AUDIT_FLAGS.html#scikitplot.lean.AUDIT_FLAGS "scikitplot.lean.AUDIT_FLAGS"); an unknown flag is refused, so a typo
     cannot pass a pipeline.
 
-## What a text index cannot see[#](#what-a-text-index-cannot-see "Link to this heading")
+## What a text index cannot see
 
 Lean finds instances, `@[simp]` lemmas, coercions and notation without
 their names appearing in a proof, and metaprograms can create declarations
@@ -114,7 +114,7 @@ resolved lexically, as Lean looks them up (namespaces, `open`,
 `_root_`, derived names), keeping every candidate: a dossier may hold
 more than the proof uses, never less of what its text names.
 
-## Saving an index[#](#saving-an-index "Link to this heading")
+## Saving an index
 
 Reading a large project takes minutes; loading its saved index takes
 seconds and gives the same reports:
@@ -149,7 +149,7 @@ statements are quoted only from files inside it.
 | mathlib4 | 30 s | 1.4 s | 1.4 s | 54 MB |
 | 175,187 files | 245 s (two workers) | 10 s | 13 s | 404 MB |
 
-### Refreshing an index[#](#refreshing-an-index "Link to this heading")
+### Refreshing an index
 
 After an edit, [`refresh`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") reads again only what changed in
 one layer’s folder: new files and files whose bytes changed are read, files
@@ -184,10 +184,10 @@ read with.
 | mathlib4 + PFR | 27 s | 0.8 s | 1.4 s |
 | 175,187 files | 222 s | 13 s | — |
 
-## A project over its dependencies[#](#a-project-over-its-dependencies "Link to this heading")
+## A project over its dependencies
 
 A project that depends on mathlib need not read mathlib each time: load
-the saved dependency and add the project over it as a **layer**:
+the saved dependency and add the project over it as a *layer*:
 
 ```
 index = LeanIndex.load("mathlib.leanidx", root="path/to/mathlib")
@@ -222,7 +222,7 @@ On mathlib4 with the PFR project over it, loading mathlib4 and adding PFR
 takes 1.4 s against 24 s to read both folders, and the dossiers of PFR’s
 theorems are the same, labels aside.
 
-### Reports on one layer[#](#reports-on-one-layer "Link to this heading")
+### Reports on one layer
 
 `layer=` in [`summary`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`discover`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover") and
 [`export`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.export "scikitplot.lean.LeanIndex.export") (`--layer NAME` on the command line) describes
@@ -252,7 +252,7 @@ python -m scikitplot.lean path/to/project --base mathlib.leanidx \
 See [Index a Lean Project over its Saved Dependencies with LeanIndex](../../auto_examples/lean/plot_lean_layers_script.html#sphx-glr-auto-examples-lean-plot-lean-layers-script-py) for both,
 run end to end.
 
-## Files one at a time[#](#files-one-at-a-time "Link to this heading")
+## Files one at a time
 
 Files read one at a time (the members of an archive, extracted, say) are
 read with [`scikitplot.corpus.LeanReader`](../../modules/generated/scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") and added with
@@ -284,7 +284,7 @@ On mathlib4, batteries and aesop the summary is then the one
 included. (`from_folder` also leaves out hidden folders such as
 `.lake`.)
 
-## Near-duplicate statements[#](#near-duplicate-statements "Link to this heading")
+## Near-duplicate statements
 
 Discovery groups theorems of one statement shape. [`near_duplicates`](../../modules/generated/scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates")
 finds the pairs that are nearly the same: a hypothesis more, a relation
@@ -327,7 +327,7 @@ On mathlib4 with PFR (196,029 statements, two workers):
 The number of pairs grows fast below 0.7: at 0.5 the search alone takes
 about 4 minutes (515,934 pairs).
 
-## Scale[#](#scale "Link to this heading")
+## Scale
 
 Indexing is linear in the text and keeps a few integers and the used
 names per declaration. On mathlib4 (9,351 files, 288,006 declarations)
@@ -349,7 +349,7 @@ Two options change how the work is done, never what is reported:
 * `graph=` (`--graph`) chooses the graph backend: `"python"` (the
   default, standard library only), `"numpy"` (edges packed into
   arrays, use counts and searches vectorised) or `"scipy"` (packed as
-  for `"numpy"`, searches in [`scipy.sparse.csgraph`](https://scipy.github.io/devdocs/reference/sparse.csgraph.html#module-scipy.sparse.csgraph "(in SciPy v2.0.0.dev)")). A missing
+  for `"numpy"`, searches in [`scipy.sparse.csgraph`](https://scipy.github.io/devdocs/reference/sparse.csgraph.html#module-scipy.sparse.csgraph "(in SciPy v2.1.0.dev)")). A missing
   optional dependency raises [`ImportError`](https://docs.python.org/3/builtins/exceptions.html#ImportError "(in Python v3.15)") when the index is made.
 
 Each file keeps the set of project files it sees, one bit per file, so

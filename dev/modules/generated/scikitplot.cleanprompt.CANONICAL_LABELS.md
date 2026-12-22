@@ -1,6 +1,6 @@
-# CANONICAL\_LABELS[#](#canonical-labels "Link to this heading")
+# CANONICAL\_LABELS
 
-scikitplot.cleanprompt.CANONICAL\_LABELS = ('PERSON', 'ORG', 'GPE', 'LOC', 'FAC', 'NORP', 'EVENT', 'WORK\_OF\_ART', 'PRODUCT', 'LAW', 'LANGUAGE', 'MISC')[#](#scikitplot.cleanprompt.CANONICAL_LABELS "Link to this definition")
+scikitplot.cleanprompt.CANONICAL\_LABELS = ('PERSON', 'ORG', 'GPE', 'LOC', 'FAC', 'NORP', 'EVENT', 'WORK\_OF\_ART', 'PRODUCT', 'LAW', 'LANGUAGE', 'MISC')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

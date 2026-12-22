@@ -1,4 +1,4 @@
-# Sphinx Feedback[#](#sphinx-feedback "Link to this heading")
+# Sphinx Feedback
 
 `_sphinx_feedback` provides privacy-minimal page feedback for Sphinx HTML
 sites. The package separates a dependency-light request/event contract from
@@ -7,7 +7,7 @@ the Sphinx UI and optional standalone service.
 Page feedback is disabled by default. Enabling the extension alone does not
 make page-view requests.
 
-## Enable page feedback[#](#enable-page-feedback "Link to this heading")
+## Enable page feedback
 
 ```
 extensions += [
@@ -69,7 +69,7 @@ feedback_exclude = ["search", "genindex", "py-modindex", "404"]
 
 ```
 
-## Automatic placement and explicit mounts[#](#automatic-placement-and-explicit-mounts "Link to this heading")
+## Automatic placement and explicit mounts
 
 The extension can place feedback through theme-aware page/sidebar positions, or
 a page can request an explicit mount:
@@ -84,7 +84,7 @@ a page can request an explicit mount:
 require `feedback_page_enabled = True` because that switch owns the page
 assets and controller.
 
-## Core configuration[#](#core-configuration "Link to this heading")
+## Core configuration
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
@@ -101,7 +101,7 @@ assets and controller.
 | `feedback_site_id` | `"docs"` | Logical site authority. |
 | `feedback_include` / `feedback_exclude` | all / common utility pages excluded | Page-selection patterns. |
 
-## Privacy and authority boundary[#](#privacy-and-authority-boundary "Link to this heading")
+## Privacy and authority boundary
 
 A feedback event represents a reaction to a page, not a durable person
 identity. The extension does not need a page-view request in order to render
@@ -113,14 +113,14 @@ only treats an absent page row as zero when the aggregate snapshot explicitly
 identifies itself as complete; sparse/unknown aggregate input keeps the counter
 unknown.
 
-## Standalone service[#](#standalone-service "Link to this heading")
+## Standalone service
 
 The package also exposes service helpers for deployments that want to run the
 feedback endpoint separately from Sphinx. Storage/review providers and trusted
 proxy/origin configuration are server concerns. Keep browser configuration
 bounded to the public endpoint and site/page contract.
 
-## Relationship to AI Assistant feedback[#](#relationship-to-ai-assistant-feedback "Link to this heading")
+## Relationship to AI Assistant feedback
 
 This package owns generic page feedback. Assistant-answer ratings and reviewed
 Q&A contribution are separate workflows owned by

@@ -2,19 +2,19 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-annoy-cython-hamlet-example-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Approximate Nearest Neighbors with Annoy — A Hamlet Example[#](#approximate-nearest-neighbors-with-annoy-a-hamlet-example "Link to this heading")
+# Approximate Nearest Neighbors with Annoy — A Hamlet Example
 
 An example showing the [`Index`](../../modules/generated/scikitplot.annoy._annoy.Index.html#scikitplot.annoy._annoy.Index "scikitplot.annoy._annoy.Index") class.
 
-This notebook demonstrates the ****scikitplot Annoy**** library using Shakespeare’s **Hamlet**
+This notebook demonstrates the **scikitplot Annoy** library using Shakespeare’s *Hamlet*
 as a real-world text corpus. We will:
 
-1. ****Parse**** Hamlet into passages (speech blocks per character per scene)
-2. ****Embed**** passages into dense vectors using TF-IDF → truncated SVD
-3. ****Build**** Annoy indexes across multiple `dtype` / `metric` combinations
-   — including ****float16**** for half-precision (TensorFlow/PyTorch style)
-4. ****Query**** for the most similar passages and compare results
-5. ****Benchmark**** disk usage and build time across dtypes
+1. **Parse** Hamlet into passages (speech blocks per character per scene)
+2. **Embed** passages into dense vectors using TF-IDF → truncated SVD
+3. **Build** Annoy indexes across multiple `dtype` / `metric` combinations
+   — including **float16** for half-precision (TensorFlow/PyTorch style)
+4. **Query** for the most similar passages and compare results
+5. **Benchmark** disk usage and build time across dtypes
 
 Why Annoy?
 
@@ -27,7 +27,7 @@ Why Annoy?
 | Thread-safety | Concurrent reads after build (GIL released) |
 | Memory-map | `mmap`-based — indexes larger than RAM |
 
-****float16**** stores each dimension in 2 bytes instead of 4 (float32) or 8 (float64).
+**float16** stores each dimension in 2 bytes instead of 4 (float32) or 8 (float64).
 For large-scale embeddings (millions of items × hundreds of dimensions),
 this halves disk and memory usage with minimal accuracy loss — the same
 trade-off used by PyTorch’s `torch.float16` and TensorFlow’s `tf.float16`.
@@ -62,8 +62,8 @@ Index class: <class 'scikitplot.annoy._annoy.Index'>
 
 1. Load & Parse Hamlet
 
-We use the full text of **Hamlet** (public domain, ~1600) and segment it into
-****speech blocks**** — each block is one character’s consecutive lines within a scene.
+We use the full text of *Hamlet* (public domain, ~1600) and segment it into
+**speech blocks** — each block is one character’s consecutive lines within a scene.
 This gives us ~300–600 passages, each with enough text for meaningful similarity.
 
 ```
@@ -624,7 +624,7 @@ Characters: ['Barnardo', 'First Ambassador', 'First Clown', 'First Player', 'Fir
 
 ## 2. Build TF-IDF Embeddings (Pure Python)
 
-We create a simple ****TF-IDF → SVD**** embedding pipeline without external ML
+We create a simple **TF-IDF → SVD** embedding pipeline without external ML
 dependencies. This produces a dense vector per passage that captures its
 semantic content relative to the corpus.
 
@@ -1023,12 +1023,12 @@ Rank  ID        Dist Character      Passage excerpt
 
 ## 4. float16 — Half-Precision for Fast & Compact Indexes
 
-The `float16` dtype stores each embedding dimension in ****2 bytes**** instead of
+The `float16` dtype stores each embedding dimension in **2 bytes** instead of
 4 (float32) or 8 (float64). This is the same half-precision format used by:
 
-* ****PyTorch****: `torch.float16` / `torch.half`
-* ****TensorFlow****: `tf.float16`
-* ****NumPy****: `np.float16`
+* **PyTorch**: `torch.float16` / `torch.half`
+* **TensorFlow**: `tf.float16`
+* **NumPy**: `np.float16`
 
 ### Trade-offs
 
@@ -1040,7 +1040,7 @@ The `float16` dtype stores each embedding dimension in ****2 bytes**** instead o
 | Typical use case | Storage, inference | Training, general | Scientific computing |
 | Disk for 1M × 128-d | ~244 MB | ~488 MB | ~976 MB |
 
-For ANN search, the ****distance ranking**** (which neighbor is closest) is far
+For ANN search, the **distance ranking** (which neighbor is closest) is far
 more important than the exact distance value. float16 preserves ranking
 for well-separated vectors while halving storage.
 
@@ -1501,7 +1501,7 @@ float128 euclidean index — results:
 
 ## 10. Putting It All Together — Character Similarity Analysis
 
-Let’s use Annoy to find which **characters** speak most similarly,
+Let’s use Annoy to find which *characters* speak most similarly,
 by averaging their passage embeddings and querying.
 
 ```
@@ -1652,28 +1652,28 @@ with Index(f=128, metric='angular') as idx:
 
 ## 12. Key Takeaways
 
-****float16 for production ANN search:****
+**float16 for production ANN search:**
 - Halves disk and memory usage vs float32
 - Preserves neighbor ranking for well-separated vectors
 - Compatible with PyTorch/TensorFlow half-precision workflows
 - Platform-agnostic: F16C hardware acceleration on x86, software fallback elsewhere
 
-****float128 for scientific computing:****
+**float128 for scientific computing:**
 - Maximum numerical precision for sensitive distance computations
 - Native `__float128` on GCC/Clang, `long double` fallback on MSVC
 
-****Extended index types (``int8`` → ``uint64``):****
+**Extended index types (``int8`` → ``uint64``):**
 - Match ID width to your dataset size
 - Smaller IDs = less memory per tree node
 
-****Platform compatibility:****
+**Platform compatibility:**
 - All features work on x86, x64, ARM (Apple Silicon, Android, RPi)
 - Windows (MSVC), macOS (Clang), Linux (GCC) all supported
 - The fixed `annoylib.h` handles all platform differences via compile-time detection
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.546 seconds)
+**Total running time of the script:** (0 minutes 1.546 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_annoy_cython_hamlet_example.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_annoy_cython_hamlet_example.ipynb)
 
@@ -1683,7 +1683,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [le
 
 [`Download zipped: plot_annoy_cython_hamlet_example.zip`](../../_downloads/6a3a59adba6cf197355168053d1d4f9f/plot_annoy_cython_hamlet_example.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v2_thumb.png)
 

@@ -1,4 +1,4 @@
-# Preprocessing[#](#preprocessing "Link to this heading")
+# Preprocessing
 
 Examples related to the [`preprocessing`](../../apis/scikitplot.preprocessing.html#module-scikitplot.preprocessing "scikitplot.preprocessing") submodule with
 e.g., [`DummyCodeEncoder`](../../modules/generated/scikitplot.preprocessing.DummyCodeEncoder.html#scikitplot.preprocessing.DummyCodeEncoder "scikitplot.preprocessing.DummyCodeEncoder"),

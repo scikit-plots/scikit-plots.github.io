@@ -1,35 +1,35 @@
-# plot\_profit[#](#plot-profit "Link to this heading")
+# plot\_profit
 
-scikitplot.decile.plot\_profit(**plot\_input**, **\***, **fixed\_costs**, **currency='€'**, **variable\_costs\_per\_unit**, **profit\_per\_unit**, **highlight\_ntile=None**, **highlight\_how='plot\_text'**, **line\_kws=None**, **ref\_line\_kws=None**, **legend\_kws=None**, **grid\_kws=None**, **axes\_kws=None**, **annotation\_kws=None**, **footer\_kws=None**, **save\_fig=True**, **save\_fig\_filename=''**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/_decile_modelplotpy.py#L3810)[#](#scikitplot.decile.plot_profit "Link to this definition")
+scikitplot.decile.plot\_profit(*plot\_input*, *\**, *fixed\_costs*, *currency='€'*, *variable\_costs\_per\_unit*, *profit\_per\_unit*, *highlight\_ntile=None*, *highlight\_how='plot\_text'*, *line\_kws=None*, *ref\_line\_kws=None*, *legend\_kws=None*, *grid\_kws=None*, *axes\_kws=None*, *annotation\_kws=None*, *footer\_kws=None*, *save\_fig=True*, *save\_fig\_filename=''*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L3810)
 :   Plot profit curve.
 
     Parameters:
-    :   ****plot\_input****pandas.DataFrame
+    :   **plot\_input**pandas.DataFrame
         :   Output of [`ModelPlotPy.plotting_scope`](scikitplot.decile.ModelPlotPy.html#scikitplot.decile.ModelPlotPy.plotting_scope "scikitplot.decile.ModelPlotPy.plotting_scope").
 
-        ****fixed\_costs****float
+        **fixed\_costs**float
         :   Fixed costs independent of selection size.
 
-        ****currency****str
+        **currency**str
         :   such as the dollar sign ($), euro sign (€), or pound sign (£).
             These symbols indicate monetary values in financial contexts.
 
-        ****variable\_costs\_per\_unit****float
+        **variable\_costs\_per\_unit**float
         :   Variable cost per selected unit.
 
-        ****profit\_per\_unit****float
+        **profit\_per\_unit**float
         :   Revenue per positive unit.
 
-        ****highlight\_ntile****int or Sequence[int] or None, default=None
+        **highlight\_ntile**int or Sequence[int] or None, default=None
         :   Ntile index/indices to highlight (each in 1..ntiles).
 
-        ****highlight\_how****{‘plot’, ‘text’, ‘plot\_text’}, default=’plot\_text’
+        **highlight\_how**{‘plot’, ‘text’, ‘plot\_text’}, default=’plot\_text’
         :   Where to render highlight information.
 
-        ****line\_kws, ref\_line\_kws, legend\_kws, grid\_kws, axes\_kws, annotation\_kws, footer\_kws****Mapping[str, Any] or None
+        **line\_kws, ref\_line\_kws, legend\_kws, grid\_kws, axes\_kws, annotation\_kws, footer\_kws**Mapping[str, Any] or None
         :   Per-component styling kwargs.
 
-        ****\*\*kwargs****Any
+        **\*\*kwargs**Any
         :   Legacy alias for `line_kws`.
 
     Returns:
@@ -37,18 +37,18 @@ scikitplot.decile.plot\_profit(**plot\_input**, **\***, **fixed\_costs**, **curr
         :   Axes containing the plot.
 
     Other Parameters:
-    :   ****show\_fig****bool, default=True
+    :   **show\_fig**bool, default=True
         :   Show the plot.
 
             Added in version 0.4.0.
 
-        ****save\_fig****bool, default=False
+        **save\_fig**bool, default=False
         :   Save the plot.
             Used by `save_plot_decorator`.
 
             Added in version 0.4.0.
 
-        ****save\_fig\_filename****str, optional, default=’’
+        **save\_fig\_filename**str, optional, default=’’
         :   Specify the path and filetype to save the plot.
             If nothing specified, the plot will be saved as png
             inside `result_images` under to the current working directory.
@@ -57,18 +57,18 @@ scikitplot.decile.plot\_profit(**plot\_input**, **\***, **fixed\_costs**, **curr
 
             Added in version 0.4.0.
 
-        ****overwrite****bool, optional, default=True
+        **overwrite**bool, optional, default=True
         :   If False and a file exists, auto-increments the filename to avoid overwriting.
 
             Added in version 0.4.0.
 
-        ****add\_timestamp****bool, optional, default=False
+        **add\_timestamp**bool, optional, default=False
         :   Whether to append a timestamp to the filename.
             Default is False.
 
             Added in version 0.4.0.
 
-        ****verbose****bool, optional
+        **verbose**bool, optional
         :   If True, enables verbose output with informative messages during execution.
             Useful for debugging or understanding internal operations such as backend selection,
             font loading, and file saving status. If False, runs silently unless errors occur.
@@ -82,46 +82,44 @@ scikitplot.decile.plot\_profit(**plot\_input**, **\***, **fixed\_costs**, **curr
         :   If plot\_input lacks required columns.
 
     Parameters:
-    :   * ****plot\_input**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
-        * ****fixed\_costs**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****currency**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****variable\_costs\_per\_unit**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****profit\_per\_unit**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****highlight\_ntile**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** [**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]** **|** **None**)
-        * ****highlight\_how**** ([**Literal**](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")**[****'plot'****,** **'text'****,** **'plot\_text'****]**)
-        * ****line\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****ref\_line\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****legend\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****grid\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****axes\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****annotation\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****footer\_kws**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****save\_fig**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****save\_fig\_filename**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **plot\_input** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+        * **fixed\_costs** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **currency** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **variable\_costs\_per\_unit** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **profit\_per\_unit** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **highlight\_ntile** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* [*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* *None*)
+        * **highlight\_how** ([*Literal*](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")*[**'plot'**,* *'text'**,* *'plot\_text'**]*)
+        * **line\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **ref\_line\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **legend\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **grid\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **axes\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **annotation\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **footer\_kws** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **save\_fig** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **save\_fig\_filename** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [**Axes**](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+    :   [*Axes*](https://matplotlib.org/devdocs/api/_as_gen/matplotlib.axes.Axes.html#matplotlib.axes.Axes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 
     > **See also**
     > [`plot_costsrevs`](scikitplot.decile.plot_costsrevs.html#scikitplot.decile.plot_costsrevs "scikitplot.decile.plot_costsrevs"), [`plot_roi`](scikitplot.decile.plot_roi.html#scikitplot.decile.plot_roi "scikitplot.decile.plot_roi")
 
-    Notes
+    **Notes**
 
     Profit = revenues - investments.
 
     Highlight lines use cumulative 1..N semantics and include cumpos / cumtot.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> # ax = plot_profit(plot_input, fixed_costs=100, variable_costs_per_unit=1, profit_per_unit=10)
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_modelplotpy_script_thumb.png)
 

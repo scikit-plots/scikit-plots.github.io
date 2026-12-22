@@ -1,6 +1,6 @@
-# medium\_cython[#](#medium-cython "Link to this heading")
+# medium\_cython
 
-## Fused add (Cython)[#](#fused-add-cython "Link to this heading")
+## Fused add (Cython)
 
 Fused types example.
 
@@ -20,7 +20,7 @@ def add(number_t a, number_t b):
 
 ```
 
-## Medium: fused types dot[#](#medium-fused-types-dot "Link to this heading")
+## Medium: fused types dot
 
 Fused types and shape checks.
 
@@ -49,7 +49,7 @@ def dot(num_t[:] a, num_t[:] b):
 
 ```
 
-## Running mean (cdef class)[#](#running-mean-cdef-class "Link to this heading")
+## Running mean (cdef class)
 
 Stateful Cython cdef class for incremental mean.
 
@@ -76,7 +76,7 @@ cdef class RunningMean:
 
 ```
 
-## Fused-type add[#](#fused-type-add "Link to this heading")
+## Fused-type add
 
 ```
 # cython: language_level=3
@@ -92,7 +92,7 @@ cpdef number_t add(number_t a, number_t b):
 
 ```
 
-## Fused-type add[#](#id1 "Link to this heading")
+## Fused-type add
 
 ```
 # cython: language_level=3
@@ -108,7 +108,7 @@ cpdef number_t add(number_t a, number_t b):
 
 ```
 
-## Min/max on memoryview[#](#min-max-on-memoryview "Link to this heading")
+## Min/max on memoryview
 
 ```
 # cython: language_level=3
@@ -132,7 +132,7 @@ cpdef tuple minmax(double[:] x):
 
 ```
 
-## Argmax on memoryview[#](#argmax-on-memoryview "Link to this heading")
+## Argmax on memoryview
 
 ```
 # cython: language_level=3

@@ -1,4 +1,4 @@
-# Known limits and troubleshooting[#](#known-limits-and-troubleshooting "Link to this heading")
+# Known limits and troubleshooting
 
 The maintenance review for this repository snapshot records open findings that
 are user-visible. In particular:

@@ -1,6 +1,6 @@
-# module\_cython[#](#module-cython "Link to this heading")
+# module\_cython
 
-## Counter (cdef class)[#](#counter-cdef-class "Link to this heading")
+## Counter (cdef class)
 
 Stateful Cython class with a simple public API.
 
@@ -23,7 +23,7 @@ cdef class Counter:
 
 ```
 
-## Module: extension class[#](#module-extension-class "Link to this heading")
+## Module: extension class
 
 Simple cdef class counter.
 
@@ -46,7 +46,7 @@ cdef class Counter:
 
 ```
 
-## Module constants (Cython)[#](#module-constants-cython "Link to this heading")
+## Module constants (Cython)
 
 DEF constant example.
 
@@ -63,7 +63,7 @@ def get_answer():
 
 ```
 
-## cdef class Counter[#](#cdef-class-counter "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3
@@ -84,7 +84,7 @@ cdef class Counter:
 
 ```
 
-## cdef class Counter[#](#id1 "Link to this heading")
+## cdef class Counter
 
 ```
 # cython: language_level=3
@@ -105,7 +105,7 @@ cdef class Counter:
 
 ```
 
-## Include .pxi helper (multi-file)[#](#include-pxi-helper-multi-file "Link to this heading")
+## Include .pxi helper (multi-file)
 
 ```
 # cython: language_level=3
@@ -131,7 +131,7 @@ cpdef int square(int n):
 
 ```
 
-## Extern header (header-only)[#](#extern-header-header-only "Link to this heading")
+## Extern header (header-only)
 
 ```
 # cython: language_level=3

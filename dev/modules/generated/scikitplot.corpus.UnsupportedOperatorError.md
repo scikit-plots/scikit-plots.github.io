@@ -1,9 +1,7 @@
-# UnsupportedOperatorError[#](#unsupportedoperatorerror "Link to this heading")
+# UnsupportedOperatorError
 
-exception scikitplot.corpus.UnsupportedOperatorError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_filters.py#L87)[#](#scikitplot.corpus.UnsupportedOperatorError "Link to this definition")
+exception scikitplot.corpus.UnsupportedOperatorError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L87)
 :   Raised when a backend is asked to evaluate an operator it rejects.
 
     Annotation:
     :   Unrecognized objtype: `exception`
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.corpus.UnsupportedOperatorError.rst)[Show Source](../../_sources/modules/generated/scikitplot.corpus.UnsupportedOperatorError.rst.txt)

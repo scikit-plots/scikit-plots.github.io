@@ -1,4 +1,4 @@
-# Seaborn-style model plots[#](#seaborn-style-model-plots "Link to this heading")
+# Seaborn-style model plots
 
 `scikitplot.seaborn` provides a small seaborn-like high-level plotting API for model evaluation and decile analysis. It is a Scikit-Plots wrapper layer, not a replacement for upstream seaborn.
 
@@ -30,19 +30,19 @@ Experimental status, upstream-private compatibility, dependencies and interpreta
 
 [Known limits and troubleshooting](known_limits_and_troubleshooting.html#seaborn-known-limits-and-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Seaborn](../../auto_examples/seaborn/index.html#seaborn-examples) for executable examples that accompany this guide.
 
-## See also[#](#see-also "Link to this heading")
+## See also
 
 * [Decile analysis](../decile/index.html#decile-index)
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading

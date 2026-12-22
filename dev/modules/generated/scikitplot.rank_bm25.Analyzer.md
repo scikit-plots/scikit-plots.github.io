@@ -1,28 +1,28 @@
-# Analyzer[#](#analyzer "Link to this heading")
+# Analyzer
 
-class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None**, **stopwords=frozenset({})**, **stemmer=None**, **lowercase=True**, **normalization='NFKC'**, **strip\_accents=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer "Link to this definition")
+class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *stopwords=frozenset({})*, *stemmer=None*, *lowercase=True*, *normalization='NFKC'*, *strip\_accents=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L73)
 :   How text becomes tokens, declared so a build can record it.
 
     Parameters:
-    :   ****name****str
+    :   **name**str
         :   Analyzer name, e.g. `"whitespace"`.
 
-        ****version****str, optional
+        **version**str, optional
         :   Version of this analyzer’s behaviour. Bump it whenever the tokens it
             produces change, so an index built with the old behaviour is visibly a
             different build rather than silently the same one.
 
-        ****language****str or None, optional
+        **language**str or None, optional
         :   Language tag the analysis assumes, when it assumes one.
 
-        ****stopwords****frozenset of str, optional
+        **stopwords**frozenset of str, optional
         :   Tokens removed after splitting.
 
-        ****stemmer****str or None, optional
+        **stemmer**str or None, optional
         :   Name of the stemmer applied, if any. A name rather than a callable: a
             callable has no identity that survives the process.
 
-        ****lowercase****bool, optional
+        **lowercase**bool, optional
         :   Whether text is case-folded before splitting: Unicode full case
             folding (`str.casefold`), so sharp s (U+00DF) and `"ss"` give one
             token and Greek final sigma folds to sigma. With `language` `"tr"`
@@ -30,30 +30,30 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
             instead: `I` folds to dotless i (U+0131) and I with dot above
             (U+0130) to `i`.
 
-        ****normalization****{“NFKC”, “NFC”} or None, optional
+        **normalization**{“NFKC”, “NFC”} or None, optional
         :   Unicode normalization applied before and after folding. `"NFKC"`
             also unifies compatibility forms (full-width Latin letters become
             ASCII); `"NFC"` only composes; `None` applies none.
 
-        ****strip\_accents****bool, optional
+        **strip\_accents**bool, optional
         :   Whether non-spacing marks are removed after canonical decomposition,
             for accent-insensitive matching: e with acute is `e`, and without a
             Turkic `language` a capital I with dot above folds to plain `i`,
             so the Turkish and English spellings of a name meet.
 
     Parameters:
-    :   * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****version**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****stopwords**** ([**frozenset**](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-        * ****stemmer**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****lowercase**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****normalization**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****strip\_accents**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **version** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **stopwords** ([*frozenset*](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+        * **stemmer** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **lowercase** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **normalization** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **strip\_accents** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    Notes
+    **Notes**
 
-    ****User.**** Two indexes built with analyzers that share a fingerprint hold
+    **User.** Two indexes built with analyzers that share a fingerprint hold
     comparable frequencies. Two that do not, do not – whatever their class
     names say. `str.lower` is not folding: it leaves sharp s unchanged and
     turns I with dot above into `i` plus a combining dot (U+0307), so it
@@ -61,14 +61,14 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
     conventions matches across both only with `strip_accents=True`, which
     also removes the distinctions accents carry (s with cedilla is `s`).
 
-    ****Developer.**** [`fold`](#scikitplot.rank_bm25.Analyzer.fold "scikitplot.rank_bm25.Analyzer.fold") is normalize, fold, then normalize again
+    **Developer.** [`fold`](#scikitplot.rank_bm25.Analyzer.fold "scikitplot.rank_bm25.Analyzer.fold") is normalize, fold, then normalize again
     (and NFC after stripping when `normalization` is `None`); applied
     twice it gives the result of once, for every code point and every
     combination of options, on the Unicode data of Python 3.8 and 3.13. The
     Unicode data version is the running Python’s, so a character newer than
     it folds as itself; the fingerprint does not include that version.
 
-    property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.rank_bm25.Analyzer.fingerprint "Link to this definition")
+    property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Full SHA-256 digest of the declared behaviour.
 
         Returns:
@@ -76,11 +76,11 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
             :   A 64-character hex digest, stable across processes because every
                 part is a declared string and sets are sorted before hashing.
 
-    fold(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_identity.py#L227)[#](#scikitplot.rank_bm25.Analyzer.fold "Link to this definition")
+    fold(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L227)
     :   Normalize, case-fold and strip accents from `text` as declared.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Text to fold.
 
         Returns:
@@ -88,14 +88,13 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
             :   The folded text; `fold(fold(text)) == fold(text)`.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> from scikitplot.rank_bm25 import Analyzer
         >>> Analyzer("words").fold("Straße ＡＢＣ")
@@ -108,27 +107,26 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
         'cafe istanbul istanbul'
 
         ```
-        Go BackOpen In Tab
 
-    language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.rank_bm25.Analyzer.language "Link to this definition")
+    language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.rank_bm25.Analyzer.lowercase "Link to this definition")
+    lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_identity.py#L73)[#](#scikitplot.rank_bm25.Analyzer.name "Link to this definition")
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L73)
 
-    normalization: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 'NFKC'[#](#scikitplot.rank_bm25.Analyzer.normalization "Link to this definition")
+    normalization: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 'NFKC'
 
-    stemmer: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.rank_bm25.Analyzer.stemmer "Link to this definition")
+    stemmer: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    stopwords: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({})[#](#scikitplot.rank_bm25.Analyzer.stopwords "Link to this definition")
+    stopwords: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({})
 
-    strip\_accents: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.rank_bm25.Analyzer.strip_accents "Link to this definition")
+    strip\_accents: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    tokenize(**text**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/rank_bm25/_identity.py#L273)[#](#scikitplot.rank_bm25.Analyzer.tokenize "Link to this definition")
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L273)
     :   Split `text` into tokens, applying what this analyzer declares.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   Text to analyse.
 
         Returns:
@@ -136,14 +134,14 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
             :   Tokens, in order.
 
         Parameters:
-        :   ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****Developer.**** The declaration drives the behaviour rather than
+        **Developer.** The declaration drives the behaviour rather than
         describing it from a distance. A declared field that did not affect the
         tokens would make the fingerprint a claim about nothing.
 
@@ -151,4 +149,4 @@ class scikitplot.rank\_bm25.Analyzer(**name**, **version='1'**, **language=None*
         stemming implementation, and pretending to apply one would be worse than
         declaring that a build used it.
 
-    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = '1'[#](#scikitplot.rank_bm25.Analyzer.version "Link to this definition")
+    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = '1'

@@ -1,35 +1,35 @@
-# save\_waveform[#](#save-waveform "Link to this heading")
+# save\_waveform
 
-scikitplot.experimental.\_doremi.save\_waveform(**waveform**, **file\_path='output.wav'**, **ext=None**, **sample\_rate=44100**, **backend=None**, **dtype='float32'**, **normalize=True**, **stereo\_out=True**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/experimental/_doremi/note_io.py#L39)[#](#scikitplot.experimental._doremi.save_waveform "Link to this definition")
+scikitplot.experimental.\_doremi.save\_waveform(*waveform*, *file\_path='output.wav'*, *ext=None*, *sample\_rate=44100*, *backend=None*, *dtype='float32'*, *normalize=True*, *stereo\_out=True*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/note_io.py#L39)
 :   Save waveform to an audio file using specified or auto-selected backend.
 
     Parameters:
-    :   ****waveform****np.ndarray | array-like
+    :   **waveform**np.ndarray | array-like
         :   Audio array, 1D or 2D. Will be reshaped, normalized, and cast.
 
-        ****file\_path****str, default=”output.wav”
+        **file\_path**str, default=”output.wav”
         :   Output file\_path.
 
-        ****ext****str or None, optional
+        **ext**str or None, optional
         :   File extension override (e.g., ‘wav’, ‘flac’). Inferred from file\_path if None.
 
-        ****sample\_rate****int, default=44100
+        **sample\_rate**int, default=44100
         :   Sample rate in Hz. Defaults to 44100 if None.
 
-        ****backend****str or None, optional
+        **backend**str or None, optional
         :   Audio backend to use: ‘scipy’, ‘soundfile’, or ‘scitools’.
             Auto-selected based on extension if None.
 
-        ****dtype****str, default=’int16’
+        **dtype**str, default=’int16’
         :   Output audio dtype: ‘int16’ or ‘float32’.
 
-        ****normalize****bool, default=True
+        **normalize**bool, default=True
         :   Whether to normalize waveform amplitude to [-1,1].
 
-        ****stereo\_out****bool
+        **stereo\_out**bool
         :   Convert mono to stereo by duplication if True.
 
-        ****\*\*kwargs****
+        **\*\*kwargs**
         :   Additional arguments passed to backend writers.
 
     Returns:
@@ -41,19 +41,19 @@ scikitplot.experimental.\_doremi.save\_waveform(**waveform**, **file\_path='outp
         :   If backend unsupported or invalid extension for backend.
 
     Parameters:
-    :   * ****waveform**** ([**ndarray**](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
-        * ****file\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****ext**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****sample\_rate**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****dtype**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****normalize**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****stereo\_out**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **waveform** ([*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)"))
+        * **file\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **ext** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **sample\_rate** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **dtype** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **normalize** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **stereo\_out** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     * 1D mono and 2D multi-channel supported.
     * Channel dimension must be second in shape (samples, channels).
@@ -68,13 +68,11 @@ scikitplot.experimental.\_doremi.save\_waveform(**waveform**, **file\_path='outp
     * Saving with the wrong shape (e.g., (channels, samples)) will cause audio distortion or
       channel mix-up.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> tone = 0.5 * np.sin(2 * np.pi * 440 * np.linspace(0, 1, 44100))
     >>> save_waveform(tone, "tone.wav", dtype="int16")
 
     ```
-    Go BackOpen In Tab

@@ -1,4 +1,4 @@
-# Annoy vector search[#](#annoy-vector-search "Link to this heading")
+# Annoy vector search
 
 `scikitplot.annoy` wraps Spotify [[1]](#id2) Annoy-style approximate nearest-neighbor
 search with a higher-level `Index` facade. It is designed for immutable or
@@ -36,22 +36,22 @@ Compiled-backend requirements, mmap lifetime, vector rules, and build caveats.
 
 [Limits and troubleshooting](limits_and_troubleshooting.html#annoy-limits-and-troubleshooting)
 
-## Deep dives[#](#deep-dives "Link to this heading")
+## Deep dives
 
 * [Vector Similarity Search and Vector Database](annoy_index_vector_database.html) – vector-database concepts and similarity search.
 * [Annoy Index class Inheritance Diagrams (MRO)](annoy_index_inheritance_diagrams.html) – wrapper/backend inheritance diagrams.
 * [ANNoy Cython](_annoy.html) – private Cython-backend notes for advanced maintainers.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Annoy](../../auto_examples/annoy/index.html#annoy-examples) for executable examples that accompany this guide.
 
-## See also[#](#see-also "Link to this heading")
+## See also
 
 * [spotify/ANNoy Vector Database (Approximate Nearest Neighbors)](../cexternals/_annoy/index.html#cexternals-annoy-index)
 * [Corpus User Guide](../corpus/index.html#corpus-index)
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading
 
 > **See also**
 > * [ANNoy](#annoy-index)
@@ -75,7 +75,7 @@ See [Annoy](../../auto_examples/annoy/index.html#annoy-examples) for executable 
 * <https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/XboxInnerProduct.pdf>
 * <https://link.springer.com/chapter/10.1007/978-981-97-7831-7_2>
 
-## References[#](#references "Link to this heading")
+## References
 
 [[1](#id1)]
 

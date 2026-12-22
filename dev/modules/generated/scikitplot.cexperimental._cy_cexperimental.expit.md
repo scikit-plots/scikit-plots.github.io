@@ -1,6 +1,6 @@
-# expit[#](#expit "Link to this heading")
+# expit
 
-scikitplot.cexperimental.\_cy\_cexperimental.expit(**x0**)[#](#scikitplot.cexperimental._cy_cexperimental.expit "Link to this definition")
+scikitplot.cexperimental.\_cy\_cexperimental.expit(*x0*)
 :   Compute the sigmoid (expit) of a scalar input.
 
     The sigmoid function maps a real-valued input to the interval (0, 1) and is
@@ -12,7 +12,7 @@ scikitplot.cexperimental.\_cy\_cexperimental.expit(**x0**)[#](#scikitplot.cexper
     machine learning and statistics.
 
     Parameters:
-    :   ****x0****dfg\_number\_t
+    :   **x0**dfg\_number\_t
         :   Scalar input value. Can be of type `float`, `double`, or `long double`.
 
     Returns:
@@ -26,16 +26,15 @@ scikitplot.cexperimental.\_cy\_cexperimental.expit(**x0**)[#](#scikitplot.cexper
     [`log_expit`](scikitplot.cexperimental._cy_cexperimental.log_expit.html#scikitplot.cexperimental._cy_cexperimental.log_expit "scikitplot.cexperimental._cy_cexperimental.log_expit")
     :   Logarithm of the sigmoid function.
 
-    Notes
+    **Notes**
 
     This is a Cython-accelerated implementation using the `dfg_number_t` typedef,
     which controls the precision (e.g., `float`, `double`, or `long double`).
 
     Added in version 0.3.9.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> expit(0.0)
     0.5
@@ -46,4 +45,3 @@ scikitplot.cexperimental.\_cy\_cexperimental.expit(**x0**)[#](#scikitplot.cexper
     0.6224593312018546
 
     ```
-    Go BackOpen In Tab

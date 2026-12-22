@@ -1,6 +1,6 @@
-# bayesian\_info\_criterion\_lsq[#](#bayesian-info-criterion-lsq "Link to this heading")
+# bayesian\_info\_criterion\_lsq
 
-scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(**ssr**, **n\_params**, **n\_samples**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/info_theory.py#L128)[#](#scikitplot.cexternals._astropy.stats.bayesian_info_criterion_lsq "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L128)
 :   Computes the Bayesian Information Criterion (BIC) assuming that the
     observations come from a Gaussian distribution.
 
@@ -16,28 +16,28 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(**ssr**, **
     estimated using the least squares statistic. See [[1]](#rc3c9a32b9547-1) and [[2]](#rc3c9a32b9547-2).
 
     Parameters:
-    :   ****ssr****float
+    :   **ssr**float
         :   Sum of squared residuals (SSR) between model and data.
 
-        ****n\_params****int
+        **n\_params**int
         :   Number of free parameters of the model, i.e., dimension of the
             parameter space.
 
-        ****n\_samples****int
+        **n\_samples**int
         :   Number of observations.
 
     Returns:
-    :   ****bic****float
+    :   **bic**float
 
     Parameters:
-    :   * ****ssr**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****n\_params**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****n\_samples**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **ssr** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **n\_params** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **n\_samples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -54,9 +54,7 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(**ssr**, **
     Astropy Models and Fitting
     <<https://docs.astropy.org/en/stable/modeling>>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Consider the simple 1-D fitting example presented in the Astropy
     modeling webpage [[3]](#rc3c9a32b9547-3). There, two models (Box and Gaussian) were fitted to
@@ -98,5 +96,3 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(**ssr**, **
     Hence, there is a very strong evidence that the Gaussian model has a
     significantly better representation of the data than the Box model. This
     is, obviously, expected since the true model is Gaussian.
-
-    Go BackOpen In Tab

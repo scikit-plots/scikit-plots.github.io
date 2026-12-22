@@ -1,10 +1,8 @@
-# getEffectiveLevel[#](#geteffectivelevel "Link to this heading")
+# getEffectiveLevel
 
-scikitplot.logging.getEffectiveLevel()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1357)[#](#scikitplot.logging.getEffectiveLevel "Link to this definition")
+scikitplot.logging.getEffectiveLevel()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1357)
 :   Return the effective level for the scikit-plots logger.
 
     Returns:
     :   int
         :   The effective log level.
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.logging.getEffectiveLevel.rst)[Show Source](../../_sources/modules/generated/scikitplot.logging.getEffectiveLevel.rst.txt)

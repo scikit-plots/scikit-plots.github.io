@@ -1,6 +1,6 @@
-# CustomNLPEnricher[#](#customnlpenricher "Link to this heading")
+# CustomNLPEnricher
 
-class scikitplot.corpus.CustomNLPEnricher(**config=None**, **\***, **custom\_config=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L644)[#](#scikitplot.corpus.CustomNLPEnricher "Link to this definition")
+class scikitplot.corpus.CustomNLPEnricher(*config=None*, *\**, *custom\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L644)
 :   `NLPEnricher` extended with
     fully-replaceable NLP backends.
 
@@ -10,16 +10,16 @@ class scikitplot.corpus.CustomNLPEnricher(**config=None**, **\***, **custom\_con
     any stage without a custom override.
 
     Parameters:
-    :   ****config****EnricherConfig or None, optional
+    :   **config**EnricherConfig or None, optional
         :   Standard enrichment configuration. `None` uses defaults.
 
-        ****custom\_config****CustomEnricherConfig or None, optional
+        **custom\_config**CustomEnricherConfig or None, optional
         :   Custom backend callables. `None` disables all custom overrides
             (equivalent to using plain `NLPEnricher`).
 
     Parameters:
-    :   * ****config**** (**Any** **|** **None**)
-        * ****custom\_config**** ([**CustomEnricherConfig**](scikitplot.corpus.CustomEnricherConfig.html#scikitplot.corpus.CustomEnricherConfig "scikitplot.corpus.CustomEnricherConfig") **|** **None**)
+    :   * **config** (*Any* *|* *None*)
+        * **custom\_config** ([*CustomEnricherConfig*](scikitplot.corpus.CustomEnricherConfig.html#scikitplot.corpus.CustomEnricherConfig "scikitplot.corpus.CustomEnricherConfig") *|* *None*)
 
     > **See also**
     > `scikitplot.corpus._enrichers.NLPEnricher`
@@ -28,13 +28,13 @@ class scikitplot.corpus.CustomNLPEnricher(**config=None**, **\***, **custom\_con
     [`CustomEnricherConfig`](scikitplot.corpus.CustomEnricherConfig.html#scikitplot.corpus.CustomEnricherConfig "scikitplot.corpus.CustomEnricherConfig")
     :   Custom backend callables configuration.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Drop-in replacement for
+    **User note:** Drop-in replacement for
     `NLPEnricher`.
     The same `enrich_documents()` interface is preserved.
 
-    ****Developer note:**** Delegation order per stage:
+    **Developer note:** Delegation order per stage:
 
     1. If `custom_config.<stage>` is set → call the custom callable.
     2. Otherwise → delegate to the wrapped `NLPEnricher` method.
@@ -42,9 +42,7 @@ class scikitplot.corpus.CustomNLPEnricher(**config=None**, **\***, **custom\_con
     This keeps the built-in lazy-loading cache (spaCy, NLTK, stemmer)
     intact for any stage that does not have a custom override.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Integrate a custom tokenizer (e.g. SentencePiece):
 
@@ -62,25 +60,24 @@ class scikitplot.corpus.CustomNLPEnricher(**config=None**, **\***, **custom\_con
     docs = enricher.enrich_documents(corpus_docs)
 
     ```
-    Go BackOpen In Tab
 
-    enrich\_documents(**documents**, **\***, **overwrite=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_custom_hooks.py#L729)[#](#scikitplot.corpus.CustomNLPEnricher.enrich_documents "Link to this definition")
+    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L729)
     :   Enrich a batch of `CorpusDocument` instances using custom or
         built-in backends per stage.
 
         Parameters:
-        :   ****documents****Sequence[CorpusDocument]
+        :   **documents**Sequence[CorpusDocument]
             :   List of Corpus Document.
 
-            ****overwrite****bool, optional
+            **overwrite**bool, optional
             :   Overwrite.
 
         Returns:
         :   list[CorpusDocument]
 
         Parameters:
-        :   * ****documents**** (**Sequence****[****Any****]**)
-            * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **documents** (*Sequence**[**Any**]*)
+            * **overwrite** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]

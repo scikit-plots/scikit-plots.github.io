@@ -1,18 +1,18 @@
-# profile\_features[#](#profile-features "Link to this heading")
+# profile\_features
 
-scikitplot.feature\_selection.profile\_features(**X**, **policy=None**, **\***, **registry=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_schema.py#L1117)[#](#scikitplot.feature_selection.profile_features "Link to this definition")
+scikitplot.feature\_selection.profile\_features(*X*, *policy=None*, *\**, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1117)
 :   Fit a [`FeatureSchema`](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection.FeatureSchema") on training data.
 
     Parameters:
-    :   ****X****pandas.DataFrame
+    :   **X**pandas.DataFrame
         :   Training data with unique string column labels. Target and other
             non-feature columns may be included and are given their roles by the
             policy.
 
-        ****policy****FeaturePolicy, mapping, path or None, default=None
+        **policy**FeaturePolicy, mapping, path or None, default=None
         :   Policy, its config form, or a TOML/YAML/JSON file; None uses defaults.
 
-        ****registry****AssessmentRegistry or None, default=None
+        **registry**AssessmentRegistry or None, default=None
         :   Provider registry; the shared default when None.
 
     Returns:
@@ -28,28 +28,27 @@ scikitplot.feature\_selection.profile\_features(**X**, **policy=None**, **\***, 
             provider or invalid provider parameters.
 
     Parameters:
-    :   * ****X**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
-        * ****policy**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****registry**** ([**AssessmentRegistry**](scikitplot.feature_selection.AssessmentRegistry.html#scikitplot.feature_selection.AssessmentRegistry "scikitplot.feature_selection._assessments.AssessmentRegistry") **|** **None**)
+    :   * **X** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+        * **policy** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **registry** ([*AssessmentRegistry*](scikitplot.feature_selection.AssessmentRegistry.html#scikitplot.feature_selection.AssessmentRegistry "scikitplot.feature_selection._assessments.AssessmentRegistry") *|* *None*)
 
     Return type:
-    :   [**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
+    :   [*FeatureSchema*](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema")
 
     > **See also**
     > [`FeatureProfiler`](scikitplot.feature_selection.FeatureProfiler.html#scikitplot.feature_selection.FeatureProfiler "scikitplot.feature_selection.FeatureProfiler")
     :   The same inside a scikit-learn pipeline.
 
-    Notes
+    **Notes**
 
-    ****User note.**** Call it on the training split only. Profiling validation or
+    **User note.** Call it on the training split only. Profiling validation or
     test data separately can classify columns differently and leaks their
     statistics into preprocessing decisions; use
     [`FeatureSchema.audit`](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema.audit "scikitplot.feature_selection.FeatureSchema.audit") and
     [`ReferenceProfile`](scikitplot.feature_selection.ReferenceProfile.html#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection.ReferenceProfile") for later data.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import pandas as pd
     >>> from scikitplot.feature_selection import profile_features
@@ -59,9 +58,8 @@ scikitplot.feature\_selection.profile\_features(**X**, **policy=None**, **\***, 
     (True, True)
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_feature_profiling_and_lineage_thumb.png)
 

@@ -1,4 +1,4 @@
-# My tags: plot-type: decile[#](#my-tags-plot-type-decile "Link to this heading")
+# My tags: plot-type: decile
 
 With this tag
 

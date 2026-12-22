@@ -1,6 +1,6 @@
-# assert\_capability\_vocabulary\_matches\_corpus[#](#assert-capability-vocabulary-matches-corpus "Link to this heading")
+# assert\_capability\_vocabulary\_matches\_corpus
 
-scikitplot.mcp.assert\_capability\_vocabulary\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_capabilities.py#L134)[#](#scikitplot.mcp.assert_capability_vocabulary_matches_corpus "Link to this definition")
+scikitplot.mcp.assert\_capability\_vocabulary\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_capabilities.py#L134)
 :   Verify this module’s capability vocabulary still matches Corpus’s.
 
     Raises:
@@ -14,7 +14,7 @@ scikitplot.mcp.assert\_capability\_vocabulary\_matches\_corpus()[[source]](https
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
-    ****Developer-focused.**** Drift gate for the duplicated vocabulary. Called by
+    **Developer-focused.** Drift gate for the duplicated vocabulary. Called by
     the test suite whenever `scikitplot.corpus` is importable.

@@ -1,6 +1,6 @@
-# DEFAULT\_TEXT\_MODEL[#](#default-text-model "Link to this heading")
+# DEFAULT\_TEXT\_MODEL
 
-scikitplot.corpus.DEFAULT\_TEXT\_MODEL = 'all-MiniLM-L6-v2'[#](#scikitplot.corpus.DEFAULT_TEXT_MODEL "Link to this definition")
+scikitplot.corpus.DEFAULT\_TEXT\_MODEL = 'all-MiniLM-L6-v2'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

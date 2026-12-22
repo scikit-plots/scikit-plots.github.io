@@ -1,4 +1,4 @@
-# roles[#](#roles "Link to this heading")
+# roles
 
 Custom roles for the Matplotlib documentation.
 

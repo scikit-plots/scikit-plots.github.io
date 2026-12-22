@@ -1,4 +1,4 @@
-# Astropy (experimental)[#](#astropy-experimental "Link to this heading")
+# Astropy (experimental)
 
 This module contains some functions related to [`_astropy`](../../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals._astropy "scikitplot.cexternals._astropy") under [`stats`](../../../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats").
 

@@ -1,6 +1,6 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
-## Stable standard surface[#](#stable-standard-surface "Link to this heading")
+## Stable standard surface
 
 ```
 from scikitplot.impute import SimpleImputer
@@ -10,7 +10,7 @@ X_filled = imputer.fit_transform(X)
 
 ```
 
-## Experimental ANN surface[#](#experimental-ann-surface "Link to this heading")
+## Experimental ANN surface
 
 ```
 from scikitplot.experimental import enable_ann_imputer  # noqa: F401

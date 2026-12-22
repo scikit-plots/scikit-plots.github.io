@@ -1,27 +1,27 @@
-# NltkDetector[#](#nltkdetector "Link to this heading")
+# NltkDetector
 
-class scikitplot.cleanprompt.NltkDetector(**labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})**, **language='en'**, **kind\_prefix=''**, **priority=None**, **confidence=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_nltk.py#L133)[#](#scikitplot.cleanprompt.NltkDetector "Link to this definition")
+class scikitplot.cleanprompt.NltkDetector(*labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *language='en'*, *kind\_prefix=''*, *priority=None*, *confidence=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L133)
 :   Detect named entities with NLTK’s maximum-entropy chunker.
 
     Parameters:
-    :   ****labels****iterable of str, optional
+    :   **labels**iterable of str, optional
         :   Canonical labels to keep. `None` keeps every label reported.
             Defaults to
             `DEFAULT_ENTITY_LABELS`.
 
-        ****language****str, default=’en’
+        **language**str, default=’en’
         :   Language code. Anything but `"en"` raises, because the chunker is
             trained on English only.
 
-        ****kind\_prefix****str, default=’’
+        **kind\_prefix**str, default=’’
         :   Prepended to the canonical label to form the placeholder category.
 
-        ****priority****int, optional
+        **priority**int, optional
         :   Arbitration weight. Defaults to the engine’s declared priority, which
             is below the structural patterns so an address recognised by both is
             labelled `EMAIL` rather than `ORG`.
 
-        ****confidence****float, optional
+        **confidence**float, optional
         :   Reported confidence. Defaults to the engine’s declared value, which is
             lower than spaCy’s — a documented judgement about relative quality, not
             a calibrated probability.
@@ -32,34 +32,32 @@ class scikitplot.cleanprompt.NltkDetector(**labels=frozenset({'EVENT', 'FAC', 'G
             a language other than English was requested.
 
     Parameters:
-    :   * ****labels**** (**Iterable****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-        * ****language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kind\_prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****priority**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****confidence**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
+    :   * **labels** (*Iterable**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+        * **language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kind\_prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **priority** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **confidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> detector = NltkDetector()
     >>> detector.name
     'nltk'
 
     ```
-    Go BackOpen In Tab
 
-    confidence[#](#scikitplot.cleanprompt.NltkDetector.confidence "Link to this definition")
+    confidence
     :   !! processed by numpydoc !!
 
-    detect(**text**, **policy**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_nltk.py#L273)[#](#scikitplot.cleanprompt.NltkDetector.detect "Link to this definition")
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L273)
     :   Yield one span per accepted named entity.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The original text.
 
-            ****policy****RedactionPolicy
+            **policy**RedactionPolicy
             :   The active policy. Unused; present for protocol conformance.
 
         Yields:
@@ -75,37 +73,37 @@ class scikitplot.cleanprompt.NltkDetector(**labels=frozenset({'EVENT', 'FAC', 'G
             :   If NLTK raises while processing the text.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy"))
 
         Return type:
         :   Iterator[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt.Span")]
 
-    kind[#](#scikitplot.cleanprompt.NltkDetector.kind "Link to this definition")
+    kind
     :   !! processed by numpydoc !!
 
-    kind\_prefix[#](#scikitplot.cleanprompt.NltkDetector.kind_prefix "Link to this definition")
+    kind\_prefix
     :   !! processed by numpydoc !!
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_nltk.py#L193)[#](#scikitplot.cleanprompt.NltkDetector.kinds "Link to this definition")
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L193)
     :   Return the placeholder categories this detector can produce.
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    labels: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[#](#scikitplot.cleanprompt.NltkDetector.labels "Link to this definition")
+    labels: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   !! processed by numpydoc !!
 
-    language[#](#scikitplot.cleanprompt.NltkDetector.language "Link to this definition")
+    language
     :   !! processed by numpydoc !!
 
-    name[#](#scikitplot.cleanprompt.NltkDetector.name "Link to this definition")
+    name
     :   !! processed by numpydoc !!
 
-    priority[#](#scikitplot.cleanprompt.NltkDetector.priority "Link to this definition")
+    priority
     :   !! processed by numpydoc !!
 
-    reads\_view = False[#](#scikitplot.cleanprompt.NltkDetector.reads_view "Link to this definition")
+    reads\_view = False
     :   Whether [`detect`](#scikitplot.cleanprompt.NltkDetector.detect "scikitplot.cleanprompt.NltkDetector.detect") is a pure function of the text it is given, so
         that it may also read the detection view (`CP-098`) and have its spans
         mapped back onto the original. `False` by default: a detector bound to

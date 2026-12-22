@@ -1,10 +1,10 @@
-# Fluent configuration and policies[#](#fluent-configuration-and-policies "Link to this heading")
+# Fluent configuration and policies
 
 [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") is an immutable facade over [`CorpusPlan`](../../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan"). It is
 suitable for hand-written Python, configuration files and deterministic tuning
 grids.
 
-## Generate from a mapping[#](#generate-from-a-mapping "Link to this heading")
+## Generate from a mapping
 
 ```
 from scikitplot.corpus import FluentCorpus
@@ -28,7 +28,7 @@ tuned = base.with_overrides(chunker="paragraph", storage="memory")
 `configure()` refuses replacement by default. `with_overrides()` states the
 replacement intent explicitly.
 
-## Generate bounded variants[#](#generate-bounded-variants "Link to this heading")
+## Generate bounded variants
 
 Use [`FluentCorpus.iter_variants`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus.iter_variants "scikitplot.corpus.FluentCorpus.iter_variants") for a lazy, deterministic Cartesian
 tuning grid:
@@ -44,15 +44,15 @@ first = next(variants)
 ```
 
 [`FluentCorpus.variants`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus.variants "scikitplot.corpus.FluentCorpus.variants") is the convenience tuple wrapper when eager
-materialization is useful. Both APIs compute the ****entire grid size before the
-first plan is yielded**** and refuse a product larger than `max_variants`. This
+materialization is useful. Both APIs compute the **entire grid size before the
+first plan is yielded** and refuse a product larger than `max_variants`. This
 keeps the generator lazy without creating an unbounded configuration source.
 Domain ordering follows `CONFIG_DOMAINS` rather than keyword insertion order,
 so eager and lazy forms produce identical fingerprint order. Strings, bytes,
-mappings and non-iterable scalar fragments are treated as ****one choice****; lists,
+mappings and non-iterable scalar fragments are treated as **one choice**; lists,
 tuples and other iterables are explicit variant axes.
 
-## Explain and compare[#](#explain-and-compare "Link to this heading")
+## Explain and compare
 
 `explain()` returns fingerprints, configured domains, stages and validation
 records without constructing runtime components. `diff()` reports which
@@ -64,7 +64,7 @@ print(base.diff(tuned))
 
 ```
 
-## Policy layers are separate[#](#policy-layers-are-separate "Link to this heading")
+## Policy layers are separate
 
 Do not collapse all policy into one `strict` flag:
 
@@ -112,10 +112,10 @@ download_policy = DownloadPolicy.constrained()
 
 ```
 
-## Compose without collapsing policy dimensions[#](#compose-without-collapsing-policy-dimensions "Link to this heading")
+## Compose without collapsing policy dimensions
 
 When the same policy family is reused across readers, builders and runtimes,
-[`CorpusPolicyBundle`](../../modules/generated/scikitplot.corpus.CorpusPolicyBundle.html#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus.CorpusPolicyBundle") provides a typed convenience layer. It ****composes****
+[`CorpusPolicyBundle`](../../modules/generated/scikitplot.corpus.CorpusPolicyBundle.html#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus.CorpusPolicyBundle") provides a typed convenience layer. It **composes**
 the existing policies; it does not replace them with a second execution engine
 or a global `strict` switch.
 

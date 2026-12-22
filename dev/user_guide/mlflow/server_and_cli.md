@@ -1,4 +1,4 @@
-# Server and CLI[#](#server-and-cli "Link to this heading")
+# Server and CLI
 
 Use `get_mlflow_server_cli_caps` and `ensure_flags_supported` before
 constructing assumptions about an installed MLflow CLI. `build_server_args`

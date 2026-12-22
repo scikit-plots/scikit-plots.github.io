@@ -1,4 +1,4 @@
-# Architecture[#](#architecture "Link to this heading")
+# Architecture
 
 ```
 sources -> Corpus/index/retriever -> RetrievedChunk / RetrievalOutcome

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decile-plot-ks-statistic-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_ks\_statistic with examples[#](#plot-ks-statistic-with-examples "Link to this heading")
+# plot\_ks\_statistic with examples
 
 An example showing the [`plot_ks_statistic`](../../modules/generated/scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic "scikitplot.decile.kds.plot_ks_statistic") function
 with a scikit-learn classifier (e.g., [`LogisticRegression`](https://scikit-learn.org/dev/modules/generated/sklearn.linear_model.LogisticRegression.html#sklearn.linear_model.LogisticRegression "(in scikit-learn v1.11)")) instance.
@@ -55,7 +55,7 @@ ax = sp.kds.plot_ks_statistic(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [domain: statistics](../../_tags/domain-statistics.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 2.339 seconds)
+**Total running time of the script:** (0 minutes 2.339 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_ks_statistic_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_ks_statistic_script.ipynb)
 
@@ -65,7 +65,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_ks_statistic_script.zip`](../../_downloads/803d5d4a980db7f718cc7e610529c0c6/plot_ks_statistic_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lift_script_thumb.png)
 

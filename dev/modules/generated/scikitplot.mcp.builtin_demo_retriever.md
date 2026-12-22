@@ -1,9 +1,7 @@
-# builtin\_demo\_retriever[#](#builtin-demo-retriever "Link to this heading")
+# builtin\_demo\_retriever
 
-scikitplot.mcp.builtin\_demo\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_demo.py#L317)[#](#scikitplot.mcp.builtin_demo_retriever "Link to this definition")
+scikitplot.mcp.builtin\_demo\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_demo.py#L317)
 :   Return a tiny corpus that explains the sample’s own mechanism.
 
     Return type:
-    :   [**InMemoryBm25Retriever**](scikitplot.mcp.InMemoryBm25Retriever.html#scikitplot.mcp.InMemoryBm25Retriever "scikitplot.mcp._demo.InMemoryBm25Retriever")
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.mcp.builtin_demo_retriever.rst)[Show Source](../../_sources/modules/generated/scikitplot.mcp.builtin_demo_retriever.rst.txt)
+    :   [*InMemoryBm25Retriever*](scikitplot.mcp.InMemoryBm25Retriever.html#scikitplot.mcp.InMemoryBm25Retriever "scikitplot.mcp._demo.InMemoryBm25Retriever")

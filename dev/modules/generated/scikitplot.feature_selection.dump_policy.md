@@ -1,16 +1,16 @@
-# dump\_policy[#](#dump-policy "Link to this heading")
+# dump\_policy
 
-scikitplot.feature\_selection.dump\_policy(**policy**, **path**, **format=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_policy.py#L1115)[#](#scikitplot.feature_selection.dump_policy "Link to this definition")
+scikitplot.feature\_selection.dump\_policy(*policy*, *path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L1115)
 :   Write `policy` to `path` atomically, verified by reading it back.
 
     Parameters:
-    :   ****policy****FeaturePolicy
+    :   **policy**FeaturePolicy
         :   The policy to write.
 
-        ****path****str or os.PathLike
+        **path**str or os.PathLike
         :   Target file.
 
-        ****format****str or None, default=None
+        **format**str or None, default=None
         :   Explicit format, else derived from the suffix.
 
     Returns:
@@ -18,9 +18,9 @@ scikitplot.feature\_selection.dump\_policy(**policy**, **path**, **format=None**
         :   The written path.
 
     Parameters:
-    :   * ****policy**** ([**FeaturePolicy**](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy"))
-        * ****path**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **policy** ([*FeaturePolicy*](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection._policy.FeaturePolicy"))
+        * **path** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+    :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")

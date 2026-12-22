@@ -1,9 +1,9 @@
-# Logging[#](#logging "Link to this heading")
+# Logging
 
 `scikitplot.logging` wraps Python’s standard logging model with a Scikit-Plots package logger, Google-style formatting, verbosity helpers and rate-limited convenience functions.
 
 > **Important**
-> The current repository snapshot has several open compatibility findings in this submodule. Prefer the basic `get_logger` / `setLevel` / standard `debug`-`critical` path and read ****Known limits**** before depending on helper or environment behavior.
+> The current repository snapshot has several open compatibility findings in this submodule. Prefer the basic `get_logger` / `setLevel` / standard `debug`-`critical` path and read **Known limits** before depending on helper or environment behavior.
 Getting started
 
 Use the package logger and set verbosity without configuring duplicate handlers.
@@ -26,14 +26,14 @@ Current compatibility findings and safe workarounds.
 
 [Known limits and troubleshooting](known_limits_and_troubleshooting.html#logging-known-limits-and-troubleshooting)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Further reading[#](#further-reading "Link to this heading")
+## Further reading
 
 > **Note**
 > This module builds on Python’s standard [`logging`](https://docs.python.org/3/library/logging.html#module-logging "(in Python v3.15)") library.

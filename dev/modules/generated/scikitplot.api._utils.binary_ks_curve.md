@@ -1,6 +1,6 @@
-# binary\_ks\_curve[#](#binary-ks-curve "Link to this heading")
+# binary\_ks\_curve
 
-scikitplot.api.\_utils.binary\_ks\_curve(**y\_true**, **y\_probas**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/api/_utils/_helpers.py#L251)[#](#scikitplot.api._utils.binary_ks_curve "Link to this definition")
+scikitplot.api.\_utils.binary\_ks\_curve(*y\_true*, *y\_probas*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/_utils/_helpers.py#L251)
 :   Generate the data points necessary to plot the Kolmogorov-Smirnov (KS)
     curve for binary classification tasks.
 
@@ -10,42 +10,42 @@ scikitplot.api.\_utils.binary\_ks\_curve(**y\_true**, **y\_probas**)[[source]](h
     It is used to evaluate the discriminatory power of a binary classifier.
 
     Parameters:
-    :   ****y\_true****array-like of shape (n\_samples,)
+    :   **y\_true**array-like of shape (n\_samples,)
         :   True binary labels of the data. This array should contain exactly
             two unique classes representing a binary classification problem.
             If more than two classes are present, the function will raise a
             `ValueError`.
 
-        ****y\_probas****array-like of shape (n\_samples,)
+        **y\_probas**array-like of shape (n\_samples,)
         :   Probability predictions for the positive class.
             This array should contain continuous values representing
             the predicted probability of the positive class.
 
     Returns:
-    :   ****thresholds****numpy.ndarray of shape (n\_thresholds,)
+    :   **thresholds**numpy.ndarray of shape (n\_thresholds,)
         :   An array containing the threshold (X-axis) values
             used for plotting the KS curve. These thresholds
             range from the minimum to the maximum predicted probabilities.
 
-        ****pct1****numpy.ndarray of shape (n\_thresholds,)
+        **pct1**numpy.ndarray of shape (n\_thresholds,)
         :   An array containing the cumulative (Y-axis) percentage of samples
             for the positive class up to each threshold value.
 
-        ****pct2****numpy.ndarray of shape (n\_thresholds,)
+        **pct2**numpy.ndarray of shape (n\_thresholds,)
         :   An array containing the cumulative (Y-axis) percentage of samples
             for the negative class up to each threshold value.
 
-        ****ks\_statistic****float
+        **ks\_statistic**float
         :   The KS Statistic, which is the maximum vertical distance
             between the cumulative distribution functions
             of the positive and negative classes.
 
-        ****max\_distance\_at****float
+        **max\_distance\_at**float
         :   The threshold (X-axis) value at which the maximum vertical distance
             between the two cumulative distribution functions
             (and hence the KS Statistic) is observed.
 
-        ****classes****numpy.ndarray of shape (2,)
+        **classes**numpy.ndarray of shape (2,)
         :   An array containing the labels of the two classes present in `y_true`.
 
     Raises:
@@ -54,21 +54,20 @@ scikitplot.api.\_utils.binary\_ks\_curve(**y\_true**, **y\_probas**)[[source]](h
               indicating that the problem is not binary.
             * If `y_probas` contains binary values instead of continuous probabilities.
 
-    Notes
+    **Notes**
 
-    * ****Binary Classification Only:**** This implementation is strictly for binary classification.
+    * **Binary Classification Only:** This implementation is strictly for binary classification.
       Multi-class problems are not supported and will result in a `ValueError`.
-    * ****Probability Scores:**** The `y_probas` array must contain continuous values representing probabilities.
+    * **Probability Scores:** The `y_probas` array must contain continuous values representing probabilities.
       Binary scores (0/1) are not appropriate for KS curve calculations.
-    * ****Performance:**** The function sorts the predicted probabilities for both classes, leading to a time
+    * **Performance:** The function sorts the predicted probabilities for both classes, leading to a time
       complexity of O(n log n) where `n` is the number of samples. Sorting could be a performance bottleneck
       for very large datasets.
-    * ****Handling Edge Cases:**** The function inserts thresholds of 0 and 1 if they are not already present to ensure
+    * **Handling Edge Cases:** The function inserts thresholds of 0 and 1 if they are not already present to ensure
       that the KS curve starts and ends at the boundaries of the predicted probability range.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.datasets import make_classification
     >>> from sklearn.linear_model import LogisticRegression
@@ -113,4 +112,3 @@ scikitplot.api.\_utils.binary\_ks\_curve(**y\_true**, **y\_probas**)[[source]](h
     ([`Source code`](../../_downloads/118af971a574ac4de1e71983a741f1ff/scikitplot-api-_utils-binary_ks_curve-1.py), [`png`](../../_downloads/3121fd519249a83e139112165fa1fabe/scikitplot-api-_utils-binary_ks_curve-1.png))
 
     ![Kolmogorov-Smirnov (KS) Statistic](../../_images/scikitplot-api-_utils-binary_ks_curve-1.png)
-    Go BackOpen In Tab

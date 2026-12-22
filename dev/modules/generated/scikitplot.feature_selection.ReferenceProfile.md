@@ -1,26 +1,25 @@
-# ReferenceProfile[#](#referenceprofile "Link to this heading")
+# ReferenceProfile
 
-class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<factory>**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L410)[#](#scikitplot.feature_selection.ReferenceProfile "Link to this definition")
+class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
 :   Frozen training distribution of every compared feature.
 
     Parameters:
-    :   ****features****tuple of FeatureReference
+    :   **features**tuple of FeatureReference
         :   One reference per feature.
 
-        ****policy****DriftPolicy
+        **policy**DriftPolicy
         :   Bucketing and judging settings.
 
     Parameters:
-    :   * ****features**** ([**tuple**](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")**[**[**FeatureReference**](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference")**,** **...****]**)
-        * ****policy**** ([**DriftPolicy**](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy"))
+    :   * **features** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*FeatureReference*](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference")*,* *...**]*)
+        * **policy** ([*DriftPolicy*](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy"))
 
     > **See also**
     > [`FeatureSchema.audit`](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema.audit "scikitplot.feature_selection.FeatureSchema.audit")
     :   Structural (column/dtype) comparison.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np, pandas as pd
     >>> from scikitplot.feature_selection import ReferenceProfile
@@ -36,13 +35,12 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
     {'x': 'drift', 'c': 'stable'}
 
     ```
-    Go BackOpen In Tab
 
-    drift(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L513)[#](#scikitplot.feature_selection.ReferenceProfile.drift "Link to this definition")
+    drift(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L513)
     :   Compare `X` with the reference, feature by feature.
 
         Parameters:
-        :   ****X****pandas.DataFrame
+        :   **X**pandas.DataFrame
             :   Current data.
 
         Returns:
@@ -55,16 +53,16 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
                 `type_changed`, `not_applicable`).
 
         Parameters:
-        :   ****X**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+        :   **X** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
 
         Return type:
-        :   [**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
+        :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    dumps(**format='json'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L653)[#](#scikitplot.feature_selection.ReferenceProfile.dumps "Link to this definition")
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L653)
     :   Serialise the reference (verified by reading it back).
 
         Parameters:
-        :   ****format****{“json”, “yaml”, “toml”}, default=”json”
+        :   **format**{“json”, “yaml”, “toml”}, default=”json”
             :   Format.
 
         Returns:
@@ -72,28 +70,28 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   The document.
 
         Parameters:
-        :   ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureReference](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L410)[#](#scikitplot.feature_selection.ReferenceProfile.features "Link to this definition")
+    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureReference](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
 
-    classmethod fit(**X**, **schema=None**, **\***, **policy=None**, **columns=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L445)[#](#scikitplot.feature_selection.ReferenceProfile.fit "Link to this definition")
+    classmethod fit(*X*, *schema=None*, *\**, *policy=None*, *columns=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L445)
     :   Freeze the reference buckets of `X`.
 
         Parameters:
-        :   ****X****pandas.DataFrame
+        :   **X**pandas.DataFrame
             :   Reference (training) data.
 
-            ****schema****FeatureSchema or None, default=None
+            **schema**FeatureSchema or None, default=None
             :   Kinds to use; profiled from `X` with `policy` when None.
 
-            ****policy****FeaturePolicy, mapping, path or None, default=None
+            **policy**FeaturePolicy, mapping, path or None, default=None
             :   Used to profile `X` when `schema` is None; its `drift`
                 section configures the reference.
 
-            ****columns****sequence of str or None, default=None
+            **columns**sequence of str or None, default=None
             :   Columns to compare; defaults to the `role="feature"` columns.
 
         Returns:
@@ -101,19 +99,19 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   The reference.
 
         Parameters:
-        :   * ****X**** ([**DataFrame**](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
-            * ****schema**** ([**FeatureSchema**](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema") **|** **None**)
-            * ****policy**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****columns**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
+        :   * **X** ([*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)"))
+            * **schema** ([*FeatureSchema*](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection._schema.FeatureSchema") *|* *None*)
+            * **policy** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **columns** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
 
         Return type:
-        :   [**ReferenceProfile**](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
+        :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod from\_dict(**data**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L609)[#](#scikitplot.feature_selection.ReferenceProfile.from_dict "Link to this definition")
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L609)
     :   Rebuild a reference from [`to_dict`](#scikitplot.feature_selection.ReferenceProfile.to_dict "scikitplot.feature_selection.ReferenceProfile.to_dict") output.
 
         Parameters:
-        :   ****data****mapping
+        :   **data**mapping
             :   Stored form.
 
         Returns:
@@ -125,19 +123,19 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   For another generation or artefact type.
 
         Parameters:
-        :   ****data**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   **data** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**ReferenceProfile**](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
+        :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod load(**path**, **format=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L715)[#](#scikitplot.feature_selection.ReferenceProfile.load "Link to this definition")
+    classmethod load(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L715)
     :   Read a reference written by [`save`](#scikitplot.feature_selection.ReferenceProfile.save "scikitplot.feature_selection.ReferenceProfile.save").
 
         Parameters:
-        :   ****path****str or os.PathLike
+        :   **path**str or os.PathLike
             :   Source file.
 
-            ****format****str or None, default=None
+            **format**str or None, default=None
             :   Explicit format.
 
         Returns:
@@ -145,20 +143,20 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   The reference.
 
         Parameters:
-        :   * ****path**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **path** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**ReferenceProfile**](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
+        :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod loads(**text**, **format='json'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L672)[#](#scikitplot.feature_selection.ReferenceProfile.loads "Link to this definition")
+    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L672)
     :   Parse a reference document.
 
         Parameters:
-        :   ****text****str
+        :   **text**str
             :   The document.
 
-            ****format****{“json”, “yaml”, “toml”}, default=”json”
+            **format**{“json”, “yaml”, “toml”}, default=”json”
             :   Format.
 
         Returns:
@@ -166,28 +164,28 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   The reference.
 
         Parameters:
-        :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [**ReferenceProfile**](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
+        :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    property names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.feature_selection.ReferenceProfile.names "Link to this definition")
+    property names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Compared feature names.
 
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    policy: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L410)[#](#scikitplot.feature_selection.ReferenceProfile.policy "Link to this definition")
+    policy: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
 
-    save(**path**, **format=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L695)[#](#scikitplot.feature_selection.ReferenceProfile.save "Link to this definition")
+    save(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L695)
     :   Write the reference atomically.
 
         Parameters:
-        :   ****path****str or os.PathLike
+        :   **path**str or os.PathLike
             :   Target file.
 
-            ****format****str or None, default=None
+            **format**str or None, default=None
             :   Explicit format.
 
         Returns:
@@ -195,19 +193,19 @@ class scikitplot.feature\_selection.ReferenceProfile(**features**, **policy=<fac
             :   The written path.
 
         Parameters:
-        :   * ****path**** (**Any**)
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **path** (*Any*)
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/feature_selection/_drift.py#L600)[#](#scikitplot.feature_selection.ReferenceProfile.to_dict "Link to this definition")
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L600)
     :   Return the persisted form.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_feature_profiling_and_lineage_thumb.png)
 

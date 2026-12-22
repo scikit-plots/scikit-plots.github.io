@@ -1,7 +1,7 @@
-# server\_runtime\_status[#](#server-runtime-status "Link to this heading")
+# server\_runtime\_status
 
-scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mcp/_capabilities.py#L295)[#](#scikitplot.mcp.server_runtime_status "Link to this definition")
-:   Report, ****without importing the MCP SDK****, whether the protocol server can
+scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_capabilities.py#L295)
+:   Report, **without importing the MCP SDK**, whether the protocol server can
     run in this interpreter — so callers can degrade gracefully to the SDK-free
     retrieval layer instead of catching an exception from [`create_server`](scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server").
 
@@ -13,23 +13,22 @@ scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plo
     :   dict
         :   Keys: `retrieval_available` (always `True` — the SDK-free retrieval
             core works everywhere), `server_available` (`True` only when the
-            Python floor ****and**** the SDK are both satisfied), `python_ok`,
+            Python floor **and** the SDK are both satisfied), `python_ok`,
             `python`, `sdk_present`, and `reason` (`None` when available, else
             a short machine-readable cause).
 
     Return type:
     :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [object](https://docs.python.org/3/builtins/functions.html#object "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
     Tier model: the retrieval contracts, result/provenance
-    models, native search APIs, and Corpus/Annoy adapters are ****Tier L**** (Python
-    3.8+). The MCP **protocol server** is ****Tier S**** (Python >= 3.10 with
+    models, native search APIs, and Corpus/Annoy adapters are **Tier L** (Python
+    3.8+). The MCP *protocol server* is **Tier S** (Python >= 3.10 with
     `mcp>=2.0.0,<3`). There is deliberately no ad-hoc JSON-RPC “MCP fallback”.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> status = server_runtime_status()
     >>> if status["server_available"]:
@@ -40,9 +39,8 @@ scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plo
     ...     )  # Tier-L: DocsRetriever, pydantic-free
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_mcp_corpus_annoy_hamlet_script_thumb.png)
 

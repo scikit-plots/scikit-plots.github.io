@@ -1,19 +1,19 @@
-# CutPolicy[#](#cutpolicy "Link to this heading")
+# CutPolicy
 
-class scikitplot.corpus.CutPolicy(**mode**, **threshold=None**, **min\_k=1**, **max\_k=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_cut.py#L79)[#](#scikitplot.corpus.CutPolicy "Link to this definition")
+class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L79)
 :   A rule for how many ranked hits to keep.
 
     Parameters:
-    :   ****mode****{“fixed”, “threshold”, “max\_gap”}
+    :   **mode**{“fixed”, “threshold”, “max\_gap”}
 
 
-        ****threshold****float or None, default=None
+        **threshold**float or None, default=None
         :   Required for `"threshold"`, in `[0, 1]`; refused otherwise.
 
-        ****min\_k****int, default=1
+        **min\_k**int, default=1
         :   Fewest hits kept (when there are that many).
 
-        ****max\_k****int or None, default=None
+        **max\_k**int or None, default=None
         :   Most hits kept; required for `"fixed"`.
 
     Raises:
@@ -23,14 +23,13 @@ class scikitplot.corpus.CutPolicy(**mode**, **threshold=None**, **min\_k=1**, **
             `"fixed"` without `max_k`.
 
     Parameters:
-    :   * ****mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****threshold**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****min\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****max\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
+    :   * **mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **threshold** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **min\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **max\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> CutPolicy("max_gap").cut([0.9, 0.85, 0.8, 0.3, 0.25]).k
     3
@@ -38,13 +37,12 @@ class scikitplot.corpus.CutPolicy(**mode**, **threshold=None**, **min\_k=1**, **
     2
 
     ```
-    Go BackOpen In Tab
 
-    apply(**hits**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_cut.py#L184)[#](#scikitplot.corpus.CutPolicy.apply "Link to this definition")
+    apply(*hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L184)
     :   Keep the hits this policy keeps, scored by their `score` attribute.
 
         Parameters:
-        :   ****hits****sequence
+        :   **hits**sequence
             :   Ranked hits with a `score` attribute (`RetrievalHit`).
 
         Returns:
@@ -52,16 +50,16 @@ class scikitplot.corpus.CutPolicy(**mode**, **threshold=None**, **min\_k=1**, **
             :   The first [`CutResult.k`](scikitplot.corpus.CutResult.html#scikitplot.corpus.CutResult.k "scikitplot.corpus.CutResult.k") hits.
 
         Parameters:
-        :   ****hits**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
+        :   **hits** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    cut(**scores**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_cut.py#L139)[#](#scikitplot.corpus.CutPolicy.cut "Link to this definition")
+    cut(*scores*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L139)
     :   Decide how many of `scores` (best first) to keep.
 
         Parameters:
-        :   ****scores****sequence of float
+        :   **scores**sequence of float
             :   Ranked scores, non-increasing and finite.
 
         Returns:
@@ -73,15 +71,15 @@ class scikitplot.corpus.CutPolicy(**mode**, **threshold=None**, **min\_k=1**, **
                 `"threshold"` – lie outside `[0, 1]`.
 
         Parameters:
-        :   ****scores**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")**]**)
+        :   **scores** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
 
         Return type:
-        :   [**CutResult**](scikitplot.corpus.CutResult.html#scikitplot.corpus.CutResult "scikitplot.corpus._cut.CutResult")
+        :   [*CutResult*](scikitplot.corpus.CutResult.html#scikitplot.corpus.CutResult "scikitplot.corpus._cut.CutResult")
 
-    max\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CutPolicy.max_k "Link to this definition")
+    max\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    min\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1[#](#scikitplot.corpus.CutPolicy.min_k "Link to this definition")
+    min\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1
 
-    mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_cut.py#L79)[#](#scikitplot.corpus.CutPolicy.mode "Link to this definition")
+    mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L79)
 
-    threshold: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.CutPolicy.threshold "Link to this definition")
+    threshold: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

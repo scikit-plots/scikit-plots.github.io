@@ -1,4 +1,4 @@
-# [License](#id5)[#](#license "Link to this heading")
+# [License](#id5)
 
 scikit-plots only uses BSD compatible code, and its license is based on
 the [PSF](https://docs.python.org/3/license.html) license. See the Open
@@ -7,7 +7,7 @@ licenses. Non-BSD compatible licenses (e.g., LGPL) are acceptable in
 scikit-plots toolkits. For a discussion of the motivations behind the
 licencing choice, see [Licenses for contributed code](../devel/guide_code_style_write.html#license-discussion).
 
-## [Copyright policy](#id6)[#](#copyright-policy "Link to this heading")
+## [Copyright policy](#id6)
 
 Reiichiro Nakano began scikit-plot around 2018. But,
 as has always been the case, scikit-plot is the work of many.
@@ -31,9 +31,10 @@ The scikit-plots Development Team is the set of all contributors to the
 scikit-plots project. A full list can be obtained from the git version
 control logs.
 
-## [License agreement](#id7)[#](#license-agreement "Link to this heading")
+## [License agreement](#id7)
 
-License agreement for scikit-plots versions 0.3.7 and later[#](#license-agreement-for-scikit-plots-versions-0.3.7-and-later "Link to this dropdown")
+**License agreement for scikit-plots versions 0.3.7 and later**
+
 ```
 BSD 3-Clause License
 
@@ -68,11 +69,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-## [Bundled software](#id8)[#](#bundled-software "Link to this heading")
+## [Bundled software](#id8)
 
-### Bundled Licenses[#](#bundled-licenses "Link to this heading")
+### Bundled Licenses
 
-scikit-plot[#](#scikit-plot "Link to this dropdown")
+**scikit-plot**
+
 ```
 MIT License
 
@@ -98,7 +100,8 @@ SOFTWARE.
 
 ```
 
-annoy[#](#annoy "Link to this dropdown")
+**annoy**
+
 ```
 
                                  Apache License
@@ -305,7 +308,8 @@ annoy[#](#annoy "Link to this dropdown")
 
 ```
 
-array-api-compat[#](#array-api-compat "Link to this dropdown")
+**array-api-compat**
+
 ```
 MIT License
 
@@ -331,7 +335,8 @@ SOFTWARE.
 
 ```
 
-array-api-extra[#](#array-api-extra "Link to this dropdown")
+**array-api-extra**
+
 ```
 MIT License
 
@@ -357,7 +362,8 @@ SOFTWARE.
 
 ```
 
-astropy[#](#astropy "Link to this dropdown")
+**astropy**
+
 ```
 Copyright (c) 2011-2024, Astropy Developers
 
@@ -388,7 +394,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-kds[#](#kds "Link to this dropdown")
+**kds**
+
 ```
 MIT License
 
@@ -414,7 +421,8 @@ SOFTWARE.
 
 ```
 
-matplotlib[#](#matplotlib "Link to this dropdown")
+**matplotlib**
+
 ```
 License agreement for matplotlib versions 1.3.0 and later
 =========================================================
@@ -518,7 +526,8 @@ Agreement.
 
 ```
 
-modelplotpy[#](#modelplotpy "Link to this dropdown")
+**modelplotpy**
+
 ```
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
@@ -1197,7 +1206,8 @@ Public License instead of this License.  But first, please read
 
 ```
 
-mpl-probscale[#](#mpl-probscale "Link to this dropdown")
+**mpl-probscale**
+
 ```
 Copyright (c) 2015, Paul Hobson
 All rights reserved.
@@ -1229,7 +1239,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-NumCpp[#](#numcpp "Link to this dropdown")
+**NumCpp**
+
 ```
 MIT License
 
@@ -1255,7 +1266,8 @@ SOFTWARE.
 
 ```
 
-scikit-learn[#](#scikit-learn "Link to this dropdown")
+**scikit-learn**
+
 ```
 BSD 3-Clause License
 
@@ -1289,7 +1301,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-scipy[#](#scipy "Link to this dropdown")
+**scipy**
+
 ```
 Copyright (c) 2001-2002 Enthought, Inc.  2003-2019, SciPy Developers.
 All rights reserved.
@@ -1324,7 +1337,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-seaborn[#](#seaborn "Link to this dropdown")
+**seaborn**
+
 ```
 Copyright (c) 2012-2023, Michael L. Waskom
 All rights reserved.
@@ -1356,7 +1370,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-tweedie[#](#tweedie "Link to this dropdown")
+**tweedie**
+
 ```
 Copyright (C) 2017, tweedie developers
 All rights reserved.
@@ -1386,7 +1401,8 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-visualkeras[#](#visualkeras "Link to this dropdown")
+**visualkeras**
+
 ```
 MIT License
 
@@ -1412,13 +1428,14 @@ SOFTWARE.
 
 ```
 
-## [Third Party](#id9)[#](#third-party "Link to this heading")
+## [Third Party](#id9)
 
-### Third Party Licenses[#](#third-party-licenses "Link to this heading")
+### Third Party Licenses
 
-miscellaneous[#](#miscellaneous "Link to this dropdown")
+**miscellaneous**
 
-appdirs[#](#appdirs "Link to this dropdown")
+**appdirs**
+
 ```
 Copyright (c) 2005-2010 ActiveState Software Inc.
 Copyright (c) 2013 Eddy Petrișor
@@ -1454,7 +1471,8 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ```
 
-husl[#](#husl "Link to this dropdown")
+**husl**
+
 ```
 Copyright (C) 2012 Alexei Boronine
 
@@ -1478,7 +1496,8 @@ SOFTWARE.
 
 ```
 
-numpydoc[#](#numpydoc "Link to this dropdown")
+**numpydoc**
+
 ```
 Copyright (C) 2008 Stefan van der Walt <stefan@mentat.za.net>, Pauli Virtanen <pav@iki.fi>
 
@@ -1507,7 +1526,8 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ```
 
-packaging[#](#packaging "Link to this dropdown")
+**packaging**
+
 ```
 Copyright (c) Donald Stufft and individual contributors.
 All rights reserved.

@@ -1,10 +1,10 @@
-# cache\_stats[#](#cache-stats "Link to this heading")
+# cache\_stats
 
-scikitplot.cython.cache\_stats(**cache\_dir=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_gc.py#L77)[#](#scikitplot.cython.cache_stats "Link to this definition")
+scikitplot.cython.cache\_stats(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_gc.py#L77)
 :   Compute cache statistics.
 
     Parameters:
-    :   ****cache\_dir****str or pathlib.Path or None, default=None
+    :   **cache\_dir**str or pathlib.Path or None, default=None
         :   Cache root. If None, uses the default cache location.
 
     Returns:
@@ -12,12 +12,12 @@ scikitplot.cython.cache\_stats(**cache\_dir=None**)[[source]](https://github.com
         :   Cache statistics snapshot.
 
     Parameters:
-    :   ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**CacheStats**](scikitplot.cython.CacheStats.html#scikitplot.cython.CacheStats "scikitplot.cython._result.CacheStats")
+    :   [*CacheStats*](scikitplot.cython.CacheStats.html#scikitplot.cython.CacheStats "scikitplot.cython._result.CacheStats")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

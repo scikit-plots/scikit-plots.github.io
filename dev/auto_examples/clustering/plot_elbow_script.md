@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-clustering-plot-elbow-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_elbow with examples[#](#plot-elbow-with-examples "Link to this heading")
+# plot\_elbow with examples
 
 An example showing the [`plot_elbow`](../../modules/generated/scikitplot.api.estimators.plot_elbow.html#scikitplot.api.estimators.plot_elbow "scikitplot.api.estimators.plot_elbow") function
 used by a scikit-learn clusterer.
@@ -13,7 +13,7 @@ used by a scikit-learn clusterer.
 
 ```
 
-## Load the dataset[#](#load-the-dataset "Link to this heading")
+## Load the dataset
 
 We will start by loading the `iris` dataset.
 
@@ -35,7 +35,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -44,7 +44,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.5, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 Create an instance of the LogisticRegression
 
@@ -53,7 +53,7 @@ model = KMeans(n_clusters=4, random_state=1)
 
 ```
 
-## Visualize the results[#](#visualize-the-results "Link to this heading")
+## Visualize the results
 
 Plot!
 
@@ -74,7 +74,7 @@ ax = sp.estimators.plot_elbow(
 
 Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: WSS (within-cluster sum of squares)](../../_tags/plot-type-wss-within-cluster-sum-of-squares.html) [plot-type: Inertia (sum of squared distances)](../../_tags/plot-type-inertia-sum-of-squared-distances.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.527 seconds)
+**Total running time of the script:** (0 minutes 0.527 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo4.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/clustering/plot_elbow_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo4.svg)](../../lite/lab/index.html?path=auto_examples/clustering/plot_elbow_script.ipynb)
 
@@ -84,7 +84,7 @@ Tags: [model-type: clustering](../../_tags/model-type-clustering.html) [model-wo
 
 [`Download zipped: plot_elbow_script.zip`](../../_downloads/6381054f2ec8424dfb6061042bf96a3d/plot_elbow_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_silhouette_script_thumb.png)
 

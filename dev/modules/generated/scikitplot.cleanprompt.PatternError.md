@@ -1,18 +1,18 @@
-# PatternError[#](#patternerror "Link to this heading")
+# PatternError
 
-exception scikitplot.cleanprompt.PatternError(**message**, **name=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L62)[#](#scikitplot.cleanprompt.PatternError "Link to this definition")
+exception scikitplot.cleanprompt.PatternError(*message*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L62)
 :   A detection pattern is uncompilable or structurally unsafe.
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   Human-readable description.
 
-        ****name****str, optional
+        **name**str, optional
         :   Name of the offending pattern, when known.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None
@@ -21,8 +21,8 @@ exception scikitplot.cleanprompt.PatternError(**message**, **name=None**)[[sourc
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   None

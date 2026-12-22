@@ -1,13 +1,13 @@
-# normalize\_answer[#](#normalize-answer "Link to this heading")
+# normalize\_answer
 
-scikitplot.corpus.normalize\_answer(**text**, **\***, **mode='squad'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metrics/_text.py#L82)[#](#scikitplot.corpus.normalize_answer "Link to this definition")
+scikitplot.corpus.normalize\_answer(*text*, *\**, *mode='squad'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L82)
 :   Normalise an answer string for comparison.
 
     Parameters:
-    :   ****text****str
+    :   **text**str
         :   Answer text.
 
-        ****mode****{“squad”, “basic”, None}, default=”squad”
+        **mode**{“squad”, “basic”, None}, default=”squad”
         :   See the module documentation.
 
     Returns:
@@ -21,15 +21,14 @@ scikitplot.corpus.normalize\_answer(**text**, **\***, **mode='squad'**)[[source]
         :   For an unknown `mode`.
 
     Parameters:
-    :   * ****text**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> normalize_answer("The  Eiffel Tower!")
     'eiffel tower'
@@ -37,4 +36,3 @@ scikitplot.corpus.normalize\_answer(**text**, **\***, **mode='squad'**)[[source]
     'strasse'
 
     ```
-    Go BackOpen In Tab

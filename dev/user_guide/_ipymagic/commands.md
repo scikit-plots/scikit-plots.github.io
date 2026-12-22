@@ -1,4 +1,4 @@
-# Commands in a notebook[#](#commands-in-a-notebook "Link to this heading")
+# Commands in a notebook
 
 `%scikitplot` is the command line in a cell: the same commands, options,
 output and exit status as `scikitplot` in a terminal.
@@ -23,7 +23,7 @@ r.data["python"]["version"]
 `{name}` and `$name` insert Python values, as in every IPython magic;
 quote them when they may contain spaces (`"{path}"`).
 
-## Cell input[#](#cell-input "Link to this heading")
+## Cell input
 
 With two percent signs the cell is the command’s standard input, for
 commands that read it, such as `cleanprompt`:
@@ -34,7 +34,7 @@ Please email alice@example.com about the invoice.
 
 ```
 
-## Where a command runs[#](#where-a-command-runs "Link to this heading")
+## Where a command runs
 
 | Command | Runs |
 | --- | --- |
@@ -48,7 +48,7 @@ that started its own session is out of reach and keeps running. The result
 keeps the first MiB of each output stream (`result.truncated` says when it
 kept less); what was shown while the command ran is shown in full.
 
-## Mistakes and errors[#](#mistakes-and-errors "Link to this heading")
+## Mistakes and errors
 
 A word that is not a command is refused, with the closest names; nothing
 is guessed:

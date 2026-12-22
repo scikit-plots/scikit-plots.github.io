@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-rank-bm25-plot-rank-bm25-recipes-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Compare the Three Rank-BM25 Scoring Recipes[#](#compare-the-three-rank-bm25-scoring-recipes "Link to this heading")
+# Compare the Three Rank-BM25 Scoring Recipes
 
 Scikit-Plots exposes three concrete BM25 recipes: [`BM25Okapi`](../../modules/generated/scikitplot.rank_bm25.BM25Okapi.html#scikitplot.rank_bm25.BM25Okapi "scikitplot.rank_bm25.BM25Okapi"),
 [`BM25L`](../../modules/generated/scikitplot.rank_bm25.BM25L.html#scikitplot.rank_bm25.BM25L "scikitplot.rank_bm25.BM25L"), and [`BM25Plus`](../../modules/generated/scikitplot.rank_bm25.BM25Plus.html#scikitplot.rank_bm25.BM25Plus "scikitplot.rank_bm25.BM25Plus"). This example runs one corpus and query
@@ -19,7 +19,7 @@ from scikitplot.rank_bm25 import BM25L, BM25Okapi, BM25Plus
 
 ```
 
-## 1. One corpus, one analysis policy[#](#one-corpus-one-analysis-policy "Link to this heading")
+## 1. One corpus, one analysis policy
 
 Keep the corpus and query fixed so that the scoring recipe is the only thing
 changing.
@@ -43,7 +43,7 @@ query = analyze("python plotting")
 
 ```
 
-## 2. Construct each public recipe[#](#construct-each-public-recipe "Link to this heading")
+## 2. Construct each public recipe
 
 The defaults are intentionally left intact. `recipe.identifier` records a
 named/versioned formula choice instead of asking callers to infer semantics
@@ -82,7 +82,7 @@ BM25Plus
 
 ```
 
-## 3. Compare rankings, not score units[#](#compare-rankings-not-score-units "Link to this heading")
+## 3. Compare rankings, not score units
 
 Each formula is free to produce a different numeric scale. A robust
 comparison records the ordering and evaluates it against your retrieval task
@@ -118,9 +118,9 @@ presenting one parameter choice as universally optimal.
 
 Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: compare](../../_tags/purpose-compare.html)
 
-****Total running time of the script:**** (0 minutes 0.004 seconds)
+**Total running time of the script:** (0 minutes 0.004 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo21.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_recipes_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo21.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_recipes_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo22.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_recipes_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo22.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_recipes_script.ipynb)
 
 [`Download Jupyter notebook: plot_rank_bm25_recipes_script.ipynb`](../../_downloads/2b15b18bde602319ca3897ec9e848ef1/plot_rank_bm25_recipes_script.ipynb)
 
@@ -128,7 +128,7 @@ Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [pl
 
 [`Download zipped: plot_rank_bm25_recipes_script.zip`](../../_downloads/81ad26289432290e944b9df040173d79/plot_rank_bm25_recipes_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_rank_bm25_quickstart_script_thumb.png)
 

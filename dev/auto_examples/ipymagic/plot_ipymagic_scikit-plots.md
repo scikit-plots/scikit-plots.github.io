@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-ipymagic-plot-ipymagic-scikit-plots-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Run scikit-plots Commands from a Notebook[#](#run-scikit-plots-commands-from-a-notebook "Link to this heading")
+# Run scikit-plots Commands from a Notebook
 
 `%scikitplot` runs any `scikitplot` command inside a notebook and returns
 a [`CommandResult`](../../modules/generated/scikitplot._ipymagic.CommandResult.html#scikitplot._ipymagic.CommandResult "scikitplot._ipymagic.CommandResult") you can keep, test and pass on. This example walks
@@ -25,7 +25,7 @@ calls, so this page also runs as a plain script.
 
 ```
 
-## Load the extension[#](#load-the-extension "Link to this heading")
+## Load the extension
 
 In a notebook, once per session (`%reload_ext` after an upgrade):
 
@@ -57,7 +57,7 @@ if _shell is not None:
 
 ```
 
-## Run a command and keep the result[#](#run-a-command-and-keep-the-result "Link to this heading")
+## Run a command and keep the result
 
 ```
 %scikitplot info
@@ -87,7 +87,7 @@ exit code: 0 | ok: True | ran: in-process
 
 ```
 
-## Ask for JSON, get data[#](#ask-for-json-get-data "Link to this heading")
+## Ask for JSON, get data
 
 ```
 r = %scikitplot info --format json
@@ -124,7 +124,7 @@ print(json.dumps({k: record[k] for k in ("argv", "command", "mode", "exit_code")
 
 ```
 
-## A typo is refused, never guessed[#](#a-typo-is-refused-never-guessed "Link to this heading")
+## A typo is refused, never guessed
 
 ```
 %scikitplot evn plan
@@ -165,7 +165,7 @@ clean-prompt       -> Route(command='cleanprompt', delegated=True)
 
 ```
 
-## A failing command returns, unless you ask it to raise[#](#a-failing-command-returns-unless-you-ask-it-to-raise "Link to this heading")
+## A failing command returns, unless you ask it to raise
 
 An unknown option is the CLI’s own usage error (exit status 2). By default
 the magic shows the message and returns the result, so one cell does not
@@ -184,7 +184,7 @@ scikitplot: error: unrecognized arguments: --no-such-option
 
 ```
 
-## Session settings[#](#session-settings "Link to this heading")
+## Session settings
 
 ```
 %scikitplot_config raise_on_error=true timeout=600
@@ -227,7 +227,7 @@ exit code kept on the exception: 2
 
 ```
 
-## Tab completion[#](#tab-completion "Link to this heading")
+## Tab completion
 
 `%scikitplot <TAB>` completes command names, then a native command’s
 options and fixed values. [`complete`](../../modules/generated/scikitplot._ipymagic.complete.html#scikitplot._ipymagic.complete "scikitplot._ipymagic.complete") is what the notebook calls:
@@ -252,7 +252,7 @@ command sees them: `name = "analysis"` then
 
 Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html)
 
-****Total running time of the script:**** (0 minutes 0.029 seconds)
+**Total running time of the script:** (0 minutes 0.029 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo12.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/ipymagic/plot_ipymagic_scikit-plots.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo12.svg)](../../lite/lab/index.html?path=auto_examples/ipymagic/plot_ipymagic_scikit-plots.ipynb)
 
@@ -262,7 +262,7 @@ Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [plot
 
 [`Download zipped: plot_ipymagic_scikit-plots.zip`](../../_downloads/3c35c75600ea4f149697baab2b251696/plot_ipymagic_scikit-plots.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_cleanprompt_thumb.png)
 

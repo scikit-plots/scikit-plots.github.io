@@ -1,6 +1,6 @@
-# LOGGER\_NAME[#](#logger-name "Link to this heading")
+# LOGGER\_NAME
 
-scikitplot.cleanprompt.LOGGER\_NAME = 'scikitplot.cleanprompt'[#](#scikitplot.cleanprompt.LOGGER_NAME "Link to this definition")
+scikitplot.cleanprompt.LOGGER\_NAME = 'scikitplot.cleanprompt'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

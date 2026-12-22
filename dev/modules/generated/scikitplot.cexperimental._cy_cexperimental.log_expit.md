@@ -1,6 +1,6 @@
-# log\_expit[#](#log-expit "Link to this heading")
+# log\_expit
 
-scikitplot.cexperimental.\_cy\_cexperimental.log\_expit(**x0**)[#](#scikitplot.cexperimental._cy_cexperimental.log_expit "Link to this definition")
+scikitplot.cexperimental.\_cy\_cexperimental.log\_expit(*x0*)
 :   Compute the natural logarithm of the sigmoid (expit) of a scalar input.
 
     The function is defined as:
@@ -11,7 +11,7 @@ scikitplot.cexperimental.\_cy\_cexperimental.log\_expit(**x0**)[#](#scikitplot.c
     or in numerically stable implementations of logistic functions.
 
     Parameters:
-    :   ****x0****dfg\_number\_t
+    :   **x0**dfg\_number\_t
         :   Scalar input value. Can be of type `float`, `double`, or `long double`.
 
     Returns:
@@ -25,19 +25,17 @@ scikitplot.cexperimental.\_cy\_cexperimental.log\_expit(**x0**)[#](#scikitplot.c
     [`logit`](scikitplot.cexperimental._cy_cexperimental.logit.html#scikitplot.cexperimental._cy_cexperimental.logit "scikitplot.cexperimental._cy_cexperimental.logit")
     :   The inverse sigmoid (log-odds) function.
 
-    Notes
+    **Notes**
 
     This is a Cython-accelerated implementation using `dfg_number_t`
     as the floating-point type.
 
     Added in version 0.3.9.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> log_expit(0.5)
     -0.4740769841801067
 
     ```
-    Go BackOpen In Tab

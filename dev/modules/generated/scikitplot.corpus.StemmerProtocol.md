@@ -1,11 +1,10 @@
-# StemmerProtocol[#](#stemmerprotocol "Link to this heading")
+# StemmerProtocol
 
-class scikitplot.corpus.StemmerProtocol(**\*args**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L285)[#](#scikitplot.corpus.StemmerProtocol "Link to this definition")
+class scikitplot.corpus.StemmerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L285)
 :   Structural protocol for word stemmers.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> class MyStemmer:
     ...     def stem(self, word: str) -> str:
@@ -14,13 +13,12 @@ class scikitplot.corpus.StemmerProtocol(**\*args**, **\*\*kwargs**)[[source]](ht
     True
 
     ```
-    Go BackOpen In Tab
 
-    stem(**word**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L298)[#](#scikitplot.corpus.StemmerProtocol.stem "Link to this definition")
-    :   Return the stem of **word**.
+    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L298)
+    :   Return the stem of *word*.
 
         Parameters:
-        :   ****word****str
+        :   **word**str
             :   Input word.
 
         Returns:
@@ -28,7 +26,7 @@ class scikitplot.corpus.StemmerProtocol(**\*args**, **\*\*kwargs**)[[source]](ht
             :   Stemmed form.
 
         Parameters:
-        :   ****word**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **word** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")

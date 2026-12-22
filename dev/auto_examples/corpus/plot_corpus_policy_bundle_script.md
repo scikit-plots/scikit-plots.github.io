@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-policy-bundle-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Compose Corpus policies without hiding boundaries[#](#compose-corpus-policies-without-hiding-boundaries "Link to this heading")
+# Compose Corpus policies without hiding boundaries
 
 This example keeps the four policy dimensions separate while using
 [`CorpusPolicyBundle`](../../modules/generated/scikitplot.corpus.CorpusPolicyBundle.html#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus.CorpusPolicyBundle") as a reusable configuration
@@ -144,7 +144,7 @@ Policy bundle example completed without network/model side effects.
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.006 seconds)
+**Total running time of the script:** (0 minutes 0.006 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_policy_bundle_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_policy_bundle_script.ipynb)
 
@@ -154,7 +154,7 @@ Policy bundle example completed without network/model side effects.
 
 [`Download zipped: plot_corpus_policy_bundle_script.zip`](../../_downloads/a40c6d67f28db58e5e4b5c357b53d5a6/plot_corpus_policy_bundle_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_backend_policy_script_thumb.png)
 

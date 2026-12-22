@@ -1,67 +1,67 @@
-# probplot[#](#probplot "Link to this heading")
+# probplot
 
-scikitplot.externals.\_probscale.probplot(**data**, **ax=None**, **plottype='prob'**, **dist=None**, **probax='x'**, **problabel=None**, **datascale='linear'**, **datalabel=None**, **bestfit=False**, **return\_best\_fit\_results=False**, **estimate\_ci=False**, **ci\_kws=None**, **pp\_kws=None**, **scatter\_kws=None**, **line\_kws=None**, **\*\*fgkwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/externals/_probscale/viz.py#L13)[#](#scikitplot.externals._probscale.probplot "Link to this definition")
+scikitplot.externals.\_probscale.probplot(*data*, *ax=None*, *plottype='prob'*, *dist=None*, *probax='x'*, *problabel=None*, *datascale='linear'*, *datalabel=None*, *bestfit=False*, *return\_best\_fit\_results=False*, *estimate\_ci=False*, *ci\_kws=None*, *pp\_kws=None*, *scatter\_kws=None*, *line\_kws=None*, *\*\*fgkwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/viz.py#L13)
 :   Probability, percentile, and quantile plots.
 
     Parameters:
-    :   ****data****array-like
+    :   **data**array-like
         :   1-dimensional data to be plotted
 
-        ****ax****matplotlib axes, optional
+        **ax**matplotlib axes, optional
         :   The Axes on which to plot. If one is not provided, a new Axes
             will be created.
 
-        ****plottype****string (default = ‘prob’)
+        **plottype**string (default = ‘prob’)
         :   Type of plot to be created. Options are:
 
             > * ‘prob’: probability plot
             > * ‘pp’: percentile plot
             > * ‘qq’: quantile plot
 
-        ****dist****scipy distribution, optional
+        **dist**scipy distribution, optional
         :   A distribution to compute the scale’s tick positions. If not
             specified, a standard normal distribution will be used.
 
-        ****probax****string, optional (default = ‘x’)
+        **probax**string, optional (default = ‘x’)
         :   The axis (‘x’ or ‘y’) that will serve as the probability (or
             quantile) axis.
 
-        ****problabel, datalabel****string, optional
+        **problabel, datalabel**string, optional
         :   Axis labels for the probability/quantile and data axes
             respectively.
 
-        ****datascale****string, optional (default = ‘log’)
+        **datascale**string, optional (default = ‘log’)
         :   Scale for the other axis that is not the probability (or
             quantile) axis.
 
-        ****bestfit****bool, optional (default is False)
+        **bestfit**bool, optional (default is False)
         :   Specifies whether a best-fit line should be added to the plot.
 
-        ****return\_best\_fit\_results****bool (default is False)
+        **return\_best\_fit\_results**bool (default is False)
         :   If True a dictionary of results of is returned along with the
             figure.
 
-        ****estimate\_ci****bool, optional (False)
+        **estimate\_ci**bool, optional (False)
         :   Estimate and draw a confidence band around the best-fit line
             using a percentile bootstrap.
 
-        ****ci\_kws****dict, optional
+        **ci\_kws**dict, optional
         :   Dictionary of keyword arguments passed directly to
             `viz.fit_line` when computing the best-fit line.
 
-        ****pp\_kws****dict, optional
+        **pp\_kws**dict, optional
         :   Dictionary of keyword arguments passed directly to
             `viz.plot_pos` when computing the plotting positions.
 
-        ****scatter\_kws, line\_kws****dict, optional
+        **scatter\_kws, line\_kws**dict, optional
         :   Dictionary of keyword arguments passed directly to `ax.plot`
             when drawing the scatter points and best-fit line, respectively.
 
     Returns:
-    :   ****fig****matplotlib.Figure
+    :   **fig**matplotlib.Figure
         :   The figure on which the plot was drawn.
 
-        ****result****dict of linear fit results, optional
+        **result**dict of linear fit results, optional
         :   Keys are:
 
             > * q : array of quantiles
@@ -70,7 +70,7 @@ scikitplot.externals.\_probscale.probplot(**data**, **ax=None**, **plottype='pro
             > * res : array of coefficients of the best-fit line.
 
     Other Parameters:
-    :   ****color****string, optional
+    :   **color**string, optional
         :   A directly-specified matplotlib color argument for both the
             data series and the best-fit line if drawn. This argument is
             made available for compatibility for the seaborn package and
@@ -82,7 +82,7 @@ scikitplot.externals.\_probscale.probplot(**data**, **ax=None**, **plottype='pro
             only be used by seaborn when operating within a
             `FacetGrid`.
 
-        ****label****string, optional
+        **label**string, optional
         :   A directly-specified legend label for the data series. This
             argument is made available for compatibility for the seaborn
             package and is not recommended for general use. Instead the
@@ -103,14 +103,12 @@ scikitplot.externals.\_probscale.probplot(**data**, **ax=None**, **plottype='pro
     [`numpy.polyfit`](https://numpy.org/devdocs/reference/generated/numpy.polyfit.html#numpy.polyfit "(in NumPy v2.7.dev0)")
 
 
-    [`scipy.stats.probplot`](https://scipy.github.io/devdocs/reference/generated/scipy.stats.probplot.html#scipy.stats.probplot "(in SciPy v2.0.0.dev)")
+    [`scipy.stats.probplot`](https://scipy.github.io/devdocs/reference/generated/scipy.stats.probplot.html#scipy.stats.probplot "(in SciPy v2.1.0.dev)")
 
 
-    [`scipy.stats.mstats.plotting_positions`](https://scipy.github.io/devdocs/reference/generated/scipy.stats.mstats.plotting_positions.html#scipy.stats.mstats.plotting_positions "(in SciPy v2.0.0.dev)")
+    [`scipy.stats.mstats.plotting_positions`](https://scipy.github.io/devdocs/reference/generated/scipy.stats.mstats.plotting_positions.html#scipy.stats.mstats.plotting_positions "(in SciPy v2.1.0.dev)")
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Probability plot with the probabilities on the y-axis
 
@@ -160,4 +158,3 @@ scikitplot.externals.\_probscale.probplot(**data**, **ax=None**, **plottype='pro
     ([`Source code`](../../_downloads/cdb4060c483ab3fa5d1fe8434135f598/scikitplot-externals-_probscale-probplot-2.py), [`png`](../../_downloads/2591fa093aef08a317476df0a53f801d/scikitplot-externals-_probscale-probplot-2.png))
 
     ![Probplot quantiles](../../_images/scikitplot-externals-_probscale-probplot-2.png)
-    Go BackOpen In Tab

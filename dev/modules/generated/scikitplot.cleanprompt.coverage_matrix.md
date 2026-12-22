@@ -1,14 +1,14 @@
-# coverage\_matrix[#](#coverage-matrix "Link to this heading")
+# coverage\_matrix
 
-scikitplot.cleanprompt.coverage\_matrix(**policy=None**, **catalog=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_diagnostics.py#L820)[#](#scikitplot.cleanprompt.coverage_matrix "Link to this definition")
+scikitplot.cleanprompt.coverage\_matrix(*policy=None*, *catalog=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L820)
 :   Return one row per detection kind, derived from the live registries.
 
     Parameters:
-    :   ****policy****RedactionPolicy, optional
+    :   **policy**RedactionPolicy, optional
         :   Decides each kind’s action. Defaults to
             `DEFAULT_POLICY`.
 
-        ****catalog****Catalog, optional
+        **catalog**Catalog, optional
         :   Supplies the packs. Defaults to the built-in catalog.
 
     Returns:
@@ -16,20 +16,20 @@ scikitplot.cleanprompt.coverage\_matrix(**policy=None**, **catalog=None**)[[sour
         :   Sorted by kind.
 
     Parameters:
-    :   * ****policy**** ([**RedactionPolicy**](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") **|** **None**)
-        * ****catalog**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") **|** **None**)
+    :   * **policy** ([*RedactionPolicy*](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt._policy.RedactionPolicy") *|* *None*)
+        * **catalog** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**CoverageRow**](scikitplot.cleanprompt.CoverageRow.html#scikitplot.cleanprompt.CoverageRow "scikitplot.cleanprompt._diagnostics.CoverageRow"), …]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*CoverageRow*](scikitplot.cleanprompt.CoverageRow.html#scikitplot.cleanprompt.CoverageRow "scikitplot.cleanprompt._diagnostics.CoverageRow"), …]
 
-    Notes
+    **Notes**
 
-    ****User notes.**** `kinds --matrix` prints this, and the user guide’s
+    **User notes.** `kinds --matrix` prints this, and the user guide’s
     coverage table is generated from it, so neither can drift from what the
-    library really does. It says which surfaces **can** find a kind; whether
+    library really does. It says which surfaces *can* find a kind; whether
     they run depends on the packs, kinds and engines a plan selects.
 
-    ****Developer notes (``CP-116``).**** Every column is read from a registry:
+    **Developer notes (``CP-116``).** Every column is read from a registry:
     `PATTERNS`, the catalog’s packs,
     `CANONICAL_LABELS` and
     `DEFAULT_ENTITY_LABELS`, the plan’s runtime kinds,

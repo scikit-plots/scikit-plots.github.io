@@ -1,18 +1,18 @@
-# CApiCompiler[#](#capicompiler "Link to this heading")
+# CApiCompiler
 
-class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L1124)[#](#scikitplot.cython.CApiCompiler "Link to this definition")
+class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1124)
 :   Built-in custom compiler: NumPy C-API projects.
 
     Wraps the Cython+setuptools pipeline with automatic NumPy include
     injection and support for multi-file C-API source trees.
 
     Attributes:
-    :   ****name****str
+    :   **name**str
         :   Always `"custom_c_api"`.
 
-    Notes
+    **Notes**
 
-    ****Master user note****: register this compiler and pass your C source
+    **Master user note**: register this compiler and pass your C source
     tree via `extra_sources`:
 
     ```
@@ -27,9 +27,8 @@ class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/s
 
     ```
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> cc = CApiCompiler()
     >>> cc.name
@@ -38,35 +37,34 @@ class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/s
     True
 
     ```
-    Go BackOpen In Tab
 
-    \_\_call\_\_(**source**, **\***, **build\_dir**, **module\_name**, **extra\_sources=None**, **include\_dirs=None**, **extra\_compile\_args=None**, **extra\_link\_args=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_custom_compiler.py#L1171)[#](#scikitplot.cython.CApiCompiler.__call__ "Link to this definition")
+    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *extra\_sources=None*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1171)
     :   Compile a Cython+NumPy C-API extension.
 
         Parameters:
-        :   ****source****str
+        :   **source**str
             :   Cython (`.pyx`) source text.
 
-            ****build\_dir****pathlib.Path
+            **build\_dir**pathlib.Path
             :   Output directory.
 
-            ****module\_name****str
+            **module\_name**str
             :   Python module name.
 
-            ****extra\_sources****sequence of path-like or None
+            **extra\_sources**sequence of path-like or None
             :   Additional C/C++ source files (e.g., from
                 [`collect_c_api_sources`](scikitplot.cython.collect_c_api_sources.html#scikitplot.cython.collect_c_api_sources "scikitplot.cython.collect_c_api_sources")).
 
-            ****include\_dirs****sequence of path-like or None
+            **include\_dirs**sequence of path-like or None
             :   Additional include directories (NumPy headers added automatically).
 
-            ****extra\_compile\_args****sequence of str or None
+            **extra\_compile\_args**sequence of str or None
             :   Additional compiler flags.
 
-            ****extra\_link\_args****sequence of str or None
+            **extra\_link\_args**sequence of str or None
             :   Additional linker flags.
 
-            ****\*\*kwargs****
+            **\*\*kwargs**
             :   Ignored for forward compatibility.
 
         Returns:
@@ -81,22 +79,22 @@ class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/s
             :   If compilation fails.
 
         Parameters:
-        :   * ****source**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****build\_dir**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****module\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****extra\_sources**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]** **|** **None**)
-            * ****include\_dirs**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")**]** **|** **None**)
-            * ****extra\_compile\_args**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****extra\_link\_args**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]** **|** **None**)
-            * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **source** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **build\_dir** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **module\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **extra\_sources** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]* *|* *None*)
+            * **include\_dirs** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")*]* *|* *None*)
+            * **extra\_compile\_args** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **extra\_link\_args** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
+            * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    property capabilities: [CompilerCapabilities](scikitplot.cython.CompilerCapabilities.html#scikitplot.cython.CompilerCapabilities "scikitplot.cython._custom_compiler.CompilerCapabilities")[#](#scikitplot.cython.CApiCompiler.capabilities "Link to this definition")
+    property capabilities: [CompilerCapabilities](scikitplot.cython.CompilerCapabilities.html#scikitplot.cython.CompilerCapabilities "scikitplot.cython._custom_compiler.CompilerCapabilities")
     :   C (Python C-API extensions).
 
         Type:
         :   Declared capabilities
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'custom\_c\_api'[#](#scikitplot.cython.CApiCompiler.name "Link to this definition")
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'custom\_c\_api'

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-classification-plot-roc-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# plot\_roc\_curve with examples[#](#plot-roc-curve-with-examples "Link to this heading")
+# plot\_roc\_curve with examples
 
 An example showing the [`plot_roc_curve`](../../modules/generated/scikitplot.api.metrics.plot_roc_curve.html#scikitplot.api.metrics.plot_roc_curve "scikitplot.api.metrics.plot_roc_curve") function
 used by a scikit-learn classifier.
@@ -13,7 +13,7 @@ used by a scikit-learn classifier.
 
 ```
 
-## Import scikit-plots[#](#import-scikit-plots "Link to this heading")
+## Import scikit-plots
 
 ```
 from sklearn.datasets import (
@@ -33,7 +33,7 @@ import scikitplot as sp
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 # Load the data
@@ -42,7 +42,7 @@ X_train, X_val, y_train, y_val = train_test_split(X, y, test_size=0.2, random_st
 
 ```
 
-## Model Training[#](#model-training "Link to this heading")
+## Model Training
 
 ```
 # Create an instance of the LogisticRegression
@@ -65,7 +65,7 @@ Please also refer to the documentation for alternative solver options:
 
 ```
 
-## Plot![#](#plot "Link to this heading")
+## Plot!
 
 ```
 # Plot!
@@ -84,7 +84,7 @@ ax = sp.metrics.plot_roc(
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: auc](../../_tags/plot-type-auc.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.616 seconds)
+**Total running time of the script:** (0 minutes 0.616 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo2.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/classification/plot_roc_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo2.svg)](../../lite/lab/index.html?path=auto_examples/classification/plot_roc_script.ipynb)
 
@@ -94,7 +94,7 @@ Tags: [model-type: classification](../../_tags/model-type-classification.html) [
 
 [`Download zipped: plot_roc_script.zip`](../../_downloads/61201c7bc1dc2c9436a70745199c222a/plot_roc_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_roc_script_thumb.png)
 

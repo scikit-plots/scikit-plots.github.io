@@ -1,6 +1,6 @@
-# EmbeddingEngine[#](#embeddingengine "Link to this heading")
+# EmbeddingEngine
 
-class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-mpnet-base-v2'**, **backend='sentence\_transformers'**, **custom\_fn=None**, **cache\_dir=None**, **enable\_cache=True**, **batch\_size=64**, **normalize=True**, **dtype=<class 'numpy.float32'>**, **show\_progress\_bar=False**, **device=None**, **model\_revision=''**, **custom\_fn\_id=None**, **cache\_policy=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L508)[#](#scikitplot.corpus.EmbeddingEngine "Link to this definition")
+class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mpnet-base-v2'*, *backend='sentence\_transformers'*, *custom\_fn=None*, *cache\_dir=None*, *enable\_cache=True*, *batch\_size=64*, *normalize=True*, *dtype=<class 'numpy.float32'>*, *show\_progress\_bar=False*, *device=None*, *model\_revision=''*, *custom\_fn\_id=None*, *cache\_policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L508)
 :   Multi-backend sentence embedding engine with SHA-256 file caching.
 
     Produces a 2-D `float32` numpy array of shape `(n_texts, dim)`
@@ -9,49 +9,49 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
     unchanged corpora are served from disk in O(1).
 
     Parameters:
-    :   ****model\_name****str, optional
+    :   **model\_name**str, optional
         :   Embedding model identifier. Interpretation depends on `backend`.
             For `sentence_transformers`, any HuggingFace model name.
             For `openai`, any OpenAI embedding model name.
             Ignored when `backend="custom"`.
             Default: `"paraphrase-multilingual-mpnet-base-v2"`.
 
-        ****backend****{“sentence\_transformers”, “openai”, “custom”}, optional
+        **backend**{“sentence\_transformers”, “openai”, “custom”}, optional
         :   Which embedding backend to use. Default: `"sentence_transformers"`.
 
-        ****custom\_fn****callable or None, optional
+        **custom\_fn**callable or None, optional
         :   User-supplied `Callable[[list[str]], np.ndarray]`. Required when
             `backend="custom"`. Ignored otherwise.
 
-        ****cache\_dir****pathlib.Path or None, optional
+        **cache\_dir**pathlib.Path or None, optional
         :   Directory for `.npy` cache files. Created if absent. `None`
             uses `~/.cache/scikitplot/embeddings`. Pass
             `pathlib.Path(os.devnull)` to disable caching.
 
-        ****enable\_cache****bool, optional
+        **enable\_cache**bool, optional
         :   Set to `False` to completely disable file caching (always
             re-computes). Default: `True`.
 
-        ****batch\_size****int, optional
+        **batch\_size**int, optional
         :   Number of texts per encoding batch. Relevant for
             `sentence_transformers` and `openai` backends. Default: `64`.
 
-        ****normalize****bool, optional
+        **normalize**bool, optional
         :   L2-normalise output vectors to unit norm (required for cosine /
             inner-product similarity search), for every backend. Default: `True`.
 
-        ****dtype****numpy.dtype, optional
+        **dtype**numpy.dtype, optional
         :   Output dtype. Default: `numpy.float32`.
 
-        ****show\_progress\_bar****bool, optional
+        **show\_progress\_bar**bool, optional
         :   Show a tqdm progress bar during encoding (sentence\_transformers
             only). Default: `False`.
 
-        ****device****str or None, optional
+        **device**str or None, optional
         :   PyTorch device for sentence\_transformers (`"cpu"`, `"cuda"`,
             `"mps"`). `None` lets the library choose. Default: `None`.
 
-        ****model\_revision****str, optional
+        **model\_revision**str, optional
         :   Model revision (commit, tag or branch). The sentence\_transformers
             backend loads exactly this revision; every backend records it in the
             cache key and the embedding manifest. `""` (default) is unpinned:
@@ -62,7 +62,7 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             not sent: it is your statement of which model version the name stands
             for.
 
-        ****custom\_fn\_id****str or None, optional
+        **custom\_fn\_id**str or None, optional
         :   Stable identity of `custom_fn`, e.g. `"my-embedder/v3"`; change it
             whenever the function’s output changes. It is what the disk cache and
             the embedding manifest know the provider by. `None` (default) means
@@ -71,13 +71,13 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             embedded by two engines cannot be indexed together by accident. Only
             valid with `backend="custom"`.
 
-        ****cache\_policy****CachePolicy or None, optional
+        **cache\_policy**CachePolicy or None, optional
         :   How the disk cache treats an unpinned model and how big it may grow.
             `None` (default) is `CachePolicy()`: an unpinned model’s
             embeddings are computed, not cached, and the cache is unbounded.
 
     Attributes:
-    :   ****VALID\_BACKENDS****tuple of str
+    :   **VALID\_BACKENDS**tuple of str
         :   Class variable. All accepted backend names.
 
     Raises:
@@ -96,19 +96,19 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         :   At call time if the required backend library is not installed.
 
     Parameters:
-    :   * ****model\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****custom\_fn**** (**EmbedFn** **|** **None**)
-        * ****cache\_dir**** ([**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
-        * ****enable\_cache**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****batch\_size**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****normalize**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****dtype**** (**Any**)
-        * ****show\_progress\_bar**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****device**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****model\_revision**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****custom\_fn\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****cache\_policy**** ([**CachePolicy**](scikitplot.corpus.CachePolicy.html#scikitplot.corpus.CachePolicy "scikitplot.corpus.CachePolicy") **|** **None**)
+    :   * **model\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **custom\_fn** (*EmbedFn* *|* *None*)
+        * **cache\_dir** ([*pathlib.Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
+        * **enable\_cache** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **batch\_size** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **normalize** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **dtype** (*Any*)
+        * **show\_progress\_bar** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **device** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **model\_revision** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **custom\_fn\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **cache\_policy** ([*CachePolicy*](scikitplot.corpus.CachePolicy.html#scikitplot.corpus.CachePolicy "scikitplot.corpus.CachePolicy") *|* *None*)
 
     > **See also**
     > `scikitplot.corpus.pipeline.CorpusPipeline`
@@ -117,32 +117,30 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
     [`scikitplot.corpus._embeddings._multimodal_embedding.MultimodalEmbeddingEngine`](scikitplot.corpus.MultimodalEmbeddingEngine.html#scikitplot.corpus.MultimodalEmbeddingEngine "scikitplot.corpus._embeddings._multimodal_embedding.MultimodalEmbeddingEngine")
     :   Extends this engine with image, audio, and video modalities plus projection layer and LLM training export.
 
-    Notes
+    **Notes**
 
-    ****Thread safety:**** The internal model cache (`_embed_fn`) is
+    **Thread safety:** The internal model cache (`_embed_fn`) is
     initialised lazily and protected by a `threading.Lock`.
 
-    ****Cache identity:**** The cache key is content-addressed: the full input
+    **Cache identity:** The cache key is content-addressed: the full input
     text plus model, revision, backend, provider identity, dtype and
     normalisation (see `_make_cache_key`). Source path and modification time
     are not part of it, so the same text is served from cache whether it came
     from a file or a URL. A custom provider is cached only when it carries a
     `custom_fn_id`; without one, two different functions would share a key.
 
-    ****Provenance:**** [`embed_documents`](#scikitplot.corpus.EmbeddingEngine.embed_documents "scikitplot.corpus.EmbeddingEngine.embed_documents") stamps every document with the
+    **Provenance:** [`embed_documents`](#scikitplot.corpus.EmbeddingEngine.embed_documents "scikitplot.corpus.EmbeddingEngine.embed_documents") stamps every document with the
     fingerprint of [`embedding_manifest`](#scikitplot.corpus.EmbeddingEngine.embedding_manifest "scikitplot.corpus.EmbeddingEngine.embedding_manifest"), so an index refuses to rank
     vectors from two embedding generations against each other.
 
-    ****Normalisation:**** When `normalize=True`, every backend’s vectors are
+    **Normalisation:** When `normalize=True`, every backend’s vectors are
     L2-normalised; sentence-transformers does it while encoding, the engine
     does it for the others. Zero-norm vectors (e.g. empty-string inputs) are
     left as zero vectors rather than producing NaN. The normalisation guard in
     `RetrievalIndex` will warn if any zero
     vectors are detected at search time.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Default usage (sentence\_transformers):
 
@@ -179,37 +177,36 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
     >>> vecs, from_cache = engine.embed_with_cache(["Hello."])
 
     ```
-    Go BackOpen In Tab
 
-    VALID\_BACKENDS: ClassVar[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('sentence\_transformers', 'openai', 'custom')[#](#scikitplot.corpus.EmbeddingEngine.VALID_BACKENDS "Link to this definition")
+    VALID\_BACKENDS: ClassVar[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('sentence\_transformers', 'openai', 'custom')
     :   Accepted `backend` values.
 
         For image/audio/video embeddings use
         [`MultimodalEmbeddingEngine`](scikitplot.corpus.MultimodalEmbeddingEngine.html#scikitplot.corpus.MultimodalEmbeddingEngine "scikitplot.corpus._embeddings._multimodal_embedding.MultimodalEmbeddingEngine")
         which supports `"clip"`, `"whisper"`, `"wav2vec"` in addition.
 
-    backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'sentence\_transformers'[#](#scikitplot.corpus.EmbeddingEngine.backend "Link to this definition")
+    backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'sentence\_transformers'
 
-    batch\_size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 64[#](#scikitplot.corpus.EmbeddingEngine.batch_size "Link to this definition")
+    batch\_size: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 64
 
-    cache\_dir: [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.EmbeddingEngine.cache_dir "Link to this definition")
+    cache\_dir: [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    cache\_policy: [CachePolicy](scikitplot.corpus.CachePolicy.html#scikitplot.corpus.CachePolicy "scikitplot.corpus.CachePolicy") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.EmbeddingEngine.cache_policy "Link to this definition")
+    cache\_policy: [CachePolicy](scikitplot.corpus.CachePolicy.html#scikitplot.corpus.CachePolicy "scikitplot.corpus.CachePolicy") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_fn: EmbedFn | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.EmbeddingEngine.custom_fn "Link to this definition")
+    custom\_fn: EmbedFn | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    custom\_fn\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.EmbeddingEngine.custom_fn_id "Link to this definition")
+    custom\_fn\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    device: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.EmbeddingEngine.device "Link to this definition")
+    device: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    dtype[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../numpy/__init__.py#L)[#](#scikitplot.corpus.EmbeddingEngine.dtype "Link to this definition")
+    dtype[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../numpy/__init__.py#L)
     :   alias of `float32`
 
-    embed(**texts**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L758)[#](#scikitplot.corpus.EmbeddingEngine.embed "Link to this definition")
+    embed(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L758)
     :   Compute embeddings for `texts` without caching.
 
         Parameters:
-        :   ****texts****list of str
+        :   **texts**list of str
             :   Non-empty list of text strings. Empty strings produce zero
                 vectors; they are not filtered here (filtering belongs in
                 the pipeline).
@@ -226,14 +223,13 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             :   If the required backend library is not installed.
 
         Parameters:
-        :   ****texts**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+        :   **texts** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
         Return type:
         :   npt.NDArray[np.float32]
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> engine = EmbeddingEngine(
         ...     backend="custom",
@@ -243,16 +239,15 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         (1, 32)
 
         ```
-        Go BackOpen In Tab
 
-    embed\_cached(**texts**, **input\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L879)[#](#scikitplot.corpus.EmbeddingEngine.embed_cached "Link to this definition")
+    embed\_cached(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L879)
     :   Compute embeddings through the disk cache, and say what happened.
 
         Parameters:
-        :   ****texts****list of str
+        :   **texts**list of str
             :   Text strings to embed.
 
-            ****input\_path****pathlib.Path or None, optional
+            **input\_path**pathlib.Path or None, optional
             :   Source of `texts`, for diagnostics only.
 
         Returns:
@@ -265,15 +260,15 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             :   If `texts` is empty.
 
         Parameters:
-        :   * ****texts**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****input\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+        :   * **texts** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **input\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**CachedEmbeddings**](scikitplot.corpus.CachedEmbeddings.html#scikitplot.corpus.CachedEmbeddings "scikitplot.corpus._embeddings._cache_policy.CachedEmbeddings")
+        :   [*CachedEmbeddings*](scikitplot.corpus.CachedEmbeddings.html#scikitplot.corpus.CachedEmbeddings "scikitplot.corpus._embeddings._cache_policy.CachedEmbeddings")
 
-        Notes
+        **Notes**
 
-        ****User.**** The cache is consulted only when a hit is what this engine
+        **User.** The cache is consulted only when a hit is what this engine
         would compute: a sentence-transformers model pinned to a commit
         (`model_revision`, or resolved with `CachePolicy(unpinned=
         "resolve")`), a custom provider’s `custom_fn_id`, the stated
@@ -283,12 +278,11 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         per engine). A failed write is reported as `STORE_FAILED`, never
         raised.
 
-        ****Developer.**** A hit refreshes the entry’s modification time; after a
+        **Developer.** A hit refreshes the entry’s modification time; after a
         store, `enforce_bounds` evicts least recently used entries.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> engine = EmbeddingEngine(
         ...     backend="custom",
@@ -299,17 +293,16 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         'disabled'
 
         ```
-        Go BackOpen In Tab
 
-    embed\_documents(**documents**, **input\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L984)[#](#scikitplot.corpus.EmbeddingEngine.embed_documents "Link to this definition")
+    embed\_documents(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L984)
     :   Embed a list of `CorpusDocument`
         instances in-place (sets `doc.embedding` on each).
 
         Parameters:
-        :   ****documents****list of CorpusDocument
+        :   **documents**list of CorpusDocument
             :   Documents to embed. Each must have a non-empty `text` field.
 
-            ****input\_path****pathlib.Path or None, optional
+            **input\_path**pathlib.Path or None, optional
             :   Source of the documents, for diagnostics only. Caching follows
                 `enable_cache` and `cache_policy` (see [`embed_cached`](#scikitplot.corpus.EmbeddingEngine.embed_cached "scikitplot.corpus.EmbeddingEngine.embed_cached"));
                 the key is content-addressed.
@@ -320,23 +313,22 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
                 populated (via `replace()` — originals are not mutated).
 
         Parameters:
-        :   * ****documents**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-            * ****input\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+        :   * **documents** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+            * **input\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-        Notes
+        **Notes**
 
-        ****Developer.**** `embedding_manifest_id` is what lets an index refuse
+        **Developer.** `embedding_manifest_id` is what lets an index refuse
         vectors from two generations (`RetrievalIndex._reject_mixed_manifests`).
         Documents used to leave this method untagged, and untagged vectors are
         never compared, so the guard never fired: two providers’ vectors were
         built into one index and ranked against each other without error.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> docs = list(reader.get_documents())
         >>> docs = engine.embed_documents(docs)
@@ -344,26 +336,25 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         True
 
         ```
-        Go BackOpen In Tab
 
-    embed\_with\_cache(**texts**, **input\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L831)[#](#scikitplot.corpus.EmbeddingEngine.embed_with_cache "Link to this definition")
+    embed\_with\_cache(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L831)
     :   Compute embeddings through the content-addressed disk cache.
 
         Parameters:
-        :   ****texts****list of str
+        :   **texts**list of str
             :   Text strings to embed.
 
-            ****input\_path****pathlib.Path or None, optional
+            **input\_path**pathlib.Path or None, optional
             :   Source of `texts`, for diagnostics only: the cache key is
                 content-addressed over `texts` and the model parameters, never the
                 path or its mtime. `None` (a URL or in-memory source) is cached
                 exactly like a file.
 
         Returns:
-        :   ****embeddings****numpy.ndarray
+        :   **embeddings**numpy.ndarray
             :   Array of shape `(len(texts), dim)`.
 
-            ****from\_cache****bool
+            **from\_cache**bool
             :   `True` if the result was loaded from disk cache.
 
         Raises:
@@ -371,8 +362,8 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             :   If `texts` is empty.
 
         Parameters:
-        :   * ****texts**** ([**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
-            * ****input\_path**** ([**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+        :   * **texts** ([*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
+            * **input\_path** ([*pathlib.Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[npt.NDArray[np.float32], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")]
@@ -381,9 +372,8 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         > [`embed_cached`](#scikitplot.corpus.EmbeddingEngine.embed_cached "scikitplot.corpus.EmbeddingEngine.embed_cached")
         :   The same call, reporting what it did.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> engine = EmbeddingEngine(
         ...     backend="custom",
@@ -395,13 +385,12 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
         False
 
         ```
-        Go BackOpen In Tab
 
-    embedding\_manifest(**dimension**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_embeddings/_embedding.py#L1036)[#](#scikitplot.corpus.EmbeddingEngine.embedding_manifest "Link to this definition")
+    embedding\_manifest(*dimension*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L1036)
     :   Describe the vectors this engine produces.
 
         Parameters:
-        :   ****dimension****int
+        :   **dimension**int
             :   Vector length, known once the first vectors exist.
 
         Returns:
@@ -415,31 +404,31 @@ class scikitplot.corpus.EmbeddingEngine(**model\_name='paraphrase-multilingual-m
             :   If `dimension` is not a positive integer.
 
         Parameters:
-        :   ****dimension**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **dimension** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [**EmbeddingManifest**](scikitplot.corpus.EmbeddingManifest.html#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus._embedding_manifest.EmbeddingManifest")
+        :   [*EmbeddingManifest*](scikitplot.corpus.EmbeddingManifest.html#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus._embedding_manifest.EmbeddingManifest")
 
-        Notes
+        **Notes**
 
-        ****User.**** Give a custom provider a `custom_fn_id`: an unidentified
-        one is named after this engine **instance** (`custom:unidentified:...`),
+        **User.** Give a custom provider a `custom_fn_id`: an unidentified
+        one is named after this engine *instance* (`custom:unidentified:...`),
         so documents embedded by two engines – even two engines wrapping the
         same function – are refused as different generations when indexed
         together. That is the safe reading of “no identity”: nothing proves the
         two produced comparable vectors.
 
-    enable\_cache: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.corpus.EmbeddingEngine.enable_cache "Link to this definition")
+    enable\_cache: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    model\_name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'paraphrase-multilingual-mpnet-base-v2'[#](#scikitplot.corpus.EmbeddingEngine.model_name "Link to this definition")
+    model\_name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'paraphrase-multilingual-mpnet-base-v2'
 
-    model\_revision: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''[#](#scikitplot.corpus.EmbeddingEngine.model_revision "Link to this definition")
+    model\_revision: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    normalize: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.corpus.EmbeddingEngine.normalize "Link to this definition")
+    normalize: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    show\_progress\_bar: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.corpus.EmbeddingEngine.show_progress_bar "Link to this definition")
+    show\_progress\_bar: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_hamlet_custom_components_script_thumb.png)
 

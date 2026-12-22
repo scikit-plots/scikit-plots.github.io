@@ -1,22 +1,22 @@
-# StreamDecoder[#](#streamdecoder "Link to this heading")
+# StreamDecoder
 
-class scikitplot.cleanprompt.StreamDecoder(**guard**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_guard.py#L137)[#](#scikitplot.cleanprompt.StreamDecoder "Link to this definition")
+class scikitplot.cleanprompt.StreamDecoder(*guard*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L137)
 :   Decode a model’s reply as it streams in, never splitting a label.
 
     Parameters:
-    :   ****guard****Guard
+    :   **guard**Guard
         :   Supplies the vault and the placeholder grammar.
 
     Parameters:
-    :   ****guard**** ([**Guard**](scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard"))
+    :   **guard** ([*Guard*](scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt.Guard"))
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Call [`feed`](#scikitplot.cleanprompt.StreamDecoder.feed "scikitplot.cleanprompt.StreamDecoder.feed") with each chunk and print what it
+    **User notes.** Call [`feed`](#scikitplot.cleanprompt.StreamDecoder.feed "scikitplot.cleanprompt.StreamDecoder.feed") with each chunk and print what it
     returns; call [`flush`](#scikitplot.cleanprompt.StreamDecoder.flush "scikitplot.cleanprompt.StreamDecoder.flush") once at the end. The text you print is exactly
     what decoding the whole reply at once would give.
 
-    ****Developer notes.**** Two things can be cut by a chunk boundary: a bracket
+    **Developer notes.** Two things can be cut by a chunk boundary: a bracket
     label (`[EMA` | `IL-1]`) and a literal stand-in (`Marion` |
     `Holt`, or `id_1` | `0` where `id_10` is also a stand-in). The
     decoder emits everything before the earliest point where either could
@@ -29,7 +29,7 @@ class scikitplot.cleanprompt.StreamDecoder(**guard**)[[source]](https://github.c
 
     Everything emitted is decoded with the same function as a whole reply.
 
-    ****One reply, one audit event.**** A reply decoded whole records one
+    **One reply, one audit event.** A reply decoded whole records one
     `decoded` event. Streamed, it arrives in as many chunks as the model
     emits tokens, and recording each chunk turned one reply into thousands of
     events that said nothing a single one does not (`CP-090`). The counts
@@ -38,11 +38,11 @@ class scikitplot.cleanprompt.StreamDecoder(**guard**)[[source]](https://github.c
     whole. A stream that is abandoned without [`flush`](#scikitplot.cleanprompt.StreamDecoder.flush "scikitplot.cleanprompt.StreamDecoder.flush")
     records no event; [`flush`](#scikitplot.cleanprompt.StreamDecoder.flush "scikitplot.cleanprompt.StreamDecoder.flush") is what ends a reply.
 
-    feed(**chunk**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_guard.py#L283)[#](#scikitplot.cleanprompt.StreamDecoder.feed "Link to this definition")
+    feed(*chunk*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L283)
     :   Add a chunk and return the decoded text that is now certain.
 
         Parameters:
-        :   ****chunk****str
+        :   **chunk**str
             :   The next piece of the reply.
 
         Returns:
@@ -54,12 +54,12 @@ class scikitplot.cleanprompt.StreamDecoder(**guard**)[[source]](https://github.c
             :   If `chunk` is not a string.
 
         Parameters:
-        :   ****chunk**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **chunk** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_guard.py#L324)[#](#scikitplot.cleanprompt.StreamDecoder.flush "Link to this definition")
+    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L324)
     :   Return the decoded remainder, record the reply, and reset.
 
         Returns:

@@ -1,6 +1,6 @@
-# CACHE\_SCHEMA\_VERSION[#](#cache-schema-version "Link to this heading")
+# CACHE\_SCHEMA\_VERSION
 
-scikitplot.cython.CACHE\_SCHEMA\_VERSION = 1[#](#scikitplot.cython.CACHE_SCHEMA_VERSION "Link to this definition")
+scikitplot.cython.CACHE\_SCHEMA\_VERSION = 1
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

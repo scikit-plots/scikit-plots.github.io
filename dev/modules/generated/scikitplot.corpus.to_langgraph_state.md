@@ -1,16 +1,16 @@
-# to\_langgraph\_state[#](#to-langgraph-state "Link to this heading")
+# to\_langgraph\_state
 
-scikitplot.corpus.to\_langgraph\_state(**documents**, **\***, **query=''**, **match\_mode=''**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L226)[#](#scikitplot.corpus.to_langgraph_state "Link to this definition")
+scikitplot.corpus.to\_langgraph\_state(*documents*, *\**, *query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L226)
 :   Convert documents to a LangGraph-compatible state dict.
 
     Parameters:
-    :   ****documents****Sequence[CorpusDocument]
+    :   **documents**Sequence[CorpusDocument]
         :   Source documents.
 
-        ****query****str, optional
+        **query**str, optional
         :   The original query text (for context in graph state).
 
-        ****match\_mode****str, optional
+        **match\_mode**str, optional
         :   The match mode used (e.g., `"hybrid"`).
 
     Returns:
@@ -20,16 +20,16 @@ scikitplot.corpus.to\_langgraph\_state(**documents**, **\***, **query=''**, **ma
             list of LangChain-compatible dicts.
 
     Parameters:
-    :   * ****documents**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****match\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+    :   * **documents** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **match\_mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User note:**** Use as input to a LangGraph node:
+    **User note:** Use as input to a LangGraph node:
 
     ```
     state = to_langgraph_state(results, query="...")
@@ -37,7 +37,7 @@ scikitplot.corpus.to\_langgraph\_state(**documents**, **\***, **query=''**, **ma
 
     ```
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

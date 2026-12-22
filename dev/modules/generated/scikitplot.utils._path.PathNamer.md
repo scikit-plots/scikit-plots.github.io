@@ -1,38 +1,38 @@
-# PathNamer[#](#pathnamer "Link to this heading")
+# PathNamer
 
-class scikitplot.utils.\_path.PathNamer(**root=PosixPath('scikitplot-artifacts')**, **prefix=''**, **suffix=''**, **ext=''**, **by\_day=False**, **add\_secret=False**, **private=False**, **mkdir=True**, **directory=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_path.py#L319)[#](#scikitplot.utils._path.PathNamer "Link to this definition")
+class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*, *prefix=''*, *suffix=''*, *ext=''*, *by\_day=False*, *add\_secret=False*, *private=False*, *mkdir=True*, *directory=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L319)
 :   Generate portable, collision-resistant filenames and paths.
 
     Parameters:
-    :   ****prefix****str, default=””
+    :   **prefix**str, default=””
         :   Default filename prefix (sanitized before use).
 
-        ****suffix****str, default=””
+        **suffix**str, default=””
         :   Default filename suffix (sanitized before use).
 
-        ****ext****str, default=””
+        **ext**str, default=””
         :   Default extension, with or without a leading dot (e.g., `"csv"`).
 
-        ****root****pathlib.Path, default=Path(“scikitplot-artifacts”)
+        **root**pathlib.Path, default=Path(“scikitplot-artifacts”)
         :   Base directory where paths are created. “~” and env vars are expanded.
 
-        ****by\_day****bool, default=False
+        **by\_day**bool, default=False
         :   If True, nest outputs under `YYYY/MM/DD` using UTC dates.
 
-        ****add\_secret****bool, default=False
+        **add\_secret**bool, default=False
         :   If True, append a cryptographically strong random token, making names
             harder to guess. UUID4 already provides uniqueness; this option is for
             opacity when filenames may be exposed publicly.
 
-        ****private****bool, default=False
+        **private**bool, default=False
         :   If True, force adding an extra random token (opacity). This is a more
             user-friendly alias for “make it hard to guess” and implies secret token
             behavior regardless of `add_secret`.
 
-        ****mkdir****bool, default=True
+        **mkdir**bool, default=True
         :   If True, create the target directory (parents included).
 
-        ****directory****path-like or None, default=None
+        **directory**path-like or None, default=None
         :   Convenience alias for `root`. When provided it takes precedence
             over `root`. Useful when callers prefer the name `directory`:
 
@@ -42,15 +42,15 @@ class scikitplot.utils.\_path.PathNamer(**root=PosixPath('scikitplot-artifacts')
             ```
 
     Parameters:
-    :   * ****root**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****suffix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****ext**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****by\_day**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****add\_secret**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****private**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****mkdir**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****directory**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **root** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * **prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **suffix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **ext** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **by\_day** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **add\_secret** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **private** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **mkdir** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **directory** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     > **See also**
     > [`make_path`](scikitplot.utils._path.make_path.html#scikitplot.utils._path.make_path "scikitplot.utils._path.make_path")
@@ -62,15 +62,14 @@ class scikitplot.utils.\_path.PathNamer(**root=PosixPath('scikitplot-artifacts')
     [`secrets.token_hex`](https://docs.python.org/3/library/secrets.html#secrets.token_hex "(in Python v3.15)")
     :   Optional token source when `add_secret=True`.
 
-    Notes
+    **Notes**
 
     Generated filename format (default):
 
     `[ {prefix}- ]{YYYYMMDDTHHMMSSmmmZ}-{counter:06d}-{uuid4hex}[ -{secret} ][ -{suffix} ][ .{ext} ]`
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot.utils as sp
 
@@ -164,79 +163,78 @@ class scikitplot.utils.\_path.PathNamer(**root=PosixPath('scikitplot-artifacts')
     True
 
     ```
-    Go BackOpen In Tab
 
-    add\_secret: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.utils._path.PathNamer.add_secret "Link to this definition")
+    add\_secret: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    by\_day: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.utils._path.PathNamer.by_day "Link to this definition")
+    by\_day: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    directory: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.utils._path.PathNamer.directory "Link to this definition")
+    directory: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    ext: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''[#](#scikitplot.utils._path.PathNamer.ext "Link to this definition")
+    ext: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    make\_filename(**prefix=None**, **suffix=None**, **ext=None**, **\***, **now=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_path.py#L467)[#](#scikitplot.utils._path.PathNamer.make_filename "Link to this definition")
+    make\_filename(*prefix=None*, *suffix=None*, *ext=None*, *\**, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L467)
     :   Create a unique, portable filename.
 
         Parameters:
-        :   ****prefix****str or None, default=None
+        :   **prefix**str or None, default=None
             :   Filename prefix. If None, uses `prefix` attr.
 
-            ****suffix****str or None, default=None
+            **suffix**str or None, default=None
             :   Filename suffix. If None, uses `suffix` attr.
 
-            ****ext****str or None, default=None
+            **ext**str or None, default=None
             :   File extension. If None, uses `ext` attr.
 
-            ****now****datetime or None, default=None
+            **now**datetime or None, default=None
             :   Timestamp to use. If None, uses current time in UTC.
                 Naive datetimes are treated as UTC.
 
         Returns:
-        :   ****filename****str
+        :   **filename**str
             :   A filename (no directory) suitable for common filesystems.
 
         Parameters:
-        :   * ****prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****suffix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****ext**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****now**** ([**datetime**](https://docs.python.org/3/library/datetime.html#datetime.datetime "(in Python v3.15)") **|** **None**)
+        :   * **prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **suffix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **ext** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **now** ([*datetime*](https://docs.python.org/3/library/datetime.html#datetime.datetime "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    make\_path(**prefix=None**, **suffix=None**, **ext=None**, **\***, **subdir=None**, **now=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/utils/_path.py#L520)[#](#scikitplot.utils._path.PathNamer.make_path "Link to this definition")
+    make\_path(*prefix=None*, *suffix=None*, *ext=None*, *\**, *subdir=None*, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L520)
     :   Create a full path (folder + unique filename).
 
         Parameters:
-        :   ****prefix****str or None, default=None
+        :   **prefix**str or None, default=None
             :   Filename prefix. If None, uses `prefix` attr.
 
-            ****suffix****str or None, default=None
+            **suffix**str or None, default=None
             :   Filename suffix. If None, uses `suffix` attr.
 
-            ****ext****str or None, default=None
+            **ext**str or None, default=None
             :   File extension. If None, uses `ext` attr.
 
-            ****subdir****str or None, default=None
+            **subdir**str or None, default=None
             :   Optional subdirectory (sanitized) when `by_day=False`.
 
-            ****now****datetime or None, default=None
+            **now**datetime or None, default=None
             :   Timestamp to use. If None, uses current time in UTC.
                 Naive datetimes are treated as UTC.
 
         Returns:
-        :   ****path****pathlib.Path
+        :   **path**pathlib.Path
             :   Full path to a unique file location.
 
         Parameters:
-        :   * ****prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****suffix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****ext**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****subdir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****now**** ([**datetime**](https://docs.python.org/3/library/datetime.html#datetime.datetime "(in Python v3.15)") **|** **None**)
+        :   * **prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **suffix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **ext** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **subdir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **now** ([*datetime*](https://docs.python.org/3/library/datetime.html#datetime.datetime "(in Python v3.15)") *|* *None*)
 
         Return type:
-        :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+        :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
         > **See also**
         > [`make_filename`](#scikitplot.utils._path.PathNamer.make_filename "scikitplot.utils._path.PathNamer.make_filename")
@@ -245,17 +243,17 @@ class scikitplot.utils.\_path.PathNamer(**root=PosixPath('scikitplot-artifacts')
         [`pathlib.Path.mkdir`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.mkdir "(in Python v3.15)")
         :   Directory creation.
 
-        Notes
+        **Notes**
 
         A single timestamp (`now`) is used for both folder selection and filename,
         preventing mismatches at day boundaries.
 
-    mkdir: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True[#](#scikitplot.utils._path.PathNamer.mkdir "Link to this definition")
+    mkdir: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    prefix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''[#](#scikitplot.utils._path.PathNamer.prefix "Link to this definition")
+    prefix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    private: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False[#](#scikitplot.utils._path.PathNamer.private "Link to this definition")
+    private: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    root: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") = PosixPath('scikitplot-artifacts')[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../../pathlib.py#L)[#](#scikitplot.utils._path.PathNamer.root "Link to this definition")
+    root: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") = PosixPath('scikitplot-artifacts')[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../pathlib.py#L)
 
-    suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''[#](#scikitplot.utils._path.PathNamer.suffix "Link to this definition")
+    suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''

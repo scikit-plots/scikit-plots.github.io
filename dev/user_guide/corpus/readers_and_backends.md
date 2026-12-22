@@ -1,13 +1,13 @@
-# Readers, backends, and readiness[#](#readers-backends-and-readiness "Link to this heading")
+# Readers, backends, and readiness
 
-## Reader dispatch[#](#reader-dispatch "Link to this heading")
+## Reader dispatch
 
 [`DocumentReader.create`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.create "scikitplot.corpus.DocumentReader.create") selects a file reader from the registered suffix.
 [`DocumentReader.from_url`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.from_url "scikitplot.corpus.DocumentReader.from_url") selects a URL-aware reader. The higher-level
 [`CorpusBuilder`](../../modules/generated/scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder") routes every local/downloaded file through its single
 `_make_reader` seam so filters and user factories are applied consistently.
 
-## Backend outcome is not a boolean[#](#backend-outcome-is-not-a-boolean "Link to this heading")
+## Backend outcome is not a boolean
 
 Optional backend operations distinguish:
 
@@ -22,7 +22,7 @@ Optional backend operations distinguish:
 :   An earlier preferred backend failed and a later fallback succeeded.
 
 `unavailable`
-:   Readiness/policy left no backend eligible to execute. This is ****not**** a
+:   Readiness/policy left no backend eligible to execute. This is **not** a
     successful empty result.
 
 `exhausted`
@@ -38,7 +38,7 @@ records contain safe error metadata, not live exception/traceback objects.
 capability status, readiness) so an `unavailable` result is diagnosable without
 replaying the operation or scraping debug logs.
 
-## What ran, what was asked, and why they differ[#](#what-ran-what-was-asked-and-why-they-differ "Link to this heading")
+## What ran, what was asked, and why they differ
 
 The components that choose between implementations – reader backend chains
 ([`BackendOutcome`](../../modules/generated/scikitplot.corpus.BackendOutcome.html#scikitplot.corpus.BackendOutcome "scikitplot.corpus.BackendOutcome")), vector backends and their Annoy bindings, and
@@ -101,7 +101,7 @@ them to tell `available` from `broken`. [`probe_backend`](../../modules/generate
 backend that is installed but fails to load as `broken`, never as
 `absent`; one with no evidence of a failed load stays `absent`.
 
-## Readiness vocabulary[#](#readiness-vocabulary "Link to this heading")
+## Readiness vocabulary
 
 [`CapabilityReport`](../../modules/generated/scikitplot.corpus.CapabilityReport.html#scikitplot.corpus.CapabilityReport "scikitplot.corpus.CapabilityReport") separates five facts that are commonly conflated:
 
@@ -124,7 +124,7 @@ backend that is installed but fails to load as `broken`, never as
 Do not turn `UNKNOWN` into `AVAILABLE` for presentation. Unknown readiness
 is useful evidence.
 
-## Role-based discovery[#](#role-based-discovery "Link to this heading")
+## Role-based discovery
 
 Callers do not need to memorize every capability identifier. Discovery can be
 scoped by semantic role while keeping probes side-effect free:
@@ -139,10 +139,10 @@ distance = component_capabilities(role="edit-distance")
 
 ```
 
-## Plan the exact reader backend chain before running[#](#plan-the-exact-reader-backend-chain-before-running "Link to this heading")
+## Plan the exact reader backend chain before running
 
 Audio and video readers expose [`AudioReader.plan_asr_backends`](../../modules/generated/scikitplot.corpus.AudioReader.html#scikitplot.corpus.AudioReader.plan_asr_backends "scikitplot.corpus.AudioReader.plan_asr_backends") /
-[`VideoReader.plan_asr_backends`](../../modules/generated/scikitplot.corpus.VideoReader.html#scikitplot.corpus.VideoReader.plan_asr_backends "scikitplot.corpus.VideoReader.plan_asr_backends"). The plan is built by the ****same****
+[`VideoReader.plan_asr_backends`](../../modules/generated/scikitplot.corpus.VideoReader.html#scikitplot.corpus.VideoReader.plan_asr_backends "scikitplot.corpus.VideoReader.plan_asr_backends"). The plan is built by the **same**
 candidate factory and policy resolver used during transcription, but does not
 load a model, decode media, or call a user backend.
 
@@ -170,7 +170,7 @@ completed the operation.
 For lower-level/custom operations, [`plan_backend_chain`](../../modules/generated/scikitplot.corpus.plan_backend_chain.html#scikitplot.corpus.plan_backend_chain "scikitplot.corpus.plan_backend_chain") provides the same
 side-effect-free preflight over explicit [`BackendCandidate`](../../modules/generated/scikitplot.corpus.BackendCandidate.html#scikitplot.corpus.BackendCandidate "scikitplot.corpus.BackendCandidate") objects.
 
-## Custom readiness registries[#](#custom-readiness-registries "Link to this heading")
+## Custom readiness registries
 
 A private backend can publish readiness without mutating process-global
 discovery. Pass the same [`CapabilityRegistry`](../../modules/generated/scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus.CapabilityRegistry") to the reader and give the
@@ -206,7 +206,7 @@ reader = AudioReader(
 The registry is evidence, not a sandbox: arbitrary user backends remain trusted
 Python code and must honour any offline/network promises they declare.
 
-## Backend policies[#](#backend-policies "Link to this heading")
+## Backend policies
 
 [`BackendPolicy`](../../modules/generated/scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus.BackendPolicy") provides reusable orchestration presets:
 
@@ -234,7 +234,7 @@ policy = BackendPolicy(
 
 ```
 
-## Custom ASR[#](#custom-asr "Link to this heading")
+## Custom ASR
 
 A user backend receives one immutable [`ASRRequest`](../../modules/generated/scikitplot.corpus.ASRRequest.html#scikitplot.corpus.ASRRequest "scikitplot.corpus.ASRRequest"); this avoids an
 unstable expanding keyword callback signature.
@@ -270,9 +270,9 @@ should opt in. The built-in faster-whisper adapter enforces local-only loading
 when downloads are forbidden; OpenAI Whisper is conservatively skipped by the
 offline preset because its normal loader may fetch a missing model.
 
-## OCR is explicit, not an automatic cascade[#](#ocr-is-explicit-not-an-automatic-cascade "Link to this heading")
+## OCR is explicit, not an automatic cascade
 
-[`ImageReader`](../../modules/generated/scikitplot.corpus.ImageReader.html#scikitplot.corpus.ImageReader "scikitplot.corpus.ImageReader") defaults to `backend="tesseract"`. It does ****not****
+[`ImageReader`](../../modules/generated/scikitplot.corpus.ImageReader.html#scikitplot.corpus.ImageReader "scikitplot.corpus.ImageReader") defaults to `backend="tesseract"`. It does **not**
 automatically switch to EasyOCR when Tesseract is missing or broken, because
 EasyOCR may download model weights and has different resource/accuracy
 semantics. Choose `backend="easyocr"` explicitly when that behavior is

@@ -1,6 +1,6 @@
-# import\_mlflow[#](#import-mlflow "Link to this heading")
+# import\_mlflow
 
-scikitplot.mlflow.import\_mlflow()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_compat.py#L183)[#](#scikitplot.mlflow.import_mlflow "Link to this definition")
+scikitplot.mlflow.import\_mlflow()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_compat.py#L183)
 :   Import MLflow lazily with a user-friendly error.
 
     Returns:
@@ -12,4 +12,4 @@ scikitplot.mlflow.import\_mlflow()[[source]](https://github.com/scikit-plots/sci
         :   If MLflow is not installed.
 
     Return type:
-    :   [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
+    :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")

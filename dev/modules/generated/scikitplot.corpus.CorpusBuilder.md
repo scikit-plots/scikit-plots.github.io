@@ -1,15 +1,15 @@
-# CorpusBuilder[#](#corpusbuilder "Link to this heading")
+# CorpusBuilder
 
-class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L605)[#](#scikitplot.corpus.CorpusBuilder "Link to this definition")
+class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L605)
 :   Unified corpus builder — end-to-end pipeline orchestrator.
 
     Parameters:
-    :   ****config****BuilderConfig or None, optional
+    :   **config**BuilderConfig or None, optional
         :   Pipeline configuration. `None` uses defaults.
 
     Parameters:
-    :   * ****config**** ([**BuilderConfig**](scikitplot.corpus.BuilderConfig.html#scikitplot.corpus.BuilderConfig "scikitplot.corpus.BuilderConfig") **|** **None**)
-        * ****factories**** (**Any** **|** **None**)
+    :   * **config** ([*BuilderConfig*](scikitplot.corpus.BuilderConfig.html#scikitplot.corpus.BuilderConfig "scikitplot.corpus.BuilderConfig") *|* *None*)
+        * **factories** (*Any* *|* *None*)
 
     > **See also**
     > [`scikitplot.corpus._pipeline.CorpusPipeline`](scikitplot.corpus.CorpusPipeline.html#scikitplot.corpus.CorpusPipeline "scikitplot.corpus._pipeline.CorpusPipeline")
@@ -21,9 +21,9 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
     `scikitplot.corpus._similarity.RetrievalIndex`
     :   Search engine.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Typical usage:
+    **User note:** Typical usage:
 
     ```
     from scikitplot.corpus import CorpusBuilder, BuilderConfig
@@ -55,14 +55,13 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
 
     ```
 
-    ****Developer note:**** The builder is the single orchestration
+    **Developer note:** The builder is the single orchestration
     point. It lazily creates component instances on first use
     and caches them. Each `build()` call produces an independent
     `BuildResult`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> builder = CorpusBuilder(BuilderConfig(embed=True))
     >>> result = builder.build("./data/books/")
@@ -70,9 +69,8 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
     >>> lc_docs = builder.to_langchain()
 
     ```
-    Go BackOpen In Tab
 
-    add(**input\_path**, **\***, **source\_title=None**, **source\_author=None**, **source\_type=None**, **collection\_id=None**, **rebuild\_index=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L972)[#](#scikitplot.corpus.CorpusBuilder.add "Link to this definition")
+    add(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *source\_type=None*, *collection\_id=None*, *rebuild\_index=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L972)
     :   Add sources to an existing corpus without re-processing.
 
         Incrementally ingests new sources and appends their documents to
@@ -80,24 +78,24 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         similarity index to include the new documents.
 
         Parameters:
-        :   ****input\_path****str, Path, or Sequence[str | Path]
+        :   **input\_path**str, Path, or Sequence[str | Path]
             :   File path(s), directory path(s), or URL(s) to add.
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Override title for new sources.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Override author for new sources.
 
-            ****source\_type****str or None, optional
+            **source\_type**str or None, optional
             :   Override `source_type` for new sources (e.g. `"audio"`).
                 When `None` the type is inferred from each file extension.
                 Default: `None`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Override collection id for new sources.
 
-            ****rebuild\_index****bool, optional
+            **rebuild\_index**bool, optional
             :   When `True` and `config.build_index` is enabled,
                 rebuild the similarity index with all documents (existing +
                 new). Default: `True`.
@@ -114,19 +112,19 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
             :   If no valid sources are found.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path** **|** **Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path****]**)
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_type**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****rebuild\_index**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path* *|* *Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path**]*)
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_type** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **rebuild\_index** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
         Return type:
         :   [BuildResult](scikitplot.corpus.BuildResult.html#scikitplot.corpus.BuildResult "scikitplot.corpus.BuildResult")
 
-        Notes
+        **Notes**
 
-        ****User note:**** Use this to extend a corpus after the initial
+        **User note:** Use this to extend a corpus after the initial
         `build()`:
 
         ```
@@ -137,16 +135,16 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
 
         ```
 
-        ****Developer note:**** Normalisation, enrichment, and embedding
+        **Developer note:** Normalisation, enrichment, and embedding
         are applied to the new documents only. The index is rebuilt
         from scratch over all documents because incremental index
         updates are not supported by all backends.
 
-    build(**input\_path**, **\***, **source\_title=None**, **source\_author=None**, **collection\_id=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L782)[#](#scikitplot.corpus.CorpusBuilder.build "Link to this definition")
+    build(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *collection\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L782)
     :   Build a corpus from one or more sources.
 
         Parameters:
-        :   ****input\_path****str, Path, or Sequence[str | Path]
+        :   **input\_path**str, Path, or Sequence[str | Path]
             :   File path(s), directory path(s), or URL(s). Accepts:
 
                 * A single file path: `"hamlet.txt"`
@@ -154,13 +152,13 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
                 * A URL: `"https://example.com/article"`
                 * A list of any mix: `["a.pdf", "b.mp4", "https://..."]`
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Override `config.source_title` for this build.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Override `config.source_author`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Override `config.collection_id`.
 
         Returns:
@@ -172,18 +170,18 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
             :   If no valid input\_path sources are found.
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path** **|** **Sequence****[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path****]**)
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path* *|* *Sequence**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path**]*)
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
         Return type:
         :   [BuildResult](scikitplot.corpus.BuildResult.html#scikitplot.corpus.BuildResult "scikitplot.corpus.BuildResult")
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L750)[#](#scikitplot.corpus.CorpusBuilder.close "Link to this definition")
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L750)
     :   Clean up temporary files created during downloads/extraction.
 
-        Notes
+        **Notes**
 
         Safe to call multiple times. After calling, the builder can
         still be used — a new temp directory will be created on next
@@ -192,18 +190,18 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   None
 
-    export(**path**, **\***, **format='parquet'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1343)[#](#scikitplot.corpus.CorpusBuilder.export "Link to this definition")
+    export(*path*, *\**, *format='parquet'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1343)
     :   Export documents to a file.
 
         Parameters:
-        :   ****path****str or Path
+        :   **path**str or Path
             :   Output file path.
 
-            ****format****str, optional
+            **format**str, optional
             :   `"csv"`, `"parquet"`, `"jsonl"`, `"json"`,
                 `"pickle"`.
 
-            ****\*\*kwargs****
+            **\*\*kwargs**
             :   Additional kwargs for the export function.
 
         Returns:
@@ -211,32 +209,32 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
             :   The output file path.
 
         Parameters:
-        :   * ****path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **Path**)
-            * ****format**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****kwargs**** (**Any**)
+        :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path*)
+            * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **kwargs** (*Any*)
 
         Return type:
         :   Path
 
-    search(**query**, **\***, **top\_k=10**, **match\_mode='hybrid'**, **filter=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1105)[#](#scikitplot.corpus.CorpusBuilder.search "Link to this definition")
+    search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*, *filter=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1105)
     :   Search the built corpus.
 
         Parameters:
-        :   ****query****str
+        :   **query**str
             :   Natural language query.
 
-            ****top\_k****int, optional
+            **top\_k**int, optional
             :   Maximum results.
 
-            ****match\_mode****str, optional
+            **match\_mode**str, optional
             :   `"strict"`, `"keyword"`, `"semantic"`, or
                 `"hybrid"`.
 
-            ****filter****Filter, mapping or None, optional
+            **filter**Filter, mapping or None, optional
             :   Restrict the search to matching documents (R2-2); see
                 [`search`](scikitplot.corpus.RetrievalIndex.html#scikitplot.corpus.RetrievalIndex.search "scikitplot.corpus.RetrievalIndex.search").
 
-            ****\*\*kwargs****
+            **\*\*kwargs**
             :   Additional `RetrievalConfig` parameters.
 
         Returns:
@@ -252,16 +250,16 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
                 no embedding engine is configured.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****top\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****match\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****filter**** (**Any** **|** **None**)
-            * ****kwargs**** (**Any**)
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **top\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **match\_mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **filter** (*Any* *|* *None*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1310)[#](#scikitplot.corpus.CorpusBuilder.to_huggingface "Link to this definition")
+    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1310)
     :   Export as HuggingFace Dataset.
 
         Returns:
@@ -270,7 +268,7 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   Any
 
-    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1332)[#](#scikitplot.corpus.CorpusBuilder.to_jsonl "Link to this definition")
+    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1332)
     :   Export as JSONL lines.
 
         Yields:
@@ -279,7 +277,7 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   Iterator[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1183)[#](#scikitplot.corpus.CorpusBuilder.to_langchain "Link to this definition")
+    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1183)
     :   Export documents as LangChain `Document` objects.
 
         Returns:
@@ -288,7 +286,7 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1289)[#](#scikitplot.corpus.CorpusBuilder.to_langchain_retriever "Link to this definition")
+    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1289)
     :   Create a LangChain-compatible retriever.
 
         Returns:
@@ -297,58 +295,58 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   Any
 
-    to\_langgraph\_state(**query=''**, **match\_mode=''**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1194)[#](#scikitplot.corpus.CorpusBuilder.to_langgraph_state "Link to this definition")
+    to\_langgraph\_state(*query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1194)
     :   Export as LangGraph-compatible state dict.
 
         Returns:
         :   dict[str, Any]
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****match\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **match\_mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
-    to\_mcp\_resources(**uri\_prefix='corpus://'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1213)[#](#scikitplot.corpus.CorpusBuilder.to_mcp_resources "Link to this definition")
+    to\_mcp\_resources(*uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1213)
     :   Export as MCP resources.
 
         Returns:
         :   list[dict[str, Any]]
 
         Parameters:
-        :   ****uri\_prefix**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **uri\_prefix** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]]
 
-    to\_mcp\_server(**server\_name='corpus-search'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1262)[#](#scikitplot.corpus.CorpusBuilder.to_mcp_server "Link to this definition")
+    to\_mcp\_server(*server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1262)
     :   Create an MCP server adapter.
 
         Parameters:
-        :   ****server\_name****str, optional
+        :   **server\_name**str, optional
             :   MCP server name.
 
         Returns:
         :   MCPCorpusServer
 
         Parameters:
-        :   ****server\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **server\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   Any
 
-    to\_mcp\_tool\_result(**query**, **\***, **top\_k=10**, **match\_mode='hybrid'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1230)[#](#scikitplot.corpus.CorpusBuilder.to_mcp_tool_result "Link to this definition")
+    to\_mcp\_tool\_result(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1230)
     :   Search and format result as MCP tool response.
 
         Parameters:
-        :   ****query****str
+        :   **query**str
             :   Search query.
 
-            ****top\_k****int, optional
+            **top\_k**int, optional
             :   Maximum results.
 
-            ****match\_mode****str, optional
+            **match\_mode**str, optional
             :   Match mode.
 
         Returns:
@@ -356,14 +354,14 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
             :   MCP `tools/call` response.
 
         Parameters:
-        :   * ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****top\_k**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-            * ****match\_mode**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   * **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **top\_k** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+            * **match\_mode** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
-    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_corpus_builder.py#L1321)[#](#scikitplot.corpus.CorpusBuilder.to_rag_tuples "Link to this definition")
+    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1321)
     :   Export as `(text, metadata, embedding)` tuples.
 
         Returns:
@@ -372,7 +370,7 @@ class scikitplot.corpus.CorpusBuilder(**config=None**, **\***, **factories=None*
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any], Any]]
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_knowledge_script_thumb.png)
 

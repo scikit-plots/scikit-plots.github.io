@@ -1,6 +1,6 @@
-# BASIC\_FORMAT[#](#basic-format "Link to this heading")
+# BASIC\_FORMAT
 
-scikitplot.logging.BASIC\_FORMAT = '%(levelname)s:%(name)s:%(message)s'[#](#scikitplot.logging.BASIC_FORMAT "Link to this definition")
+scikitplot.logging.BASIC\_FORMAT = '%(levelname)s:%(name)s:%(message)s'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

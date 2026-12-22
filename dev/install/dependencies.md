@@ -1,8 +1,8 @@
-# [Dependencies](#id17)[#](#dependencies "Link to this heading")
+# [Dependencies](#id17)
 
-## [Runtime dependencies](#id18)[#](#runtime-dependencies "Link to this heading")
+## [Runtime dependencies](#id18)
 
-### Required[#](#required "Link to this heading")
+### Required
 
 When installing through a package manager like `pip` or `conda`, the
 mandatory dependencies are automatically installed. This list is mainly for
@@ -19,15 +19,15 @@ reference.
 * [Pillow](https://pillow.readthedocs.io/en/latest/) (>= 9.0)
 * [pyparsing](https://pypi.org/project/pyparsing/) (>= 3)
 
-### Optional[#](#optional "Link to this heading")
+### Optional
 
 The following packages and tools are not required but extend the capabilities
 of Matplotlib.
 
-#### Backends[#](#backends "Link to this heading")
+#### Backends
 
 Matplotlib figures can be rendered to various user interfaces. See
-[What is a backend?](https://matplotlib.org/devdocs/users/explain/figure/backends.html#what-is-a-backend "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") for more details on the optional Matplotlib backends
+[What is a backend?](https://matplotlib.org/devdocs/users/explain/figure/backends.html#what-is-a-backend "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") for more details on the optional Matplotlib backends
 and the capabilities they provide.
 
 * [Tk](https://docs.python.org/3/library/tk.html) (>= 8.5, != 8.6.0 or 8.6.1): for the Tk-based backends. Tk is part of
@@ -46,19 +46,19 @@ and the capabilities they provide.
 * [ipykernel](https://pypi.org/project/ipykernel/): for the nbagg backend.
 * macOS (>= 10.12): for the macosx backend.
 
-#### Animations[#](#animations "Link to this heading")
+#### Animations
 
 * [ffmpeg](https://www.ffmpeg.org/): for saving movies.
 * [ImageMagick](https://www.imagemagick.org/script/index.php): for saving
   animated gifs.
 
-#### Font handling and rendering[#](#font-handling-and-rendering "Link to this heading")
+#### Font handling and rendering
 
 * [LaTeX](https://www.latex-project.org/) (with [cm-super](https://ctan.org/pkg/cm-super) and [underscore](https://ctan.org/pkg/underscore)) and [GhostScript (>= 9.0)](https://ghostscript.com/releases/): for rendering text with LaTeX.
 * [fontconfig](https://www.fontconfig.org) (>= 2.7): for detection of system
   fonts on Linux.
 
-### C libraries[#](#c-libraries "Link to this heading")
+### C libraries
 
 Matplotlib brings its own copies of the following libraries:
 
@@ -71,13 +71,13 @@ Additionally, Matplotlib depends on:
 * [QHull](http://www.qhull.org/) (>= 8.0.2): a library for computing triangulations (note that this version is
   also known as 2020.2)
 
-#### Download during install[#](#download-during-install "Link to this heading")
+#### Download during install
 
 By default, Matplotlib downloads and builds its own copies of Qhull and FreeType.
 The vendored version of FreeType is necessary to run the test suite, because
 different versions of FreeType rasterize characters differently.
 
-#### Use system libraries[#](#use-system-libraries "Link to this heading")
+#### Use system libraries
 
 To force Matplotlib to use a copy of FreeType or Qhull already installed in your system,
 you must [pass configuration settings to Meson via meson-python](https://meson-python.readthedocs.io/en/stable/how-to-guides/config-settings.html):
@@ -145,7 +145,7 @@ git clean -xfd
 
 ```
 
-#### From source files[#](#from-source-files "Link to this heading")
+#### From source files
 
 If the automatic download does not work (for example, on air-gapped systems) it is
 preferable to instead use system libraries. However you can manually download the
@@ -154,7 +154,7 @@ repository. The expected SHA256 hashes of the downloaded tarballs are in
 `subprojects/*.wrap` if you wish to verify them, but they will also be checked by
 the build system before unpacking.
 
-### Minimum pip / manylinux support (linux)[#](#minimum-pip-manylinux-support-linux "Link to this heading")
+### Minimum pip / manylinux support (linux)
 
 Matplotlib publishes [manylinux wheels](https://github.com/pypa/manylinux)
 which have a minimum version of pip which will recognize the wheels
@@ -163,9 +163,9 @@ which have a minimum version of pip which will recognize the wheels
 
 In all cases the required version of pip is embedded in the CPython source.
 
-## [Build dependencies](#id19)[#](#build-dependencies "Link to this heading")
+## [Build dependencies](#id19)
 
-### Python[#](#setup-dependencies "Link to this heading")
+### Python
 
 `pip` normally builds packages using [build isolation](https://pip.pypa.io/en/stable/reference/build-system/ "(in pip v26.3)"),
 which means that `pip` installs the dependencies listed here for the
@@ -183,7 +183,7 @@ means that the dependencies must be explicitly installed, either by [creating a 
   Also a runtime dependency for editable installs.
 * [NumPy](https://numpy.org/) (>= 1.22). Also a runtime dependency.
 
-### Compilers and external build tools[#](#compilers-and-external-build-tools "Link to this heading")
+### Compilers and external build tools
 
 When setting up a virtual environment for development, [ninja](https://ninja-build.org/)
 (>= 1.8.2) may need to be installed separately. This may be available
@@ -192,14 +192,14 @@ as a [pre-built binary](https://github.com/ninja-build/ninja/releases) or from a
 or bundled with Meson. Ninja may also be installed via `pip` if otherwise not
 available.
 
-#### Compilers[#](#compilers "Link to this heading")
+#### Compilers
 
 Matplotlib requires a C++ compiler that supports C++17, and each platform has a
 development environment that must be installed before a compiler can be installed.
 You may also need to install headers for various libraries used in the compiled extension
 source files.
 
-Linux
+**Linux**
 
 On some Linux systems, you can install a meta-build package. For example,
 on Ubuntu `apt install build-essential` with elevated privileges.
@@ -207,13 +207,11 @@ on Ubuntu `apt install build-essential` with elevated privileges.
 Otherwise, use the system distribution’s package manager to install
 [gcc](#compiler-table).
 
-
-macOS
+**macOS**
 
 Install [Xcode](https://developer.apple.com/xcode/) for Apple platform development.
 
-
-Windows
+**Windows**
 
 Install [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/?q=build+tools)
 
@@ -224,33 +222,33 @@ the “Optional” subheading, but are required to build Matplotlib from source.
 
 Alternatively, you can install a Linux-like environment such as [CygWin](https://www.cygwin.com/)
 or [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
-If using [MinGW-64](https://www.mingw-w64.org/), we require ****v6**** of the
+If using [MinGW-64](https://www.mingw-w64.org/), we require **v6** of the
 ``Mingw-w64-x86_64-headers`.
 
 We highly recommend that you install a compiler using your platform tool, i.e., Xcode,
-VS Code or Linux package manager. Choose ****one**** compiler from this list:
+VS Code or Linux package manager. Choose **one** compiler from this list:
 
 | compiler | minimum version | platforms | notes |
 | --- | --- | --- | --- |
-| GCC | ****7.2**** | Linux, macOS, Windows | [gcc 7.2](https://gcc.gnu.org/projects/cxx-status.html#cxx17), [GCC: Binaries](https://gcc.gnu.org/install/binaries.html), |
-| Clang (LLVM) | ****5**** | Linux, macOS | [clang 5](https://clang.llvm.org/cxx_status.html), [LLVM](https://releases.llvm.org/download.html) |
-| MSVC++ | ****16.0**** | Windows | [Visual Studio 2019 C++](https://docs.microsoft.com/en-us/cpp/overview/visual-cpp-language-conformance?view=msvc-160) |
+| GCC | **7.2** | Linux, macOS, Windows | [gcc 7.2](https://gcc.gnu.org/projects/cxx-status.html#cxx17), [GCC: Binaries](https://gcc.gnu.org/install/binaries.html), |
+| Clang (LLVM) | **5** | Linux, macOS | [clang 5](https://clang.llvm.org/cxx_status.html), [LLVM](https://releases.llvm.org/download.html) |
+| MSVC++ | **16.0** | Windows | [Visual Studio 2019 C++](https://docs.microsoft.com/en-us/cpp/overview/visual-cpp-language-conformance?view=msvc-160) |
 
-## [Test dependencies](#id20)[#](#test-dependencies "Link to this heading")
+## [Test dependencies](#id20)
 
 This section lists the additional software required for
 [running the tests](https://docs.xarray.dev/en/stable/user-guide/testing.html#testing "(in xarray v2026.12.0)").
 
-### Required[#](#id9 "Link to this heading")
+### Required
 
 * [pytest](https://docs.pytest.org/en/stable/) (>= 7.0.0)
 
-### Optional[#](#id10 "Link to this heading")
+### Optional
 
 In addition to all of the optional dependencies on the main library, for
 testing the following will be used if they are installed.
 
-#### Python[#](#id11 "Link to this heading")
+#### Python
 
 These packages are installed when [creating a virtual environment](../devel/guide_devel_setup.html#dev-environment),
 otherwise they must be installed manually:
@@ -267,7 +265,7 @@ otherwise they must be installed manually:
 * [sphinx](https://pypi.org/project/Sphinx/) used to test our sphinx extensions
 * [xarray](https://pypi.org/project/xarray/) used to test compatibility with xarray
 
-#### External tools[#](#external-tools "Link to this heading")
+#### External tools
 
 * [Ghostscript](https://ghostscript.com/) (>= 9.0, to render PDF files)
 * [Inkscape](https://inkscape.org) (to render SVG files)
@@ -282,12 +280,12 @@ them will be skipped by pytest.
 Inkscape to system PATH”, either for all users or current user, or the
 tests will not find it.
 
-## [Documentation dependencies](#id21)[#](#documentation-dependencies "Link to this heading")
+## [Documentation dependencies](#id21)
 
-### Python[#](#id12 "Link to this heading")
+### Python
 
 The additional Python packages required to build the
-[documentation](https://matplotlib.org/devdocs/devel/document.html#documenting-matplotlib "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") are listed in
+[documentation](https://matplotlib.org/devdocs/devel/document.html#documenting-matplotlib "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") are listed in
 `doc.txt` and can be installed using
 
 ```
@@ -338,9 +336,9 @@ xgboost
 
 ```
 
-### External tools[#](#doc-dependencies-external "Link to this heading")
+### External tools
 
-#### Required[#](#id14 "Link to this heading")
+#### Required
 
 The documentation requires LaTeX and Graphviz. These are not
 Python packages and must be installed separately.
@@ -349,7 +347,7 @@ Python packages and must be installed separately.
 * a LaTeX distribution, e.g. [TeX Live](https://www.tug.org/texlive/) or
   [MikTeX](https://miktex.org/)
 
-##### LaTeX dependencies[#](#latex-dependencies "Link to this heading")
+##### LaTeX dependencies
 
 The following collections must be installed. When using a distribution that does not
 support collections, the packages listed for each collection must be installed. You may
@@ -371,7 +369,7 @@ The following packages must also be installed:
 * [dvipng](https://ctan.org/pkg/dvipng)
 * [pgf](https://ctan.org/pkg/pgf) (if using the pgf backend)
 
-#### Optional[#](#id16 "Link to this heading")
+#### Optional
 
 The documentation can be built without Inkscape and optipng, but the build
 process will raise various warnings.

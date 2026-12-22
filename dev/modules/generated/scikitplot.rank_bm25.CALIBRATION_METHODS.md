@@ -1,6 +1,6 @@
-# CALIBRATION\_METHODS[#](#calibration-methods "Link to this heading")
+# CALIBRATION\_METHODS
 
-scikitplot.rank\_bm25.CALIBRATION\_METHODS = ('sigmoid', 'isotonic')[#](#scikitplot.rank_bm25.CALIBRATION_METHODS "Link to this definition")
+scikitplot.rank\_bm25.CALIBRATION\_METHODS = ('sigmoid', 'isotonic')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

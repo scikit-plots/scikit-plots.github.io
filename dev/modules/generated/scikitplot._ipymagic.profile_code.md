@@ -1,25 +1,25 @@
-# profile\_code[#](#profile-code "Link to this heading")
+# profile\_code
 
-scikitplot.\_ipymagic.profile\_code(**code**, **namespace**, **local\_namespace=None**, **\***, **sort='cumulative'**, **limit=25**, **stats\_file=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/_ipymagic/_profiling.py#L128)[#](#scikitplot._ipymagic.profile_code "Link to this definition")
+scikitplot.\_ipymagic.profile\_code(*code*, *namespace*, *local\_namespace=None*, *\**, *sort='cumulative'*, *limit=25*, *stats\_file=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_profiling.py#L128)
 :   Run `code` under `cProfile` and summarise the profile.
 
     Parameters:
-    :   ****code****code object or str
+    :   **code**code object or str
         :   What to run (`exec`).
 
-        ****namespace****mapping
+        **namespace**mapping
         :   Global namespace (the notebook’s).
 
-        ****local\_namespace****mapping or None, default=None
+        **local\_namespace**mapping or None, default=None
         :   Local namespace; `namespace` when None.
 
-        ****sort****{“cumulative”, “tottime”, “ncalls”}, default=”cumulative”
+        **sort**{“cumulative”, “tottime”, “ncalls”}, default=”cumulative”
         :   Sort key of the table.
 
-        ****limit****int, default=25
+        **limit**int, default=25
         :   Rows of the table.
 
-        ****stats\_file****str or None, default=None
+        **stats\_file**str or None, default=None
         :   Write the [`pstats`](https://docs.python.org/3/library/pstats.html#module-pstats "(in Python v3.15)") data there (readable by `pstats`,
             snakeviz, `python -m pstats`).
 
@@ -40,19 +40,18 @@ scikitplot.\_ipymagic.profile\_code(**code**, **namespace**, **local\_namespace=
         :   For a bad `sort`, `limit` or `stats_file` (nothing is run).
 
     Parameters:
-    :   * ****code**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
-        * ****namespace**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****local\_namespace**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****sort**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****limit**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****stats\_file**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **code** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        * **namespace** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **local\_namespace** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **sort** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **limit** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **stats\_file** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[**ProfileResult**](scikitplot._ipymagic.ProfileResult.html#scikitplot._ipymagic.ProfileResult "scikitplot._ipymagic._results.ProfileResult"), [BaseException](https://docs.python.org/3/builtins/exceptions.html#BaseException "(in Python v3.15)") | None]
+    :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[*ProfileResult*](scikitplot._ipymagic.ProfileResult.html#scikitplot._ipymagic.ProfileResult "scikitplot._ipymagic._results.ProfileResult"), [BaseException](https://docs.python.org/3/builtins/exceptions.html#BaseException "(in Python v3.15)") | None]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot._ipymagic import profile_code
     >>> result, error = profile_code("sum(range(10))", {})
@@ -60,9 +59,8 @@ scikitplot.\_ipymagic.profile\_code(**code**, **namespace**, **local\_namespace=
     True
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_profiler_thumb.png)
 

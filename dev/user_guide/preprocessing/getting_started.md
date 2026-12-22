@@ -1,4 +1,4 @@
-# Getting started[#](#getting-started "Link to this heading")
+# Getting started
 
 Use `DummyCodeEncoder` when you need fit/transform semantics:
 

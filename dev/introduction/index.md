@@ -1,8 +1,8 @@
 🤗 Welcome to Scikit-plots 101
   
- 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
+ 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
 
-# Introduction[#](#introduction "Link to this heading")
+# Introduction
 
 **Installation**
 
@@ -10,12 +10,14 @@
   * [Installing the latest release](../install/installation.html#installing-the-latest-release)
   * [Installing A lightweight version `scikit-plots-x`](../install/installation.html#installing-a-lightweight-version-scikit-plots-x)
   * [Dependencies](../install/installation.html#dependencies)
+
 **Quickstart Tutorial**
 
 * [Quick Start](quick_start.html)
   * [A Simple Example](quick_start.html#a-simple-example)
   * [One More Example](quick_start.html#one-more-example)
   * [Now what?](quick_start.html#now-what)
+
 **Getting Started Guide**
 
 * [Getting Started](getting_started.html)
@@ -28,7 +30,7 @@
   * [Community and Support](getting_started.html#community-and-support)
   * [Conclusion](getting_started.html#conclusion)
 
-**Indices and Tables**:
+*Indices and Tables*:
 
 * [Index](../genindex.html)
 * [Module Index](../py-modindex.html)

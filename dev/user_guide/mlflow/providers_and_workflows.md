@@ -1,4 +1,4 @@
-# Providers and workflows[#](#providers-and-workflows "Link to this heading")
+# Providers and workflows
 
 `MlflowProvider` is the customization seam for applications that need to
 replace selected upstream interactions without forking the integration layer.

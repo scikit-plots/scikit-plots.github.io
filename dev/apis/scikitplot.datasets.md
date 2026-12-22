@@ -1,4 +1,4 @@
-# scikitplot.datasets[#](#module-scikitplot.datasets "Link to this heading")
+# scikitplot.datasets
 
 Utilities to load popular datasets and artificial data generators.
 
@@ -18,7 +18,7 @@ scikitplot.datasets
 
 ```
 
-## Load an example dataset[#](#module-scikitplot.datasets._load_dataset "Link to this heading")
+## Load an example dataset
 
 Load an example dataset from the online repository (requires internet if any).
 

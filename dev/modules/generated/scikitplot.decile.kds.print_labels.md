@@ -1,6 +1,6 @@
-# print\_labels[#](#print-labels "Link to this heading")
+# print\_labels
 
-scikitplot.decile.kds.print\_labels(**\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/kds/_kds.py#L77)[#](#scikitplot.decile.kds.print_labels "Link to this definition")
+scikitplot.decile.kds.print\_labels(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L77)
 :   Display a legend for the abbreviations of decile table column names.
 
     Added in version 0.3.9.
@@ -24,13 +24,12 @@ scikitplot.decile.kds.print\_labels(**\*\*kwargs**)[[source]](https://github.com
     [`plot_ks_statistic`](scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic "scikitplot.decile.kds.plot_ks_statistic")
     :   Generates the Kolmogorov-Smirnov (KS) Statistic Plot from labels and probabilities.
 
-    References
+    **References**
 
     [1] [tensorbored/kds](https://github.com/tensorbored/kds/blob/master/kds/metrics.py#L382)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import scikitplot.decile.kds as kds
     >>> kds.print_labels()
@@ -60,6 +59,3 @@ scikitplot.decile.kds.print\_labels(**\*\*kwargs**)[[source]](https://github.com
      lift             : Cumuative Lift Value decile-wise
 
     ```
-    Go BackOpen In Tab
-
-Make live

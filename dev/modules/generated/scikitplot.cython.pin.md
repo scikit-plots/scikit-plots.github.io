@@ -1,22 +1,22 @@
-# pin[#](#pin "Link to this heading")
+# pin
 
-scikitplot.cython.pin(**key**, **\***, **alias**, **cache\_dir=None**, **overwrite=False**, **lock\_timeout\_s=60.0**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_pins.py#L160)[#](#scikitplot.cython.pin "Link to this definition")
+scikitplot.cython.pin(*key*, *\**, *alias*, *cache\_dir=None*, *overwrite=False*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_pins.py#L160)
 :   Pin a cache key under a human-friendly alias.
 
     Parameters:
-    :   ****key****str
+    :   **key**str
         :   Cache key (64 hex chars).
 
-        ****alias****str
+        **alias**str
         :   Alias name (identifier-like).
 
-        ****cache\_dir****str or pathlib.Path or None, default=None
+        **cache\_dir**str or pathlib.Path or None, default=None
         :   Cache root. If None, uses the default cache location.
 
-        ****overwrite****bool, default=False
+        **overwrite**bool, default=False
         :   If False, collisions raise ValueError. If True, overwrite existing mapping.
 
-        ****lock\_timeout\_s****float, default=60.0
+        **lock\_timeout\_s**float, default=60.0
         :   Max seconds to wait for the pin registry lock.
 
     Returns:
@@ -28,16 +28,16 @@ scikitplot.cython.pin(**key**, **\***, **alias**, **cache\_dir=None**, **overwri
         :   If alias/key are invalid or a collision occurs without overwrite.
 
     Parameters:
-    :   * ****key**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****alias**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****cache\_dir**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
-        * ****overwrite**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****lock\_timeout\_s**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **key** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **alias** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **cache\_dir** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
+        * **overwrite** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **lock\_timeout\_s** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
     Return type:
     :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_00_quickstart_compile_and_load_thumb.png)
 

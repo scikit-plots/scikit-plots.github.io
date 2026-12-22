@@ -1,4 +1,4 @@
-# The command line[#](#the-command-line "Link to this heading")
+# The command line
 
 Two entry points reach the same CleanPrompt command surface:
 
@@ -11,7 +11,7 @@ scikitplot cleanprompt doctor
 The base command needs no optional package: it is always runnable. Optional
 features say what they need when you ask for them.
 
-## The commands[#](#the-commands "Link to this heading")
+## The commands
 
 Grouped by what you are trying to do. Aliases are conveniences; automation
 should prefer the canonical names.
@@ -46,7 +46,7 @@ python -m scikitplot.cleanprompt encode --help
 
 ```
 
-## Giving it text[#](#giving-it-text "Link to this heading")
+## Giving it text
 
 Every command that reads text — `encode`, `decode`, `redact`,
 `inspect`, `scan`, `roundtrip` — takes it three ways:
@@ -64,7 +64,7 @@ neither at a terminal and the command says, on standard error, that it is
 reading standard input and that Ctrl-D on a blank line ends the paste.
 
 For prose with parentheses, quotes, `$` or backticks, use a heredoc with a
-****quoted**** delimiter, which stops the shell from interpreting anything:
+**quoted** delimiter, which stops the shell from interpreting anything:
 
 ```
 cleanprompt encode <<'END'
@@ -73,7 +73,7 @@ END
 
 ```
 
-## The option grammar[#](#the-option-grammar "Link to this heading")
+## The option grammar
 
 * `--` ends the options: everything after it is text, even a token that
   starts with a dash. `cleanprompt inspect -- --this-is-text`.
@@ -86,12 +86,12 @@ END
 * Short aliases: `-h/--help`, `-V/--version`, `-i/--in`, `-o/--out`,
   `-f/--format`, `-k/--kinds`, `-q/--quiet`.
 
-## The vault on the command line[#](#the-vault-on-the-command-line "Link to this heading")
+## The vault on the command line
 
-### Where it lives[#](#where-it-lives "Link to this heading")
+### Where it lives
 
-A vault holds the removed values ****in clear text**** unless encrypted. Its
-default location is deliberately **not** the working directory — this tool runs
+A vault holds the removed values **in clear text** unless encrypted. Its
+default location is deliberately *not* the working directory — this tool runs
 inside checkouts, and a vault beside the input file is one `git add .` from
 committing the values you were trying not to send. The path is resolved in
 this order:
@@ -106,7 +106,7 @@ On POSIX systems the directory is created `0700` and the file `0600`, at
 creation. Every write names the vault on standard error, and `doctor`
 reports the resolved path as `configuration.vault_path`.
 
-### Append or overwrite[#](#append-or-overwrite "Link to this heading")
+### Append or overwrite
 
 `encode` defaults to `--vault-mode append`
 :   a conversation: a value keeps the label it was first given, and a reply
@@ -123,7 +123,7 @@ still restores normally.
 Two commands that share a vault file hold a lock on it from read to write,
 and the file is replaced atomically, never truncated.
 
-### Ending a conversation[#](#ending-a-conversation "Link to this heading")
+### Ending a conversation
 
 ```
 python -m scikitplot.cleanprompt forget
@@ -136,7 +136,7 @@ holds — never a value. The second deletes it, even if it is damaged.
 Unlinking a file is not a promise of physical erasure on journalling
 filesystems, SSDs, or backups.
 
-### Encryption[#](#encryption "Link to this heading")
+### Encryption
 
 For values that must not be stored as clear text, encrypt the vault. The
 portable cipher needs nothing installed; Fernet is the optional
@@ -161,14 +161,14 @@ encrypt-then-MAC with the label inside the tag) whose steps are written out
 in the module so they can be reviewed; it is not a reviewed implementation of
 AES. Fernet is the better primitive where `cryptography` can be installed.
 
-## Reading a reply[#](#reading-a-reply "Link to this heading")
+## Reading a reply
 
 `decode` repairs a bounded set of rewrites a model makes to placeholders —
 case, separator, Markdown escaping, line wrapping — and reports each repair.
 `--exact` restores only the exact issued spelling; `--strict` refuses a
 reply containing a placeholder the vault never issued.
 
-## Exit status[#](#exit-status "Link to this heading")
+## Exit status
 
 Exit status is part of the scripting contract:
 
@@ -182,7 +182,7 @@ Exit status is part of the scripting contract:
 | `130` | interrupted |
 | `141` | downstream pipe closed early |
 
-## A CI gate[#](#a-ci-gate "Link to this heading")
+## A CI gate
 
 ```
 cleanprompt scan --profile strict --in prompts/system.txt

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-ipymagic-plot-ipymagic-scikit-plots-cleanprompt-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Clean a Prompt in a Notebook Cell with `%%scikitplot`[#](#clean-a-prompt-in-a-notebook-cell-with-scikitplot "Link to this heading")
+# Clean a Prompt in a Notebook Cell with `%%scikitplot`
 
 The cell form `%%scikitplot COMMAND` gives the cell’s text to the command
 on standard input. With `cleanprompt` that turns a notebook cell into a
@@ -16,7 +16,7 @@ The steps:
 3. read what ran (exit code, output, where it ran);
 4. the edge cases: an empty cell, a command that needs no input.
 
-`cleanprompt` is a **delegated** command: it runs in a subprocess of the
+`cleanprompt` is a *delegated* command: it runs in a subprocess of the
 kernel’s own Python, streamed, and stopped by the interrupt button or by the
 `timeout` setting. Every value below is reserved for documentation.
 
@@ -26,7 +26,7 @@ kernel’s own Python, streamed, and stopped by the interrupt button or by the
 
 ```
 
-## A vault for this example[#](#a-vault-for-this-example "Link to this heading")
+## A vault for this example
 
 `cleanprompt` writes the removed values to a vault. By default that is a
 file in your state directory; here a temporary folder keeps the example
@@ -56,7 +56,7 @@ cleanprompt runs in a subprocess: True
 
 ```
 
-## Redact a cell[#](#redact-a-cell "Link to this heading")
+## Redact a cell
 
 ```
 %%scikitplot cleanprompt redact --vault {vault}
@@ -101,7 +101,7 @@ safe to send: Mail me at [EMAIL-1] or call [PHONE-1].
 
 ```
 
-## Restore a reply[#](#restore-a-reply "Link to this heading")
+## Restore a reply
 
 Send the redacted text to a model; its reply keeps the placeholders. The
 same vault puts the values back:
@@ -128,7 +128,7 @@ A list of words, not a string, is the safe way to pass a path that may hold
 spaces or quotes; a string is split like a shell would (`"a b"` is one
 word).
 
-## Edge cases[#](#edge-cases "Link to this heading")
+## Edge cases
 
 An empty or whitespace-only cell gives the command no input at all, so
 `%%scikitplot cleanprompt --help` behaves like the line magic:
@@ -193,7 +193,7 @@ shutil.rmtree(work)
 
 Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [model-workflow: cleanprompt](../../_tags/model-workflow-cleanprompt.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html)
 
-****Total running time of the script:**** (0 minutes 2.298 seconds)
+**Total running time of the script:** (0 minutes 2.298 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo12.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/ipymagic/plot_ipymagic_scikit-plots_cleanprompt.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo12.svg)](../../lite/lab/index.html?path=auto_examples/ipymagic/plot_ipymagic_scikit-plots_cleanprompt.ipynb)
 
@@ -203,7 +203,7 @@ Tags: [model-workflow: ipymagic](../../_tags/model-workflow-ipymagic.html) [mode
 
 [`Download zipped: plot_ipymagic_scikit-plots_cleanprompt.zip`](../../_downloads/6684a75b0563ee4fab20a8dc51f4f2b6/plot_ipymagic_scikit-plots_cleanprompt.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_ipymagic_scikit-plots_thumb.png)
 

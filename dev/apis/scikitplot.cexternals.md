@@ -1,4 +1,4 @@
-# scikitplot.cexternals[#](#module-scikitplot.cexternals "Link to this heading")
+# scikitplot.cexternals
 
 C-External libraries vendored for high-performance extensions for Scikit-Plots.
 
@@ -10,9 +10,9 @@ These modules wrap native backends (e.g. Annoy, NumCpp, F2PY-generated code)
 through Python extension interfaces to ensure consistent performance and
 availability across environments, without relying on separate system installs.
 
-****User guide.**** See the [C-Externals (experimental)](../user_guide/cexternals/index.html#cexternals-index) section for further details.
+**User guide.** See the [C-Externals (experimental)](../user_guide/cexternals/index.html#cexternals-index) section for further details.
 
-## Spotify ANNoy as submodule.[#](#module-scikitplot.cexternals._annoy "Link to this heading")
+## Spotify ANNoy as submodule.
 
 High-level Python interface for the C++ ANNoy backend.
 
@@ -29,16 +29,15 @@ Exports:
 * [spotify/annoy](https://github.com/spotify/annoy)
 * <https://pypi.org/project/annoy>
 
-References
+**References**
 
 [[1](#id1)]
 
 [Spotify AB. (2013). “Approximate Nearest Neighbors Oh Yeah”
 Github. https://github.com/spotify/annoy](https://github.com/spotify/annoy)
 
-Examples
+**Examples**
 
-Try it in your browser!
 ```
 >>> import random; random.seed(0)
 >>> # from annoy import Annoy, AnnoyIndex
@@ -54,11 +53,10 @@ Try it in your browser!
 >>> t.get_nns_by_item(0, 1)  # Find nearest neighbor
 
 ```
-Go BackOpen In Tab
 
-****User guide.**** See the [spotify/ANNoy Vector Database (Approximate Nearest Neighbors)](../user_guide/cexternals/_annoy/index.html#cexternals-annoy-index) section for further details.
+**User guide.** See the [spotify/ANNoy Vector Database (Approximate Nearest Neighbors)](../user_guide/cexternals/_annoy/index.html#cexternals-annoy-index) section for further details.
 
-Class inheritance
+**Class inheritance**
 
 ![Inheritance diagram of _annoy.Annoy, _annoy.AnnoyIndex](../_images/inheritance-b1e21d161c56dba43cb82ff7e170907bdae6ecad.png)
 
@@ -77,7 +75,7 @@ Class inheritance
 | [`_annoy.Annoy`](../modules/generated/scikitplot.cexternals._annoy.Annoy.html#scikitplot.cexternals._annoy.Annoy "scikitplot.cexternals._annoy.Annoy") | Compiled with GCC/Clang. |
 | [`_annoy.AnnoyIndex`](../modules/generated/scikitplot.cexternals._annoy.AnnoyIndex.html#scikitplot.cexternals._annoy.AnnoyIndex "scikitplot.cexternals._annoy.AnnoyIndex") |  |
 
-## astropy stats as submodule.[#](#module-scikitplot.cexternals._astropy "Link to this heading")
+## astropy stats as submodule.
 
 Astropy is a package intended to contain core functionality and some
 common tools needed for performing astronomy and astrophysics research with
@@ -87,13 +85,13 @@ managing them.
 Documentation is available in the docstrings and
 online at <https://www.astropy.org/>.
 
-****User guide.**** See the [Astropy (experimental)](../user_guide/cexternals/_astropy/index.html#cexternals-astropy-index) section for further details.
+**User guide.** See the [Astropy (experimental)](../user_guide/cexternals/_astropy/index.html#cexternals-astropy-index) section for further details.
 
 |  |  |
 | --- | --- |
 | [`_astropy.stats`](../modules/generated/scikitplot.cexternals._astropy.stats.html#module-scikitplot.cexternals._astropy.stats "scikitplot.cexternals._astropy.stats") | This subpackage contains statistical tools provided for or used by Astropy. |
 
-## NumPy f2py as submodule.[#](#module-scikitplot.cexternals._f2py "Link to this heading")
+## NumPy f2py as submodule.
 
 Fortran to Python Interface Generator.
 
@@ -111,12 +109,12 @@ NO WARRANTY IS EXPRESSED OR IMPLIED. USE AT YOUR OWN RISK.
 * <https://scipy-cookbook.readthedocs.io/items/F2Py.html>
 * <https://scipy-cookbook.readthedocs.io/items/idx_interfacing_with_other_languages.html>
 
-****User guide.**** See the [f2py (experimental)](../user_guide/cexternals/_f2py/index.html#cexternals-f2py-index) section for further details.
+**User guide.** See the [f2py (experimental)](../user_guide/cexternals/_f2py/index.html#cexternals-f2py-index) section for further details.
 
 |  |  |
 | --- | --- |
 | [`_f2py.get_include`](../modules/generated/scikitplot.cexternals._f2py.get_include.html#scikitplot.cexternals._f2py.get_include "scikitplot.cexternals._f2py.get_include") | Return the directory that contains the `fortranobject.c` and `.h` files. |
 
-## NumCpp header’s as submodule.[#](#module-scikitplot.cexternals._numcpp "Link to this heading")
+## NumCpp header’s as submodule.
 
-****User guide.**** See the [NumCpp Header Only C++ (experimental)](../user_guide/cexternals/_numcpp/index.html#cexternals-numcpp-index) section for further details.
+**User guide.** See the [NumCpp Header Only C++ (experimental)](../user_guide/cexternals/_numcpp/index.html#cexternals-numcpp-index) section for further details.

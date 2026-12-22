@@ -1,4 +1,4 @@
-# f2py (experimental)[#](#f2py-experimental "Link to this heading")
+# f2py (experimental)
 
 Fortran to Python Interface Generator [`_f2py`](../../../apis/scikitplot.cexternals.html#module-scikitplot.cexternals._f2py "scikitplot.cexternals._f2py").
 

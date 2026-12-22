@@ -1,4 +1,4 @@
-# Functional and LeNet views[#](#functional-and-lenet-views "Link to this heading")
+# Functional and LeNet views
 
 `functional_view` lays layers out in the order of the model’s graph, so
 branches, merges and several inputs or outputs stay readable. It shares the

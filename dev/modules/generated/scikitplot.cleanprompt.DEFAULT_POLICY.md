@@ -1,40 +1,40 @@
-# DEFAULT\_POLICY[#](#default-policy "Link to this heading")
+# DEFAULT\_POLICY
 
-scikitplot.cleanprompt.DEFAULT\_POLICY = RedactionPolicy(kinds=None, allow=(), tag\_style=TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None), overlap=<OverlapStrategy.LONGEST\_WINS: 'LONGEST\_WINS'>, limits=Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096), case\_insensitive=False, min\_confidence=0.0, preserve\_placeholders=True, actions=())[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_policy.py#L)[#](#scikitplot.cleanprompt.DEFAULT_POLICY "Link to this definition")
+scikitplot.cleanprompt.DEFAULT\_POLICY = RedactionPolicy(kinds=None, allow=(), tag\_style=TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None), overlap=<OverlapStrategy.LONGEST\_WINS: 'LONGEST\_WINS'>, limits=Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096), case\_insensitive=False, min\_confidence=0.0, preserve\_placeholders=True, actions=())[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
 :   Complete, declarative configuration for a redaction pass.
 
     Parameters:
-    :   ****kinds****tuple of str, optional
+    :   **kinds**tuple of str, optional
         :   Categories to detect, naming entries of the pattern library. `None`
             means “every pattern enabled by default”.
 
-        ****tag\_style****TagStyle, optional
+        **tag\_style**TagStyle, optional
         :   Placeholder grammar. Defaults to [`DEFAULT_TAG_STYLE`](scikitplot.cleanprompt.DEFAULT_TAG_STYLE.html#scikitplot.cleanprompt.DEFAULT_TAG_STYLE "scikitplot.cleanprompt.DEFAULT_TAG_STYLE").
 
-        ****overlap****OverlapStrategy, default=OverlapStrategy.LONGEST\_WINS
+        **overlap**OverlapStrategy, default=OverlapStrategy.LONGEST\_WINS
         :   Arbitration rule for overlapping detections.
 
-        ****limits****Limits, optional
+        **limits**Limits, optional
         :   Hard bounds. Defaults to [`DEFAULT_LIMITS`](scikitplot.cleanprompt.DEFAULT_LIMITS.html#scikitplot.cleanprompt.DEFAULT_LIMITS "scikitplot.cleanprompt.DEFAULT_LIMITS").
 
-        ****case\_insensitive****bool, default=False
+        **case\_insensitive**bool, default=False
         :   Whether two surfaces that differ only in case share one label.
 
-        ****min\_confidence****float, default=0.0
+        **min\_confidence**float, default=0.0
         :   Detections below this confidence are discarded before resolution.
 
-        ****allow****tuple of str, default=()
+        **allow**tuple of str, default=()
         :   Surfaces that must never be redacted, compared exactly against a
             detection’s own text. An allowlist is the necessary complement to a
             denylist: without it the only way to stop a false positive is to
             disable the whole pattern, which silently removes cover for everything
             else that pattern would have caught.
 
-        ****preserve\_placeholders****bool, default=True
+        **preserve\_placeholders**bool, default=True
         :   Whether text already matching the placeholder grammar is protected from
             re-detection, making redaction idempotent.
 
-        ****actions****tuple of (str, Action), default=()
+        **actions**tuple of (str, Action), default=()
         :   What to do with each kind ([`Action`](scikitplot.cleanprompt.Action.html#scikitplot.cleanprompt.Action "scikitplot.cleanprompt.Action")); a mapping is accepted and
             normalised to sorted pairs. A kind not listed follows `tag_style`.
 
@@ -44,13 +44,13 @@ scikitplot.cleanprompt.DEFAULT\_POLICY = RedactionPolicy(kinds=None, allow=(), t
             `min_confidence` is outside `[0.0, 1.0]`, or if `actions` names
             an unknown action or asks for a surrogate the generator cannot make.
 
-    Notes
+    **Notes**
 
-    ****User notes.**** `case_insensitive=True` is the right choice for names that
+    **User notes.** `case_insensitive=True` is the right choice for names that
     appear in mixed case (“Acme” and “ACME” become one label). Leave it off for
     identifiers where case is meaningful, such as API keys.
 
-    ****Developer notes.**** `preserve_placeholders` is what gives invariant I7.
+    **Developer notes.** `preserve_placeholders` is what gives invariant I7.
     Before detection runs, the engine finds every substring matching the active
     placeholder grammar and treats those ranges as reserved; detectors may still
     report spans there, but resolution drops them. Without this, feeding an
@@ -58,9 +58,8 @@ scikitplot.cleanprompt.DEFAULT\_POLICY = RedactionPolicy(kinds=None, allow=(), t
     inside of a placeholder and destroy it — which is the reproduced upstream
     defect `CP-006`.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> policy = DEFAULT_POLICY.evolve(case_insensitive=True)
     >>> policy.case_insensitive
@@ -71,9 +70,8 @@ scikitplot.cleanprompt.DEFAULT\_POLICY = RedactionPolicy(kinds=None, allow=(), t
     16
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_advanced_script_thumb.png)
 

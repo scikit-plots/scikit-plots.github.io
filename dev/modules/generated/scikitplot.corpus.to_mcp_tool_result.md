@@ -1,16 +1,16 @@
-# to\_mcp\_tool\_result[#](#to-mcp-tool-result "Link to this heading")
+# to\_mcp\_tool\_result
 
-scikitplot.corpus.to\_mcp\_tool\_result(**documents**, **\***, **tool\_name='corpus\_search'**, **is\_error=False**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L324)[#](#scikitplot.corpus.to_mcp_tool_result "Link to this definition")
+scikitplot.corpus.to\_mcp\_tool\_result(*documents*, *\**, *tool\_name='corpus\_search'*, *is\_error=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L324)
 :   Format documents as an MCP `tools/call` response.
 
     Parameters:
-    :   ****documents****Sequence[CorpusDocument]
+    :   **documents**Sequence[CorpusDocument]
         :   Search results.
 
-        ****tool\_name****str, optional
+        **tool\_name**str, optional
         :   Name of the MCP tool that produced these results.
 
-        ****is\_error****bool, optional
+        **is\_error**bool, optional
         :   Whether this response represents an error.
 
     Returns:
@@ -18,16 +18,16 @@ scikitplot.corpus.to\_mcp\_tool\_result(**documents**, **\***, **tool\_name='cor
         :   MCP tool result with `content` array and `isError` flag.
 
     Parameters:
-    :   * ****documents**** ([**Sequence**](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")**[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****tool\_name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****is\_error**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+    :   * **documents** ([*Sequence*](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")*[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **tool\_name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **is\_error** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Notes
+    **Notes**
 
-    ****User note:**** Return this from your MCP server’s
+    **User note:** Return this from your MCP server’s
     `tools/call` handler:
 
     ```
@@ -38,7 +38,7 @@ scikitplot.corpus.to\_mcp\_tool\_result(**documents**, **\***, **tool\_name='cor
 
     ```
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_corpus_who_per_file_script_thumb.png)
 

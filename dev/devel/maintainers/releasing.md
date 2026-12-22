@@ -1,4 +1,4 @@
-# Release procedure for the astropy core package[#](#release-procedure-for-the-astropy-core-package "Link to this heading")
+# Release procedure for the astropy core package
 
 This page describes the release process for the core astropy package. For the average
 coordinated or affiliated package, you can instead check
@@ -14,7 +14,7 @@ In terms of release procedure, there is no difference between major and minor
 releases - the main aspect that distinguishes these is the actual set of
 changes, which should contain no/little API changes in minor releases. In the
 rest of this document we will refer to the lifetime of a major/minor release as
-the **feature release** cycle (which lasts six months).
+the *feature release* cycle (which lasts six months).
 
 The lifetime of a feature release cycle of the core package is as follows:
 
@@ -29,12 +29,12 @@ chronologically.
 > You may need to replace `upstream` on this page with `astropy` or
 whatever remote name you use for the [astropy](https://github.com/astropy/astropy).
 
-## Start of a new release cycle - feature freeze and branching[#](#start-of-a-new-release-cycle-feature-freeze-and-branching "Link to this heading")
+## Start of a new release cycle - feature freeze and branching
 
 As outlined in
 [APE2](https://github.com/astropy/astropy-APEs/blob/main/APE2.rst), astropy
 core package feature releases occur at regular intervals. The first step in a feature release
-cycle is to perform a **feature freeze** which means that we create a new release
+cycle is to perform a *feature freeze* which means that we create a new release
 branch based on the (at the time) latest developer version, and we then subsequently
 no longer add any features to this release branch - only bug fixes, documentation
 updates, and so on. New features can then continue to be added in parallel to the `main` branch.
@@ -143,9 +143,9 @@ The procedure for the feature freeze is as follows:
     with `backport-v<prev_version>.x` to see if they must also be labeled with
     the new version backport label.
 
-## Releasing the first feature release candidate[#](#releasing-the-first-feature-release-candidate "Link to this heading")
+## Releasing the first feature release candidate
 
-### Restricting changes to the release branch[#](#restricting-changes-to-the-release-branch "Link to this heading")
+### Restricting changes to the release branch
 
 This step is optional and could also be done at a later stage in the release process,
 but you may want to temporarily restrict who can push/merge pull requests to the
@@ -154,7 +154,7 @@ branch while you are in the middle of following release steps. If you wish to do
 you can go to the core package repository settings, and under ‘Branches’ and ‘Branch
 protection rules’ you can then add a rule which restricts who can push to the branch.
 
-### Updating the What’s new and contributors[#](#updating-the-what-s-new-and-contributors "Link to this heading")
+### Updating the What’s new and contributors
 
 Make sure to update the “What’s new”
 section with the stats on the number of issues, PRs, and contributors.
@@ -263,7 +263,7 @@ $ git commit -m "Updated list of contributors and .mailmap file"
 Open a pull request to merge this into `main` and mark it as requiring backporting to
 the release branch.
 
-### Ensure continuous integration and intensive tests pass[#](#ensure-continuous-integration-and-intensive-tests-pass "Link to this heading")
+### Ensure continuous integration and intensive tests pass
 
 Make sure that the continuous integration services (e.g., GitHub Actions or CircleCI) are passing
 for the [astropy](https://github.com/astropy/astropy) branch you are going to release.
@@ -284,7 +284,7 @@ tox -e test-alldeps -- --remote-data=any --run-slow --run-hugemem
 
 ```
 
-### Additional notes[#](#additional-notes "Link to this heading")
+### Additional notes
 
 Do not render the changelog with towncrier at this point. This should only be done just before the final
 release. However, it is up to the discretion of the release manager whether to
@@ -292,7 +292,7 @@ open ‘practice’ pull requests to do this as part of the beta/release candida
 process (but they should not be merged in) - if so the process for rendering the changelog is described
 in [Rendering the changelog](#release-procedure-render-changelog).
 
-### Tagging the first release candidate[#](#tagging-the-first-release-candidate "Link to this heading")
+### Tagging the first release candidate
 
 Assuming all the CI passes, you should now be ready to do a first release
 candidate! Ensure you have a GPG key pair available for when git needs to sign
@@ -317,7 +317,7 @@ $ git push upstream v6.0.0rc1
 ```
 > **Warning**
 > It might be tempting to use the `--tags` argument to `git push`,
-but this should **not** be done, as it might push up some unintended tags.
+but this should *not* be done, as it might push up some unintended tags.
 
 At this point if all goes well, the wheels and sdist will be build
 in the release workflow and uploaded to PyPI!
@@ -352,7 +352,7 @@ Additionally, you should update the release calendar by going to
 [astropy/astropy](https://github.com/astropy/astropy/wiki/Release-Calendar) and updating the
 “Actual date” column of this version’s release candidate with the current date.
 
-## Releasing subsequent release candidates[#](#releasing-subsequent-release-candidates "Link to this heading")
+## Releasing subsequent release candidates
 
 It is very likely that some issues will be reported with the first release
 candidate. Any issues should be fixed via pull requests to the `main` branch
@@ -371,9 +371,9 @@ You can then proceed with tagging the second release candidate, as done in
 You can potentially repeat this section for a third or even fourth release candidate if needed. Once no major issues
 come up with a release candidate, you are ready to proceed to the next section.
 
-## Releasing the final version of the feature release[#](#releasing-the-final-version-of-the-feature-release "Link to this heading")
+## Releasing the final version of the feature release
 
-### Rendering the changelog[#](#rendering-the-changelog "Link to this heading")
+### Rendering the changelog
 
 We now need to render the changelog with towncrier (21.9.0 or later). Since it
 is a good idea to review the changelog and fix any line wrap and other issues,
@@ -413,14 +413,14 @@ rather than rendering on `main` and backporting, since the latter would
 render all news fragments into the changelog rather than only the ones
 intended for the e.g. v6.0.x release branch.
 
-### Checking the changelog[#](#checking-the-changelog "Link to this heading")
+### Checking the changelog
 
 Scripts are provided at [astropy/astropy-tools](https://github.com/astropy/astropy-tools/tree/main/pr_consistency)
 to check for consistency between milestones, labels, the presence of pull requests
 in release branches, and the changelog. Follow the instructions in that repository
 to make sure everything is correct for the present release.
 
-### Tagging the final release[#](#tagging-the-final-release "Link to this heading")
+### Tagging the final release
 
 Once the changelog pull request is merged, update your release branch to
 match the upstream version, then (on the release branch), tag the merge
@@ -432,7 +432,7 @@ PyPI.
 Congratulations! You have completed the release! Now there are just a few
 clean-up tasks to finalize the process.
 
-### Post-Release procedures[#](#post-release-procedures "Link to this heading")
+### Post-Release procedures
 
 1. Make sure that ReadTheDocs is building the documentation for the version you
    just released. Also verify that the `stable` ReadTheDocs version builds
@@ -446,8 +446,8 @@ clean-up tasks to finalize the process.
    equivalent list on the Astropy web site at
    [astropy/astropy.github.com](https://github.com/astropy/astropy.github.com).
 4. Cherry-pick the commit rendering the changelog and deleting the fragments and
-   open a PR to the astropy **main** branch. Also make sure you cherry-pick the
-   commit updating the `.mailmap` and `docs/credits.rst` files to the **main**
+   open a PR to the astropy *main* branch. Also make sure you cherry-pick the
+   commit updating the `.mailmap` and `docs/credits.rst` files to the *main*
    branch in a separate PR.
 5. Turn off any branch protection you might have enabled in
    [Restricting changes to the release branch](#release-procedure-restrict-branch).
@@ -482,7 +482,7 @@ clean-up tasks to finalize the process.
 10. In the main branch, update the [SECURITY.md file in the astropy repo](https://github.com/astropy/astropy/blob/main/SECURITY.md) to include the
     newly released version, and as needed mark older versions as not supported.
 
-## Maintaining Bug Fix Releases[#](#maintaining-bug-fix-releases "Link to this heading")
+## Maintaining Bug Fix Releases
 
 Astropy releases, as recommended for most Python projects, follows a
 <major>.<minor>.<micro> version scheme, where the “micro” version is also
@@ -550,7 +550,7 @@ $ git push upstream v6.0.1
 ```
 > **Note**
 > It might be tempting to use the `--tags` argument to `git push`,
-but this should **not** be done, as it might push up some unintended tags.
+but this should *not* be done, as it might push up some unintended tags.
 
 At this point if all goes well, the wheels and sdist will be build
 in the release workflow and uploaded to PyPI!
@@ -580,9 +580,9 @@ to GitHub to overwrite the previous one.
 
 Once the release is done, follow the [Post-Release procedures](#post-release-procedure).
 
-## Common procedures[#](#common-procedures "Link to this heading")
+## Common procedures
 
-### Backporting fixes from main[#](#backporting-fixes-from-main "Link to this heading")
+### Backporting fixes from main
 
 > **Note**
 > The changelog script in [astropy-tools](https://github.com/astropy/astropy-tools/)
@@ -626,7 +626,7 @@ What if the issue required more than one commit to fix? There are a few
 possibilities for this. The easiest is if the fix came in the form of a
 pull request that was merged into the main branch. Whenever GitHub merges
 a pull request it generates a merge commit in the main branch. This merge
-commit represents the **full** difference of all the commits in the pull request
+commit represents the *full* difference of all the commits in the pull request
 combined. What this means is that it is only necessary to cherry-pick the
 merge commit (this requires adding the `-m 1` option to the cherry-pick
 command). For example, if `5678abcd` is a merge commit:
@@ -639,7 +639,7 @@ $ git cherry-pick -m 1 5678abcd
 ```
 
 In fact, because Astropy emphasizes a pull request-based workflow, this is the
-**most** common scenario for backporting bug fixes, and the one requiring the
+*most* common scenario for backporting bug fixes, and the one requiring the
 least thought. However, if you’re not dealing with backporting a fix that was
 not brought in as a pull request, read on.
 

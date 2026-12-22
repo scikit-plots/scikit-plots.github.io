@@ -1,6 +1,6 @@
-# CI, containers and agents[#](#ci-containers-and-agents "Link to this heading")
+# CI, containers and agents
 
-## One file, every machine[#](#one-file-every-machine "Link to this heading")
+## One file, every machine
 
 Commit `scikitplot-env.toml` and run the same command on a laptop, in CI
 and in a container:
@@ -19,7 +19,7 @@ RUN pip install scikit-plots && scikitplot env create --profile ci --yes
 
 ```
 
-## Offline and air-gapped machines[#](#offline-and-air-gapped-machines "Link to this heading")
+## Offline and air-gapped machines
 
 `--offline` (`network = "offline"`, preset `airgap`) plans only steps
 that need no network: uv and micromamba run with `--offline`, pip with
@@ -31,7 +31,7 @@ A uv bootstrap is installed by pip with `--require-hashes`: only a wheel
 whose SHA-256 is pinned in the builder is accepted, from whatever index pip
 is configured for.
 
-## Machine-readable output[#](#machine-readable-output "Link to this heading")
+## Machine-readable output
 
 `--format json` prints one JSON document on stdout: the plan, the result,
 or `{"ok": false, "error": {...}}`. `--events FILE` appends JSON Lines
@@ -59,7 +59,7 @@ Every error has a stable `code` and a `hint`:
 | `plan_stale` | the environment appeared or disappeared while the run waited for the lock; run again (exit 1) |
 | `command_not_found` | `run`: the command is not in the environment nor on `PATH` (exit 127) |
 
-## Agents[#](#agents "Link to this heading")
+## Agents
 
 An agent plans first (`scikitplot env plan --format json --profile
 agent`), shows the plan or checks it, and passes approvals explicitly

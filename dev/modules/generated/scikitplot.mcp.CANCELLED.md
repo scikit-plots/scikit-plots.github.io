@@ -1,6 +1,6 @@
-# CANCELLED[#](#cancelled "Link to this heading")
+# CANCELLED
 
-scikitplot.mcp.CANCELLED = 'cancelled'[#](#scikitplot.mcp.CANCELLED "Link to this definition")
+scikitplot.mcp.CANCELLED = 'cancelled'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

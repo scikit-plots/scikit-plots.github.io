@@ -1,19 +1,19 @@
-# [Scikit-Plots Partial Distributions](#id1)[#](#scikit-plots-partial-distributions "Link to this heading")
+# [Scikit-Plots Partial Distributions](#id1)
 
 Scikit-Plots can be installed as the full `scikit-plots` distribution, but
 selected parts of the same `scikitplot` import package are also built as
 smaller distributions from the repository’s `libs/` directory. These are
-****project-maintained partial distributions****: they share the Scikit-Plots source
+**project-maintained partial distributions**: they share the Scikit-Plots source
 tree, release policy, maintainers, and compatibility contract.
 
-This is deliberately different from the Astropy meaning of an **affiliated
-package**, where an independently managed project joins a broader ecosystem.
+This is deliberately different from the Astropy meaning of an *affiliated
+package*, where an independently managed project joins a broader ecosystem.
 The `affiliated` documentation area is retained as the umbrella for related
 packages, but the registry below currently contains only Scikit-Plots-owned
 partial distributions. It does not imply independent governance or third-party
 endorsement.
 
-## [Why partial distributions exist](#id2)[#](#why-partial-distributions-exist "Link to this heading")
+## [Why partial distributions exist](#id2)
 
 The full project covers plotting, retrieval, documentation tooling, compiled
 extensions, model/agent helpers, and development utilities. A user or service
@@ -22,11 +22,11 @@ focused installations possible without maintaining a second copy of the source.
 
 The packaging model has three important properties:
 
-* ****One source tree.**** The implementation remains under `scikitplot/`. A
+* **One source tree.** The implementation remains under `scikitplot/`. A
   `libs/<name>` build stages only the files owned by that distribution.
-* ****One owner per file.**** `scikitplot/_distributions.py` defines ownership so
+* **One owner per file.** `scikitplot/_distributions.py` defines ownership so
   two partial distributions do not claim the same source path.
-* ****One compatibility contract.**** The core API number in
+* **One compatibility contract.** The core API number in
   `scikitplot/_distributions.py` lets `scikitplot doctor` judge whether
   installed partial distributions are expected to work together instead of
   treating every version difference as an error.
@@ -35,7 +35,7 @@ The package metadata in each `libs/<name>` directory is generated. Durable
 changes belong in `scikitplot/_distributions.py`, `libs/_tools/registry.py`,
 or the root `pyproject.toml` rather than in generated `libs/` files.
 
-## [Choosing an installation](#id3)[#](#choosing-an-installation "Link to this heading")
+## [Choosing an installation](#id3)
 
 Use the full `scikit-plots` distribution when you want the normal complete
 library. Use a partial distribution when you deliberately want a smaller
@@ -56,9 +56,9 @@ That command reports the installed parts and checks their declared core API
 compatibility. For reproducible deployments, pin the distributions you choose
 rather than assuming unrelated releases are interchangeable.
 
-### Partial-distribution registry[#](#partial-distribution-registry "Link to this heading")
+### Partial-distribution registry
 
-Current project-owned partial distributions: ****10****.
+Current project-owned partial distributions: **10**.
 
 The registry below is generated from the same ownership and packaging
 metadata used to build the distributions. A new `libs/` distribution
@@ -77,7 +77,7 @@ therefore cannot be silently omitted from this page.
 | `scikit-plots-cython` | `scikitplot.cython` | >=3.10 | pure Python | Runtime Cython and pybind11 build helpers from scikit-plots. |
 | `scikit-plots-mlflow` | `scikitplot.mlflow` | >=3.11 | pure Python | Project-level MLflow configuration and workflow helpers from scikit-plots. |
 
-### Install from a checkout[#](#install-from-a-checkout "Link to this heading")
+### Install from a checkout
 
 Each entry under `libs/` is a buildable distribution. From a repository
 checkout, install only the part you need with:
@@ -102,7 +102,7 @@ The current directory mapping is:
 | `scikit-plots-cython` | `libs/cython/` |
 | `scikit-plots-mlflow` | `libs/mlflow/` |
 
-### Packaging infrastructure[#](#packaging-infrastructure "Link to this heading")
+### Packaging infrastructure
 
 `libs/_tools` is not an installable partial distribution. It is the
 repository tooling that validates ownership, generates package metadata,
@@ -121,7 +121,7 @@ python -m libs._tools check
 
 ```
 
-## [Where to learn the capabilities](#id4)[#](#where-to-learn-the-capabilities "Link to this heading")
+## [Where to learn the capabilities](#id4)
 
 The partial-distribution registry describes packaging boundaries; the user
 guides describe behavior. Start with the corresponding guide when one exists:
@@ -145,7 +145,7 @@ guides describe behavior. Start with the corresponding guide when one exists:
 * [Rank-BM25](../user_guide/rank_bm25/index.html) – lexical document ranking
   with Okapi BM25, BM25L, BM25+, stable result identities, and persistence.
 
-## [For maintainers](#id5)[#](#for-maintainers "Link to this heading")
+## [For maintainers](#id5)
 
 Treat `libs/` as generated packaging output plus verification tooling, not as
 another source tree. The normal maintenance cycle from the repository root is:
@@ -185,7 +185,7 @@ python tools/maint_tools/generate_affiliated_index.py sync --apply
 
 ```
 
-## [Design boundary](#id6)[#](#design-boundary "Link to this heading")
+## [Design boundary](#id6)
 
 This registry is intentionally about packages owned by the Scikit-Plots
 repository. If Scikit-Plots later introduces an Astropy-style program for

@@ -1,6 +1,6 @@
-# MlflowCliIncompatibleError[#](#mlflowcliincompatibleerror "Link to this heading")
+# MlflowCliIncompatibleError
 
-exception scikitplot.mlflow.MlflowCliIncompatibleError[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_errors.py#L24)[#](#scikitplot.mlflow.MlflowCliIncompatibleError "Link to this definition")
+exception scikitplot.mlflow.MlflowCliIncompatibleError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_errors.py#L24)
 :   Raised when a requested `mlflow server` option is not supported by the installed MLflow.
 
     Annotation:

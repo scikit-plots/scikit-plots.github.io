@@ -1,6 +1,6 @@
-# verify\_template\_assets[#](#verify-template-assets "Link to this heading")
+# verify\_template\_assets
 
-scikitplot.cython.verify\_template\_assets()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_templates_api.py#L1205)[#](#scikitplot.cython.verify_template_assets "Link to this definition")
+scikitplot.cython.verify\_template\_assets()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L1205)
 :   Verify every referenced template support asset is actually shipped.
 
     Walks all `*.meta.json` template descriptors and confirms that each file
@@ -23,12 +23,10 @@ scikitplot.cython.verify\_template\_assets()[[source]](https://github.com/scikit
     > [`scikitplot.cython.platform_capabilities`](scikitplot.cython.platform_capabilities.html#scikitplot.cython.platform_capabilities "scikitplot.cython.platform_capabilities")
     :   Declares whether runtime compilation is available on this platform.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> missing = verify_template_assets()
     >>> assert missing == [], missing
 
     ```
-    Go BackOpen In Tab

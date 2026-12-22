@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-s-compile-cpp-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Compile and run the C++ Annoy with examples[#](#compile-and-run-the-c-annoy-with-examples "Link to this heading")
+# Compile and run the C++ Annoy with examples
 
 Compile and run the C++ Annoy precision example.
 
@@ -133,7 +133,7 @@ if __name__ == "__main__":
 
 [`Download zipped: s_compile_cpp.zip`](../../_downloads/50763ee8b04ceef7f33460558177b924/s_compile_cpp.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_annoy_cython_0benchmark_thumb.png)
 

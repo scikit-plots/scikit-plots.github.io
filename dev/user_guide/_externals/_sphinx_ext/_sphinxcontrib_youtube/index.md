@@ -1,11 +1,11 @@
-# Sphinx video directives[#](#sphinx-video-directives "Link to this heading")
+# Sphinx video directives
 
 `_sphinxcontrib_youtube` is Scikit-Plots’ vendored leaf-player layer. It
 registers individual `youtube`, `vimeo` and `peertube` directives. It
 does not own gallery search, filtering, sorting or pagination; those behaviors
 belong to the collection/gallery layers.
 
-## Enable it[#](#enable-it "Link to this heading")
+## Enable it
 
 ```
 extensions += [
@@ -17,7 +17,7 @@ extensions += [
 Do not also register another extension that owns the same `youtube`, `vimeo`
 or `peertube` directive names in the same Sphinx application.
 
-## YouTube example[#](#youtube-example "Link to this heading")
+## YouTube example
 
 ```
 .. youtube:: https://www.youtube.com/watch?v=JXtISpdDPNY
@@ -32,7 +32,7 @@ The YouTube directive accepts supported watch/short/embed references in addition
 to a bare video ID. A start offset present in a recognized URL is carried into
 the embed query instead of being discarded.
 
-## Shared player options[#](#shared-player-options "Link to this heading")
+## Shared player options
 
 The leaf option contract is shared with the YouTube gallery and includes
 `width`, `height`, `aspect`, `align`, `title`, `privacy_mode` and
@@ -43,7 +43,7 @@ For YouTube, an enabled privacy mode uses the `youtube-nocookie.com` embed
 host. The generated iframe also receives an accessible title; when no explicit
 `:title:` is provided the player receives a platform-based fallback title.
 
-## Thumbnail downloads are opt-in[#](#thumbnail-downloads-are-opt-in "Link to this heading")
+## Thumbnail downloads are opt-in
 
 `video_download_thumbnails` defaults to `False`. Normal builds therefore
 do not need remote thumbnail I/O. When compatibility downloading is enabled,
@@ -52,7 +52,7 @@ additional limits bound request count, per-file bytes and total bytes.
 This separation keeps an ordinary HTML build deterministic/offline with respect
 to thumbnails unless the project explicitly chooses otherwise.
 
-## Other builders[#](#other-builders "Link to this heading")
+## Other builders
 
 The extension provides builder-specific visitors rather than assuming every
 builder can embed an iframe. Validate HTML, LaTeX and EPUB output in a project

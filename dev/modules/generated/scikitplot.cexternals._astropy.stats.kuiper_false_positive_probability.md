@@ -1,6 +1,6 @@
-# kuiper\_false\_positive\_probability[#](#kuiper-false-positive-probability "Link to this heading")
+# kuiper\_false\_positive\_probability
 
-scikitplot.cexternals.\_astropy.stats.kuiper\_false\_positive\_probability(**D**, **N**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/funcs.py#L1337)[#](#scikitplot.cexternals._astropy.stats.kuiper_false_positive_probability "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.kuiper\_false\_positive\_probability(*D*, *N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1337)
 :   Compute the false positive probability for the Kuiper statistic.
 
     Uses the set of four formulas described in Paltani 2004; they report
@@ -9,30 +9,30 @@ scikitplot.cexternals.\_astropy.stats.kuiper\_false\_positive\_probability(**D**
     (They quote a factor 1.5 at the 1e-7 level.)
 
     Parameters:
-    :   ****D****float
+    :   **D**float
         :   The Kuiper test score.
 
-        ****N****float
+        **N**float
         :   The effective sample size.
 
     Returns:
-    :   ****fpp****float
+    :   **fpp**float
         :   The probability of a score this large arising from the null hypothesis.
 
     Parameters:
-    :   * ****D**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****N**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **D** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **N** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    Notes
+    **Notes**
 
     Eq 7 of Paltani 2004 appears to incorrectly quote the original formula
     (Stephens 1965). This function implements the original formula, as it
     produces a result closer to Monte Carlo simulations.
 
-    References
+    **References**
 
     [1]
 

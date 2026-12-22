@@ -1,11 +1,11 @@
-# is\_windows[#](#is-windows "Link to this heading")
+# is\_windows
 
-scikitplot.cython.is\_windows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_profiles.py#L180)[#](#scikitplot.cython.is_windows "Link to this definition")
+scikitplot.cython.is\_windows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L180)
 :   Return `True` if the host operating system is native Windows.
 
     > **Warning**
-    > This detects the ****host OS****, not the active ****compiler toolchain****, and
-    is therefore **not** the correct predicate for selecting compiler flags.
+    > This detects the **host OS**, not the active **compiler toolchain**, and
+    is therefore *not* the correct predicate for selecting compiler flags.
     On a native-Windows host using MinGW-w64 or an MSYS2 `MINGW64` shell,
     the active compiler is GCC, yet this function still returns `True`.
     Passing MSVC flags (e.g. `/O2`) to GCC causes a build failure or a
@@ -24,7 +24,7 @@ scikitplot.cython.is\_windows()[[source]](https://github.com/scikit-plots/scikit
     > `_is_msvc`
     :   Toolchain predicate; the correct basis for flag selection.
 
-    Notes
+    **Notes**
 
     Retained in the public API for backward compatibility and for callers that
     legitimately need host-OS detection (e.g. path handling). It intentionally

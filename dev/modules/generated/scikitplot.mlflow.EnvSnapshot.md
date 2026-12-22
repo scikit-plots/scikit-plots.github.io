@@ -1,6 +1,6 @@
-# EnvSnapshot[#](#envsnapshot "Link to this heading")
+# EnvSnapshot
 
-class scikitplot.mlflow.EnvSnapshot(**\_data**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_env.py#L26)[#](#scikitplot.mlflow.EnvSnapshot "Link to this definition")
+class scikitplot.mlflow.EnvSnapshot(*\_data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L26)
 :   Full snapshot of process environment for strict restoration.
 
     Attributes:
@@ -8,13 +8,13 @@ class scikitplot.mlflow.EnvSnapshot(**\_data**)[[source]](https://github.com/sci
         :   A copy of the full environment mapping.
 
     Parameters:
-    :   ****\_data**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]**)
+    :   **\_data** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
 
-    Notes
+    **Notes**
 
     Restoration clears the current environment first to remove any session-added keys.
 
-    classmethod capture()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_env.py#L48)[#](#scikitplot.mlflow.EnvSnapshot.capture "Link to this definition")
+    classmethod capture()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L48)
     :   Capture the current process environment mapping.
 
         Returns:
@@ -24,10 +24,10 @@ class scikitplot.mlflow.EnvSnapshot(**\_data**)[[source]](https://github.com/sci
         Return type:
         :   Self
 
-    property data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][#](#scikitplot.mlflow.EnvSnapshot.data "Link to this definition")
+    property data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   A copy of the full environment mapping.
 
-    restore()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_env.py#L60)[#](#scikitplot.mlflow.EnvSnapshot.restore "Link to this definition")
+    restore()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L60)
     :   Restore the environment exactly to the captured snapshot.
 
         Returns:

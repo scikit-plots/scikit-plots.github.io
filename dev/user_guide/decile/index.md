@@ -1,4 +1,4 @@
-# Decile analysis[#](#decile-analysis "Link to this heading")
+# Decile analysis
 
 `scikitplot.decile` groups model scores into ordered quantiles/ntiles so you can explain response concentration, lift, cumulative gain, KS separation and business value to technical and non-technical stakeholders.
 
@@ -26,13 +26,13 @@ Positive-label semantics, legacy behavior, RNG side effects, and current snapsho
 
 [Compatibility and limits](compatibility_and_limits.html#decile-compatibility-and-limits)
 
-## Which page should I use?[#](#which-page-should-i-use "Link to this heading")
+## Which page should I use?
 
-Start with ****Getting started****. Then choose the page that owns the decision
+Start with **Getting started**. Then choose the page that owns the decision
 you are making: architecture and lifecycle, configuration, persistence,
 performance, public API, or limits. The guide intentionally separates those
 concerns so examples do not accidentally become policy.
 
-## Examples[#](#examples "Link to this heading")
+## Examples
 
 See [Decile](../../auto_examples/decile/index.html#decile-examples) for executable examples that accompany this guide.

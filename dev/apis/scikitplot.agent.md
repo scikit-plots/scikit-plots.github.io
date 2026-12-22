@@ -1,4 +1,4 @@
-# scikitplot.agent[#](#module-scikitplot.agent "Link to this heading")
+# scikitplot.agent
 
 Bounded, audited tool use: a planner proposes, the runtime disposes.
 
@@ -36,23 +36,23 @@ verify_audit(agent.audit.records)  # [] when the trail is whole
 
 ```
 
-Notes
+**Notes**
 
-****User.**** Least privilege is the default: `Policy()` lets `read` tools that
+**User.** Least privilege is the default: `Policy()` lets `read` tools that
 need no scope run, and nothing else; `write` and `external` tools need a
 policy that allows them, and then a person’s approval of each call. A denied
 action is not an error: it is the step’s outcome, and the planner reads it at
 its next decision.
 
-****Developer.**** Standard library only, and no other `scikitplot` submodule is
+**Developer.** Standard library only, and no other `scikitplot` submodule is
 imported (invariant I9): retrieval, MCP and redaction are tools a caller
 passes in. Every limit is checked before the call it bounds (Rule 127); a
 limit that cannot be enforced is refused rather than ignored. The invariants
 I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 
-****User guide.**** See the [Agents: bounded, audited tool use](../user_guide/agent/index.html#agent-index) section for further details.
+**User guide.** See the [Agents: bounded, audited tool use](../user_guide/agent/index.html#agent-index) section for further details.
 
-## Agent loop[#](#agent-loop "Link to this heading")
+## Agent loop
 
 |  |  |
 | --- | --- |
@@ -61,7 +61,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`Action`](../modules/generated/scikitplot.agent.Action.html#scikitplot.agent.Action "scikitplot.agent.Action") | A call the planner proposes: a tool name and its arguments. |
 | [`Usage`](../modules/generated/scikitplot.agent.Usage.html#scikitplot.agent.Usage "scikitplot.agent.Usage") | What producing one decision cost, as the planner reports it. |
 
-## Sub-runs and evaluation[#](#sub-runs-and-evaluation "Link to this heading")
+## Sub-runs and evaluation
 
 |  |  |
 | --- | --- |
@@ -71,7 +71,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`AuditEvaluation`](../modules/generated/scikitplot.agent.AuditEvaluation.html#scikitplot.agent.AuditEvaluation "scikitplot.agent.AuditEvaluation") | Per-run summaries and aggregate rates. |
 | [`RunSummary`](../modules/generated/scikitplot.agent.RunSummary.html#scikitplot.agent.RunSummary "scikitplot.agent.RunSummary") | What one run did, read from its audit records. |
 
-## Workflow graphs[#](#workflow-graphs "Link to this heading")
+## Workflow graphs
 
 |  |  |
 | --- | --- |
@@ -87,7 +87,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`WorkflowError`](../modules/generated/scikitplot.agent.WorkflowError.html#scikitplot.agent.WorkflowError "scikitplot.agent.WorkflowError") | A graph that cannot be built, or a run the graph cannot continue. |
 | [`WorkflowBranchError`](../modules/generated/scikitplot.agent.WorkflowBranchError.html#scikitplot.agent.WorkflowBranchError "scikitplot.agent.WorkflowBranchError") | A branch of a concurrent fan-out raised; the fan-out step failed. |
 
-## Artifacts[#](#artifacts "Link to this heading")
+## Artifacts
 
 |  |  |
 | --- | --- |
@@ -95,7 +95,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`MemoryArtifactStore`](../modules/generated/scikitplot.agent.MemoryArtifactStore.html#scikitplot.agent.MemoryArtifactStore "scikitplot.agent.MemoryArtifactStore") | Keep artifacts in memory, as their canonical JSON text. |
 | [`DirectoryArtifactStore`](../modules/generated/scikitplot.agent.DirectoryArtifactStore.html#scikitplot.agent.DirectoryArtifactStore "scikitplot.agent.DirectoryArtifactStore") | Keep each artifact in `<directory>/<first two digits>/<digest>.json`. |
 
-## Plans[#](#plans "Link to this heading")
+## Plans
 
 |  |  |
 | --- | --- |
@@ -104,7 +104,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`MAX_PLAN_ITEMS`](../modules/generated/scikitplot.agent.MAX_PLAN_ITEMS.html#scikitplot.agent.MAX_PLAN_ITEMS "scikitplot.agent.MAX_PLAN_ITEMS") | int([x]) -> integer int(x, base=10) -> integer |
 | [`check_plan_change`](../modules/generated/scikitplot.agent.check_plan_change.html#scikitplot.agent.check_plan_change "scikitplot.agent.check_plan_change") | Refuse a plan change that would hide or rewrite progress. |
 
-## Tools, policy and limits[#](#tools-policy-and-limits "Link to this heading")
+## Tools, policy and limits
 
 |  |  |
 | --- | --- |
@@ -116,7 +116,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`GateKind`](../modules/generated/scikitplot.agent.GateKind.html#scikitplot.agent.GateKind "scikitplot.agent.GateKind") | The five gates, in the order an action passes them. |
 | [`GateResult`](../modules/generated/scikitplot.agent.GateResult.html#scikitplot.agent.GateResult "scikitplot.agent.GateResult") | One gate's answer for one action. |
 
-## Run state and approval[#](#run-state-and-approval "Link to this heading")
+## Run state and approval
 
 |  |  |
 | --- | --- |
@@ -132,7 +132,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`MemoryStore`](../modules/generated/scikitplot.agent.MemoryStore.html#scikitplot.agent.MemoryStore "scikitplot.agent.MemoryStore") | Keep states in memory, as their JSON text (so a load is a real round trip). |
 | [`JsonFileStore`](../modules/generated/scikitplot.agent.JsonFileStore.html#scikitplot.agent.JsonFileStore "scikitplot.agent.JsonFileStore") | Keep each run's state in `<directory>/<run_id>.json`. |
 
-## Audit trail[#](#audit-trail "Link to this heading")
+## Audit trail
 
 |  |  |
 | --- | --- |
@@ -142,7 +142,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`read_audit`](../modules/generated/scikitplot.agent.read_audit.html#scikitplot.agent.read_audit "scikitplot.agent.read_audit") | Read a JSON Lines audit file. |
 | [`verify_audit`](../modules/generated/scikitplot.agent.verify_audit.html#scikitplot.agent.verify_audit "scikitplot.agent.verify_audit") | Check every run's hash chain in `records`. |
 
-## Errors[#](#errors "Link to this heading")
+## Errors
 
 |  |  |
 | --- | --- |
@@ -151,7 +151,7 @@ I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 | [`SchemaError`](../modules/generated/scikitplot.agent.SchemaError.html#scikitplot.agent.SchemaError "scikitplot.agent.SchemaError") | A tool's parameter schema uses something outside the supported subset. |
 | [`StateError`](../modules/generated/scikitplot.agent.StateError.html#scikitplot.agent.StateError "scikitplot.agent.StateError") | A saved run state is malformed, or of a schema version not supported. |
 
-## Schemas and canonical values[#](#schemas-and-canonical-values "Link to this heading")
+## Schemas and canonical values
 
 |  |  |
 | --- | --- |

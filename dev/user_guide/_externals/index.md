@@ -1,8 +1,9 @@
-# Externals (experimental)[#](#externals-experimental "Link to this heading")
+# Externals (experimental)
 
 **jupyter-ext**
 
 * [Jupyter Ext](_jupyter_ext/index.html)
+
 **sphinx-ext**
 
 * [Sphinx Ext](_sphinx_ext/index.html)

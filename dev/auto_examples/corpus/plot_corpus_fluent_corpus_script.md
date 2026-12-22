@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-fluent-corpus-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Configure Corpus with FluentCorpus[#](#configure-corpus-with-fluentcorpus "Link to this heading")
+# Configure Corpus with FluentCorpus
 
 [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus") is an immutable configuration facade for building a
 canonical [`CorpusPlan`](../../modules/generated/scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan") and, when requested, materializing that plan as a
@@ -11,7 +11,7 @@ canonical [`CorpusPlan`](../../modules/generated/scikitplot.corpus.CorpusPlan.ht
 Use this example to learn the configuration model before moving to larger
 retrieval/media showcases.
 
-## You will learn[#](#you-will-learn "Link to this heading")
+## You will learn
 
 * how configuration domains compose without depending on call order,
 * how duplicate configuration is detected and replaced intentionally,
@@ -20,16 +20,16 @@ retrieval/media showcases.
 * how [`FluentCorpus.materialize`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus.materialize "scikitplot.corpus.FluentCorpus.materialize") creates operational runtime state,
 * where source processing actually begins.
 
-## Executed path[#](#executed-path "Link to this heading")
+## Executed path
 
 The only runtime example uses a temporary local text file, paragraph chunking,
 and in-memory storage. It requires no network access, model download, native
 vector backend, OCR/ASR dependency, or external NLP resource.
 
-## Optional capabilities[#](#optional-capabilities "Link to this heading")
+## Optional capabilities
 
 Some earlier sections use descriptive placeholder strings to explain the plan
-mechanics. Those values are ****not**** presented as registered runtime component
+mechanics. Those values are **not** presented as registered runtime component
 names and those illustrative plans are not materialized.
 
 The core distinction is:
@@ -43,7 +43,7 @@ runtime objects; run() starts source processing.`
 
 ```
 
-## Start with the smallest useful chain[#](#start-with-the-smallest-useful-chain "Link to this heading")
+## Start with the smallest useful chain
 
 Each configuration domain has its own fluent method. Values may be component
 objects, configuration dataclasses, registered names, or other declarative
@@ -82,7 +82,7 @@ storage: S
 
 ```
 
-## Fluent call order does not define execution order[#](#fluent-call-order-does-not-define-execution-order "Link to this heading")
+## Fluent call order does not define execution order
 
 Independent configuration fragments commute. These two chains produce the
 same canonical plan and therefore the same fingerprint.
@@ -103,10 +103,10 @@ backward fingerprint: f475feee02830fe6632786982154836d3bbef241e55525ef8038f486ea
 
 ```
 
-## Configure every supported domain[#](#configure-every-supported-domain "Link to this heading")
+## Configure every supported domain
 
 `FluentCorpus` currently exposes ten declarative configuration domains.
-Their names describe **which** part of the corpus is being configured.
+Their names describe *which* part of the corpus is being configured.
 
 The strings in this section are descriptive placeholders, not guaranteed
 runtime registry names. Building this plan performs no source I/O, model
@@ -152,7 +152,7 @@ export     -> '<export-format>'
 
 ```
 
-## Configure dynamically[#](#configure-dynamically "Link to this heading")
+## Configure dynamically
 
 `config(domain, value)` is useful when domains come from a configuration
 file, CLI options, a registry, or another programmatic source.
@@ -175,7 +175,7 @@ print(dynamic.plan().configured)
 
 ```
 
-## Partial configuration is valid[#](#partial-configuration-is-valid "Link to this heading")
+## Partial configuration is valid
 
 A plan may represent only the decisions known so far. Plan validation checks
 cross-fragment coherence; it does not imply that every optional runtime
@@ -196,7 +196,7 @@ validation problems: []
 
 ```
 
-## Builders are immutable and reusable[#](#builders-are-immutable-and-reusable "Link to this heading")
+## Builders are immutable and reusable
 
 Every fluent call returns a new builder. The original object is unchanged,
 which makes a partially configured builder useful as a template.
@@ -223,7 +223,7 @@ sqlite branch storage: sqlite
 
 ```
 
-## Duplicate configuration is an error by default[#](#duplicate-configuration-is-an-error-by-default "Link to this heading")
+## Duplicate configuration is an error by default
 
 Calling the same domain twice does not silently discard the first value.
 `ConfigConflictError` makes accidental replacement visible.
@@ -242,7 +242,7 @@ ConfigConflictError
 
 ```
 
-## Replace a value only when that is intentional[#](#replace-a-value-only-when-that-is-intentional "Link to this heading")
+## Replace a value only when that is intentional
 
 There are two explicit replacement forms.
 
@@ -268,7 +268,7 @@ keyword replacement: model-B
 
 ```
 
-## Every domain also has a `replace_*` method[#](#every-domain-also-has-a-replace-method "Link to this heading")
+## Every domain also has a `replace_*` method
 
 The replacement API is generated consistently for all configuration domains.
 This small introspection block gives new users a quick map of the available
@@ -296,7 +296,7 @@ export     | replace_export
 
 ```
 
-## Execution order is explicit through `stages`[#](#execution-order-is-explicit-through-stages "Link to this heading")
+## Execution order is explicit through `stages`
 
 The order of `reader()`, `chunker()`, `embedder()`, and other fluent
 calls never changes the pipeline sequence.
@@ -331,7 +331,7 @@ explicit effective stages: ('read', 'normalize', 'chunk', 'embed')
 
 ```
 
-## Validate cross-fragment coherence before build[#](#validate-cross-fragment-coherence-before-build "Link to this heading")
+## Validate cross-fragment coherence before build
 
 Validation reports known plan-level problems as structured records without
 constructing optional backends.
@@ -355,9 +355,9 @@ stage: plan
 
 ```
 
-## Add the missing dependency and validate again[#](#add-the-missing-dependency-and-validate-again "Link to this heading")
+## Add the missing dependency and validate again
 
-This demonstrates **plan-level** coherence only. The placeholder backend/model
+This demonstrates *plan-level* coherence only. The placeholder backend/model
 names are intentionally not materialized in this section.
 
 ```
@@ -375,7 +375,7 @@ validation problems: []
 
 ```
 
-## `build` validates and returns the immutable plan[#](#build-validates-and-returns-the-immutable-plan "Link to this heading")
+## `build` validates and returns the immutable plan
 
 `build()` remains the validated-plan boundary for backward compatibility.
 It does not read the source or construct runtime state. Use `materialize()`
@@ -394,7 +394,7 @@ same canonical plan: True
 
 ```
 
-## Materialize one small real plan[#](#materialize-one-small-real-plan "Link to this heading")
+## Materialize one small real plan
 
 This is the first operational section. It uses only portable/core
 capabilities so the beginner example does not depend on NLTK data, OCR/ASR,
@@ -452,7 +452,7 @@ runtime closed after context: True
 
 ```
 
-## Validation happens before runtime execution[#](#validation-happens-before-runtime-execution "Link to this heading")
+## Validation happens before runtime execution
 
 `materialize()` calls the same plan validation boundary first. A genuinely
 incoherent plan therefore fails before source I/O or optional backend work.
@@ -470,7 +470,7 @@ materialization rejected invalid plan: invalid corpus plan: [validation/PLAN_IND
 
 ```
 
-## A plan has a stable content-derived fingerprint[#](#a-plan-has-a-stable-content-derived-fingerprint "Link to this heading")
+## A plan has a stable content-derived fingerprint
 
 Equal configurations share a fingerprint even when their fluent call order
 differs. Changing a fragment changes the fingerprint.
@@ -496,7 +496,7 @@ A == C: False
 
 ```
 
-## Convert the plan to a JSON-compatible description[#](#convert-the-plan-to-a-json-compatible-description "Link to this heading")
+## Convert the plan to a JSON-compatible description
 
 `to_dict()` provides a compact representation for logging, diagnostics,
 configuration inspection, or serialization by a surrounding application.
@@ -530,7 +530,7 @@ fragments:
 
 ```
 
-## Fluent and explicit CorpusPlan forms are equivalent[#](#fluent-and-explicit-corpusplan-forms-are-equivalent "Link to this heading")
+## Fluent and explicit CorpusPlan forms are equivalent
 
 `FluentCorpus` is a convenience facade over `CorpusPlan` rather than a
 separate configuration model.
@@ -552,7 +552,7 @@ equivalent: True
 
 ```
 
-## A practical newbie pattern[#](#a-practical-newbie-pattern "Link to this heading")
+## A practical newbie pattern
 
 A useful progression is:
 
@@ -607,7 +607,7 @@ PRODUCTION-SHAPE
 
 ```
 
-## Build a plan from user-side configuration data[#](#build-a-plan-from-user-side-configuration-data "Link to this heading")
+## Build a plan from user-side configuration data
 
 `from_config` and `configure` are useful at application boundaries where
 configuration comes from TOML/YAML/JSON, a CLI, or a settings UI. They use
@@ -632,7 +632,7 @@ explain: {'fingerprint': 'd6c707cfcc318e81b3512ba20416ef585211b42c4debbb32ade9e0
 
 ```
 
-## Apply several settings atomically and compare plans[#](#apply-several-settings-atomically-and-compare-plans "Link to this heading")
+## Apply several settings atomically and compare plans
 
 `configure` applies multiple domains in canonical order. `with_overrides`
 makes intentional replacement explicit, while `without` creates a branch
@@ -655,7 +655,7 @@ without storage: ['reader']
 
 ```
 
-## Generate a bounded configuration matrix[#](#generate-a-bounded-configuration-matrix "Link to this heading")
+## Generate a bounded configuration matrix
 
 `variants` is a deterministic configuration generator, not a hidden search
 engine. It refuses an empty choice and bounds the Cartesian product before
@@ -685,7 +685,7 @@ assert len({variant.plan().fingerprint for variant in variants}) == 4
 
 ```
 
-## Optional-capability rule for the rest of the Corpus gallery[#](#optional-capability-rule-for-the-rest-of-the-corpus-gallery "Link to this heading")
+## Optional-capability rule for the rest of the Corpus gallery
 
 This example intentionally has no optional dependency in its executed path.
 In later media/NLP/native-backend examples we use this review rule:
@@ -697,7 +697,7 @@ In later media/NLP/native-backend examples we use this review rule:
 A skip must not fabricate documents/results and must not be implemented by a
 broad `except Exception` that could hide a real defect.
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 `FluentCorpus` is best understood as an immutable configuration language
 with an explicit operational boundary:
@@ -709,7 +709,7 @@ owns the stateful execution lifecycle once a plan is materialized.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-## Generate bounded tuning variants lazily[#](#generate-bounded-tuning-variants-lazily "Link to this heading")
+## Generate bounded tuning variants lazily
 
 `iter_variants` proves the full Cartesian-product bound before yielding the
 first plan, then materializes plans one at a time in canonical domain order.
@@ -732,7 +732,7 @@ variant fingerprints: ['3e79673a12b5ff2d0b43b1d537332a1c9f1c89c699f4ba98c4085a18
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.022 seconds)
+**Total running time of the script:** (0 minutes 0.022 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_fluent_corpus_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_fluent_corpus_script.ipynb)
 
@@ -742,7 +742,7 @@ variant fingerprints: ['3e79673a12b5ff2d0b43b1d537332a1c9f1c89c699f4ba98c4085a18
 
 [`Download zipped: plot_corpus_fluent_corpus_script.zip`](../../_downloads/e1a68dd9b0eeb219850add4142f6299b/plot_corpus_fluent_corpus_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v1_thumb.png)
 

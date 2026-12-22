@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-levenshtein-plot-levenshtein-basics-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Levenshtein basics[#](#levenshtein-basics "Link to this heading")
+# Levenshtein basics
 
 Compute raw and normalized unit-cost edit distance.
 
@@ -44,9 +44,9 @@ print("normalized similarity:", round(norm_sim, 3))
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.001 seconds)
+**Total running time of the script:** (0 minutes 0.001 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_basics_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_basics_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo14.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_basics_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo14.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_basics_script.ipynb)
 
 [`Download Jupyter notebook: plot_levenshtein_basics_script.ipynb`](../../_downloads/cdc038598a917554288b44a0beeda2dc/plot_levenshtein_basics_script.ipynb)
 
@@ -54,7 +54,7 @@ print("normalized similarity:", round(norm_sim, 3))
 
 [`Download zipped: plot_levenshtein_basics_script.zip`](../../_downloads/96dea7439e20c264ba011a60e6852064/plot_levenshtein_basics_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_levenshtein_sequences_script_thumb.png)
 

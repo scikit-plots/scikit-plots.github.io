@@ -1,6 +1,6 @@
-# MAX\_RESULTS[#](#max-results "Link to this heading")
+# MAX\_RESULTS
 
-scikitplot.mcp.MAX\_RESULTS = 20[#](#scikitplot.mcp.MAX_RESULTS "Link to this definition")
+scikitplot.mcp.MAX\_RESULTS = 20
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

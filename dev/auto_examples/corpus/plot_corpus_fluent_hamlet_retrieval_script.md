@@ -2,18 +2,18 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-fluent-hamlet-retrieval-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Build and Search a Hamlet Corpus, Step by Step[#](#build-and-search-a-hamlet-corpus-step-by-step "Link to this heading")
+# Build and Search a Hamlet Corpus, Step by Step
 
-This example builds a searchable corpus from a public-domain **Hamlet**
+This example builds a searchable corpus from a public-domain *Hamlet*
 excerpt with [`FluentCorpus`](../../modules/generated/scikitplot.corpus.FluentCorpus.html#scikitplot.corpus.FluentCorpus "scikitplot.corpus.FluentCorpus"), starting from the smallest working
 configuration and adding one capability per step:
 
-1. ****Minimal****: one file, paragraph chunks, keyword search.
-2. ****Richer documents****: normalization, keywords and dense vectors, so
+1. **Minimal**: one file, paragraph chunks, keyword search.
+2. **Richer documents**: normalization, keywords and dense vectors, so
    keyword, semantic and hybrid search can be compared on one query.
-3. ****A growing corpus****: storage queries, adding a second source, a new
+3. **A growing corpus**: storage queries, adding a second source, a new
    index generation, per-request retrieval settings, and export.
-4. ****Another backend****: the same plan configured for Annoy, validated
+4. **Another backend**: the same plan configured for Annoy, validated
    without building it.
 
 Every step runs offline and gives the same output on every run:
@@ -38,7 +38,7 @@ FluentCorpus (configuration)
 
 ```
 
-## Imports and a temporary workspace[#](#imports-and-a-temporary-workspace "Link to this heading")
+## Imports and a temporary workspace
 
 Sources and exports live in a temporary folder, so the example leaves
 nothing in the gallery tree. It is removed in the last cell.
@@ -82,7 +82,7 @@ Source: hamlet_excerpt.txt (3,820 characters)
 
 ```
 
-## Step 1: the minimal corpus[#](#step-1-the-minimal-corpus "Link to this heading")
+## Step 1: the minimal corpus
 
 A source, a chunker, an embedder and an index are the smallest plan that
 can be searched: an index needs vectors to build from, and
@@ -117,7 +117,7 @@ Chunks: 12
 
 ```
 
-## Step 2: richer documents and three search modes[#](#step-2-richer-documents-and-three-search-modes "Link to this heading")
+## Step 2: richer documents and three search modes
 
 The same plan with every stage named: a normalizer, a keyword enricher,
 wider vectors and in-memory storage. `index` (how vectors are indexed)
@@ -167,7 +167,7 @@ rebuild.
 
 Each mode scores on its own scale (keyword is a BM25 score, semantic a
 vector similarity, hybrid a weighted reciprocal-rank fusion of the two
-rankings), so the figure compares the **shape** of each ranking: how far
+rankings), so the figure compares the *shape* of each ranking: how far
 the best hit stands out, not one mode’s numbers against another’s.
 
 ```
@@ -201,7 +201,7 @@ hybrid    hits=4  top: "HAMLET. To be, or not to be- that is the question: Wheth
 
 ```
 
-## Step 3: query storage, grow the corpus, export[#](#step-3-query-storage-grow-the-corpus-export "Link to this heading")
+## Step 3: query storage, grow the corpus, export
 
 Storage answers structured questions without the index:
 
@@ -261,7 +261,7 @@ Exported: hamlet_corpus.jsonl (34,799 bytes, 14 documents)
 
 ```
 
-## Step 4: the same corpus on another index backend[#](#step-4-the-same-corpus-on-another-index-backend "Link to this heading")
+## Step 4: the same corpus on another index backend
 
 A plan is immutable: `replace_index` returns a new one. Backend options
 go in the generic `index_kwargs` mapping. This plan is only validated,
@@ -288,7 +288,7 @@ Validation problems: []
 
 ```
 
-## Cleanup[#](#cleanup "Link to this heading")
+## Cleanup
 
 `close()` is idempotent, so rerunning this cell is safe; the workspace
 goes after the runtime that may hold files in it.
@@ -306,7 +306,7 @@ Runtime closed: True
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.895 seconds)
+**Total running time of the script:** (0 minutes 1.895 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_fluent_hamlet_retrieval_script.ipynb)
 
@@ -316,7 +316,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_fluent_hamlet_retrieval_script.zip`](../../_downloads/b0dfcbe784afa7ee9272906864280bbb/plot_corpus_fluent_hamlet_retrieval_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_fluent_hamlet_retrieval_script_v2_thumb.png)
 

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-who-youtube-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Process a YouTube Transcript with Corpus[#](#process-a-youtube-transcript-with-corpus "Link to this heading")
+# Process a YouTube Transcript with Corpus
 
 YouTube transcript ingestion is a network capability: the reader uses
 `youtube-transcript-api` to request caption tracks from YouTube and does not
@@ -11,24 +11,26 @@ download the video or run a local speech model.
 A normal documentation build should not depend on that external service.
 This example therefore separates three concerns:
 
-1. ****Executed offline path**** — a small local transcript-shaped proxy exercises
+1. **Executed offline path** — a small local transcript-shaped proxy exercises
    the downstream Corpus pipeline deterministically.
-2. ****Real YouTube configuration**** — [`DocumentReader`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus.DocumentReader") is configured for
+2. **Real YouTube configuration** — [`DocumentReader`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus.DocumentReader") is configured for
    the actual URL without fetching the transcript.
-3. ****Optional live fetch**** — enabled only when the user explicitly opts into
+3. **Optional live fetch** — enabled only when the user explicitly opts into
    network execution and `youtube-transcript-api` is installed.
 
-The local proxy is intentionally synthetic. It is ****not**** presented as a
+The local proxy is intentionally synthetic. It is **not** presented as a
 verbatim transcript of the linked video and does not carry YouTube cue
 timecodes. Live [`YouTubeReader`](../../modules/generated/scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader") documents do carry transcript
 timecodes, video ID, transcript type, and transcript language.
 
-## YouTube[#](#youtube "Link to this heading")
+## YouTube
 
-* Richard Feynman — **The Character of Physical Law**
+* Richard Feynman — *The Character of Physical Law*
   [“https://www.youtube.com/watch?v=kEx-gRfuhhk”](https://www.youtube.com/watch?v=kEx-gRfuhhk)
 
-## Optional capability rule[#](#optional-capability-rule "Link to this heading")
+  [YouTube video](https://youtu.be/kEx-gRfuhhk)
+
+## Optional capability rule
 
 Missing `youtube-transcript-api` or local NLTK resources are reported as
 `SKIP`. Live transcript unavailability is also a bounded external-service
@@ -76,7 +78,7 @@ _SCIKITPLOT_CORPUS_ALLOW_DOWNLOADS = os.getenv("SCIKITPLOT_CORPUS_ALLOW_DOWNLOAD
 
 ```
 
-## Configuration[#](#configuration "Link to this heading")
+## Configuration
 
 The live URL is stable configuration; no request is made merely by creating
 the reader object.
@@ -95,7 +97,7 @@ _RUN_NETWORK = os.environ.get(
 
 ```
 
-## Optional-capability preflight helpers[#](#optional-capability-preflight-helpers "Link to this heading")
+## Optional-capability preflight helpers
 
 ```
 def _probe_youtube_api() -> tuple[bool, str]:
@@ -129,7 +131,7 @@ def _probe_nltk(*resource_paths: str) -> tuple[bool, str]:
 
 ```
 
-## Build a deterministic local transcript-shaped proxy[#](#build-a-deterministic-local-transcript-shaped-proxy "Link to this heading")
+## Build a deterministic local transcript-shaped proxy
 
 This text is written specifically for the gallery. It is not copied from the
 linked video’s transcript. Its purpose is to let the page execute a real
@@ -165,7 +167,7 @@ Characters: 580
 
 ```
 
-## Execute the offline Corpus path[#](#execute-the-offline-corpus-path "Link to this heading")
+## Execute the offline Corpus path
 
 The proxy is explicitly labelled `SourceType.VIDEO` so downstream code can
 exercise video-source semantics without claiming a live YouTube fetch.
@@ -236,7 +238,7 @@ Proxy documents: 6
 
 ```
 
-## Portable enrichment[#](#portable-enrichment "Link to this heading")
+## Portable enrichment
 
 SIMPLE tokenization plus frequency keywords does not require NLTK when
 stopword removal is disabled.
@@ -268,7 +270,7 @@ Portable keywords: ['this', 'local', 'transcript', 'proxy', 'exists', 'only', 't
 
 ```
 
-## Optional NLTK enrichment[#](#optional-nltk-enrichment "Link to this heading")
+## Optional NLTK enrichment
 
 Richer linguistic processing is useful when its local resources are already
 provisioned. The gallery never downloads them automatically.
@@ -311,7 +313,7 @@ NLTK stems: ['this', 'local', 'transcript', 'proxi', 'exist', 'onli', 'to', 'dem
 
 ```
 
-## Configure the real YouTube reader without fetching[#](#configure-the-real-youtube-reader-without-fetching "Link to this heading")
+## Configure the real YouTube reader without fetching
 
 URL dispatch happens without a network request for recognised YouTube URLs.
 The object below is the real [`YouTubeReader`](../../modules/generated/scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader"); calling
@@ -340,7 +342,7 @@ Auto-generated fallback: True
 
 ```
 
-## Optional live YouTube transcript fetch[#](#optional-live-youtube-transcript-fetch "Link to this heading")
+## Optional live YouTube transcript fetch
 
 A normal gallery build never performs this request.
 
@@ -420,7 +422,7 @@ If you are sure that the described cause is not responsible for this error and t
 
 ```
 
-## Pipeline URL forms[#](#pipeline-url-forms "Link to this heading")
+## Pipeline URL forms
 
 When live network execution is intentionally enabled, both forms below are
 supported:
@@ -435,7 +437,7 @@ result = pipeline.run_url(YOUTUBE_URL)
 
 The first form is convenient; the second makes URL intent explicit.
 
-## What the local proxy does and does not prove[#](#what-the-local-proxy-does-and-does-not-prove "Link to this heading")
+## What the local proxy does and does not prove
 
 The executed proxy verifies:
 
@@ -444,7 +446,7 @@ The executed proxy verifies:
 * sentence chunking,
 * downstream enrichment.
 
-It deliberately does ****not**** claim to verify:
+It deliberately does **not** claim to verify:
 
 * current transcript availability for the linked video,
 * YouTube cue timecodes,
@@ -453,7 +455,7 @@ It deliberately does ****not**** claim to verify:
 
 Those properties belong to the optional live YouTubeReader path.
 
-## Takeaway[#](#takeaway "Link to this heading")
+## Takeaway
 
 For deterministic docs and CI, keep network transcript retrieval optional.
 For interactive use, create the same YouTube reader and opt into the live
@@ -472,7 +474,7 @@ Temporary transcript-proxy workspace cleaned.
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.099 seconds)
+**Total running time of the script:** (0 minutes 1.099 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_who_youtube_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_who_youtube_script.ipynb)
 
@@ -482,7 +484,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_who_youtube_script.zip`](../../_downloads/e505b741a2d88609d229b039fcbbbdfc/plot_corpus_who_youtube_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_a_tale_of_two_cities_mp3_script_thumb.png)
 

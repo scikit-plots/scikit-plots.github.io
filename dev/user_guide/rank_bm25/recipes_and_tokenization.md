@@ -1,4 +1,4 @@
-# Recipes and tokenization[#](#recipes-and-tokenization "Link to this heading")
+# Recipes and tokenization
 
 The concrete scorers are `BM25Okapi`, `BM25L`,
 `BM25Plus`, `BM25Adpt`, `BM25T`, `BM25Atire` and
@@ -9,7 +9,7 @@ exposes a named/versioned `recipe` so persisted or
 reported results can identify the implemented formula rather than relying only
 on a class name.
 
-## Tokenization is part of correctness[#](#tokenization-is-part-of-correctness "Link to this heading")
+## Tokenization is part of correctness
 
 Without `tokenizer=` each document must already be a sequence of string
 tokens. A raw string is rejected rather than indexed character-by-character.
@@ -20,7 +20,7 @@ stopword and normalization policy for queries.
 requires a picklable tokenizer; closures and lambdas are poor choices for that
 mode.
 
-## Case folding with an `Analyzer`[#](#case-folding-with-an-analyzer "Link to this heading")
+## Case folding with an `Analyzer`
 
 `str.lower` is not case folding: it leaves sharp s unchanged and turns a
 capital I with dot above into `i` plus a combining dot, so a Turkish

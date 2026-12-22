@@ -1,10 +1,10 @@
-# scikitplot.api[#](#module-scikitplot.api "Link to this heading")
+# scikitplot.api
 
 Scikit-plots Functional API module.
 
-****User guide.**** See the [Metric Performance](../user_guide/api/index.html#api-index) section for further details.
+**User guide.** See the [Metric Performance](../user_guide/api/index.html#api-index) section for further details.
 
-## Plot a PCA representation[#](#module-scikitplot.api.decomposition "Link to this heading")
+## Plot a PCA representation
 
 Visualizations for matrix decomposition algorithms.
 
@@ -14,21 +14,21 @@ scikit-learn estimators that are used for dimensionality reduction e.g. PCA.
 You can use your own estimators, but these plots assume specific properties shared by
 scikit-learn estimators. The specific requirements are documented per function.
 
-****User guide.**** See the [Decomposition](../user_guide/api/decomposition.html#decomposition-index) section for further details.
+**User guide.** See the [Decomposition](../user_guide/api/decomposition.html#decomposition-index) section for further details.
 
 |  |  |
 | --- | --- |
 | [`decomposition.plot_pca_2d_projection`](../modules/generated/scikitplot.api.decomposition.plot_pca_2d_projection.html#scikitplot.api.decomposition.plot_pca_2d_projection "scikitplot.api.decomposition.plot_pca_2d_projection") | Plots the 2-dimensional projection of PCA on a given dataset. |
 | [`decomposition.plot_pca_component_variance`](../modules/generated/scikitplot.api.decomposition.plot_pca_component_variance.html#scikitplot.api.decomposition.plot_pca_component_variance "scikitplot.api.decomposition.plot_pca_component_variance") | Plots PCA components' explained variance ratios. |
 
-## Plot Estimators (model) object instances[#](#module-scikitplot.api.estimators "Link to this heading")
+## Plot Estimators (model) object instances
 
 Visualizations for model’s decision-making process.
 
 The [`estimators`](#module-scikitplot.api.estimators "scikitplot.api.estimators") module includes plots for machine learning evaluation estimators
 e.g. regressor, cluster, etc.
 
-****User guide.**** See the [Estimators](../user_guide/api/estimators.html#estimators-index) section for further details.
+**User guide.** See the [Estimators](../user_guide/api/estimators.html#estimators-index) section for further details.
 
 |  |  |
 | --- | --- |
@@ -36,14 +36,14 @@ e.g. regressor, cluster, etc.
 | [`estimators.plot_learning_curve`](../modules/generated/scikitplot.api.estimators.plot_learning_curve.html#scikitplot.api.estimators.plot_learning_curve "scikitplot.api.estimators.plot_learning_curve") | Generates a plot of the train and test learning curves for a classifier. |
 | [`estimators.plot_elbow`](../modules/generated/scikitplot.api.estimators.plot_elbow.html#scikitplot.api.estimators.plot_elbow "scikitplot.api.estimators.plot_elbow") | Plot the elbow curve for different values of K in KMeans clustering. |
 
-## Plot model evaluation metrics[#](#module-scikitplot.api.metrics "Link to this heading")
+## Plot model evaluation metrics
 
 Visualizations for model’s performance-score metrics.
 
 The [`metrics`](#module-scikitplot.api.metrics "scikitplot.api.metrics") module includes plots for machine learning evaluation metrics
 e.g. confusion matrix, silhouette scores, etc.
 
-****User guide.**** See the [Metrics](../user_guide/api/metrics.html#metrics-index) section for further details.
+**User guide.** See the [Metrics](../user_guide/api/metrics.html#metrics-index) section for further details.
 
 |  |  |
 | --- | --- |
@@ -55,9 +55,9 @@ e.g. confusion matrix, silhouette scores, etc.
 | [`metrics.plot_calibration`](../modules/generated/scikitplot.api.metrics.plot_calibration.html#scikitplot.api.metrics.plot_calibration "scikitplot.api.metrics.plot_calibration") | Plot calibration curves for a set of classifier probability estimates. |
 | [`metrics.plot_silhouette`](../modules/generated/scikitplot.api.metrics.plot_silhouette.html#scikitplot.api.metrics.plot_silhouette "scikitplot.api.metrics.plot_silhouette") | Plots silhouette analysis of clusters provided. |
 
-## API Development Utilities[#](#api-development-utilities "Link to this heading")
+## API Development Utilities
 
-****Developer guide.**** See the [Contributing Guidelines to scikit-plots](../devel/index.html#developers-guide-index) section for further details.
+**Developer guide.** See the [Contributing Guidelines to scikit-plots](../devel/index.html#developers-guide-index) section for further details.
 
 |  |  |
 | --- | --- |
@@ -66,7 +66,7 @@ e.g. confusion matrix, silhouette scores, etc.
 | [`_utils.binary_ks_curve`](../modules/generated/scikitplot.api._utils.binary_ks_curve.html#scikitplot.api._utils.binary_ks_curve "scikitplot.api._utils.binary_ks_curve") | Generate the data points necessary to plot the Kolmogorov-Smirnov (KS) curve for binary classification tasks. |
 | [`_utils.validate_plotting_kwargs`](../modules/generated/scikitplot.api._utils.validate_plotting_kwargs.html#scikitplot.api._utils.validate_plotting_kwargs "scikitplot.api._utils.validate_plotting_kwargs") | Validate the provided axes and figure or create new ones if needed. |
 
-## Figure Utilities[#](#figure-utilities "Link to this heading")
+## Figure Utilities
 
 |  |  |
 | --- | --- |

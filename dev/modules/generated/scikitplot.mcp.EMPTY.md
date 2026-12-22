@@ -1,6 +1,6 @@
-# EMPTY[#](#empty "Link to this heading")
+# EMPTY
 
-scikitplot.mcp.EMPTY = 'empty'[#](#scikitplot.mcp.EMPTY "Link to this definition")
+scikitplot.mcp.EMPTY = 'empty'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

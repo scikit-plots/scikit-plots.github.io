@@ -1,27 +1,27 @@
-# make\_pairwise\_ranker[#](#make-pairwise-ranker "Link to this heading")
+# make\_pairwise\_ranker
 
-scikitplot.corpus.make\_pairwise\_ranker(**score\_func**, **\***, **greater\_is\_better=True**, **use\_normalized\_text=True**, **score\_cutoff=None**, **name=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_similarity/_pairwise.py#L198)[#](#scikitplot.corpus.make_pairwise_ranker "Link to this definition")
+scikitplot.corpus.make\_pairwise\_ranker(*score\_func*, *\**, *greater\_is\_better=True*, *use\_normalized\_text=True*, *score\_cutoff=None*, *name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_pairwise.py#L198)
 :   Make a [`CustomRetrievalIndex`](scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") ranker from a pairwise function.
 
     Parameters:
-    :   ****score\_func****callable
+    :   **score\_func**callable
         :   `score_func(query, text, **kwargs) -> float`, for example
             [`edit_similarity`](scikitplot.corpus.edit_similarity.html#scikitplot.corpus.edit_similarity "scikitplot.corpus.edit_similarity"), a RapidFuzz ratio or a
             cross-encoder.
 
-        ****greater\_is\_better****bool, default=True
+        **greater\_is\_better**bool, default=True
         :   `False` for a distance, which is negated so higher is better.
 
-        ****use\_normalized\_text****bool, default=True
+        **use\_normalized\_text**bool, default=True
         :   Compare with `normalized_text` when a document has one.
 
-        ****score\_cutoff****float or None, default=None
+        **score\_cutoff**float or None, default=None
         :   Minimum (signed) score of a returned hit.
 
-        ****name****str or None, default=None
+        **name**str or None, default=None
         :   Recorded as each hit’s `native_metric`.
 
-        ****\*\*kwargs****dict
+        **\*\*kwargs**dict
         :   Passed to `score_func` on every call.
 
     Returns:
@@ -36,23 +36,22 @@ scikitplot.corpus.make\_pairwise\_ranker(**score\_func**, **\***, **greater\_is\
         :   For a non-finite `score_cutoff`.
 
     Parameters:
-    :   * ****score\_func**** ([**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[****...****]****,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****greater\_is\_better**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****use\_normalized\_text**** ([**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
-        * ****score\_cutoff**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****name**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   * **score\_func** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[**...**]**,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **greater\_is\_better** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **use\_normalized\_text** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
+        * **score\_cutoff** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **name** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [**PairwiseRanker**](scikitplot.corpus.PairwiseRanker.html#scikitplot.corpus.PairwiseRanker "scikitplot.corpus._similarity._pairwise.PairwiseRanker")
+    :   [*PairwiseRanker*](scikitplot.corpus.PairwiseRanker.html#scikitplot.corpus.PairwiseRanker "scikitplot.corpus._similarity._pairwise.PairwiseRanker")
 
     > **See also**
     > [`make_levenshtein_ranker`](scikitplot.corpus.make_levenshtein_ranker.html#scikitplot.corpus.make_levenshtein_ranker "scikitplot.corpus.make_levenshtein_ranker")
     :   The Levenshtein ranker with backend provenance.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from scikitplot.corpus import (
     ...     CorpusDocument,
@@ -73,4 +72,3 @@ scikitplot.corpus.make\_pairwise\_ranker(**score\_func**, **\***, **greater\_is\
     ['kitten', 'sitting']
 
     ```
-    Go BackOpen In Tab

@@ -1,15 +1,15 @@
-# Customization[#](#customization "Link to this heading")
+# Customization
 
 Corpus has multiple extension layers. Choose the narrowest one that solves the
 problem; do not replace the whole builder when a single stage is custom.
 
-## Reader-level extractor[#](#reader-level-extractor "Link to this heading")
+## Reader-level extractor
 
 `DocumentReader.custom_extractor` is the lowest-friction escape hatch for a
 single reader instance. Common invocation, kwargs forwarding, output
 normalization and exception wrapping are centralized by [`DocumentReader`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus.DocumentReader").
 
-## Builder factories[#](#builder-factories "Link to this heading")
+## Builder factories
 
 [`BuilderFactories`](../../modules/generated/scikitplot.corpus.BuilderFactories.html#scikitplot.corpus.BuilderFactories "scikitplot.corpus.BuilderFactories") is the construction policy used directly by
 [`CorpusBuilder`](../../modules/generated/scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder"). [`FactoryCorpusBuilder`](../../modules/generated/scikitplot.corpus.FactoryCorpusBuilder.html#scikitplot.corpus.FactoryCorpusBuilder "scikitplot.corpus.FactoryCorpusBuilder") remains a compatibility
@@ -49,7 +49,7 @@ free from optional model imports. Reader, filter and downloader factories are
 used for local files, downloaded files and archive members rather than being
 patched onto one call path after construction.
 
-## Chunkers and normalisers by name[#](#chunkers-and-normalisers-by-name "Link to this heading")
+## Chunkers and normalisers by name
 
 `BuilderConfig(chunker="...")` and `normalizer_steps` resolve names through
 one table, the component `registry` ([`ComponentRegistry`](../../modules/generated/scikitplot.corpus.ComponentRegistry.html#scikitplot.corpus.ComponentRegistry "scikitplot.corpus.ComponentRegistry")). The
@@ -83,9 +83,9 @@ An enum option of a chunker config accepts the member or its value
 config is constructed. `registry.snapshot()` records each chunker’s config
 class, and `ComponentRegistry.load_from_snapshot` restores every built-in.
 
-## Chunk spans[#](#chunk-spans "Link to this heading")
+## Chunk spans
 
-A chunk’s `start_char`/`end_char` are its **anchor**: the region it stands
+A chunk’s `start_char`/`end_char` are its *anchor*: the region it stands
 for. Its `context_start`/`context_end` (`context_span`) are the region its
 text is taken from, which covers the anchor and includes any overlap: for every
 built-in chunker whose `text_is_source_slice` is `True`,
@@ -122,7 +122,7 @@ source[slice(*chunk.anchor_span)]                 # "Beta two."
 
 ```
 
-## Recursive and parent-child chunking[#](#recursive-and-parent-child-chunking "Link to this heading")
+## Recursive and parent-child chunking
 
 [`RecursiveChunker`](../../modules/generated/scikitplot.corpus.RecursiveChunker.html#scikitplot.corpus.RecursiveChunker "scikitplot.corpus.RecursiveChunker") cuts a text by a hierarchy of separators (blank
 line, line, sentence end, space, character) only as far as needed for each
@@ -188,14 +188,14 @@ chunk.metadata["heading_path"], chunk.metadata["block"]
 
 ```
 
-## Custom downloader[#](#custom-downloader "Link to this heading")
+## Custom downloader
 
 Use [`CustomDownloader`](../../modules/generated/scikitplot.corpus.CustomDownloader.html#scikitplot.corpus.CustomDownloader "scikitplot.corpus.CustomDownloader") when the transfer itself is special, or provide a
 `downloader_factory` when the builder should own a custom download policy.
 The downloader result is still a [`DownloadResult`](../../modules/generated/scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult"), keeping download and
 reader dispatch separate.
 
-## Custom retrieval[#](#custom-retrieval "Link to this heading")
+## Custom retrieval
 
 [`CustomRetrievalIndex`](../../modules/generated/scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") accepts a ranking callback
 (`custom_scorer_fn`). [`make_pairwise_ranker`](../../modules/generated/scikitplot.corpus.make_pairwise_ranker.html#scikitplot.corpus.make_pairwise_ranker "scikitplot.corpus.make_pairwise_ranker") builds one from any
@@ -205,9 +205,9 @@ scikit-learn’s `greater_is_better` sign convention, and
 with the backend that ran recorded on each hit. The Levenshtein module itself
 does not import Corpus.
 
-To **evaluate** any retriever, see [Evaluating retrieval and answers](evaluation.html#corpus-evaluation).
+To *evaluate* any retriever, see [Evaluating retrieval and answers](evaluation.html#corpus-evaluation).
 
-## Custom registries[#](#custom-registries "Link to this heading")
+## Custom registries
 
 [`CapabilityRegistry`](../../modules/generated/scikitplot.corpus.CapabilityRegistry.html#scikitplot.corpus.CapabilityRegistry "scikitplot.corpus.CapabilityRegistry") is an explicit object. Copy the default registry or
 build a private one and register [`CapabilitySpec`](../../modules/generated/scikitplot.corpus.CapabilitySpec.html#scikitplot.corpus.CapabilitySpec "scikitplot.corpus.CapabilitySpec") objects. Registration

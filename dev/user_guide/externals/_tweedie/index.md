@@ -1,4 +1,4 @@
-# Tweedie Family[#](#tweedie-family "Link to this heading")
+# Tweedie Family
 
 This module contains functions related to [`_tweedie`](../../../apis/scikitplot.externals.html#module-scikitplot.externals._tweedie "scikitplot.externals._tweedie") under [`stats`](../../../apis/scikitplot.stats.html#module-scikitplot.stats "scikitplot.stats").
 

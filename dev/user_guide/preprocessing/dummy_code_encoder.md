@@ -1,10 +1,10 @@
-# DummyCodeEncoder[#](#dummycodeencoder "Link to this heading")
+# DummyCodeEncoder
 
 `DummyCodeEncoder` is the scikit-learn-style fitted encoder. It supports
 `fit`, `transform`, `inverse_transform` and `get_feature_names_out` and
 can produce sparse output. A cell may hold several labels joined by `sep`.
 
-## Output layout[#](#output-layout "Link to this heading")
+## Output layout
 
 The columns of `transform` are exactly the names from
 `get_feature_names_out`, in the same order:
@@ -23,7 +23,7 @@ labels joined by `sep` when several are set; the grouped column decodes to
 `drop` is set, because with several labels per cell it cannot tell “only the
 dropped label” from “no label”.
 
-## Unknown and missing values[#](#unknown-and-missing-values "Link to this heading")
+## Unknown and missing values
 
 Unknown-category handling should be chosen deliberately:
 

@@ -1,10 +1,10 @@
-# session[#](#session "Link to this heading")
+# session
 
-scikitplot.cleanprompt.session(**\*\*options**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_api.py#L801)[#](#scikitplot.cleanprompt.session "Link to this definition")
+scikitplot.cleanprompt.session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L801)
 :   Open a [`Session`](scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session").
 
     Parameters:
-    :   ****\*\*options****
+    :   **\*\*options**
         :   Any keyword [`encode`](scikitplot.cleanprompt.encode.html#scikitplot.cleanprompt.encode "scikitplot.cleanprompt.encode") accepts.
 
     Returns:
@@ -12,23 +12,21 @@ scikitplot.cleanprompt.session(**\*\*options**)[[source]](https://github.com/sci
         :   Usable directly or as a context manager.
 
     Parameters:
-    :   ****options**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+    :   **options** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
     Return type:
-    :   [**Session**](scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt._api.Session")
+    :   [*Session*](scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt._api.Session")
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> with session(profile="minimal") as chat:
     ...     chat.encode("Mail ada@example.com")
     'Mail [EMAIL-1]'
 
     ```
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_cleanprompt_python_api_script_thumb.png)
 

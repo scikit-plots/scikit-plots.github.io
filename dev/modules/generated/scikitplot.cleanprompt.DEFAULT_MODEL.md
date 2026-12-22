@@ -1,6 +1,6 @@
-# DEFAULT\_MODEL[#](#default-model "Link to this heading")
+# DEFAULT\_MODEL
 
-scikitplot.cleanprompt.DEFAULT\_MODEL = 'en\_core\_web\_sm'[#](#scikitplot.cleanprompt.DEFAULT_MODEL "Link to this definition")
+scikitplot.cleanprompt.DEFAULT\_MODEL = 'en\_core\_web\_sm'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

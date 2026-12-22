@@ -1,4 +1,4 @@
-# Maintaining astropy and affiliated packages[#](#maintaining-astropy-and-affiliated-packages "Link to this heading")
+# Maintaining astropy and affiliated packages
 
 * [How to create and maintain a Python package using the Astropy template](astropy-package-template.html)
   * [Releasing a Python package](astropy-package-template.html#releasing-a-python-package)

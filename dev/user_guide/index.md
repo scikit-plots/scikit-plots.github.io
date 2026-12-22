@@ -1,8 +1,8 @@
 📚 Scikit-plots Documentation
   
- 0.5.dev0+git.20261212.a49dcf8 - December 12, 2026 10:12 UTC
+ 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
 
-# User Guide[#](#user-guide "Link to this heading")
+# User Guide
 
 **bounded, audited tool use**
 
@@ -18,6 +18,7 @@
   * [Evaluating runs](agent/index.html#evaluating-runs)
   * [Measured](agent/index.html#measured)
   * [Writing a planner](agent/index.html#writing-a-planner)
+
 **nearest neighbor**
 
 * [ANNoy](annoy/index.html)
@@ -26,12 +27,14 @@
   * [See also](annoy/index.html#see-also)
   * [Further reading](annoy/index.html#further-reading)
   * [References](annoy/index.html#references)
+
 **metric analysis**
 
 * [Metric Performance](api/index.html)
   * [Decomposition](api/decomposition.html)
   * [Estimators](api/estimators.html)
   * [Metrics](api/metrics.html)
+
 **pseudonymization engine for LLM**
 
 * [CleanPrompt](cleanprompt/index.html)
@@ -48,6 +51,7 @@
   * [The whole idea in one picture](cleanprompt/index.html#the-whole-idea-in-one-picture)
   * [Thirty seconds](cleanprompt/index.html#thirty-seconds)
   * [Which surface should I use?](cleanprompt/index.html#which-surface-should-i-use)
+
 **remarks citation generation**
 
 * [Corpus](corpus/index.html)
@@ -66,21 +70,25 @@
   * [The whole idea in one picture](corpus/index.html#the-whole-idea-in-one-picture)
   * [Thirty seconds](corpus/index.html#thirty-seconds)
   * [Which surface should I use?](corpus/index.html#which-surface-should-i-use)
+
 **live, on demand generation**
 
 * [Cython](cython/index.html)
   * [Template reference](cython/index.html#template-reference)
   * [Examples](cython/index.html#examples)
+
 **decile-wise analysis**
 
 * [Decile analysis](decile/index.html)
   * [Which page should I use?](decile/index.html#which-page-should-i-use)
   * [Examples](decile/index.html#examples)
+
 **feature profiling, lineage and drift**
 
 * [Feature Selection](feature_selection/index.html)
   * [Feature profiling, lineage and drift](feature_selection/index.html#feature-profiling-lineage-and-drift)
   * [Examples](feature_selection/index.html#examples)
+
 **data imputation**
 
 * [Missing-value imputation](impute/index.html)
@@ -88,11 +96,13 @@
   * [Examples](impute/index.html#examples)
   * [See also](impute/index.html#see-also)
   * [Further reading](impute/index.html#further-reading)
+
 **edit distance / fuzzy matching**
 
 * [Levenshtein](levenshtein/index.html)
   * [Scope](levenshtein/index.html#scope)
   * [Examples](levenshtein/index.html#examples)
+
 **formal proofs (Lean)**
 
 * [Lean](lean/index.html)
@@ -105,11 +115,13 @@
   * [Files one at a time](lean/index.html#files-one-at-a-time)
   * [Near-duplicate statements](lean/index.html#near-duplicate-statements)
   * [Scale](lean/index.html#scale)
+
 **logging system**
 
 * [Logging](logging/index.html)
   * [Which page should I use?](logging/index.html#which-page-should-i-use)
   * [Further reading](logging/index.html#further-reading)
+
 **memory mapping**
 
 * [MemMap](memmap/index.html)
@@ -117,6 +129,7 @@
   * [Examples](memmap/index.html#examples)
   * [See also](memmap/index.html#see-also)
   * [Further reading](memmap/index.html#further-reading)
+
 **model context protocol**
 
 * [Mcp](mcp/index.html)
@@ -124,32 +137,38 @@
   * [Examples](mcp/index.html#examples)
   * [See also](mcp/index.html#see-also)
   * [Further reading](mcp/index.html#further-reading)
+
 **workflow automation**
 
 * [MLflow](mlflow/index.html)
   * [Which page should I use?](mlflow/index.html#which-page-should-i-use)
   * [Examples](mlflow/index.html#examples)
   * [Further reading](mlflow/index.html#further-reading)
+
 **lightweight high-performance**
 
 * [Nc](nc/index.html)
+
 **data preprocessing**
 
 * [Categorical preprocessing](preprocessing/index.html)
   * [Which page should I use?](preprocessing/index.html#which-page-should-i-use)
   * [Examples](preprocessing/index.html#examples)
+
 **random generator**
 
 * [KISS random number generation](random/index.html)
   * [Which page should I use?](random/index.html#which-page-should-i-use)
   * [Examples](random/index.html#examples)
   * [Further reading](random/index.html#further-reading)
+
 **lexical document ranking**
 
 * [Rank-BM25](rank_bm25/index.html)
   * [Which page should I use?](rank_bm25/index.html#which-page-should-i-use)
   * [Examples](rank_bm25/index.html#examples)
   * [See also](rank_bm25/index.html#see-also)
+
 **seaborn based**
 
 * [Seaborn](seaborn/index.html)
@@ -157,28 +176,33 @@
   * [Examples](seaborn/index.html#examples)
   * [See also](seaborn/index.html#see-also)
   * [Further reading](seaborn/index.html#further-reading)
+
 **extended by astropy**
 
 * [Stats](stats/index.html)
   * [Astrostatistics Tools (experimental)](stats/index.html#astrostatistics-tools-experimental)
   * [Tweedie Distribution (generalized family)](stats/index.html#tweedie-distribution-generalized-family)
+
 **tensorflow keras**
 
 * [Keras architecture visualization](visualkeras/index.html)
   * [Which page should I use?](visualkeras/index.html#which-page-should-i-use)
   * [Examples](visualkeras/index.html#examples)
   * [Further reading](visualkeras/index.html#further-reading)
+
 **array api dispatching**
 
 * [Array API support](_lib/index.html)
   * [Example usage](_lib/index.html#example-usage)
   * [Support for `Array API`-compatible inputs](_lib/index.html#support-for-array-api-compatible-inputs)
   * [Common estimator checks](_lib/index.html#common-estimator-checks)
+
 **branding**
 
 * [Brand](_brand/index.html)
   * [CLI Banner](_brand/_banner.html)
   * [Logo](_brand/_logo.html)
+
 **environment builder**
 
 * [Environment builder](_env/index.html)
@@ -187,12 +211,14 @@
   * [Targets: host, other platforms, browser, mobile](_env/targets.html)
   * [CI, containers and agents](_env/automation.html)
   * [How it works](_env/how_it_works.html)
+
 **notebook magics**
 
 * [Notebook magics](_ipymagic/index.html)
   * [Commands in a notebook](_ipymagic/commands.html)
   * [Profiling](_ipymagic/profiling.html)
   * [CI, scripts and agents](_ipymagic/automation.html)
+
 **scikit-learn metadata routing**
 
 * [Metadata routing](metadata_routing.html)
@@ -200,7 +226,7 @@
   * [`scikitplot.experimental.pipeline.Pipeline`](metadata_routing.html#scikitplot-experimental-pipeline-pipeline)
   * [Corpus scorers](metadata_routing.html#corpus-scorers)
 
-## Under Development[#](#under-development "Link to this heading")
+## Under Development
 
 development
 

@@ -1,6 +1,6 @@
-# DEGRADED[#](#degraded "Link to this heading")
+# DEGRADED
 
-scikitplot.mcp.DEGRADED = 'degraded'[#](#scikitplot.mcp.DEGRADED "Link to this definition")
+scikitplot.mcp.DEGRADED = 'degraded'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

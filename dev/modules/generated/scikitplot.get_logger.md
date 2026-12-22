@@ -1,6 +1,6 @@
-# get\_logger[#](#get-logger "Link to this heading")
+# get\_logger
 
-scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1233)[#](#scikitplot.get_logger "Link to this definition")
+scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1233)
 :   Return SP (scikitplot) logger instance.
 
     Returns:
@@ -8,7 +8,7 @@ scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/
         :   An instance of the Python logging library Logger.
 
     Return type:
-    :   [**Logger**](scikitplot.logging.Logger.html#scikitplot.logging.Logger "scikitplot.logging.Logger")
+    :   [*Logger*](scikitplot.logging.Logger.html#scikitplot.logging.Logger "scikitplot.logging.Logger")
 
     > **See also**
     > [`scikitplot.logger`](scikitplot.logger.html#module-scikitplot.logger "scikitplot.logger")
@@ -17,7 +17,7 @@ scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/
     [`logging.getLogger`](scikitplot.logging.getLogger.html#scikitplot.logging.getLogger "scikitplot.logging.getLogger")
     :   Standard library function to retrieve [`logging.Logger`](scikitplot.logging.Logger.html#scikitplot.logging.Logger "logging.Logger") instance. For more: <https://docs.python.org/3/library/logging.html>
 
-    Notes
+    **Notes**
 
     See Python documentation (<https://docs.python.org/3/library/logging.html>)
     for detailed API. Below is only a summary.
@@ -73,9 +73,7 @@ scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/
       the command line interface installed is not doubled.
     * `propagate` is set to False.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Get the root `logger` from `module attr`:
 
@@ -100,4 +98,3 @@ scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/
     >>> sp.get_logger().info("This is a info message from the sp logger.")
 
     ```
-    Go BackOpen In Tab

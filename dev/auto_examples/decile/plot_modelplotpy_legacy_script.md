@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-decile-plot-modelplotpy-legacy-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Introduction to modelplotpy (legacy)[#](#introduction-to-modelplotpy-legacy "Link to this heading")
+# Introduction to modelplotpy (legacy)
 
 To install the latest version (with pip):
 
@@ -16,7 +16,7 @@ To install the latest version (with pip):
 This exercise is used in [`scikitplot.decile.modelplotpy.ModelPlotPy`](../../modules/generated/scikitplot.decile.modelplotpy.ModelPlotPy.html#scikitplot.decile.modelplotpy.ModelPlotPy "scikitplot.decile.modelplotpy.ModelPlotPy") class the part of the
 [ModelPlotPy](../../user_guide/decile/modelplotpy.html#decile-modelplotpy-index) and [ModelPlotPy](../../user_guide/decile/modelplotpy.html#decile-modelplotpy-financial-index) sections.
 
-References
+**References**
 
 * <https://modelplot.github.io/intro_modelplotpy.html>
 
@@ -56,7 +56,7 @@ Let’s load the data and have a quick look at it:
 
 ```
 
-## Loading the dataset[#](#loading-the-dataset "Link to this heading")
+## Loading the dataset
 
 ```
 import io
@@ -113,7 +113,7 @@ print(bank.head())
 
 ```
 
-## Train models on the bank dataset[#](#train-models-on-the-bank-dataset "Link to this heading")
+## Train models on the bank dataset
 
 On this data, we’ve applied some predictive modeling techniques from the sklearn module.
 This well known module is a wrapper for many predictive modeling techniques,
@@ -144,7 +144,7 @@ clf_mult = LogisticRegression(max_iter=int(1e5), random_state=0).fit(
 
 ```
 
-## Plotting partial dependence for two features[#](#plotting-partial-dependence-for-two-features "Link to this heading")
+## Plotting partial dependence for two features
 
 For now, we focus on explaining to our marketing colleagues how good our predictive model
 can help them select customers for their term deposit campaign.
@@ -201,7 +201,7 @@ to focus on the random forest model on the test data. The default value for the 
 `term deposit` since we want to focus on customers that do take term deposits,
 this default is perfect.
 
-## Let’s introduce the Gains, Lift and (cumulative) Response plots.[#](#let-s-introduce-the-gains-lift-and-cumulative-response-plots "Link to this heading")
+## Let’s introduce the Gains, Lift and (cumulative) Response plots.
 
 Although each plot sheds light on the business value of your model
 from a different angle, they all use the same data:
@@ -210,7 +210,7 @@ from a different angle, they all use the same data:
 * Equally sized groups based on this predicted probability
 * Actual number of observed target class observations in these groups
 
-### 1. Cumulative gains plot[#](#cumulative-gains-plot "Link to this heading")
+### 1. Cumulative gains plot
 
 The cumulative gains plot - often named ‘gains plot’ - helps you answer the question:
 
@@ -231,7 +231,7 @@ all yes cases in dataset test_data.
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-### 2. Cumulative lift plot[#](#cumulative-lift-plot "Link to this heading")
+### 2. Cumulative lift plot
 
 The cumulative lift plot, often referred to as lift plot or index plot, helps you answer the question:
 
@@ -252,7 +252,7 @@ this selection for target class yes is 3.13 times than selecting without a model
 
 Tags: [model-type: classification](../../_tags/model-type-classification.html) [model-workflow: model evaluation](../../_tags/model-workflow-model-evaluation.html) [plot-type: line](../../_tags/plot-type-line.html) [plot-type: decile](../../_tags/plot-type-decile.html) [domain: statistics](../../_tags/domain-statistics.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-### 3. Response plot[#](#response-plot "Link to this heading")
+### 3. Response plot
 
 One of the easiest to explain evaluation plots is the response plot.
 It simply plots the percentage of target class observations per decile.
@@ -272,7 +272,7 @@ When we select decile 3 from model random_forest in dataset test_data the percen
 
 ```
 
-### 4. Cumulative response plot[#](#cumulative-response-plot "Link to this heading")
+### 4. Cumulative response plot
 
 Finally, one of the most used plots: The cumulative response plot.
 It answers the question burning on each business reps lips:
@@ -291,7 +291,7 @@ When we select decile 3 from model random_forest in dataset test_data the percen
 
 ```
 
-## All four plots together[#](#all-four-plots-together "Link to this heading")
+## All four plots together
 
 With the function call plot\_all we get all four plots on one grid.
 We can easily save it to a file to include it in a presentation or share it with colleagues.
@@ -309,7 +309,7 @@ ax = mp.plot_all(
 ```
 ![model: random_forest & dataset: test_data & target class: yes, Cumulative gains, Cumulative lift, Response, Cumulative response](../../_images/sphx_glr_plot_modelplotpy_legacy_script_005.png)
 
-## Financial Implications[#](#financial-implications "Link to this heading")
+## Financial Implications
 
 To plot the financial implications of implementing a predictive model,
 modelplotr provides three additional plots: the Costs & revenues plot,
@@ -319,7 +319,7 @@ For financial plots, three extra parameters need to be provided:
 
 Parameter | Type.and.Description |:-: | :-: |fixed\_costs | Numeric. Specifying the fixed costs related to a selection based on the model. These costs are constant and do not vary with selection size (ntiles). |variable\_costs\_per\_unit | Numeric. Specifying the variable costs per selected unit for a selection based on the model. These costs vary with selection size (ntiles). |profit\_per\_unit | Numeric. Specifying the profit per unit in case the selected unit converts / responds positively. |
 
-### 1. Return on investment plot[#](#return-on-investment-plot "Link to this heading")
+### 1. Return on investment plot
 
 The Return on Investment plot plots the cumulative revenues as a percentage of investments up
 until that decile when the model is used for campaign selection.
@@ -346,7 +346,7 @@ When we select decile 1 until 3 from model random_forest in dataset test_data th
 
 ```
 
-### 2. Costs & Revenues plot[#](#costs-revenues-plot "Link to this heading")
+### 2. Costs & Revenues plot
 
 The costs & revenues plot plots both the cumulative revenues and the cumulative costs
 (investments) up until that decile when the model is used for campaign selection.
@@ -374,7 +374,7 @@ When we select decile 1 until 3 from model random_forest in dataset test_data th
 
 ```
 
-### 3. Profit plot[#](#profit-plot "Link to this heading")
+### 3. Profit plot
 
 The profit plot visualized the cumulative profit up until that decile
 when the model is used for campaign selection.
@@ -401,14 +401,14 @@ When we select decile 1 until 3 from model random_forest in dataset test_data th
 
 ```
 
-## Get more out of modelplotpy: using different scopes[#](#get-more-out-of-modelplotpy-using-different-scopes "Link to this heading")
+## Get more out of modelplotpy: using different scopes
 
 As we mentioned discussed earlier, the modelplotpy also enables to make interesting comparisons,
 using the scope parameter. Comparisons between different models, between different datasets
 and (in case of a multiclass target) between different target classes. Curious?
 Please have a look at the package documentation or read our other posts on modelplot.
 
-### 1. compare\_models[#](#compare-models "Link to this heading")
+### 1. compare\_models
 
 However, to give one example, we could compare whether random forest
 was indeed the best choice to select the top-30% customers for a term deposit offer:
@@ -447,7 +447,7 @@ or [jurriaan.nagelkerke](mailto:jurriaan.nagelkerke%40gmail.com).
 
 Happy modelplotting!
 
-****Total running time of the script:**** (0 minutes 8.983 seconds)
+**Total running time of the script:** (0 minutes 8.983 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo7.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/decile/plot_modelplotpy_legacy_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo7.svg)](../../lite/lab/index.html?path=auto_examples/decile/plot_modelplotpy_legacy_script.ipynb)
 
@@ -457,7 +457,7 @@ Happy modelplotting!
 
 [`Download zipped: plot_modelplotpy_legacy_script.zip`](../../_downloads/14d07f07f3c7216735e413d22b3af1c4/plot_modelplotpy_legacy_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_modelplotpy_script_thumb.png)
 

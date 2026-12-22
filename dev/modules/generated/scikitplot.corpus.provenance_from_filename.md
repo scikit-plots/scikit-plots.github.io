@@ -1,6 +1,6 @@
-# provenance\_from\_filename[#](#provenance-from-filename "Link to this heading")
+# provenance\_from\_filename
 
-scikitplot.corpus.provenance\_from\_filename(**filename**, **source\_type=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_metadata/_metadata.py#L506)[#](#scikitplot.corpus.provenance_from_filename "Link to this definition")
+scikitplot.corpus.provenance\_from\_filename(*filename*, *source\_type=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L506)
 :   Extract provenance metadata from a source filename using heuristics.
 
     Designed for corpora organised by the Project Gutenberg naming
@@ -9,10 +9,10 @@ scikitplot.corpus.provenance\_from\_filename(**filename**, **source\_type=None**
     even if no patterns are detected.
 
     Parameters:
-    :   ****filename****str
+    :   **filename**str
         :   Source filename (basename or full path; only the basename is used).
 
-        ****source\_type****str or None, optional
+        **source\_type**str or None, optional
         :   `SourceType` value string to include in the result. Default: `None`.
 
     Returns:
@@ -23,15 +23,14 @@ scikitplot.corpus.provenance\_from\_filename(**filename**, **source\_type=None**
             `from_file`.
 
     Parameters:
-    :   * ****filename**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****source\_type**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **filename** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **source\_type** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+    :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> provenance_from_filename("Shakespeare_William_Hamlet_1603.xml")
     {'source_author': 'Shakespeare William', 'source_title': 'Hamlet',
@@ -48,4 +47,3 @@ scikitplot.corpus.provenance\_from\_filename(**filename**, **source\_type=None**
     {}
 
     ```
-    Go BackOpen In Tab

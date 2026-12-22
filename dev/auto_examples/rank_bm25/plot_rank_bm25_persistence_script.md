@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-rank-bm25-plot-rank-bm25-persistence-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Persist and Reload a Rank-BM25 Index[#](#persist-and-reload-a-rank-bm25-index "Link to this heading")
+# Persist and Reload a Rank-BM25 Index
 
 A BM25 index can be published to a directory and loaded in a later process.
 This example uses pre-tokenized input, stable document identities, and a
@@ -26,7 +26,7 @@ from scikitplot.rank_bm25 import BM25Okapi
 
 ```
 
-## 1. Build an index that can identify its results[#](#build-an-index-that-can-identify-its-results "Link to this heading")
+## 1. Build an index that can identify its results
 
 ```
 corpus = [
@@ -48,7 +48,7 @@ build identity: f1b27be51e923e727fe00a90aa72c2a705da99fb82c4da94e2a8153e8dedd703
 
 ```
 
-## 2. Publish into an isolated temporary directory[#](#publish-into-an-isolated-temporary-directory "Link to this heading")
+## 2. Publish into an isolated temporary directory
 
 `save` returns the concrete generation it wrote. Callers normally keep the
 publication root and let `load` follow its current-generation pointer.
@@ -82,7 +82,7 @@ document IDs preserved: True
 
 ```
 
-## 3. What is intentionally absent from this example[#](#what-is-intentionally-absent-from-this-example "Link to this heading")
+## 3. What is intentionally absent from this example
 
 A bare callable passed as `tokenizer=` cannot be persisted because it does
 not carry a durable analyzer identity. The implementation has a declaration
@@ -93,9 +93,9 @@ rather than teaching a private import.
 
 Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: workflow](../../_tags/purpose-workflow.html)
 
-****Total running time of the script:**** (0 minutes 0.272 seconds)
+**Total running time of the script:** (0 minutes 0.272 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo21.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_persistence_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo21.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_persistence_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo22.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_persistence_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo22.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_persistence_script.ipynb)
 
 [`Download Jupyter notebook: plot_rank_bm25_persistence_script.ipynb`](../../_downloads/e1b28178b46860f574fe919897a0d491/plot_rank_bm25_persistence_script.ipynb)
 
@@ -103,7 +103,7 @@ Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [pl
 
 [`Download zipped: plot_rank_bm25_persistence_script.zip`](../../_downloads/181783e7496a4505453a5a094d8a8697/plot_rank_bm25_persistence_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_rank_bm25_quickstart_script_thumb.png)
 

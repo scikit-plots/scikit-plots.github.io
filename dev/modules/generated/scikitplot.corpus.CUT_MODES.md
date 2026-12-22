@@ -1,6 +1,6 @@
-# CUT\_MODES[#](#cut-modes "Link to this heading")
+# CUT\_MODES
 
-scikitplot.corpus.CUT\_MODES = ('fixed', 'threshold', 'max\_gap')[#](#scikitplot.corpus.CUT_MODES "Link to this definition")
+scikitplot.corpus.CUT\_MODES = ('fixed', 'threshold', 'max\_gap')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

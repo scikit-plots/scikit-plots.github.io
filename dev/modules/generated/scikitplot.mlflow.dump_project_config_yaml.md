@@ -1,6 +1,6 @@
-# dump\_project\_config\_yaml[#](#dump-project-config-yaml "Link to this heading")
+# dump\_project\_config\_yaml
 
-scikitplot.mlflow.dump\_project\_config\_yaml(**cfg=None**, **path=None**, **\***, **profile='local'**, **source\_config\_path=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/mlflow/_project.py#L900)[#](#scikitplot.mlflow.dump_project_config_yaml "Link to this definition")
+scikitplot.mlflow.dump\_project\_config\_yaml(*cfg=None*, *path=None*, *\**, *profile='local'*, *source\_config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L900)
 :   Write a ProjectConfig to a YAML file.
 
     This function supports two strict modes:
@@ -13,17 +13,17 @@ scikitplot.mlflow.dump\_project\_config\_yaml(**cfg=None**, **path=None**, **\**
        - Writes YAML to `<project_root>/configs/mlflow.yaml` by default
 
     Parameters:
-    :   ****cfg****ProjectConfig or None, default=None
+    :   **cfg**ProjectConfig or None, default=None
         :   Configuration to write. If None, `source_config_path` (or default project TOML)
             is loaded and used.
 
-        ****path****pathlib.Path or None, default=None
+        **path**pathlib.Path or None, default=None
         :   Output YAML file path. If None in convenience mode, uses the default project YAML path.
 
-        ****profile****str, default=”local”
+        **profile**str, default=”local”
         :   Profile name used when loading the source configuration in convenience mode.
 
-        ****source\_config\_path****pathlib.Path or None, default=None
+        **source\_config\_path**pathlib.Path or None, default=None
         :   Source config path to load in convenience mode. If None, defaults to
             `<project_root>/configs/mlflow.toml`.
 
@@ -42,15 +42,15 @@ scikitplot.mlflow.dump\_project\_config\_yaml(**cfg=None**, **path=None**, **\**
         :   If arguments are inconsistent (e.g., cfg provided but path missing).
 
     Parameters:
-    :   * ****cfg**** ([**ProjectConfig**](scikitplot.mlflow.ProjectConfig.html#scikitplot.mlflow.ProjectConfig "scikitplot.mlflow._project.ProjectConfig") **|** **None**)
-        * ****path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
-        * ****profile**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****source\_config\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") **|** **None**)
+    :   * **cfg** ([*ProjectConfig*](scikitplot.mlflow.ProjectConfig.html#scikitplot.mlflow.ProjectConfig "scikitplot.mlflow._project.ProjectConfig") *|* *None*)
+        * **path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
+        * **profile** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **source\_config\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") *|* *None*)
 
     Return type:
-    :   [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
+    :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_mlflow_thumb.png)
 

@@ -1,30 +1,30 @@
-# LangChainCorpusRetriever[#](#langchaincorpusretriever "Link to this heading")
+# LangChainCorpusRetriever
 
-class scikitplot.corpus.LangChainCorpusRetriever(**index**, **embedding\_fn=None**, **config=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L519)[#](#scikitplot.corpus.LangChainCorpusRetriever "Link to this definition")
+class scikitplot.corpus.LangChainCorpusRetriever(*index*, *embedding\_fn=None*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L519)
 :   LangChain-compatible retriever backed by `RetrievalIndex`.
 
     Parameters:
-    :   ****index****RetrievalIndex
+    :   **index**RetrievalIndex
         :   A built similarity index.
 
-        ****embedding\_fn****Callable[[str], list[float]] or None, optional
+        **embedding\_fn**Callable[[str], list[float]] or None, optional
         :   Function to embed query text. Required for SEMANTIC mode.
 
-        ****config****RetrievalConfig or None, optional
+        **config**RetrievalConfig or None, optional
         :   Default search configuration.
 
     Parameters:
-    :   * ****index**** (**Any**)
-        * ****embedding\_fn**** (**Any**)
-        * ****config**** (**Any**)
+    :   * **index** (*Any*)
+        * **embedding\_fn** (*Any*)
+        * **config** (*Any*)
 
     > **See also**
     > `scikitplot.corpus._similarity.RetrievalIndex`
     :   The underlying search engine.
 
-    Notes
+    **Notes**
 
-    ****User note:**** Plug into any LangChain chain:
+    **User note:** Plug into any LangChain chain:
 
     ```
     retriever = LangChainCorpusRetriever(index, embedding_fn)
@@ -39,11 +39,11 @@ class scikitplot.corpus.LangChainCorpusRetriever(**index**, **embedding\_fn=None
     `langchain_core` is installed, otherwise it provides a
     compatible `get_relevant_documents` method.
 
-    get\_relevant\_documents(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L576)[#](#scikitplot.corpus.LangChainCorpusRetriever.get_relevant_documents "Link to this definition")
-    :   Retrieve documents relevant to **query**.
+    get\_relevant\_documents(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L576)
+    :   Retrieve documents relevant to *query*.
 
         Parameters:
-        :   ****query****str
+        :   **query**str
             :   Natural language query.
 
         Returns:
@@ -51,16 +51,16 @@ class scikitplot.corpus.LangChainCorpusRetriever(**index**, **embedding\_fn=None
             :   LangChain-compatible documents.
 
         Parameters:
-        :   ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    invoke(**query**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_adapters.py#L576)[#](#scikitplot.corpus.LangChainCorpusRetriever.invoke "Link to this definition")
-    :   Retrieve documents relevant to **query**.
+    invoke(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L576)
+    :   Retrieve documents relevant to *query*.
 
         Parameters:
-        :   ****query****str
+        :   **query**str
             :   Natural language query.
 
         Returns:
@@ -68,7 +68,7 @@ class scikitplot.corpus.LangChainCorpusRetriever(**index**, **embedding\_fn=None
             :   LangChain-compatible documents.
 
         Parameters:
-        :   ****query**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        :   **query** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]

@@ -1,6 +1,6 @@
-# CALIBRATION\_STRATEGIES[#](#calibration-strategies "Link to this heading")
+# CALIBRATION\_STRATEGIES
 
-scikitplot.corpus.CALIBRATION\_STRATEGIES = ('uniform', 'quantile')[#](#scikitplot.corpus.CALIBRATION_STRATEGIES "Link to this definition")
+scikitplot.corpus.CALIBRATION\_STRATEGIES = ('uniform', 'quantile')
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

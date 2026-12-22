@@ -1,6 +1,6 @@
 :orphan:
 
-# Contributing to scikit-plots using GitHub codespaces[#](#contributing-to-scikit-plots-using-github-codespaces "Link to this heading")
+# Contributing to scikit-plots using GitHub codespaces
 
 * For a general overview of contributing to scikit-plots, see https://scikit-plots.github.io/dev/devel/index.html
 * For instructions on how to submit Pull Requests using GitHub codespaces, see https://scikit-plots.github.io/dev/devel/contribute.html#contributing-code

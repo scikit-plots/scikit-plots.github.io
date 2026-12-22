@@ -1,14 +1,14 @@
-# Agents: bounded, audited tool use[#](#agents-bounded-audited-tool-use "Link to this heading")
+# Agents: bounded, audited tool use
 
-[`scikitplot.agent`](../../apis/scikitplot.agent.html#module-scikitplot.agent "scikitplot.agent") runs a goal through a loop in which a ****planner****
-proposes each next step and the ****runtime**** alone decides whether it runs. The
+[`scikitplot.agent`](../../apis/scikitplot.agent.html#module-scikitplot.agent "scikitplot.agent") runs a goal through a loop in which a **planner**
+proposes each next step and the **runtime** alone decides whether it runs. The
 planner is yours: a language-model adapter or a plain rule. The runtime gives
 every run the same guarantees:
 
-* every action passes five gates, in order: ****Validation**** (the tool exists
-  and the arguments match its schema), ****Permissions**** (the policy allows the
-  tool and its kind of effect), ****Scope**** (the policy grants the scopes the tool
-  needs), ****Budget**** (one more call stays within the limits) and ****Approval**** (a
+* every action passes five gates, in order: **Validation** (the tool exists
+  and the arguments match its schema), **Permissions** (the policy allows the
+  tool and its kind of effect), **Scope** (the policy grants the scopes the tool
+  needs), **Budget** (one more call stays within the limits) and **Approval** (a
   person approved this exact action, when the policy asks for it);
 * a denied action is not an error: it is the step’s outcome, and the planner
   reads it at its next decision;
@@ -28,7 +28,7 @@ read: a tool over [`scikitplot.corpus`](../../apis/scikitplot.corpus.html#module
 `RetrievalIndex.search`, and an index bound to a `SecurityFilter` applies
 it to every query; the MCP server takes the same filter (`--corpus-filter`).
 
-## A first run[#](#a-first-run "Link to this heading")
+## A first run
 
 A tool is a Python function with a JSON Schema of its keyword arguments. The
 planner receives a copy of the run’s state and the tools’ descriptions, and
@@ -75,7 +75,7 @@ first step is `denied` with `scope_denied` and the tool never runs.
 `Policy()` is least privilege: `read` tools that need no scope, and
 nothing else.
 
-## Limits and how a run ends[#](#limits-and-how-a-run-ends "Link to this heading")
+## Limits and how a run ends
 
 [`Limits`](../../modules/generated/scikitplot.agent.Limits.html#scikitplot.agent.Limits "scikitplot.agent.Limits") holds the stopping conditions. Each is checked before the
 call it bounds, so a call already running is not interrupted; a tool’s own
@@ -94,7 +94,7 @@ given, accepted the answer), `stopped` (a limit; `stop_reason` names it),
 `failed` (the planner or the `done` criterion raised or returned something
 invalid), or pauses `awaiting_approval`.
 
-## Approval, pause and resume[#](#approval-pause-and-resume "Link to this heading")
+## Approval, pause and resume
 
 `write` and `external` tools run only under a policy that allows their
 effect, and then, by default, only with a person’s approval of each call. An
@@ -154,7 +154,7 @@ through every gate, at most three times in all; a call of a non-idempotent
 tool is not repeated, because whether it took effect is unknown: the step is
 `interrupted`.
 
-## The audit trail[#](#the-audit-trail "Link to this heading")
+## The audit trail
 
 Each record names its run, a sequence number from 0, the event and its data,
 and the digest of the record before it. [`verify_audit`](../../modules/generated/scikitplot.agent.verify_audit.html#scikitplot.agent.verify_audit "scikitplot.agent.verify_audit") finds a record
@@ -165,7 +165,7 @@ after its last record, but the state can: it keeps `audit_head`, the last
 record’s number and digest, and a resume whose trail does not hold that
 record is refused with [`StateError`](../../modules/generated/scikitplot.agent.StateError.html#scikitplot.agent.StateError "scikitplot.agent.StateError").
 
-## Plans[#](#plans "Link to this heading")
+## Plans
 
 A planner may attach the whole plan to any decision (`plan=` on
 [`Decision.act`](../../modules/generated/scikitplot.agent.Decision.html#scikitplot.agent.Decision.act "scikitplot.agent.Decision.act") and [`Decision.finish`](../../modules/generated/scikitplot.agent.Decision.html#scikitplot.agent.Decision.finish "scikitplot.agent.Decision.finish")); [`RunState.plan`](../../modules/generated/scikitplot.agent.RunState.html#scikitplot.agent.RunState.plan "scikitplot.agent.RunState.plan") is the
@@ -203,11 +203,11 @@ the next one – an item is removed by marking it `dropped` – and `done` and
 when it is loaded. A plan records intent; the gates, not the plan, decide what
 runs.
 
-## Large tool results[#](#large-tool-results "Link to this heading")
+## Large tool results
 
 Every state is saved after every step, so a tool that returns large results
 makes each save rewrite all of them. Give the agent an artifact store and a
-size: a result whose canonical JSON is longer than **offload\_results\_over**
+size: a result whose canonical JSON is longer than *offload\_results\_over*
 bytes is stored under its digest, and the step keeps only
 [`Step.result_ref`](../../modules/generated/scikitplot.agent.Step.html#scikitplot.agent.Step.result_ref "scikitplot.agent.Step.result_ref"), the digest and the size.
 
@@ -242,7 +242,7 @@ results the saved state was 126 KB inline and 6 KB with offloading. Results
 at or under the size stay inline, and a run without an artifact store saves
 exactly what it saved before.
 
-## Sub-runs[#](#sub-runs "Link to this heading")
+## Sub-runs
 
 [`delegate`](../../modules/generated/scikitplot.agent.delegate.html#scikitplot.agent.delegate "scikitplot.agent.delegate") turns an agent into a tool the parent’s planner calls with
 `{"goal": ...}`. The child runs to its end and the tool returns its run id,
@@ -277,7 +277,7 @@ to the parent’s audit trail under a run id derived from the call, and the pare
 records a `subrun` event linking the two. A delegate is not idempotent: a
 parent stopped during a sub-run marks that step `interrupted`.
 
-## Workflow graphs[#](#workflow-graphs "Link to this heading")
+## Workflow graphs
 
 When the order of the steps is known, a [`WorkflowGraph`](../../modules/generated/scikitplot.agent.WorkflowGraph.html#scikitplot.agent.WorkflowGraph "scikitplot.agent.WorkflowGraph") writes it down
 instead of a planner: [`Task`](../../modules/generated/scikitplot.agent.Task.html#scikitplot.agent.Task "scikitplot.agent.Task") nodes call one tool, [`FanOut`](../../modules/generated/scikitplot.agent.FanOut.html#scikitplot.agent.FanOut "scikitplot.agent.FanOut") nodes
@@ -333,7 +333,7 @@ graph did not produce is refused with [`WorkflowError`](../../modules/generated/
 [`WorkflowGraph.replay`](../../modules/generated/scikitplot.agent.WorkflowGraph.html#scikitplot.agent.WorkflowGraph.replay "scikitplot.agent.WorkflowGraph.replay") returns that position (node, channels, visit
 counts) and [`WorkflowView.digest`](../../modules/generated/scikitplot.agent.WorkflowView.html#scikitplot.agent.WorkflowView.digest "scikitplot.agent.WorkflowView.digest") its digest.
 
-## Evaluating runs[#](#evaluating-runs "Link to this heading")
+## Evaluating runs
 
 [`evaluate_audit`](../../modules/generated/scikitplot.agent.evaluate_audit.html#scikitplot.agent.evaluate_audit "scikitplot.agent.evaluate_audit") reads an audit trail – verified first, refused if it
 does not verify – and reports per run and over all top-level runs: how they
@@ -350,7 +350,7 @@ evaluation.summary["completion_rate"]                 # 1.0
 A run that has not ended is reported without a status and left out of the rates
 that need an end; sub-runs are listed with their parent and not counted twice.
 
-## Measured[#](#measured "Link to this heading")
+## Measured
 
 On the corpus user guide (`recursive (500)` chunks, BM25 search) with 82
 tasks, each the first half of a guide sentence to be found, three rule
@@ -372,7 +372,7 @@ its audit record. Without the `corpus:read` scope every action of every run
 was denied and no tool ran; with a `write` tool and no approver every run
 paused before writing.
 
-## Writing a planner[#](#writing-a-planner "Link to this heading")
+## Writing a planner
 
 A planner is any callable `planner(state, tools) -> Decision`:
 

@@ -1,4 +1,4 @@
-# Scikit-plots Enhancement Proposals[#](#scikit-plots-enhancement-proposals "Link to this heading")
+# Scikit-plots Enhancement Proposals
 
 Scikit-plots Enhancement Proposals (SPEP), inspired by
 Matplotlib [MEP’s](https://matplotlib.org/devdocs/devel/MEP/index.html)

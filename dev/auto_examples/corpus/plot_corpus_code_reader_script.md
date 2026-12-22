@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-corpus-plot-corpus-code-reader-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Read Source Code with CodeReader: from One File to a Whole Project[#](#read-source-code-with-codereader-from-one-file-to-a-whole-project "Link to this heading")
+# Read Source Code with CodeReader: from One File to a Whole Project
 
 [`CodeReader`](../../modules/generated/scikitplot.corpus.CodeReader.html#scikitplot.corpus.CodeReader "scikitplot.corpus.CodeReader") turns source and configuration files into chunks of whole
 lines, each with its language and the lines it came from. This example goes
@@ -55,7 +55,7 @@ def chunks(path, **options):
 
 ```
 
-## 1. One file[#](#one-file "Link to this heading")
+## 1. One file
 
 Each chunk carries `language`, `line_start` and `line_end` (1-based,
 inclusive), so any line of text can be traced back to the file.
@@ -86,7 +86,7 @@ python 9 10 '    m = mean(xs)\n    return ma'
 
 ```
 
-## 2. Chunk size[#](#chunk-size "Link to this heading")
+## 2. Chunk size
 
 `lines_per_chunk` sets the block size; `None` keeps the whole file in
 one chunk. Smaller chunks give finer retrieval; larger ones keep context.
@@ -104,7 +104,7 @@ lines_per_chunk=None: 1 chunks
 
 ```
 
-## 3. Many languages in one folder[#](#many-languages-in-one-folder "Link to this heading")
+## 3. Many languages in one folder
 
 The extension decides the language. [`CodeReader.languages`](../../modules/generated/scikitplot.corpus.CodeReader.html#scikitplot.corpus.CodeReader.languages "scikitplot.corpus.CodeReader.languages") lists the
 mapping; [`DocumentReader.create`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.create "scikitplot.corpus.DocumentReader.create") picks this reader for each of them.
@@ -135,7 +135,7 @@ print(dict(sorted(by_language.items())))
 
 ```
 
-## 4. A language of your own[#](#a-language-of-your-own "Link to this heading")
+## 4. A language of your own
 
 Subclass to add an extension. The new class registers it (the last class
 registered for an extension wins).
@@ -159,7 +159,7 @@ print([c["language"] for c in MiniLangReader(input_path=mini).get_raw_chunks()])
 
 ```
 
-## 5. Awkward input[#](#awkward-input "Link to this heading")
+## 5. Awkward input
 
 Edge cases are handled explicitly: line endings become `"\n"`, the
 encoding is detected and recorded, an empty file gives no chunk, and a
@@ -194,7 +194,7 @@ binary.py            refused: TextReader: binary.py is not a text file: it holds
 
 ```
 
-## 6. Extensions left out, shared, or yours to name[#](#extensions-left-out-shared-or-yours-to-name "Link to this heading")
+## 6. Extensions left out, shared, or yours to name
 
 `.env` is left out on purpose (it holds secrets). Extensions two common
 languages share are left out rather than guessed (`.m` is MATLAB or
@@ -226,7 +226,7 @@ print([c["language"] for c in chunks(script, language="python3")][:1])
 
 ```
 
-## 7. The encoding policy[#](#the-encoding-policy "Link to this heading")
+## 7. The encoding policy
 
 By default the encoding is detected by fixed rules, the same on every
 machine (byte-order mark, binary check, UTF-8, cp1252, latin-1). A codec
@@ -253,7 +253,7 @@ function: msg = 'Grüße aus Köln'
 
 ```
 
-## 8. Limits[#](#limits "Link to this heading")
+## 8. Limits
 
 `max_file_bytes` refuses a file larger than you meant to read (default
 50 MB) before anything is read. `max_text_chars` bounds the text one
@@ -283,7 +283,7 @@ truncated: 50 characters, [True]
 
 ```
 
-## 9. From chunks to documents[#](#from-chunks-to-documents "Link to this heading")
+## 9. From chunks to documents
 
 [`DocumentReader.get_documents`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.get_documents "scikitplot.corpus.DocumentReader.get_documents") turns chunks into validated
 documents; the language and the lines move into `metadata`. Short
@@ -310,7 +310,7 @@ with a prose filter: ['int main(void) {', '  return 42;']
 
 ```
 
-## 10. A mixed folder in one call[#](#a-mixed-folder-in-one-call "Link to this heading")
+## 10. A mixed folder in one call
 
 [`DocumentReader.create`](../../modules/generated/scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader.create "scikitplot.corpus.DocumentReader.create") picks the reader for each file by its
 extension: code goes to this reader, other files to theirs.
@@ -329,7 +329,7 @@ print(dict(sorted(by_reader.items())))
 
 ```
 
-## 11. A small code search that cites its sources[#](#a-small-code-search-that-cites-its-sources "Link to this heading")
+## 11. A small code search that cites its sources
 
 Because every document keeps its file and lines, any answer can point at
 them. Here a plain word-overlap ranking over a few files; a corpus
@@ -379,7 +379,7 @@ search("mean of xs")
 
 ```
 
-## 12. A generated project[#](#a-generated-project "Link to this heading")
+## 12. A generated project
 
 A few hundred files of mixed languages. The chunks of each file partition
 its lines (no line lost, none repeated), reading twice gives the same
@@ -423,7 +423,7 @@ print(f"300 files, {lines:,} lines, each line in exactly one chunk; "
 
 Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.310 seconds)
+**Total running time of the script:** (0 minutes 0.310 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo5.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/corpus/plot_corpus_code_reader_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo5.svg)](../../lite/lab/index.html?path=auto_examples/corpus/plot_corpus_code_reader_script.ipynb)
 
@@ -433,7 +433,7 @@ Tags: [model-workflow: corpus](../../_tags/model-workflow-corpus.html) [plot-typ
 
 [`Download zipped: plot_corpus_code_reader_script.zip`](../../_downloads/390c21a75bdbc3375e2f00aa7988120c/plot_corpus_code_reader_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_lean_reader_script_thumb.png)
 

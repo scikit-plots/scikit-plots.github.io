@@ -1,4 +1,4 @@
-# Workflow for Maintainers[#](#workflow-for-maintainers "Link to this heading")
+# Workflow for Maintainers
 
 This page is for maintainers — those of us who merge our own or other
 peoples’ changes into the upstream repository.
@@ -6,7 +6,7 @@ peoples’ changes into the upstream repository.
 Being a maintainer with write access, you are expected to be on top of the basic stuff
 in [Development Details Guidelines](../guide_devel_details.html#development-details).
 
-## Integrating changes via the web interface[#](#integrating-changes-via-the-web-interface "Link to this heading")
+## Integrating changes via the web interface
 
 Pull requests should always be merged via GitHub.
 
@@ -17,7 +17,7 @@ following instructions at [Squash if necessary](../guide_devel_details.html#squa
 responsive or gives consent, you can also [take over the pull request](#maintainer-pr-takeover).
 If necessary, you may also [request a rebase](../guide_devel_details.html#rebase).
 
-### Github ‘Squash and merge’[#](#github-squash-and-merge "Link to this heading")
+### Github ‘Squash and merge’
 
 > **Note**
 > Before you use this button, first make sure the PR author has not opted out
@@ -38,19 +38,19 @@ You must be careful to clean up the final commit message before pushing the butt
 * Make sure it is the correct button! Your browser remembers a previous selection even from
   a different GitHub repository, which might or might not be the button you want to push.
 
-Use of the ‘Squash and merge’ button is ****encouraged**** when you and the
+Use of the ‘Squash and merge’ button is **encouraged** when you and the
 contributor agree that squashing to a single commit is desirable. Using the GitHub
 button instead of direct `git` commands can reduce overall effort, if done correctly.
 
 You may use ‘Squash and merge’ in conjunction with [Auto-merge](#maintainer-pr-auto-merge).
 
-### Auto-merge[#](#auto-merge "Link to this heading")
+### Auto-merge
 
 If a pull request is ready for merge but only waiting CI to pass, you may use the
 [Enable auto-merge](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/automatically-merging-a-pull-request)
 option.
 
-However, this feature should **not** be used in the following cases:
+However, this feature should *not* be used in the following cases:
 
 * You should not enable auto-merge on your own pull request unless
   other maintainers are okay with it. There might be exceptions but
@@ -62,7 +62,7 @@ However, this feature should **not** be used in the following cases:
   not all the reviews are in but you are happy with it.
 * If you are unsure of all the implications of using this feature.
 
-## Taking over a pull request[#](#taking-over-a-pull-request "Link to this heading")
+## Taking over a pull request
 
 Remember that, if you take over a pull request, you will show up as
 co-author on the GitHub commit history. Furthermore, the author will
@@ -93,7 +93,7 @@ rest of this section assumes you are on this branch.
 You can now edit files and add commits as if it were your pull request,
 including [How to rebase](../guide_devel_details.html#howto-rebase) and [How to squash](../guide_devel_details.html#howto-squash).
 
-### Check the history[#](#check-the-history "Link to this heading")
+### Check the history
 
 Now, in either case, you should check that the history is sensible and you
 have the right commits:
@@ -111,7 +111,7 @@ including those that can be reached from current HEAD (implied with the `..`
 at the end). So, it shows the commits unique to this branch compared to trunk.
 The `-p` option shows the diff for these commits in patch form.
 
-### Push to back pull request[#](#push-to-back-pull-request "Link to this heading")
+### Push to back pull request
 
 When you are ready, you can push your changes to that pull request on GitHub:
 
@@ -127,7 +127,7 @@ After the push, you should look at the pull request history and diff again on
 GitHub to ensure nothing is amiss. If something is wrong and you have to undo
 a push, GitHub should show you the necessary hashes.
 
-## Fixing coding style issues[#](#fixing-coding-style-issues "Link to this heading")
+## Fixing coding style issues
 
 Astropy now uses the [pre-commit.ci bot](https://pre-commit.ci/) to assist
 with maintaining the astropy coding style and fixing code style
@@ -160,7 +160,7 @@ One can control the bot by making comments on the pull request:
 > If you wish to run the pre-commit check first in CI without running Actions,
 use `[skip actions]` or `[actions skip]` in your commit message.
 
-### Benchmarks[#](#benchmarks "Link to this heading")
+### Benchmarks
 
 If a pull request explicitly deals with a performance improvement, maintainers should
 use the `benchmark` label to run a comparative benchmark on the pull request. This
@@ -176,7 +176,7 @@ complete.
 It is important to note that the benchmarking on Github Actions will be flaky and
 should only be used as a general guide.
 
-## Using Milestones and Labels[#](#using-milestones-and-labels "Link to this heading")
+## Using Milestones and Labels
 
 General guidelines for milestones:
 
@@ -208,7 +208,7 @@ General guidelines for labels:
   some simple rules when a pull request is opened. Once that is done, a
   maintainer can then manually apply any other labels that apply.
 
-## Updating and Maintaining the Changelog[#](#updating-and-maintaining-the-changelog "Link to this heading")
+## Updating and Maintaining the Changelog
 
 The Astropy “changelog” is managed with
 [towncrier](https://pypi.org/project/towncrier/), which is used to generate
@@ -224,7 +224,7 @@ when a feature was added. Likewise it lists any features or APIs that were
 changed (and how they were changed) or removed. It also lists all bug fixes.
 Affiliated packages are encouraged to maintain a similar changelog.
 
-## Stale Policies[#](#stale-policies "Link to this heading")
+## Stale Policies
 
 The `astropy` GitHub repository has the following stale policies, which are
 enforced by [action-astropy-stalebot](https://github.com/pllim/action-astropy-stalebot/)
@@ -239,7 +239,7 @@ pull requests accumulated.
 If you notice unintended stale-bot behaviors, please report them to the Astropy
 maintainers.
 
-### Issues[#](#issues "Link to this heading")
+### Issues
 
 A maintainer applies the “Closed?” label to mark an issue as stale, otherwise it
 stays open until someone manually closes it. Once marked as stale, a warning will
@@ -252,7 +252,7 @@ apply a “closed-by-bot” label.
 When both “keep-open” and “Close?” labels exist, the former will take precedence
 and the latter will be removed from the issue.
 
-### Pull Requests[#](#pull-requests "Link to this heading")
+### Pull Requests
 
 A pull request becomes stale after about 4-5 months since the last commit (stale-bot
 counts in seconds and naively assumes 30 days per month). When this happens, stale-bot
@@ -266,7 +266,7 @@ pull request after about a month and apply a “closed-by-bot” label.
 
 > **Note**
 > The “keep-open” label should be used very sparingly, only for pull requests that
-**must** be kept open. For example, a pull request that has been completed but cannot be
+*must* be kept open. For example, a pull request that has been completed but cannot be
 merged until a blocker is removed can use this label. An abandoned or incomplete
 pull request should not use this label as it can be re-opened later when the author
 has a renewed interest to wrap it up.
@@ -280,4 +280,4 @@ If a new commit is pushed but the “Close?” label remains, stale-bot will clo
 it without another warning after another 4-5 months.
 
 In short, to truly reset the stale timer for a pull request, it is recommended
-that a new commit be pushed **and** the “Close?” label be removed.
+that a new commit be pushed *and* the “Close?” label be removed.

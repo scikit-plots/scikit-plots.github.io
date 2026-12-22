@@ -1,16 +1,16 @@
-# [Release Guidelines](#id3)[#](#release-guidelines "Link to this heading")
+# [Release Guidelines](#id3)
 
 > **Template**
 > Template for further usage, template belong to matplotlib.
 > **This document is only relevant for Matplotlib release managers.**
 > A guide for developers who are doing a Matplotlib release.
 
-## [Versioning Scheme](#id4)[#](#versioning-scheme "Link to this heading")
+## [Versioning Scheme](#id4)
 
 Matplotlib follows the [Intended Effort Versioning (EffVer)](https://jacobtomlinson.dev/effver/)
-versioning scheme: **macro.meso.micro**.
+versioning scheme: *macro.meso.micro*.
 
-**macro**
+*macro*
 :   A release that we expect a large effort from our users to upgrade to. The v1 to v2 transition
     included a complete overhaul of the default styles and the v2 to v3 transition involved
     dropping support for Python 2.
@@ -18,13 +18,13 @@ versioning scheme: **macro.meso.micro**.
     Future macro versions would include changes of a comparable scale that can not be done
     incrementally in meso releases.
 
-**meso**
+*meso*
 :   A release that we expect some effort from our users to upgrade to. We target a
-    **Meso** release every 6 months. These release are primarily intended to release
+    *Meso* release every 6 months. These release are primarily intended to release
     new features to our users, however they also contain intentional feature deprecations and
     removals per [our policy](guide_code_api_ver_change.html#deprecation-guidelines).
 
-**micro**
+*micro*
 :   A release that we expect users to require little to no effort to upgrade to. Per
     our [Backport strategy](guide_pr.html#backport-strategy) we only backport bug fixes to the maintenance branch.
     We expect minimal impact on users other than possibly breaking work arounds to a
@@ -32,7 +32,7 @@ versioning scheme: **macro.meso.micro**.
 
     These are released as-needed, but typically every 1-2 months between meso releases.
 
-## [Making the release branch](#id5)[#](#making-the-release-branch "Link to this heading")
+## [Making the release branch](#id5)
 
 > **Note**
 > This assumes that a read-only remote for the canonical repository is
@@ -83,7 +83,7 @@ should already exist). While most active items should go in the next meso releas
 this milestone can help with longer term planning, especially around deprecation
 cycles.
 
-## [Testing](#id6)[#](#testing "Link to this heading")
+## [Testing](#id6)
 
 We use [GitHub Actions](https://github.com/matplotlib/matplotlib/actions)
 for continuous integration. When preparing for a release, the final tagged
@@ -113,7 +113,7 @@ not run the cell with `matplotlib.use('nbagg')`. Tests which check
 `connection_info`, use `reshow`, or test the OO interface are not expected
 to work for `ipympl`.
 
-## [GitHub statistics](#id7)[#](#github-statistics "Link to this heading")
+## [GitHub statistics](#id7)
 
 We automatically extract GitHub issue, PRs, and authors from GitHub via the API. To
 prepare this list:
@@ -156,14 +156,14 @@ two ways:
 * using a personal access token; generate a new token [on this GitHub page](https://github.com/settings/tokens) with the `repo:public_repo`
   scope and place the token in `~/.ghoauth`.
 
-## [Update and validate the docs](#id8)[#](#update-and-validate-the-docs "Link to this heading")
+## [Update and validate the docs](#id8)
 
-### Merge `*-doc` branch[#](#merge-doc-branch "Link to this heading")
+### Merge `*-doc` branch
 
 Merge the most recent ‘doc’ branch (e.g., `v3.7.0-doc`) into the branch you
 are going to tag on and delete the doc branch on GitHub.
 
-### Update supported versions in Security Policy[#](#update-supported-versions-in-security-policy "Link to this heading")
+### Update supported versions in Security Policy
 
 When making macro or meso releases, update the supported versions in the Security
 Policy in `SECURITY.md`.
@@ -176,27 +176,27 @@ last meso version in the previous macro version series is still supported. Dropp
 support for the last version of a macro version series will be handled on an ad-hoc
 basis.
 
-### Update release notes[#](#update-release-notes "Link to this heading")
+### Update release notes
 
-#### What’s new[#](#what-s-new "Link to this heading")
+#### What’s new
 
-**Only needed for macro and meso releases. Bugfix releases should not have new
-features.**
+*Only needed for macro and meso releases. Bugfix releases should not have new
+features.*
 
 Merge the contents of all the files in `doc/users/next_whats_new/` into a single
 file `doc/users/prev_whats_new/whats_new_X.Y.0.rst` and delete the individual
 files.
 
-#### API changes[#](#api-changes "Link to this heading")
+#### API changes
 
-**Primarily needed for macro and meso releases. We may sometimes have API
-changes in micro releases.**
+*Primarily needed for macro and meso releases. We may sometimes have API
+changes in micro releases.*
 
 Merge the contents of all the files in `doc/api/next_api_changes/` into a single
 file `doc/api/prev_api_changes/api_changes_X.Y.Z.rst` and delete the
 individual files.
 
-#### Release notes TOC[#](#release-notes-toc "Link to this heading")
+#### Release notes TOC
 
 Update `doc/users/release_notes.rst`:
 
@@ -222,7 +222,7 @@ Update `doc/users/release_notes.rst`:
 
   ```
 
-#### Update version switcher[#](#update-version-switcher "Link to this heading")
+#### Update version switcher
 
 Update `doc/_static/switcher.json`:
 
@@ -231,7 +231,7 @@ Update `doc/_static/switcher.json`:
   and `name: X.Y (stable)` as well as adding a new version for the previous
   stable (`name: X.Y-1`).
 
-### Verify that docs build[#](#verify-that-docs-build "Link to this heading")
+### Verify that docs build
 
 Finally, make sure that the docs build cleanly:
 
@@ -254,7 +254,7 @@ popd
 Address any issues which may arise. The internal links are checked on Circle CI, so this
 should only flag failed external links.
 
-## [Create release commit and tag](#id9)[#](#create-release-commit-and-tag "Link to this heading")
+## [Create release commit and tag](#id9)
 
 To create the tag, first create an empty commit with a very terse set of the release
 notes in the commit message:
@@ -272,7 +272,7 @@ git tag -a -s v3.7.0
 ```
 
 which will prompt you for your GPG key password and an annotation. For pre-releases it
-is important to follow [****PEP 440****](https://peps.python.org/pep-0440/) so that the build artifacts will sort correctly in
+is important to follow [**PEP 440**](https://peps.python.org/pep-0440/) so that the build artifacts will sort correctly in
 PyPI.
 
 To prevent issues with any down-stream builders which download the tarball from GitHub
@@ -342,7 +342,7 @@ Check all active milestones for consistency. Older doc milestones should also ba
 higher meso versions (e.g. `v3.6-doc` should backport to both `v3.6.x` and `v3.7.x`
 if the `v3.7.x` branch exists)
 
-## [Release management / DOI](#id10)[#](#release-management-doi "Link to this heading")
+## [Release management / DOI](#id10)
 
 Via the [GitHub UI](https://github.com/scikit-plots/scikit-plots/releases), turn the
 newly pushed tag into a release. If this is a pre-release remember to mark it as such.
@@ -361,7 +361,7 @@ git commit -a
 
 ```
 
-## [Building binaries](#id11)[#](#building-binaries "Link to this heading")
+## [Building binaries](#id11)
 
 We distribute macOS, Windows, and many Linux wheels as well as a source tarball via
 PyPI. Most builders should trigger automatically once the tag is pushed to GitHub:
@@ -377,7 +377,7 @@ PyPI. Most builders should trigger automatically once the tag is pushed to GitHu
 > Because this is automated, it is extremely important to bump all branches away from
 the tag as discussed in [Create release commit and tag](#release-tag).
 
-## [Manually uploading to PyPI](#id12)[#](#manually-uploading-to-pypi "Link to this heading")
+## [Manually uploading to PyPI](#id12)
 
 > **Note**
 > As noted above, the GitHub Actions workflow should build and upload source tarballs
@@ -412,7 +412,7 @@ twine upload dist/*whl
 
 Congratulations, you have now done the second scariest part!
 
-## [Build and deploy documentation](#id13)[#](#build-and-deploy-documentation "Link to this heading")
+## [Build and deploy documentation](#id13)
 
 To build the documentation you must have the tagged version installed, but
 build the docs from the `ver-doc` branch. An easy way to arrange this is:
@@ -473,7 +473,7 @@ If you have access, clear the CloudFlare caches.
 It typically takes about 5-10 minutes for the website to process the push and update the
 live web page (remember to clear your browser cache).
 
-## [Merge up changes to main](#id14)[#](#merge-up-changes-to-main "Link to this heading")
+## [Merge up changes to main](#id14)
 
 After a release is done, the changes from the release branch should be merged into the
 `main` branch. This is primarily done so that the released tag is on the main branch
@@ -501,20 +501,20 @@ Due to branch protections for the `main` branch, this is merged via a standard p
 request, though the PR cleanliness status check is expected to fail. The PR should not
 be squashed because the intent is to merge the branch histories.
 
-## [Publicize this release](#id15)[#](#publicize-this-release "Link to this heading")
+## [Publicize this release](#id15)
 
 After the release is published to PyPI and conda, it should be announced
 through our communication channels:
 
-* Send a short version of the release notes and acknowledgments to all the [Mailing lists](https://matplotlib.org/devdocs/devel/communication_guide.html#mailing-lists "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
-* Post highlights and link to [What’s new](https://matplotlib.org/devdocs/release/release_notes.html#release-notes "(in Matplotlib v3.12.0.dev1011+gc33d6e544)") on the
-  active [social media accounts](https://matplotlib.org/devdocs/devel/communication_guide.html#social-media "(in Matplotlib v3.12.0.dev1011+gc33d6e544)")
+* Send a short version of the release notes and acknowledgments to all the [Mailing lists](https://matplotlib.org/devdocs/devel/communication_guide.html#mailing-lists "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
+* Post highlights and link to [What’s new](https://matplotlib.org/devdocs/release/release_notes.html#release-notes "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") on the
+  active [social media accounts](https://matplotlib.org/devdocs/devel/communication_guide.html#social-media "(in Matplotlib v3.12.0.dev1094+gf0f561f78)")
 * Add a release announcement to the “News” section of
   [matplotlib.org](https://github.com/matplotlib/mpl-brochure-site) by editing
   `docs/body.html`. Link to the auto-generated announcement discourse post,
   which is in [Announcements > matplotlib-announcements](https://discourse.matplotlib.org/c/announce/matplotlib-announce/10).
 
-## [Conda packages](#id16)[#](#conda-packages "Link to this heading")
+## [Conda packages](#id16)
 
 The Matplotlib project itself does not release conda packages. In particular,
 the Matplotlib release manager is not responsible for conda packaging.

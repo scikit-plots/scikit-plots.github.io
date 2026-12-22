@@ -1,4 +1,4 @@
-# Dependencies and limits[#](#dependencies-and-limits "Link to this heading")
+# Dependencies and limits
 
 Pillow, NumPy and aggdraw are required. Keras or TensorFlow is needed to build
 the model you draw; importing [`scikitplot.visualkeras`](../../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras "scikitplot.visualkeras") loads it when it is

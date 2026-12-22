@@ -1,6 +1,6 @@
-# NonBlankFilter[#](#nonblankfilter "Link to this heading")
+# NonBlankFilter
 
-class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L722)[#](#scikitplot.corpus.NonBlankFilter "Link to this definition")
+class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L722)
 :   Keep every document whose text holds a non-whitespace character.
 
     For documents whose every line is content: a short block of code
@@ -9,9 +9,8 @@ class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots
     [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus.CodeAwareFilter") applies this rule to code and
     [`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") to the rest.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> f = NonBlankFilter()
     >>> f.include(CorpusDocument.create("f.py", 0, "}"))
@@ -20,13 +19,12 @@ class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots
     True
 
     ```
-    Go BackOpen In Tab
 
-    include(**doc**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L741)[#](#scikitplot.corpus.NonBlankFilter.include "Link to this definition")
-    :   Return `True` when **doc**’s text is not blank.
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L741)
+    :   Return `True` when *doc*’s text is not blank.
 
         Parameters:
-        :   ****doc**** ([**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
+        :   **doc** ([*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"))
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")

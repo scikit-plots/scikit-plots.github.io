@@ -1,4 +1,4 @@
-# [Documentation Guidelines](#id6)[#](#documentation-guidelines "Link to this heading")
+# [Documentation Guidelines](#id6)
 
 High-quality, consistent documentation for astronomy code is one of the major goals of
 the Astropy Project. We encourage you to help us improve the documentation, and you
@@ -10,9 +10,9 @@ In this section we describe our documentation procedures and rules that apply to
 `astropy` core package and coordinated packages. We encourage affiliated packages to
 do the same.
 
-## [Astropy Documentation Overview](#id7)[#](#astropy-documentation-overview "Link to this heading")
+## [Astropy Documentation Overview](#id7)
 
-The documentation is written in ****reStructuredText****, which is almost like writing in
+The documentation is written in **reStructuredText**, which is almost like writing in
 plain English, and built using [Sphinx](https://pypi.org/project/Sphinx/). The
 Sphinx Documentation has an excellent [introduction to reST](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html) that you should read.
 
@@ -26,7 +26,7 @@ Developer documentation, etc.
 The [OpenAstronomy Packaging Guide](https://packaging-guide.openastronomy.org/en/latest) provides a recommended general structure for
 documentation.
 
-## [Astropy Documentation Guidelines](#id8)[#](#astropy-documentation-guidelines "Link to this heading")
+## [Astropy Documentation Guidelines](#id8)
 
 This section describes the standards for documentation that any contribution
 being considered for integration into the core package should follow, as well as
@@ -35,7 +35,7 @@ the standard Astropy docstring format.
 * Documentation text should follow the [Astropy Narrative Style Guide](https://docs.astropy.org/en/latest/development/style-guide.html#astropy-style-guide "(in Astropy v9.0)").
 * Docstrings must be provided for all public classes, methods, and functions, and be
   written using the [numpydoc format](https://numpydoc.readthedocs.io/en/latest/format.html).
-* References in docstrings, ****including internal Astropy links****, should use the
+* References in docstrings, **including internal Astropy links**, should use the
   [intersphinx format](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html).
   For example a link to the Astropy section on unit equivalencies would be
   `:ref:`astropy:unit_equivalencies``.
@@ -49,7 +49,7 @@ the standard Astropy docstring format.
 * Configuration options using the [`astropy.config`](https://docs.astropy.org/en/latest/config/ref_api.html#module-astropy.config "(in Astropy v9.0)") mechanisms must be
   explicitly mentioned in the documentation.
 
-## [Building the Documentation from Source](#id9)[#](#building-the-documentation-from-source "Link to this heading")
+## [Building the Documentation from Source](#id9)
 
 There are two ways to build the Astropy documentation. The first way is to
 execute the following `tox` command from within the `astropy` source directory:
@@ -84,7 +84,7 @@ SPHINXOPTS="-j auto" make html
 
 ```
 
-### Dependencies[#](#dependencies "Link to this heading")
+### Dependencies
 
 Here we describe the key dependencies for building the documentation. These are
 provided by the `docs` optional dependencies in the `astropy` package (see
@@ -112,7 +112,7 @@ then the documentation build process will produce a very large number of
 lengthy warnings (which can obscure bona fide warnings) and also not
 generate inheritance graphs.
 
-### Reporting Issues/Requesting Features[#](#reporting-issues-requesting-features "Link to this heading")
+### Reporting Issues/Requesting Features
 
 As mentioned above, building the documentation depends on a number of Sphinx
 extensions and other packages. Since it is not always possible to know which
@@ -129,12 +129,12 @@ can also open issues in the repositories for some of the dependencies:
 * For issues related to the default configuration (e.g which extensions are
   enabled by default), you can use the [sphinx-astropy issue tracker](https://github.com/astropy/sphinx-astropy/issues).
 
-## [Details for Package Maintainers](#id10)[#](#details-for-package-maintainers "Link to this heading")
+## [Details for Package Maintainers](#id10)
 
 Following is useful information for package maintainers who are using the Astropy
 documentation infrastructure and may want to customize it for their package.
 
-### Sphinx Documentation Themes[#](#sphinx-documentation-themes "Link to this heading")
+### Sphinx Documentation Themes
 
 An Astropy Project Sphinx HTML theme is included in the [astropy-sphinx-theme](https://github.com/astropy/astropy-sphinx-theme)
 package. This allows the theme to be used by both Astropy and affiliated
@@ -154,7 +154,7 @@ configuration variables set in the global configuration.
   `html_theme_path` variable. See the Sphinx documentation for more
   details on theming.
 
-### Sphinx extensions[#](#sphinx-extensions "Link to this heading")
+### Sphinx extensions
 
 The documentation build process for Astropy uses a number of sphinx extensions
 which are all installed automatically when installing [sphinx-astropy](https://github.com/astropy/sphinx-astropy). These

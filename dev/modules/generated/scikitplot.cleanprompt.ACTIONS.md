@@ -1,6 +1,6 @@
-# ACTIONS[#](#actions "Link to this heading")
+# ACTIONS
 
-scikitplot.cleanprompt.ACTIONS = (Action.BLOCK, Action.TOKENIZE, Action.SURROGATE, Action.REPORT)[#](#scikitplot.cleanprompt.ACTIONS "Link to this definition")
+scikitplot.cleanprompt.ACTIONS = (Action.BLOCK, Action.TOKENIZE, Action.SURROGATE, Action.REPORT)
 :   Built-in immutable sequence.
 
     If no argument is given, the constructor returns an empty tuple.

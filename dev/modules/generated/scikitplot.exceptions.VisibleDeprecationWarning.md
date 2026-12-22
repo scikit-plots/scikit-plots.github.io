@@ -1,6 +1,6 @@
-# VisibleDeprecationWarning[#](#visibledeprecationwarning "Link to this heading")
+# VisibleDeprecationWarning
 
-exception scikitplot.exceptions.VisibleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/exceptions.py#L314)[#](#scikitplot.exceptions.VisibleDeprecationWarning "Link to this definition")
+exception scikitplot.exceptions.VisibleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L314)
 :   Visible deprecation warning.
 
     By default, python will not show deprecation warnings, so this class

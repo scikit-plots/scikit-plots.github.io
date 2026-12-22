@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-annoy-legacy-c-api-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# annoy.Annoy legacy c-api with examples[#](#annoy-annoy-legacy-c-api-with-examples "Link to this heading")
+# annoy.Annoy legacy c-api with examples
 
 An example showing the [`Annoy`](../../modules/generated/scikitplot.annoy.Annoy.html#scikitplot.annoy.Annoy "scikitplot.annoy.Annoy"), [`AnnoyIndex`](../../modules/generated/scikitplot.annoy.AnnoyIndex.html#scikitplot.annoy.AnnoyIndex "scikitplot.annoy.AnnoyIndex") class.
 
@@ -635,17 +635,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -657,17 +657,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -730,17 +730,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -771,17 +771,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | None |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | None |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -794,17 +794,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | 'dot' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | 'dot' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -845,17 +845,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 3 |
-| 🗗 Copy | metric | 'dot' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 3 |
+|  | metric | 'dot' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -882,17 +882,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 3 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 3 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -942,17 +942,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 3 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 3 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1051,17 +1051,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1089,17 +1089,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1143,17 +1143,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1218,17 +1218,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1248,17 +1248,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1285,17 +1285,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 0 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 0 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1343,17 +1343,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1381,17 +1381,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1479,17 +1479,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | -1 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | -1 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1542,17 +1542,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1572,17 +1572,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | None |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | None |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1603,17 +1603,17 @@ Annoy[dev](https://scikit-plots.github.io/dev/modules/generated/scikitplot.cexte
 
 |  | Parameter | Value |
 | --- | --- | --- |
-| 🗗 Copy | f | 100 |
-| 🗗 Copy | metric | 'angular' |
-| 🗗 Copy | n\_trees | 10 |
-| 🗗 Copy | n\_neighbors | 5 |
-| 🗗 Copy | on\_disk\_path | 'annoy\_test\_1.annoy' |
-| 🗗 Copy | prefault | False |
-| 🗗 Copy | seed | None |
-| 🗗 Copy | verbose | None |
-| 🗗 Copy | schema\_version | 0 |
-| 🗗 Copy | n\_jobs | -1 |
-| 🗗 Copy | l1\_ratio | 0.0 |
+|  | f | 100 |
+|  | metric | 'angular' |
+|  | n\_trees | 10 |
+|  | n\_neighbors | 5 |
+|  | on\_disk\_path | 'annoy\_test\_1.annoy' |
+|  | prefault | False |
+|  | seed | None |
+|  | verbose | None |
+|  | schema\_version | 0 |
+|  | n\_jobs | -1 |
+|  | l1\_ratio | 0.0 |
 
   
   
@@ -1677,7 +1677,7 @@ hamming [[[1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0,
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 50.170 seconds)
+**Total running time of the script:** (0 minutes 50.170 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_Annoy_legacy_c_api.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_Annoy_legacy_c_api.ipynb)
 
@@ -1687,7 +1687,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [le
 
 [`Download zipped: plot_Annoy_legacy_c_api.zip`](../../_downloads/9432cea84cad3aed7714e60c0c4ba8d4/plot_Annoy_legacy_c_api.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_Annoy_python_api_thumb.png)
 

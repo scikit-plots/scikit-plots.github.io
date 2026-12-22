@@ -1,15 +1,15 @@
-# BatchBuildError[#](#batchbuilderror "Link to this heading")
+# BatchBuildError
 
-exception scikitplot.cython.BatchBuildError(**result**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cython/_result.py#L468)[#](#scikitplot.cython.BatchBuildError "Link to this definition")
+exception scikitplot.cython.BatchBuildError(*result*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L468)
 :   Raised by fail-fast batch builds, carrying the partial result.
 
     Attributes:
-    :   ****result****BatchBuildResult
+    :   **result**BatchBuildResult
         :   The partial result up to and including the failure, so callers can see
             what was already committed and resume (CYTHON-BATCH-001).
 
     Parameters:
-    :   ****result**** ([**BatchBuildResult**](scikitplot.cython.BatchBuildResult.html#scikitplot.cython.BatchBuildResult "scikitplot.cython.BatchBuildResult"))
+    :   **result** ([*BatchBuildResult*](scikitplot.cython.BatchBuildResult.html#scikitplot.cython.BatchBuildResult "scikitplot.cython.BatchBuildResult"))
 
     Return type:
     :   None
@@ -18,7 +18,7 @@ exception scikitplot.cython.BatchBuildError(**result**)[[source]](https://github
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   ****result**** ([**BatchBuildResult**](scikitplot.cython.BatchBuildResult.html#scikitplot.cython.BatchBuildResult "scikitplot.cython.BatchBuildResult"))
+    :   **result** ([*BatchBuildResult*](scikitplot.cython.BatchBuildResult.html#scikitplot.cython.BatchBuildResult "scikitplot.cython.BatchBuildResult"))
 
     Return type:
     :   None

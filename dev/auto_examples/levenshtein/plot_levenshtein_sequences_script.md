@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-levenshtein-plot-levenshtein-sequences-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Sequences and explicit normalization[#](#sequences-and-explicit-normalization "Link to this heading")
+# Sequences and explicit normalization
 
 Levenshtein distance is not restricted to prose strings, and preprocessing is
 an application choice rather than hidden facade behavior.
@@ -52,9 +52,9 @@ print("normalized distance:", 0)
 
 ```
 
-****Total running time of the script:**** (0 minutes 0.002 seconds)
+**Total running time of the script:** (0 minutes 0.002 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_sequences_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_sequences_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo14.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/levenshtein/plot_levenshtein_sequences_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo14.svg)](../../lite/lab/index.html?path=auto_examples/levenshtein/plot_levenshtein_sequences_script.ipynb)
 
 [`Download Jupyter notebook: plot_levenshtein_sequences_script.ipynb`](../../_downloads/4f8c41af2eea94d46ae8e539fc2dab56/plot_levenshtein_sequences_script.ipynb)
 
@@ -62,7 +62,7 @@ print("normalized distance:", 0)
 
 [`Download zipped: plot_levenshtein_sequences_script.zip`](../../_downloads/f57bae1cd637cce768159455f2b1efda/plot_levenshtein_sequences_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_corpus_levenshtein_script_thumb.png)
 

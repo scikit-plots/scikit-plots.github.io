@@ -1,4 +1,4 @@
-# Rank-BM25 Usage Scenarios[#](#rank-bm25-usage-scenarios "Link to this heading")
+# Rank-BM25 Usage Scenarios
 
 `scikitplot.rank_bm25` provides lexical document ranking with three BM25
 recipes: `BM25Okapi`, `BM25L`, and `BM25Plus`. Use it when relevance
@@ -8,12 +8,12 @@ vector embedding or a learned model.
 The implementation is intentionally explicit about two boundaries that matter
 in production retrieval:
 
-* ****text analysis is part of the index**** – documents and queries must be
+* **text analysis is part of the index** – documents and queries must be
   tokenized consistently; and
-* ****a hit should name a document**** – supply stable `doc_ids` when building an
+* **a hit should name a document** – supply stable `doc_ids` when building an
   index and prefer `get_top_ids` over rebinding row positions later.
 
-## Installation[#](#installation "Link to this heading")
+## Installation
 
 Rank-BM25 is included in the full `scikit-plots` distribution. It is also
 available as the project-maintained partial distribution
@@ -35,7 +35,7 @@ full `scikit-plots` distribution because the full distribution already owns
 these files. See [Scikit-Plots Partial Distributions](../../affiliated/index.html) for the partial-distribution
 model and compatibility guidance.
 
-## Quick start: bind results to document identities[#](#quick-start-bind-results-to-document-identities "Link to this heading")
+## Quick start: bind results to document identities
 
 Tokenize the corpus, assign one stable identity per row, then query with tokens
 produced by the same analysis policy:
@@ -68,7 +68,7 @@ The example deliberately does not assert an exact floating-point score. Ranking
 is the user-facing result; exact values depend on the selected recipe, corpus
 statistics, and parameters.
 
-## Choose a BM25 recipe[#](#choose-a-bm25-recipe "Link to this heading")
+## Choose a BM25 recipe
 
 The public module exports one base class and three concrete scorers:
 
@@ -107,7 +107,7 @@ absent-term value: `0` for `BM25Okapi` and the `delta` lower bound for
 `BM25L` and `BM25Plus`, the same as a non-empty document that lacks every
 query term.
 
-## Tokenization is part of correctness[#](#tokenization-is-part-of-correctness "Link to this heading")
+## Tokenization is part of correctness
 
 Without `tokenizer=` the corpus must already be an iterable of token
 sequences. A raw string document is rejected rather than being indexed one
@@ -146,7 +146,7 @@ Queries are token sequences too. Apply the same case handling, stopword policy,
 stemming policy, and other normalization used for the indexed corpus. Do not
 rely on the scorer to infer or repair a different query analysis policy.
 
-## Retrieval, scoring, and diagnostics[#](#retrieval-scoring-and-diagnostics "Link to this heading")
+## Retrieval, scoring, and diagnostics
 
 Use the method that matches the question you are asking.
 
@@ -164,7 +164,7 @@ Use the method that matches the question you are asking.
     downstream ranking, but it is not the sparse retrieval path.
 
 `get_batch_scores(query, doc_ids)`
-:   Scores selected ****row positions****. The argument name `doc_ids` here is
+:   Scores selected **row positions**. The argument name `doc_ids` here is
     historical: these values are integer positions, not the stable string
     identities supplied to the constructor. Negative, boolean, and
     out-of-range positions are rejected.
@@ -176,7 +176,7 @@ Use the method that matches the question you are asking.
     to build the index. Prefer `doc_ids` plus `get_top_ids` when results can
     cross process, storage, or application boundaries.
 
-## Stable identities and result binding[#](#stable-identities-and-result-binding "Link to this heading")
+## Stable identities and result binding
 
 `doc_ids` must contain exactly one identity per corpus row and identities must
 be unique. Values are converted to strings when the index is built. The
@@ -192,7 +192,7 @@ empty result; negative values and booleans are rejected. Asking
 `get_top_ids` for identities on an index built without `doc_ids` raises an
 error instead of guessing.
 
-## Persistence and reproducibility[#](#persistence-and-reproducibility "Link to this heading")
+## Persistence and reproducibility
 
 `save(directory)` publishes index state as a generation behind
 `current.json`. `load(directory)` accepts either the publication root or a
@@ -201,7 +201,7 @@ it, then moves the pointer, so a failed save leaves the previously published
 generation selected.
 
 A saved index stores derived lexical state rather than the original document
-objects, but that does ****not**** make the artifact non-sensitive. The JSON state
+objects, but that does **not** make the artifact non-sensitive. The JSON state
 contains term strings, per-document term frequencies, IDF values, document
 lengths, scoring parameters, and `doc_ids` when provided. Protect a saved
 index according to the sensitivity of that vocabulary and metadata.
@@ -225,14 +225,14 @@ currently not exported from the public `scikitplot.rank_bm25` namespace.
 Treat that analyzer API as internal until the public contract is resolved; do
 not build application code on its private import path.
 
-### Build identity[#](#build-identity "Link to this heading")
+### Build identity
 
 `index.identity` is a SHA-256 digest of the scoring recipe, declared analyzer,
-and scoring parameters. It answers ****how**** an index was built. It deliberately
+and scoring parameters. It answers **how** an index was built. It deliberately
 does not identify the corpus contents, so equal `identity` values do not mean
 two indexes contain the same documents.
 
-## Performance choices[#](#performance-choices "Link to this heading")
+## Performance choices
 
 The implementation exposes both dense and sparse paths rather than hiding the
 trade-off:
@@ -250,7 +250,7 @@ operational requirements exceed an in-process Python/NumPy lexical index; this
 module does not claim distributed indexing, concurrent mutation, or a storage
 service.
 
-## Failure modes worth handling[#](#failure-modes-worth-handling "Link to this heading")
+## Failure modes worth handling
 
 | Situation | Behavior / fix |
 | --- | --- |
@@ -264,7 +264,7 @@ service.
 | Multiple tokenization workers with an unpicklable tokenizer | The multiprocessing error is re-raised with guidance to remove `workers=` or use a picklable tokenizer. |
 | Saving an index built with a bare callable tokenizer | Refused because the tokenizer cannot be identified durably. |
 
-## Public surface and provenance[#](#public-surface-and-provenance "Link to this heading")
+## Public surface and provenance
 
 The stable import path is:
 
@@ -283,7 +283,7 @@ distribution records the combined project licensing in its package metadata.
 For package ownership and installation boundaries, see
 [Scikit-Plots Partial Distributions](../../affiliated/index.html).
 
-## See also[#](#see-also "Link to this heading")
+## See also
 
 * [Rank-BM25](../../auto_examples/rank_bm25/index.html#rank-bm25-examples) – executable, offline gallery examples.
 * [Model Context Protocol Retrieval](../mcp/index.html) – retrieval adapters and hybrid lexical/vector workflows.

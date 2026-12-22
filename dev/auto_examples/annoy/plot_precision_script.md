@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-annoy-plot-precision-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Precision annoy.AnnoyIndex with examples[#](#precision-annoy-annoyindex-with-examples "Link to this heading")
+# Precision annoy.AnnoyIndex with examples
 
 An example showing the [`AnnoyIndex`](../../modules/generated/scikitplot.annoy.AnnoyIndex.html#scikitplot.annoy.AnnoyIndex "scikitplot.annoy.AnnoyIndex") class.
 
@@ -175,7 +175,7 @@ limit: 1000      precision: 100.00% avg time: 0.000129s
 
 Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [plot-type: bar](../../_tags/plot-type-bar.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 1.548 seconds)
+**Total running time of the script:** (0 minutes 1.548 seconds)
 
 [![Launch binder](../../_images/binder_badge_logo.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/annoy/plot_precision_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo.svg)](../../lite/lab/index.html?path=auto_examples/annoy/plot_precision_script.ipynb)
 
@@ -185,7 +185,7 @@ Tags: [model-workflow: vector-db](../../_tags/model-workflow-vector-db.html) [pl
 
 [`Download zipped: plot_precision_script.zip`](../../_downloads/c67622e005a2e5af616892c9bff66bbd/plot_precision_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_simple_script_thumb.png)
 

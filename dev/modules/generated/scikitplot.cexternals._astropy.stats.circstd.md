@@ -1,6 +1,6 @@
-# circstd[#](#circstd "Link to this heading")
+# circstd
 
-scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights=None**, **method='angular'**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/circstats.py#L195)[#](#scikitplot.cexternals._astropy.stats.circstd "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.circstd(*data*, *axis=None*, *weights=None*, *method='angular'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L195)
 :   Computes the circular standard deviation of an array of circular data.
 
     The standard deviation implemented here is based on the definitions given
@@ -14,41 +14,41 @@ scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights
     deviation is ‘angular’.
 
     Parameters:
-    :   ****data****ndarray or `~astropy.units.Quantity`
+    :   **data**ndarray or `~astropy.units.Quantity`
         :   Array of circular (directional) data, which is assumed to be in
             radians whenever `data` is `numpy.ndarray`.
             If quantity, must be dimensionless.
 
-        ****axis****int, optional
+        **axis**int, optional
         :   Axis along which circular variances are computed. The default is to
             compute the variance of the flattened array.
 
-        ****weights****numpy.ndarray, optional
+        **weights**numpy.ndarray, optional
         :   In case of grouped data, the i-th element of `weights` represents a
             weighting factor for each group such that `sum(weights, axis)`
             equals the number of observations. See [[3]](#rb8021afd301b-3), remark 1.4, page 22,
             for detailed explanation.
 
-        ****method****str, optional
+        **method**str, optional
         :   The method used to estimate the standard deviation:
 
             * ‘angular’ : obtains the angular deviation
             * ‘circular’ : obtains the circular deviation
 
     Returns:
-    :   ****circstd****ndarray or `~astropy.units.Quantity` [‘dimensionless’]
+    :   **circstd**ndarray or `~astropy.units.Quantity` [‘dimensionless’]
         :   Angular or circular standard deviation.
 
     Parameters:
-    :   * ****data**** (**NDArray** **|** **Quantity**)
-        * ****axis**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****weights**** (**NDArray** **|** **None**)
-        * ****method**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
+    :   * **data** (*NDArray* *|* *Quantity*)
+        * **axis** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **weights** (*NDArray* *|* *None*)
+        * **method** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
     Return type:
     :   NDArray | Quantity
 
-    References
+    **References**
 
     [[1](#id1)]
 
@@ -66,9 +66,8 @@ scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights
     S. R. Jammalamadaka, A. SenGupta. “Topics in Circular Statistics”.
     Series on Multivariate Analysis, Vol. 5, 2001.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from astropy.stats import circstd
@@ -90,4 +89,3 @@ scikitplot.cexternals.\_astropy.stats.circstd(**data**, **axis=None**, **weights
     <Quantity 0.59766999>
 
     ```
-    Go BackOpen In Tab

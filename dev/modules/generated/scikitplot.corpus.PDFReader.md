@@ -1,28 +1,28 @@
-# PDFReader[#](#pdfreader "Link to this heading")
+# PDFReader
 
-class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_uri=None**, **source\_provenance=<factory>**, **custom\_extractor=None**, **custom\_extractor\_kwargs=<factory>**, **max\_text\_chars=268435456**, **max\_text\_chars\_per\_byte=50**, **on\_text\_limit='refuse'**, **password=''**, **max\_file\_bytes=2147483648**, **prefer\_backend=None**, **pdfminer\_kwargs=None**, **pdfminer\_ties='stable'**, **pdfminer\_rotated='words'**, **ocr='off'**, **coverage\_min\_chars=10**, **coverage\_warn\_share=0.8**, **ocr\_min\_chars=1**, **ocr\_max\_pages=64**, **ocr\_engine='tesseract'**, **ocr\_lang=None**, **ocr\_dpi=300**, **pypdfium2\_kwargs=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1228)[#](#scikitplot.corpus.PDFReader "Link to this definition")
+class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=268435456*, *max\_text\_chars\_per\_byte=50*, *on\_text\_limit='refuse'*, *password=''*, *max\_file\_bytes=2147483648*, *prefer\_backend=None*, *pdfminer\_kwargs=None*, *pdfminer\_ties='stable'*, *pdfminer\_rotated='words'*, *ocr='off'*, *coverage\_min\_chars=10*, *coverage\_warn\_share=0.8*, *ocr\_min\_chars=1*, *ocr\_max\_pages=64*, *ocr\_engine='tesseract'*, *ocr\_lang=None*, *ocr\_dpi=300*, *pypdfium2\_kwargs=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
 :   PDF document reader with pdfminer.six → pypdf cascade.
 
     Yields one raw chunk per PDF page. Pages that produce no extractable
     text after stripping are silently skipped (logged at DEBUG level).
 
     Parameters:
-    :   ****input\_path****pathlib.Path
+    :   **input\_path**pathlib.Path
         :   Path to the `.pdf` file.
 
-        ****password****str, optional
+        **password**str, optional
         :   Decryption password for encrypted PDFs. Default: `""` (none).
 
-        ****max\_file\_bytes****int, optional
+        **max\_file\_bytes**int, optional
         :   Maximum file size in bytes before raising `ValueError`. Default:
             2 GB.
 
-        ****prefer\_backend****str or None, optional
+        **prefer\_backend**str or None, optional
         :   Force a specific extraction backend. One of `"pdfminer"`,
             `"pypdf"`, or `None` (auto: try pdfminer first). Default:
             `None`.
 
-        ****pdfminer\_kwargs****Mapping or None, optional
+        **pdfminer\_kwargs**Mapping or None, optional
         :   Keyword arguments for `pdfminer.high_level.extract_pages`, used
             when pdfminer.six reads a page; pypdf ignores them. A mapping under
             `"laparams"` is turned into a `pdfminer.layout.LAParams`, so
@@ -33,7 +33,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             reader and are not accepted. `None` uses those defaults.
             Default: `None`.
 
-        ****pdfminer\_ties****{“stable”, “pdfminer”}, optional
+        **pdfminer\_ties**{“stable”, “pdfminer”}, optional
         :   How pdfminer.six’s layout groups text boxes that are equally far
             apart. `"stable"`: in the order the boxes were found, so a page
             gives the same text on every read. `"pdfminer"`: pdfminer.six’s
@@ -41,13 +41,13 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             next; for comparing with pdfminer.six itself. Pages without such
             ties are the same either way. See the Notes. Default: `"stable"`.
 
-        ****pdfminer\_rotated****{“words”, “pdfminer”}, optional
+        **pdfminer\_rotated**{“words”, “pdfminer”}, optional
         :   How text drawn at an angle (a chart’s vertical axis label) is read.
             `"words"`: regrouped into lines in writing order. `"pdfminer"`:
             pdfminer.six’s own lines, one rotated character per line, for
             comparing with pdfminer.six itself. Default: `"words"`.
 
-        ****ocr****{“off”, “auto”, “always”} or callable, optional
+        **ocr**{“off”, “auto”, “always”} or callable, optional
         :   Which pages are rendered and read with OCR. `"off"` reads the text
             layer only. `"auto"` reads a page with OCR when its text layer has
             fewer than `ocr_min_chars` characters: scanned pages, slides
@@ -56,52 +56,52 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             the zero-based page number and the stripped text layer. The OCR text
             replaces the text layer when it is not empty. Default: `"off"`.
 
-        ****ocr\_min\_chars****int, optional
+        **ocr\_min\_chars**int, optional
         :   Under `ocr="auto"`, a text layer shorter than this is not trusted.
             Raise it for scans that carry only a page label as text. Default: 1
             (only pages with no text).
 
-        ****ocr\_max\_pages****int or None, optional
+        **ocr\_max\_pages**int or None, optional
         :   Most pages read with OCR per file. Pages past the limit keep their
             text layer and are named in one warning. `None` for no limit.
             Default: 64.
 
-        ****ocr\_engine****{“tesseract”, “easyocr”} or callable, optional
+        **ocr\_engine**{“tesseract”, “easyocr”} or callable, optional
         :   OCR engine, as in [`ImageReader`](scikitplot.corpus.ImageReader.html#scikitplot.corpus.ImageReader "scikitplot.corpus.ImageReader"), or a callable taking a PIL
             image and returning its text or `(text, confidence)` with the
             confidence in `[0, 1]`. Recorded in each OCR chunk’s
             `ocr_engine` (`"custom"` for a callable). Default:
             `"tesseract"`.
 
-        ****ocr\_lang****str or None, optional
+        **ocr\_lang**str or None, optional
         :   Language hint for a built-in engine (`"eng"`, `"eng+deu"` for
             Tesseract; `"en"` for easyocr). Default: `None`.
 
-        ****ocr\_dpi****int, optional
+        **ocr\_dpi**int, optional
         :   Resolution pages are rendered at, from 1 to 1200. Default: 300.
 
-        ****pypdfium2\_kwargs****Mapping or None, optional
+        **pypdfium2\_kwargs**Mapping or None, optional
         :   Keyword arguments for pypdfium2’s `PdfPage.render`, which renders
             pages for OCR (for example `{"grayscale": True}`). `scale` is set
             from `ocr_dpi` and is not accepted. Default: `None`.
 
-        ****chunker****ChunkerBase or None, optional
+        **chunker**ChunkerBase or None, optional
         :   Inherited from [`DocumentReader`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader").
 
-        ****filter\_****FilterBase or None, optional
+        **filter\_**FilterBase or None, optional
         :   Inherited from [`DocumentReader`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader").
 
-        ****filename\_override****str or None, optional
+        **filename\_override**str or None, optional
         :   Inherited from [`DocumentReader`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader").
 
-        ****default\_language****str or None, optional
+        **default\_language**str or None, optional
         :   Inherited from [`DocumentReader`](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader").
 
     Attributes:
-    :   ****file\_type****str
+    :   **file\_type**str
         :   Class variable. Always `".pdf"`.
 
-        ****file\_types****list of str
+        **file\_types**list of str
         :   Class variable. Registered extensions:
             `[".pdf"]`.
 
@@ -116,33 +116,33 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         :   If neither pdfminer.six nor pypdf is installed.
 
     Parameters:
-    :   * ****input\_path**** ([**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-        * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") **|** **None**)
-        * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") **|** **None**)
-        * ****filename\_override**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****default\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****source\_uri**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****source\_provenance**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****custom\_extractor**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") **|** **None**)
-        * ****custom\_extractor\_kwargs**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****max\_text\_chars**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****max\_text\_chars\_per\_byte**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") **|** **None**)
-        * ****on\_text\_limit**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****password**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****max\_file\_bytes**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****prefer\_backend**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****pdfminer\_kwargs**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
-        * ****pdfminer\_ties**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****pdfminer\_rotated**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****ocr**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**,** [**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**]****,** [**bool**](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")**]**)
-        * ****coverage\_min\_chars**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****coverage\_warn\_share**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****ocr\_min\_chars**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****ocr\_max\_pages**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") **|** **None**)
-        * ****ocr\_engine**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Callable**](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")**[****[**[**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]****,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]**)
-        * ****ocr\_lang**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-        * ****ocr\_dpi**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****pypdfium2\_kwargs**** ([**Mapping**](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")**]** **|** **None**)
+    :   * **input\_path** ([*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+        * **chunker** ([*ChunkerBase*](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") *|* *None*)
+        * **filter\_** ([*FilterBase*](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") *|* *None*)
+        * **filename\_override** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **default\_language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **source\_uri** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **source\_provenance** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **custom\_extractor** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") *|* *None*)
+        * **custom\_extractor\_kwargs** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **max\_text\_chars** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **max\_text\_chars\_per\_byte** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
+        * **on\_text\_limit** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **password** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **max\_file\_bytes** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **prefer\_backend** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **pdfminer\_kwargs** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
+        * **pdfminer\_ties** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **pdfminer\_rotated** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **ocr** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]**,* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]*)
+        * **coverage\_min\_chars** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **coverage\_warn\_share** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **ocr\_min\_chars** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **ocr\_max\_pages** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
+        * **ocr\_engine** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]**,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
+        * **ocr\_lang** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+        * **ocr\_dpi** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **pypdfium2\_kwargs** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
 
     > **See also**
     > `scikitplot.corpus._readers.ALTOReader`
@@ -151,9 +151,9 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     `scikitplot.corpus._readers.ImageReader`
     :   OCR reader for raster images.
 
-    Notes
+    **Notes**
 
-    ****Backend selection:****
+    **Backend selection:**
 
     * `pdfminer.six` preserves reading order better than pypdf for
       multi-column layouts and PDFs with complex glyph mappings.
@@ -161,12 +161,12 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     * When `prefer_backend=None`, pdfminer is tried first; if it yields
       no text for a page, pypdf is tried as fallback on that page.
 
-    ****Promoted fields in each raw chunk dict:****
+    **Promoted fields in each raw chunk dict:**
 
     * `"page_number"` — zero-based page index (int).
     * `"section_type"` — always `SectionType.TEXT`.
 
-    ****Scanned pages (OCR):**** A PDF of scanned pages has no text layer, and
+    **Scanned pages (OCR):** A PDF of scanned pages has no text layer, and
     one exported from slides may carry only page labels. With `ocr="auto"`
     such pages are rendered with pypdfium2 (`pip install pypdfium2`) and
     read by the OCR engine. A chunk read with OCR carries `ocr_engine` and,
@@ -178,7 +178,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     readers running in parallel threads (`CorpusBuilder(max_workers=...)`)
     render one page at a time; the OCR engine runs in parallel.
 
-    ****Reproducible text:**** The same file and settings give the same text for
+    **Reproducible text:** The same file and settings give the same text for
     every page on every read. pdfminer.six orders text boxes that are
     equally far apart by their address in memory, so a page with many such
     boxes (a figure with repeated labels, a grid) could come out in a
@@ -189,7 +189,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     `pdfminer_kwargs={"laparams": {"boxes_flow": None}}` orders the boxes
     by position without grouping them into columns: reproducible either way.
 
-    ****Text inside figures:**** Design and presentation tools often draw text
+    **Text inside figures:** Design and presentation tools often draw text
     inside form XObjects, which pdfminer.six lays out as figures. The reader
     reads that text with pdfminer.six too (finding CX-47): after the page’s
     own text, each figure where it is drawn, nested figures included, with
@@ -197,12 +197,10 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     {"all_texts": False}}` skips the layout analysis inside figures; their
     characters are then joined as `pdfminer.high_level.extract_text` does.
 
-    ****Encrypted PDFs:**** Supply `password` when constructing the reader.
+    **Encrypted PDFs:** Supply `password` when constructing the reader.
     If the password is wrong, affected pages are skipped with a warning.
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     Default usage (auto backend):
 
@@ -239,13 +237,12 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
     >>> docs = list(reader.get_documents())
 
     ```
-    Go BackOpen In Tab
 
-    property backend\_reports: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], ...][#](#scikitplot.corpus.PDFReader.backend_reports "Link to this definition")
+    property backend\_reports: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], ...]
     :   Return structured optional-backend reports from the current run.
 
         Reports are JSON-compatible dictionaries. They intentionally retain
-        exception **type/message strings** rather than live exception objects,
+        exception *type/message strings* rather than live exception objects,
         so fail-soft readers remain observable without retaining traceback
         object graphs. [`get_documents`](#scikitplot.corpus.PDFReader.get_documents "scikitplot.corpus.PDFReader.get_documents") clears old reports at the start
         of each run.
@@ -255,22 +252,22 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             :   One report per backend operation that opted into central
                 orchestration. Empty when no optional backend operation ran.
 
-    chunker: [ChunkerBase](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.chunker "Link to this definition")
+    chunker: [ChunkerBase](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L1346)[#](#scikitplot.corpus.PDFReader.clear_backend_reports "Link to this definition")
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
         :   None
 
-    coverage\_min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 10[#](#scikitplot.corpus.PDFReader.coverage_min_chars "Link to this definition")
+    coverage\_min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 10
     :   A page whose text has fewer non-space characters than this counts as
-        **empty** in `reader.coverage` (it is still yielded): a scanned page
+        *empty* in `reader.coverage` (it is still yielded): a scanned page
         that carries only a printed page number. Default: `10`.
 
-    coverage\_warn\_share: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.8[#](#scikitplot.corpus.PDFReader.coverage_warn_share "Link to this definition")
+    coverage\_warn\_share: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.8
     :   Share of pages without text (or unreadable) above which a read logs
         one coverage warning, such as for a PDF of scanned pages that still
         carry printed page numbers. Higher than the archive default (0.5): a
@@ -278,7 +275,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         `reader.coverage` holds the counts ([`ReadCoverage`](scikitplot.corpus.ReadCoverage.html#scikitplot.corpus.ReadCoverage "scikitplot.corpus.ReadCoverage")).
         Default: `0.8`.
 
-    classmethod create(**\*input\_path**, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L2216)[#](#scikitplot.corpus.PDFReader.create "Link to this definition")
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -288,13 +285,13 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         as a local file path and dispatched by extension via the registry.
 
         Parameters:
-        :   ****\*input\_path****str or pathlib.Path
+        :   **\*input\_path**str or pathlib.Path
             :   One or more source paths or URL strings. Each element is
                 classified independently:
 
                 * `str` matching `^https?://` (case-insensitive) — treated
-                  as a URL and routed to [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url"). ****Must be passed as
-                  a plain ``str``, not wrapped in**** `pathlib.Path`; wrapping
+                  as a URL and routed to [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url"). **Must be passed as
+                  a plain ``str``, not wrapped in** `pathlib.Path`; wrapping
                   collapses the double-slash (`https://` → `https:/`) and
                   breaks URL detection.
                 * `str` not matching the URL pattern — treated as a local
@@ -306,47 +303,47 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
                 to get a `_MultiSourceReader` that chains all their
                 documents in order.
 
-            ****chunker****ChunkerBase or None, optional
+            **chunker**ChunkerBase or None, optional
             :   Chunker injected into every reader. Default: `None`.
 
-            ****filter\_****FilterBase or None, optional
+            **filter\_**FilterBase or None, optional
             :   Filter injected into every reader. Default: `None`
                 ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter")).
 
-            ****filename\_override****str or None, optional
+            **filename\_override**str or None, optional
             :   Override the `input_path` label. Only applied when
-                **input\_path** contains exactly one source. Default: `None`.
+                *input\_path* contains exactly one source. Default: `None`.
 
-            ****default\_language****str or None, optional
+            **default\_language**str or None, optional
             :   ISO 639-1 language code applied to all sources.
                 Default: `None`.
 
-            ****source\_type****SourceType, list[SourceType or None], or None, optional
-            :   Semantic label for the source kind. When **input\_path** has more
+            **source\_type**SourceType, list[SourceType or None], or None, optional
+            :   Semantic label for the source kind. When *input\_path* has more
                 than one element you may pass a list of the same length to
                 assign a distinct type per source; `None` entries in the
                 list mean “infer from extension / URL”. A single value is
                 broadcast to all sources. Default: `None`.
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Title propagated into every yielded document. Default: `None`.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Author propagated into every yielded document. Default: `None`.
 
-            ****source\_date****str or None, optional
+            **source\_date**str or None, optional
             :   ISO 8601 publication date. Default: `None`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Corpus collection identifier. Default: `None`.
 
-            ****doi****str or None, optional
+            **doi**str or None, optional
             :   Digital Object Identifier (file sources only). Default: `None`.
 
-            ****isbn****str or None, optional
+            **isbn**str or None, optional
             :   ISBN (file sources only). Default: `None`.
 
-            ****\*\*kwargs****Any
+            **\*\*kwargs**Any
             :   Extra keyword arguments forwarded verbatim to each concrete
                 reader constructor (e.g. `transcribe=True` for
                 [`AudioReader`](scikitplot.corpus.AudioReader.html#scikitplot.corpus.AudioReader "scikitplot.corpus.AudioReader"), `backend="easyocr"` for
@@ -354,48 +351,48 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
 
         Returns:
         :   DocumentReader
-            :   A single reader when **input\_path** has exactly one element (backward
+            :   A single reader when *input\_path* has exactly one element (backward
                 compatible with every existing call site). A
-                `_MultiSourceReader` when **input\_path** has more than one
+                `_MultiSourceReader` when *input\_path* has more than one
                 element — it implements the same `get_documents()` interface
                 and chains documents from all sub-readers in order.
 
         Raises:
         :   ValueError
-            :   If **input\_path** is empty, or if a source URL is invalid, or if no
+            :   If *input\_path* is empty, or if a source URL is invalid, or if no
                 reader is registered for a file’s extension.
 
             TypeError
-            :   If any element of **input\_path** is not a `str` or
+            :   If any element of *input\_path* is not a `str` or
                 [`pathlib.Path`](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)").
 
         Parameters:
-        :   * ****input\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**pathlib.Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") **|** **None**)
-            * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus.FilterBase") **|** **None**)
-            * ****filename\_override**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****default\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") **|** [**list**](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")**[**[**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") **|** **None****]** **|** **None**)
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_date**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****doi**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****isbn**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****kwargs**** (**Any**)
+        :   * **input\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*pathlib.Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **chunker** ([*ChunkerBase*](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") *|* *None*)
+            * **filter\_** ([*FilterBase*](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus.FilterBase") *|* *None*)
+            * **filename\_override** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **default\_language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") *|* [*list*](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")*[*[*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") *|* *None**]* *|* *None*)
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_date** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **doi** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **isbn** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   Self
 
-        Notes
+        **Notes**
 
-        ****URL auto-detection:**** A `str` element is treated as a URL when
+        **URL auto-detection:** A `str` element is treated as a URL when
         it matches `^https?://` (case-insensitive). All other strings
         and all [`pathlib.Path`](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") objects are treated as local file
         paths. This means you no longer need to call [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url")
         explicitly — just pass the URL string to [`create`](#scikitplot.corpus.PDFReader.create "scikitplot.corpus.PDFReader.create").
 
-        ****Per-source source\_type:**** When passing multiple input\_path with
+        **Per-source source\_type:** When passing multiple input\_path with
         different media types, supply a list:
 
         ```
@@ -408,7 +405,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
 
         ```
 
-        ****Reader-specific kwargs**** (forwarded via `**kwargs`):
+        **Reader-specific kwargs** (forwarded via `**kwargs`):
 
         * `transcribe=True`, `whisper_model="small"`, `strict=False` →
           [`AudioReader`](scikitplot.corpus.AudioReader.html#scikitplot.corpus.AudioReader "scikitplot.corpus.AudioReader"), [`VideoReader`](scikitplot.corpus.VideoReader.html#scikitplot.corpus.VideoReader "scikitplot.corpus.VideoReader")
@@ -416,19 +413,23 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         * `prefer_backend="pypdf"` → [`PDFReader`](#scikitplot.corpus.PDFReader "scikitplot.corpus.PDFReader")
         * `classify=True`, `classifier=fn` → [`AudioReader`](scikitplot.corpus.AudioReader.html#scikitplot.corpus.AudioReader "scikitplot.corpus.AudioReader")
 
-        Examples
-
-        Try it in your browser!
+        **Examples**
 
         Single file (backward-compatible):
 
         ```
+        >>> from pathlib import Path
+        >>> _ = Path("hamlet.txt").write_text(
+        ...     "To be, or not to be, that is the question.", encoding="utf-8"
+        ... )
         >>> reader = DocumentReader.create(Path("hamlet.txt"))
-        >>> docs = list(reader.get_documents())
+        >>> [d.text for d in reader.get_documents()]
+        ['To be, or not to be, that is the question.']
 
         ```
 
-        URL string auto-detected — no from\_url() call required:
+        URL string auto-detected — no from\_url() call required (needs the
+        network):
 
         ```
         >>> reader = DocumentReader.create(
@@ -437,7 +438,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
 
         ```
 
-        Mixed multi-source batch:
+        Mixed multi-source batch (needs the audio backend and the network):
 
         ```
         >>> reader = DocumentReader.create(
@@ -446,22 +447,21 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         ...     "https://iris.who.int/api/bitstreams/abc/content",
         ...     source_type=[SourceType.PODCAST, SourceType.RESEARCH, SourceType.IMAGE],
         ... )
-        >>> docs = list(reader.get_documents())  # chained stream from all three
+        >>> docs = list(reader.get_documents())
 
         ```
-        Go BackOpen In Tab
 
-    custom\_extractor: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.custom_extractor "Link to this definition")
-    :   User-supplied extraction callable that ****replaces**** [`get_raw_chunks`](#scikitplot.corpus.PDFReader.get_raw_chunks "scikitplot.corpus.PDFReader.get_raw_chunks")
+    custom\_extractor: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
+    :   User-supplied extraction callable that **replaces** [`get_raw_chunks`](#scikitplot.corpus.PDFReader.get_raw_chunks "scikitplot.corpus.PDFReader.get_raw_chunks")
         entirely for this reader instance.
 
         When set, `_iter_raw_chunks` calls
         `custom_extractor(self.input_path, **custom_extractor_kwargs)` and
         normalises the return value through
         `normalize_extractor_output`.
-        The built-in [`get_raw_chunks`](#scikitplot.corpus.PDFReader.get_raw_chunks "scikitplot.corpus.PDFReader.get_raw_chunks") implementation is ****not**** called.
+        The built-in [`get_raw_chunks`](#scikitplot.corpus.PDFReader.get_raw_chunks "scikitplot.corpus.PDFReader.get_raw_chunks") implementation is **not** called.
 
-        This hook is available on ****every**** reader class
+        This hook is available on **every** reader class
         (`ALTOReader`, `TextReader`, `PDFReader`, `ImageReader`, etc.)
         without any subclassing — simply pass a callable at construction time.
 
@@ -475,9 +475,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         where `ExtractorOutput` is `str`, `list[str]`, `dict`, or
         `list[dict]` — the same contract as `CustomReader`.
 
-        Examples
-
-        Try it in your browser!
+        **Examples**
 
         Override PDF extraction with `pdfplumber` for a single reader:
 
@@ -498,15 +496,13 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         docs = list(reader.get_documents())
 
         ```
-        Go BackOpen In Tab
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1228)[#](#scikitplot.corpus.PDFReader.custom_extractor_kwargs "Link to this definition")
+    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         reader = DocumentReader.create(
             Path("report.pdf"),
@@ -515,15 +511,14 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         )
 
         ```
-        Go BackOpen In Tab
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L749)[#](#scikitplot.corpus.PDFReader.default_filter "Link to this definition")
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
-    default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.default_language "Link to this definition")
+    default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   ISO 639-1 language code to assign when the source has no language info.
 
-    property file\_name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[#](#scikitplot.corpus.PDFReader.file_name "Link to this definition")
+    property file\_name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Effective filename used in document labels.
 
         Returns `filename_override` when set; otherwise returns
@@ -533,27 +528,26 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         :   str
             :   File name string (not a full path).
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> from pathlib import Path
+        >>> from scikitplot.corpus._readers import TextReader
         >>> reader = TextReader(input_path=Path("/data/corpus.txt"))
         >>> reader.file_name
         'corpus.txt'
 
         ```
-        Go BackOpen In Tab
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1228)[#](#scikitplot.corpus.PDFReader.file_type "Link to this definition")
+    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
         For readers that handle multiple extensions, define `file_types`
-        (plural) instead. ****Exactly one**** of `file_type` or `file_types`
+        (plural) instead. **Exactly one** of `file_type` or `file_types`
         must be defined on every concrete subclass.
 
-    file\_types: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = ['.pdf'][#](#scikitplot.corpus.PDFReader.file_types "Link to this definition")
+    file\_types: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] = ['.pdf']
     :   List of file extensions this reader handles (lowercase, leading dot).
         Use instead of `file_type` when a single reader class should be
         registered for several extensions — e.g. an image reader for
@@ -562,15 +556,15 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         When both `file_type` and `file_types` are defined on the same
         class, `file_types` takes precedence and `file_type` is ignored.
 
-    filename\_override: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.filename_override "Link to this definition")
+    filename\_override: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Override for the `input_path` label in generated documents.
 
-    filter\_: [FilterBase](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.filter_ "Link to this definition")
+    filter\_: [FilterBase](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Filter applied after chunking. `None` uses the reader’s
         [`default_filter`](#scikitplot.corpus.PDFReader.default_filter "scikitplot.corpus.PDFReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(**manifest\_path**, **\***, **chunker=None**, **filter\_=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **encoding='utf-8'**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L2533)[#](#scikitplot.corpus.PDFReader.from_manifest "Link to this definition")
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -579,7 +573,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         also supported.
 
         Parameters:
-        :   ****manifest\_path****str or pathlib.Path
+        :   **manifest\_path**str or pathlib.Path
             :   Path to the manifest file. Supported formats:
 
                 * `.txt` / `.manifest` — one source per line.
@@ -587,40 +581,40 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
                   with at least a `"source"` key (and optional
                   `"source_type"`, `"source_title"` per-entry overrides).
 
-            ****chunker****ChunkerBase or None, optional
+            **chunker**ChunkerBase or None, optional
             :   Chunker applied to all sources. Default: `None`.
 
-            ****filter\_****FilterBase or None, optional
+            **filter\_**FilterBase or None, optional
             :   Filter applied to all sources. Default: `None`.
 
-            ****default\_language****str or None, optional
+            **default\_language**str or None, optional
             :   ISO 639-1 language code. Default: `None`.
 
-            ****source\_type****SourceType or None, optional
+            **source\_type**SourceType or None, optional
             :   Override source type for all sources. Default: `None`.
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Override title for all sources. Default: `None`.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Override author for all sources. Default: `None`.
 
-            ****source\_date****str or None, optional
+            **source\_date**str or None, optional
             :   Override date for all sources. Default: `None`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Collection identifier. Default: `None`.
 
-            ****doi****str or None, optional
+            **doi**str or None, optional
             :   DOI override. Default: `None`.
 
-            ****isbn****str or None, optional
+            **isbn**str or None, optional
             :   ISBN override. Default: `None`.
 
-            ****encoding****str, optional
+            **encoding**str, optional
             :   Text encoding for `.txt` manifests. Default: `"utf-8"`.
 
-            ****\*\*kwargs****Any
+            **\*\*kwargs**Any
             :   Forwarded to each reader constructor.
 
         Returns:
@@ -629,31 +623,31 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
 
         Raises:
         :   ValueError
-            :   If **manifest\_path** does not exist or is empty after filtering
+            :   If *manifest\_path* does not exist or is empty after filtering
                 blank and comment lines.
 
             ValueError
             :   If the manifest format is not recognised.
 
         Parameters:
-        :   * ****manifest\_path**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** [**Path**](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
-            * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") **|** **None**)
-            * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") **|** **None**)
-            * ****default\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") **|** **None**)
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_date**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****doi**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****isbn**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****encoding**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****kwargs**** ([**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
+        :   * **manifest\_path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)"))
+            * **chunker** ([*ChunkerBase*](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase") *|* *None*)
+            * **filter\_** ([*FilterBase*](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase") *|* *None*)
+            * **default\_language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") *|* *None*)
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_date** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **doi** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **isbn** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **encoding** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **kwargs** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
-        :   **\_MultiSourceReader**
+        :   *\_MultiSourceReader*
 
-        Notes
+        **Notes**
 
         Per-entry overrides in JSON manifests: each entry may be an
         object with:
@@ -670,9 +664,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         String-level `source_type` values are coerced via
         `SourceType(value)` and an invalid value raises `ValueError`.
 
-        Examples
-
-        Try it in your browser!
+        **Examples**
 
         Text manifest `sources.txt`:
 
@@ -695,9 +687,8 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         docs = list(reader.get_documents())
 
         ```
-        Go BackOpen In Tab
 
-    classmethod from\_url(**url**, **\***, **chunker=None**, **filter\_=None**, **filename\_override=None**, **default\_language=None**, **source\_type=None**, **source\_title=None**, **source\_author=None**, **source\_date=None**, **collection\_id=None**, **doi=None**, **isbn=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L2729)[#](#scikitplot.corpus.PDFReader.from_url "Link to this definition")
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -706,43 +697,43 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         `http://` / `https://` URLs.
 
         Parameters:
-        :   ****url****str
+        :   **url**str
             :   Full URL string. Must start with `http://` or `https://`.
 
-            ****chunker****ChunkerBase or None, optional
+            **chunker**ChunkerBase or None, optional
             :   Chunker to inject. Default: `None`.
 
-            ****filter\_****FilterBase or None, optional
+            **filter\_**FilterBase or None, optional
             :   Filter to inject. Default: `None` ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter")).
 
-            ****filename\_override****str or None, optional
+            **filename\_override**str or None, optional
             :   Override for the `input_path` label. Default: `None`.
 
-            ****default\_language****str or None, optional
+            **default\_language**str or None, optional
             :   ISO 639-1 language code. Default: `None`.
 
-            ****source\_type****SourceType or None, optional
+            **source\_type**SourceType or None, optional
             :   Semantic label for the source. Default: `None`.
 
-            ****source\_title****str or None, optional
+            **source\_title**str or None, optional
             :   Title of the source work. Default: `None`.
 
-            ****source\_author****str or None, optional
+            **source\_author**str or None, optional
             :   Primary author. Default: `None`.
 
-            ****source\_date****str or None, optional
+            **source\_date**str or None, optional
             :   Publication date in ISO 8601 format. Default: `None`.
 
-            ****collection\_id****str or None, optional
+            **collection\_id**str or None, optional
             :   Corpus collection identifier. Default: `None`.
 
-            ****doi****str or None, optional
+            **doi**str or None, optional
             :   Digital Object Identifier. Default: `None`.
 
-            ****isbn****str or None, optional
+            **isbn**str or None, optional
             :   International Standard Book Number. Default: `None`.
 
-            ****\*\*kwargs****Any
+            **\*\*kwargs**Any
             :   Additional kwargs forwarded to the reader constructor (e.g.
                 `include_auto_generated=False` for [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")).
 
@@ -760,45 +751,49 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
                 `scikitplot.corpus._readers` has not been imported yet).
 
         Parameters:
-        :   * ****url**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-            * ****chunker**** ([**ChunkerBase**](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") **|** **None**)
-            * ****filter\_**** ([**FilterBase**](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus.FilterBase") **|** **None**)
-            * ****filename\_override**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****default\_language**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_type**** ([**SourceType**](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") **|** **None**)
-            * ****source\_title**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_author**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****source\_date**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****collection\_id**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****doi**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****isbn**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") **|** **None**)
-            * ****kwargs**** (**Any**)
+        :   * **url** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+            * **chunker** ([*ChunkerBase*](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") *|* *None*)
+            * **filter\_** ([*FilterBase*](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus.FilterBase") *|* *None*)
+            * **filename\_override** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **default\_language** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_type** ([*SourceType*](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") *|* *None*)
+            * **source\_title** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_author** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **source\_date** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **collection\_id** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **doi** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **isbn** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
+            * **kwargs** (*Any*)
 
         Return type:
         :   Self
 
-        Notes
+        **Notes**
 
-        ****Prefer :meth:`create` for new code.**** Passing a URL string to
+        **Prefer :meth:`create` for new code.** Passing a URL string to
         [`create`](#scikitplot.corpus.PDFReader.create "scikitplot.corpus.PDFReader.create") automatically calls [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url") — you rarely
         need to call [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url") directly.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
+        Both need the network:
+
         ```
-        >>> reader = DocumentReader.from_url("https://en.wikipedia.org/wiki/Python")
+        >>> reader = DocumentReader.from_url(
+        ...     "https://en.wikipedia.org/wiki/Python"
+        ... )
         >>> docs = list(reader.get_documents())
 
         ```
         ```
-        >>> yt = DocumentReader.from_url("https://www.youtube.com/watch?v=rwPISgZcYIk")
+        >>> yt = DocumentReader.from_url(
+        ...     "https://www.youtube.com/watch?v=rwPISgZcYIk"
+        ... )
         >>> docs = list(yt.get_documents())
 
         ```
-        Go BackOpen In Tab
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L1685)[#](#scikitplot.corpus.PDFReader.get_documents "Link to this definition")
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -819,31 +814,32 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             :   If the input file is missing or the format is invalid.
 
         Return type:
-        :   [**Generator**](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[**CorpusDocument**](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"), None, None]
+        :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument"), None, None]
 
-        Notes
+        **Notes**
 
         The global `chunk_index` counter is monotonically increasing across
-        ****all**** raw chunks and sub-chunks for a single file, ensuring that
+        **all** raw chunks and sub-chunks for a single file, ensuring that
         `(input_path, chunk_index)` is a unique key within one reader run.
 
         Omitted-document statistics are logged at INFO level after processing
         each file.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> from pathlib import Path
+        >>> _ = Path("corpus.txt").write_text(
+        ...     "A sentence long enough to pass the default filter.", encoding="utf-8"
+        ... )
         >>> reader = DocumentReader.create(Path("corpus.txt"))
         >>> docs = list(reader.get_documents())
-        >>> all(isinstance(d, CorpusDocument) for d in docs)
-        True
+        >>> len(docs), all(isinstance(d, CorpusDocument) for d in docs)
+        (1, True)
 
         ```
-        Go BackOpen In Tab
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1675)[#](#scikitplot.corpus.PDFReader.get_raw_chunks "Link to this definition")
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1675)
     :   Yield one raw chunk dict per PDF page.
 
         When `prefer_backend="custom"` and [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") is
@@ -894,9 +890,9 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
             :   If `prefer_backend="custom"` and the extractor raises.
 
         Return type:
-        :   [**Generator**](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [**Any**](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], None, None]
+        :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], None, None]
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1228)[#](#scikitplot.corpus.PDFReader.input_path "Link to this definition")
+    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -904,13 +900,13 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         original URL string. `validate_input()` is overridden in those
         subclasses to skip the file-existence check.
 
-    max\_file\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2147483648[#](#scikitplot.corpus.PDFReader.max_file_bytes "Link to this definition")
+    max\_file\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2147483648
     :   2 GB.
 
         Type:
         :   Maximum file size in bytes. Default
 
-    max\_text\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 268435456[#](#scikitplot.corpus.PDFReader.max_text_chars "Link to this definition")
+    max\_text\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 268435456
     :   256 Mi.
 
         Content streams are compressed and pages may share one, so a few
@@ -923,7 +919,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Type:
         :   no limit. Default
 
-    max\_text\_chars\_per\_byte: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 50[#](#scikitplot.corpus.PDFReader.max_text_chars_per_byte "Link to this definition")
+    max\_text\_chars\_per\_byte: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 50
     :   1 Mi characters).
 
         Default: 50; `None`: no ratio limit. See
@@ -932,7 +928,7 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Type:
         :   Most characters of text per byte of the file (floor
 
-    ocr: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] = 'off'[#](#scikitplot.corpus.PDFReader.ocr "Link to this definition")
+    ocr: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] = 'off'
     :   `"off"`, `"auto"` (pages whose text
         layer has fewer than [`ocr_min_chars`](#scikitplot.corpus.PDFReader.ocr_min_chars "scikitplot.corpus.PDFReader.ocr_min_chars") characters), `"always"`, or
         `policy(page_number, text) -> bool`. Default: `"off"`.
@@ -940,31 +936,31 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Type:
         :   Which pages are read with OCR
 
-    ocr\_dpi: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 300[#](#scikitplot.corpus.PDFReader.ocr_dpi "Link to this definition")
+    ocr\_dpi: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 300
     :   Type:
         :   Resolution pages are rendered at for OCR, 1 to 1200. Default
 
-    ocr\_engine: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] = 'tesseract'[#](#scikitplot.corpus.PDFReader.ocr_engine "Link to this definition")
+    ocr\_engine: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] = 'tesseract'
     :   `"tesseract"`.
 
         Type:
         :   `"tesseract"`, `"easyocr"`, or `engine(image)`. Default
 
-    ocr\_lang: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.ocr_lang "Link to this definition")
+    ocr\_lang: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   `None`.
 
         Type:
         :   Language hint for a built-in OCR engine. Default
 
-    ocr\_max\_pages: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 64[#](#scikitplot.corpus.PDFReader.ocr_max_pages "Link to this definition")
+    ocr\_max\_pages: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 64
     :   Type:
         :   Most pages read with OCR per file; `None` for no limit. Default
 
-    ocr\_min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1[#](#scikitplot.corpus.PDFReader.ocr_min_chars "Link to this definition")
+    ocr\_min\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1
     :   Type:
         :   Under `ocr="auto"`, the text layer length below which OCR runs. Default
 
-    on\_text\_limit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'refuse'[#](#scikitplot.corpus.PDFReader.on_text_limit "Link to this definition")
+    on\_text\_limit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'refuse'
     :   What happens past the text limit ([`max_text_chars`](#scikitplot.corpus.PDFReader.max_text_chars "scikitplot.corpus.PDFReader.max_text_chars"),
         [`max_text_chars_per_byte`](#scikitplot.corpus.PDFReader.max_text_chars_per_byte "scikitplot.corpus.PDFReader.max_text_chars_per_byte")): `"refuse"` (default) raises
         `ValueError`; `"truncate"` keeps exactly the first
@@ -972,31 +968,31 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         `text_truncated=True` (none when the limit falls between chunks) and
         logs a warning either way.
 
-    password: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''[#](#scikitplot.corpus.PDFReader.password "Link to this definition")
+    password: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
     :   Decryption password for encrypted PDFs. Empty string means unencrypted.
 
-    pdfminer\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.pdfminer_kwargs "Link to this definition")
+    pdfminer\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Keyword arguments for `pdfminer.high_level.extract_pages`; `None`
         uses pdfminer’s defaults. Default: `None`.
 
-    pdfminer\_rotated: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'words'[#](#scikitplot.corpus.PDFReader.pdfminer_rotated "Link to this definition")
+    pdfminer\_rotated: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'words'
     :   `"words"` (rotated text regrouped in writing order) or `"pdfminer"`
         (pdfminer.six’s own lines). Default: `"words"`.
 
-    pdfminer\_ties: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'stable'[#](#scikitplot.corpus.PDFReader.pdfminer_ties "Link to this definition")
+    pdfminer\_ties: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'stable'
 
-    prefer\_backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.prefer_backend "Link to this definition")
+    prefer\_backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Force a specific extraction backend. One of `"pdfminer"`, `"pypdf"`,
         `"custom"`, or `None` (auto: try pdfminer first, pypdf fallback).
         Default: `None`.
 
-        When `"custom"`, [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") ****must**** be provided.
+        When `"custom"`, [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") **must** be provided.
 
-    pypdfium2\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.pypdfium2_kwargs "Link to this definition")
+    pypdfium2\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Keyword arguments for pypdfium2’s `PdfPage.render`, used for OCR;
         `scale` is set from [`ocr_dpi`](#scikitplot.corpus.PDFReader.ocr_dpi "scikitplot.corpus.PDFReader.ocr_dpi"). Default: `None`.
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_readers/_pdf.py#L1228)[#](#scikitplot.corpus.PDFReader.source_provenance "Link to this definition")
+    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -1004,16 +1000,15 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Populated by [`create`](#scikitplot.corpus.PDFReader.create "scikitplot.corpus.PDFReader.create") / [`from_url`](#scikitplot.corpus.PDFReader.from_url "scikitplot.corpus.PDFReader.from_url") from their keyword
         arguments.
 
-    source\_uri: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None[#](#scikitplot.corpus.PDFReader.source_uri "Link to this definition")
+    source\_uri: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Original URI for URL-based readers (web pages, YouTube videos).
 
         Set this to the full URL string when `input_path` is a synthetic
         `pathlib.Path` wrapping a URL. File-based readers leave this
         `None`.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> reader = WebReader(
         ...     input_path=Path("https://example.com/article"),
@@ -1021,9 +1016,8 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         ... )
 
         ```
-        Go BackOpen In Tab
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L2075)[#](#scikitplot.corpus.PDFReader.subclass_by_type "Link to this definition")
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -1032,20 +1026,18 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
                 shallow copy so callers cannot accidentally mutate the registry.
 
         Return type:
-        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")[[**DocumentReader**](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader")]]
+        :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")[[*DocumentReader*](scikitplot.corpus.DocumentReader.html#scikitplot.corpus.DocumentReader "scikitplot.corpus._base.DocumentReader")]]
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> registry = DocumentReader.subclass_by_type()
         >>> ".txt" in registry
         True
 
         ```
-        Go BackOpen In Tab
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L2057)[#](#scikitplot.corpus.PDFReader.supported_types "Link to this definition")
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -1056,17 +1048,16 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-        Examples
-
-        Try it in your browser!
-        ```
-        >>> DocumentReader.supported_types()
-        ['.pdf', '.txt', '.xml', '.zip']
+        **Examples**
 
         ```
-        Go BackOpen In Tab
+        >>> types = DocumentReader.supported_types()
+        >>> {".pdf", ".txt", ".xml", ".zip"} <= set(types), types == sorted(types)
+        (True, True)
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/corpus/_base.py#L1380)[#](#scikitplot.corpus.PDFReader.validate_input "Link to this definition")
+        ```
+
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1417)
     :   Assert that the input file exists and is readable.
 
         Raises:
@@ -1076,15 +1067,15 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         Return type:
         :   None
 
-        Notes
+        **Notes**
 
         Called automatically by [`get_documents`](#scikitplot.corpus.PDFReader.get_documents "scikitplot.corpus.PDFReader.get_documents") before iterating.
         Can also be called eagerly after construction to fail fast.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
+        >>> from pathlib import Path
         >>> reader = DocumentReader.create(Path("missing.txt"))
         >>> reader.validate_input()
         Traceback (most recent call last):
@@ -1092,4 +1083,3 @@ class scikitplot.corpus.PDFReader(**input\_path**, **chunker=None**, **filter\_=
         ValueError: Input file does not exist: missing.txt
 
         ```
-        Go BackOpen In Tab

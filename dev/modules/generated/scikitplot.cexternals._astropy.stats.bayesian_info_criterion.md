@@ -1,6 +1,6 @@
-# bayesian\_info\_criterion[#](#bayesian-info-criterion "Link to this heading")
+# bayesian\_info\_criterion
 
-scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(**log\_likelihood**, **n\_params**, **n\_samples**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/info_theory.py#L24)[#](#scikitplot.cexternals._astropy.stats.bayesian_info_criterion "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L24)
 :   Computes the Bayesian Information Criterion (BIC) given the log of the
     likelihood function evaluated at the estimated (or analytically derived)
     parameters, the number of parameters, and the number of samples.
@@ -42,30 +42,30 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(**log\_likelihoo
     For a detailed explanation, see [[1]](#r0c3d5800687d-1) - [[5]](#r0c3d5800687d-5).
 
     Parameters:
-    :   ****log\_likelihood****float
+    :   **log\_likelihood**float
         :   Logarithm of the likelihood function of the model evaluated at the
             point of maxima (with respect to the parameter space).
 
-        ****n\_params****int
+        **n\_params**int
         :   Number of free parameters of the model, i.e., dimension of the
             parameter space.
 
-        ****n\_samples****int
+        **n\_samples**int
         :   Number of observations.
 
     Returns:
-    :   ****bic****float
+    :   **bic**float
         :   Bayesian Information Criterion.
 
     Parameters:
-    :   * ****log\_likelihood**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
-        * ****n\_params**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
-        * ****n\_samples**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+    :   * **log\_likelihood** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+        * **n\_params** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        * **n\_samples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
     Return type:
     :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    References
+    **References**
 
     [1]
     ([1](#id1),[2](#id8))
@@ -94,9 +94,7 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(**log\_likelihoo
     Liddle, A. R. How many cosmological parameters? 2008.
     <<https://arxiv.org/pdf/astro-ph/0401198v3.pdf>>
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     The following example was originally presented in [[1]](#r0c3d5800687d-1). Consider a
     Gaussian model (mu, sigma) and a t-Student model (mu, sigma, delta).
@@ -120,5 +118,3 @@ scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(**log\_likelihoo
 
     Therefore, there exist a moderate evidence that the increasing in
     likelihood for t-Student model is due to the larger number of parameters.
-
-    Go BackOpen In Tab

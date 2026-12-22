@@ -1,6 +1,6 @@
-# MissingIndicator[#](#missingindicator "Link to this heading")
+# MissingIndicator
 
-class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **features='missing-only'**, **sparse='auto'**, **error\_on\_new=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/impute/_base.py#L775)[#](#scikitplot.impute.MissingIndicator "Link to this definition")
+class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features='missing-only'*, *sparse='auto'*, *error\_on\_new=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L775)
 :   Binary indicators for missing values.
 
     Note that this component typically should not be used in a vanilla
@@ -12,13 +12,13 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
     Read more in the [User Guide](https://scikit-learn.org/dev/modules/impute.html#impute "(in scikit-learn v1.11)").
 
     Parameters:
-    :   ****missing\_values****int, float, str, np.nan or None, default=np.nan
+    :   **missing\_values**int, float, str, np.nan or None, default=np.nan
         :   The placeholder for the missing values. All occurrences of
             `missing_values` will be imputed. For pandas’ dataframes with
             nullable integer dtypes with missing values, `missing_values`
             should be set to `np.nan`, since `pd.NA` will be converted to `np.nan`.
 
-        ****features****{‘missing-only’, ‘all’}, default=’missing-only’
+        **features**{‘missing-only’, ‘all’}, default=’missing-only’
         :   Whether the imputer mask should represent all or a subset of
             features.
 
@@ -26,7 +26,7 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
               features containing missing values during fit time.
             * If `'all'`, the imputer mask will represent all features.
 
-        ****sparse****bool or ‘auto’, default=’auto’
+        **sparse**bool or ‘auto’, default=’auto’
         :   Whether the imputer mask format should be sparse or dense.
 
             * If `'auto'` (default), the imputer mask will be of same type as
@@ -34,21 +34,21 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
             * If `True`, the imputer mask will be a sparse matrix.
             * If `False`, the imputer mask will be a numpy array.
 
-        ****error\_on\_new****bool, default=True
+        **error\_on\_new**bool, default=True
         :   If `True`, [`transform`](#scikitplot.impute.MissingIndicator.transform "scikitplot.impute.MissingIndicator.transform") will raise an error when there are
             features with missing values that have no missing values in
             [`fit`](#scikitplot.impute.MissingIndicator.fit "scikitplot.impute.MissingIndicator.fit"). This is applicable only when `features='missing-only'`.
 
     Attributes:
-    :   ****features\_****ndarray of shape (n\_missing\_features,) or (n\_features,)
+    :   **features\_**ndarray of shape (n\_missing\_features,) or (n\_features,)
         :   The features indices which will be returned when calling
             [`transform`](#scikitplot.impute.MissingIndicator.transform "scikitplot.impute.MissingIndicator.transform"). They are computed during [`fit`](#scikitplot.impute.MissingIndicator.fit "scikitplot.impute.MissingIndicator.fit"). If
             `features='all'`, `features_` is equal to `range(n_features)`.
 
-        ****n\_features\_in\_****int
+        **n\_features\_in\_**int
         :   Number of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)").
 
-        ****feature\_names\_in\_****ndarray of shape (`n_features_in_`,)
+        **feature\_names\_in\_**ndarray of shape (`n_features_in_`,)
         :   Names of features seen during [fit](https://scikit-learn.org/dev/glossary.html#term-fit "(in scikit-learn v1.11)"). Defined only when `X`
             has feature names that are all strings.
 
@@ -61,9 +61,8 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
     `IterativeImputer`
     :   Multivariate imputation of missing values.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> import numpy as np
     >>> from sklearn.impute import MissingIndicator
@@ -83,43 +82,42 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
            [False, False]])
 
     ```
-    Go BackOpen In Tab
 
-    fit(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/impute/_base.py#L1007)[#](#scikitplot.impute.MissingIndicator.fit "Link to this definition")
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1007)
     :   Fit the transformer on `X`.
 
         Parameters:
-        :   ****X****{array-like, sparse matrix} of shape (n\_samples, n\_features)
+        :   **X**{array-like, sparse matrix} of shape (n\_samples, n\_features)
             :   Input data, where `n_samples` is the number of samples and
                 `n_features` is the number of features.
 
-            ****y****Ignored
+            **y**Ignored
             :   Not used, present for API consistency by convention.
 
         Returns:
-        :   ****self****object
+        :   **self**object
             :   Fitted estimator.
 
-    fit\_transform(**X**, **y=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/impute/_base.py#L1070)[#](#scikitplot.impute.MissingIndicator.fit_transform "Link to this definition")
+    fit\_transform(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1070)
     :   Generate missing values indicator for `X`.
 
         Parameters:
-        :   ****X****{array-like, sparse matrix} of shape (n\_samples, n\_features)
+        :   **X**{array-like, sparse matrix} of shape (n\_samples, n\_features)
             :   The input data to complete.
 
-            ****y****Ignored
+            **y**Ignored
             :   Not used, present for API consistency by convention.
 
         Returns:
-        :   ****Xt****{ndarray, sparse matrix} of shape (n\_samples, n\_features) or (n\_samples, n\_features\_with\_missing)
+        :   **Xt**{ndarray, sparse matrix} of shape (n\_samples, n\_features) or (n\_samples, n\_features\_with\_missing)
             :   The missing indicator for input data. The data type of `Xt`
                 will be boolean.
 
-    get\_feature\_names\_out(**input\_features=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/impute/_base.py#L1096)[#](#scikitplot.impute.MissingIndicator.get_feature_names_out "Link to this definition")
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1096)
     :   Get output feature names for transformation.
 
         Parameters:
-        :   ****input\_features****array-like of str or None, default=None
+        :   **input\_features**array-like of str or None, default=None
             :   Input features.
 
                 * If `input_features` is `None`, then `feature_names_in_` is
@@ -130,33 +128,33 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
                   match `feature_names_in_` if `feature_names_in_` is defined.
 
         Returns:
-        :   ****feature\_names\_out****ndarray of str objects
+        :   **feature\_names\_out**ndarray of str objects
             :   Transformed feature names.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)[#](#scikitplot.impute.MissingIndicator.get_metadata_routing "Link to this definition")
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
         mechanism works.
 
         Returns:
-        :   ****routing****MetadataRequest
+        :   **routing**MetadataRequest
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(**deep=True**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/base.py#L248)[#](#scikitplot.impute.MissingIndicator.get_params "Link to this definition")
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
-        :   ****deep****bool, default=True
+        :   **deep**bool, default=True
             :   If True, will return the parameters for this estimator and
                 contained subobjects that are estimators.
 
         Returns:
-        :   ****params****dict
+        :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(**\***, **transform=None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/utils/_set_output.py#L394)[#](#scikitplot.impute.MissingIndicator.set_output "Link to this definition")
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -164,7 +162,7 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
         example on how to use the API.
 
         Parameters:
-        :   ****transform****{“default”, “pandas”, “polars”}, default=None
+        :   **transform**{“default”, “pandas”, “polars”}, default=None
             :   Configure output of `transform` and `fit_transform`.
 
                 * `"default"`: Default output format of a transformer
@@ -175,10 +173,10 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
                 Added in version 1.4: `"polars"` option was added.
 
         Returns:
-        :   ****self****estimator instance
+        :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(**\*\*params**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/base.py#L400)[#](#scikitplot.impute.MissingIndicator.set_params "Link to this definition")
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -187,21 +185,21 @@ class scikitplot.impute.MissingIndicator(**\***, **missing\_values=nan**, **feat
         possible to update each component of a nested object.
 
         Parameters:
-        :   ****\*\*params****dict
+        :   **\*\*params**dict
             :   Estimator parameters.
 
         Returns:
-        :   ****self****estimator instance
+        :   **self**estimator instance
             :   Estimator instance.
 
-    transform(**X**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/../sklearn/impute/_base.py#L1029)[#](#scikitplot.impute.MissingIndicator.transform "Link to this definition")
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1029)
     :   Generate missing values indicator for `X`.
 
         Parameters:
-        :   ****X****{array-like, sparse matrix} of shape (n\_samples, n\_features)
+        :   **X**{array-like, sparse matrix} of shape (n\_samples, n\_features)
             :   The input data to complete.
 
         Returns:
-        :   ****Xt****{ndarray, sparse matrix} of shape (n\_samples, n\_features) or (n\_samples, n\_features\_with\_missing)
+        :   **Xt**{ndarray, sparse matrix} of shape (n\_samples, n\_features) or (n\_samples, n\_features\_with\_missing)
             :   The missing indicator for input data. The data type of `Xt`
                 will be boolean.

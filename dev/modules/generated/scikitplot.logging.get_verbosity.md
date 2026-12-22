@@ -1,10 +1,8 @@
-# get\_verbosity[#](#get-verbosity "Link to this heading")
+# get\_verbosity
 
-scikitplot.logging.get\_verbosity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/logging/_logging.py#L1369)[#](#scikitplot.logging.get_verbosity "Link to this definition")
+scikitplot.logging.get\_verbosity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1369)
 :   Return the current verbosity level.
 
     Returns:
     :   int
         :   The effective log level.
-
- On this page[Edit on GitHub](https://github.com/scikit-plots/scikit-plots/edit/main/docs/source/modules/generated/scikitplot.logging.get_verbosity.rst)[Show Source](../../_sources/modules/generated/scikitplot.logging.get_verbosity.rst.txt)

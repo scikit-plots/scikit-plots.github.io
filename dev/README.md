@@ -1,6 +1,6 @@
 :orphan:
 
-# Documentation for scikit-plots[#](#documentation-for-scikit-plots "Link to this heading")
+# Documentation for scikit-plots
 
 This directory contains the full manual and website as displayed at
 https://scikit-plots.github.io.
@@ -8,13 +8,13 @@ https://scikit-plots.github.io.
 See for detailed information about the documentation at
 https://scikit-plots.github.io/dev/devel/document.html.
 
-# Matplotlib documentation[#](#matplotlib-documentation "Link to this heading")
+# Matplotlib documentation
 
-## Building the documentation[#](#building-the-documentation "Link to this heading")
+## Building the documentation
 
 See :file:`doc/devel/documenting_mpl.rst` for instructions to build the docs.
 
-## Organization[#](#organization "Link to this heading")
+## Organization
 
 This is the top level directory for the Matplotlib
 documentation. All of the documentation is written using Sphinx, a
@@ -47,7 +47,7 @@ Build folders
 * \_templates - Sphinx page templates
 * sphinxext - Sphinx extensions for the Matplotlib docs
 
-## Symlinks[#](#symlinks "Link to this heading")
+## Symlinks
 
 During the documentation build, sphinx-gallery creates symlinks from the source folders
 in `/galleries` to target\_folders in ‘/doc’; therefore ensure that you are editing the

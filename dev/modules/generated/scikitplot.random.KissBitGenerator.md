@@ -1,22 +1,22 @@
-# KissBitGenerator[#](#kissbitgenerator "Link to this heading")
+# KissBitGenerator
 
-class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSeedSequence]]=None**, **int bit\_width: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = None**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/random/__init__.py#L)[#](#scikitplot.random.KissBitGenerator "Link to this definition")
+class scikitplot.random.KissBitGenerator(*seed: Optional[Union[int*, *KissSeedSequence]]=None*, *int bit\_width: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
 :   NumPy-compatible BitGenerator using KISS algorithm with complete serialization.
 
     Parameters:
-    :   ****seed****{None, int, SeedSequence, KissSeedSequence}, optional, default=None
+    :   **seed**{None, int, SeedSequence, KissSeedSequence}, optional, default=None
         :   Random seed or seed sequence:
             - int: Direct seed value
             - SeedSequence: Use its generated state
             - None: Use OS entropy via secrets.token\_bytes()
 
-        ****bit\_width****int, default=None
+        **bit\_width**int, default=None
         :   Generator bit width (32 or 64)
             - 32: Uses Kiss32Random (faster, period ~2^121)
             - 64: Uses Kiss64Random (slower, period ~2^250)
 
     Attributes:
-    :   ****lock****threading.RLock
+    :   **lock**threading.RLock
         :   Lock for thread-safe access (NumPy protocol requirement)
 
         [`seed_seq`](#scikitplot.random.KissBitGenerator.seed_seq "scikitplot.random.KissBitGenerator.seed_seq")KissSeedSequence
@@ -47,7 +47,7 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
     [`numpy.random.BitGenerator`](https://numpy.org/devdocs/reference/random/bit_generators/generated/numpy.random.BitGenerator.html#numpy.random.BitGenerator "(in NumPy v2.7.dev0)")
     :   NumPy’s BitGenerator base class
 
-    Notes
+    **Notes**
 
     The bit\_width parameter determines internal generator:
 
@@ -60,9 +60,8 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
     For NumPy compatibility, random\_raw() always returns uint64 values
     regardless of internal bit width.
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> bg = KissBitGenerator(42)
     >>> bg.random_raw()
@@ -77,9 +76,8 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
     >>> restored = pickle.loads(pickle.dumps(bg))
 
     ```
-    Go BackOpen In Tab
 
-    capsule[#](#scikitplot.random.KissBitGenerator.capsule "Link to this definition")
+    capsule
     :   PyCapsule for NumPy C API (BitGenerator protocol requirement).
 
         Returns:
@@ -87,32 +85,31 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
             :   Wraps the internal `bitgen_t` struct pointer under the name
                 `"BitGenerator"`.
 
-        Notes
+        **Notes**
 
         * The same capsule object is returned on every access. NumPy’s
           `Generator` caches the pointer; a new capsule per call would
           break pointer identity checks and could expose a dangling pointer
           if the previous capsule were retained after the generator’s state
           changed.
-        * The capsule does ****not**** own `_bitgen`. The `KissBitGenerator`
+        * The capsule does **not** own `_bitgen`. The `KissBitGenerator`
           extension-type object owns it, and Python’s reference counting keeps
           the object alive as long as any `numpy.random.Generator` built on
           top of it is alive.
 
-    classmethod deserialize(**cls**, **data**)[#](#scikitplot.random.KissBitGenerator.deserialize "Link to this definition")
+    classmethod deserialize(*cls*, *data*)
     :   Deserialize from dict.
 
         Parameters:
-        :   ****data****dict
+        :   **data**dict
             :   Serialized state
 
         Returns:
         :   KissBitGenerator
             :   Restored instance
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> bg = KissBitGenerator(42)
@@ -121,42 +118,38 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         >>> restored = KissBitGenerator.deserialize(data)
 
         ```
-        Go BackOpen In Tab
 
-    classmethod from\_dict(**cls**, **data**)[#](#scikitplot.random.KissBitGenerator.from_dict "Link to this definition")
+    classmethod from\_dict(*cls*, *data*)
     :   Alias for deserialize().
 
-    get\_params(**self**, **deep=True**)[#](#scikitplot.random.KissBitGenerator.get_params "Link to this definition")
+    get\_params(*self*, *deep=True*)
     :   Get parameters (sklearn-style).
 
         Parameters:
-        :   ****deep****bool, default=True
+        :   **deep**bool, default=True
             :   If True, include nested params
 
         Returns:
         :   dict
             :   Parameters
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg = KissBitGenerator(42)
         >>> params = bg.get_params()
 
         ```
-        Go BackOpen In Tab
 
-    get\_state(**self**)[#](#scikitplot.random.KissBitGenerator.get_state "Link to this definition")
+    get\_state(*self*)
     :   Get state dictionary.
 
         Returns:
         :   dict
             :   Complete state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg = KissBitGenerator(42)
         >>> state = bg.get_state()
@@ -164,28 +157,26 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         True
 
         ```
-        Go BackOpen In Tab
 
-    lock[#](#scikitplot.random.KissBitGenerator.lock "Link to this definition")
+    lock
     :   !! processed by numpydoc !!
 
-    random\_raw(**self**, **size=None**, **output=True**)[#](#scikitplot.random.KissBitGenerator.random_raw "Link to this definition")
+    random\_raw(*self*, *size=None*, *output=True*)
     :   Generate random uint64 values.
 
         Parameters:
-        :   ****size****int, tuple of ints, or None
+        :   **size**int, tuple of ints, or None
             :   Output shape
 
-            ****output****bool, default=True
+            **output**bool, default=True
             :   If True, return values. If False, just advance state.
 
         Returns:
         :   int or ndarray
             :   Random uint64 values
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg = KissBitGenerator(seed=42)
         >>> bg.random_raw()  # Single value
@@ -197,24 +188,22 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         >>> bg.random_raw((3, 4))  # 3x4 array
 
         ```
-        Go BackOpen In Tab
 
-    seed\_seq[#](#scikitplot.random.KissBitGenerator.seed_seq "Link to this definition")
+    seed\_seq
     :   object
 
         Type:
         :   [seed\_seq](#scikitplot.random.KissBitGenerator.seed_seq "scikitplot.random.KissBitGenerator.seed_seq")
 
-    serialize(**self**)[#](#scikitplot.random.KissBitGenerator.serialize "Link to this definition")
+    serialize(*self*)
     :   Serialize to JSON-compatible dict.
 
         Returns:
         :   dict
             :   JSON-serializable state
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> import json
         >>> bg = KissBitGenerator(42)
@@ -222,38 +211,34 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         >>> json_str = json.dumps(data)
 
         ```
-        Go BackOpen In Tab
 
-    set\_params(**self**, **\*\*params**)[#](#scikitplot.random.KissBitGenerator.set_params "Link to this definition")
+    set\_params(*self*, *\*\*params*)
     :   Set parameters (sklearn-style).
 
         Parameters:
-        :   ****\*\*params****dict
+        :   **\*\*params**dict
             :   Parameters to set
 
         Returns:
         :   self
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg = KissBitGenerator(42)
         >>> bg.set_params(seed=123)
 
         ```
-        Go BackOpen In Tab
 
-    set\_state(**self**, **state**)[#](#scikitplot.random.KissBitGenerator.set_state "Link to this definition")
+    set\_state(*self*, *state*)
     :   Set state from dictionary.
 
         Parameters:
-        :   ****state****dict
+        :   **state**dict
             :   State from get\_state()
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg1 = KissBitGenerator(42)
         >>> state = bg1.get_state()
@@ -261,13 +246,12 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         >>> bg2.set_state(state)
 
         ```
-        Go BackOpen In Tab
 
-    spawn(**self**, **int n\_children: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**) → [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[KissBitGenerator](#scikitplot.random.KissBitGenerator "scikitplot.random.KissBitGenerator")][#](#scikitplot.random.KissBitGenerator.spawn "Link to this definition")
+    spawn(*self*, *int n\_children: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*) → [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[KissBitGenerator](#scikitplot.random.KissBitGenerator "scikitplot.random.KissBitGenerator")]
     :   Create independent child BitGenerators (NumPy protocol).
 
         Parameters:
-        :   ****n\_children****int
+        :   **n\_children**int
             :   Number of children to spawn
 
         Returns:
@@ -279,19 +263,18 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
             :   If n\_children < 1
 
         Parameters:
-        :   ****n\_children**** ([**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
+        :   **n\_children** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
         Return type:
-        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[**KissBitGenerator**](#scikitplot.random.KissBitGenerator "scikitplot.random.KissBitGenerator")]
+        :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*KissBitGenerator*](#scikitplot.random.KissBitGenerator "scikitplot.random.KissBitGenerator")]
 
-        Notes
+        **Notes**
 
         This is REQUIRED by NumPy’s BitGenerator protocol.
         Each child is statistically independent.
 
-        Examples
+        **Examples**
 
-        Try it in your browser!
         ```
         >>> bg = KissBitGenerator(42)
         >>> children = bg.spawn(3)
@@ -300,9 +283,8 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         >>> # Use in parallel workers
 
         ```
-        Go BackOpen In Tab
 
-    state[#](#scikitplot.random.KissBitGenerator.state "Link to this definition")
+    state
     :   dict
 
         Get state dict (NumPy protocol).
@@ -310,10 +292,10 @@ class scikitplot.random.KissBitGenerator(**seed: Optional[Union[int**, **KissSee
         Type:
         :   [KissBitGenerator.state](#scikitplot.random.KissBitGenerator.state "scikitplot.random.KissBitGenerator.state")
 
-    to\_dict(**self**)[#](#scikitplot.random.KissBitGenerator.to_dict "Link to this definition")
+    to\_dict(*self*)
     :   Alias for serialize().
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_kiss_random_thumb.png)
 

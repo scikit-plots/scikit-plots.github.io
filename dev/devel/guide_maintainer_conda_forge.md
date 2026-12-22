@@ -1,8 +1,8 @@
-# [How to Add `scikit-plots` to conda-forge Guidelines](#id8)[#](#how-to-add-scikit-plots-to-conda-forge-guidelines "Link to this heading")
+# [How to Add `scikit-plots` to conda-forge Guidelines](#id8)
 
-This guide provides a ****comprehensive, beginner-friendly walkthrough**** for adding `scikit-plots` to conda-forge, including best practices, important notes, and maintenance instructions.
+This guide provides a **comprehensive, beginner-friendly walkthrough** for adding `scikit-plots` to conda-forge, including best practices, important notes, and maintenance instructions.
 
-## [Prerequisites](#id9)[#](#prerequisites "Link to this heading")
+## [Prerequisites](#id9)
 
 Ensure you have:
 
@@ -15,7 +15,7 @@ Ensure you have:
 * Installed tools: `git`, `conda`, and `grayskull`.
 
 > **Important**
-> Your package must be available via ****a valid source distribution**** like GitHub, PyPI, or Anaconda.org before it can be added to conda-forge.
+> Your package must be available via **a valid source distribution** like GitHub, PyPI, or Anaconda.org before it can be added to conda-forge.
 But can be use direct `github repo`, read below more info.
 > **Hint**
 > Install `grayskull` easily:
@@ -32,11 +32,11 @@ pip install grayskull
 
 ```
 
-## [Choosing a Source Distribution](#id10)[#](#choosing-a-source-distribution "Link to this heading")
+## [Choosing a Source Distribution](#id10)
 
-When updating the recipe (`meta.yaml`), you must choose ****one**** of the valid source distribution types. Conda-forge supports four typical options:
+When updating the recipe (`meta.yaml`), you must choose **one** of the valid source distribution types. Conda-forge supports four typical options:
 
-1. ****GitHub archive (tagged release)****
+1. **GitHub archive (tagged release)**
 
    ```
    source:
@@ -47,7 +47,7 @@ When updating the recipe (`meta.yaml`), you must choose ****one**** of the valid
    > **Important**
    > * Ensure the tag exists on GitHub.
    * Use a specific release version to avoid build inconsistencies.
-2. ****PyPI source distribution****
+2. **PyPI source distribution**
 
    ```
    source:
@@ -57,7 +57,7 @@ When updating the recipe (`meta.yaml`), you must choose ****one**** of the valid
    ```
    > **Note**
    > This is the most common and preferred method when available on PyPI.
-3. ****Anaconda.org source (e.g., staging wheels)****
+3. **Anaconda.org source (e.g., staging wheels)**
 
    ```
    source:
@@ -67,7 +67,7 @@ When updating the recipe (`meta.yaml`), you must choose ****one**** of the valid
    ```
    > **Hint**
    > Replace `<channel>` with your actual Anaconda channel, such as `scikit-plots-wheels-staging-nightly`.
-4. ****Direct Git repository source****
+4. **Direct Git repository source**
 
    ```
    source:
@@ -76,25 +76,25 @@ When updating the recipe (`meta.yaml`), you must choose ****one**** of the valid
 
    ```
    > **Important**
-   > * Always use a ****tag**** or ****commit hash****, not `main` or `master`.
+   > * Always use a **tag** or **commit hash**, not `main` or `master`.
    * This method is less common and should only be used when source tarballs are not available.
 
 > **Hint**
 > Use `grayskull pypi scikit-plots` to auto-generate a `meta.yaml` based on your latest PyPI release, then modify the `source` field if needed.
 
-## [Publishing to PyPI](#id11)[#](#publishing-to-pypi "Link to this heading")
+## [Publishing to PyPI](#id11)
 
 If you use PyPI:
 
 Before proceeding, confirm that `scikit-plots` is correctly published on PyPI.
 
 > **Important**
-> ****Conda-forge**** builds the package ****from PyPI releases****, not from GitHub directly (unless you configure otherwise in your recipe).
+> **Conda-forge** builds the package **from PyPI releases**, not from GitHub directly (unless you configure otherwise in your recipe).
 > **Hint**
 > If you need help publishing, check out the official
 [PyPI packaging tutorial](https://packaging.python.org/en/latest/tutorials/packaging-projects/).
 
-## [Creating the Recipe with Grayskull](#id12)[#](#creating-the-recipe-with-grayskull "Link to this heading")
+## [Creating the Recipe with Grayskull](#id12)
 
 Use `grayskull` to generate the initial conda recipe:
 
@@ -106,7 +106,7 @@ grayskull pypi --strict-conda-forge scikit-plots
 This generates a `recipes/scikit-plots/` folder containing a `meta.yaml`.
 
 > **Note**
-> `grayskull` will automatically pull metadata from your PyPI release — ****but you must review it****.
+> `grayskull` will automatically pull metadata from your PyPI release — **but you must review it**.
 > **Hint**
 > After generation:
 - Check license information.
@@ -142,7 +142,7 @@ source:
 
 ```
 > **Note**
-> You ****must include**** the correct `sha256` checksum for the chosen source archive.
+> You **must include** the correct `sha256` checksum for the chosen source archive.
 To compute it:
 
 ```
@@ -154,7 +154,7 @@ openssl sha256 v0.4.0rc4.tar.gz
 
 ```
 
-## [Submitting to Staged-Recipes](#id13)[#](#submitting-to-staged-recipes "Link to this heading")
+## [Submitting to Staged-Recipes](#id13)
 
 1. Fork the [conda-forge/staged-recipes](https://github.com/conda-forge/staged-recipes) repository.
 2. Clone your fork locally:
@@ -190,12 +190,12 @@ openssl sha256 v0.4.0rc4.tar.gz
 > **Hint**
 > Your PR title should follow the format: `Add package: scikit-plots`.
 
-## [Post-Merge: Feedstock Creation](#id14)[#](#post-merge-feedstock-creation "Link to this heading")
+## [Post-Merge: Feedstock Creation](#id14)
 
 After your PR is merged:
 
 * A new feedstock repository will be created, for example: [scikit-plots-feedstock](https://github.com/conda-forge/scikit-plots-feedstock).
-* You will be added as a ****maintainer****.
+* You will be added as a **maintainer**.
 * CI (Continuous Integration) will build and upload the package across all platforms.
 
 > **Important**
@@ -204,19 +204,19 @@ Build errors may still appear even after the staged-recipes PR is merged.
 > **Hint**
 > Add the feedstock repo to your GitHub notifications (watch → participating) to stay informed!
 
-## [Maintaining the Package](#id15)[#](#maintaining-the-package "Link to this heading")
+## [Maintaining the Package](#id15)
 
 Future updates for `scikit-plots`:
 
 * Publish a new release to PyPI.
-* The ****conda-forge bot**** will open a PR automatically to update the feedstock recipe.
+* The **conda-forge bot** will open a PR automatically to update the feedstock recipe.
 
 > **Hint**
 > Regularly check your feedstock repository for pending bot PRs!
 
-## [Manual Updates](#id16)[#](#manual-updates "Link to this heading")
+## [Manual Updates](#id16)
 
-If the bot ****fails**** to update your package or if you need to make manual changes:
+If the bot **fails** to update your package or if you need to make manual changes:
 
 1. Fork and clone your feedstock repository:
 
@@ -238,9 +238,9 @@ If the bot ****fails**** to update your package or if you need to make manual ch
 5. Wait for CI builds to pass, then merge.
 
 > **Important**
-> Always ****let CI finish**** before merging. Merging broken recipes can cause major issues across conda-forge!
+> Always **let CI finish** before merging. Merging broken recipes can cause major issues across conda-forge!
 
-## [Congratulations 🎉](#id17)[#](#congratulations "Link to this heading")
+## [Congratulations 🎉](#id17)
 
 After the update PR is merged:
 
@@ -254,11 +254,11 @@ conda install -c conda-forge scikit-plots
 
 You are now officially maintaining a package on conda-forge!
 
-## [Quick Reference Summary](#id18)[#](#quick-reference-summary "Link to this heading")
+## [Quick Reference Summary](#id18)
 
 Follow these steps to successfully add and maintain `scikit-plots` on conda-forge.
 
-### Steps Overview[#](#steps-overview "Link to this heading")
+### Steps Overview
 
 1. [Choose source distribution](#choosing-a-source-distribution)
 2. [Publish to PyPI (if needed)](#publishing-to-pypi)

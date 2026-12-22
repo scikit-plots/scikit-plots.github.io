@@ -1,6 +1,6 @@
-# module\_python[#](#module-python "Link to this heading")
+# module\_python
 
-## Registry pattern[#](#registry-pattern "Link to this heading")
+## Registry pattern
 
 Simple in-module registry pattern.
 
@@ -30,7 +30,7 @@ def get(name: str) -> ModelSpec:
 
 ```
 
-## Module layout (Python)[#](#module-layout-python "Link to this heading")
+## Module layout (Python)
 
 Example of \_\_all\_\_ and a small class.
 
@@ -51,7 +51,7 @@ class Greeter:
 
 ```
 
-## Module: package build[#](#module-package-build "Link to this heading")
+## Module: package build
 
 Notes and example for build\_package\_from\_code.
 
@@ -75,7 +75,7 @@ res = build_package_from_code(pkg, package_name="myfast")
 
 ```
 
-## Dataclass Point (Python)[#](#dataclass-point-python "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""
@@ -94,7 +94,7 @@ def norm2(p: Point) -> float:
 
 ```
 
-## Dataclass Point (Python)[#](#id1 "Link to this heading")
+## Dataclass Point (Python)
 
 ```
 """Dataclass example."""

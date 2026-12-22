@@ -1,6 +1,6 @@
-# plot\_lift[#](#plot-lift "Link to this heading")
+# plot\_lift
 
-scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label=None**, **class\_index=1**, **title='Lift Curves'**, **title\_fontsize='large'**, **text\_fontsize='medium'**, **data=None**, **\*\*kwargs**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/decile/kds/_kds.py#L344)[#](#scikitplot.decile.kds.plot_lift "Link to this definition")
+scikitplot.decile.kds.plot\_lift(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Lift Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L344)
 :   Generate the Decile based cumulative Lift Plot from labels and probabilities.
 
     The lift curve is used to determine the effectiveness of a
@@ -9,64 +9,64 @@ scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label
     The implementation here works only for binary classification.
 
     Parameters:
-    :   ****y\_true****array-like of shape (n\_samples,)
+    :   **y\_true**array-like of shape (n\_samples,)
         :   Ground truth (correct) target values.
 
-        ****y\_score****array-like of shape (n\_samples,) or (n\_samples, n\_classes)
+        **y\_score**array-like of shape (n\_samples,) or (n\_samples, n\_classes)
         :   Predicted probabilities for each class or only target class probabilities.
             If 1D, it is treated as probabilities for the positive class in binary
             or multiclass classification with the `class_index`.
 
-        ****class\_index****int, optional, default=1
+        **class\_index**int, optional, default=1
         :   Index of the class of interest for multi-class classification. Ignored for
             binary classification.
 
-        ****title****str, default=’Lift Curves’
+        **title**str, default=’Lift Curves’
         :   Title of the plot.
 
-        ****title\_fontsize****str or int, optional, default=’large’
+        **title\_fontsize**str or int, optional, default=’large’
         :   Font size for the plot title.
 
-        ****text\_fontsize****str or int, optional, default=’medium’
+        **text\_fontsize**str or int, optional, default=’medium’
         :   Font size for the text in the plot.
 
-        ****\*\*kwargs****dict, optional
+        **\*\*kwargs**dict, optional
         :   Generic keyword arguments.
 
     Returns:
-    :   ****ax****matplotlib.axes.Axes
+    :   **ax**matplotlib.axes.Axes
         :   The axes with the plotted lift curves.
 
     Other Parameters:
-    :   ****ax****matplotlib.axes.Axes, optional, default=None
+    :   **ax**matplotlib.axes.Axes, optional, default=None
         :   The axis to plot the figure on. If None is passed in the current axes
             will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****fig****matplotlib.pyplot.figure, optional, default: None
+        **fig**matplotlib.pyplot.figure, optional, default: None
         :   The figure to plot the Visualizer on. If None is passed in the current
             plot will be used (or generated if required).
 
             Added in version 0.4.0.
 
-        ****figsize****tuple, optional, default=None
+        **figsize**tuple, optional, default=None
         :   Width, height in inches.
             Tuple denoting figure size of the plot e.g. (12, 5)
 
             Added in version 0.4.0.
 
-        ****nrows****int, optional, default=1
+        **nrows**int, optional, default=1
         :   Number of rows in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****ncols****int, optional, default=1
+        **ncols**int, optional, default=1
         :   Number of columns in the subplot grid.
 
             Added in version 0.4.0.
 
-        ****plot\_style****str, optional, default=None
+        **plot\_style**str, optional, default=None
         :   Check available styles with “plt.style.available”. Examples include:
             [‘ggplot’, ‘seaborn’, ‘bmh’, ‘classic’, ‘dark\_background’, ‘fivethirtyeight’,
             ‘grayscale’, ‘seaborn-bright’, ‘seaborn-colorblind’, ‘seaborn-dark’,
@@ -74,18 +74,18 @@ scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label
 
             Added in version 0.4.0.
 
-        ****show\_fig****bool, default=True
+        **show\_fig**bool, default=True
         :   Show the plot.
 
             Added in version 0.4.0.
 
-        ****save\_fig****bool, default=False
+        **save\_fig**bool, default=False
         :   Save the plot.
             Used by `save_plot_decorator`.
 
             Added in version 0.4.0.
 
-        ****save\_fig\_filename****str, optional, default=’’
+        **save\_fig\_filename**str, optional, default=’’
         :   Specify the path and filetype to save the plot.
             If nothing specified, the plot will be saved as png
             inside `result_images` under to the current working directory.
@@ -94,18 +94,18 @@ scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label
 
             Added in version 0.4.0.
 
-        ****overwrite****bool, optional, default=True
+        **overwrite**bool, optional, default=True
         :   If False and a file exists, auto-increments the filename to avoid overwriting.
 
             Added in version 0.4.0.
 
-        ****add\_timestamp****bool, optional, default=False
+        **add\_timestamp**bool, optional, default=False
         :   Whether to append a timestamp to the filename.
             Default is False.
 
             Added in version 0.4.0.
 
-        ****verbose****bool, optional
+        **verbose**bool, optional
         :   If True, enables verbose output with informative messages during execution.
             Useful for debugging or understanding internal operations such as backend selection,
             font loading, and file saving status. If False, runs silently unless errors occur.
@@ -133,13 +133,12 @@ scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label
     [`plot_ks_statistic`](scikitplot.decile.kds.plot_ks_statistic.html#scikitplot.decile.kds.plot_ks_statistic "scikitplot.decile.kds.plot_ks_statistic")
     :   Generates the Kolmogorov-Smirnov (KS) Statistic Plot from labels and probabilities.
 
-    References
+    **References**
 
     [1] [tensorbored/kds](https://github.com/tensorbored/kds/blob/master/kds/metrics.py#L382)
 
-    Examples
+    **Examples**
 
-    Try it in your browser!
     ```
     >>> from sklearn.datasets import load_iris as data_3_classes
     >>> from sklearn.model_selection import train_test_split
@@ -164,9 +163,8 @@ scikitplot.decile.kds.plot\_lift(**y\_true**, **y\_score**, **\***, **pos\_label
     ([`Source code`](../../_downloads/2f61f6a5e521b675821a85814fe552e3/scikitplot-decile-kds-plot_lift-1.py), [`png`](../../_downloads/0b56d4d8801af58edd402b969b062e78/scikitplot-decile-kds-plot_lift-1.png))
 
     ![Lift Curves](../../_images/scikitplot-decile-kds-plot_lift-1.png)
-    Go BackOpen In Tab
 
-## Gallery examples[#](#gallery-examples "Link to this heading")
+## Gallery examples
 
 ![](../../_images/sphx_glr_plot_lift_script_thumb.png)
 

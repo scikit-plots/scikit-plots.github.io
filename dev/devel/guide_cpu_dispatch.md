@@ -1,19 +1,19 @@
-# CPU Baseline and Run-time Dispatch (NumPy’s)[#](#cpu-baseline-and-run-time-dispatch-numpy-s "Link to this heading")
+# CPU Baseline and Run-time Dispatch (NumPy’s)
 
 scikit-plots builds its compiled extensions the way NumPy builds its own:
-one portable ****baseline****, plus faster copies of a few hot kernels for newer
-CPUs (****dispatch targets****), chosen once at import. This page is for
+one portable **baseline**, plus faster copies of a few hot kernels for newer
+CPUs (**dispatch targets**), chosen once at import. This page is for
 contributors and reviewers who touch `meson.build` files, C/C++/Cython
 extensions, the vendored NumPy code, or the wheel CI.
 
 > **Important**
-> The rule that everything below protects: ****a wheel must import on every
-CPU of its baseline.**** An instruction above the baseline in ordinary code
+> The rule that everything below protects: **a wheel must import on every
+CPU of its baseline.** An instruction above the baseline in ordinary code
 is not a slow path: it is `SIGILL` (`Illegal instruction`, the
 interpreter dies) on the users’ oldest machines, and nothing in a normal
 CI run shows it, because CI runners are new CPUs.
 
-## [The model](#id1)[#](#the-model "Link to this heading")
+## [The model](#id1)
 
 | Piece | Where, and what it does |
 | --- | --- |
@@ -24,7 +24,7 @@ CI run shows it, because CI runners are new CPUs.
 | Package-level check | `scikitplot._core._cpu` is imported first by `import scikitplot` (as `import numpy` imports its core first), so modules that do not run the check themselves are covered; they are listed with the reason in `scikitplot._core.CPU_CHECK_EXEMPT`. |
 | Report | Each checked module has `__cpu_baseline__`, `__cpu_dispatch__`, `__cpu_features__` and `__cpu_targets_info__`; `scikitplot.show_runtime()` prints them (modelled on `numpy.show_runtime()`). |
 
-## [Build options](#id2)[#](#build-options "Link to this heading")
+## [Build options](#id2)
 
 ```
 pip install .                                         # default: portable wheel
@@ -35,7 +35,7 @@ pip install . -Csetup-args=-Ddisable-optimization=true  # no CPU flags at all (d
 
 ```
 
-### [Compilers whose default is above the baseline](#id3)[#](#compilers-whose-default-is-above-the-baseline "Link to this heading")
+### [Compilers whose default is above the baseline](#id3)
 
 Some toolchains already target more than x86-64-v2 with no flag at all: GCC
 15 on Ubuntu 26.04 (GitHub’s `ubuntu-latest`) is configured
@@ -43,7 +43,7 @@ Some toolchains already target more than x86-64-v2 with no flag at all: GCC
 a source build compiles there uses AVX2 and FMA, whatever `cpu-baseline`
 asks for. `meson.options` sets `cpu-baseline-detect=enabled` (NumPy’s own
 option; NumPy’s default `auto` reacts only to a `-march` in
-`c_args`), so such a build ****declares**** what it really requires:
+`c_args`), so such a build **declares** what it really requires:
 
 ```
 CPU Optimization Options
@@ -80,7 +80,7 @@ machines (Docker layers, conda environments shared between hosts), and
 never add `-march=native` / `-mcpu=native` to a `meson.build`:
 `check_cpu_isa.py source` refuses it.
 
-## [Adding a dispatched kernel](#id4)[#](#adding-a-dispatched-kernel "Link to this heading")
+## [Adding a dispatched kernel](#id4)
 
 1. Write the kernel once in `<name>.dispatch.c` with `npyv_*` intrinsics,
    under `#if NPY_SIMD` with a scalar tail, and name each function with
@@ -99,7 +99,7 @@ never add `-march=native` / `-mcpu=native` to a `meson.build`:
 5. Test every target (see [Checks](#checks)) and measure (see [Performance](#performance)).
 
 > **Caution**
-> Write `*.dispatch.c` files in ****C****, not C++. NumPy’s `NPY_FINLINE` is
+> Write `*.dispatch.c` files in **C**, not C++. NumPy’s `NPY_FINLINE` is
 `static inline` in C but not `static` in C++, so the same helper
 compiled for four targets becomes four definitions of one weak symbol and
 the linker keeps an arbitrary one: an AVX-512 copy can end up in the
@@ -112,7 +112,7 @@ in the last bits, and between targets. Compare with a tolerance against
 a float64 reference, never with `==`; keep the summation order fixed
 so one target always gives the same bits.
 
-## [Adding a native module](#id5)[#](#adding-a-native-module "Link to this heading")
+## [Adding a native module](#id5)
 
 Every new C, C++ or Cython extension must run the CPU check at import:
 
@@ -128,13 +128,13 @@ not edit). `scikitplot/_core/tests/test_cpu.py` fails for a compiled
 module that is in neither place.
 
 > **Note**
-> `skplt_cpu_module_init` gives each module its ****own****
+> `skplt_cpu_module_init` gives each module its **own**
 `__cpu_targets_info__` dict. NumPy keeps one registry in its module
 state; a process-wide Python object would be shared between
 sub-interpreters, which pybind11 `per_interpreter_gil` modules must
 not do.
 
-## [Keeping in sync with NumPy](#id6)[#](#keeping-in-sync-with-numpy "Link to this heading")
+## [Keeping in sync with NumPy](#id6)
 
 Three folders come from one NumPy commit, `NUMPY_CPU_REF` in
 `tools/Makefile`:
@@ -170,7 +170,7 @@ longer applies, re-make the change on the new upstream file and
 regenerate the patch; never edit the vendored files without one, or the
 next `make cpu` drops the change and `vendor_check.py repro` fails.
 
-## [Checks](#id7)[#](#checks "Link to this heading")
+## [Checks](#id7)
 
 | Command | What it proves |
 | --- | --- |
@@ -188,7 +188,7 @@ next `make cpu` drops the change and `vendor_check.py repro` fails.
 fails before ours is reached. QEMU’s TCG has no AVX-512: `-cpu Haswell`
 tests `X86_V3`, the host tests `X86_V4`.
 
-## [Performance](#id8)[#](#performance "Link to this heading")
+## [Performance](#id8)
 
 `maintenances/cexternals/_annoy/_maintenance/tools/bench_kernels.py`
 builds a C harness against each target’s static library and times every
@@ -196,7 +196,7 @@ kernel (`--native-reference` adds the old `-march=native` build). Time
 kernels this way, not with Python-level loops: an end-to-end timing is
 dominated by Python and hides a 2x kernel change.
 
-## [CI and wheels](#id9)[#](#ci-and-wheels "Link to this heading")
+## [CI and wheels](#id9)
 
 > **Warning**
 > Wheel workflows run only when the latest commit message contains
@@ -230,7 +230,7 @@ silently keeps the first. Link each source once.
 `except ImportError` branch of `scikitplot/__init__.py`); keep new
 imports of compiled modules behind it.
 
-## [Review checklist](#id10)[#](#review-checklist "Link to this heading")
+## [Review checklist](#id10)
 
 For a change in this area, check that:
 

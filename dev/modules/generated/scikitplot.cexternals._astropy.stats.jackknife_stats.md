@@ -1,34 +1,34 @@
-# jackknife\_stats[#](#jackknife-stats "Link to this heading")
+# jackknife\_stats
 
-scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, **confidence\_level=0.95**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cexternals/_astropy/stats/jackknife.py#L65)[#](#scikitplot.cexternals._astropy.stats.jackknife_stats "Link to this definition")
+scikitplot.cexternals.\_astropy.stats.jackknife\_stats(*data*, *statistic*, *confidence\_level=0.95*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/jackknife.py#L65)
 :   Performs jackknife estimation on the basis of jackknife resamples.
 
     This function requires [SciPy](https://www.scipy.org/) to be installed.
 
     Parameters:
-    :   ****data****ndarray
+    :   **data**ndarray
         :   Original sample (1-D array).
 
-        ****statistic****function
+        **statistic**function
         :   Any function (or vector of functions) on the basis of the measured
             data, e.g, sample mean, sample variance, etc. The jackknife estimate of
             this statistic will be returned.
 
-        ****confidence\_level****float, optional
+        **confidence\_level**float, optional
         :   Confidence level for the confidence interval of the Jackknife estimate.
             Must be a real-valued number in (0,1). Default value is 0.95.
 
     Returns:
-    :   ****estimate****float or `~numpy.ndarray`
+    :   **estimate**float or `~numpy.ndarray`
         :   The i-th element is the bias-corrected “jackknifed” estimate.
 
-        ****bias****float or `~numpy.ndarray`
+        **bias**float or `~numpy.ndarray`
         :   The i-th element is the jackknife bias.
 
-        ****std\_err****float or `~numpy.ndarray`
+        **std\_err**float or `~numpy.ndarray`
         :   The i-th element is the jackknife standard error.
 
-        ****conf\_interval****ndarray
+        **conf\_interval**ndarray
         :   If `statistic` is single-valued, the first and second elements are
             the lower and upper bounds, respectively. If `statistic` is
             vector-valued, each column corresponds to the confidence interval for
@@ -36,16 +36,14 @@ scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, 
             lower and upper bounds, respectively.
 
     Parameters:
-    :   * ****data**** (**NDArray**)
-        * ****statistic**** (**Callable**)
-        * ****confidence\_level**** ([**float**](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
+    :   * **data** (*NDArray*)
+        * **statistic** (*Callable*)
+        * **confidence\_level** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
     Return type:
     :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray, NDArray]
 
-    Examples
-
-    Try it in your browser!
+    **Examples**
 
     1. Obtain Jackknife resamples:
 
@@ -108,5 +106,3 @@ scikitplot.cexternals.\_astropy.stats.jackknife\_stats(**data**, **statistic**, 
     ```
 
     IMPORTANT: Note that confidence intervals are given as columns
-
-    Go BackOpen In Tab

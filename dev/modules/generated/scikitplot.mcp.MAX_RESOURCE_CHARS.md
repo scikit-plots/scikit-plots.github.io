@@ -1,6 +1,6 @@
-# MAX\_RESOURCE\_CHARS[#](#max-resource-chars "Link to this heading")
+# MAX\_RESOURCE\_CHARS
 
-scikitplot.mcp.MAX\_RESOURCE\_CHARS = 5000[#](#scikitplot.mcp.MAX_RESOURCE_CHARS "Link to this definition")
+scikitplot.mcp.MAX\_RESOURCE\_CHARS = 5000
 :   int([x]) -> integer
     int(x, base=10) -> integer
 

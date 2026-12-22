@@ -2,16 +2,16 @@
 > [Go to the end](#sphx-glr-download-auto-examples-lean-plot-lean-audit-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Audit an AI-Assisted Formal Proof with LeanIndex[#](#audit-an-ai-assisted-formal-proof-with-leanindex "Link to this heading")
+# Audit an AI-Assisted Formal Proof with LeanIndex
 
 A formal proof that Lean accepts can still prove less than it seems to.
 When a model writes much of a development, a reviewer has to check what
-the theorem **says** as carefully as whether it is proved. This example
+the theorem *says* as carefully as whether it is proved. This example
 builds a small project with the gaps a reviewer looks for and shows the
 report that exposes each one:
 
 1. a headline theorem whose statement unfolds to a predicate that says
-   nothing (a **vacuous** predicate);
+   nothing (a *vacuous* predicate);
 2. `sorry` hidden behind notation (`bad_setᶜ`);
 3. an axiom and `native_decide` among the dependencies;
 4. text Lean would refuse to read;
@@ -62,7 +62,7 @@ def checks(report):
 
 ```
 
-## The project under review[#](#the-project-under-review "Link to this heading")
+## The project under review
 
 Four files. `Defs` holds what the claims mean, `Sets` a set built
 with `sorry`, `Fast` a lemma that rests on an axiom and on
@@ -101,7 +101,7 @@ index = LeanIndex.from_folder(audit)
 
 ```
 
-## 1. Read what the statement means[#](#read-what-the-statement-means "Link to this heading")
+## 1. Read what the statement means
 
 `grand_claim` reads like a strong result, and Lean accepts its proof.
 But it unfolds to `Remarkable`, whose body is `True`: the theorem says
@@ -141,7 +141,7 @@ Remarkable at Audit/Defs.lean:1 - its body is the constant proposition `True`
 
 ```
 
-## 2. Follow the proof to every flag[#](#follow-the-proof-to-every-flag "Link to this heading")
+## 2. Follow the proof to every flag
 
 `covers_all` names `bad_set` only through the complement notation
 `ᶜ`. Identifiers are read with Lean’s own characters, so `bad_setᶜ`
@@ -160,7 +160,7 @@ lexical red flags: named_dependencies
 
 ```
 
-## 3. Assumptions and shortcuts[#](#assumptions-and-shortcuts "Link to this heading")
+## 3. Assumptions and shortcuts
 
 An axiom is an assumption the kernel accepts without proof;
 `native_decide` trusts compiled code instead of the kernel. Both are
@@ -178,7 +178,7 @@ uses_axiom -> ['axiom'] | lexical red flags: named_dependencies
 
 ```
 
-## 4. Text Lean would refuse[#](#text-lean-would-refuse "Link to this heading")
+## 4. Text Lean would refuse
 
 A file with an `end` that names the wrong scope does not build, and the
 names after it may be placed in the wrong namespace. The summary lists
@@ -209,7 +209,7 @@ source_text: review
 
 ```
 
-## 5. The same checks in continuous integration[#](#the-same-checks-in-continuous-integration "Link to this heading")
+## 5. The same checks in continuous integration
 
 `python -m scikitplot.lean FOLDER --target NAME --fail-on FLAG` exits 1
 when a flag is found, 0 when none is, and 2 when the target is not one
@@ -236,7 +236,7 @@ for argv in (
 
 ```
 
-## 6. What only the kernel settles[#](#what-only-the-kernel-settles "Link to this heading")
+## 6. What only the kernel settles
 
 A report without red flags says the text shows none of these gaps; it
 does not say the proof holds. Each dossier ends with the steps that do.
@@ -255,9 +255,9 @@ for step in index.dossier("honest_claim")["kernel_steps"]:
 
 Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: text](../../_tags/plot-type-text.html) [level: beginner](../../_tags/level-beginner.html) [purpose: showcase](../../_tags/purpose-showcase.html)
 
-****Total running time of the script:**** (0 minutes 0.034 seconds)
+**Total running time of the script:** (0 minutes 0.034 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo26.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_audit_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo26.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_audit_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo13.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/lean/plot_lean_audit_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo13.svg)](../../lite/lab/index.html?path=auto_examples/lean/plot_lean_audit_script.ipynb)
 
 [`Download Jupyter notebook: plot_lean_audit_script.ipynb`](../../_downloads/4fd04d4e771e093bb78c71cc4685ea41/plot_lean_audit_script.ipynb)
 
@@ -265,7 +265,7 @@ Tags: [model-workflow: lean](../../_tags/model-workflow-lean.html) [plot-type: t
 
 [`Download zipped: plot_lean_audit_script.zip`](../../_downloads/bc47482c4bf9ce233d866f3a438da5a2/plot_lean_audit_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_lean_index_script_thumb.png)
 

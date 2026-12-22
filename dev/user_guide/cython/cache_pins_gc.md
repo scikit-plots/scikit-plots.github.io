@@ -1,4 +1,4 @@
-# Cache, pins, and garbage collection[#](#cache-pins-and-garbage-collection "Link to this heading")
+# Cache, pins, and garbage collection
 
 The cache stores executable native artifacts and metadata. It is an operational
 asset, not merely disposable bytecode.

@@ -2,7 +2,7 @@
 > [Go to the end](#sphx-glr-download-auto-examples-rank-bm25-plot-rank-bm25-sparse-dense-script-py)
 to download the full example code or to run this example in your browser via JupyterLite or Binder.
 
-# Sparse Retrieval and Dense BM25 Diagnostics[#](#sparse-retrieval-and-dense-bm25-diagnostics "Link to this heading")
+# Sparse Retrieval and Dense BM25 Diagnostics
 
 Rank-BM25 exposes two deliberately different views of the same query.
 [`BM25.get_top_ids`](../../modules/generated/scikitplot.rank_bm25.BM25.html#scikitplot.rank_bm25.BM25.get_top_ids "scikitplot.rank_bm25.BM25.get_top_ids") is the retrieval path: it scores documents that contain
@@ -24,7 +24,7 @@ from scikitplot.rank_bm25 import BM25Okapi
 
 ```
 
-## 1. Build a corpus with an obvious candidate set[#](#build-a-corpus-with-an-obvious-candidate-set "Link to this heading")
+## 1. Build a corpus with an obvious candidate set
 
 Only three rows contain `retrieval`; the filler rows make the difference
 between candidate count and corpus size visible without creating a large
@@ -55,7 +55,7 @@ candidate count: 3
 
 ```
 
-## 2. Sparse retrieval returns only matching rows[#](#sparse-retrieval-returns-only-matching-rows "Link to this heading")
+## 2. Sparse retrieval returns only matching rows
 
 ```
 hits = index.get_top_ids(query, n=10)
@@ -69,7 +69,7 @@ sparse hits: ['doc-01', 'doc-02', 'doc-00']
 
 ```
 
-## 3. Dense diagnostics preserve row alignment[#](#dense-diagnostics-preserve-row-alignment "Link to this heading")
+## 3. Dense diagnostics preserve row alignment
 
 `get_scores` is useful for evaluation code that wants a score aligned with
 every input row. It intentionally has different output cardinality from the
@@ -92,7 +92,7 @@ nonzero positions: [0, 1, 2]
 
 ```
 
-## 4. The two views agree on scores for actual candidates[#](#the-two-views-agree-on-scores-for-actual-candidates "Link to this heading")
+## 4. The two views agree on scores for actual candidates
 
 ```
 sparse_by_id = dict(hits)
@@ -113,9 +113,9 @@ use `get_scores`.
 
 Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [plot-type: text](../../_tags/plot-type-text.html) [level: intermediate](../../_tags/level-intermediate.html) [purpose: explain](../../_tags/purpose-explain.html)
 
-****Total running time of the script:**** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
-[![Launch binder](../../_images/binder_badge_logo21.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_sparse_dense_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo21.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_sparse_dense_script.ipynb)
+[![Launch binder](../../_images/binder_badge_logo22.svg)](https://mybinder.org/v2/gh/scikit-plots/scikit-plots/main?urlpath=lab/tree/notebooks/auto_examples/rank_bm25/plot_rank_bm25_sparse_dense_script.ipynb)[![Launch JupyterLite](../../_images/jupyterlite_badge_logo22.svg)](../../lite/lab/index.html?path=auto_examples/rank_bm25/plot_rank_bm25_sparse_dense_script.ipynb)
 
 [`Download Jupyter notebook: plot_rank_bm25_sparse_dense_script.ipynb`](../../_downloads/9a455b5178b2c8c2f189b8a93b9a57de/plot_rank_bm25_sparse_dense_script.ipynb)
 
@@ -123,7 +123,7 @@ Tags: [model-workflow: retrieval](../../_tags/model-workflow-retrieval.html) [pl
 
 [`Download zipped: plot_rank_bm25_sparse_dense_script.zip`](../../_downloads/89a65b2633699c8c1a4a7d765de2b2fa/plot_rank_bm25_sparse_dense_script.zip)
 
-Related examples
+**Related examples**
 
 ![](../../_images/sphx_glr_plot_rank_bm25_quickstart_script_thumb.png)
 

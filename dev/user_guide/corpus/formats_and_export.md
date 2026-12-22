@@ -1,4 +1,4 @@
-# Formats, structured evidence, and export[#](#formats-structured-evidence-and-export "Link to this heading")
+# Formats, structured evidence, and export
 
 Readers normalize heterogeneous sources into [`CorpusDocument`](../../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") rather
 than making exporters understand every original file format.
@@ -7,7 +7,7 @@ Important provenance fields include the source path/URI, chunk identity,
 section/type metadata and reader-specific metadata such as timecodes or archive
 member paths.
 
-## Document identity[#](#document-identity "Link to this heading")
+## Document identity
 
 Every durable identity is a full SHA-256 digest of 64 lowercase hex characters:
 `doc_id`, `content_hash`, the [`EmbeddingManifest`](../../modules/generated/scikitplot.corpus.EmbeddingManifest.html#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus.EmbeddingManifest") fingerprint and
@@ -54,7 +54,7 @@ exports, `PipelineGuard` checkpoints, embedding manifests and index
 artifacts. Each is refused with [`IncompatibleSchemaError`](../../modules/generated/scikitplot.corpus.IncompatibleSchemaError.html#scikitplot.corpus.IncompatibleSchemaError "scikitplot.corpus.IncompatibleSchemaError") or a “rebuild”
 message, never read as empty or as current: rebuild it with this version.
 
-## Archives[#](#archives "Link to this heading")
+## Archives
 
 Archive extraction is bounded by file-count and total-size limits. Extracted
 members are routed through the same builder reader seam as normal files. A
@@ -62,7 +62,7 @@ format-specific reader may be tried first for archive extensions that have a
 dedicated meaning; generic extraction is a deliberate fallback, not a silent
 replacement.
 
-## Export and adapters[#](#export-and-adapters "Link to this heading")
+## Export and adapters
 
 Use the export/adapters layer after canonical document creation rather than
 re-parsing source files. Existing adapters cover downstream formats such as
@@ -71,7 +71,7 @@ LangChain/LangGraph/MCP and data exports.
 When adding a new reader or exporter, keep source decoding and destination
 serialization separate so a new output format cannot alter ingestion semantics.
 
-## Export and load back[#](#export-and-load-back "Link to this heading")
+## Export and load back
 
 [`export_documents`](../../modules/generated/scikitplot.corpus.export_documents.html#scikitplot.corpus.export_documents "scikitplot.corpus.export_documents") writes a document list in one [`ExportFormat`](../../modules/generated/scikitplot.corpus.ExportFormat.html#scikitplot.corpus.ExportFormat "scikitplot.corpus.ExportFormat").
 [`load_documents`](../../modules/generated/scikitplot.corpus.load_documents.html#scikitplot.corpus.load_documents "scikitplot.corpus.load_documents") reads it back. Only some formats keep every field, and
@@ -91,21 +91,21 @@ only some are safe to load:
 
 The four text formats share one contract with the evaluation reports:
 
-* ****Strict JSON.**** `NaN` is written as `null`, because JSON has no
+* **Strict JSON.** `NaN` is written as `null`, because JSON has no
   `NaN`, and an infinity is refused.
-* ****Escaped line breaks.**** The characters U+0085, U+2028 and U+2029 are
+* **Escaped line breaks.** The characters U+0085, U+2028 and U+2029 are
   written escaped, so a line-splitting reader never breaks a JSON Lines
   record in two.
-* ****No YAML aliases.**** A YAML file that uses them is refused on load.
-* ****TOML.**** TOML has no top-level array, so a TOML export keeps the
+* **No YAML aliases.** A YAML file that uses them is refused on load.
+* **TOML.** TOML has no top-level array, so a TOML export keeps the
   documents under the key `documents`.
-* ****Exact embeddings.**** Each embedding is stored as a list of numbers with
+* **Exact embeddings.** Each embedding is stored as a list of numbers with
   its `embedding_dtype`, so it comes back with the same values and dtype,
   `NaN` included. Only one-dimensional `float16`, `float32` and
   `float64` arrays can be written this way; an integer, boolean, complex
   or 2-D array is refused, naming the document. A plain Python list counts
   as `float64`.
-* ****Checked records.**** Every record is checked field by field on load. A
+* **Checked records.** Every record is checked field by field on load. A
   wrong type (`chunk_index: "7"`), an unknown key, an unquoted YAML or
   TOML date where a string belongs, or an embedding value that overflows its
   dtype is refused, and the error names the file and the record. A file
@@ -138,12 +138,12 @@ the document. Tuples come back as lists.
 
 Each format has limits of its own:
 
-* ****JSON.**** A `NaN` in metadata reads back as `None`. A `NaN` in
+* **JSON.** A `NaN` in metadata reads back as `None`. A `NaN` in
   any other field (`bbox`, a timecode) is refused, because it would not
   come back.
-* ****TOML.**** `None` inside metadata or inside a list is refused, because
+* **TOML.** `None` inside metadata or inside a list is refused, because
   TOML would silently drop it.
-* ****JSON and TOML.**** A string with a lone surrogate is refused, because
+* **JSON and TOML.** A string with a lone surrogate is refused, because
   these formats cannot encode it. YAML keeps it.
 
 Loading a CSV, Parquet, NumPy or HuggingFace export raises

@@ -1,25 +1,25 @@
-# BlockedError[#](#blockederror "Link to this heading")
+# BlockedError
 
-exception scikitplot.cleanprompt.BlockedError(**message**, **kinds**)[[source]](https://github.com/scikit-plots/scikit-plots/blob/a49dcf89/scikitplot/cleanprompt/_exceptions.py#L194)[#](#scikitplot.cleanprompt.BlockedError "Link to this definition")
+exception scikitplot.cleanprompt.BlockedError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L194)
 :   The text holds a value of a kind whose action is `block`; nothing was returned.
 
     Parameters:
-    :   ****message****str
+    :   **message**str
         :   Human-readable description. Names kinds and counts, never a value.
 
-        ****kinds****dict of str to int
+        **kinds**dict of str to int
         :   Each blocked kind and how many values of it the text holds.
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kinds**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kinds** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]*)
 
     Return type:
     :   None
 
-    Notes
+    **Notes**
 
-    ****User notes.**** Raised before any output exists, so a blocked document is
+    **User notes.** Raised before any output exists, so a blocked document is
     never partly written: `batch` reports the file as refused and continues.
     Remove the value, or change the kind’s action (`--action KIND=tokenize`).
 
@@ -27,8 +27,8 @@ exception scikitplot.cleanprompt.BlockedError(**message**, **kinds**)[[source]](
     :   Unrecognized objtype: `exception`
 
     Parameters:
-    :   * ****message**** ([**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
-        * ****kinds**** ([**dict**](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")**[**[**str**](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")**,** [**int**](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")**]**)
+    :   * **message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
+        * **kinds** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]*)
 
     Return type:
     :   None
