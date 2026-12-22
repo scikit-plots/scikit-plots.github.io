@@ -1,6 +1,6 @@
 # validate\_hierarchy
 
-scikitplot.corpus.validate\_hierarchy(*documents*, *\**, *max\_depth=64*, *require\_parent\_present=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_hierarchy.py#L121)
+scikitplot.corpus.validate\_hierarchy(*documents*, *\**, *max\_depth=64*, *require\_parent\_present=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_hierarchy.py#L121)
 :   Check referential integrity, cycles and depth of the hierarchy.
 
     Parameters:

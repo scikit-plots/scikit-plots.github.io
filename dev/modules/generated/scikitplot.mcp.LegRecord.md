@@ -1,6 +1,6 @@
 # LegRecord
 
-class scikitplot.mcp.LegRecord(*leg*, *status*, *hit\_count=0*, *error=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L77)
+class scikitplot.mcp.LegRecord(*leg*, *status*, *hit\_count=0*, *error=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L77)
 :   How one retrieval leg fared.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.mcp.LegRecord(*leg*, *status*, *hit\_count=0*, *error=None*)[[s
     [`scikitplot.corpus.LegOutcome`](scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus.LegOutcome"): an unexplained degradation is as
     unhelpful as no degradation signal at all.
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L130)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L130)
     :   Return a JSON-safe mapping describing this leg.
 
         Returns:

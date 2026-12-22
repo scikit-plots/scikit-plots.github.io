@@ -1,6 +1,6 @@
 # GateResult
 
-class scikitplot.agent.GateResult(*gate*, *passed*, *error=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L237)
+class scikitplot.agent.GateResult(*gate*, *passed*, *error=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L237)
 :   One gate’s answer for one action.
 
     Parameters:
@@ -10,11 +10,11 @@ class scikitplot.agent.GateResult(*gate*, *passed*, *error=None*)[[source]](http
 
     error: [AgentError](scikitplot.agent.AgentError.html#scikitplot.agent.AgentError "scikitplot.agent._errors.AgentError") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    gate: [GateKind](scikitplot.agent.GateKind.html#scikitplot.agent.GateKind "scikitplot.agent._policy.GateKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L237)
+    gate: [GateKind](scikitplot.agent.GateKind.html#scikitplot.agent.GateKind "scikitplot.agent._policy.GateKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L237)
 
-    passed: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L237)
+    passed: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L237)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L245)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L245)
     :   Return a JSON-compatible mapping.
 
         Return type:

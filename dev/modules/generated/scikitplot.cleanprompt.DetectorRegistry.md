@@ -1,6 +1,6 @@
 # DetectorRegistry
 
-class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L487)
+class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L487)
 :   An ordered, immutable-by-convention collection of detectors.
 
     Parameters:
@@ -22,7 +22,7 @@ class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https:
     the detector name as its final, deterministic tie-break — two detectors
     sharing a name would make the outcome depend on insertion order.
 
-    add(*detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L517)
+    add(*detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L517)
     :   Append a detector.
 
         Parameters:
@@ -43,7 +43,7 @@ class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https:
         Return type:
         :   [*DetectorRegistry*](#scikitplot.cleanprompt.DetectorRegistry "scikitplot.cleanprompt._detectors.DetectorRegistry")
 
-    detect\_all(*text*, *policy*, *detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L571)
+    detect\_all(*text*, *policy*, *detectors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L571)
     :   Run detectors and collect every span.
 
         Parameters:
@@ -82,7 +82,7 @@ class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https:
         afterwards, so a pathological detector cannot exhaust memory before the
         bound is noticed.
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L543)
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L543)
     :   Return every kind this registry can produce.
 
         Returns:
@@ -92,7 +92,7 @@ class scikitplot.cleanprompt.DetectorRegistry(*detectors=None*)[[source]](https:
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    select(*kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L554)
+    select(*kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L554)
     :   Return the detectors whose kind is in `kinds`.
 
         Parameters:

@@ -1,6 +1,6 @@
 # pybind11\_only\_prereqs
 
-scikitplot.cython.pybind11\_only\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L623)
+scikitplot.cython.pybind11\_only\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L623)
 :   Check prerequisites pybind11 only.
 
     Only pybind11 is required. Cython and setuptools are NOT required

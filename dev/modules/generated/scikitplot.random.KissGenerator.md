@@ -1,6 +1,6 @@
 # KissGenerator
 
-class scikitplot.random.KissGenerator(*bit\_generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
+class scikitplot.random.KissGenerator(*bit\_generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/random/__init__.py#L)
 :   High-level random number generator using KISS algorithm.
 
     Provides NumPy-compatible interface for common distributions

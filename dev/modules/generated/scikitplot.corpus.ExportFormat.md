@@ -1,6 +1,6 @@
 # ExportFormat
 
-class scikitplot.corpus.ExportFormat(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L451)
+class scikitplot.corpus.ExportFormat(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L451)
 :   Supported serialisation targets for a completed corpus.
 
     **Notes**
@@ -17,49 +17,49 @@ class scikitplot.corpus.ExportFormat(*\*values*)[[source]](https://github.com/sc
 
     ```
 
-    CSV = 'csv'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CSV = 'csv'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Comma-separated values; metadata flattened into columns, no embeddings. Not loadable back.
 
-    HUGGINGFACE = 'huggingface'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    HUGGINGFACE = 'huggingface'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   HuggingFace `datasets` dataset saved to a directory (needs `datasets`).
 
-    JOBLIB = 'joblib'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    JOBLIB = 'joblib'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   joblib dump; loadable back only with `trusted=True` (it can run code).
 
-    JSON = 'json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    JSON = 'json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   one array of document objects. Loadable back.
 
         Type:
         :   Strict JSON (RFC 8259)
 
-    JSONL = 'jsonl'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    JSONL = 'jsonl'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   one document object per line. Loadable back.
 
         Type:
         :   JSON Lines
 
-    MLFLOW = 'mlflow'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    MLFLOW = 'mlflow'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   JSON Lines logged as an artifact of the active MLflow run (needs `mlflow`).
 
-    NUMPY = 'numpy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    NUMPY = 'numpy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   `numpy.save` of the embedding matrix (`.npy`); embeddings only.
 
-    PANDAS = 'pandas'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PANDAS = 'pandas'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   CSV written through `pandas`; no embeddings. Not loadable back.
 
-    PARQUET = 'parquet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PARQUET = 'parquet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Apache Parquet via `pandas` (`pyarrow` or `fastparquet`); no embeddings. Not loadable back.
 
-    PICKLE = 'pickle'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PICKLE = 'pickle'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Python pickle; loadable back only with `trusted=True` (it can run code).
 
-    POLARS = 'polars'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    POLARS = 'polars'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Apache Parquet written through `polars`; no embeddings. Not loadable back.
 
-    TOML = 'toml'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TOML = 'toml'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   TOML table `documents` holding an array of document tables (needs `tomli-w`). Loadable back.
 
-    YAML = 'yaml'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    YAML = 'yaml'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   YAML sequence of document mappings (needs PyYAML). Loadable back.
 
     capitalize(*/*)

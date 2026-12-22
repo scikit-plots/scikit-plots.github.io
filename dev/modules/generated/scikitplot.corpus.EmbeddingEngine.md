@@ -1,6 +1,6 @@
 # EmbeddingEngine
 
-class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mpnet-base-v2'*, *backend='sentence\_transformers'*, *custom\_fn=None*, *cache\_dir=None*, *enable\_cache=True*, *batch\_size=64*, *normalize=True*, *dtype=<class 'numpy.float32'>*, *show\_progress\_bar=False*, *device=None*, *model\_revision=''*, *custom\_fn\_id=None*, *cache\_policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L508)
+class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mpnet-base-v2'*, *backend='sentence\_transformers'*, *custom\_fn=None*, *cache\_dir=None*, *enable\_cache=True*, *batch\_size=64*, *normalize=True*, *dtype=<class 'numpy.float32'>*, *show\_progress\_bar=False*, *device=None*, *model\_revision=''*, *custom\_fn\_id=None*, *cache\_policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L508)
 :   Multi-backend sentence embedding engine with SHA-256 file caching.
 
     Produces a 2-D `float32` numpy array of shape `(n_texts, dim)`
@@ -199,10 +199,10 @@ class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mp
 
     device: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    dtype[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../numpy/__init__.py#L)
+    dtype[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../numpy/__init__.py#L)
     :   alias of `float32`
 
-    embed(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L758)
+    embed(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L758)
     :   Compute embeddings for `texts` without caching.
 
         Parameters:
@@ -240,7 +240,7 @@ class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mp
 
         ```
 
-    embed\_cached(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L879)
+    embed\_cached(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L879)
     :   Compute embeddings through the disk cache, and say what happened.
 
         Parameters:
@@ -294,7 +294,7 @@ class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mp
 
         ```
 
-    embed\_documents(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L984)
+    embed\_documents(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L984)
     :   Embed a list of `CorpusDocument`
         instances in-place (sets `doc.embedding` on each).
 
@@ -337,7 +337,7 @@ class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mp
 
         ```
 
-    embed\_with\_cache(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L831)
+    embed\_with\_cache(*texts*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L831)
     :   Compute embeddings through the content-addressed disk cache.
 
         Parameters:
@@ -386,7 +386,7 @@ class scikitplot.corpus.EmbeddingEngine(*model\_name='paraphrase-multilingual-mp
 
         ```
 
-    embedding\_manifest(*dimension*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_embedding.py#L1036)
+    embedding\_manifest(*dimension*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_embedding.py#L1036)
     :   Describe the vectors this engine produces.
 
         Parameters:

@@ -1,6 +1,6 @@
 # akaike\_info\_criterion\_lsq
 
-scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L327)
+scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/info_theory.py#L327)
 :   Computes the Akaike Information Criterion assuming that the observations
     are Gaussian distributed.
 

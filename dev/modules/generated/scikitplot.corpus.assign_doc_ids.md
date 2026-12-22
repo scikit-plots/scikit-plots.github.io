@@ -1,6 +1,6 @@
 # assign\_doc\_ids
 
-scikitplot.corpus.assign\_doc\_ids(*documents*, *scheme=DocIdScheme.SHA256*, *\**, *generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L479)
+scikitplot.corpus.assign\_doc\_ids(*documents*, *scheme=DocIdScheme.SHA256*, *\**, *generator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L479)
 :   Return `documents` named by `scheme`, with parent links kept intact.
 
     Parameters:

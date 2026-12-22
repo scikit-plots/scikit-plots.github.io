@@ -1,6 +1,6 @@
 # ArabicMorphologicalStrategy
 
-class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L409)
+class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L409)
 :   Arabic and Hebrew morphological segmentation strategy.
 
     Primary: camel-tools (`pip install camel-tools`) for Arabic.
@@ -19,7 +19,7 @@ class scikitplot.corpus.ArabicMorphologicalStrategy[[source]](https://github.com
     covers Ottoman Turkish. Load is deferred to first [`segment`](#scikitplot.corpus.ArabicMorphologicalStrategy.segment "scikitplot.corpus.ArabicMorphologicalStrategy.segment")
     call to keep `__init__` fast.
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L450)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L450)
     :   Segment Arabic/Hebrew *span* morphologically.
 
         Parameters:

@@ -1,6 +1,6 @@
 # LeanIndex
 
-class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_scope\_depth=256*, *max\_file\_bytes=52428800*, *suffix='unique'*, *visibility='imports'*, *source\_root=None*, *graph='python'*, *workers=1*, *keep\_shapes=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L604)
+class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_scope\_depth=256*, *max\_file\_bytes=52428800*, *suffix='unique'*, *visibility='imports'*, *source\_root=None*, *graph='python'*, *workers=1*, *keep\_shapes=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L604)
 :   Declarations of a Lean project, their audit flags and the names they use.
 
     Build one with [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") (or [`add_file`](#scikitplot.lean.LeanIndex.add_file "scikitplot.lean.LeanIndex.add_file") per file), then
@@ -148,7 +148,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
 
     ```
 
-    add\_chunks(*chunks*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1499)
+    add\_chunks(*chunks*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L1499)
     :   Index the chunks [`LeanReader`](scikitplot.corpus.LeanReader.html#scikitplot.corpus.LeanReader "scikitplot.corpus.LeanReader") made of one file.
 
         Parameters:
@@ -177,7 +177,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         part. The chunks’ `source_problems` are the file’s. Without a file
         on disk, reports give locations but no text.
 
-    add\_file(*path*, *\**, *label=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1310)
+    add\_file(*path*, *\**, *label=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L1310)
     :   Index one `.lean` file.
 
         Parameters:
@@ -201,7 +201,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         `max_scope_depth`, is listed in the summary as skipped, with the
         reason, and indexing goes on.
 
-    add\_folder(*folder*, *\**, *name*, *include\_hidden=False*, *learn\_commands=True*, *source\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L968)
+    add\_folder(*folder*, *\**, *name*, *include\_hidden=False*, *learn\_commands=True*, *source\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L968)
     :   Add a project’s files as a layer over what the index holds.
 
         Load a dependency’s saved index once (mathlib, say), then add each
@@ -257,7 +257,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         refuse to build them together. Files are read with the index’s
         `workers`.
 
-    commands(*layer=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1417)
+    commands(*layer=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L1417)
     :   Return the command keywords the files of one layer are read with.
 
         Parameters:
@@ -293,7 +293,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         reads it: chunks read so give [`add_chunks`](#scikitplot.lean.LeanIndex.add_chunks "scikitplot.lean.LeanIndex.add_chunks") the index
         [`add_file`](#scikitplot.lean.LeanIndex.add_file "scikitplot.lean.LeanIndex.add_file") gives.
 
-    discover(*\**, *top=50*, *min\_instances=2*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3001)
+    discover(*\**, *top=50*, *min\_instances=2*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3001)
     :   Return the candidates a development implies: rules, patterns, claims, anomalies.
 
         Parameters:
@@ -374,7 +374,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         except to quote the statements of the items it lists; a file gone
         since indexing leaves its items listed without a quote.
 
-    dossier(*target*, *\**, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2635)
+    dossier(*target*, *\**, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L2635)
     :   Gather the evidence on one declaration: its statement, its dependencies, its risks.
 
         Parameters:
@@ -404,7 +404,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    export(*folder*, *\**, *targets=()*, *top=50*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3164)
+    export(*folder*, *\**, *targets=()*, *top=50*, *patterns=True*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3164)
     :   Write helper documents on the project, for people, models and corpora.
 
         Parameters:
@@ -457,7 +457,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         > **See also**
         > [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"), [`dossier`](#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier"), [`summary`](#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary")
 
-    find(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2451)
+    find(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L2451)
     :   Return the declarations named *name*, or whose name ends with `.name`.
 
         Parameters:
@@ -474,7 +474,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    classmethod from\_folder(*folder*, *\**, *include\_hidden=False*, *learn\_commands=True*, *workers=1*, *\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L904)
+    classmethod from\_folder(*folder*, *\**, *include\_hidden=False*, *learn\_commands=True*, *workers=1*, *\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L904)
     :   Index every `.lean` file under *folder*, in sorted order.
 
         Parameters:
@@ -524,7 +524,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         Return type:
         :   [*LeanIndex*](#scikitplot.lean.LeanIndex "scikitplot.lean._index.LeanIndex")
 
-    learn\_commands(*defined*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1351)
+    learn\_commands(*defined*, *\**, *label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L1351)
     :   Learn the commands one file defines, as [`from_folder`](#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") learns them.
 
         Parameters:
@@ -565,7 +565,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         first layer’s (its definitions win over a higher layer’s); files
         already added were read without them.
 
-    classmethod load(*path*, *\**, *root=None*, *graph='python'*, *workers=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3272)
+    classmethod load(*path*, *\**, *root=None*, *graph='python'*, *workers=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3272)
     :   Read an index written by [`save`](#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save").
 
         Parameters:
@@ -613,7 +613,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         > [`save`](#scikitplot.lean.LeanIndex.save "scikitplot.lean.LeanIndex.save")
         :   Write a snapshot.
 
-    near\_duplicates(*\**, *threshold=0.8*, *layer=None*, *against=None*, *min\_pairs=4*, *top=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3088)
+    near\_duplicates(*\**, *threshold=0.8*, *layer=None*, *against=None*, *min\_pairs=4*, *top=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3088)
     :   Find results whose statements are nearly the same, but not of one shape.
 
         Parameters:
@@ -679,7 +679,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         first (`_similar.similar_pairs`). On mathlib4 with PFR it
         compares about 200,000 statements; see the user guide for times.
 
-    refresh(*layer=''*, *\**, *folder=None*, *include\_hidden=False*, *learn\_commands=True*, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L1063)
+    refresh(*layer=''*, *\**, *folder=None*, *include\_hidden=False*, *learn\_commands=True*, *max\_items=50*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L1063)
     :   Read again only what changed in one layer’s folder: new, changed and gone files.
 
         Parameters:
@@ -750,7 +750,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         the folder again; on 175,187 files, 13 s with nothing changed
         against 222 s.
 
-    static render(*report*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3323)
+    static render(*report*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3323)
     :   Render a report of [`summary`](#scikitplot.lean.LeanIndex.summary "scikitplot.lean.LeanIndex.summary"), [`dossier`](#scikitplot.lean.LeanIndex.dossier "scikitplot.lean.LeanIndex.dossier"), [`discover`](#scikitplot.lean.LeanIndex.discover "scikitplot.lean.LeanIndex.discover"), [`refresh`](#scikitplot.lean.LeanIndex.refresh "scikitplot.lean.LeanIndex.refresh") or [`near_duplicates`](#scikitplot.lean.LeanIndex.near_duplicates "scikitplot.lean.LeanIndex.near_duplicates") as Markdown.
 
         Every item keeps its `file:line`, so the text is as checkable as
@@ -762,7 +762,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    save(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L3225)
+    save(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L3225)
     :   Write the index to one file, to load back with [`load`](#scikitplot.lean.LeanIndex.load "scikitplot.lean.LeanIndex.load").
 
         Parameters:
@@ -810,7 +810,7 @@ class scikitplot.lean.LeanIndex(*\**, *dialect='lean4'*, *commands=()*, *max\_sc
 
         ```
 
-    summary(*\**, *max\_items=50*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L2468)
+    summary(*\**, *max\_items=50*, *layer=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L2468)
     :   Describe the project: sizes, kinds, flags, duplicates, imports, extensions, problems.
 
         Parameters:

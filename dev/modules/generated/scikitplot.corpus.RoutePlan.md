@@ -1,6 +1,6 @@
 # RoutePlan
 
-class scikitplot.corpus.RoutePlan(*legs*, *reason*, *shapes=()*, *unavailable=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L236)
+class scikitplot.corpus.RoutePlan(*legs*, *reason*, *shapes=()*, *unavailable=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L236)
 :   A deterministic decision about which evidence paths to use.
 
     Parameters:
@@ -27,9 +27,9 @@ class scikitplot.corpus.RoutePlan(*legs*, *reason*, *shapes=()*, *unavailable=()
     `legs` may be **empty**, which is a legitimate outcome rather than an
     error: deciding *not* to retrieve is a valid deterministic answer.
 
-    legs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L236)
+    legs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L236)
 
-    reason: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L236)
+    reason: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L236)
 
     property retrieves: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether this plan calls for any retrieval at all.

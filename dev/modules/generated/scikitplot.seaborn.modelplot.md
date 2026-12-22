@@ -1,6 +1,6 @@
 # modelplot
 
-scikitplot.seaborn.modelplot(*data=None*, *\**, *x=None*, *y=None*, *hue=None*, *x\_estimator=None*, *kind=None*, *top\_n=None*, *error\_bars=True*, *color=None*, *ax=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/seaborn/_model.py#L226)
+scikitplot.seaborn.modelplot(*data=None*, *\**, *x=None*, *y=None*, *hue=None*, *x\_estimator=None*, *kind=None*, *top\_n=None*, *error\_bars=True*, *color=None*, *ax=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/seaborn/_model.py#L226)
 :   Plot a fitted model’s attributes.
 
     Supported kinds:

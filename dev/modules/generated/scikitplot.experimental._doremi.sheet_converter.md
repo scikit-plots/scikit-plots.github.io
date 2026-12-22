@@ -1,6 +1,6 @@
 # sheet\_converter
 
-scikitplot.experimental.\_doremi.sheet\_converter(*sheet=None*, *add\_frequency=True*, *return\_mode='dict'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/note.py#L323)
+scikitplot.experimental.\_doremi.sheet\_converter(*sheet=None*, *add\_frequency=True*, *return\_mode='dict'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/note.py#L323)
 :   Display parsed notes or note frequencies from a musical sheet.
 
     Parameters:

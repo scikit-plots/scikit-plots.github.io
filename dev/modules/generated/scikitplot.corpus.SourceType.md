@@ -1,6 +1,6 @@
 # SourceType
 
-class scikitplot.corpus.SourceType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L507)
+class scikitplot.corpus.SourceType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L507)
 :   Semantic label for the kind of source from which a document was read.
 
     **Notes**
@@ -37,112 +37,112 @@ class scikitplot.corpus.SourceType(*\*values*)[[source]](https://github.com/scik
 
     ```
 
-    ARTICLE = 'article'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    ARTICLE = 'article'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Magazine or journal article (non-peer-reviewed).
 
-    AUDIO = 'audio'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    AUDIO = 'audio'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Generic audio source (transcript extracted via ASR / Whisper).
 
-    BIOGRAPHY = 'biography'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    BIOGRAPHY = 'biography'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Biography or autobiography.
 
-    BLOG = 'blog'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    BLOG = 'blog'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Personal or corporate blog post.
 
-    BOOK = 'book'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    BOOK = 'book'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Printed or digital book (novel, monograph, anthology, etc.).
 
-    CHAT = 'chat'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CHAT = 'chat'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Chat or messaging log (Slack, Teams, WhatsApp, IRC export).
 
-    CODE = 'code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CODE = 'code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Source-code file or repository.
 
-    DATASET = 'dataset'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    DATASET = 'dataset'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Structured dataset (JSON, JSONL, Parquet, database export).
 
-    DOCUMENTATION = 'documentation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    DOCUMENTATION = 'documentation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Technical or product documentation (API docs, user manuals, etc.).
 
-    EMAIL = 'email'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    EMAIL = 'email'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Email message or mailing-list post.
 
-    FAQ = 'faq'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FAQ = 'faq'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Frequently-asked-questions page or document.
 
-    FORUM = 'forum'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FORUM = 'forum'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Online forum post, thread, or discussion (Reddit, Stack Overflow, etc.).
 
-    IMAGE = 'image'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    IMAGE = 'image'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Image source (OCR’d text from a raster image file).
 
-    INTERVIEW = 'interview'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    INTERVIEW = 'interview'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Interview recording or transcript (audio, video, or text).
 
-    LECTURE = 'lecture'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    LECTURE = 'lecture'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Academic or conference lecture (audio or video recording).
 
-    LEGAL = 'legal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    LEGAL = 'legal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Legal document (contract, court ruling, legislation, terms of service).
 
-    MANUAL = 'manual'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    MANUAL = 'manual'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Instruction manual, operator guide, or maintenance handbook.
 
-    MEDICAL = 'medical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    MEDICAL = 'medical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Medical or clinical document (case study, clinical trial, drug insert).
 
-    MOVIE = 'movie'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    MOVIE = 'movie'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Feature film or short film source (subtitle file or OCR transcript).
 
-    NEWS = 'news'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    NEWS = 'news'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   News article from a news outlet or wire service.
 
-    NEWSLETTER = 'newsletter'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    NEWSLETTER = 'newsletter'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Email or web newsletter (Substack, Revue, Mailchimp, etc.).
 
-    PATENT = 'patent'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PATENT = 'patent'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Patent application or granted patent document.
 
-    PLAY = 'play'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PLAY = 'play'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Dramatic play text (Shakespeare, modern theatre, screenplays).
 
-    PODCAST = 'podcast'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PODCAST = 'podcast'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Podcast episode — audio file with associated RSS/feed metadata.
 
-    POEM = 'poem'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    POEM = 'poem'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Poem or collection of poems.
 
-    PRESS\_RELEASE = 'press\_release'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PRESS\_RELEASE = 'press\_release'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Official press release or public statement.
 
-    REPORT = 'report'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    REPORT = 'report'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Formal report (annual report, white paper, government report, etc.).
 
-    RESEARCH = 'research'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    RESEARCH = 'research'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Peer-reviewed research paper (arXiv, ResearchGate, DOI-bearing PDF).
 
-    SOCIAL\_MEDIA = 'social\_media'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SOCIAL\_MEDIA = 'social\_media'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Post, thread, or profile from a social media platform.
 
-    SPREADSHEET = 'spreadsheet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SPREADSHEET = 'spreadsheet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Spreadsheet source (.xlsx, .csv, .ods).
 
-    SUBTITLE = 'subtitle'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SUBTITLE = 'subtitle'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Subtitle / caption file (.srt, .vtt, .sbv, .sub).
 
-    TUTORIAL = 'tutorial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TUTORIAL = 'tutorial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Step-by-step guide or how-to article.
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Source type could not be determined.
 
-    VIDEO = 'video'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    VIDEO = 'video'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Generic video source (transcript extracted from video file or stream).
 
-    WEB = 'web'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    WEB = 'web'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   General web page (HTML scraped from an http/https URL).
 
-    WIKI = 'wiki'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    WIKI = 'wiki'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Wikipedia or MediaWiki article.
 
     capitalize(*/*)
@@ -210,7 +210,7 @@ class scikitplot.corpus.SourceType(*\*values*)[[source]](https://github.com/scik
 
         Raises ValueError when the substring is not found.
 
-    classmethod infer(*input\_path=None*, *\**, *mime\_type=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L705)
+    classmethod infer(*input\_path=None*, *\**, *mime\_type=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L705)
     :   Infer the most likely [`SourceType`](#scikitplot.corpus.SourceType "scikitplot.corpus.SourceType") from a file path or MIME type.
 
         Parameters:

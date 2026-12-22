@@ -1,6 +1,6 @@
 # CorpusPolicyBundle
 
-class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *backend=None*, *download=None*, *errors=ErrorPolicy.COLLECT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L47)
+class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *backend=None*, *download=None*, *errors=ErrorPolicy.COLLECT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L47)
 :   Typed composition of the independent Corpus policy dimensions.
 
     Parameters:
@@ -34,7 +34,7 @@ class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *ba
 
     backend: [BackendPolicy](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    builder\_config(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L224)
+    builder\_config(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L224)
     :   Construct [`BuilderConfig`](scikitplot.corpus.BuilderConfig.html#scikitplot.corpus.BuilderConfig "scikitplot.corpus.BuilderConfig") with this bundle’s download policy.
 
         Other bundle dimensions remain explicit at their own execution seams;
@@ -47,13 +47,13 @@ class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *ba
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    classmethod default()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L86)
+    classmethod default()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L86)
     :   Return policies matching the existing Corpus defaults.
 
         Return type:
         :   [*CorpusPolicyBundle*](#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus._policies.CorpusPolicyBundle")
 
-    classmethod docs\_ci()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L136)
+    classmethod docs\_ci()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L136)
     :   Return bounded, local-only defaults suitable for docs/CI.
 
         Return type:
@@ -61,15 +61,15 @@ class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *ba
 
     download: [DownloadPolicy](scikitplot.corpus.DownloadPolicy.html#scikitplot.corpus.DownloadPolicy "scikitplot.corpus._downloader._policy.DownloadPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    errors: [ErrorPolicy](scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus._schema.ErrorPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    errors: [ErrorPolicy](scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus._schema.ErrorPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
 
-    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L192)
+    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L192)
     :   Return the bundle plus derived operational risk/strictness signals.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L157)
+    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L157)
     :   Build from nested configuration with strict unknown-key rejection.
 
         Parameters:
@@ -80,13 +80,13 @@ class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *ba
 
     name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'default'
 
-    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L125)
+    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L125)
     :   Permit URL sources while retaining secure transfer defaults.
 
         Return type:
         :   [*CorpusPolicyBundle*](#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus._policies.CorpusPolicyBundle")
 
-    reader\_kwargs(*\*\*overrides*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L208)
+    reader\_kwargs(*\*\*overrides*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L208)
     :   Return reader kwargs carrying this bundle’s backend policy.
 
         This helper is intended for readers that expose `backend_policy` such
@@ -102,25 +102,25 @@ class scikitplot.corpus.CorpusPolicyBundle(*name='default'*, *runtime=None*, *ba
 
     runtime: [RuntimePolicy](scikitplot.corpus.RuntimePolicy.html#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod safe\_local()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L97)
+    classmethod safe\_local()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L97)
     :   Return an explicitly local/offline, fail-observable preset.
 
         Return type:
         :   [*CorpusPolicyBundle*](#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus._policies.CorpusPolicyBundle")
 
-    classmethod strict\_local()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L108)
+    classmethod strict\_local()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L108)
     :   Return local-only policies that raise instead of degrading.
 
         Return type:
         :   [*CorpusPolicyBundle*](#scikitplot.corpus.CorpusPolicyBundle "scikitplot.corpus._policies.CorpusPolicyBundle")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L147)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L147)
     :   Return a JSON/YAML-compatible nested representation.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    with\_overrides(*\**, *name=None*, *runtime=None*, *backend=None*, *download=None*, *errors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L174)
+    with\_overrides(*\**, *name=None*, *runtime=None*, *backend=None*, *download=None*, *errors=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L174)
     :   Return a typed copy with explicitly selected policy dimensions changed.
 
         Parameters:

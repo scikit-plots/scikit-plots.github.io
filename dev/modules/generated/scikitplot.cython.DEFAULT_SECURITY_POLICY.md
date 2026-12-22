@@ -1,6 +1,6 @@
 # DEFAULT\_SECURITY\_POLICY
 
-scikitplot.cython.DEFAULT\_SECURITY\_POLICY = SecurityPolicy(strict=True, allow\_absolute\_include\_dirs=False, allow\_shell\_metacharacters=False, allow\_reserved\_macros=False, allow\_dangerous\_compiler\_args=False, max\_source\_bytes=10485760, max\_extra\_compile\_args=64, max\_extra\_link\_args=64, max\_include\_dirs=32, max\_libraries=32)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L)
+scikitplot.cython.DEFAULT\_SECURITY\_POLICY = SecurityPolicy(strict=True, allow\_absolute\_include\_dirs=False, allow\_shell\_metacharacters=False, allow\_reserved\_macros=False, allow\_dangerous\_compiler\_args=False, max\_source\_bytes=10485760, max\_extra\_compile\_args=64, max\_extra\_link\_args=64, max\_include\_dirs=32, max\_libraries=32)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L)
 :   Immutable security policy applied to build inputs before compilation.
 
     Parameters:

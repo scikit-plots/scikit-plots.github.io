@@ -1,6 +1,6 @@
 # CustomNLPEnricher
 
-class scikitplot.corpus.CustomNLPEnricher(*config=None*, *\**, *custom\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L644)
+class scikitplot.corpus.CustomNLPEnricher(*config=None*, *\**, *custom\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L644)
 :   `NLPEnricher` extended with
     fully-replaceable NLP backends.
 
@@ -61,7 +61,7 @@ class scikitplot.corpus.CustomNLPEnricher(*config=None*, *\**, *custom\_config=N
 
     ```
 
-    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L729)
+    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L729)
     :   Enrich a batch of `CorpusDocument` instances using custom or
         built-in backends per stage.
 

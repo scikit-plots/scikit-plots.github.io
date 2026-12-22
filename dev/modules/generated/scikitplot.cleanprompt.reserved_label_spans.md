@@ -1,6 +1,6 @@
 # reserved\_label\_spans
 
-scikitplot.cleanprompt.reserved\_label\_spans(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engine.py#L107)
+scikitplot.cleanprompt.reserved\_label\_spans(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engine.py#L107)
 :   Find substrings of `text` that already match the placeholder grammar.
 
     Parameters:

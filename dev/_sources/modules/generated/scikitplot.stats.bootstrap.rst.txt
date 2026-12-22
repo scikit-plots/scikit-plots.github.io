@@ -1,0 +1,12 @@
+﻿bootstrap
+=========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: bootstrap
+
+.. minigallery:: scikitplot.stats.bootstrap
+   :add-heading: Gallery examples
+   :heading-level: -

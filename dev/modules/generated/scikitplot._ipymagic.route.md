@@ -1,6 +1,6 @@
 # route
 
-scikitplot.\_ipymagic.route(*argv*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L144)
+scikitplot.\_ipymagic.route(*argv*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_bridge.py#L144)
 :   Return the command `argv` names, as the CLI would find it.
 
     Parameters:

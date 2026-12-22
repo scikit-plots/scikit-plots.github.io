@@ -1,6 +1,6 @@
 # DirectoryArtifactStore
 
-class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L136)
+class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L136)
 :   Keep each artifact in `<directory>/<first two digits>/<digest>.json`.
 
     Parameters:
@@ -17,7 +17,7 @@ class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://git
     synced, so a reader sees a whole artifact or none. The digest is checked
     to be 64 hexadecimal digits before it names a file.
 
-    get(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L79)
+    get(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L79)
     :   Return the value stored under `key`.
 
         Raises:
@@ -33,7 +33,7 @@ class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://git
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    has(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L181)
+    has(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L181)
     :   Whether a file is stored under `key`.
 
         Parameters:
@@ -42,7 +42,7 @@ class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://git
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    path(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L157)
+    path(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L157)
     :   Return the file that holds `key`.
 
         Parameters:
@@ -51,7 +51,7 @@ class scikitplot.agent.DirectoryArtifactStore(*directory*)[[source]](https://git
         Return type:
         :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    put(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L59)
+    put(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L59)
     :   Store `value` and return its digest.
 
         Parameters:

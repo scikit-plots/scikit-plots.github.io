@@ -1,6 +1,6 @@
 # is\_rtl\_char
 
-scikitplot.corpus.is\_rtl\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1390)
+scikitplot.corpus.is\_rtl\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1390)
 :   Return `True` if *ch* belongs to a right-to-left script.
 
     Covers Arabic, Persian, Ottoman, Hebrew, and related blocks.

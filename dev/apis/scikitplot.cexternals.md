@@ -11,6 +11,7 @@ through Python extension interfaces to ensure consistent performance and
 availability across environments, without relying on separate system installs.
 
 **User guide.** See the [C-Externals (experimental)](../user_guide/cexternals/index.html#cexternals-index) section for further details.
+.. \_cexternals\_ref-spotify-annoy-as-submodule:
 
 ## Spotify ANNoy as submodule.
 

@@ -1,6 +1,6 @@
 # RedactionResult
 
-class scikitplot.cleanprompt.RedactionResult(*text*, *entries*, *vault*, *stats*, *policy\_fingerprint*, *truncated=False*, *reported=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+class scikitplot.cleanprompt.RedactionResult(*text*, *entries*, *vault*, *stats*, *policy\_fingerprint*, *truncated=False*, *reported=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)
 :   Output of a redaction pass.
 
     Parameters:
@@ -44,7 +44,7 @@ class scikitplot.cleanprompt.RedactionResult(*text*, *entries*, *vault*, *stats*
     > `scikitplot.cleanprompt._engine.restore`
     :   The inverse operation.
 
-    entries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Entry](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt._types.Entry"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+    entries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Entry](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt._types.Entry"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)
 
     property labels: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]
     :   Every placeholder label issued, in order.
@@ -52,13 +52,13 @@ class scikitplot.cleanprompt.RedactionResult(*text*, *entries*, *vault*, *stats*
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    policy\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+    policy\_fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)
 
     reported: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Span](scikitplot.cleanprompt.Span.html#scikitplot.cleanprompt.Span "scikitplot.cleanprompt._types.Span"), ...] = ()
 
-    stats: [Stats](scikitplot.cleanprompt.Stats.html#scikitplot.cleanprompt.Stats "scikitplot.cleanprompt._types.Stats")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+    stats: [Stats](scikitplot.cleanprompt.Stats.html#scikitplot.cleanprompt.Stats "scikitplot.cleanprompt._types.Stats")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)
 
-    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L260)
+    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L260)
     :   Return a one-line, secret-free description of this pass.
 
         Returns:
@@ -75,8 +75,8 @@ class scikitplot.cleanprompt.RedactionResult(*text*, *entries*, *vault*, *stats*
         echoes every secret to the terminal and therefore into shell history and
         any captured log. This deliberately names categories and counts only.
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)
 
     truncated: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    vault: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L214)
+    vault: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L214)

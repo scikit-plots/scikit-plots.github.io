@@ -1,6 +1,6 @@
 # RecursiveChunkerConfig
 
-class scikitplot.corpus.RecursiveChunkerConfig(*chunk\_size=1000*, *chunk\_overlap=0*, *separators=('\n\n', '\n', '. ', ' ', '')*, *strip\_whitespace=True*, *min\_length=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L288)
+class scikitplot.corpus.RecursiveChunkerConfig(*chunk\_size=1000*, *chunk\_overlap=0*, *separators=('\n\n', '\n', '. ', ' ', '')*, *strip\_whitespace=True*, *min\_length=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L288)
 :   Configuration for [`RecursiveChunker`](scikitplot.corpus.RecursiveChunker.html#scikitplot.corpus.RecursiveChunker "scikitplot.corpus.RecursiveChunker").
 
     Parameters:

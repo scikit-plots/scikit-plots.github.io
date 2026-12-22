@@ -1,6 +1,6 @@
 # compiler\_capabilities
 
-scikitplot.cython.compiler\_capabilities(*compiler*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L286)
+scikitplot.cython.compiler\_capabilities(*compiler*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L286)
 :   Return the [`CompilerCapabilities`](scikitplot.cython.CompilerCapabilities.html#scikitplot.cython.CompilerCapabilities "scikitplot.cython.CompilerCapabilities") a compiler declares.
 
     A compiler may declare capabilities via a `capabilities` attribute (a

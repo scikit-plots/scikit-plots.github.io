@@ -1,6 +1,6 @@
 # Guard
 
-class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L385)
+class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L385)
 :   Encode what goes to a model, check it, and decode what comes back.
 
     Parameters:
@@ -40,7 +40,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
 
     ```
 
-    async aask(*prompt*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L832)
+    async aask(*prompt*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L832)
     :   Guard `prompt`, await `call` with it, and decode the answer.
 
         Parameters:
@@ -76,7 +76,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         prompt. For a large document, `await asyncio.to_thread(guard.outgoing,
         text)` first — a guard is safe to share across threads (`CP-067`).
 
-    async achat(*messages*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L903)
+    async achat(*messages*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L903)
     :   Guard every message, await `call` with them, and decode the reply.
 
         Parameters:
@@ -105,7 +105,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    async adecode\_stream(*chunks*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L777)
+    async adecode\_stream(*chunks*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L777)
     :   Decode a reply streamed by an asynchronous client.
 
         Parameters:
@@ -126,7 +126,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [*AsyncIterator*](https://docs.python.org/3/library/collections.abc.html#collections.abc.AsyncIterator "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    ask(*prompt*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L807)
+    ask(*prompt*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L807)
     :   Guard `prompt`, pass it to `call`, and decode the answer.
 
         Parameters:
@@ -154,7 +154,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    chat(*messages*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L873)
+    chat(*messages*, *call*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L873)
     :   Guard every message, pass them to `call`, and decode the reply.
 
         Parameters:
@@ -189,13 +189,13 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Type:
         :   [Cleaner](scikitplot.cleanprompt.Cleaner.html#scikitplot.cleanprompt.Cleaner "scikitplot.cleanprompt.Cleaner")
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L446)
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L446)
     :   Drop every value; the guard cannot be used afterwards.
 
         Return type:
         :   None
 
-    decode\_object(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L584)
+    decode\_object(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L584)
     :   Return a JSON-like value with every string decoded.
 
         Parameters:
@@ -214,7 +214,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    decode\_stream(*chunks*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L740)
+    decode\_stream(*chunks*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L740)
     :   Decode a streamed reply, chunk by chunk.
 
         Parameters:
@@ -247,7 +247,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
 
         ```
 
-    decode\_tool\_arguments(*arguments*, *\**, *allow*, *on\_withheld='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L615)
+    decode\_tool\_arguments(*arguments*, *\**, *allow*, *on\_withheld='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L615)
     :   Restore a tool call’s arguments with only the values this tool may get.
 
         Parameters:
@@ -314,7 +314,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
 
         ```
 
-    encode\_object(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L499)
+    encode\_object(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L499)
     :   Return a JSON-like value guarded as the JSON document it will become.
 
         Parameters:
@@ -371,7 +371,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
 
         ```
 
-    incoming(*reply*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L564)
+    incoming(*reply*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L564)
     :   Put the values back into a model’s reply.
 
         Parameters:
@@ -392,7 +392,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    outgoing(*text*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L452)
+    outgoing(*text*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L452)
     :   Return `text` safe to send, or raise before anything is sent.
 
         Parameters:
@@ -424,7 +424,7 @@ class scikitplot.cleanprompt.Guard(*cleaner=None*, *format='text'*, *verify=True
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    stream()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L729)
+    stream()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L729)
     :   Return a decoder for one streamed reply.
 
         Returns:

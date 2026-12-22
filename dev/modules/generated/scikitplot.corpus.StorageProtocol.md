@@ -1,9 +1,9 @@
 # StorageProtocol
 
-class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L893)
+class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L893)
 :   Structural interface every storage backend must satisfy.
 
-    delete(*record\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L932)
+    delete(*record\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L932)
     :   Delete a record by its identifier.
 
         Parameters:
@@ -20,7 +20,7 @@ class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    get(*record\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L917)
+    get(*record\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L917)
     :   Retrieve a record by its identifier.
 
         Parameters:
@@ -37,7 +37,7 @@ class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
         Return type:
         :   [*CorpusRecord*](scikitplot.corpus.CorpusRecord.html#scikitplot.corpus.CorpusRecord "scikitplot.corpus._types.CorpusRecord") | None
 
-    save(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L897)
+    save(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L897)
     :   Persist a single [`CorpusRecord`](scikitplot.corpus.CorpusRecord.html#scikitplot.corpus.CorpusRecord "scikitplot.corpus.CorpusRecord").
 
         Parameters:
@@ -50,7 +50,7 @@ class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
         Return type:
         :   None
 
-    save\_batch(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L907)
+    save\_batch(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L907)
     :   Persist a batch of [`CorpusRecord`](scikitplot.corpus.CorpusRecord.html#scikitplot.corpus.CorpusRecord "scikitplot.corpus.CorpusRecord") objects.
 
         Parameters:
@@ -63,7 +63,7 @@ class scikitplot.corpus.StorageProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
         Return type:
         :   None
 
-    search(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L947)
+    search(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L947)
     :   Execute a retrieval query against this backend.
 
         Parameters:

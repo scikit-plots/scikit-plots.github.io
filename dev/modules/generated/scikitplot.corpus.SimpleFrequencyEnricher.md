@@ -1,6 +1,6 @@
 # SimpleFrequencyEnricher
 
-class scikitplot.corpus.SimpleFrequencyEnricher(*spec=None*, *\**, *min\_token\_length=None*, *max\_keywords=None*, *lowercase=None*, *token\_pattern=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_simple.py#L80)
+class scikitplot.corpus.SimpleFrequencyEnricher(*spec=None*, *\**, *min\_token\_length=None*, *max\_keywords=None*, *lowercase=None*, *token\_pattern=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_simple.py#L80)
 :   Populate tokens and deterministic frequency-ranked keywords.
 
     The implementation is intentionally small and dependency-free. It uses
@@ -41,7 +41,7 @@ class scikitplot.corpus.SimpleFrequencyEnricher(*spec=None*, *\**, *min\_token\_
 
     ```
 
-    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_simple.py#L181)
+    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_simple.py#L181)
     :   Return copy-on-write documents with tokens and keywords populated.
 
         Parameters:
@@ -57,4 +57,4 @@ class scikitplot.corpus.SimpleFrequencyEnricher(*spec=None*, *\**, *min\_token\_
     property min\_token\_length: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Minimum token length from [`spec`](#scikitplot.corpus.SimpleFrequencyEnricher.spec "scikitplot.corpus.SimpleFrequencyEnricher.spec").
 
-    spec: [SimpleEnricherSpec](scikitplot.corpus.SimpleEnricherSpec.html#scikitplot.corpus.SimpleEnricherSpec "scikitplot.corpus._enrichers._simple.SimpleEnricherSpec")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_simple.py#L80)
+    spec: [SimpleEnricherSpec](scikitplot.corpus.SimpleEnricherSpec.html#scikitplot.corpus.SimpleEnricherSpec "scikitplot.corpus._enrichers._simple.SimpleEnricherSpec")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_simple.py#L80)

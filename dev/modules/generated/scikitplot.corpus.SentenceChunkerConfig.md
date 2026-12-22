@@ -1,6 +1,6 @@
 # SentenceChunkerConfig
 
-class scikitplot.corpus.SentenceChunkerConfig(*backend=SentenceBackend.REGEX*, *min\_length=1*, *overlap=0*, *spacy\_model=None*, *nltk\_language='english'*, *strip\_whitespace=True*, *include\_offsets=True*, *custom\_splitter=None*, *script\_hint=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L276)
+class scikitplot.corpus.SentenceChunkerConfig(*backend=SentenceBackend.REGEX*, *min\_length=1*, *overlap=0*, *spacy\_model=None*, *nltk\_language='english'*, *strip\_whitespace=True*, *include\_offsets=True*, *custom\_splitter=None*, *script\_hint=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L276)
 :   Configuration for [`SentenceChunker`](scikitplot.corpus.SentenceChunker.html#scikitplot.corpus.SentenceChunker "scikitplot.corpus.SentenceChunker").
 
     Parameters:
@@ -43,7 +43,7 @@ class scikitplot.corpus.SentenceChunkerConfig(*backend=SentenceBackend.REGEX*, *
         * **script\_hint** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
         * **multilang\_config** ([*MultilangConfig*](scikitplot.corpus.MultilangConfig.html#scikitplot.corpus.MultilangConfig "scikitplot.corpus.MultilangConfig") *|* *None*)
 
-    backend: [SentenceBackend](scikitplot.corpus.SentenceBackend.html#scikitplot.corpus.SentenceBackend "scikitplot.corpus.SentenceBackend") = 'regex'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L)
+    backend: [SentenceBackend](scikitplot.corpus.SentenceBackend.html#scikitplot.corpus.SentenceBackend "scikitplot.corpus.SentenceBackend") = 'regex'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L)
 
     custom\_splitter: [SentenceSplitterProtocol](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus.SentenceSplitterProtocol") | callable[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   User-supplied splitter for `backend=SentenceBackend.CUSTOM`.

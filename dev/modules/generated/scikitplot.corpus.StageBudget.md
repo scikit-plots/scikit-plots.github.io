@@ -1,6 +1,6 @@
 # StageBudget
 
-class scikitplot.corpus.StageBudget(*max\_calls=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L166)
+class scikitplot.corpus.StageBudget(*max\_calls=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L166)
 :   Deterministic limits on the `retrieve` stage.
 
     Parameters:
@@ -28,7 +28,7 @@ class scikitplot.corpus.StageBudget(*max\_calls=None*, *max\_seconds=None*)[[sou
 
     max\_seconds: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L206)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L206)
     :   Return a JSON-compatible mapping.
 
         Return type:

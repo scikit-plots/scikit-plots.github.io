@@ -1,0 +1,12 @@
+﻿binned\_binom\_proportion
+=========================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: binned_binom_proportion
+
+.. minigallery:: scikitplot.stats.binned_binom_proportion
+   :add-heading: Gallery examples
+   :heading-level: -

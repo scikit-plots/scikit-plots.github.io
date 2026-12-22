@@ -1,6 +1,6 @@
 # AxisError
 
-exception scikitplot.exceptions.AxisError(*axis*, *ndim=None*, *msg\_prefix=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L192)
+exception scikitplot.exceptions.AxisError(*axis*, *ndim=None*, *msg\_prefix=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L192)
 :   Axis supplied was invalid.
 
     This is raised whenever an `axis` parameter is specified that is larger

@@ -1,6 +1,6 @@
 # mad\_std
 
-scikitplot.cexternals.\_astropy.stats.mad\_std(*data*, *axis=None*, *func=None*, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L892)
+scikitplot.cexternals.\_astropy.stats.mad\_std(*data*, *axis=None*, *func=None*, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L892)
 :   Calculate a robust standard deviation using the [median absolute deviation (MAD)](https://en.wikipedia.org/wiki/Median_absolute_deviation).
 
     The standard deviation estimator is given by:

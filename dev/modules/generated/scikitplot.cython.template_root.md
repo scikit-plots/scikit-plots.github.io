@@ -1,6 +1,6 @@
 # template\_root
 
-scikitplot.cython.template\_root()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L433)
+scikitplot.cython.template\_root()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L433)
 :   Return the on-disk template root directory.
 
     Returns:

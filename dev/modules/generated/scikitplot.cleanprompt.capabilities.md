@@ -1,6 +1,6 @@
 # capabilities
 
-scikitplot.cleanprompt.capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L375)
+scikitplot.cleanprompt.capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L375)
 :   Probe every optional tier.
 
     Returns:

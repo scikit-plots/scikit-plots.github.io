@@ -1,6 +1,6 @@
 # descendants
 
-scikitplot.corpus.descendants(*documents*, *doc\_id*, *\**, *max\_depth=64*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_hierarchy.py#L264)
+scikitplot.corpus.descendants(*documents*, *doc\_id*, *\**, *max\_depth=64*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_hierarchy.py#L264)
 :   Yield all descendants of `doc_id`, breadth-first.
 
     Parameters:

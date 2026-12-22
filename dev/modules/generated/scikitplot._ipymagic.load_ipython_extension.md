@@ -1,6 +1,6 @@
 # load\_ipython\_extension
 
-scikitplot.\_ipymagic.load\_ipython\_extension(*ipython*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/__init__.py#L111)
+scikitplot.\_ipymagic.load\_ipython\_extension(*ipython*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/__init__.py#L111)
 :   Register the scikitplot magics (`%load_ext scikitplot._ipymagic`).
 
     Parameters:

@@ -1,6 +1,6 @@
 # scorer\_backend\_info
 
-scikitplot.corpus.scorer\_backend\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L391)
+scikitplot.corpus.scorer\_backend\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_scorer.py#L391)
 :   Report which base class corpus scorers use in this process.
 
     Returns:

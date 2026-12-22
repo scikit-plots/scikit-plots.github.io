@@ -1,6 +1,6 @@
 # validate\_filter
 
-scikitplot.corpus.validate\_filter(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L776)
+scikitplot.corpus.validate\_filter(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L776)
 :   Return `expression` checked and frozen to the JSON-able form.
 
     Parameters:

@@ -1,6 +1,6 @@
 # MagicUsageError
 
-exception scikitplot.\_ipymagic.MagicUsageError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L92)
+exception scikitplot.\_ipymagic.MagicUsageError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_errors.py#L92)
 :   The magic was called with arguments it cannot run (nothing was run).
 
     Annotation:

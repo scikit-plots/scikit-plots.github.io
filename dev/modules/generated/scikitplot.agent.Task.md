@@ -1,6 +1,6 @@
 # Task
 
-class scikitplot.agent.Task(*name*, *tool*, *arguments=None*, *into=None*, *update=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L204)
+class scikitplot.agent.Task(*name*, *tool*, *arguments=None*, *into=None*, *update=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L204)
 :   A node that calls one tool.
 
     Parameters:
@@ -47,10 +47,10 @@ class scikitplot.agent.Task(*name*, *tool*, *arguments=None*, *into=None*, *upda
 
     max\_visits: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L204)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L204)
 
     on\_exhausted: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    tool: [Tool](scikitplot.agent.Tool.html#scikitplot.agent.Tool "scikitplot.agent._tools.Tool")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L204)
+    tool: [Tool](scikitplot.agent.Tool.html#scikitplot.agent.Tool "scikitplot.agent._tools.Tool")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L204)
 
     update: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

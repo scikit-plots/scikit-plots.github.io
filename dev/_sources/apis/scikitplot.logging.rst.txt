@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _logging_ref:
 
 scikitplot.logging
@@ -8,7 +10,6 @@ scikitplot.logging
 .. automodule:: scikitplot.logging
 
 **User guide.** See the :ref:`logging-index` section for further details.
-
 .. _logging_ref-logging-levels:
 
 Logging Levels
@@ -27,7 +28,6 @@ Logging Levels
   NOTSET  
   WARN  
   WARNING
-
 .. _logging_ref-logging-helpers:
 
 Logging Helpers
@@ -45,7 +45,6 @@ Logging Helpers
   get_verbosity  
   setLevel  
   set_verbosity
-
 .. _logging_ref-standard-library-compatibility:
 
 Standard Library Compatibility
@@ -68,7 +67,6 @@ Re-exported from :mod:`logging` so this module can be used as a drop-in replacem
   StreamHandler  
   getLevelName  
   getLogger
-
 .. _logging_ref-log-the-message:
 
 Log the Message

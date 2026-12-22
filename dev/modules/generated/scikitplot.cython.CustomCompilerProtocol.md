@@ -1,6 +1,6 @@
 # CustomCompilerProtocol
 
-class scikitplot.cython.CustomCompilerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L140)
+class scikitplot.cython.CustomCompilerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L140)
 :   Structural protocol for custom compiler callables.
 
     Any callable that satisfies this protocol can be registered with
@@ -67,7 +67,7 @@ class scikitplot.cython.CustomCompilerProtocol(*\*args*, *\*\*kwargs*)[[source]]
 
     ```
 
-    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L211)
+    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L211)
     :   Compile *source* and return the artifact path.
 
         Parameters:

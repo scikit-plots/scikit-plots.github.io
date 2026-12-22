@@ -1,6 +1,6 @@
 # validate\_labels
 
-scikitplot.api.\_utils.validate\_labels(*known\_classes*, *passed\_labels*, *argument\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/_utils/_helpers.py#L22)
+scikitplot.api.\_utils.validate\_labels(*known\_classes*, *passed\_labels*, *argument\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/_utils/_helpers.py#L22)
 :   Validates the labels passed into arguments such as `true_labels` or `pred_labels`
     in functions like `plot_confusion_matrix`.
 

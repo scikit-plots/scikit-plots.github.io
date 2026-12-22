@@ -1,6 +1,6 @@
 # LemmatizerProtocol
 
-class scikitplot.corpus.LemmatizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L314)
+class scikitplot.corpus.LemmatizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L314)
 :   Structural protocol for word lemmatizers.
 
     The `pos` parameter is optional context (part-of-speech tag).
@@ -17,7 +17,7 @@ class scikitplot.corpus.LemmatizerProtocol(*\*args*, *\*\*kwargs*)[[source]](htt
 
     ```
 
-    lemmatize(*word*, *pos=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L330)
+    lemmatize(*word*, *pos=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L330)
     :   Return the lemma of *word*.
 
         Parameters:

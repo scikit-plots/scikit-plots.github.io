@@ -1,6 +1,6 @@
 # load\_documents
 
-scikitplot.corpus.load\_documents(*path*, *format=None*, *\**, *trusted=False*, *expected\_sha256=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_export/_export.py#L1200)
+scikitplot.corpus.load\_documents(*path*, *format=None*, *\**, *trusted=False*, *expected\_sha256=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_export/_export.py#L1200)
 :   Load [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") instances
     from a previously exported file.
 

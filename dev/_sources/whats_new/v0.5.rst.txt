@@ -26,9 +26,9 @@ Version 0.5
 
 .. towncrier release notes start
 
-.. _changes_0_5_dev0+git_20261222_e66d794:
+.. _changes_0_5_dev0+git_20261222_cf1a68f:
 
-Version 0.5.dev0+git.20261222.e66d794
+Version 0.5.dev0+git.20261222.cf1a68f
 =====================================
 
 **December 2026**
@@ -210,6 +210,15 @@ Documentation
   hybrid search, which needs embeddings the example's build does not make.
   It now asks for ``match_mode="keyword"`` and says how to enable hybrid
   search (``BuilderConfig(embed=True)``). :pr:`921`
+
+- |Fix| The API reference has no dead entries left: the 47 astrostatistics and
+  Tweedie names of :mod:`scikitplot.stats` are documented under their public
+  names, so the index links them, and the type aliases ``MetadataDict``,
+  ``BowVector`` and ``EmbeddingVector`` of :mod:`scikitplot.corpus` have
+  their pages back. :pr:`1301`
+
+- |Fix| **Collapse Sidebar** gives its room to the page. The entries disappeared, but
+  an empty column of full size stayed. :pr:`1315`
 
 - New gallery sections for the notebook magics (``galleries/examples/ipymagic``:
   commands, a ``cleanprompt`` cell, the MCP server, the profiler) and for the
@@ -805,6 +814,33 @@ scikitplot._externals._sphinx_ext._sphinx_ai_assistant
   The proxy's ``DEFAULT_MODEL`` overrode that order, so readers got the slowest
   provider although a faster one came first. It is now the default only of
   sites without an order of their own. :pr:`1298`
+
+- |Fix| AI assistant: Enter that confirms a word of a Japanese, Chinese or Korean
+  input method no longer sends the unfinished question. :pr:`1306`
+
+- |Fix| AI assistant: a question over 4,000 characters is no longer cut. The panel
+  shows the length, sends nothing, keeps the text, and attaches it as a text
+  file with one press. :pr:`1307`
+
+- |Fix| AI assistant: closing or minimizing the panel and opening it again at once no
+  longer removes both the panel and its button from the page. :pr:`1309`
+
+- |Fix| AI assistant: a question that is being written is still there after a reload
+  and on the next page of the same tab, as the conversation is. A text that
+  holds a key is not kept. :pr:`1310`
+
+- |Fix| AI assistant: after a reload every answer keeps its own question. **Retry**,
+  **Share**, ratings and bookmarks used the last question of the conversation.
+  One rated answer no longer hides the ratings of all others. :pr:`1319`
+
+- |Fix| AI assistant: the change of a generated file can be saved as a **diff** (for
+  ``git apply``, ``patch`` and editors) or as a **commit** (for ``git am``).
+  Both start from the file you attached, keep its line ends, and hold every
+  change since then, so they apply after a second answer too. :pr:`1323`
+
+- |Fix| AI assistant: messages such as "Copied" or "could not be sent" are visible
+  while the panel is open, and screen readers announce them. They were behind
+  the panel. Long messages stay long enough to be read. :pr:`1325`
 
 - |API| The HF Spaces proxy's dataset tool and its guides now live in one
   ``dataset`` folder. Run the tool from the Space root as
@@ -2962,6 +2998,10 @@ scikitplot.visualkeras
   - ``layered_view`` raises ``ValueError`` when every layer is ignored,
     instead of returning an empty image, and checks ``one_dim_orientation``. :pr:`1115`
 
+- |Fix| Without the optional package ``aggdraw``, :mod:`scikitplot.visualkeras` now
+  says "No module named 'aggdraw'". Before, its first use ended in a
+  ``RecursionError``. :pr:`1302`
+
 - |API| ``scikitplot.visualkeras`` follows upstream visualkeras 0.3.0:
 
   - The views return a ``PIL.Image.Image`` and save with ``to_file``; the
@@ -2990,6 +3030,11 @@ libs/annoy
 
 libs/sphinx-ext
 ---------------
+
+- |Fix| ``scikit-plots-sphinx-ext`` now works with, and declares, Sphinx 5.0 and
+  later. The video directives of ``_sphinxcontrib_youtube`` needed Sphinx 6.1,
+  although an older version was allowed. The extensions are tested with
+  Sphinx 5.0, 7.4, 8.2 and, every week, the newest release. :pr:`1312`
 
 - The ``proxy`` extra of ``scikit-plots-sphinx-ext`` no longer installs
   ``cryptography`` or ``tomli``: only the HF Spaces proxy's release tooling used
@@ -3020,6 +3065,10 @@ tools (top-level)
   maintenance contract use), and ``tools/circle/.circleci/_backup/config.yml``
   (CircleCI reads the repository's ``.circleci/``). Nothing referenced them; the
   ``tools/cython`` changelog section went with the folder. :pr:`1249`
+
+- "CI Prune Workflow Runs" keeps one successful test run for each of the 60
+  newest merged pull requests. Deleting a run deletes its checks, and the
+  OpenSSF Scorecard then counts the pull request as merged without tests. :pr:`1305`
 
 tools/ci
 --------
@@ -3065,6 +3114,25 @@ tools/ci
   workflow, its two helper scripts, and the extension tests that pinned that
   workflow's text. Each site repository (learn, sphinx-ai-learn-template)
   owns and tests its own publication workflow. :pr:`1275`
+
+- One file, ``.github/ci/run_policy.json``, decides which CI runs are stopped
+  when they are overtaken: every check stops at once when a pull request gets
+  a new commit, is merged or is closed; coverage runs always finish. The
+  maintenance tests share three jobs instead of 24. :pr:`1304`
+
+- The workflow that deletes old workflow runs can now also stop the ones that
+  wait or work: the old ones or all, with lists of pull requests, branches,
+  commits and runs to keep or to touch only. Each part works alone or together
+  with the other. The same command works from your own computer:
+  ``tools/maint_tools/stop_workflow_runs.py``. :pr:`1314`
+
+- A pull request that removes a file under ``.github/``, or more than 50 files,
+  has to name them in its description on lines ``Removes: <path>``; the check
+  that compares the description with the change refuses it otherwise. :pr:`1321`
+
+- A second workflow stops the checks of pull requests, of ``main`` and chosen
+  Codecov tests at once, also while every CI runner is busy: it needs no
+  runner itself. :pr:`1324`
 
 tools/citation
 --------------

@@ -1,6 +1,6 @@
 # sigma\_clipped\_stats
 
-scikitplot.cexternals.\_astropy.stats.sigma\_clipped\_stats(*data*, *mask=None*, *mask\_value=None*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *std\_ddof=0*, *axis=None*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1216)
+scikitplot.cexternals.\_astropy.stats.sigma\_clipped\_stats(*data*, *mask=None*, *mask\_value=None*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *std\_ddof=0*, *axis=None*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1216)
 :   Calculate sigma-clipped statistics on the provided data.
 
     Parameters:

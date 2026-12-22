@@ -1,6 +1,6 @@
 # \_\_version\_\_
 
-scikitplot.\_\_version\_\_ = '0.5.dev0+git.20261222.e66d794'
+scikitplot.\_\_version\_\_ = '0.5.dev0+git.20261222.cf1a68f'
 :   str(object=’’) -> str
     str(bytes\_or\_buffer[, encoding[, errors]]) -> str
 

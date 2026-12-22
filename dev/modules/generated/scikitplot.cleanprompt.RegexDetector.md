@@ -1,6 +1,6 @@
 # RegexDetector
 
-class scikitplot.cleanprompt.RegexDetector(*spec*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L142)
+class scikitplot.cleanprompt.RegexDetector(*spec*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L142)
 :   Detector backed by one entry of the pattern library.
 
     Parameters:
@@ -74,7 +74,7 @@ class scikitplot.cleanprompt.RegexDetector(*spec*)[[source]](https://github.com/
     confidence
     :   !! processed by numpydoc !!
 
-    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L224)
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L224)
     :   Yield one span per accepted match.
 
         Parameters:

@@ -1,6 +1,6 @@
 # ProbScale
 
-class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/probscale.py#L240)
+class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/probscale.py#L240)
 :   A probability scale for matplotlib Axes.
 
     Transforms an axis so that normally distributed data plot as a straight
@@ -118,7 +118,7 @@ class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source
 
     ![ProbScale proportion axis](../../_images/scikitplot-externals-_probscale-ProbScale-2.png)
 
-    get\_transform()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/probscale.py#L427)
+    get\_transform()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/probscale.py#L427)
     :   Return the probability transform for this scale.
 
         Returns:
@@ -131,7 +131,7 @@ class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source
         Return type:
         :   *ProbTransform*
 
-    limit\_range\_for\_scale(*vmin*, *vmax*, *minpos*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/probscale.py#L440)
+    limit\_range\_for\_scale(*vmin*, *vmax*, *minpos*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/probscale.py#L440)
     :   Clamp axis limits to positive probability values.
 
         Any limit at or below zero is replaced by *minpos*, the smallest
@@ -177,7 +177,7 @@ class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source
 
     name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'prob'
 
-    set\_default\_locators\_and\_formatters(*axis*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/probscale.py#L404)
+    set\_default\_locators\_and\_formatters(*axis*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/probscale.py#L404)
     :   Configure probability-scale locators and formatters.
 
         Sets a [`FixedLocator`](https://matplotlib.org/devdocs/api/ticker_api.html#matplotlib.ticker.FixedLocator "(in Matplotlib v3.12.0.dev1094+gf0f561f78)") at standard
@@ -195,7 +195,7 @@ class scikitplot.externals.\_probscale.ProbScale(*\*args*, *\*\*kwargs*)[[source
         Return type:
         :   None
 
-    val\_in\_range(*val*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../matplotlib/scale.py#L117)
+    val\_in\_range(*val*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../matplotlib/scale.py#L117)
     :   Return whether the value(s) are within the valid range for this scale.
 
         Accepts a scalar or array-like `val`. For a scalar, returns a

@@ -1,6 +1,6 @@
 # get\_project\_markers
 
-scikitplot.mlflow.get\_project\_markers(*\**, *config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L211)
+scikitplot.mlflow.get\_project\_markers(*\**, *config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L211)
 :   Resolve project markers deterministically.
 
     Resolution order:

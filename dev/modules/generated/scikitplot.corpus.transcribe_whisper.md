@@ -1,6 +1,6 @@
 # transcribe\_whisper
 
-scikitplot.corpus.transcribe\_whisper(*media\_path*, *model\_size*, *language*, *\**, *component*, *logger*, *strict=False*, *faster\_model\_kwargs=None*, *faster\_transcribe\_kwargs=None*, *include\_confidence=False*, *report=None*, *policy=None*, *custom\_backends=()*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_whisper.py#L407)
+scikitplot.corpus.transcribe\_whisper(*media\_path*, *model\_size*, *language*, *\**, *component*, *logger*, *strict=False*, *faster\_model\_kwargs=None*, *faster\_transcribe\_kwargs=None*, *include\_confidence=False*, *report=None*, *policy=None*, *custom\_backends=()*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_whisper.py#L407)
 :   Transcribe media with a shared, policy-driven ASR backend chain.
 
     Preflight and execution are built from the same candidate factory. Runtime

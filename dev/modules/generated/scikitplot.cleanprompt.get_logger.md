@@ -1,6 +1,6 @@
 # get\_logger
 
-scikitplot.cleanprompt.get\_logger(*name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L136)
+scikitplot.cleanprompt.get\_logger(*name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L136)
 :   Return a logger under this submodule’s namespace.
 
     Parameters:

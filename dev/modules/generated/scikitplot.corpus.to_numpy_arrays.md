@@ -1,6 +1,6 @@
 # to\_numpy\_arrays
 
-scikitplot.corpus.to\_numpy\_arrays(*documents*, *\**, *include\_text=True*, *include\_raw\_tensor=True*, *include\_embedding=True*, *include\_metadata=True*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L784)
+scikitplot.corpus.to\_numpy\_arrays(*documents*, *\**, *include\_text=True*, *include\_raw\_tensor=True*, *include\_embedding=True*, *include\_metadata=True*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L784)
 :   Convert documents to a dict of NumPy arrays suitable for batch ML.
 
     Parameters:

@@ -1,6 +1,6 @@
 # HTMLStripNormalizer
 
-class scikitplot.corpus.HTMLStripNormalizer(*use\_beautifulsoup=False*, *parser='html.parser'*, *decode\_entities=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L383)
+class scikitplot.corpus.HTMLStripNormalizer(*use\_beautifulsoup=False*, *parser='html.parser'*, *decode\_entities=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L383)
 :   Remove HTML and XML tags from the document text.
 
     Two modes are available:
@@ -49,7 +49,7 @@ class scikitplot.corpus.HTMLStripNormalizer(*use\_beautifulsoup=False*, *parser=
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -67,7 +67,7 @@ class scikitplot.corpus.HTMLStripNormalizer(*use\_beautifulsoup=False*, *parser=
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L435)
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L435)
     :   Strip HTML tags from the text.
 
         Parameters:

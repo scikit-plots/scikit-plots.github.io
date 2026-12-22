@@ -1,6 +1,6 @@
 # PackError
 
-exception scikitplot.cleanprompt.PackError(*source*, *problems*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_packs.py#L176)
+exception scikitplot.cleanprompt.PackError(*source*, *problems*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_packs.py#L176)
 :   A pack document is invalid.
 
     Parameters:

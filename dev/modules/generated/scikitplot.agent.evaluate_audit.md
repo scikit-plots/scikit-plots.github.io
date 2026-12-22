@@ -1,6 +1,6 @@
 # evaluate\_audit
 
-scikitplot.agent.evaluate\_audit(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_evaluate.py#L127)
+scikitplot.agent.evaluate\_audit(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_evaluate.py#L127)
 :   Summarise every run in an audit trail.
 
     Parameters:

@@ -1,6 +1,6 @@
 # FallbackRefusedError
 
-exception scikitplot.corpus.FallbackRefusedError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L88)
+exception scikitplot.corpus.FallbackRefusedError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L88)
 :   A fallback was needed and `allow_fallback=False` refused it (R2-5).
 
     Raised when the dense backend (or an Annoy binding) cannot run as

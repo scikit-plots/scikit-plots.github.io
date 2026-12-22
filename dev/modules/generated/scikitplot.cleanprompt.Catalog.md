@@ -1,6 +1,6 @@
 # Catalog
 
-class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *documents=<factory>*, *partial=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L121)
+class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *documents=<factory>*, *partial=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L121)
 :   An immutable set of packs and formats.
 
     Parameters:
@@ -30,7 +30,7 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         * **documents** (*Mapping**[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
         * **partial** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    static code\_vocabulary(*packs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L431)
+    static code\_vocabulary(*packs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L431)
     :   Return the union of the packs’ code sections.
 
         Parameters:
@@ -47,9 +47,9 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         Return type:
         :   CodeSpec
 
-    documents: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L121)
+    documents: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L121)
 
-    static field\_index(*packs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L389)
+    static field\_index(*packs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L389)
     :   Return normalised field name to rule, across packs.
 
         Parameters:
@@ -72,7 +72,7 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [FieldSpec](scikitplot.cleanprompt.FieldSpec.html#scikitplot.cleanprompt.FieldSpec "scikitplot.cleanprompt.FieldSpec")]
 
-    fingerprint(*packs*, *formats*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L460)
+    fingerprint(*packs*, *formats*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L460)
     :   Return a digest of the selected definitions’ content.
 
         Parameters:
@@ -90,7 +90,7 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    format\_for(*path*, *allowed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L343)
+    format\_for(*path*, *allowed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L343)
     :   Return the format that reads a file, or `None`.
 
         Parameters:
@@ -128,9 +128,9 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
 
         ```
 
-    formats: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [FormatSpec](scikitplot.cleanprompt.FormatSpec.html#scikitplot.cleanprompt.FormatSpec "scikitplot.cleanprompt.FormatSpec")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L121)
+    formats: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [FormatSpec](scikitplot.cleanprompt.FormatSpec.html#scikitplot.cleanprompt.FormatSpec "scikitplot.cleanprompt.FormatSpec")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L121)
 
-    merge(*other*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L484)
+    merge(*other*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L484)
     :   Return this catalog with another’s definitions added.
 
         Parameters:
@@ -156,11 +156,11 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         Return type:
         :   [*Catalog*](#scikitplot.cleanprompt.Catalog "scikitplot.cleanprompt._catalog.Catalog")
 
-    packs: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [PackSpec](scikitplot.cleanprompt.PackSpec.html#scikitplot.cleanprompt.PackSpec "scikitplot.cleanprompt.PackSpec")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L121)
+    packs: Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [PackSpec](scikitplot.cleanprompt.PackSpec.html#scikitplot.cleanprompt.PackSpec "scikitplot.cleanprompt.PackSpec")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L121)
 
     partial: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    resolve\_formats(*selection='all'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L295)
+    resolve\_formats(*selection='all'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L295)
     :   Return the formats a selection means, sorted by name.
 
         Parameters:
@@ -182,7 +182,7 @@ class scikitplot.cleanprompt.Catalog(*packs=<factory>*, *formats=<factory>*, *do
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FormatSpec](scikitplot.cleanprompt.FormatSpec.html#scikitplot.cleanprompt.FormatSpec "scikitplot.cleanprompt.FormatSpec"), …]
 
-    resolve\_packs(*selection='all'*, *formats=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L238)
+    resolve\_packs(*selection='all'*, *formats=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L238)
     :   Return the packs a selection means, with their requirements.
 
         Parameters:

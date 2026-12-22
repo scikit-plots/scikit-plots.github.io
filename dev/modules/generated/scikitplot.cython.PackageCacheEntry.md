@@ -1,6 +1,6 @@
 # PackageCacheEntry
 
-class scikitplot.cython.PackageCacheEntry(*key=''*, *build\_dir=PosixPath('.')*, *package\_name=''*, *modules=()*, *artifacts=()*, *created\_utc=None*, *fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L178)
+class scikitplot.cython.PackageCacheEntry(*key=''*, *build\_dir=PosixPath('.')*, *package\_name=''*, *modules=()*, *artifacts=()*, *created\_utc=None*, *fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L178)
 :   A compiled *package* cache entry (multi-module build).
 
     Parameters:

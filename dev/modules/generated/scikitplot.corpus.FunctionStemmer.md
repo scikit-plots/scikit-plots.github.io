@@ -1,6 +1,6 @@
 # FunctionStemmer
 
-class scikitplot.corpus.FunctionStemmer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L498)
+class scikitplot.corpus.FunctionStemmer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L498)
 :   Wrap any `Callable[[str], str]` as a [`StemmerProtocol`](scikitplot.corpus.StemmerProtocol.html#scikitplot.corpus.StemmerProtocol "scikitplot.corpus.StemmerProtocol").
 
     Parameters:
@@ -23,7 +23,7 @@ class scikitplot.corpus.FunctionStemmer(*fn*, *name='custom'*)[[source]](https:/
 
     ```
 
-    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L527)
+    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L527)
     :   Stem *word*.
 
         Parameters:

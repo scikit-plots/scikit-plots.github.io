@@ -1,6 +1,6 @@
 # LowercaseNormalizer
 
-class scikitplot.corpus.LowercaseNormalizer(*locale\_aware=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L494)
+class scikitplot.corpus.LowercaseNormalizer(*locale\_aware=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L494)
 :   Convert the document text to lowercase.
 
     Parameters:
@@ -23,7 +23,7 @@ class scikitplot.corpus.LowercaseNormalizer(*locale\_aware=False*)[[source]](htt
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -41,7 +41,7 @@ class scikitplot.corpus.LowercaseNormalizer(*locale\_aware=False*)[[source]](htt
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L517)
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L517)
     :   Lowercase the text.
 
         Parameters:

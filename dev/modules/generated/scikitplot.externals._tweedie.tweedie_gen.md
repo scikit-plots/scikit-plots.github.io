@@ -1,6 +1,6 @@
 # tweedie\_gen
 
-class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None*, *xtol=1e-14*, *badvalue=None*, *name=None*, *longname=None*, *shapes=None*, *seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_tweedie/_tweedie_dist.py#L59)
+class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None*, *xtol=1e-14*, *badvalue=None*, *name=None*, *longname=None*, *shapes=None*, *seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_tweedie/_tweedie_dist.py#L59)
 :   A Tweedie continuous random variable inherited [`scipy.stats.rv_continuous`](https://scipy.github.io/devdocs/reference/generated/scipy.stats.rv_continuous.html#scipy.stats.rv_continuous "(in SciPy v2.1.0.dev)").
 
     > **See also**
@@ -75,7 +75,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
 
     ```
 
-    \_\_call\_\_(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L913)
+    \_\_call\_\_(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L913)
     :   Freeze the distribution for the given arguments.
 
         Parameters:
@@ -87,7 +87,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **rv\_frozen**rv\_frozen instance
             :   The frozen distribution.
 
-    cdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2135)
+    cdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2135)
     :   Cumulative distribution function of the given RV.
 
         Parameters:
@@ -108,7 +108,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **cdf**ndarray
             :   Cumulative distribution function evaluated at `x`
 
-    entropy(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1262)
+    entropy(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1262)
     :   Differential entropy of the RV.
 
         Parameters:
@@ -135,7 +135,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
 
         ```
 
-    expect(*func=None*, *args=()*, *loc=0*, *scale=1*, *lb=None*, *ub=None*, *conditional=False*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2922)
+    expect(*func=None*, *args=()*, *loc=0*, *scale=1*, *lb=None*, *ub=None*, *conditional=False*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2922)
     :   Calculate expected value of a function with respect to the
         distribution by numerical integration.
 
@@ -251,7 +251,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
 
         ```
 
-    fit(*data*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2552)
+    fit(*data*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2552)
     :   Return estimates of shape (if applicable), location, and scale
         parameters from data. The default estimation method is Maximum
         Likelihood Estimation (MLE), but Method of Moments (MM)
@@ -438,7 +438,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
 
         ```
 
-    fit\_loc\_scale(*data*, *\*args*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2864)
+    fit\_loc\_scale(*data*, *\*args*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2864)
     :   Estimate loc and scale parameters from data using 1st and 2nd moments.
 
         Parameters:
@@ -456,7 +456,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
             **Shat**float
             :   Estimated scale parameter for the data.
 
-    freeze(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L893)
+    freeze(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L893)
     :   Freeze the distribution for the given arguments.
 
         Parameters:
@@ -468,7 +468,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **rv\_frozen**rv\_frozen instance
             :   The frozen distribution.
 
-    interval(*confidence*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1475)
+    interval(*confidence*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1475)
     :   Confidence interval with equal areas around the median.
 
         Parameters:
@@ -503,7 +503,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         in each tail to be less than or equal to `p_tail` (usually
         strictly less).
 
-    isf(*q*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2350)
+    isf(*q*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2350)
     :   Inverse survival function (inverse of `sf`) at q of the given RV.
 
         Parameters:
@@ -524,7 +524,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **x**ndarray or scalar
             :   Quantile corresponding to the upper tail probability q.
 
-    logcdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2177)
+    logcdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2177)
     :   Log of the cumulative distribution function at x of the given RV.
 
         Parameters:
@@ -545,7 +545,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **logcdf**array\_like
             :   Log of the cumulative distribution function evaluated at x
 
-    logpdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2093)
+    logpdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2093)
     :   Log of the probability density function at x of the given RV.
 
         This uses a more numerically accurate calculation if available.
@@ -568,7 +568,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **logpdf**array\_like
             :   Log of the probability density function evaluated at x
 
-    logsf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2260)
+    logsf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2260)
     :   Log of the survival function of the given RV.
 
         Returns the log of the “survival function,” defined as (1 - `cdf`),
@@ -592,7 +592,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **logsf**ndarray
             :   Log of the survival function evaluated at `x`.
 
-    mean(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1402)
+    mean(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1402)
     :   Mean of the distribution.
 
         Parameters:
@@ -610,7 +610,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **mean**float
             :   the mean of the distribution
 
-    median(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1376)
+    median(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1376)
     :   Median of the distribution.
 
         Parameters:
@@ -632,7 +632,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         > `rv_discrete.ppf`
         :   Inverse of the CDF
 
-    moment(*order*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1299)
+    moment(*order*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1299)
     :   non-central moment of distribution of specified order.
 
         Parameters:
@@ -649,14 +649,14 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
             **scale**array\_like, optional
             :   scale parameter (default=1)
 
-    nnlf(*theta*, *x*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1556)
+    nnlf(*theta*, *x*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1556)
     :   Negative loglikelihood function.
         .. rubric:: Notes
 
         This is `-sum(log pdf(x, theta), axis=0)` where `theta` are the
         parameters (including loc and scale).
 
-    pdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2054)
+    pdf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2054)
     :   Probability density function at x of the given RV.
 
         Parameters:
@@ -677,7 +677,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **pdf**ndarray
             :   Probability density function evaluated at x
 
-    ppf(*q*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2305)
+    ppf(*q*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2305)
     :   Percent point function (inverse of `cdf`) at q of the given RV.
 
         Parameters:
@@ -708,7 +708,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         If `random_state` is already a `Generator` or `RandomState`
         instance, that instance is used.
 
-    rvs(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1080)
+    rvs(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1080)
     :   Random variates of given type.
 
         Parameters:
@@ -739,7 +739,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **rvs**ndarray or scalar
             :   Random variates of given `size`.
 
-    sf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L2219)
+    sf(*x*, *\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L2219)
     :   Survival function (1 - `cdf`) at x of the given RV.
 
         Parameters:
@@ -760,7 +760,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **sf**array\_like
             :   Survival function evaluated at x
 
-    stats(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1149)
+    stats(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1149)
     :   Some statistics of the given RV.
 
         Parameters:
@@ -786,7 +786,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **stats**sequence
             :   of requested moments.
 
-    std(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1452)
+    std(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1452)
     :   Standard deviation of the distribution.
 
         Parameters:
@@ -804,7 +804,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **std**float
             :   standard deviation of the distribution
 
-    support(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1521)
+    support(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1521)
     :   Support of the distribution.
 
         Parameters:
@@ -822,7 +822,7 @@ class scikitplot.externals.\_tweedie.tweedie\_gen(*momtype=1*, *a=None*, *b=None
         :   **a, b**array\_like
             :   end-points of the distribution’s support.
 
-    var(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../scipy/stats/_distn_infrastructure.py#L1427)
+    var(*\*args*, *\*\*kwds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../scipy/stats/_distn_infrastructure.py#L1427)
     :   Variance of the distribution.
 
         Parameters:

@@ -1,6 +1,6 @@
 # complete
 
-scikitplot.\_ipymagic.complete(*line*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_completion.py#L58)
+scikitplot.\_ipymagic.complete(*line*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_completion.py#L58)
 :   Return the completions of the last word of a `%scikitplot` line.
 
     Parameters:

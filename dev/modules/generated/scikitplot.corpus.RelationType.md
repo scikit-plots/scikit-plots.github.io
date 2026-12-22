@@ -1,6 +1,6 @@
 # RelationType
 
-class scikitplot.corpus.RelationType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L113)
+class scikitplot.corpus.RelationType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L113)
 :   The kind of relationship an edge asserts.
 
     **Notes**
@@ -8,19 +8,19 @@ class scikitplot.corpus.RelationType(*\*values*)[[source]](https://github.com/sc
     A generic `related` relation is deliberately absent: an edge that does not
     say *how* two things relate cannot be filtered, explained or trusted.
 
-    CONTAINS = 'contains'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    CONTAINS = 'contains'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Parent to child, from `parent_doc_id`.
 
-    PARENT\_OF = 'parent\_of'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    PARENT\_OF = 'parent\_of'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Alias direction of [`CONTAINS`](#scikitplot.corpus.RelationType.CONTAINS "scikitplot.corpus.RelationType.CONTAINS"), kept explicit for readability.
 
-    PRECEDES = 'precedes'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    PRECEDES = 'precedes'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Sequential order within one parent, from the index fields.
 
-    REFERENCES = 'references'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    REFERENCES = 'references'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Outbound reference. Requires G1 body-link extraction; not derived at G0.
 
-    SAME\_SOURCE = 'same\_source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    SAME\_SOURCE = 'same\_source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Document to the source it was read from.
 
     capitalize(*/*)

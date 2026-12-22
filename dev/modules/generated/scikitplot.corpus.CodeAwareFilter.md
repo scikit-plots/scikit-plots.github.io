@@ -1,6 +1,6 @@
 # CodeAwareFilter
 
-class scikitplot.corpus.CodeAwareFilter(*prose=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+class scikitplot.corpus.CodeAwareFilter(*prose=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
 :   Keep code and timed text that are not blank; filter the rest as prose.
 
     The default filter of every reader. A document is kept when it holds a
@@ -39,7 +39,7 @@ class scikitplot.corpus.CodeAwareFilter(*prose=None*)[[source]](https://github.c
 
     ```
 
-    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L793)
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L793)
     :   Return `True` when *doc* is non-blank code or timed text, or prose *prose* keeps.
 
         Parameters:

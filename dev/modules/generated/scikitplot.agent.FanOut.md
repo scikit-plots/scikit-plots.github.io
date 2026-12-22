@@ -1,6 +1,6 @@
 # FanOut
 
-class scikitplot.agent.FanOut(*name*, *branches*, *mode='ordered'*, *max\_workers=None*, *into=None*, *update=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L278)
+class scikitplot.agent.FanOut(*name*, *branches*, *mode='ordered'*, *max\_workers=None*, *into=None*, *update=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L278)
 :   A node that calls several tools, then joins their results.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.agent.FanOut(*name*, *branches*, *mode='ordered'*, *max\_worker
         * **max\_visits** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") *|* *None*)
         * **on\_exhausted** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
-    branches: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Branch](scikitplot.agent.Branch.html#scikitplot.agent.Branch "scikitplot.agent._workflow.Branch"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L278)
+    branches: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Branch](scikitplot.agent.Branch.html#scikitplot.agent.Branch "scikitplot.agent._workflow.Branch"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L278)
 
     into: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -46,7 +46,7 @@ class scikitplot.agent.FanOut(*name*, *branches*, *mode='ordered'*, *max\_worker
 
     mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'ordered'
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L278)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L278)
 
     on\_exhausted: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 

@@ -1,6 +1,6 @@
 # KissRandomState
 
-class scikitplot.random.KissRandomState(*seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
+class scikitplot.random.KissRandomState(*seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/random/__init__.py#L)
 :   NumPy RandomState-compatible interface with complete serialization.
 
     KissRandomState : Inherites from KissGenerator.

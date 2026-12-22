@@ -1,6 +1,6 @@
 # BuildResult
 
-class scikitplot.corpus.BuildResult(*documents=<factory>*, *n\_sources=0*, *n\_raw=0*, *n\_filtered=0*, *n\_normalised=0*, *n\_enriched=0*, *n\_embedded=0*, *index=None*, *errors=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L431)
+class scikitplot.corpus.BuildResult(*documents=<factory>*, *n\_sources=0*, *n\_raw=0*, *n\_filtered=0*, *n\_normalised=0*, *n\_enriched=0*, *n\_embedded=0*, *index=None*, *errors=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L431)
 :   Result of a corpus build operation.
 
     Parameters:
@@ -53,9 +53,9 @@ class scikitplot.corpus.BuildResult(*documents=<factory>*, *n\_sources=0*, *n\_r
 
     ```
 
-    documents: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L431)
+    documents: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L431)
 
-    errors: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L431)
+    errors: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L431)
     :   Structured diagnostics, one per failed source.
 
         Holds [`ErrorRecord`](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord"), not live
@@ -91,7 +91,7 @@ class scikitplot.corpus.BuildResult(*documents=<factory>*, *n\_sources=0*, *n\_r
             :   `(n_sources - len(errors)) / n_sources` in `[0.0, 1.0]`.
                 Returns `1.0` when no sources were processed.
 
-    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L507)
+    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L507)
     :   Return a multi-line human-readable build summary.
 
         Returns:

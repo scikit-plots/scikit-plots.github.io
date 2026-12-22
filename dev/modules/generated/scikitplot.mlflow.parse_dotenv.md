@@ -1,6 +1,6 @@
 # parse\_dotenv
 
-scikitplot.mlflow.parse\_dotenv(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L72)
+scikitplot.mlflow.parse\_dotenv(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_env.py#L72)
 :   Parse a minimal `.env` file containing KEY=VALUE assignments.
 
     Parameters:

@@ -1,6 +1,6 @@
 # plot\_pos
 
-scikitplot.externals.\_probscale.plot\_pos(*data*, *postype=None*, *alpha=None*, *beta=None*, *exceedance=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/viz.py#L302)
+scikitplot.externals.\_probscale.plot\_pos(*data*, *postype=None*, *alpha=None*, *beta=None*, *exceedance=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/viz.py#L302)
 :   Compute the plotting positions for a dataset. Heavily borrows from
     `scipy.stats.mstats.plotting_positions`.
 

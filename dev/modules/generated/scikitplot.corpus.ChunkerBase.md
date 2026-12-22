@@ -1,6 +1,6 @@
 # ChunkerBase
 
-class scikitplot.corpus.ChunkerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L466)
+class scikitplot.corpus.ChunkerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L466)
 :   Abstract base class for all text chunkers.
 
     A chunker receives a block of raw text (one logical unit from the
@@ -48,7 +48,7 @@ class scikitplot.corpus.ChunkerBase[[source]](https://github.com/scikit-plots/sc
 
     ```
 
-    assert\_modality(*doc\_modality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L584)
+    assert\_modality(*doc\_modality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L584)
     :   Raise `ValueError` if this chunker cannot handle *doc\_modality*.
 
         Parameters:
@@ -80,7 +80,7 @@ class scikitplot.corpus.ChunkerBase[[source]](https://github.com/scikit-plots/sc
 
         ```
 
-    abstractmethod chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L536)
+    abstractmethod chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L536)
     :   Segment `text` into a [`ChunkResult`](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult").
 
         **CRITICAL-02 (Phase 2):** Return type unified to `ChunkResult`

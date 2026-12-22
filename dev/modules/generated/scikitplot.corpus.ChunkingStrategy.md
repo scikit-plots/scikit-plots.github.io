@@ -1,6 +1,6 @@
 # ChunkingStrategy
 
-class scikitplot.corpus.ChunkingStrategy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L393)
+class scikitplot.corpus.ChunkingStrategy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L393)
 :   Describes how a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") was segmented from raw text.
 
     **Notes**
@@ -19,36 +19,36 @@ class scikitplot.corpus.ChunkingStrategy(*\*values*)[[source]](https://github.co
 
     ```
 
-    BLOCK = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    BLOCK = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Format-native block unit (ALTO TextBlock, TEI <p>, HTML <div>, etc.).
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   User-supplied chunking logic; opaque to the standard pipeline.
 
-    FIXED\_WINDOW = 'fixed\_window'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FIXED\_WINDOW = 'fixed\_window'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Sliding window of fixed token/character count with configurable overlap.
 
-    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   No chunking applied — the whole document is one chunk.
 
-    PAGE = 'page'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PAGE = 'page'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   One page per chunk, as determined by the source format (PDF, ALTO).
 
-    PARAGRAPH = 'paragraph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    PARAGRAPH = 'paragraph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   One paragraph per chunk, split on blank lines (`\n\n`).
 
-    RECURSIVE = 'recursive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    RECURSIVE = 'recursive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Hierarchical split that falls back through progressively finer separators.
 
         Added in ADR-C22 for the same reason as [`WORD`](#scikitplot.corpus.ChunkingStrategy.WORD "scikitplot.corpus.ChunkingStrategy.WORD").
 
-    SEMANTIC = 'semantic'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SEMANTIC = 'semantic'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Boundary detected by semantic similarity shift (topic segmentation).
 
-    SENTENCE = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SENTENCE = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   One sentence per chunk, produced by a language-model segmenter.
 
-    WORD = 'word'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    WORD = 'word'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Fixed number of words per chunk, produced by [`WordChunker`](scikitplot.corpus.WordChunker.html#scikitplot.corpus.WordChunker "scikitplot.corpus.WordChunker").
 
         Added in ADR-C22 when the deprecated `ChunkStrategy` shim was deleted: the

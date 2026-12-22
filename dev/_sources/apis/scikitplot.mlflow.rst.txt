@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _mlflow_ref:
 
 scikitplot.mlflow
@@ -8,7 +10,6 @@ scikitplot.mlflow
 .. automodule:: scikitplot.mlflow
 
 **User guide.** See the :ref:`mlflow-index` section for further details.
-
 .. _mlflow_ref-cli-helper:
 
 Cli Helper
@@ -23,7 +24,6 @@ Cli Helper
   MlflowServerCliCaps  
   ensure_flags_supported  
   get_mlflow_server_cli_caps
-
 .. _mlflow_ref-compat-helper:
 
 Compat Helper
@@ -36,7 +36,6 @@ Compat Helper
     
   import_mlflow  
   resolve_download_artifacts
-
 .. _mlflow_ref-config-helper:
 
 Config Helper
@@ -56,7 +55,6 @@ Config Helper
     
   ServerConfig  
   SessionConfig
-
 .. _mlflow_ref-container-helper:
 
 Container Helper
@@ -68,7 +66,6 @@ Container Helper
   :template: base.rst
     
   running_in_docker
-
 .. _mlflow_ref-customization-helper:
 
 Customization Helper
@@ -83,7 +80,6 @@ Customization Helper
   get_provider  
   set_provider  
   use_provider
-
 .. _mlflow_ref-env-helper:
 
 Env Helper
@@ -97,7 +93,6 @@ Env Helper
   EnvSnapshot  
   apply_env  
   parse_dotenv
-
 .. _mlflow_ref-error-helper:
 
 Error Helper
@@ -113,7 +108,6 @@ Error Helper
   MlflowNotInstalledError  
   MlflowServerStartError  
   SecurityPolicyViolationError
-
 .. _mlflow_ref-facade-helper:
 
 Facade Helper
@@ -126,7 +120,6 @@ Facade Helper
     
   ArtifactsFacade  
   ModelsFacade
-
 .. _mlflow_ref-project-helper:
 
 Project Helper
@@ -156,7 +149,6 @@ Project Helper
   normalize_mlflow_store_values  
   project_markers  
   set_project_markers
-
 .. _mlflow_ref-readiness-helper:
 
 Readiness Helper
@@ -168,7 +160,6 @@ Readiness Helper
   :template: base.rst
     
   wait_tracking_ready
-
 .. _mlflow_ref-security-helper:
 
 Security Helper
@@ -185,7 +176,6 @@ Security Helper
   get_security_policy  
   security_policy  
   set_security_policy
-
 .. _mlflow_ref-server-helper:
 
 Server Helper
@@ -201,7 +191,6 @@ Server Helper
   build_server_command  
   interpreter_scripts_env  
   spawn_server
-
 .. _mlflow_ref-session-helper:
 
 Session Helper
@@ -216,7 +205,6 @@ Session Helper
   session  
   session_from_file  
   session_from_toml
-
 .. _mlflow_ref-helper:
 
 Helper
@@ -230,7 +218,6 @@ Helper
   MlflowVersion  
   is_mlflow_installed  
   mlflow_version
-
 .. _mlflow_ref-workflow-helper:
 
 Workflow Helper

@@ -1,6 +1,6 @@
 # new\_key
 
-scikitplot.cleanprompt.new\_key()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_crypto.py#L88)
+scikitplot.cleanprompt.new\_key()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_crypto.py#L88)
 :   Generate a fresh vault key.
 
     Returns:

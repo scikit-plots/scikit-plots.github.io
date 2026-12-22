@@ -1,6 +1,6 @@
 # ScikitplotTracingException
 
-exception scikitplot.exceptions.ScikitplotTracingException(*message*, *error\_code=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L511)
+exception scikitplot.exceptions.ScikitplotTracingException(*message*, *error\_code=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L511)
 :   Exception thrown from tracing logic.
 
     Tracing logic should not block the main execution flow in general; hence

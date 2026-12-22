@@ -1,6 +1,6 @@
 # SectionType
 
-class scikitplot.corpus.SectionType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L293)
+class scikitplot.corpus.SectionType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L293)
 :   Semantic label for the role of a text chunk within its source document.
 
     **Notes**
@@ -32,64 +32,64 @@ class scikitplot.corpus.SectionType(*\*values*)[[source]](https://github.com/sci
 
     ```
 
-    ABSTRACT = 'abstract'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    ABSTRACT = 'abstract'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Research-paper abstract — distinguishable from body for citation matching.
 
-    ACKNOWLEDGEMENTS = 'acknowledgements'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    ACKNOWLEDGEMENTS = 'acknowledgements'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Acknowledgements section — typically excluded from content matching.
 
-    CAPTION = 'caption'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CAPTION = 'caption'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Caption attached to a non-figure element (table caption, etc.).
 
-    CODE = 'code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    CODE = 'code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Source-code or pre-formatted block.
 
-    DIALOGUE = 'dialogue'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    DIALOGUE = 'dialogue'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Speaker turn in a dramatic or screenplay source.
 
-    FIGURE = 'figure'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FIGURE = 'figure'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Figure caption or alt-text associated with an image.
 
-    FOOTNOTE = 'footnote'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FOOTNOTE = 'footnote'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Footnote content extracted below the main body.
 
-    HEADER = 'header'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    HEADER = 'header'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Page or section header (running head, masthead, etc.).
 
-    LIST\_ITEM = 'list\_item'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    LIST\_ITEM = 'list\_item'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Bullet-list or numbered-list item — distinct from paragraph prose.
 
-    LYRICS = 'lyrics'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    LYRICS = 'lyrics'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Song lyrics line from an LRC or lyrics file — distinct from prose.
 
-    METADATA = 'metadata'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    METADATA = 'metadata'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Document-level metadata (author, date, abstract, etc.).
 
-    REFERENCES = 'references'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    REFERENCES = 'references'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Reference list — should typically be excluded from semantic matching.
 
-    SIDEBAR = 'sidebar'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SIDEBAR = 'sidebar'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Editorial pull-quote, sidebar, or callout box.
 
-    STAGE\_DIRECTION = 'stage\_direction'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    STAGE\_DIRECTION = 'stage\_direction'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Dramatic stage direction, e.g. `[Enter Hamlet]` — not narrative content.
 
-    TABLE = 'table'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TABLE = 'table'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Tabular data rendered as a text chunk.
 
-    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Body text — the primary content of the document.
 
-    TITLE = 'title'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TITLE = 'title'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Document or section title / heading.
 
-    TRANSCRIPT = 'transcript'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TRANSCRIPT = 'transcript'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Machine-generated ASR transcription (Whisper, etc.) — not human-written.
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Section type could not be determined.
 
-    VERSE = 'verse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    VERSE = 'verse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Poetic line or stanza — metric/phonetic matching differs from prose.
 
     capitalize(*/*)

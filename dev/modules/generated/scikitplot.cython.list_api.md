@@ -1,6 +1,6 @@
 # list\_api
 
-scikitplot.cython.list\_api(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L210)
+scikitplot.cython.list\_api(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L210)
 :   Return the sorted public symbol names in a given stability `tier`.
 
     Parameters:

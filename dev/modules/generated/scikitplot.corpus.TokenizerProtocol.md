@@ -1,6 +1,6 @@
 # TokenizerProtocol
 
-class scikitplot.corpus.TokenizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L215)
+class scikitplot.corpus.TokenizerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L215)
 :   Structural protocol for word tokenizers.
 
     Any object with a `tokenize(text: str) -> list[str]` method satisfies
@@ -22,7 +22,7 @@ class scikitplot.corpus.TokenizerProtocol(*\*args*, *\*\*kwargs*)[[source]](http
 
     ```
 
-    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L237)
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L237)
     :   Tokenize *text* into a list of token strings.
 
         Parameters:

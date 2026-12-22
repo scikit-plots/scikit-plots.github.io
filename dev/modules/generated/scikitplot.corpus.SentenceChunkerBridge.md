@@ -1,12 +1,12 @@
 # SentenceChunkerBridge
 
-class scikitplot.corpus.SentenceChunkerBridge(*inner*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L291)
+class scikitplot.corpus.SentenceChunkerBridge(*inner*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L291)
 :   Bridge for `SentenceChunker` → `ChunkerBase` contract.
 
     Parameters:
     :   **inner** (*Any*)
 
-    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)
+    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)
     :   Chunk *text* and return a `ChunkResult`.
 
         **CRITICAL-02 (Phase 2):** Returns `ChunkResult` directly.
@@ -39,4 +39,4 @@ class scikitplot.corpus.SentenceChunkerBridge(*inner*)[[source]](https://github.
         Use `_to_tuples` to convert to the legacy
         `list[tuple[int, str]]` format if needed for backward compat.
 
-    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'sentence'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)

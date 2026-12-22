@@ -1,6 +1,6 @@
 # RetrievalConfig
 
-class scikitplot.corpus.RetrievalConfig(*top\_k=10*, *match\_mode='semantic'*, *semantic\_threshold=0.0*, *keyword\_threshold=0.0*, *hybrid\_alpha=0.5*, *rrf\_k=60*, *use\_normalized\_text=True*, *case\_sensitive=False*, *backend='auto'*, *index\_kwargs=<factory>*, *annoy\_n\_trees=10*, *annoy\_metric='angular'*, *annoy\_search\_k=-1*, *annoy\_impl='auto'*, *annoy\_dtype=None*, *annoy\_index\_dtype=None*, *allow\_fallback=True*, *probability\_fusion=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L151)
+class scikitplot.corpus.RetrievalConfig(*top\_k=10*, *match\_mode='semantic'*, *semantic\_threshold=0.0*, *keyword\_threshold=0.0*, *hybrid\_alpha=0.5*, *rrf\_k=60*, *use\_normalized\_text=True*, *case\_sensitive=False*, *backend='auto'*, *index\_kwargs=<factory>*, *annoy\_n\_trees=10*, *annoy\_metric='angular'*, *annoy\_search\_k=-1*, *annoy\_impl='auto'*, *annoy\_dtype=None*, *annoy\_index\_dtype=None*, *allow\_fallback=True*, *probability\_fusion=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L151)
 :   Configuration for similarity search.
 
     Parameters:
@@ -135,7 +135,7 @@ class scikitplot.corpus.RetrievalConfig(*top\_k=10*, *match\_mode='semantic'*, *
 
     hybrid\_alpha: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.5
 
-    index\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L151)
+    index\_kwargs: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L151)
 
     keyword\_threshold: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.0
 

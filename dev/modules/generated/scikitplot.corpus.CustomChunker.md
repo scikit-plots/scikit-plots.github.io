@@ -1,6 +1,6 @@
 # CustomChunker
 
-class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L137)
+class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L137)
 :   Wrap any callable as a [`ChunkerBase`](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus._base.ChunkerBase").
 
     The caller provides a `chunk_fn` that accepts `(text: str,
@@ -80,7 +80,7 @@ class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](
 
     ```
 
-    assert\_modality(*doc\_modality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L584)
+    assert\_modality(*doc\_modality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L584)
     :   Raise `ValueError` if this chunker cannot handle *doc\_modality*.
 
         Parameters:
@@ -112,7 +112,7 @@ class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](
 
         ```
 
-    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L241)
+    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L241)
     :   Delegate to the user-supplied `chunk_fn`.
 
         Parameters:
@@ -140,7 +140,7 @@ class scikitplot.corpus.CustomChunker(*chunk\_fn*, *\**, *name=None*)[[source]](
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Identifies which [`ChunkingStrategy`](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")
         this implementation provides. **Must** be defined on every concrete subclass.
 

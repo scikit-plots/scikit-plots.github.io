@@ -1,6 +1,6 @@
 # children
 
-scikitplot.corpus.children(*documents*, *doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_hierarchy.py#L242)
+scikitplot.corpus.children(*documents*, *doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_hierarchy.py#L242)
 :   Return the direct children of `doc_id`.
 
     Parameters:

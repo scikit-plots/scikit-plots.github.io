@@ -1,6 +1,6 @@
 # profiler\_busy\_reason
 
-scikitplot.\_ipymagic.profiler\_busy\_reason()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_profiling.py#L52)
+scikitplot.\_ipymagic.profiler\_busy\_reason()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_profiling.py#L52)
 :   Return why a profiler cannot be enabled now, or None when it can.
 
     Returns:

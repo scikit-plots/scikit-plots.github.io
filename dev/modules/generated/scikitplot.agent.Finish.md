@@ -1,6 +1,6 @@
 # Finish
 
-class scikitplot.agent.Finish(*name*, *answer=None*, *on\_rejected=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L342)
+class scikitplot.agent.Finish(*name*, *answer=None*, *on\_rejected=None*, *max\_visits=None*, *on\_exhausted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L342)
 :   A node that ends the run with an answer.
 
     Parameters:
@@ -29,7 +29,7 @@ class scikitplot.agent.Finish(*name*, *answer=None*, *on\_rejected=None*, *max\_
 
     max\_visits: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L342)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L342)
 
     on\_exhausted: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 

@@ -1,6 +1,6 @@
 # wait\_tracking\_ready
 
-scikitplot.mlflow.wait\_tracking\_ready(*tracking\_uri*, *timeout\_s*, *\**, *server=None*, *poll\_interval\_s=0.2*, *request\_timeout\_s=2.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_readiness.py#L63)
+scikitplot.mlflow.wait\_tracking\_ready(*tracking\_uri*, *timeout\_s*, *\**, *server=None*, *poll\_interval\_s=0.2*, *request\_timeout\_s=2.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_readiness.py#L63)
 :   Wait until the MLflow tracking REST API responds.
 
     Parameters:

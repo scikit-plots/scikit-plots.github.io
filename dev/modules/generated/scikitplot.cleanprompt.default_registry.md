@@ -1,6 +1,6 @@
 # default\_registry
 
-scikitplot.cleanprompt.default\_registry(*kinds=None*, *literal\_terms=None*, *literal\_kind='CUSTOM'*, *word\_boundary=False*, *ignore\_case=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L653)
+scikitplot.cleanprompt.default\_registry(*kinds=None*, *literal\_terms=None*, *literal\_kind='CUSTOM'*, *word\_boundary=False*, *ignore\_case=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L653)
 :   Build a registry from the pattern library, plus optional literal terms.
 
     Parameters:

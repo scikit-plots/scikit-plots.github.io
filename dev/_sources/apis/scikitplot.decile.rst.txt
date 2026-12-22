@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _decile_ref:
 
 scikitplot.decile
@@ -8,7 +10,6 @@ scikitplot.decile
 .. automodule:: scikitplot.decile
 
 **User guide.** See the :ref:`decile-index` section for further details.
-
 .. _decile_ref-key-to-datascience--kds:
 
 Key To DataScience: kds
@@ -33,7 +34,6 @@ Key To DataScience: kds
   kds.plot_lift_decile_wise  
   kds.plot_ks_statistic  
   kds.report
-
 .. _decile_ref-modelplotpy-initializer-object:
 
 ModelPlotPy Initializer object
@@ -50,7 +50,6 @@ ModelPlotPy Initializer object
   :template: base.rst
     
   modelplotpy.ModelPlotPy
-
 .. _decile_ref-modelplotpy-initializer-object-2:
 
 ModelPlotPy Initializer object
@@ -70,7 +69,6 @@ ModelPlotPy Initializer object
     
   ModelPlotPy  
   summarize_selection
-
 .. _decile_ref-cumulative--gains--lift-and-response-plots:
 
 (Cumulative) Gains, Lift and Response Plots
@@ -88,7 +86,6 @@ ModelPlotPy Initializer object
   plot_cumlift  
   plot_cumgains  
   plot_all
-
 .. _decile_ref-business-savvy-financial-insight-plots:
 
 Business-savvy Financial Insight Plots

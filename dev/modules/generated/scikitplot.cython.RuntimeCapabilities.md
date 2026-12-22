@@ -1,6 +1,6 @@
 # RuntimeCapabilities
 
-class scikitplot.cython.RuntimeCapabilities(*gil\_enabled*, *free\_threaded\_build*, *in\_main\_interpreter*, *supports\_unload*, *supports\_fork\_after\_load*, *platform*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L421)
+class scikitplot.cython.RuntimeCapabilities(*gil\_enabled*, *free\_threaded\_build*, *in\_main\_interpreter*, *supports\_unload*, *supports\_fork\_after\_load*, *platform*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L421)
 :   Declared contract for native-extension runtime lifecycle (CYTHON-ABI-001).
 
     Native extensions cannot generally be unloaded safely, and behavior under a
@@ -52,13 +52,13 @@ class scikitplot.cython.RuntimeCapabilities(*gil\_enabled*, *free\_threaded\_bui
     count(*value*, */*)
     :   Return number of occurrences of value.
 
-    free\_threaded\_build: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    free\_threaded\_build: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 1
 
-    gil\_enabled: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    gil\_enabled: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 0
 
-    in\_main\_interpreter: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    in\_main\_interpreter: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 2
 
     index(*value*, *start=0*, *stop=sys.maxsize*, */*)
@@ -66,11 +66,11 @@ class scikitplot.cython.RuntimeCapabilities(*gil\_enabled*, *free\_threaded\_bui
 
         Raises ValueError if the value is not present.
 
-    platform: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    platform: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 5
 
-    supports\_fork\_after\_load: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    supports\_fork\_after\_load: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 4
 
-    supports\_unload: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    supports\_unload: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 3

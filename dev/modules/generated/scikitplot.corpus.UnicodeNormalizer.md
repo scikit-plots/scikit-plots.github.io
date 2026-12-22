@@ -1,6 +1,6 @@
 # UnicodeNormalizer
 
-class scikitplot.corpus.UnicodeNormalizer(*form='NFC'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L259)
+class scikitplot.corpus.UnicodeNormalizer(*form='NFC'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L259)
 :   Apply Unicode normalisation (NFC, NFD, NFKC, or NFKD).
 
     Parameters:
@@ -24,7 +24,7 @@ class scikitplot.corpus.UnicodeNormalizer(*form='NFC'*)[[source]](https://github
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -42,7 +42,7 @@ class scikitplot.corpus.UnicodeNormalizer(*form='NFC'*)[[source]](https://github
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L290)
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L290)
     :   Apply Unicode normalisation to the text.
 
         Parameters:

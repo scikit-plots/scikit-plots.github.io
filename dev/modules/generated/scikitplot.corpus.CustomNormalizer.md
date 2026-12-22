@@ -1,6 +1,6 @@
 # CustomNormalizer
 
-class scikitplot.corpus.CustomNormalizer(*fn*, *\**, *name=None*, *text\_mode=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L396)
+class scikitplot.corpus.CustomNormalizer(*fn*, *\**, *name=None*, *text\_mode=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L396)
 :   Wrap any callable as a `NormalizerBase`.
 
     Parameters:
@@ -72,7 +72,7 @@ class scikitplot.corpus.CustomNormalizer(*fn*, *\**, *name=None*, *text\_mode=Fa
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L493)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L493)
     :   Apply the user-supplied callable to `doc`.
 
         Parameters:

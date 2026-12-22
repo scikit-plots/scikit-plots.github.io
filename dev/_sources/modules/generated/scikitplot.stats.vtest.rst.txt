@@ -1,0 +1,12 @@
+﻿vtest
+=====
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: vtest
+
+.. minigallery:: scikitplot.stats.vtest
+   :add-heading: Gallery examples
+   :heading-level: -

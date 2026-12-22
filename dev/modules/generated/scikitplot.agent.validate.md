@@ -1,6 +1,6 @@
 # validate
 
-scikitplot.agent.validate(*schema*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_schema.py#L248)
+scikitplot.agent.validate(*schema*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_schema.py#L248)
 :   Return the reasons `instance` does not match `schema`.
 
     Parameters:

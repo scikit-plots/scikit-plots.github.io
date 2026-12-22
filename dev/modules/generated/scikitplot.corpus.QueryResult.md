@@ -1,6 +1,6 @@
 # QueryResult
 
-class scikitplot.corpus.QueryResult(*documents*, *total*, *query*, *filter\_support=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L181)
+class scikitplot.corpus.QueryResult(*documents*, *total*, *query*, *filter\_support=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L181)
 :   Result container returned by [`StorageBase.query`](scikitplot.corpus.StorageBase.html#scikitplot.corpus.StorageBase.query "scikitplot.corpus.StorageBase.query").
 
     Parameters:
@@ -37,19 +37,19 @@ class scikitplot.corpus.QueryResult(*documents*, *total*, *query*, *filter\_supp
 
     ```
 
-    documents: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L181)
+    documents: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L181)
 
     property emulated\_filters: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Names of filters answered by a fallback path rather than natively.
 
-    filter\_support: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [FilterSupport](scikitplot.corpus.FilterSupport.html#scikitplot.corpus.FilterSupport "scikitplot.corpus._storage._storage.FilterSupport")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L181)
+    filter\_support: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [FilterSupport](scikitplot.corpus.FilterSupport.html#scikitplot.corpus.FilterSupport "scikitplot.corpus._storage._storage.FilterSupport")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L181)
 
     property has\_more: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Return `True` if there are more pages beyond this one.
 
-    query: [StorageQuery](scikitplot.corpus.StorageQuery.html#scikitplot.corpus.StorageQuery "scikitplot.corpus._storage._storage.StorageQuery")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L181)
+    query: [StorageQuery](scikitplot.corpus.StorageQuery.html#scikitplot.corpus.StorageQuery "scikitplot.corpus._storage._storage.StorageQuery")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L181)
 
-    require\_native()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L229)
+    require\_native()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L229)
     :   Raise if any requested filter was emulated rather than native.
 
         Raises:
@@ -65,4 +65,4 @@ class scikitplot.corpus.QueryResult(*documents*, *total*, *query*, *filter\_supp
         when comparing ranking quality across backends, where a substring scan
         and an FTS5 index are not interchangeable.
 
-    total: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L181)
+    total: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L181)

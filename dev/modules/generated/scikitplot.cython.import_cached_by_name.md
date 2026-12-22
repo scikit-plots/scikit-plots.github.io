@@ -1,6 +1,6 @@
 # import\_cached\_by\_name
 
-scikitplot.cython.import\_cached\_by\_name(*module\_name*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1241)
+scikitplot.cython.import\_cached\_by\_name(*module\_name*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1241)
 :   Import the newest cached module entry matching `module_name`.
 
     Parameters:

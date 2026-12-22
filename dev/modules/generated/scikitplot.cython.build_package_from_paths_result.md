@@ -1,6 +1,6 @@
 # build\_package\_from\_paths\_result
 
-scikitplot.cython.build\_package\_from\_paths\_result(*modules*, *\**, *package\_name*, *profile=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1099)
+scikitplot.cython.build\_package\_from\_paths\_result(*modules*, *\**, *package\_name*, *profile=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1099)
 :   Build and import a multi-module extension package from `.pyx` file paths.
 
     Parameters:

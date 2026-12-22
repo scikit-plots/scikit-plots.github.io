@@ -1,6 +1,6 @@
 # context\_texts
 
-scikitplot.corpus.context\_texts(*contexts*, *\**, *label='contexts'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L399)
+scikitplot.corpus.context\_texts(*contexts*, *\**, *label='contexts'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L399)
 :   Return the texts of retrieved contexts, in order.
 
     Parameters:

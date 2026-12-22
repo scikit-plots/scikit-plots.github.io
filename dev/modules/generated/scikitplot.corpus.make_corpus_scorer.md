@@ -1,6 +1,6 @@
 # make\_corpus\_scorer
 
-scikitplot.corpus.make\_corpus\_scorer(*score\_func*, *\**, *response\_method='predict'*, *greater\_is\_better=True*, *id\_getter=None*, *on\_degraded='raise'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L407)
+scikitplot.corpus.make\_corpus\_scorer(*score\_func*, *\**, *response\_method='predict'*, *greater\_is\_better=True*, *id\_getter=None*, *on\_degraded='raise'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_scorer.py#L407)
 :   Make a scikit-learn compatible scorer from a corpus metric.
 
     Parameters:

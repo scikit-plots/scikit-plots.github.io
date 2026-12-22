@@ -1,6 +1,6 @@
 # bootstrap
 
-scikitplot.cexternals.\_astropy.stats.bootstrap(*data*, *bootnum=100*, *samples=None*, *bootfunc=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1004)
+scikitplot.cexternals.\_astropy.stats.bootstrap(*data*, *bootnum=100*, *samples=None*, *bootfunc=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L1004)
 :   Performs bootstrap resampling on numpy arrays.
 
     Bootstrap resampling is used to understand confidence intervals of sample

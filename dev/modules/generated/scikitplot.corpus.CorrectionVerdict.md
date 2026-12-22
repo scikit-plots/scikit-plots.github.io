@@ -1,18 +1,18 @@
 # CorrectionVerdict
 
-class scikitplot.corpus.CorrectionVerdict(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L94)
+class scikitplot.corpus.CorrectionVerdict(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L94)
 :   What the corrective retrieval came to.
 
-    ABSTAINED = 'abstained'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    ABSTAINED = 'abstained'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   No round was correct or ambiguous; no hit is returned.
 
-    ACCEPTED = 'accepted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    ACCEPTED = 'accepted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   The first round was graded correct.
 
-    CORRECTED = 'corrected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    CORRECTED = 'corrected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   A later round, with a rewritten query, was graded correct.
 
-    PARTIAL = 'partial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    PARTIAL = 'partial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   No round was correct; the ambiguous rounds’ hits, fused, are returned.
 
     capitalize(*/*)

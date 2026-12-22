@@ -7,6 +7,7 @@ exposed to Python via Cython and Pybind11 bindings. These utilities are intended
 for experimental and performance-critical use cases.
 
 **User guide.** See the [C-Experimental (experimental)](../user_guide/cexperimental/index.html#cexperimental-index) section for further details.
+.. \_cexperimental\_ref-cython-bindings-samples:
 
 ## Cython Bindings samples
 

@@ -1,6 +1,6 @@
 # run\_command
 
-scikitplot.\_ipymagic.run\_command(*args*, *\**, *stdin=None*, *settings=None*, *out=None*, *err=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L605)
+scikitplot.\_ipymagic.run\_command(*args*, *\**, *stdin=None*, *settings=None*, *out=None*, *err=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_bridge.py#L605)
 :   Run one `scikitplot` command and return its result.
 
     Parameters:

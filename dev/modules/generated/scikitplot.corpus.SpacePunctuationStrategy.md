@@ -1,6 +1,6 @@
 # SpacePunctuationStrategy
 
-class scikitplot.corpus.SpacePunctuationStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L322)
+class scikitplot.corpus.SpacePunctuationStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L322)
 :   Whitespace-and-punctuation segmentation for space-delimited scripts.
 
     Covers: Latin, Cyrillic, Greek, Armenian, Georgian, Ethiopic, and any
@@ -13,7 +13,7 @@ class scikitplot.corpus.SpacePunctuationStrategy[[source]](https://github.com/sc
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L337)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L337)
     :   Segment *span* by whitespace (words) or sentence boundary (sentences).
 
         Parameters:

@@ -1,6 +1,6 @@
 # LanguageDetectionNormalizer
 
-class scikitplot.corpus.LanguageDetectionNormalizer(*fallback\_language=None*, *min\_confidence=0.7*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L625)
+class scikitplot.corpus.LanguageDetectionNormalizer(*fallback\_language=None*, *min\_confidence=0.7*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L625)
 :   Detect document language and set `CorpusDocument.language`.
 
     Uses `langdetect` (`pip install langdetect`) which is a port of
@@ -39,7 +39,7 @@ class scikitplot.corpus.LanguageDetectionNormalizer(*fallback\_language=None*, *
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L672)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L672)
     :   Detect language and update `doc.language`.
 
         Parameters:

@@ -1,6 +1,6 @@
 # get\_include
 
-scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/nc/__init__.py#L53)
+scikitplot.nc.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/nc/__init__.py#L53)
 :   Return the absolute path to the NumCpp C++ headers include directory.
 
     Returns:

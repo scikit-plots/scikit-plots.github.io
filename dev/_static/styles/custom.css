@@ -31,11 +31,16 @@ code.literal {
 
 /* Primary sidebar */
 .bd-sidebar-primary {
-  width: 22.5%;
-  min-width: 16rem;
+  /* Set the variable, never `width` or `min-width`. The theme computes the width
+     from this variable and sets it to 4rem when a reader presses "Collapse Sidebar"
+     (`.pst-squeeze`); a fixed width kept an empty column of full size.
+     Below 960px the sidebar is a drawer, whose width belongs to the theme. */
   /* The version switcher button in the sidebar is ill-styled */
   /* The section navigation part is too close to the right boundary (originally an even
      larger negative right margin was used) */ }
+  @media (min-width: 960px) {
+    .bd-sidebar-primary:not(.pst-squeeze) {
+      --pst-sidebar-primary-width: max(22.5%, 16rem); } }
   .bd-sidebar-primary button.version-switcher__button {
     margin-bottom: unset;
     margin-left: 0.3rem;

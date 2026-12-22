@@ -1,6 +1,6 @@
 # to\_jsonl
 
-scikitplot.corpus.to\_jsonl(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L482)
+scikitplot.corpus.to\_jsonl(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L482)
 :   Yield documents as newline-delimited JSON strings.
 
     Parameters:

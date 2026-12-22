@@ -1,6 +1,6 @@
 # ContentType
 
-class scikitplot.corpus.ContentType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L163)
+class scikitplot.corpus.ContentType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L163)
 :   MIME-style content type for raw document payloads.
 
     Parameters:
@@ -34,25 +34,25 @@ class scikitplot.corpus.ContentType(*\*values*)[[source]](https://github.com/sci
         **UNKNOWN**
         :   Content type could not be determined.
 
-    CODE = 'text/x-code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    CODE = 'text/x-code'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    CSV = 'text/csv'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    CSV = 'text/csv'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    DOCX = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    DOCX = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    HTML = 'text/html'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    HTML = 'text/html'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    JSON = 'application/json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    JSON = 'application/json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    JSONL = 'application/jsonl'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    JSONL = 'application/jsonl'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    MARKDOWN = 'text/markdown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    MARKDOWN = 'text/markdown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PDF = 'application/pdf'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PDF = 'application/pdf'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PLAIN\_TEXT = 'text/plain'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PLAIN\_TEXT = 'text/plain'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    UNKNOWN = 'application/octet-stream'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    UNKNOWN = 'application/octet-stream'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

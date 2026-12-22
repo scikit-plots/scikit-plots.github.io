@@ -1,0 +1,12 @@
+﻿kuiper\_false\_positive\_probability
+====================================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: kuiper_false_positive_probability
+
+.. minigallery:: scikitplot.stats.kuiper_false_positive_probability
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -1,6 +1,6 @@
 # CJKCharacterStrategy
 
-class scikitplot.corpus.CJKCharacterStrategy(*\**, *prefer\_jieba=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L506)
+class scikitplot.corpus.CJKCharacterStrategy(*\**, *prefer\_jieba=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L506)
 :   Character-level segmentation for Han (Chinese logograph) script.
 
     Each Han ideograph is its own token. Non-Han runs (Latin digits,
@@ -16,7 +16,7 @@ class scikitplot.corpus.CJKCharacterStrategy(*\**, *prefer\_jieba=True*)[[source
     Parameters:
     :   **prefer\_jieba** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L545)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L545)
     :   Segment Han *span* at character or word level.
 
         Parameters:

@@ -1,6 +1,6 @@
 # IndexIOMixin
 
-class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L205)
+class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L205)
 :   Mixin adding explicit Annoy-native persistence helpers.
 
     The concrete class must provide low-level Annoy methods, typically from the
@@ -18,7 +18,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
     * [`save_bundle`](#scikitplot.annoy.IndexIOMixin.save_bundle "scikitplot.annoy.IndexIOMixin.save_bundle") / [`load_bundle`](#scikitplot.annoy.IndexIOMixin.load_bundle "scikitplot.annoy.IndexIOMixin.load_bundle") require `to_json` /
       `from_json` (compose with [`MetaMixin`](scikitplot.annoy.MetaMixin.html#scikitplot.annoy.MetaMixin "scikitplot.annoy._mixins._meta.MetaMixin")).
 
-    classmethod from\_bytes(*data*, *\**, *f=None*, *metric=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L637)
+    classmethod from\_bytes(*data*, *\**, *f=None*, *metric=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L637)
     :   Construct a new index and load it from serialized bytes.
 
         Parameters:
@@ -66,7 +66,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
         For `data` if fed `to_bytes(format='native') required params
         ``f``, `metric`.
 
-    classmethod load\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L492)
+    classmethod load\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L492)
     :   Load a bundle published by [`save_bundle`](#scikitplot.annoy.IndexIOMixin.save_bundle "scikitplot.annoy.IndexIOMixin.save_bundle").
 
         Parameters:
@@ -128,7 +128,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
         `load=False`, so a location recorded by an older writer is never
         opened; such a location is reported at INFO and otherwise ignored.
 
-    classmethod load\_index(*f*, *metric*, *path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L267)
+    classmethod load\_index(*f*, *metric*, *path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L267)
     :   Load (mmap) an Annoy index file into this object.
 
         Parameters:
@@ -161,7 +161,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
         Return type:
         :   Self
 
-    save\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename='index.ann'*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L322)
+    save\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename='index.ann'*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L322)
     :   Publish a *directory bundle* holding the metadata and the index.
 
         Parameters:
@@ -231,7 +231,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
         `scikitplot.annoy._mixins._io`: DEBUG for each step, WARNING when a
         failed publication is undone.
 
-    save\_index(*path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L228)
+    save\_index(*path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L228)
     :   Persist the Annoy index to disk.
 
         Parameters:
@@ -255,7 +255,7 @@ class scikitplot.annoy.IndexIOMixin[[source]](https://github.com/scikit-plots/sc
         Return type:
         :   Self
 
-    to\_bytes(*format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L582)
+    to\_bytes(*format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L582)
     :   Serialize the built index to bytes (backend `serialize`).
 
         Parameters:

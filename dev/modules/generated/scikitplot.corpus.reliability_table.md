@@ -1,6 +1,6 @@
 # reliability\_table
 
-scikitplot.corpus.reliability\_table(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_calibration.py#L236)
+scikitplot.corpus.reliability\_table(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_calibration.py#L236)
 :   Per-bin mean predicted probability against observed relevance frequency.
 
     Parameters:

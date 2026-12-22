@@ -1,6 +1,6 @@
 # biweight\_midcorrelation
 
-scikitplot.cexternals.\_astropy.stats.biweight\_midcorrelation(*x*, *y*, *c=9.0*, *M=None*, *modify\_sample\_size=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L714)
+scikitplot.cexternals.\_astropy.stats.biweight\_midcorrelation(*x*, *y*, *c=9.0*, *M=None*, *modify\_sample\_size=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/biweight.py#L714)
 :   Compute the biweight midcorrelation between two variables.
 
     The [biweight midcorrelation](https://en.wikipedia.org/wiki/Biweight_midcorrelation) is a

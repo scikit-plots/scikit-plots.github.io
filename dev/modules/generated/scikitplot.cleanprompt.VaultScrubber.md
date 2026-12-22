@@ -1,6 +1,6 @@
 # VaultScrubber
 
-class scikitplot.cleanprompt.VaultScrubber(*owner=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L648)
+class scikitplot.cleanprompt.VaultScrubber(*owner=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L648)
 :   Keep a vault’s values out of every log record for as long as it holds them.
 
     **Notes**
@@ -20,7 +20,7 @@ class scikitplot.cleanprompt.VaultScrubber(*owner=None*)[[source]](https://githu
     Parameters:
     :   **owner** ([*object*](https://docs.python.org/3/builtins/functions.html#object "(in Python v3.15)") *|* *None*)
 
-    add(*secrets*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L681)
+    add(*secrets*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L681)
     :   Scrub these surfaces too.
 
         Parameters:
@@ -29,7 +29,7 @@ class scikitplot.cleanprompt.VaultScrubber(*owner=None*)[[source]](https://githu
         Return type:
         :   None
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L691)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L691)
     :   Stop scrubbing this vault’s surfaces and forget them.
 
         Return type:

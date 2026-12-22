@@ -1,6 +1,6 @@
 # get\_security\_policy
 
-scikitplot.mlflow.get\_security\_policy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L694)
+scikitplot.mlflow.get\_security\_policy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L694)
 :   Return the currently active [`SecurityPolicy`](scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy"), or `None`.
 
     Returns:

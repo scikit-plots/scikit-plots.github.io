@@ -1,6 +1,6 @@
 # import\_pinned
 
-scikitplot.cython.import\_pinned(*alias*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L904)
+scikitplot.cython.import\_pinned(*alias*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L904)
 :   Import a pinned alias and return the loaded module(s).
 
     Returns:

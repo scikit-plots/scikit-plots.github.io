@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _cexperimental_ref:
 
 scikitplot.cexperimental
@@ -8,7 +10,6 @@ scikitplot.cexperimental
 .. automodule:: scikitplot.cexperimental
 
 **User guide.** See the :ref:`cexperimental-index` section for further details.
-
 .. _cexperimental_ref-cython-bindings-samples:
 
 Cython Bindings samples
@@ -29,7 +30,6 @@ Cython Bindings samples
   _cy_cexperimental.expit  
   _cy_cexperimental.log_expit  
   _cy_cexperimental.logit
-
 .. _cexperimental_ref-pybind11-bindings-samples:
 
 Pybind11 Bindings samples
@@ -48,7 +48,6 @@ Pybind11 Bindings samples
   :template: base.rst
     
   _py_cexperimental.py_print
-
 .. _cexperimental_ref-python-samples:
 
 Python samples

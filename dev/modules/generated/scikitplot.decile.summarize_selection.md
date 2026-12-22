@@ -1,6 +1,6 @@
 # summarize\_selection
 
-scikitplot.decile.summarize\_selection(*plot\_input*, *\**, *ntile=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L4152)
+scikitplot.decile.summarize\_selection(*plot\_input*, *\**, *ntile=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L4152)
 :   Return a standardized summary row per group at a selected ntile.
 
     Parameters:

@@ -1,27 +1,27 @@
 # StopReason
 
-class scikitplot.agent.StopReason(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L77)
+class scikitplot.agent.StopReason(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L77)
 :   Why a run is no longer running. Set whenever the status is not running.
 
-    APPROVAL\_REQUIRED = 'approval\_required'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    APPROVAL\_REQUIRED = 'approval\_required'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    DONE = 'done'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    DONE = 'done'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    DONE\_CHECK\_FAILED = 'done\_check\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    DONE\_CHECK\_FAILED = 'done\_check\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    INVALID\_DECISION = 'invalid\_decision'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    INVALID\_DECISION = 'invalid\_decision'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    MAX\_COST = 'max\_cost'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    MAX\_COST = 'max\_cost'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    MAX\_STEPS = 'max\_steps'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    MAX\_STEPS = 'max\_steps'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    MAX\_TOKENS = 'max\_tokens'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    MAX\_TOKENS = 'max\_tokens'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    PLANNER\_FAILED = 'planner\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    PLANNER\_FAILED = 'planner\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    TIMEOUT = 'timeout'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    TIMEOUT = 'timeout'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    USAGE\_NOT\_REPORTED = 'usage\_not\_reported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    USAGE\_NOT\_REPORTED = 'usage\_not\_reported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

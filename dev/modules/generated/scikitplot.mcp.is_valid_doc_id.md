@@ -1,6 +1,6 @@
 # is\_valid\_doc\_id
 
-scikitplot.mcp.is\_valid\_doc\_id(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L95)
+scikitplot.mcp.is\_valid\_doc\_id(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L95)
 :   Return whether `value` is an acceptable document identifier.
 
     Parameters:

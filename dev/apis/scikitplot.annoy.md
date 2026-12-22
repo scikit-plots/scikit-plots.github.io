@@ -69,6 +69,7 @@ Github. https://github.com/spotify/annoy](https://github.com/spotify/annoy)
 ```
 
 **User guide.** See the [Annoy vector search](../user_guide/annoy/index.html#annoy-index) section for further details.
+.. \_annoy\_ref-annoy–mod-cython–based–scikitplot-annoy-annoy:
 
 ## ANNoy (`cython` based `scikitplot/annoy/_annoy`)
 

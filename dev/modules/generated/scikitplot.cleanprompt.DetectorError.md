@@ -1,6 +1,6 @@
 # DetectorError
 
-exception scikitplot.cleanprompt.DetectorError(*message*, *detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L79)
+exception scikitplot.cleanprompt.DetectorError(*message*, *detector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L79)
 :   A detector raised while scanning.
 
     Parameters:

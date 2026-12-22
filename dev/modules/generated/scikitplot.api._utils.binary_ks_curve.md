@@ -1,6 +1,6 @@
 # binary\_ks\_curve
 
-scikitplot.api.\_utils.binary\_ks\_curve(*y\_true*, *y\_probas*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/_utils/_helpers.py#L251)
+scikitplot.api.\_utils.binary\_ks\_curve(*y\_true*, *y\_probas*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/_utils/_helpers.py#L251)
 :   Generate the data points necessary to plot the Kolmogorov-Smirnov (KS)
     curve for binary classification tasks.
 

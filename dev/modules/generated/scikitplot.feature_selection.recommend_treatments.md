@@ -1,6 +1,6 @@
 # recommend\_treatments
 
-scikitplot.feature\_selection.recommend\_treatments(*schema*, *\**, *rule=None*, *role='feature'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_analysis.py#L360)
+scikitplot.feature\_selection.recommend\_treatments(*schema*, *\**, *rule=None*, *role='feature'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_analysis.py#L360)
 :   Recommend an ordered preprocessing chain per feature.
 
     Parameters:

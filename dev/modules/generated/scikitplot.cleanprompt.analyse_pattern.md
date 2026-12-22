@@ -1,6 +1,6 @@
 # analyse\_pattern
 
-scikitplot.cleanprompt.analyse\_pattern(*source*, *flags=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_pattern_risk.py#L865)
+scikitplot.cleanprompt.analyse\_pattern(*source*, *flags=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_pattern_risk.py#L865)
 :   Report the shapes in `source` that can backtrack catastrophically.
 
     Parameters:

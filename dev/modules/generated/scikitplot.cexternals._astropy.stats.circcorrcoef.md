@@ -1,6 +1,6 @@
 # circcorrcoef
 
-scikitplot.cexternals.\_astropy.stats.circcorrcoef(*alpha*, *beta*, *axis=None*, *weights\_alpha=None*, *weights\_beta=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L338)
+scikitplot.cexternals.\_astropy.stats.circcorrcoef(*alpha*, *beta*, *axis=None*, *weights\_alpha=None*, *weights\_beta=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L338)
 :   Computes the circular correlation coefficient between two array of
     circular data.
 

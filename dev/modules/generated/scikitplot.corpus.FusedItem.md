@@ -1,6 +1,6 @@
 # FusedItem
 
-class scikitplot.corpus.FusedItem(*key*, *score*, *contributions*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L140)
+class scikitplot.corpus.FusedItem(*key*, *score*, *contributions*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L140)
 :   One item of a fused ranking.
 
     Parameters:
@@ -18,8 +18,8 @@ class scikitplot.corpus.FusedItem(*key*, *score*, *contributions*)[[source]](htt
         * **score** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * **contributions** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*FusionContribution*](scikitplot.corpus.FusionContribution.html#scikitplot.corpus.FusionContribution "scikitplot.corpus._fusion.FusionContribution")*,* *...**]*)
 
-    contributions: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FusionContribution](scikitplot.corpus.FusionContribution.html#scikitplot.corpus.FusionContribution "scikitplot.corpus._fusion.FusionContribution"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L140)
+    contributions: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FusionContribution](scikitplot.corpus.FusionContribution.html#scikitplot.corpus.FusionContribution "scikitplot.corpus._fusion.FusionContribution"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L140)
 
-    key: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L140)
+    key: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L140)
 
-    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L140)
+    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L140)

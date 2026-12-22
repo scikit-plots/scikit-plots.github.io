@@ -3,6 +3,7 @@
 Various utilities to help with development.
 
 **Developer guide.** See the [Contributing Guidelines to scikit-plots](../devel/index.html#developers-guide-index) section for further details.
+.. \_utils\_ref-time-utilities:
 
 ## Time Utilities
 

@@ -1,6 +1,6 @@
 # read\_meta
 
-scikitplot.cython.read\_meta(*build\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L513)
+scikitplot.cython.read\_meta(*build\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L513)
 :   Read `meta.json` from a build directory.
 
     Parameters:

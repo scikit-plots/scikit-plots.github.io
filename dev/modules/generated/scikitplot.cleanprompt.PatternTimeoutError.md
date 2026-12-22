@@ -1,6 +1,6 @@
 # PatternTimeoutError
 
-exception scikitplot.cleanprompt.PatternTimeoutError(*message*, *detector*, *pack*, *kind*, *seconds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L97)
+exception scikitplot.cleanprompt.PatternTimeoutError(*message*, *detector*, *pack*, *kind*, *seconds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L97)
 :   A custom pack pattern ran past the pattern time limit on one document.
 
     Parameters:

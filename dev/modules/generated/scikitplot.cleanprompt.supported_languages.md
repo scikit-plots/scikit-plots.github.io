@@ -1,6 +1,6 @@
 # supported\_languages
 
-scikitplot.cleanprompt.supported\_languages()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L162)
+scikitplot.cleanprompt.supported\_languages()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L162)
 :   Return every language code with a dedicated model.
 
     Returns:

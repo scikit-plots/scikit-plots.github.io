@@ -1,6 +1,6 @@
 # Redactor
 
-class scikitplot.cleanprompt.Redactor(*policy=None*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engine.py#L555)
+class scikitplot.cleanprompt.Redactor(*policy=None*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engine.py#L555)
 :   Reusable, stateless redactor.
 
     Parameters:
@@ -50,7 +50,7 @@ class scikitplot.cleanprompt.Redactor(*policy=None*, *registry=None*)[[source]](
     policy
     :   !! processed by numpydoc !!
 
-    redact(*text*, *extra\_terms=None*, *extra\_kind='CUSTOM'*, *word\_boundary=False*, *seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engine.py#L611)
+    redact(*text*, *extra\_terms=None*, *extra\_kind='CUSTOM'*, *word\_boundary=False*, *seed=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engine.py#L611)
     :   Replace sensitive values in `text` with stable placeholders.
 
         Parameters:

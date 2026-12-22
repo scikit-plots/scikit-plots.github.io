@@ -1,6 +1,6 @@
 # filterable\_fields
 
-scikitplot.corpus.filterable\_fields()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L519)
+scikitplot.corpus.filterable\_fields()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L519)
 :   Return the document fields a filter may name.
 
     Returns:

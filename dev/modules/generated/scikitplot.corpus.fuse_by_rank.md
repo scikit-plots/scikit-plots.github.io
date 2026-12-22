@@ -1,6 +1,6 @@
 # fuse\_by\_rank
 
-scikitplot.corpus.fuse\_by\_rank(*results*, *\**, *rrf\_k=60*, *weights=None*, *top\_k=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L265)
+scikitplot.corpus.fuse\_by\_rank(*results*, *\**, *rrf\_k=60*, *weights=None*, *top\_k=10*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L265)
 :   Combine leg results by weighted reciprocal rank fusion.
 
     Parameters:

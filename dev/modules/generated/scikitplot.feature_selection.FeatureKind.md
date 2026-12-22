@@ -1,6 +1,6 @@
 # FeatureKind
 
-class scikitplot.feature\_selection.FeatureKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L78)
+class scikitplot.feature\_selection.FeatureKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L78)
 :   Semantic kind of a feature: what analyses and treatments make sense.
 
     Inferred from the dtype family plus the `binary` and `discrete`
@@ -8,25 +8,25 @@ class scikitplot.feature\_selection.FeatureKind(*\*values*)[[source]](https://gi
     is never inferred: free text cannot be told from a nominal string column
     by cardinality alone, so it is an explicit declaration only.
 
-    BINARY = 'binary'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    BINARY = 'binary'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    CATEGORICAL\_NOMINAL = 'categorical\_nominal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    CATEGORICAL\_NOMINAL = 'categorical\_nominal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    CATEGORICAL\_ORDINAL = 'categorical\_ordinal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    CATEGORICAL\_ORDINAL = 'categorical\_ordinal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    DATETIME = 'datetime'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    DATETIME = 'datetime'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    NUMERIC\_CONTINUOUS = 'numeric\_continuous'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    NUMERIC\_CONTINUOUS = 'numeric\_continuous'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    NUMERIC\_DISCRETE = 'numeric\_discrete'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    NUMERIC\_DISCRETE = 'numeric\_discrete'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    OTHER = 'other'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    OTHER = 'other'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    TIMEDELTA = 'timedelta'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    TIMEDELTA = 'timedelta'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

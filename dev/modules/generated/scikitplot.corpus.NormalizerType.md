@@ -1,6 +1,6 @@
 # NormalizerType
 
-class scikitplot.corpus.NormalizerType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L237)
+class scikitplot.corpus.NormalizerType(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L237)
 :   Normalisation step identifiers for pipeline ordering.
 
     Parameters:
@@ -28,21 +28,21 @@ class scikitplot.corpus.NormalizerType(*\*values*)[[source]](https://github.com/
         **CUSTOM**
         :   User-defined normaliser.
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    DEDUP\_LINES = 'dedup\_lines'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    DEDUP\_LINES = 'dedup\_lines'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    HTML\_STRIP = 'html\_strip'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    HTML\_STRIP = 'html\_strip'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    LANGUAGE\_DETECT = 'language\_detect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    LANGUAGE\_DETECT = 'language\_detect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    LOWERCASE = 'lowercase'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    LOWERCASE = 'lowercase'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PII\_REDACT = 'pii\_redact'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PII\_REDACT = 'pii\_redact'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    UNICODE = 'unicode'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    UNICODE = 'unicode'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    WHITESPACE = 'whitespace'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    WHITESPACE = 'whitespace'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

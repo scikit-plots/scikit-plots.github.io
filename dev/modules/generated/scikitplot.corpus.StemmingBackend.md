@@ -1,6 +1,6 @@
 # StemmingBackend
 
-class scikitplot.corpus.StemmingBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L228)
+class scikitplot.corpus.StemmingBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L228)
 :   Stemming algorithm.
 
     Attributes:
@@ -24,15 +24,15 @@ class scikitplot.corpus.StemmingBackend(*\*values*)[[source]](https://github.com
             `Callable[[str], str]` stored in
             [`WordChunkerConfig.custom_stemmer`](scikitplot.corpus.WordChunkerConfig.html#scikitplot.corpus.WordChunkerConfig.custom_stemmer "scikitplot.corpus.WordChunkerConfig.custom_stemmer").
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    LANCASTER = 'lancaster'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    LANCASTER = 'lancaster'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    PORTER = 'porter'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    PORTER = 'porter'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    SNOWBALL = 'snowball'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    SNOWBALL = 'snowball'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

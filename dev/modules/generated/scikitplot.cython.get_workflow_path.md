@@ -1,6 +1,6 @@
 # get\_workflow\_path
 
-scikitplot.cython.get\_workflow\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L827)
+scikitplot.cython.get\_workflow\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L827)
 :   Resolve a workflow name to its on-disk folder path.
 
     Parameters:

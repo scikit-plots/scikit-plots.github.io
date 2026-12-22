@@ -1,6 +1,6 @@
 # MagicSettings
 
-class scikitplot.\_ipymagic.MagicSettings(*raise\_on\_error=False*, *timeout=None*, *isolate=False*, *stream=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_settings.py#L83)
+class scikitplot.\_ipymagic.MagicSettings(*raise\_on\_error=False*, *timeout=None*, *isolate=False*, *stream=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_settings.py#L83)
 :   Behaviour of the magics for one IPython session.
 
     Parameters:
@@ -30,7 +30,7 @@ class scikitplot.\_ipymagic.MagicSettings(*raise\_on\_error=False*, *timeout=Non
 
     timeout: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_settings.py#L160)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_settings.py#L160)
     :   Return the settings as plain data.
 
         Returns:
@@ -40,7 +40,7 @@ class scikitplot.\_ipymagic.MagicSettings(*raise\_on\_error=False*, *timeout=Non
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    updated(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_settings.py#L117)
+    updated(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_settings.py#L117)
     :   Return the settings with `key=value` assignments applied.
 
         Parameters:

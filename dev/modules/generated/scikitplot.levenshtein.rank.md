@@ -1,6 +1,6 @@
 # rank
 
-scikitplot.levenshtein.rank(*query*, *choices*, *\**, *key=None*, *limit=None*, *score\_cutoff=0.0*, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L517)
+scikitplot.levenshtein.rank(*query*, *choices*, *\**, *key=None*, *limit=None*, *score\_cutoff=0.0*, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L517)
 :   Rank choices from most to least similar to *query*.
 
     `score_cutoff` is backend-neutral normalized similarity in `[0, 1]`.

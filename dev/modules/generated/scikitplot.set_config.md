@@ -1,6 +1,6 @@
 # set\_config
 
-scikitplot.set\_config(*assume\_finite=None*, *working\_memory=None*, *display=None*, *array\_api\_dispatch=None*, *transform\_output=None*, *skip\_parameter\_validation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/config/_config.py#L142)
+scikitplot.set\_config(*assume\_finite=None*, *working\_memory=None*, *display=None*, *array\_api\_dispatch=None*, *transform\_output=None*, *skip\_parameter\_validation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/config/_config.py#L142)
 :   Set global scikit-plots configuration.
 
     Added in version 0.19.

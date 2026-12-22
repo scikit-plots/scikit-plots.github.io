@@ -1,6 +1,6 @@
 # register\_lemmatizer
 
-scikitplot.corpus.register\_lemmatizer(*name*, *lemmatizer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L896)
+scikitplot.corpus.register\_lemmatizer(*name*, *lemmatizer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L896)
 :   Register a named [`LemmatizerProtocol`](scikitplot.corpus.LemmatizerProtocol.html#scikitplot.corpus.LemmatizerProtocol "scikitplot.corpus.LemmatizerProtocol") implementation.
 
     Parameters:

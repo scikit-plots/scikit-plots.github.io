@@ -1,6 +1,6 @@
 # SimpleEnricherSpec
 
-class scikitplot.corpus.SimpleEnricherSpec(*min\_token\_length=3*, *max\_keywords=8*, *lowercase=True*, *token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_simple.py#L25)
+class scikitplot.corpus.SimpleEnricherSpec(*min\_token\_length=3*, *max\_keywords=8*, *lowercase=True*, *token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_simple.py#L25)
 :   Declarative configuration for [`SimpleFrequencyEnricher`](scikitplot.corpus.SimpleFrequencyEnricher.html#scikitplot.corpus.SimpleFrequencyEnricher "scikitplot.corpus.SimpleFrequencyEnricher").
 
     Parameters:

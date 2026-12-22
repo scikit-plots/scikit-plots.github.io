@@ -1,6 +1,6 @@
 # URLKind
 
-class scikitplot.corpus.URLKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L361)
+class scikitplot.corpus.URLKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L361)
 :   Classification of a URL for routing to the correct handler.
 
     Attributes:
@@ -39,21 +39,21 @@ class scikitplot.corpus.URLKind(*\*values*)[[source]](https://github.com/scikit-
         :   GitHub blob URL (`github.com/.../blob/...`) — resolve to
             raw URL, then download.
 
-    DOWNLOADABLE = 'downloadable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    DOWNLOADABLE = 'downloadable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    GITHUB\_BLOB = 'github\_blob'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    GITHUB\_BLOB = 'github\_blob'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    GITHUB\_RAW = 'github\_raw'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    GITHUB\_RAW = 'github\_raw'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    GOOGLE\_DRIVE = 'google\_drive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    GOOGLE\_DRIVE = 'google\_drive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    WEB\_PAGE = 'web\_page'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    WEB\_PAGE = 'web\_page'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    YOUTUBE = 'youtube'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    YOUTUBE = 'youtube'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    YOUTUBE\_CHANNEL = 'youtube\_channel'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    YOUTUBE\_CHANNEL = 'youtube\_channel'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
-    YOUTUBE\_PLAYLIST = 'youtube\_playlist'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L)
+    YOUTUBE\_PLAYLIST = 'youtube\_playlist'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

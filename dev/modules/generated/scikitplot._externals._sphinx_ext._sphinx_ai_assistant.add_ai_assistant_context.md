@@ -1,6 +1,6 @@
 # add\_ai\_assistant\_context
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.add\_ai\_assistant\_context(*app*, *pagename*, *templatename*, *context*, *doctree*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L6440)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.add\_ai\_assistant\_context(*app*, *pagename*, *templatename*, *context*, *doctree*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L6440)
 :   Inject AI-assistant configuration into each HTML page’s template context.
 
     Registered with Sphinx’s `html-page-context` event in `setup`.

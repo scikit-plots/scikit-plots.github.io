@@ -1,6 +1,6 @@
 # effective\_server\_capabilities
 
-scikitplot.mcp.effective\_server\_capabilities(*\**, *document\_reader\_enabled=False*, *transport='stdio'*, *health\_path='/healthz'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_capabilities.py#L240)
+scikitplot.mcp.effective\_server\_capabilities(*\**, *document\_reader\_enabled=False*, *transport='stdio'*, *health\_path='/healthz'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_capabilities.py#L240)
 :   Return the **effective** surface for a specific server configuration.
 
     Unlike [`server_capabilities`](scikitplot.mcp.server_capabilities.html#scikitplot.mcp.server_capabilities "scikitplot.mcp.server_capabilities") (which lists *potential* capabilities), this

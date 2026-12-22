@@ -1,6 +1,6 @@
 # StructureChunker
 
-class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_structure.py#L576)
+class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_structure.py#L576)
 :   Chunk Markdown or reStructuredText by its headings and code blocks.
 
     Parameters:
@@ -40,7 +40,7 @@ class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github
 
     ```
 
-    blocks(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_structure.py#L629)
+    blocks(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_structure.py#L629)
     :   Return the document’s blocks: `(kind, span, level, title)`.
 
         Parameters:
@@ -59,7 +59,7 @@ class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")], [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_structure.py#L669)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_structure.py#L669)
     :   Split *text* into prose and code chunks with their heading path.
 
         Parameters:
@@ -92,7 +92,7 @@ class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github
         Return type:
         :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L242)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L242)
     :   Chunk a list of documents.
 
         Parameters:
@@ -127,9 +127,9 @@ class scikitplot.corpus.StructureChunker(*config=None*)[[source]](https://github
     property config: [StructureChunkerConfig](scikitplot.corpus.StructureChunkerConfig.html#scikitplot.corpus.StructureChunkerConfig "scikitplot.corpus._chunkers._structure.StructureChunkerConfig")
     :   The configuration (read-only).
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_structure.py#L520)
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_structure.py#L520)
     :   alias of [`StructureChunkerConfig`](scikitplot.corpus.StructureChunkerConfig.html#scikitplot.corpus.StructureChunkerConfig "scikitplot.corpus._chunkers._structure.StructureChunkerConfig")
 
-    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
 
     text\_is\_source\_slice = True

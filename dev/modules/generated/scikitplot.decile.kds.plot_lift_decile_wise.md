@@ -1,6 +1,6 @@
 # plot\_lift\_decile\_wise
 
-scikitplot.decile.kds.plot\_lift\_decile\_wise(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Decile-wise Lift Plot'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L485)
+scikitplot.decile.kds.plot\_lift\_decile\_wise(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Decile-wise Lift Plot'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/kds/_kds.py#L485)
 :   Generate the Decile-wise Lift Plot from labels and probabilities.
 
     The lift curve is used to determine the effectiveness of a

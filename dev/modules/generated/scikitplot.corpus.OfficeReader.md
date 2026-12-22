@@ -1,6 +1,6 @@
 # OfficeReader
 
-class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=268435456*, *max\_text\_chars\_per\_byte=50*, *on\_text\_limit='refuse'*, *notes=True*, *hidden=True*, *rows\_per\_chunk=500*, *headings=True*, *code\_files='refuse'*, *max\_file\_bytes=524288000*, *max\_part\_bytes=268435456*, *max\_part\_bytes\_per\_byte=50*, *max\_parts=100000*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1088)
+class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=268435456*, *max\_text\_chars\_per\_byte=50*, *on\_text\_limit='refuse'*, *notes=True*, *hidden=True*, *rows\_per\_chunk=500*, *headings=True*, *code\_files='refuse'*, *max\_file\_bytes=524288000*, *max\_part\_bytes=268435456*, *max\_part\_bytes\_per\_byte=50*, *max\_parts=100000*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1088)
 :   Read office documents: Office Open XML and OpenDocument.
 
     Word documents (`.docx`, `.docm`, `.dotx`, `.dotm`) give their
@@ -232,7 +232,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
@@ -244,7 +244,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
         Type:
         :   `"refuse"` or `"skip"` an add-in, macro sheet or workspace. Default
 
-    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -466,7 +466,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1088)
+    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1088)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.OfficeReader.custom_extractor "scikitplot.corpus.OfficeReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -481,7 +481,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
     default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -508,7 +508,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1088)
+    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1088)
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
@@ -533,7 +533,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
         [`default_filter`](#scikitplot.corpus.OfficeReader.default_filter "scikitplot.corpus.OfficeReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -657,7 +657,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -762,7 +762,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -808,7 +808,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1375)
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1375)
     :   Yield the text of the document, a chunk at a time.
 
         Yields:
@@ -834,7 +834,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
         Type:
         :   Read hidden slides, sheets and Word hidden text. Default
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1088)
+    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1088)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -909,7 +909,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
         Type:
         :   Most spreadsheet rows in one chunk. Default
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_office.py#L1088)
+    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_office.py#L1088)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -934,7 +934,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -954,7 +954,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -974,7 +974,7 @@ class scikitplot.corpus.OfficeReader(*input\_path*, *chunker=None*, *filter\_=No
 
         ```
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1417)
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1417)
     :   Assert that the input file exists and is readable.
 
         Raises:

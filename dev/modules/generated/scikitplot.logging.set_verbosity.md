@@ -1,6 +1,6 @@
 # set\_verbosity
 
-scikitplot.logging.set\_verbosity(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1394)
+scikitplot.logging.set\_verbosity(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1394)
 :   Set the verbosity level.
 
     Parameters:

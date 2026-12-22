@@ -1,6 +1,6 @@
 # default\_registry
 
-scikitplot.feature\_selection.default\_registry = <scikitplot.feature\_selection.\_assessments.AssessmentRegistry object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L)
+scikitplot.feature\_selection.default\_registry = <scikitplot.feature\_selection.\_assessments.AssessmentRegistry object>[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L)
 :   Name table of assessment providers.
 
     **Notes**

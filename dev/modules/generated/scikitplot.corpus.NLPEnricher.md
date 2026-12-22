@@ -1,6 +1,6 @@
 # NLPEnricher
 
-class scikitplot.corpus.NLPEnricher(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_nlp_enricher.py#L532)
+class scikitplot.corpus.NLPEnricher(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_nlp_enricher.py#L532)
 :   Pipeline component that populates NLP enrichment fields on
     [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument").
 
@@ -46,7 +46,7 @@ class scikitplot.corpus.NLPEnricher(*config=None*)[[source]](https://github.com/
 
     ```
 
-    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_enrichers/_nlp_enricher.py#L583)
+    enrich\_documents(*documents*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_enrichers/_nlp_enricher.py#L583)
     :   Enrich a batch of `CorpusDocument` instances.
 
         Parameters:

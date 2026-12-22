@@ -1,6 +1,6 @@
 # BatchBuildError
 
-exception scikitplot.cython.BatchBuildError(*result*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L468)
+exception scikitplot.cython.BatchBuildError(*result*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L468)
 :   Raised by fail-fast batch builds, carrying the partial result.
 
     Attributes:

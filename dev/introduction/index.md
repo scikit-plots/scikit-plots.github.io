@@ -1,6 +1,6 @@
 🤗 Welcome to Scikit-plots 101
   
- 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
+ 0.5.dev0+git.20261222.cf1a68f - December 22, 2026 15:16 UTC
 
 # Introduction
 

@@ -1,6 +1,6 @@
 # resolve\_hub\_revision
 
-scikitplot.corpus.resolve\_hub\_revision(*model\_name*, *\**, *timeout=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L249)
+scikitplot.corpus.resolve\_hub\_revision(*model\_name*, *\**, *timeout=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L249)
 :   Return the Hugging Face Hub commit a model id currently points to.
 
     Parameters:

@@ -1,6 +1,6 @@
 # MlflowServerCliCaps
 
-class scikitplot.mlflow.MlflowServerCliCaps(*flags=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_cli_caps.py#L35)
+class scikitplot.mlflow.MlflowServerCliCaps(*flags=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_cli_caps.py#L35)
 :   Parsed capability set for `mlflow server` CLI flags.
 
     Attributes:

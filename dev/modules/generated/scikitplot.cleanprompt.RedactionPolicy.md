@@ -1,6 +1,6 @@
 # RedactionPolicy
 
-class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_style=TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)*, *overlap=OverlapStrategy.LONGEST\_WINS*, *limits=Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)*, *case\_insensitive=False*, *min\_confidence=0.0*, *preserve\_placeholders=True*, *actions=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L671)
+class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_style=TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)*, *overlap=OverlapStrategy.LONGEST\_WINS*, *limits=Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)*, *case\_insensitive=False*, *min\_confidence=0.0*, *preserve\_placeholders=True*, *actions=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L671)
 :   Complete, declarative configuration for a redaction pass.
 
     Parameters:
@@ -82,7 +82,7 @@ class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_sty
 
     ```
 
-    action\_for(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L908)
+    action\_for(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L908)
     :   Return the action set for `kind`, or `None` when it follows the style.
 
         Parameters:
@@ -113,7 +113,7 @@ class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_sty
 
     allow: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L879)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L879)
     :   Return a JSON-safe dictionary of this policy.
 
         Returns:
@@ -127,7 +127,7 @@ class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_sty
 
     case\_insensitive: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    evolve(*\*\*changes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L795)
+    evolve(*\*\*changes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L795)
     :   Return a copy of this policy with `changes` applied.
 
         Parameters:
@@ -173,15 +173,15 @@ class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_sty
 
     kinds: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    limits: [Limits](scikitplot.cleanprompt.Limits.html#scikitplot.cleanprompt.Limits "scikitplot.cleanprompt._policy.Limits") = Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    limits: [Limits](scikitplot.cleanprompt.Limits.html#scikitplot.cleanprompt.Limits "scikitplot.cleanprompt._policy.Limits") = Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
     min\_confidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.0
 
-    overlap: [OverlapStrategy](scikitplot.cleanprompt.OverlapStrategy.html#scikitplot.cleanprompt.OverlapStrategy "scikitplot.cleanprompt._policy.OverlapStrategy") = 'LONGEST\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    overlap: [OverlapStrategy](scikitplot.cleanprompt.OverlapStrategy.html#scikitplot.cleanprompt.OverlapStrategy "scikitplot.cleanprompt._policy.OverlapStrategy") = 'LONGEST\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
     preserve\_placeholders: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    selected\_kinds(*available*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L843)
+    selected\_kinds(*available*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L843)
     :   Resolve [`kinds`](#scikitplot.cleanprompt.RedactionPolicy.kinds "scikitplot.cleanprompt.RedactionPolicy.kinds") against the kinds a registry offers.
 
         Parameters:
@@ -208,4 +208,4 @@ class scikitplot.cleanprompt.RedactionPolicy(*kinds=None*, *allow=()*, *tag\_sty
         ignored. A silently dropped category is a redaction that did not happen,
         and the caller would have no way to notice before transmitting.
 
-    tag\_style: [TagStyle](scikitplot.cleanprompt.TagStyle.html#scikitplot.cleanprompt.TagStyle "scikitplot.cleanprompt._policy.TagStyle") = TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    tag\_style: [TagStyle](scikitplot.cleanprompt.TagStyle.html#scikitplot.cleanprompt.TagStyle "scikitplot.cleanprompt._policy.TagStyle") = TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)

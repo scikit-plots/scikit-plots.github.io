@@ -1,6 +1,6 @@
 # CapabilityError
 
-exception scikitplot.cleanprompt.CapabilityError(*message*, *tier*, *status*, *install\_hint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L241)
+exception scikitplot.cleanprompt.CapabilityError(*message*, *tier*, *status*, *install\_hint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L241)
 :   An optional tier is not usable in this environment.
 
     Parameters:

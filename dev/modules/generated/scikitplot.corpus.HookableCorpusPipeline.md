@@ -1,6 +1,6 @@
 # HookableCorpusPipeline
 
-class scikitplot.corpus.HookableCorpusPipeline(*hooks=None*, *chunker=None*, *filter\_=None*, *embedding\_engine=None*, *output\_path=None*, *format=None*, *default\_language=None*, *progress\_callback=None*, *reader\_kwargs=None*, *doc\_id\_scheme='sha256'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L983)
+class scikitplot.corpus.HookableCorpusPipeline(*hooks=None*, *chunker=None*, *filter\_=None*, *embedding\_engine=None*, *output\_path=None*, *format=None*, *default\_language=None*, *progress\_callback=None*, *reader\_kwargs=None*, *doc\_id\_scheme='sha256'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L983)
 :   [`CorpusPipeline`](scikitplot.corpus.CorpusPipeline.html#scikitplot.corpus.CorpusPipeline "scikitplot.corpus._pipeline.CorpusPipeline") extended with
     per-stage lifecycle hooks.
 
@@ -87,7 +87,7 @@ class scikitplot.corpus.HookableCorpusPipeline(*hooks=None*, *chunker=None*, *fi
 
     ```
 
-    run(*input\_path*, *\**, *output\_path=None*, *format=None*, *filename\_override=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1134)
+    run(*input\_path*, *\**, *output\_path=None*, *format=None*, *filename\_override=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1134)
     :   Process a single source with lifecycle hooks applied.
 
         Parameters:
@@ -115,7 +115,7 @@ class scikitplot.corpus.HookableCorpusPipeline(*hooks=None*, *chunker=None*, *fi
         Return type:
         :   Any
 
-    run\_batch(*input\_files*, *\**, *stop\_on\_error=False*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1180)
+    run\_batch(*input\_files*, *\**, *stop\_on\_error=False*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1180)
     :   Process multiple sources with hooks applied to each.
 
         Parameters:
@@ -139,7 +139,7 @@ class scikitplot.corpus.HookableCorpusPipeline(*hooks=None*, *chunker=None*, *fi
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    run\_url(*url*, *\**, *output\_path=None*, *format=None*, *stop\_on\_error=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1217)
+    run\_url(*url*, *\**, *output\_path=None*, *format=None*, *stop\_on\_error=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1217)
     :   Process one URL or a list of URLs with hooks applied.
 
         Parameters:

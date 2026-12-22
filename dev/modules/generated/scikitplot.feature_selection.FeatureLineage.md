@@ -1,6 +1,6 @@
 # FeatureLineage
 
-class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *stage\_inputs*, *input\_ids*, *output\_ids*, *estimator*, *final\_estimator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *stage\_inputs*, *input\_ids*, *output\_ids*, *estimator*, *final\_estimator=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 :   Traced feature graph of a fitted pipeline.
 
     Parameters:
@@ -34,7 +34,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
     > [`trace_pipeline`](scikitplot.feature_selection.trace_pipeline.html#scikitplot.feature_selection.trace_pipeline "scikitplot.feature_selection.trace_pipeline")
     :   Build a lineage.
 
-    attribute(*values*, *\**, *how='sum'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1432)
+    attribute(*values*, *\**, *how='sum'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1432)
     :   Aggregate per-output values (importances, SHAP values) onto raw inputs.
 
         Parameters:
@@ -69,7 +69,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         PCA components and unknown steps are reported in
         `Attribution.unattributed` instead of being split by a guess.
 
-    children(*name*, *stage='input'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1191)
+    children(*name*, *stage='input'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1191)
     :   Return the immediate successors of a feature.
 
         Parameters:
@@ -90,7 +90,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    descendants(*name*, *stage='input'*, *\**, *to='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1237)
+    descendants(*name*, *stage='input'*, *\**, *to='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1237)
     :   Return the features at stage `to` computed from `name`.
 
         Parameters:
@@ -115,7 +115,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    dropped()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1353)
+    dropped()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1353)
     :   Return the raw inputs that reach no output, with the stage that removed them.
 
         Returns:
@@ -128,7 +128,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1690)
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1690)
     :   Serialise the lineage; `"jsonl"` writes one edge record per line.
 
         Parameters:
@@ -147,13 +147,13 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    edges: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[LineageEdge, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    edges: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[LineageEdge, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
-    estimator: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    estimator: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
     final\_estimator: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1585)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1585)
     :   Rebuild a lineage from [`to_dict`](#scikitplot.feature_selection.FeatureLineage.to_dict "scikitplot.feature_selection.FeatureLineage.to_dict") output.
 
         Parameters:
@@ -177,7 +177,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [*FeatureLineage*](#scikitplot.feature_selection.FeatureLineage "scikitplot.feature_selection._lineage.FeatureLineage")
 
-    history(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1278)
+    history(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1278)
     :   Return every leaf stage that touched the descendants of input `name`.
 
         Parameters:
@@ -197,7 +197,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    input\_ids: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    input\_ids: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
     property input\_names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Raw input names.
@@ -205,7 +205,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1713)
+    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1713)
     :   Parse a document written by [`dumps`](#scikitplot.feature_selection.FeatureLineage.dumps "scikitplot.feature_selection.FeatureLineage.dumps") with `json` or `yaml`.
 
         Parameters:
@@ -226,9 +226,9 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [*FeatureLineage*](#scikitplot.feature_selection.FeatureLineage "scikitplot.feature_selection._lineage.FeatureLineage")
 
-    nodes: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[FeatureNode, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    nodes: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[FeatureNode, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
-    origins(*name*, *stage='output'*, *\**, *to='input'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1211)
+    origins(*name*, *stage='output'*, *\**, *to='input'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1211)
     :   Return the features at stage `to` that `name` is computed from.
 
         Parameters:
@@ -253,7 +253,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    output\_ids: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    output\_ids: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
     property output\_names: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Final output names (what the model sees), in column order.
@@ -261,7 +261,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    parents(*name*, *stage='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1171)
+    parents(*name*, *stage='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1171)
     :   Return the immediate predecessors of a feature.
 
         Parameters:
@@ -282,7 +282,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]]
 
-    quality(*name*, *stage='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1260)
+    quality(*name*, *stage='output'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1260)
     :   Return the weakest lineage quality on any path from the inputs to `name`.
 
         Parameters:
@@ -303,7 +303,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    stage\_inputs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...]], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    stage\_inputs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...]], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
     property stage\_paths: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Paths of every traced stage, in trace order.
@@ -311,7 +311,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    stage\_summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1387)
+    stage\_summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1387)
     :   Return one row per traced stage.
 
         Returns:
@@ -323,9 +323,9 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[StageRecord, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1027)
+    stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[StageRecord, ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1027)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1563)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1563)
     :   Return the persisted form.
 
         Returns:
@@ -335,7 +335,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    to\_frame()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1404)
+    to\_frame()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1404)
     :   Return every edge as a row.
 
         Returns:
@@ -346,7 +346,7 @@ class scikitplot.feature\_selection.FeatureLineage(*nodes*, *edges*, *stages*, *
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    treatments()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L1319)
+    treatments()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L1319)
     :   Return, per raw input, the chain of leaf transformers applied to it.
 
         Returns:

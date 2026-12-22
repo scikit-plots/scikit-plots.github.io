@@ -1,6 +1,6 @@
 # engine\_readiness
 
-scikitplot.cleanprompt.engine\_readiness(*name*, *language='en'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L535)
+scikitplot.cleanprompt.engine\_readiness(*name*, *language='en'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L535)
 :   Decide whether one engine can run for a language, and how to fix it if not.
 
     Parameters:

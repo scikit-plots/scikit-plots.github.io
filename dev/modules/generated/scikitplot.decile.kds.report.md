@@ -1,6 +1,6 @@
 # report
 
-scikitplot.decile.kds.report(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *feature\_infos=True*, *digits=3*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *plot\_style=None*, *figsize=(10, 5)*, *nrows=2*, *ncols=2*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L949)
+scikitplot.decile.kds.report(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *feature\_infos=True*, *digits=3*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *plot\_style=None*, *figsize=(10, 5)*, *nrows=2*, *ncols=2*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/kds/_kds.py#L949)
 :   Generate a decile table and four plots.
 
     * `Lift` -> [`plot_lift`](scikitplot.decile.kds.plot_lift.html#scikitplot.decile.kds.plot_lift "scikitplot.decile.kds.plot_lift")

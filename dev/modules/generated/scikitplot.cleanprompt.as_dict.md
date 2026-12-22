@@ -1,6 +1,6 @@
 # as\_dict
 
-scikitplot.cleanprompt.as\_dict(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L329)
+scikitplot.cleanprompt.as\_dict(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L329)
 :   Return a JSON-safe, secret-free dictionary for a result object.
 
     Parameters:

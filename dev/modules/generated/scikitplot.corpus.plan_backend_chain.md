@@ -1,6 +1,6 @@
 # plan\_backend\_chain
 
-scikitplot.corpus.plan\_backend\_chain(*candidates*, *\**, *policy=None*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L452)
+scikitplot.corpus.plan\_backend\_chain(*candidates*, *\**, *policy=None*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L452)
 :   Resolve backend order/readiness without executing a backend.
 
     This is suitable for diagnostics, galleries, CI preflight and user-facing

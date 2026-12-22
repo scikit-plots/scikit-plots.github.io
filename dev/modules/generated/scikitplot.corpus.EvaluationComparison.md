@@ -1,6 +1,6 @@
 # EvaluationComparison
 
-class scikitplot.corpus.EvaluationComparison(*metrics*, *n\_queries*, *n\_resamples*, *seed*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L240)
+class scikitplot.corpus.EvaluationComparison(*metrics*, *n\_queries*, *n\_resamples*, *seed*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L240)
 :   Paired comparison of two evaluations of the same queries.
 
     Parameters:
@@ -23,7 +23,7 @@ class scikitplot.corpus.EvaluationComparison(*metrics*, *n\_queries*, *n\_resamp
         * **n\_resamples** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
         * **seed** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
-    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L275)
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L275)
     :   Serialise to `"json"`, `"jsonl"` (one row per metric), `"yaml"` or `"toml"`.
 
         Parameters:
@@ -32,21 +32,21 @@ class scikitplot.corpus.EvaluationComparison(*metrics*, *n\_queries*, *n\_resamp
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    metrics: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L240)
+    metrics: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L240)
 
-    n\_queries: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L240)
+    n\_queries: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L240)
 
-    n\_resamples: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L240)
+    n\_resamples: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L240)
 
-    seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L240)
+    seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L240)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L263)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L263)
     :   Return a mapping in the comparison schema.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    write(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L281)
+    write(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L281)
     :   Write atomically; the format defaults to the path suffix.
 
         Parameters:

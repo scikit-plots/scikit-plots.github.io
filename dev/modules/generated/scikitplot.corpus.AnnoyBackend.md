@@ -1,6 +1,6 @@
 # AnnoyBackend
 
-class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *search\_k=-1*, *impl='auto'*, *dtype=None*, *index\_dtype=None*, *allow\_fallback=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L527)
+class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *search\_k=-1*, *impl='auto'*, *dtype=None*, *index\_dtype=None*, *allow\_fallback=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L527)
 :   ANN backend over a scikit-plots Annoy `Index` (default backend).
 
     Works with **both** shipped Annoy index classes, which expose the same
@@ -66,7 +66,7 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
     property allow\_fallback: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether a fallback was allowed (`False` raises instead).
 
-    build(*embeddings*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L687)
+    build(*embeddings*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L687)
     :   Build the index from an `(n_docs, dim)` embedding matrix.
 
         Parameters:
@@ -81,7 +81,7 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
         Return type:
         :   None
 
-    capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L403)
+    capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L403)
     :   Return every declared capability as a mapping.
 
         Returns:
@@ -114,13 +114,13 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
         The selection reason (`"<backend>_broken"`) first, then the
         binding’s (`"option_unsupported"`, `"<binding>_unavailable"`).
 
-    classmethod is\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L316)
+    classmethod is\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L316)
     :   Return whether this backend can be used now: installed and loading.
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    classmethod is\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L641)
+    classmethod is\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L641)
     :   Return whether `scikitplot.annoy` can be found, importing nothing.
 
         **Notes**
@@ -132,7 +132,7 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    classmethod load\_error()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L658)
+    classmethod load\_error()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L658)
     :   Return why no Annoy binding loads, or `None` when one does.
 
         **Notes**
@@ -159,7 +159,7 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
 
     probe\_modules: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('scikitplot.annoy',)
 
-    provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L765)
+    provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L765)
     :   Return [`VectorIndexBackend.provenance`](scikitplot.corpus.VectorIndexBackend.html#scikitplot.corpus.VectorIndexBackend.provenance "scikitplot.corpus.VectorIndexBackend.provenance") plus the binding.
 
         Returns:
@@ -170,7 +170,7 @@ class scikitplot.corpus.AnnoyBackend(*\**, *metric='angular'*, *n\_trees=10*, *s
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    query(*vector*, *k*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L726)
+    query(*vector*, *k*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L726)
     :   Return up to `k` `(row_index, cosine_score)` pairs.
 
         Results are sorted by descending `cosine_score` in `[-1, 1]` with

@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _experimental_ref:
 
 scikitplot.experimental
@@ -20,7 +22,6 @@ scikitplot.experimental
   :template: base.rst
     
   enable_ann_imputer
-
 .. _experimental_ref-sklearn-s-pipeline:
 
 sklearn's pipeline.
@@ -39,7 +40,6 @@ sklearn's pipeline.
   :template: base.rst
     
   pipeline.pipeline
-
 .. _experimental_ref-musical-note-handling--synthesis--and-notation:
 
 Musical note handling, synthesis, and notation.

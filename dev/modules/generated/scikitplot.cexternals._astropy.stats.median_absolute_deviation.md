@@ -1,6 +1,6 @@
 # median\_absolute\_deviation
 
-scikitplot.cexternals.\_astropy.stats.median\_absolute\_deviation(*data*, *axis=None*, *func=None*, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L794)
+scikitplot.cexternals.\_astropy.stats.median\_absolute\_deviation(*data*, *axis=None*, *func=None*, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L794)
 :   Calculate the median absolute deviation (MAD).
 
     The MAD is defined as `median(abs(a - median(a)))`.

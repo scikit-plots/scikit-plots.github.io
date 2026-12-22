@@ -1,6 +1,6 @@
 # classify\_url
 
-scikitplot.corpus.classify\_url(*url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L411)
+scikitplot.corpus.classify\_url(*url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L411)
 :   Classify a URL into one of the known [`URLKind`](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind "scikitplot.corpus.URLKind") categories.
 
     Parameters:

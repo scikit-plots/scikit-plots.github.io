@@ -1,6 +1,6 @@
 # TooHardError
 
-exception scikitplot.exceptions.TooHardError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L114)
+exception scikitplot.exceptions.TooHardError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L114)
 :   `max_work` was exceeded.
 
     This is raised whenever the maximum number of candidate solutions

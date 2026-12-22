@@ -1,6 +1,6 @@
 # write\_meta
 
-scikitplot.cython.write\_meta(*build\_dir*, *meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L481)
+scikitplot.cython.write\_meta(*build\_dir*, *meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L481)
 :   Write `meta.json` in the build directory atomically.
 
     Parameters:

@@ -1,6 +1,6 @@
 # CacheStats
 
-class scikitplot.cython.CacheStats(*cache\_root=<factory>*, *n\_modules=0*, *n\_packages=0*, *total\_bytes=0*, *pinned\_aliases=0*, *pinned\_keys=0*, *newest\_mtime\_utc=None*, *oldest\_mtime\_utc=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L286)
+class scikitplot.cython.CacheStats(*cache\_root=<factory>*, *n\_modules=0*, *n\_packages=0*, *total\_bytes=0*, *pinned\_aliases=0*, *pinned\_keys=0*, *newest\_mtime\_utc=None*, *oldest\_mtime\_utc=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L286)
 :   Cache statistics for the compiled-artifact cache root.
 
     Parameters:

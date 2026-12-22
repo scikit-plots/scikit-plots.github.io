@@ -1,6 +1,6 @@
 # CacheStatus
 
-class scikitplot.corpus.CacheStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L90)
+class scikitplot.corpus.CacheStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L90)
 :   What one cached embedding call did.
 
     Attributes:
@@ -30,21 +30,21 @@ class scikitplot.corpus.CacheStatus(*\*values*)[[source]](https://github.com/sci
         **BYPASS\_UNPINNED**str
         :   Computed, not cached: the model revision is not pinned or resolved.
 
-    BYPASS\_UNIDENTIFIED = 'bypass\_unidentified'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    BYPASS\_UNIDENTIFIED = 'bypass\_unidentified'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    BYPASS\_UNPINNED = 'bypass\_unpinned'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    BYPASS\_UNPINNED = 'bypass\_unpinned'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    DISABLED = 'disabled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    DISABLED = 'disabled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    HIT = 'hit'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    HIT = 'hit'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    NOT\_STORABLE = 'not\_storable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    NOT\_STORABLE = 'not\_storable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    STORED = 'stored'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    STORED = 'stored'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    STORE\_FAILED = 'store\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    STORE\_FAILED = 'store\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
-    TOO\_LARGE = 'too\_large'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L)
+    TOO\_LARGE = 'too\_large'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

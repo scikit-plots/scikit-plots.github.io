@@ -1,6 +1,6 @@
 # query\_tokens
 
-scikitplot.corpus.query\_tokens(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L90)
+scikitplot.corpus.query\_tokens(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L90)
 :   Return the words a routing rule matches against.
 
     Parameters:

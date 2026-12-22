@@ -1,6 +1,6 @@
 # workflow
 
-scikitplot.mlflow.workflow(*\**, *profile='local'*, *open\_ui\_seconds=0.0*, *experiment\_name=None*, *fmt='toml'*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L369)
+scikitplot.mlflow.workflow(*\**, *profile='local'*, *open\_ui\_seconds=0.0*, *experiment\_name=None*, *fmt='toml'*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L369)
 :   Run the built-in end-to-end MLflow workflow demo.
 
     This is a small, newbie-friendly helper that:

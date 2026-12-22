@@ -1,6 +1,6 @@
 # parse\_verdict
 
-scikitplot.corpus.parse\_verdict(*text*, *schema*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L317)
+scikitplot.corpus.parse\_verdict(*text*, *schema*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L317)
 :   Parse a judge response strictly.
 
     Parameters:

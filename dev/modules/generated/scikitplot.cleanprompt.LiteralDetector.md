@@ -1,6 +1,6 @@
 # LiteralDetector
 
-class scikitplot.cleanprompt.LiteralDetector(*terms*, *kind='CUSTOM'*, *name=None*, *priority=75*, *word\_boundary=False*, *ignore\_case=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L347)
+class scikitplot.cleanprompt.LiteralDetector(*terms*, *kind='CUSTOM'*, *name=None*, *priority=75*, *word\_boundary=False*, *ignore\_case=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L347)
 :   Detector for exact strings the caller names.
 
     Parameters:
@@ -73,7 +73,7 @@ class scikitplot.cleanprompt.LiteralDetector(*terms*, *kind='CUSTOM'*, *name=Non
     confidence
     :   !! processed by numpydoc !!
 
-    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L452)
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L452)
     :   Yield one span per literal occurrence.
 
         Parameters:

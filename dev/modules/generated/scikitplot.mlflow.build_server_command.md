@@ -1,6 +1,6 @@
 # build\_server\_command
 
-scikitplot.mlflow.build\_server\_command(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L289)
+scikitplot.mlflow.build\_server\_command(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L289)
 :   Build a deterministic `mlflow server` command.
 
     Parameters:

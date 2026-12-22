@@ -1,6 +1,6 @@
 # derive\_generation
 
-scikitplot.corpus.derive\_generation(*documents*, *\**, *backend=None*, *schema\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L210)
+scikitplot.corpus.derive\_generation(*documents*, *\**, *backend=None*, *schema\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L210)
 :   Derive the generation identity for a set of documents.
 
     Parameters:

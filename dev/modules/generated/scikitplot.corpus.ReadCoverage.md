@@ -1,6 +1,6 @@
 # ReadCoverage
 
-class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skipped=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L147)
+class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skipped=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L147)
 :   What one read of a source covered: parts read, empty and skipped.
 
     Parameters:
@@ -31,7 +31,7 @@ class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skippe
 
     empty: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    is\_poor(*warn\_share=0.5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L203)
+    is\_poor(*warn\_share=0.5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L203)
     :   Return whether the read deserves a warning.
 
         True when parts were seen but none gave text, or when the share of
@@ -44,7 +44,7 @@ class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skippe
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    merge(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L185)
+    merge(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L185)
     :   Add another record’s counts (a nested archive’s) to this one.
 
         Parameters:
@@ -55,7 +55,7 @@ class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skippe
 
     read: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    skip(*reason*, *count=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L181)
+    skip(*reason*, *count=1*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L181)
     :   Count *count* parts skipped for *reason*.
 
         Parameters:
@@ -65,9 +65,9 @@ class scikitplot.corpus.ReadCoverage(*unit='part'*, *read=0*, *empty=0*, *skippe
         Return type:
         :   None
 
-    skipped: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L147)
+    skipped: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L147)
 
-    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L192)
+    summary()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L192)
     :   Return `"2 read, 1 empty, 3 skipped (2 unsupported, 1 hidden)"`.
 
         Return type:

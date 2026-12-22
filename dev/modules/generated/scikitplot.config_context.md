@@ -1,6 +1,6 @@
 # config\_context
 
-scikitplot.config\_context(*\**, *assume\_finite=None*, *working\_memory=None*, *display=None*, *array\_api\_dispatch=None*, *transform\_output=None*, *skip\_parameter\_validation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/config/_config.py#L241)
+scikitplot.config\_context(*\**, *assume\_finite=None*, *working\_memory=None*, *display=None*, *array\_api\_dispatch=None*, *transform\_output=None*, *skip\_parameter\_validation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/config/_config.py#L241)
 :   Context manager for global scikit-plots configuration.
 
     Parameters:

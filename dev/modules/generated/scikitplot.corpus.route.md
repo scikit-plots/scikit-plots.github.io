@@ -1,6 +1,6 @@
 # route
 
-scikitplot.corpus.route(*query*, *\**, *has\_dense=True*, *has\_graph=False*, *has\_metadata=False*, *policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L268)
+scikitplot.corpus.route(*query*, *\**, *has\_dense=True*, *has\_graph=False*, *has\_metadata=False*, *policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L268)
 :   Choose evidence paths by deterministic rule (autonomy level A1).
 
     Parameters:

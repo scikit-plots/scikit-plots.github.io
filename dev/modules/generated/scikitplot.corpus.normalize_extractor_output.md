@@ -1,6 +1,6 @@
 # normalize\_extractor\_output
 
-scikitplot.corpus.normalize\_extractor\_output(*raw*, *\**, *source\_type=SourceType.UNKNOWN*, *section\_type=SectionType.TEXT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_custom.py#L100)
+scikitplot.corpus.normalize\_extractor\_output(*raw*, *\**, *source\_type=SourceType.UNKNOWN*, *section\_type=SectionType.TEXT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_custom.py#L100)
 :   Coerce an extractor return value to a list of raw chunk dicts.
 
     Every dict in the returned list is guaranteed to contain a `"text"`

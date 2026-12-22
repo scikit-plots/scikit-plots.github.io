@@ -1,12 +1,13 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _datasets_ref:
 
 scikitplot.datasets
 ===================
 
 .. automodule:: scikitplot.datasets
-
 .. _datasets_ref-load-an-example-dataset:
 
 Load an example dataset

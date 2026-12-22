@@ -1,6 +1,6 @@
 # configure\_logging
 
-scikitplot.cleanprompt.configure\_logging(*level='warning'*, *fmt='text'*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L366)
+scikitplot.cleanprompt.configure\_logging(*level='warning'*, *fmt='text'*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L366)
 :   Attach a handler to this submodule’s logger.
 
     Parameters:

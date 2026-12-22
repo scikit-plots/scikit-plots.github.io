@@ -1,6 +1,6 @@
 # CorrectiveRetrieval
 
-class scikitplot.corpus.CorrectiveRetrieval(*plan=None*, *grader=None*, *rewrite=None*, *max\_rounds=2*, *fusion=None*, *deadline\_seconds=None*, *on\_error='degrade'*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L407)
+class scikitplot.corpus.CorrectiveRetrieval(*plan=None*, *grader=None*, *rewrite=None*, *max\_rounds=2*, *fusion=None*, *deadline\_seconds=None*, *on\_error='degrade'*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L407)
 :   Grade, then accept, retry with a rewritten query, or abstain (CRAG).
 
     Parameters:
@@ -89,7 +89,7 @@ class scikitplot.corpus.CorrectiveRetrieval(*plan=None*, *grader=None*, *rewrite
 
     ```
 
-    bind(*index*, *\*\*search\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L523)
+    bind(*index*, *\*\*search\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L523)
     :   Return `query -> self.run(index, query, **search_kwargs)`.
 
         Parameters:
@@ -126,7 +126,7 @@ class scikitplot.corpus.CorrectiveRetrieval(*plan=None*, *grader=None*, *rewrite
 
     rewrite: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[CorrectionRound](scikitplot.corpus.CorrectionRound.html#scikitplot.corpus.CorrectionRound "scikitplot.corpus._correction.CorrectionRound"), ...]], [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    run(*index*, *query*, *\*\*search\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L548)
+    run(*index*, *query*, *\*\*search\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L548)
     :   Run up to `max_rounds` graded rounds for `query`.
 
         Parameters:

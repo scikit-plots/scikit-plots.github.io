@@ -1,6 +1,6 @@
 # TrainingDataset
 
-class scikitplot.corpus.TrainingDataset(*dataset\_id*, *examples*, *split='train'*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1095)
+class scikitplot.corpus.TrainingDataset(*dataset\_id*, *examples*, *split='train'*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1095)
 :   A named collection of [`TrainingExample`](scikitplot.corpus.TrainingExample.html#scikitplot.corpus.TrainingExample "scikitplot.corpus.TrainingExample") objects.
 
     Parameters:
@@ -22,10 +22,10 @@ class scikitplot.corpus.TrainingDataset(*dataset\_id*, *examples*, *split='train
         * **split** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * **metadata** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
-    dataset\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1095)
+    dataset\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1095)
 
-    examples: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[TrainingExample](scikitplot.corpus.TrainingExample.html#scikitplot.corpus.TrainingExample "scikitplot.corpus._types.TrainingExample")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1095)
+    examples: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[TrainingExample](scikitplot.corpus.TrainingExample.html#scikitplot.corpus.TrainingExample "scikitplot.corpus._types.TrainingExample")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1095)
 
-    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1095)
+    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1095)
 
     split: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'train'

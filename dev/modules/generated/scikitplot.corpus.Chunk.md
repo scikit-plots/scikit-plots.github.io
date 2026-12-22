@@ -1,6 +1,6 @@
 # Chunk
 
-class scikitplot.corpus.Chunk(*text*, *start\_char*, *end\_char*, *metadata=<factory>*, *context\_start=None*, *context\_end=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L276)
+class scikitplot.corpus.Chunk(*text*, *start\_char*, *end\_char*, *metadata=<factory>*, *context\_start=None*, *context\_end=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L276)
 :   A single unit of text produced by a chunker.
 
     Parameters:
@@ -57,7 +57,7 @@ class scikitplot.corpus.Chunk(*text*, *start\_char*, *end\_char*, *metadata=<fac
         Type:
         :   `(start_char, end_char)`
 
-    char\_length()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L366)
+    char\_length()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L366)
     :   Return the character span length of this chunk.
 
         Returns:
@@ -68,7 +68,7 @@ class scikitplot.corpus.Chunk(*text*, *start\_char*, *end\_char*, *metadata=<fac
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    content\_hash()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L377)
+    content\_hash()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L377)
     :   Return a stable SHA-256 hex digest of `text`.
 
         Useful as a deduplication key in storage backends.
@@ -87,15 +87,15 @@ class scikitplot.corpus.Chunk(*text*, *start\_char*, *end\_char*, *metadata=<fac
 
     context\_start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    end\_char: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L276)
+    end\_char: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L276)
 
-    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L276)
+    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L276)
 
-    start\_char: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L276)
+    start\_char: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L276)
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L276)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L276)
 
-    with\_metadata(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L391)
+    with\_metadata(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L391)
     :   Return a new [`Chunk`](#scikitplot.corpus.Chunk "scikitplot.corpus.Chunk") with additional metadata keys.
 
         Parameters:

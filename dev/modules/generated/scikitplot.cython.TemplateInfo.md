@@ -1,6 +1,6 @@
 # TemplateInfo
 
-class scikitplot.cython.TemplateInfo(*template\_id=''*, *path=PosixPath('.')*, *meta\_path=None*, *category=''*, *language=''*, *level=''*, *summary=''*, *description=''*, *requires\_numpy=False*, *requires\_cpp=False*, *demo\_calls=()*, *support\_paths=()*, *extra\_sources=()*, *tags=()*, *schema\_version=1*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L117)
+class scikitplot.cython.TemplateInfo(*template\_id=''*, *path=PosixPath('.')*, *meta\_path=None*, *category=''*, *language=''*, *level=''*, *summary=''*, *description=''*, *requires\_numpy=False*, *requires\_cpp=False*, *demo\_calls=()*, *support\_paths=()*, *extra\_sources=()*, *tags=()*, *schema\_version=1*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L117)
 :   Structured metadata for a template.
 
     All attributes have defaults to keep Sphinx tooling and linkcode resolvers

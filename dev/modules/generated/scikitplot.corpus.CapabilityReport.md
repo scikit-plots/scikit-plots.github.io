@@ -1,6 +1,6 @@
 # CapabilityReport
 
-class scikitplot.corpus.CapabilityReport(*name*, *role*, *status*, *installed*, *assets\_ready*, *ready*, *selected=False*, *active=False*, *version=None*, *reason\_code=None*, *remedy=None*, *may\_download=False*, *requires\_network=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+class scikitplot.corpus.CapabilityReport(*name*, *role*, *status*, *installed*, *assets\_ready*, *ready*, *selected=False*, *active=False*, *version=None*, *reason\_code=None*, *remedy=None*, *may\_download=False*, *requires\_network=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 :   Read-only readiness state for one optional component.
 
     `installed` means Python can locate the package/module. `assets_ready`
@@ -26,18 +26,18 @@ class scikitplot.corpus.CapabilityReport(*name*, *role*, *status*, *installed*, 
 
     active: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    assets\_ready: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    assets\_ready: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
     property available: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether this capability is known usable now.
 
-    installed: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    installed: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
     may\_download: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
-    ready: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    ready: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
     reason\_code: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -45,13 +45,13 @@ class scikitplot.corpus.CapabilityReport(*name*, *role*, *status*, *installed*, 
 
     requires\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
     selected: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    status: [CapabilityStatus](scikitplot.corpus.CapabilityStatus.html#scikitplot.corpus.CapabilityStatus "scikitplot.corpus._capabilities.CapabilityStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L421)
+    status: [CapabilityStatus](scikitplot.corpus.CapabilityStatus.html#scikitplot.corpus.CapabilityStatus "scikitplot.corpus._capabilities.CapabilityStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L421)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L451)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L451)
     :   Return a JSON-compatible representation.
 
         Return type:

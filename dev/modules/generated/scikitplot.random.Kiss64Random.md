@@ -1,6 +1,6 @@
 # Kiss64Random
 
-class scikitplot.random.Kiss64Random(*int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
+class scikitplot.random.Kiss64Random(*int seed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/random/__init__.py#L)
 :   Low-level 64-bit KISS RNG with context manager support.
 
     This class provides direct access to the C++ Kiss64Random implementation.

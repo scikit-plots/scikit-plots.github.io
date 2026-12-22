@@ -1,6 +1,6 @@
 # log\_level\_from\_env
 
-scikitplot.cleanprompt.log\_level\_from\_env(*default='warning'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L334)
+scikitplot.cleanprompt.log\_level\_from\_env(*default='warning'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L334)
 :   Return the log level named by the environment, or `default`.
 
     Parameters:

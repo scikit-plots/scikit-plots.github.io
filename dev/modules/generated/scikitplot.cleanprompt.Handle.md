@@ -1,6 +1,6 @@
 # Handle
 
-class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)
+class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L151)
 :   Everything needed to decode a reply. **Holds the removed values**.
 
     Parameters:
@@ -31,7 +31,7 @@ class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](h
     secrets, which is the mistake the upstream web tier made by putting the
     mapping in a cookie.
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L266)
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L266)
     :   Drop every value this handle holds.
 
         Return type:
@@ -39,7 +39,7 @@ class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](h
 
     entries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Entry](scikitplot.cleanprompt.Entry.html#scikitplot.cleanprompt.Entry "scikitplot.cleanprompt.Entry"), ...] = ()
 
-    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L194)
+    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L194)
     :   Return a JSON-safe document containing the values.
 
         Returns:
@@ -66,7 +66,7 @@ class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](h
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod load(*document*, *policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L221)
+    classmethod load(*document*, *policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L221)
     :   Rebuild a handle from [`export`](#scikitplot.cleanprompt.Handle.export "scikitplot.cleanprompt.Handle.export") output.
 
         Parameters:
@@ -94,6 +94,6 @@ class scikitplot.cleanprompt.Handle(*vault*, *policy*, *entries=()*)[[source]](h
         Return type:
         :   [*Handle*](#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")
 
-    policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)
+    policy: [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L151)
 
-    vault: [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L151)
+    vault: [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L151)

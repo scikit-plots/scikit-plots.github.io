@@ -1,6 +1,6 @@
 # GraphOptions
 
-class scikitplot.visualkeras.GraphOptions(*to\_file=None*, *color\_map=None*, *node\_size=50*, *background\_fill='white'*, *padding=10*, *layer\_spacing=250*, *node\_spacing=10*, *connector\_fill='gray'*, *connector\_width=1*, *ellipsize\_after=10*, *inout\_as\_tensor=True*, *show\_neurons=True*, *styles=None*, *image\_fit='contain'*, *circular\_crop=True*, *layered\_groups=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L204)
+class scikitplot.visualkeras.GraphOptions(*to\_file=None*, *color\_map=None*, *node\_size=50*, *background\_fill='white'*, *padding=10*, *layer\_spacing=250*, *node\_spacing=10*, *connector\_fill='gray'*, *connector\_width=1*, *ellipsize\_after=10*, *inout\_as\_tensor=True*, *show\_neurons=True*, *styles=None*, *image\_fit='contain'*, *circular\_crop=True*, *layered\_groups=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L204)
 :   Typed configuration bundle for `visualkeras.graph_view`.
 
     The fields correspond directly to the parameters documented on
@@ -67,7 +67,7 @@ class scikitplot.visualkeras.GraphOptions(*to\_file=None*, *color\_map=None*, *n
 
     to\_file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L239)
+    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L239)
     :   Return the options object as a plain keyword-argument mapping.
 
         Return type:

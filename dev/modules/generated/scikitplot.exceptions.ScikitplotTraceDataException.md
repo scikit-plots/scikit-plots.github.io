@@ -1,6 +1,6 @@
 # ScikitplotTraceDataException
 
-exception scikitplot.exceptions.ScikitplotTraceDataException(*error\_code*, *request\_id=None*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L530)
+exception scikitplot.exceptions.ScikitplotTraceDataException(*error\_code*, *request\_id=None*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L530)
 :   Exception thrown for trace data related errors.
 
     Parameters:

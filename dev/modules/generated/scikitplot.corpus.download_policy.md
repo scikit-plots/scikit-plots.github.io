@@ -1,6 +1,6 @@
 # download\_policy
 
-scikitplot.corpus.download\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_policy.py#L161)
+scikitplot.corpus.download\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_policy.py#L161)
 :   Resolve an object, named preset or mapping without hidden global state.
 
     Parameters:

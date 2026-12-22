@@ -1,6 +1,6 @@
 # FeatureSpec
 
-class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *family*, *kind*, *kind\_origin*, *stats*, *assessments=()*, *tags=()*, *binning=None*, *aliases=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *family*, *kind*, *kind\_origin*, *stats*, *assessments=()*, *tags=()*, *binning=None*, *aliases=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 :   Everything a fitted schema knows about one column.
 
     Parameters:
@@ -56,7 +56,7 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
 
     aliases: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    assess(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L236)
+    assess(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L236)
     :   Return the recorded answer to assessment `name`.
 
         Parameters:
@@ -88,7 +88,7 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
 
     binning: [BinningRecommendation](scikitplot.feature_selection.BinningRecommendation.html#scikitplot.feature_selection.BinningRecommendation "scikitplot.feature_selection._binning.BinningRecommendation") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L302)
+    explain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L302)
     :   Return a short, human-readable description of the feature.
 
         Returns:
@@ -99,9 +99,9 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    family: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    family: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L366)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L366)
     :   Rebuild a spec from [`to_dict`](#scikitplot.feature_selection.FeatureSpec.to_dict "scikitplot.feature_selection.FeatureSpec.to_dict") output, checking every field.
 
         Parameters:
@@ -122,7 +122,7 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
         Return type:
         :   [*FeatureSpec*](#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection._schema.FeatureSpec")
 
-    is\_(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L280)
+    is\_(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L280)
     :   Answer “am I `name`?” strictly.
 
         Parameters:
@@ -146,17 +146,17 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
         Type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    kind\_origin: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    kind\_origin: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
-    state(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L264)
+    state(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L264)
     :   Return the state of assessment `name`.
 
         Parameters:
@@ -173,11 +173,11 @@ class scikitplot.feature\_selection.FeatureSpec(*name*, *position*, *role*, *fam
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    stats: [FeatureStats](scikitplot.feature_selection.FeatureStats.html#scikitplot.feature_selection.FeatureStats "scikitplot.feature_selection._stats.FeatureStats")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L182)
+    stats: [FeatureStats](scikitplot.feature_selection.FeatureStats.html#scikitplot.feature_selection.FeatureStats "scikitplot.feature_selection._stats.FeatureStats")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L182)
 
     tags: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L350)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L350)
     :   Return the shared-data-model form.
 
         Return type:

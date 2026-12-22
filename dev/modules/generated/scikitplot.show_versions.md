@@ -1,6 +1,6 @@
 # show\_versions
 
-scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_show_versions.py#L298)
+scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_show_versions.py#L298)
 :   Print or return debugging information about the system, Python, dependencies, and hardware.
 
     Parameters:
@@ -55,7 +55,7 @@ scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-p
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261222.e66d794
+                   scikitplot: 0.5.dev0+git.20261222.cf1a68f
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2
@@ -112,7 +112,7 @@ scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-p
       'is_free_threaded_build': False,
       'is_running_no_gil': False,
       'is_gil_enabled': True},
-     'dependencies': {'scikitplot': '0.5.dev0+git.20261222.e66d794',
+     'dependencies': {'scikitplot': '0.5.dev0+git.20261222.cf1a68f',
       'pip': '26.3.1',
       'setuptools': '84.2.1',
       'cython': '3.3.2',
@@ -162,7 +162,7 @@ scikitplot.show\_versions(*mode='stdout'*)[[source]](https://github.com/scikit-p
                is_gil_enabled: True
 
     Python Dependencies:
-                   scikitplot: 0.5.dev0+git.20261222.e66d794
+                   scikitplot: 0.5.dev0+git.20261222.cf1a68f
                           pip: 26.3.1
                    setuptools: 84.2.1
                        cython: 3.3.2

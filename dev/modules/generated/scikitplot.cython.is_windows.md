@@ -1,6 +1,6 @@
 # is\_windows
 
-scikitplot.cython.is\_windows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L180)
+scikitplot.cython.is\_windows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L180)
 :   Return `True` if the host operating system is native Windows.
 
     > **Warning**

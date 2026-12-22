@@ -1,6 +1,6 @@
 # export\_cached
 
-scikitplot.cython.export\_cached(*key*, *\**, *dest\_dir*, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1175)
+scikitplot.cython.export\_cached(*key*, *\**, *dest\_dir*, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1175)
 :   Export a cache entry directory to a destination folder.
 
     Parameters:

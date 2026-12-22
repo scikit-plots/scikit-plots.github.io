@@ -1,6 +1,6 @@
 # AlwaysStdErrHandler
 
-class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1027)
+class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1027)
 :   A custom logging handler inherited from [`StreamHandler`](scikitplot.logging.StreamHandler.html#scikitplot.logging.StreamHandler "logging.StreamHandler").
 
     That enforces the use of a specific output stream: either standard error
@@ -38,13 +38,13 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
     the stream is changed later, through `handler.stream = ...` or
     [`setStream`](https://docs.python.org/3/library/logging.handlers.html#logging.StreamHandler.setStream "(in Python v3.15)").
 
-    acquire()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L968)
+    acquire()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L968)
     :   Acquire the I/O thread lock.
 
-    addFilter(*filter*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L817)
+    addFilter(*filter*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L817)
     :   Add the specified filter to this handler.
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1048)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1048)
     :   Tidy up any resources used by the handler.
 
         This version removes the handler from an internal map of handlers,
@@ -52,10 +52,10 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
         should ensure that this gets called from overridden close()
         methods.
 
-    createLock()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L958)
+    createLock()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L958)
     :   Acquire a thread lock for serializing access to the underlying I/O.
 
-    emit(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1148)
+    emit(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1148)
     :   Emit a record.
 
         If a formatter is specified, it is used to format the record.
@@ -65,7 +65,7 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
         has an ‘encoding’ attribute, it is used to determine how to do the
         output to the stream.
 
-    filter(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L831)
+    filter(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L831)
     :   Determine if a record is loggable by consulting all the filters.
 
         The default is to allow the record to be logged; any filter can veto
@@ -86,18 +86,18 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
         Changed in version 3.12: Allow filters to return a LogRecord instead of
         modifying it in place.
 
-    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1137)
+    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1137)
     :   Flushes the stream.
 
-    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L988)
+    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L988)
     :   Format the specified record.
 
         If a formatter is set, use it. Otherwise, use the default formatter
         for the module.
 
-    get\_name()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L942)
+    get\_name()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L942)
 
-    handle(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1011)
+    handle(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1011)
     :   Conditionally emit the specified logging record.
 
         Emission depends on filters which may have been added to the handler.
@@ -107,7 +107,7 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
         Returns an instance of the log record that was emitted
         if it passed all filters, otherwise a false value is returned.
 
-    handleError(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1066)
+    handleError(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1066)
     :   Handle errors which occur during an emit() call.
 
         This method should be called from handlers when an exception is
@@ -125,26 +125,26 @@ class scikitplot.logging.AlwaysStdErrHandler(*stream=None*)[[source]](https://gi
         :   str | None
             :   The current handler object name if provided, otherwise None.
 
-    release()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L975)
+    release()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L975)
     :   Release the I/O thread lock.
 
-    removeFilter(*filter*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L824)
+    removeFilter(*filter*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L824)
     :   Remove the specified filter from this handler.
 
-    setFormatter(*fmt*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1033)
+    setFormatter(*fmt*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1033)
     :   Set the formatter for this handler.
 
-    setLevel(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L982)
+    setLevel(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L982)
     :   Set the logging level of this handler. level must be an int or a str.
 
-    setStream(*stream*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L1170)
+    setStream(*stream*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L1170)
     :   Sets the StreamHandler’s stream to the specified value,
         if it is different.
 
         Returns the old stream, if the stream was changed, or None
         if it wasn’t.
 
-    set\_name(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L945)
+    set\_name(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L945)
 
     property stream: IO[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   Get the current logging stream.

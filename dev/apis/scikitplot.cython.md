@@ -14,6 +14,7 @@ low-level Cython packages and modules for immediate use and testing.
 * <https://doc.sagemath.org/html/en/reference/misc/sage/misc/cython.html>
 
 **User guide.** See the [Runtime Cython compilation](../user_guide/cython/index.html#cython-index) section for further details.
+.. \_cython\_ref-api-stability:
 
 ## API Stability
 

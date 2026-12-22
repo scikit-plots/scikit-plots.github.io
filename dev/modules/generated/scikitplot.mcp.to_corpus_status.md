@@ -1,6 +1,6 @@
 # to\_corpus\_status
 
-scikitplot.mcp.to\_corpus\_status(*status*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L297)
+scikitplot.mcp.to\_corpus\_status(*status*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L297)
 :   Resolve a status string to [`scikitplot.corpus.RetrievalStatus`](scikitplot.corpus.RetrievalStatus.html#scikitplot.corpus.RetrievalStatus "scikitplot.corpus.RetrievalStatus").
 
     Parameters:

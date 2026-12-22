@@ -1,6 +1,6 @@
 # BuildResult
 
-class scikitplot.cython.BuildResult(*module=<factory>*, *key=''*, *module\_name=''*, *build\_dir=<factory>*, *artifact\_path=<factory>*, *used\_cache=False*, *created\_utc=None*, *fingerprint=None*, *source\_sha256=None*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L95)
+class scikitplot.cython.BuildResult(*module=<factory>*, *key=''*, *module\_name=''*, *build\_dir=<factory>*, *artifact\_path=<factory>*, *used\_cache=False*, *created\_utc=None*, *fingerprint=None*, *source\_sha256=None*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L95)
 :   Result of compiling/importing a single Cython extension module.
 
     Parameters:

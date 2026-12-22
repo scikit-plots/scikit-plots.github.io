@@ -1,6 +1,6 @@
 # Toolset
 
-class scikitplot.agent.Toolset(*tools=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L230)
+class scikitplot.agent.Toolset(*tools=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L230)
 :   The tools one agent may call, by name.
 
     Parameters:
@@ -27,13 +27,13 @@ class scikitplot.agent.Toolset(*tools=()*)[[source]](https://github.com/scikit-p
 
     ```
 
-    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L287)
+    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L287)
     :   Return [`Tool.describe`](scikitplot.agent.Tool.html#scikitplot.agent.Tool.describe "scikitplot.agent.Tool.describe") of every tool, sorted by name.
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L279)
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L279)
     :   Return the tool named `name`, or `None`.
 
         Parameters:
@@ -42,7 +42,7 @@ class scikitplot.agent.Toolset(*tools=()*)[[source]](https://github.com/scikit-p
         Return type:
         :   [*Tool*](scikitplot.agent.Tool.html#scikitplot.agent.Tool "scikitplot.agent._tools.Tool") | None
 
-    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L283)
+    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L283)
     :   Return the tool names, sorted.
 
         Return type:

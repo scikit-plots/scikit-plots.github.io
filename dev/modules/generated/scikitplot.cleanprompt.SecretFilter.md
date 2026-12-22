@@ -1,6 +1,6 @@
 # SecretFilter
 
-class scikitplot.cleanprompt.SecretFilter(*secrets=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L178)
+class scikitplot.cleanprompt.SecretFilter(*secrets=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L178)
 :   Replace known secret surfaces in a record with `REDACTION_MARK`.
 
     Parameters:
@@ -46,7 +46,7 @@ class scikitplot.cleanprompt.SecretFilter(*secrets=None*)[[source]](https://gith
         unreadable; this filter is the second line of defence — the submodule
         never passes a value to a logger in the first place.
 
-    add(*secrets*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L226)
+    add(*secrets*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L226)
     :   Add surfaces to scrub, longest first.
 
         Parameters:
@@ -55,7 +55,7 @@ class scikitplot.cleanprompt.SecretFilter(*secrets=None*)[[source]](https://gith
         Return type:
         :   None
 
-    filter(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L253)
+    filter(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L253)
     :   Scrub the record in place. Always returns `True`.
 
         **Notes**
@@ -72,7 +72,7 @@ class scikitplot.cleanprompt.SecretFilter(*secrets=None*)[[source]](https://gith
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    scrub(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L234)
+    scrub(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L234)
     :   Return `text` with every held surface replaced.
 
         Parameters:

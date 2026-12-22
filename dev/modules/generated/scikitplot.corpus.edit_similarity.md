@@ -1,6 +1,6 @@
 # edit\_similarity
 
-scikitplot.corpus.edit\_similarity(*a*, *b*, *\**, *normalize=None*, *backend='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L171)
+scikitplot.corpus.edit\_similarity(*a*, *b*, *\**, *normalize=None*, *backend='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L171)
 :   Return `1 - levenshtein(a, b) / max(len(a), len(b))`.
 
     Parameters:

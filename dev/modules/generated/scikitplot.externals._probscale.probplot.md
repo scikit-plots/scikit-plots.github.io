@@ -1,6 +1,6 @@
 # probplot
 
-scikitplot.externals.\_probscale.probplot(*data*, *ax=None*, *plottype='prob'*, *dist=None*, *probax='x'*, *problabel=None*, *datascale='linear'*, *datalabel=None*, *bestfit=False*, *return\_best\_fit\_results=False*, *estimate\_ci=False*, *ci\_kws=None*, *pp\_kws=None*, *scatter\_kws=None*, *line\_kws=None*, *\*\*fgkwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/viz.py#L13)
+scikitplot.externals.\_probscale.probplot(*data*, *ax=None*, *plottype='prob'*, *dist=None*, *probax='x'*, *problabel=None*, *datascale='linear'*, *datalabel=None*, *bestfit=False*, *return\_best\_fit\_results=False*, *estimate\_ci=False*, *ci\_kws=None*, *pp\_kws=None*, *scatter\_kws=None*, *line\_kws=None*, *\*\*fgkwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/viz.py#L13)
 :   Probability, percentile, and quantile plots.
 
     Parameters:

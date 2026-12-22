@@ -1,6 +1,6 @@
 # Diagnosis
 
-class scikitplot.cleanprompt.Diagnosis(*active\_kinds*, *inactive\_kinds*, *tiers*, *blind\_spots*, *ner\_active*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+class scikitplot.cleanprompt.Diagnosis(*active\_kinds*, *inactive\_kinds*, *tiers*, *blind\_spots*, *ner\_active*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)
 :   What a given configuration can and cannot detect.
 
     Parameters:
@@ -31,17 +31,17 @@ class scikitplot.cleanprompt.Diagnosis(*active\_kinds*, *inactive\_kinds*, *tier
     **User notes.** `blind_spots` is the field to read. An empty tuple means
     every category this tool knows about is covered by something.
 
-    active\_kinds: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+    active\_kinds: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L165)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L165)
     :   Return a JSON-safe dictionary.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    blind\_spots: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[BlindSpot](scikitplot.cleanprompt.BlindSpot.html#scikitplot.cleanprompt.BlindSpot "scikitplot.cleanprompt._diagnostics.BlindSpot"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+    blind\_spots: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[BlindSpot](scikitplot.cleanprompt.BlindSpot.html#scikitplot.cleanprompt.BlindSpot "scikitplot.cleanprompt._diagnostics.BlindSpot"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)
 
-    headline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L144)
+    headline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L144)
     :   Return one sentence describing the detection posture.
 
         Returns:
@@ -57,8 +57,8 @@ class scikitplot.cleanprompt.Diagnosis(*active\_kinds*, *inactive\_kinds*, *tier
         Type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    inactive\_kinds: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+    inactive\_kinds: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)
 
-    ner\_active: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+    ner\_active: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)
 
-    tiers: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L109)
+    tiers: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L109)

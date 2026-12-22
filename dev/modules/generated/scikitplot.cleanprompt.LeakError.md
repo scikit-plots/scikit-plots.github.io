@@ -1,6 +1,6 @@
 # LeakError
 
-exception scikitplot.cleanprompt.LeakError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L217)
+exception scikitplot.cleanprompt.LeakError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L217)
 :   Outgoing text still holds a value the vault removed; it was not sent.
 
     Parameters:

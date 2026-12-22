@@ -1,6 +1,6 @@
 # bayesian\_info\_criterion\_lsq
 
-scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L128)
+scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion\_lsq(*ssr*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/info_theory.py#L128)
 :   Computes the Bayesian Information Criterion (BIC) assuming that the
     observations come from a Gaussian distribution.
 

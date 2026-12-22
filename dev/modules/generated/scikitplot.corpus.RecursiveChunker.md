@@ -1,6 +1,6 @@
 # RecursiveChunker
 
-class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L346)
+class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L346)
 :   Split text by a separator hierarchy until each piece fits a budget.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github
 
     ```
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L426)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L426)
     :   Split *text* into chunks of at most `chunk_size` characters.
 
         Parameters:
@@ -69,7 +69,7 @@ class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github
         Return type:
         :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L242)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L242)
     :   Chunk a list of documents.
 
         Parameters:
@@ -104,10 +104,10 @@ class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github
     property config: [RecursiveChunkerConfig](scikitplot.corpus.RecursiveChunkerConfig.html#scikitplot.corpus.RecursiveChunkerConfig "scikitplot.corpus._chunkers._recursive.RecursiveChunkerConfig")
     :   The configuration (read-only).
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L288)
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L288)
     :   alias of [`RecursiveChunkerConfig`](scikitplot.corpus.RecursiveChunkerConfig.html#scikitplot.corpus.RecursiveChunkerConfig "scikitplot.corpus._chunkers._recursive.RecursiveChunkerConfig")
 
-    spans(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L395)
+    spans(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L395)
     :   Return the anchor span of every chunk `chunk` would produce.
 
         Parameters:
@@ -128,6 +128,6 @@ class scikitplot.corpus.RecursiveChunker(*config=None*)[[source]](https://github
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")]]
 
-    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'recursive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    strategy: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy")] = 'recursive'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
 
     text\_is\_source\_slice = True

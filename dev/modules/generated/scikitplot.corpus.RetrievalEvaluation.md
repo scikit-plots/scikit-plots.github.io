@@ -1,6 +1,6 @@
 # RetrievalEvaluation
 
-class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L292)
+class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L292)
 :   Result of [`evaluate_retrieval`](scikitplot.corpus.evaluate_retrieval.html#scikitplot.corpus.evaluate_retrieval "scikitplot.corpus.evaluate_retrieval").
 
     Parameters:
@@ -29,7 +29,7 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
     `.json`, `.jsonl`/`.ndjson` (one row per query), `.yaml`/`.yml`
     or `.toml`. [`read`](#scikitplot.corpus.RetrievalEvaluation.read "scikitplot.corpus.RetrievalEvaluation.read") restores a report from JSON, YAML or TOML.
 
-    compare(*baseline*, *\**, *n\_resamples=10000*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L486)
+    compare(*baseline*, *\**, *n\_resamples=10000*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L486)
     :   Compare this evaluation with `baseline` over the same queries.
 
         Parameters:
@@ -73,7 +73,7 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         it, so flips equal for the values the metrics represent are not lost to
         floating-point rounding; the p-value errs on the conservative side.
 
-    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L433)
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L433)
     :   Serialise to `"json"`, `"jsonl"`, `"yaml"` or `"toml"`.
 
         Parameters:
@@ -82,7 +82,7 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L406)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L406)
     :   Rebuild a report from [`to_dict`](#scikitplot.corpus.RetrievalEvaluation.to_dict "scikitplot.corpus.RetrievalEvaluation.to_dict") output.
 
         Raises:
@@ -101,14 +101,14 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         Type:
         :   Latency summary in seconds
 
-    metadata: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L292)
+    metadata: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L292)
 
-    metrics: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L292)
+    metrics: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L292)
 
     property n\_queries: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of evaluated queries.
 
-    per\_query(*metric*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L355)
+    per\_query(*metric*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L355)
     :   Return one metric’s per-query values, in evaluation order.
 
         Raises:
@@ -121,9 +121,9 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    queries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L292)
+    queries: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L292)
 
-    classmethod read(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L463)
+    classmethod read(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L463)
     :   Read a report written by [`write`](#scikitplot.corpus.RetrievalEvaluation.write "scikitplot.corpus.RetrievalEvaluation.write") in JSON, YAML or TOML.
 
         Raises:
@@ -137,18 +137,18 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         Return type:
         :   [*RetrievalEvaluation*](#scikitplot.corpus.RetrievalEvaluation "scikitplot.corpus._metrics._evaluate.RetrievalEvaluation")
 
-    settings: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L292)
+    settings: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L292)
 
     property status\_counts: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")]
     :   Number of queries per response status (`"unreported"` for none).
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L368)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L368)
     :   Return the full report as a mapping (schema versioned).
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    to\_rows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L382)
+    to\_rows()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L382)
     :   Return one flat row per query: identifier, each metric, counts, status.
 
         Returns:
@@ -158,7 +158,7 @@ class scikitplot.corpus.RetrievalEvaluation(*metrics*, *queries*, *settings*, *m
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]]
 
-    write(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_evaluate.py#L445)
+    write(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_evaluate.py#L445)
     :   Write the report atomically.
 
         Parameters:

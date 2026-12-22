@@ -1,6 +1,6 @@
 # KoreanSyllableStrategy
 
-class scikitplot.corpus.KoreanSyllableStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L820)
+class scikitplot.corpus.KoreanSyllableStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L820)
 :   Space-delimited word segmentation for Korean Hangul.
 
     Korean uses spaces to delimit *eojeols* (spacing units). Each eojeol is
@@ -12,7 +12,7 @@ class scikitplot.corpus.KoreanSyllableStrategy[[source]](https://github.com/scik
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L855)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L855)
     :   Segment Korean *span* by eojeol (space) or syllable.
 
         Parameters:

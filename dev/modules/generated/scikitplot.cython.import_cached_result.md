@@ -1,6 +1,6 @@
 # import\_cached\_result
 
-scikitplot.cython.import\_cached\_result(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L682)
+scikitplot.cython.import\_cached\_result(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L682)
 :   Import a cached *module* entry by cache key.
 
     Parameters:

@@ -76,6 +76,7 @@ Each is a checked-in regression test, not a claim.
 :   !! processed by numpydoc !!
 
 **User guide.** See the [CleanPrompt User Guide](../user_guide/cleanprompt/index.html#cleanprompt-index) section for further details.
+.. \_cleanprompt\_ref-api-encode-prompt:
 
 ## API Encode Prompt
 

@@ -1,6 +1,6 @@
 # NormalizationPipeline
 
-class scikitplot.corpus.NormalizationPipeline(*steps*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L759)
+class scikitplot.corpus.NormalizationPipeline(*steps*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L759)
 :   Apply a sequence of normalisers in order.
 
     Each normaliser in the pipeline receives the output of the previous
@@ -35,7 +35,7 @@ class scikitplot.corpus.NormalizationPipeline(*steps*)[[source]](https://github.
 
     ```
 
-    normalize\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L832)
+    normalize\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L832)
     :   Apply the pipeline to a list of documents.
 
         Parameters:
@@ -50,7 +50,7 @@ class scikitplot.corpus.NormalizationPipeline(*steps*)[[source]](https://github.
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")]
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L803)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L803)
     :   Apply all normalisers in order.
 
         Parameters:

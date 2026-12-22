@@ -1,6 +1,6 @@
 # stack
 
-scikitplot.api.stack(*\*figs*, *orient='vertical'*, *padding=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_matplotlib.py#L417)
+scikitplot.api.stack(*\*figs*, *orient='vertical'*, *padding=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_matplotlib.py#L417)
 :   Stack multiple matplotlib figures into a single combined figure.
 
     Save it (if specified).

@@ -1,6 +1,6 @@
 # circmoment
 
-scikitplot.cexternals.\_astropy.stats.circmoment(*data*, *p=1.0*, *centered=False*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L278)
+scikitplot.cexternals.\_astropy.stats.circmoment(*data*, *p=1.0*, *centered=False*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L278)
 :   Computes the `p`-th trigonometric circular moment for an array
     of circular data.
 

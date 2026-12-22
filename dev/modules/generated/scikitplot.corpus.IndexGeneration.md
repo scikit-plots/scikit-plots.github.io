@@ -1,6 +1,6 @@
 # IndexGeneration
 
-class scikitplot.corpus.IndexGeneration(*schema\_version*, *embedding\_manifest\_id*, *document\_digest*, *backend*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L121)
+class scikitplot.corpus.IndexGeneration(*schema\_version*, *embedding\_manifest\_id*, *document\_digest*, *backend*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L121)
 :   Identity of one built index.
 
     Parameters:
@@ -35,19 +35,19 @@ class scikitplot.corpus.IndexGeneration(*schema\_version*, *embedding\_manifest\
 
     ```
 
-    backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L121)
+    backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L121)
 
     property document\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of documents indexed, read from the digest prefix.
 
-    document\_digest: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L121)
+    document\_digest: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L121)
 
-    embedding\_manifest\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L121)
+    embedding\_manifest\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L121)
 
     property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Stable content-derived identifier, 64 hex characters.
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L180)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L180)
     :   Rebuild from [`to_dict`](#scikitplot.corpus.IndexGeneration.to_dict "scikitplot.corpus.IndexGeneration.to_dict") output.
 
         Raises:
@@ -63,7 +63,7 @@ class scikitplot.corpus.IndexGeneration(*schema\_version*, *embedding\_manifest\
         Return type:
         :   [*IndexGeneration*](#scikitplot.corpus.IndexGeneration "scikitplot.corpus._generation.IndexGeneration")
 
-    matches(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L170)
+    matches(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L170)
     :   Whether `other` describes the same index.
 
         Parameters:
@@ -72,9 +72,9 @@ class scikitplot.corpus.IndexGeneration(*schema\_version*, *embedding\_manifest\
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    schema\_version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L121)
+    schema\_version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L121)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_generation.py#L174)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_generation.py#L174)
     :   Return a JSON-compatible mapping including the fingerprint.
 
         Return type:

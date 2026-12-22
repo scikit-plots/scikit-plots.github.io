@@ -1,6 +1,6 @@
 # run\_investigation
 
-scikitplot.corpus.run\_investigation(*session*, *retrieve*, *\**, *plan=None*, *min\_evidence=2*, *required\_entities=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L493)
+scikitplot.corpus.run\_investigation(*session*, *retrieve*, *\**, *plan=None*, *min\_evidence=2*, *required\_entities=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L493)
 :   Run the bounded retrieve/evaluate/refine loop (autonomy level A2).
 
     Parameters:

@@ -1,6 +1,6 @@
 # FunctionalOptions
 
-class scikitplot.visualkeras.FunctionalOptions(*to\_file=None*, *color\_map=None*, *background\_fill='white'*, *padding=20*, *column\_spacing=80*, *row\_spacing=40*, *component\_spacing=80*, *connector\_fill='gray'*, *connector\_width=2*, *connector\_arrow=False*, *connector\_padding=5*, *min\_z=20*, *min\_xy=20*, *max\_z=400*, *max\_xy=2000*, *scale\_z=1.5*, *scale\_xy=4.0*, *one\_dim\_orientation='z'*, *sizing\_mode='balanced'*, *dimension\_caps=None*, *relative\_base\_size=20*, *text\_callable=None*, *text\_vspacing=4*, *font=None*, *font\_color='black'*, *add\_output\_nodes=False*, *layout\_iterations=4*, *virtual\_node\_size=12*, *render\_virtual\_nodes=False*, *draw\_volume=False*, *orientation\_rotation=None*, *shade\_step=10*, *image\_fit='fill'*, *image\_axis='z'*, *layered\_groups=None*, *logo\_groups=None*, *logos\_legend=False*, *simple\_text\_visualization=False*, *simple\_text\_label\_mode='below'*, *collapse\_enabled=False*, *collapse\_rules=None*, *collapse\_annotations=True*, *styles=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L244)
+class scikitplot.visualkeras.FunctionalOptions(*to\_file=None*, *color\_map=None*, *background\_fill='white'*, *padding=20*, *column\_spacing=80*, *row\_spacing=40*, *component\_spacing=80*, *connector\_fill='gray'*, *connector\_width=2*, *connector\_arrow=False*, *connector\_padding=5*, *min\_z=20*, *min\_xy=20*, *max\_z=400*, *max\_xy=2000*, *scale\_z=1.5*, *scale\_xy=4.0*, *one\_dim\_orientation='z'*, *sizing\_mode='balanced'*, *dimension\_caps=None*, *relative\_base\_size=20*, *text\_callable=None*, *text\_vspacing=4*, *font=None*, *font\_color='black'*, *add\_output\_nodes=False*, *layout\_iterations=4*, *virtual\_node\_size=12*, *render\_virtual\_nodes=False*, *draw\_volume=False*, *orientation\_rotation=None*, *shade\_step=10*, *image\_fit='fill'*, *image\_axis='z'*, *layered\_groups=None*, *logo\_groups=None*, *logos\_legend=False*, *simple\_text\_visualization=False*, *simple\_text\_label\_mode='below'*, *collapse\_enabled=False*, *collapse\_rules=None*, *collapse\_annotations=True*, *styles=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L244)
 :   Typed configuration bundle for `visualkeras.functional_view`.
 
     The fields correspond directly to the parameters documented on
@@ -147,7 +147,7 @@ class scikitplot.visualkeras.FunctionalOptions(*to\_file=None*, *color\_map=None
 
     to\_file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L307)
+    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L307)
     :   Return the options object as a plain keyword-argument mapping.
 
         Return type:

@@ -1,6 +1,6 @@
 # SemanticChunker
 
-class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L213)
+class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L213)
 :   Embedding-aware, writing-system-aware semantic chunker (Layer 3).
 
     Combines Layer 1 ([`ScriptSegmenter`](scikitplot.corpus.ScriptSegmenter.html#scikitplot.corpus.ScriptSegmenter "scikitplot.corpus._chunkers._custom_tokenizer.ScriptSegmenter")) and
@@ -73,7 +73,7 @@ class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[so
 
     ```
 
-    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
+    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
     :   Return a new `Chunk` with an embedding attached.
 
         Does NOT mutate the original `Chunk` (frozen dataclass).
@@ -118,7 +118,7 @@ class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[so
         2. `chunk.metadata["multilang"]["embedding"]` — inside the
            multilang bundle for model provenance tracking.
 
-    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
+    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
     :   Return a new list of chunks with embeddings attached.
 
         Parameters:
@@ -152,7 +152,7 @@ class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[so
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L577)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L577)
     :   Segment *text* using Layer 1 → Layer 2 → optional Layer 3.
 
         Parameters:
@@ -213,7 +213,7 @@ class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[so
         7. MultilangMixin: enrich each chunk with MultilangChunkMeta; the
            model is recorded only when it was called for this text.
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L908)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L908)
     :   Chunk a list of documents.
 
         Parameters:
@@ -248,7 +248,7 @@ class scikitplot.corpus.SemanticChunker(*config=None*, *\**, *adapter=None*)[[so
     property config: [SemanticChunkerConfig](scikitplot.corpus.SemanticChunkerConfig.html#scikitplot.corpus.SemanticChunkerConfig "scikitplot.corpus._chunkers._semantic.SemanticChunkerConfig")
     :   The resolved [`SemanticChunkerConfig`](scikitplot.corpus.SemanticChunkerConfig.html#scikitplot.corpus.SemanticChunkerConfig "scikitplot.corpus.SemanticChunkerConfig") for this instance (read-only).
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L121)
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L121)
     :   alias of [`SemanticChunkerConfig`](scikitplot.corpus.SemanticChunkerConfig.html#scikitplot.corpus.SemanticChunkerConfig "scikitplot.corpus._chunkers._semantic.SemanticChunkerConfig")
 
     text\_is\_source\_slice = True

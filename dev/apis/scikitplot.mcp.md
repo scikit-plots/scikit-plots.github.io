@@ -19,6 +19,7 @@ import time.
 * [semantica-agi/semantica](https://github.com/semantica-agi/semantica)
 
 **User guide.** See the [Model Context Protocol Retrieval](../user_guide/mcp/index.html#mcp-index) section for further details.
+.. \_mcp\_ref-mcp–capabilities:
 
 ## MCP: Capabilities
 

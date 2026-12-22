@@ -1,6 +1,6 @@
 # LayeredOptions
 
-class scikitplot.visualkeras.LayeredOptions(*to\_file=None*, *min\_z=20*, *min\_xy=20*, *max\_z=400*, *max\_xy=2000*, *scale\_z=1.5*, *scale\_xy=4.0*, *type\_ignore=None*, *index\_ignore=None*, *color\_map=None*, *one\_dim\_orientation='z'*, *index\_2D=<factory>*, *background\_fill='white'*, *draw\_volume=True*, *draw\_reversed=False*, *padding=10*, *text\_callable=None*, *text\_vspacing=4*, *spacing=10*, *draw\_funnel=True*, *shade\_step=10*, *legend=False*, *legend\_text\_spacing\_offset=15*, *font=None*, *font\_color='black'*, *show\_dimension=False*, *sizing\_mode='accurate'*, *dimension\_caps=None*, *relative\_base\_size=20*, *connector\_fill='gray'*, *connector\_width=1*, *image\_fit='fill'*, *image\_axis='z'*, *layered\_groups=None*, *logo\_groups=None*, *logos\_legend=False*, *styles=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L137)
+class scikitplot.visualkeras.LayeredOptions(*to\_file=None*, *min\_z=20*, *min\_xy=20*, *max\_z=400*, *max\_xy=2000*, *scale\_z=1.5*, *scale\_xy=4.0*, *type\_ignore=None*, *index\_ignore=None*, *color\_map=None*, *one\_dim\_orientation='z'*, *index\_2D=<factory>*, *background\_fill='white'*, *draw\_volume=True*, *draw\_reversed=False*, *padding=10*, *text\_callable=None*, *text\_vspacing=4*, *spacing=10*, *draw\_funnel=True*, *shade\_step=10*, *legend=False*, *legend\_text\_spacing\_offset=15*, *font=None*, *font\_color='black'*, *show\_dimension=False*, *sizing\_mode='accurate'*, *dimension\_caps=None*, *relative\_base\_size=20*, *connector\_fill='gray'*, *connector\_width=1*, *image\_fit='fill'*, *image\_axis='z'*, *layered\_groups=None*, *logo\_groups=None*, *logos\_legend=False*, *styles=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L137)
 :   Typed configuration bundle for `visualkeras.layered_view`.
 
     This dataclass mirrors the keyword arguments accepted by `layered_view` so
@@ -85,7 +85,7 @@ class scikitplot.visualkeras.LayeredOptions(*to\_file=None*, *min\_z=20*, *min\_
 
     image\_fit: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'fill'
 
-    index\_2D: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L137)
+    index\_2D: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L137)
 
     index\_ignore: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -133,7 +133,7 @@ class scikitplot.visualkeras.LayeredOptions(*to\_file=None*, *min\_z=20*, *min\_
 
     to\_file: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/options.py#L199)
+    to\_kwargs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/options.py#L199)
     :   Return the options object as a plain keyword-argument mapping.
 
         Return type:

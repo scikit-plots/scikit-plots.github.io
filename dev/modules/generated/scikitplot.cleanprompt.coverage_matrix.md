@@ -1,6 +1,6 @@
 # coverage\_matrix
 
-scikitplot.cleanprompt.coverage\_matrix(*policy=None*, *catalog=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L820)
+scikitplot.cleanprompt.coverage\_matrix(*policy=None*, *catalog=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L820)
 :   Return one row per detection kind, derived from the live registries.
 
     Parameters:

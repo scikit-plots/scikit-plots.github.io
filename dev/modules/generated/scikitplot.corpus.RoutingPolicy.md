@@ -1,6 +1,6 @@
 # RoutingPolicy
 
-class scikitplot.corpus.RoutingPolicy(*rules=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L218)
+class scikitplot.corpus.RoutingPolicy(*rules=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L218)
 :   An ordered set of [`RoutingRule`](scikitplot.corpus.RoutingRule.html#scikitplot.corpus.RoutingRule "scikitplot.corpus.RoutingRule"), one per shape.
 
     Parameters:
@@ -30,7 +30,7 @@ class scikitplot.corpus.RoutingPolicy(*rules=()*)[[source]](https://github.com/s
 
     ```
 
-    detect(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L265)
+    detect(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L265)
     :   Return the shapes of `query`, in rule order.
 
         Parameters:
@@ -47,7 +47,7 @@ class scikitplot.corpus.RoutingPolicy(*rules=()*)[[source]](https://github.com/s
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    legs\_for(*shapes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L282)
+    legs\_for(*shapes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L282)
     :   Return the legs the given shapes need, each once, in rule order.
 
         Parameters:
@@ -61,7 +61,7 @@ class scikitplot.corpus.RoutingPolicy(*rules=()*)[[source]](https://github.com/s
     property shapes: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]
     :   Every shape this policy can report, in order.
 
-    with\_rules(*\*rules*, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L291)
+    with\_rules(*\*rules*, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L291)
     :   Return a policy with `rules` added.
 
         Parameters:

@@ -1,6 +1,6 @@
 # compile\_and\_load
 
-scikitplot.cython.compile\_and\_load(*source*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L595)
+scikitplot.cython.compile\_and\_load(*source*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L595)
 :   Compile and import a Cython extension module and return the loaded module.
 
     Parameters:

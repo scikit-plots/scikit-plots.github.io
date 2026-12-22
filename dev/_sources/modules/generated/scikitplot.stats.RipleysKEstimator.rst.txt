@@ -1,0 +1,16 @@
+﻿RipleysKEstimator
+=================
+
+.. class 
+
+.. currentmodule:: scikitplot.stats
+
+.. autoclass:: RipleysKEstimator
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.stats.RipleysKEstimator scikitplot.stats.RipleysKEstimator.Hfunction scikitplot.stats.RipleysKEstimator.Lfunction scikitplot.stats.RipleysKEstimator.__init__ scikitplot.stats.RipleysKEstimator.evaluate scikitplot.stats.RipleysKEstimator.poisson 
+   :add-heading: Gallery examples
+   :heading-level: -

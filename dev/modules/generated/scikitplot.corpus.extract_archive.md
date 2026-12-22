@@ -1,6 +1,6 @@
 # extract\_archive
 
-scikitplot.corpus.extract\_archive(*archive\_path*, *output\_path*, *\**, *supported\_extensions=None*, *max\_files=10000*, *max\_total\_bytes=2147483648*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_archive_handler.py#L224)
+scikitplot.corpus.extract\_archive(*archive\_path*, *output\_path*, *\**, *supported\_extensions=None*, *max\_files=10000*, *max\_total\_bytes=2147483648*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_archive_handler.py#L224)
 :   Extract an archive to a destination directory.
 
     Parameters:

@@ -1,6 +1,6 @@
 # summary\_table
 
-scikitplot.cleanprompt.summary\_table(*result*, *reveal=False*, *color=None*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_render.py#L140)
+scikitplot.cleanprompt.summary\_table(*result*, *reveal=False*, *color=None*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_render.py#L140)
 :   Render a table of what was redacted.
 
     Parameters:

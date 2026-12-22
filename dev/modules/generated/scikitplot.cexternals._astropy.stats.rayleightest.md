@@ -1,6 +1,6 @@
 # rayleightest
 
-scikitplot.cexternals.\_astropy.stats.rayleightest(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L407)
+scikitplot.cexternals.\_astropy.stats.rayleightest(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L407)
 :   Performs the Rayleigh test of uniformity.
 
     This test is used to identify a non-uniform distribution, i.e. it is

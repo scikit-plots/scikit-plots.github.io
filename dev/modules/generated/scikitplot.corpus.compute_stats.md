@@ -1,6 +1,6 @@
 # compute\_stats
 
-scikitplot.corpus.compute\_stats(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L359)
+scikitplot.corpus.compute\_stats(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L359)
 :   Compute aggregate statistics over a document collection.
 
     Parameters:

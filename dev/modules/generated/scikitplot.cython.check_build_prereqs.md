@@ -1,6 +1,6 @@
 # check\_build\_prereqs
 
-scikitplot.cython.check\_build\_prereqs(*\**, *numpy=False*, *pybind11=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L369)
+scikitplot.cython.check\_build\_prereqs(*\**, *numpy=False*, *pybind11=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L369)
 :   Check whether build prerequisites are importable.
 
     Parameters:

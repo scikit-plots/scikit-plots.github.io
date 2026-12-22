@@ -1,6 +1,6 @@
 # corpora\_status
 
-scikitplot.cleanprompt.corpora\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L582)
+scikitplot.cleanprompt.corpora\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_nltk.py#L582)
 :   Report whether NLTK’s data packages are present.
 
     Returns:

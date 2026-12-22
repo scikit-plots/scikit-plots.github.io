@@ -1,6 +1,6 @@
 # apply\_env
 
-scikitplot.mlflow.apply\_env(*\**, *env\_file*, *extra\_env*, *set\_defaults\_only=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L126)
+scikitplot.mlflow.apply\_env(*\**, *env\_file*, *extra\_env*, *set\_defaults\_only=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_env.py#L126)
 :   Apply `.env` and explicit overrides to `os.environ`.
 
     Parameters:

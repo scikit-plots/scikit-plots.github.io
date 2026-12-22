@@ -1,6 +1,6 @@
 # PackageBuildResult
 
-class scikitplot.cython.PackageBuildResult(*package\_name=''*, *key=''*, *build\_dir=<factory>*, *results=<factory>*, *used\_cache=False*, *created\_utc=None*, *fingerprint=None*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L191)
+class scikitplot.cython.PackageBuildResult(*package\_name=''*, *key=''*, *build\_dir=<factory>*, *results=<factory>*, *used\_cache=False*, *created\_utc=None*, *fingerprint=None*, *meta=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L191)
 :   Result of compiling/importing a *package* of extension modules.
 
     A “package build” compiles multiple Cython extension modules in a single

@@ -1,6 +1,6 @@
 # ErrorCategory
 
-class scikitplot.corpus.ErrorCategory(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L62)
+class scikitplot.corpus.ErrorCategory(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L62)
 :   Coarse classification of a diagnostic, for counting and filtering.
 
     **Notes**
@@ -18,31 +18,31 @@ class scikitplot.corpus.ErrorCategory(*\*values*)[[source]](https://github.com/s
 
     ```
 
-    CAPABILITY = 'capability'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    CAPABILITY = 'capability'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   A required component was absent, broken or misconfigured.
 
-    INTERNAL = 'internal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    INTERNAL = 'internal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   An unexpected failure inside Corpus itself.
 
-    PARSE = 'parse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    PARSE = 'parse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   The input was obtained but could not be interpreted.
 
-    RESOURCE = 'resource'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    RESOURCE = 'resource'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   bytes, files, time, retries.
 
         Type:
         :   A declared budget or limit was exhausted
 
-    SECURITY = 'security'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    SECURITY = 'security'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   The input was refused by a security control (traversal, SSRF, integrity).
 
-    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   missing file, refused URL, bad archive.
 
         Type:
         :   The input could not be obtained
 
-    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L)
+    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L)
     :   The input was interpreted but violated a schema or contract.
 
     capitalize(*/*)

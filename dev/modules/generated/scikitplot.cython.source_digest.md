@@ -1,6 +1,6 @@
 # source\_digest
 
-scikitplot.cython.source\_digest(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L464)
+scikitplot.cython.source\_digest(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L464)
 :   SHA-256 digest of source bytes.
 
     Parameters:

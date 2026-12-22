@@ -1,6 +1,6 @@
 # RetrievalOutcome
 
-class scikitplot.mcp.RetrievalOutcome(*hits=()*, *\**, *legs=None*, *status=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L153)
+class scikitplot.mcp.RetrievalOutcome(*hits=()*, *\**, *legs=None*, *status=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L153)
 :   Ranked hits plus the story of how they were obtained.
 
     Parameters:
@@ -58,7 +58,7 @@ class scikitplot.mcp.RetrievalOutcome(*hits=()*, *\**, *legs=None*, *status=None
     append(*object*, */*)
     :   Append object to the end of the list.
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L254)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L254)
     :   Return a JSON-safe mapping describing the outcome, without the hits.
 
         Returns:
@@ -83,7 +83,7 @@ class scikitplot.mcp.RetrievalOutcome(*hits=()*, *\**, *legs=None*, *status=None
         Type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    errors()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L244)
+    errors()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L244)
     :   Return the explanations from every leg that did not run cleanly.
 
         Returns:

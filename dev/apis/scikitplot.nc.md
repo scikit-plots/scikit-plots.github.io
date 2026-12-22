@@ -17,6 +17,7 @@ Compilers:
 > * [dpilger26/NumCpp](https://github.com/dpilger26/NumCpp)
 
 **User guide.** See the [Nc (NumCpp)](../user_guide/nc/index.html#nc-index) section for further details.
+.. \_nc\_ref-numcpp-library-header:
 
 ## NumCpp Library Header
 

@@ -1,6 +1,6 @@
 # NormalizerBase
 
-class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L130)
+class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L130)
 :   Abstract base class for all text normalisers.
 
     A normaliser receives a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
@@ -16,7 +16,7 @@ class scikitplot.corpus.NormalizerBase[[source]](https://github.com/scikit-plots
     call [`CorpusDocument.replace`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument.replace "scikitplot.corpus.CorpusDocument.replace") with `text=` — only
     `normalized_text=` may be modified.
 
-    abstractmethod normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L148)
+    abstractmethod normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L148)
     :   Apply normalisation to `doc`.
 
         Parameters:

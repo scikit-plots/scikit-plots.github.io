@@ -1,6 +1,6 @@
 # suggest\_terms
 
-scikitplot.cleanprompt.suggest\_terms(*text*, *result=None*, *min\_tokens=1*, *max\_suggestions=40*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_diagnostics.py#L504)
+scikitplot.cleanprompt.suggest\_terms(*text*, *result=None*, *min\_tokens=1*, *max\_suggestions=40*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_diagnostics.py#L504)
 :   Offer candidate terms the active detectors did not claim.
 
     Parameters:

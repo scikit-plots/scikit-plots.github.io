@@ -1,0 +1,12 @@
+﻿scott\_bin\_width
+=================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: scott_bin_width
+
+.. minigallery:: scikitplot.stats.scott_bin_width
+   :add-heading: Gallery examples
+   :heading-level: -

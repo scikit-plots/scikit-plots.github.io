@@ -1,6 +1,6 @@
 Scikit-plots Contributing
   
- 0.5.dev0+git.20261222.e66d794 - December 22, 2026 10:34 UTC
+ 0.5.dev0+git.20261222.cf1a68f - December 22, 2026 15:16 UTC
 
 # [Contributing Guidelines to scikit-plots](#id1)
 

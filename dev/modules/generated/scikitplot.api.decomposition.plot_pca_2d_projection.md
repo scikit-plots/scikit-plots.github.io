@@ -1,6 +1,6 @@
 # plot\_pca\_2d\_projection
 
-scikitplot.api.decomposition.plot\_pca\_2d\_projection(*clf*, *X*, *y*, *\**, *biplot=False*, *feature\_labels=None*, *dimensions=None*, *label\_dots=False*, *model\_type=None*, *title='PCA 2-D Projection'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *cmap='nipy\_spectral'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/decomposition/_projection.py#L104)
+scikitplot.api.decomposition.plot\_pca\_2d\_projection(*clf*, *X*, *y*, *\**, *biplot=False*, *feature\_labels=None*, *dimensions=None*, *label\_dots=False*, *model\_type=None*, *title='PCA 2-D Projection'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *cmap='nipy\_spectral'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/decomposition/_projection.py#L104)
 :   Plots the 2-dimensional projection of PCA on a given dataset.
 
     Parameters:

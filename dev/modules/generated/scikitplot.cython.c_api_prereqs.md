@@ -1,6 +1,6 @@
 # c\_api\_prereqs
 
-scikitplot.cython.c\_api\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L650)
+scikitplot.cython.c\_api\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L650)
 :   Check prerequisites own custom C-API.
 
     Validates Cython (for `.pyx` transpilation), NumPy (for

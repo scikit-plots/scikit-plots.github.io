@@ -1,6 +1,6 @@
 # plot\_roc\_curve
 
-scikitplot.api.metrics.plot\_roc\_curve(*y\_true*, *y\_probas*, *title='ROC Curves'*, *curves=('micro', 'macro', 'each\_class')*, *ax=None*, *figsize=None*, *cmap='nipy\_spectral'*, *title\_fontsize='large'*, *text\_fontsize='medium'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/metrics/_classification/_roc_curve.py#L45)
+scikitplot.api.metrics.plot\_roc\_curve(*y\_true*, *y\_probas*, *title='ROC Curves'*, *curves=('micro', 'macro', 'each\_class')*, *ax=None*, *figsize=None*, *cmap='nipy\_spectral'*, *title\_fontsize='large'*, *text\_fontsize='medium'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/metrics/_classification/_roc_curve.py#L45)
 :   Generates the ROC curves from labels and predicted scores/probabilities
 
     Parameters:

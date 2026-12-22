@@ -1,6 +1,6 @@
 # LemmatizationBackend
 
-class scikitplot.corpus.LemmatizationBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L257)
+class scikitplot.corpus.LemmatizationBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L257)
 :   Lemmatization backend.
 
     Attributes:
@@ -18,13 +18,13 @@ class scikitplot.corpus.LemmatizationBackend(*\*values*)[[source]](https://githu
             `Callable[[str, Optional[str]], str]` stored in
             [`WordChunkerConfig.custom_lemmatizer`](scikitplot.corpus.WordChunkerConfig.html#scikitplot.corpus.WordChunkerConfig.custom_lemmatizer "scikitplot.corpus.WordChunkerConfig.custom_lemmatizer").
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NLTK\_WORDNET = 'nltk\_wordnet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NLTK\_WORDNET = 'nltk\_wordnet'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

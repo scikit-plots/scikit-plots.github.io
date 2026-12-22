@@ -1,6 +1,6 @@
 # digest
 
-scikitplot.agent.digest(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_canonical.py#L154)
+scikitplot.agent.digest(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_canonical.py#L154)
 :   Return the SHA-256 of a plain value’s canonical JSON, as 64 hex digits.
 
     Parameters:

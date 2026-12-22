@@ -1,6 +1,6 @@
 # StreamDecoder
 
-class scikitplot.cleanprompt.StreamDecoder(*guard*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L137)
+class scikitplot.cleanprompt.StreamDecoder(*guard*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L137)
 :   Decode a model’s reply as it streams in, never splitting a label.
 
     Parameters:
@@ -38,7 +38,7 @@ class scikitplot.cleanprompt.StreamDecoder(*guard*)[[source]](https://github.com
     whole. A stream that is abandoned without [`flush`](#scikitplot.cleanprompt.StreamDecoder.flush "scikitplot.cleanprompt.StreamDecoder.flush")
     records no event; [`flush`](#scikitplot.cleanprompt.StreamDecoder.flush "scikitplot.cleanprompt.StreamDecoder.flush") is what ends a reply.
 
-    feed(*chunk*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L283)
+    feed(*chunk*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L283)
     :   Add a chunk and return the decoded text that is now certain.
 
         Parameters:
@@ -59,7 +59,7 @@ class scikitplot.cleanprompt.StreamDecoder(*guard*)[[source]](https://github.com
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_guard.py#L324)
+    flush()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_guard.py#L324)
     :   Return the decoded remainder, record the reply, and reset.
 
         Returns:

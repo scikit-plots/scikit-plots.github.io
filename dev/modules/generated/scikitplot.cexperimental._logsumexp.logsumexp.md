@@ -1,6 +1,6 @@
 # logsumexp
 
-scikitplot.cexperimental.\_logsumexp.logsumexp(*a*, *axis=None*, *b=None*, *keepdims=False*, *return\_sign=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L58)
+scikitplot.cexperimental.\_logsumexp.logsumexp(*a*, *axis=None*, *b=None*, *keepdims=False*, *return\_sign=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexperimental/_logsumexp.py#L58)
 :   Compute the log of the sum of exponentials of input elements.
 
     Parameters:

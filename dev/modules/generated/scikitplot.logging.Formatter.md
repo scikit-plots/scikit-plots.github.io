@@ -1,6 +1,6 @@
 # Formatter
 
-class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *validate=True*, *\**, *defaults=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L546)
+class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *validate=True*, *\**, *defaults=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L546)
 :   Formatter instances are used to convert a LogRecord to text.
 
     Formatters need to know how a LogRecord is constructed. They are
@@ -57,7 +57,7 @@ class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *val
 
     default\_time\_format = '%Y-%m-%d %H:%M:%S'
 
-    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L690)
+    format(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L690)
     :   Format the specified record as text.
 
         The record’s attribute dictionary is used as the operand to a
@@ -69,15 +69,15 @@ class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *val
         called to format the event time. If there is exception information,
         it is formatted using formatException() and appended to the message.
 
-    formatException(*ei*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L649)
+    formatException(*ei*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L649)
     :   Format and return the specified exception information as a string.
 
         This default implementation just uses
         traceback.print\_exception()
 
-    formatMessage(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L674)
+    formatMessage(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L674)
 
-    formatStack(*stack\_info*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L677)
+    formatStack(*stack\_info*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L677)
     :   This method is provided as an extension point for specialized
         formatting of stack information.
 
@@ -87,7 +87,7 @@ class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *val
 
         The base implementation just returns the value passed in.
 
-    formatTime(*record*, *datefmt=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L622)
+    formatTime(*record*, *datefmt=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L622)
     :   Return the creation time of the specified LogRecord as formatted text.
 
         This method should be called from format() by a formatter which
@@ -104,5 +104,5 @@ class scikitplot.logging.Formatter(*fmt=None*, *datefmt=None*, *style='%'*, *val
         formatters, for example if you want all logging times to be shown in GMT,
         set the ‘converter’ attribute in the Formatter class.
 
-    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../logging/__init__.py#L668)
+    usesTime()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../logging/__init__.py#L668)
     :   Check if the format uses the creation time of the record.

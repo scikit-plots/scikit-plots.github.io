@@ -1,6 +1,6 @@
 # TEIReader
 
-class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *include\_stage\_directions=True*, *include\_speaker\_tags=True*, *max\_file\_bytes=209715200*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L963)
+class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *include\_stage\_directions=True*, *include\_speaker\_tags=True*, *max\_file\_bytes=209715200*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L963)
 :   TEI/XML document reader with dramatic structure extraction.
 
     Reads a TEI-encoded text (plays, poems, prose) and yields one raw chunk
@@ -138,13 +138,13 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
         :   None
 
-    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -366,7 +366,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L963)
+    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L963)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.TEIReader.custom_extractor "scikitplot.corpus.TEIReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -381,7 +381,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
     default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -408,7 +408,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L963)
+    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L963)
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
@@ -433,7 +433,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
         [`default_filter`](#scikitplot.corpus.TEIReader.default_filter "scikitplot.corpus.TEIReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -557,7 +557,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -662,7 +662,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -708,7 +708,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L1116)
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L1116)
     :   Parse the TEI XML file and yield one raw chunk per logical text unit.
 
         Yields:
@@ -750,7 +750,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
         Type:
         :   Include stage directions as STAGE\_DIRECTION chunks. Default
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L963)
+    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L963)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -795,7 +795,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
         `text_truncated=True` (none when the limit falls between chunks) and
         logs a warning either way.
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L963)
+    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L963)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -820,7 +820,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -840,7 +840,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -860,7 +860,7 @@ class scikitplot.corpus.TEIReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_xml.py#L1099)
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_xml.py#L1099)
     :   Assert that the input file exists, is readable, and has a .xml suffix.
 
         Raises:

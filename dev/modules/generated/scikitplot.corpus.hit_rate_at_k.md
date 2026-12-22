@@ -1,6 +1,6 @@
 # hit\_rate\_at\_k
 
-scikitplot.corpus.hit\_rate\_at\_k(*y\_true*, *y\_pred*, *\**, *k=10*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_ranking.py#L570)
+scikitplot.corpus.hit\_rate\_at\_k(*y\_true*, *y\_pred*, *\**, *k=10*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_ranking.py#L570)
 :   Fraction of queries with at least one relevant identifier in the first `k`.
 
     Parameters:

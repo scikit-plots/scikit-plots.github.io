@@ -1,6 +1,6 @@
 # biweight\_location
 
-scikitplot.cexternals.\_astropy.stats.biweight\_location(*data*, *c=6.0*, *M=None*, *axis=None*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L50)
+scikitplot.cexternals.\_astropy.stats.biweight\_location(*data*, *c=6.0*, *M=None*, *axis=None*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/biweight.py#L50)
 :   Compute the biweight location.
 
     The biweight location is a robust statistic for determining the

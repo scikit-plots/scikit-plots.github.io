@@ -15,6 +15,7 @@ Annoy library. It is gated behind the experimental switch
 to follow scikit-learn’s experimental API conventions.
 
 **User guide.** See the [Missing-value imputation](../user_guide/impute/index.html#impute-index) section for further details.
+.. \_impute\_ref-approximate-k-nearest-neighbours–knn–imputation:
 
 ## Approximate K-nearest-neighbours (KNN) imputation.
 

@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-22T11:00:26.650241Z",
+      "created": "2026-12-22T15:41:10.485517Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-22T10:49:27.993370Z",
+      "last_modified": "2026-12-22T15:30:32.869293Z",
       "mimetype": null,
       "name": "plot_misc_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/misc/plot_misc_script.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-22T11:00:26.650241Z",
+  "created": "2026-12-22T15:41:10.485434Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-22T11:00:26.650241Z",
+  "last_modified": "2026-12-22T15:41:10.485434Z",
   "mimetype": null,
   "name": "misc",
   "path": "jupyterlite_contents/auto_examples/misc",

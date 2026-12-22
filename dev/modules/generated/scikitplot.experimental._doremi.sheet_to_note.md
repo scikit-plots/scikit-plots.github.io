@@ -1,6 +1,6 @@
 # sheet\_to\_note
 
-scikitplot.experimental.\_doremi.sheet\_to\_note(*sheet*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/note.py#L250)
+scikitplot.experimental.\_doremi.sheet\_to\_note(*sheet*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/note.py#L250)
 :   Convert input sheet (str/list/dict) to a list of (note, octave, duration).
 
     Parameters:

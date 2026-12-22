@@ -1,6 +1,6 @@
 # register\_cached\_artifact\_bytes
 
-scikitplot.cython.register\_cached\_artifact\_bytes(*data*, *\**, *module\_name*, *artifact\_filename*, *cache\_dir=None*, *temp\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1428)
+scikitplot.cython.register\_cached\_artifact\_bytes(*data*, *\**, *module\_name*, *artifact\_filename*, *cache\_dir=None*, *temp\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1428)
 :   Register a compiled extension artifact from bytes and import it.
 
     Parameters:

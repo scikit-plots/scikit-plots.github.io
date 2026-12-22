@@ -1,6 +1,6 @@
 # probe
 
-scikitplot.cleanprompt.probe(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L272)
+scikitplot.cleanprompt.probe(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L272)
 :   Report whether one optional tier is usable.
 
     Parameters:

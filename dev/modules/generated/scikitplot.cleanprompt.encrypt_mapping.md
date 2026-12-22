@@ -1,6 +1,6 @@
 # encrypt\_mapping
 
-scikitplot.cleanprompt.encrypt\_mapping(*mapping*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_crypto.py#L114)
+scikitplot.cleanprompt.encrypt\_mapping(*mapping*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_crypto.py#L114)
 :   Encrypt every value of `mapping`, leaving the labels in the clear.
 
     Parameters:

@@ -1,6 +1,6 @@
 # encode
 
-scikitplot.cleanprompt.encode(*text*, *\**, *policy=None*, *profile=None*, *hide=None*, *allow=None*, *kinds=None*, *ignore\_case=None*, *ner=False*, *engine='auto'*, *language='en'*, *model=None*, *size='sm'*, *registry=None*, *word\_boundary=False*, *suggest=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L366)
+scikitplot.cleanprompt.encode(*text*, *\**, *policy=None*, *profile=None*, *hide=None*, *allow=None*, *kinds=None*, *ignore\_case=None*, *ner=False*, *engine='auto'*, *language='en'*, *model=None*, *size='sm'*, *registry=None*, *word\_boundary=False*, *suggest=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L366)
 :   Replace sensitive values in `text` with placeholders.
 
     Parameters:

@@ -1,6 +1,6 @@
 # generate\_sphinx\_template\_docs
 
-scikitplot.cython.generate\_sphinx\_template\_docs(*output\_dir*, *\**, *title='Cython templates'*, *include\_python=True*, *include\_cython=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L1102)
+scikitplot.cython.generate\_sphinx\_template\_docs(*output\_dir*, *\**, *title='Cython templates'*, *include\_python=True*, *include\_cython=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L1102)
 :   Generate Sphinx `.rst` pages listing templates and their usage.
 
     This function does **not** import any `.pyx` code. It uses metadata files

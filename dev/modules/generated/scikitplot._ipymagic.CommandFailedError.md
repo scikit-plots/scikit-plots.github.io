@@ -1,6 +1,6 @@
 # CommandFailedError
 
-exception scikitplot.\_ipymagic.CommandFailedError(*message*, *\**, *result*, *hint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L98)
+exception scikitplot.\_ipymagic.CommandFailedError(*message*, *\**, *result*, *hint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_errors.py#L98)
 :   A command exited with a non-zero status (raised only when asked to).
 
     Parameters:

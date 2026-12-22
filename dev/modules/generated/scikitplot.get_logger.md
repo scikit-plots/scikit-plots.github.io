@@ -1,6 +1,6 @@
 # get\_logger
 
-scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1233)
+scikitplot.get\_logger()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1233)
 :   Return SP (scikitplot) logger instance.
 
     Returns:

@@ -1,6 +1,6 @@
 # probe\_backend
 
-scikitplot.corpus.probe\_backend(*cls*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L222)
+scikitplot.corpus.probe\_backend(*cls*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L222)
 :   Classify one backend’s availability.
 
     Parameters:

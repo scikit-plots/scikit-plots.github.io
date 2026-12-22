@@ -1,6 +1,6 @@
 # unpin
 
-scikitplot.cython.unpin(*alias*, *\**, *cache\_dir=None*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_pins.py#L223)
+scikitplot.cython.unpin(*alias*, *\**, *cache\_dir=None*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_pins.py#L223)
 :   Remove an alias pin.
 
     Parameters:

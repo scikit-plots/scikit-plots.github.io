@@ -1,6 +1,6 @@
 # to\_huggingface\_dataset
 
-scikitplot.corpus.to\_huggingface\_dataset(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L385)
+scikitplot.corpus.to\_huggingface\_dataset(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L385)
 :   Convert documents to a HuggingFace `Dataset`.
 
     Parameters:

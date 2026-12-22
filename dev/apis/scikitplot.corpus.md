@@ -177,6 +177,7 @@ See `scikitplot/corpus/README.md` for the user-oriented API map, runtime
 policy boundary, retrieval modes, and optional-capability guidance.
 
 **User guide.** See the [Corpus User Guide](../user_guide/corpus/index.html#corpus-index) section for further details.
+.. \_corpus\_ref-adapter-layer:
 
 ## Adapter layer
 
@@ -938,11 +939,11 @@ policy boundary, retrieval modes, and optional-capability guidance.
 
 |  |  |
 | --- | --- |
-| `MetadataDict` |  |
+| [`MetadataDict`](../modules/generated/scikitplot.corpus.MetadataDict.html#scikitplot.corpus.MetadataDict "scikitplot.corpus.MetadataDict") |  |
 | [`CharOffset`](../modules/generated/scikitplot.corpus.CharOffset.html#scikitplot.corpus.CharOffset "scikitplot.corpus.CharOffset") |  |
 | [`TokenId`](../modules/generated/scikitplot.corpus.TokenId.html#scikitplot.corpus.TokenId "scikitplot.corpus.TokenId") |  |
-| `BowVector` |  |
-| `EmbeddingVector` |  |
+| [`BowVector`](../modules/generated/scikitplot.corpus.BowVector.html#scikitplot.corpus.BowVector "scikitplot.corpus.BowVector") | Built-in mutable sequence. |
+| [`EmbeddingVector`](../modules/generated/scikitplot.corpus.EmbeddingVector.html#scikitplot.corpus.EmbeddingVector "scikitplot.corpus.EmbeddingVector") | Built-in mutable sequence. |
 | [`DocumentStatus`](../modules/generated/scikitplot.corpus.DocumentStatus.html#scikitplot.corpus.DocumentStatus "scikitplot.corpus.DocumentStatus") | Lifecycle state of a [`CorpusDocument`](../modules/generated/scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") in the corpus pipeline. |
 | [`ContentType`](../modules/generated/scikitplot.corpus.ContentType.html#scikitplot.corpus.ContentType "scikitplot.corpus.ContentType") | MIME-style content type for raw document payloads. |
 | [`StorageBackend`](../modules/generated/scikitplot.corpus.StorageBackend.html#scikitplot.corpus.StorageBackend "scikitplot.corpus.StorageBackend") | Storage backend identifiers for the corpus store. |

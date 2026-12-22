@@ -1,6 +1,6 @@
 # PipelineGuard
 
-class scikitplot.corpus.PipelineGuard(*policy=None*, *\**, *dedup=True*, *checkpoint\_path=None*, *checkpoint\_every=500*, *max\_retries=3*, *retry\_delay=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L3491)
+class scikitplot.corpus.PipelineGuard(*policy=None*, *\**, *dedup=True*, *checkpoint\_path=None*, *checkpoint\_every=500*, *max\_retries=3*, *retry\_delay=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L3491)
 :   Wrap any document stream with resilience, deduplication, and checkpointing.
 
     [`PipelineGuard`](#scikitplot.corpus.PipelineGuard "scikitplot.corpus.PipelineGuard") is a thin, composable layer you place around
@@ -119,7 +119,7 @@ class scikitplot.corpus.PipelineGuard(*policy=None*, *\**, *dedup=True*, *checkp
 
     ```
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L3766)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L3766)
     :   Flush and close the checkpoint file handle.
 
         **Notes**
@@ -130,7 +130,7 @@ class scikitplot.corpus.PipelineGuard(*policy=None*, *\**, *dedup=True*, *checkp
         Return type:
         :   None
 
-    iter(*source*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L3660)
+    iter(*source*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L3660)
     :   Iterate *source* with resilience, dedup, and checkpoint.
 
         Parameters:

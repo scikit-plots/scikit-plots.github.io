@@ -1,6 +1,6 @@
 # read\_template\_info
 
-scikitplot.cython.read\_template\_info(*template\_id*, *\**, *encoding='utf-8'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L269)
+scikitplot.cython.read\_template\_info(*template\_id*, *\**, *encoding='utf-8'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L269)
 :   Read metadata for a template and return a [`TemplateInfo`](scikitplot.cython.TemplateInfo.html#scikitplot.cython.TemplateInfo "scikitplot.cython.TemplateInfo").
 
     Parameters:

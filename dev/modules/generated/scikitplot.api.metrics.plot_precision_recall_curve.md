@@ -1,6 +1,6 @@
 # plot\_precision\_recall\_curve
 
-scikitplot.api.metrics.plot\_precision\_recall\_curve(*y\_true*, *y\_probas*, *title='Precision-Recall Curve'*, *curves=('micro', 'each\_class')*, *ax=None*, *figsize=None*, *cmap='nipy\_spectral'*, *title\_fontsize='large'*, *text\_fontsize='medium'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/metrics/_classification/_precision_recall_curve.py#L50)
+scikitplot.api.metrics.plot\_precision\_recall\_curve(*y\_true*, *y\_probas*, *title='Precision-Recall Curve'*, *curves=('micro', 'each\_class')*, *ax=None*, *figsize=None*, *cmap='nipy\_spectral'*, *title\_fontsize='large'*, *text\_fontsize='medium'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/metrics/_classification/_precision_recall_curve.py#L50)
 :   Generates the Precision Recall Curve from labels and probabilities
 
     Parameters:

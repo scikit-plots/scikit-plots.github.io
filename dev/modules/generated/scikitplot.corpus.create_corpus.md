@@ -1,6 +1,6 @@
 # create\_corpus
 
-scikitplot.corpus.create\_corpus(*input\_path*, *output\_path*, *\**, *chunker=None*, *filter\_=None*, *normalizer=None*, *enricher=None*, *filename\_override=None*, *format=ExportFormat.CSV*, *default\_language=None*, *doc\_id\_scheme=DocIdScheme.SHA256*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_pipeline.py#L1235)
+scikitplot.corpus.create\_corpus(*input\_path*, *output\_path*, *\**, *chunker=None*, *filter\_=None*, *normalizer=None*, *enricher=None*, *filename\_override=None*, *format=ExportFormat.CSV*, *default\_language=None*, *doc\_id\_scheme=DocIdScheme.SHA256*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_pipeline.py#L1235)
 :   Create and export a corpus from a single source file.
 
     Convenience wrapper around [`CorpusPipeline`](scikitplot.corpus.CorpusPipeline.html#scikitplot.corpus.CorpusPipeline "scikitplot.corpus.CorpusPipeline") for the common

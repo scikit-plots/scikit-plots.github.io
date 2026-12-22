@@ -1,6 +1,6 @@
 # SessionStore
 
-class scikitplot.cleanprompt.SessionStore(*ttl\_seconds=3600*, *max\_sessions=256*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_app.py#L81)
+class scikitplot.cleanprompt.SessionStore(*ttl\_seconds=3600*, *max\_sessions=256*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_app.py#L81)
 :   Bounded, expiring, server-side store of vaults.
 
     Parameters:
@@ -46,7 +46,7 @@ class scikitplot.cleanprompt.SessionStore(*ttl\_seconds=3600*, *max\_sessions=25
 
     ```
 
-    drop(*token*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_app.py#L196)
+    drop(*token*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_app.py#L196)
     :   Remove and clear the vault for `token`, if present.
 
         Parameters:
@@ -55,7 +55,7 @@ class scikitplot.cleanprompt.SessionStore(*ttl\_seconds=3600*, *max\_sessions=25
         Return type:
         :   None
 
-    get(*token*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_app.py#L172)
+    get(*token*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_app.py#L172)
     :   Return the vault for `token`, refreshing its expiry.
 
         Parameters:
@@ -72,7 +72,7 @@ class scikitplot.cleanprompt.SessionStore(*ttl\_seconds=3600*, *max\_sessions=25
         Return type:
         :   [Vault](scikitplot.cleanprompt.Vault.html#scikitplot.cleanprompt.Vault "scikitplot.cleanprompt.Vault") | None
 
-    put(*vault*, *token=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_app.py#L143)
+    put(*vault*, *token=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_app.py#L143)
     :   Store `vault` and return its token.
 
         Parameters:

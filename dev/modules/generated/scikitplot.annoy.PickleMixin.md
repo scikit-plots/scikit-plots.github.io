@@ -1,6 +1,6 @@
 # PickleMixin
 
-class scikitplot.annoy.PickleMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_pickle.py#L191)
+class scikitplot.annoy.PickleMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_pickle.py#L191)
 :   Mixin adding pickle support.
 
     Parameters:

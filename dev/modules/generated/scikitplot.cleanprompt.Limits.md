@@ -1,6 +1,6 @@
 # Limits
 
-class scikitplot.cleanprompt.Limits(*max\_input\_chars=1000000*, *max\_spans=100000*, *max\_entries=50000*, *max\_literal\_terms=10000*, *max\_literal\_length=4096*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L593)
+class scikitplot.cleanprompt.Limits(*max\_input\_chars=1000000*, *max\_spans=100000*, *max\_entries=50000*, *max\_literal\_terms=10000*, *max\_literal\_length=4096*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L593)
 :   Hard bounds on one redaction pass.
 
     Parameters:
@@ -46,7 +46,7 @@ class scikitplot.cleanprompt.Limits(*max\_input\_chars=1000000*, *max\_spans=100
     optional spaCy tier, so the base tier and the NER tier fail at the same
     size rather than at two different, surprising ones.
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L653)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L653)
     :   Return a JSON-safe dictionary of these limits.
 
         Returns:

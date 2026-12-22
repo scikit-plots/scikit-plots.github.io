@@ -1,6 +1,6 @@
 # require\_count
 
-scikitplot.mcp.require\_count(*value*, *\**, *maximum=None*, *name='count'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_validation.py#L132)
+scikitplot.mcp.require\_count(*value*, *\**, *maximum=None*, *name='count'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_validation.py#L132)
 :   Return `value` as a non-negative count within its declared maximum.
 
     Parameters:

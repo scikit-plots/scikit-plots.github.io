@@ -42,6 +42,7 @@ python -m scikitplot.mlflow --profile local --open-ui-seconds 5
 ```
 
 **User guide.** See the [MLflow project integration](../user_guide/mlflow/index.html#mlflow-index) section for further details.
+.. \_mlflow\_ref-cli-helper:
 
 ## Cli Helper
 

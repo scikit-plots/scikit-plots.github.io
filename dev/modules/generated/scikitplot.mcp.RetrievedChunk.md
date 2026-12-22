@@ -1,6 +1,6 @@
 # RetrievedChunk
 
-class scikitplot.mcp.RetrievedChunk(*text*, *source\_uri*, *score=0.0*, *doc\_id=''*, *title=''*, *anchor=''*, *extra=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L134)
+class scikitplot.mcp.RetrievedChunk(*text*, *source\_uri*, *score=0.0*, *doc\_id=''*, *title=''*, *anchor=''*, *extra=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L134)
 :   One retrieved passage with the metadata needed to cite it.
 
     This is the boundary type between retrieval (corpus / annoy) and the MCP
@@ -42,12 +42,12 @@ class scikitplot.mcp.RetrievedChunk(*text*, *source\_uri*, *score=0.0*, *doc\_id
 
     doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    extra: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L134)
+    extra: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L134)
 
     score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.0
 
-    source\_uri: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L134)
+    source\_uri: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L134)
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L134)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L134)
 
     title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''

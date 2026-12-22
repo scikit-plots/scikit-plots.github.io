@@ -1,6 +1,6 @@
 # MatchMode
 
-class scikitplot.corpus.MatchMode(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L912)
+class scikitplot.corpus.MatchMode(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L912)
 :   Search mode for intertextual matching queries against a corpus index.
 
     **Notes**
@@ -27,16 +27,16 @@ class scikitplot.corpus.MatchMode(*\*values*)[[source]](https://github.com/sciki
 
     ```
 
-    HYBRID = 'hybrid'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    HYBRID = 'hybrid'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Reciprocal Rank Fusion of KEYWORD and SEMANTIC scores.
 
-    KEYWORD = 'keyword'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    KEYWORD = 'keyword'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   BM25 / TF-IDF match on `tokens` or `keywords`.
 
-    SEMANTIC = 'semantic'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SEMANTIC = 'semantic'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Approximate nearest-neighbour search on `embedding`.
 
-    STRICT = 'strict'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    STRICT = 'strict'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Exact substring match within `text`.
 
     capitalize(*/*)

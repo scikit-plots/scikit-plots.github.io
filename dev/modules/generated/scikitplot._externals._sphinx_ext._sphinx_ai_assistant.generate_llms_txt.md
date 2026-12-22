@@ -1,6 +1,6 @@
 # generate\_llms\_txt
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_llms\_txt(*app*, *exception*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L5215)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_llms\_txt(*app*, *exception*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L5215)
 :   Post-build hook: write `llms.txt` listing all generated `.md` URLs.
 
     Registered with Sphinx’s `build-finished` event in `setup`.

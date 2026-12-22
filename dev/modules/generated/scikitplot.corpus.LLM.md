@@ -1,6 +1,6 @@
 # LLM
 
-class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, *options*, *cache*, *clock*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L288)
+class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, *options*, *cache*, *clock*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L288)
 :   A language model behind one call shape; made by [`make_llm`](scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm").
 
     Attributes:
@@ -26,7 +26,7 @@ class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, 
     > [`make_llm`](scikitplot.corpus.make_llm.html#scikitplot.corpus.make_llm "scikitplot.corpus.make_llm")
     :   The constructor to use.
 
-    cache\_key(*prompt*, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L361)
+    cache\_key(*prompt*, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L361)
     :   Return the cache key of one request (hex SHA-256).
 
         Parameters:
@@ -54,7 +54,7 @@ class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, 
         Anthropic clients do), so two endpoints serving the same model name
         never share an entry. Only the hash is stored.
 
-    complete(*prompt*, *\**, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L403)
+    complete(*prompt*, *\**, *system=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L403)
     :   Send one prompt and return the response.
 
         Parameters:
@@ -90,7 +90,7 @@ class scikitplot.corpus.LLM(*provider*, *model*, *\**, *client*, *max\_tokens*, 
         Return type:
         :   [*Completion*](scikitplot.corpus.Completion.html#scikitplot.corpus.Completion "scikitplot.corpus._metrics._llm.Completion")
 
-    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L331)
+    identity()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L331)
     :   Return what identifies this judge model in a report.
 
         Returns:

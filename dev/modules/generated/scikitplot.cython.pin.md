@@ -1,6 +1,6 @@
 # pin
 
-scikitplot.cython.pin(*key*, *\**, *alias*, *cache\_dir=None*, *overwrite=False*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_pins.py#L160)
+scikitplot.cython.pin(*key*, *\**, *alias*, *cache\_dir=None*, *overwrite=False*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_pins.py#L160)
 :   Pin a cache key under a human-friendly alias.
 
     Parameters:

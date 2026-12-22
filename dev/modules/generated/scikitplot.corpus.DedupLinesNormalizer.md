@@ -1,6 +1,6 @@
 # DedupLinesNormalizer
 
-class scikitplot.corpus.DedupLinesNormalizer(*ignore\_whitespace=True*, *min\_line\_length=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L541)
+class scikitplot.corpus.DedupLinesNormalizer(*ignore\_whitespace=True*, *min\_line\_length=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L541)
 :   Remove exact duplicate lines while preserving first-occurrence order.
 
     Useful for de-noising OCR output and web-scraped text which often
@@ -31,7 +31,7 @@ class scikitplot.corpus.DedupLinesNormalizer(*ignore\_whitespace=True*, *min\_li
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -49,7 +49,7 @@ class scikitplot.corpus.DedupLinesNormalizer(*ignore\_whitespace=True*, *min\_li
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L580)
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L580)
     :   Remove duplicate lines from the text.
 
         Parameters:

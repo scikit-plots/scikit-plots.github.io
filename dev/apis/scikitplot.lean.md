@@ -37,6 +37,7 @@ From the shell: `python -m scikitplot.lean FOLDER [--target NAME]
 the reverse).
 
 **User guide.** See the [Evidence on Lean projects](../user_guide/lean/index.html#lean-index) section for further details.
+.. \_lean\_ref-index-and-evidence:
 
 ## Index and evidence
 

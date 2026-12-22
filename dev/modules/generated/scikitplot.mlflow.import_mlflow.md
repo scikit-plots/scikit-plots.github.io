@@ -1,6 +1,6 @@
 # import\_mlflow
 
-scikitplot.mlflow.import\_mlflow()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_compat.py#L183)
+scikitplot.mlflow.import\_mlflow()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_compat.py#L183)
 :   Import MLflow lazily with a user-friendly error.
 
     Returns:

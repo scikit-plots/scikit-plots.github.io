@@ -1,6 +1,6 @@
 # list\_available\_backends
 
-scikitplot.corpus.list\_available\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L945)
+scikitplot.corpus.list\_available\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L945)
 :   Return the canonical names of currently importable backends.
 
     Return type:

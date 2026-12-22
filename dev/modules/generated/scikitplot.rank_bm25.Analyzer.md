@@ -1,6 +1,6 @@
 # Analyzer
 
-class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *stopwords=frozenset({})*, *stemmer=None*, *lowercase=True*, *normalization='NFKC'*, *strip\_accents=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L73)
+class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *stopwords=frozenset({})*, *stemmer=None*, *lowercase=True*, *normalization='NFKC'*, *strip\_accents=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L73)
 :   How text becomes tokens, declared so a build can record it.
 
     Parameters:
@@ -76,7 +76,7 @@ class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *st
             :   A 64-character hex digest, stable across processes because every
                 part is a declared string and sets are sorted before hashing.
 
-    fold(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L227)
+    fold(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L227)
     :   Normalize, case-fold and strip accents from `text` as declared.
 
         Parameters:
@@ -112,7 +112,7 @@ class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *st
 
     lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L73)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L73)
 
     normalization: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 'NFKC'
 
@@ -122,7 +122,7 @@ class scikitplot.rank\_bm25.Analyzer(*name*, *version='1'*, *language=None*, *st
 
     strip\_accents: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L273)
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L273)
     :   Split `text` into tokens, applying what this analyzer declares.
 
         Parameters:

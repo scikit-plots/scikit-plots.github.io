@@ -1,6 +1,6 @@
 # FixedWindowChunker
 
-class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L253)
+class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L253)
 :   Produce fixed-size sliding-window chunks over a document.
 
     Handles all scripts via `detect_script` and
@@ -44,7 +44,7 @@ class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=Non
 
     ```
 
-    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
+    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
     :   Return a new `Chunk` with an embedding attached.
 
         Does NOT mutate the original `Chunk` (frozen dataclass).
@@ -89,7 +89,7 @@ class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=Non
         2. `chunk.metadata["multilang"]["embedding"]` — inside the
            multilang bundle for model provenance tracking.
 
-    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
+    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
     :   Return a new list of chunks with embeddings attached.
 
         Parameters:
@@ -123,7 +123,7 @@ class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=Non
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L364)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L364)
     :   Split *text* into fixed-window chunks.
 
         Parameters:
@@ -155,7 +155,7 @@ class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=Non
         Return type:
         :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L476)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L476)
     :   Chunk a list of documents.
 
         Parameters:
@@ -190,7 +190,7 @@ class scikitplot.corpus.FixedWindowChunker(*config=None*, *multilang\_config=Non
     property config: [FixedWindowChunkerConfig](scikitplot.corpus.FixedWindowChunkerConfig.html#scikitplot.corpus.FixedWindowChunkerConfig "scikitplot.corpus._chunkers._fixed_window.FixedWindowChunkerConfig")
     :   The resolved [`FixedWindowChunkerConfig`](scikitplot.corpus.FixedWindowChunkerConfig.html#scikitplot.corpus.FixedWindowChunkerConfig "scikitplot.corpus.FixedWindowChunkerConfig") for this instance (read-only).
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L96)
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L96)
     :   alias of [`FixedWindowChunkerConfig`](scikitplot.corpus.FixedWindowChunkerConfig.html#scikitplot.corpus.FixedWindowChunkerConfig "scikitplot.corpus._chunkers._fixed_window.FixedWindowChunkerConfig")
 
     text\_is\_source\_slice = True

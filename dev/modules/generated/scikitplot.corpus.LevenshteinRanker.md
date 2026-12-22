@@ -1,6 +1,6 @@
 # LevenshteinRanker
 
-class scikitplot.corpus.LevenshteinRanker(*\**, *backend='auto'*, *strict=False*, *use\_normalized\_text=True*, *score\_cutoff=0.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_pairwise.py#L298)
+class scikitplot.corpus.LevenshteinRanker(*\**, *backend='auto'*, *strict=False*, *use\_normalized\_text=True*, *score\_cutoff=0.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_pairwise.py#L298)
 :   Ranker by normalised Levenshtein similarity, with backend provenance.
 
     Parameters:
@@ -28,7 +28,7 @@ class scikitplot.corpus.LevenshteinRanker(*\**, *backend='auto'*, *strict=False*
     `backend="levenshtein:<name>"`, the backend that computed its distance,
     which can differ from the requested one after a runtime fallback.
 
-    \_\_call\_\_(*query*, *documents*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_pairwise.py#L333)
+    \_\_call\_\_(*query*, *documents*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_pairwise.py#L333)
     :   Return the best `config.top_k` documents for `query`.
 
         Parameters:

@@ -1,6 +1,6 @@
 # warn
 
-scikitplot.logging.warn(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1582)
+scikitplot.logging.warn(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1582)
 :   Log a message at the WARN -> WARNING log level.
 
     Parameters:

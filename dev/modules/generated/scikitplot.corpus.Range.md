@@ -1,6 +1,6 @@
 # Range
 
-class scikitplot.corpus.Range(*field*, *lo=None*, *hi=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L290)
+class scikitplot.corpus.Range(*field*, *lo=None*, *hi=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L290)
 :   `lo <= field <= hi`, with either bound optional.
 
     Parameters:
@@ -18,19 +18,19 @@ class scikitplot.corpus.Range(*field*, *lo=None*, *hi=None*)[[source]](https://g
         * **lo** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
         * **hi** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
-    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L181)
+    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L181)
     :   Return a readable rendering of the expression.
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    field: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L290)
+    field: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L290)
 
     hi: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
     lo: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    matches(*document*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L307)
+    matches(*document*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L307)
     :   Whether the field lies within the bounds.
 
         **Notes**
@@ -45,13 +45,13 @@ class scikitplot.corpus.Range(*field*, *lo=None*, *hi=None*)[[source]](https://g
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    operators()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L329)
+    operators()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L329)
     :   Return `{'Range'}`.
 
         Return type:
         :   [set](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L185)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L185)
     :   Return the JSON form; see [`filter_to_dict`](scikitplot.corpus.filter_to_dict.html#scikitplot.corpus.filter_to_dict "scikitplot.corpus.filter_to_dict").
 
         Return type:

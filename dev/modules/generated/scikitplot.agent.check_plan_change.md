@@ -1,6 +1,6 @@
 # check\_plan\_change
 
-scikitplot.agent.check\_plan\_change(*current*, *proposed*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L158)
+scikitplot.agent.check\_plan\_change(*current*, *proposed*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L158)
 :   Refuse a plan change that would hide or rewrite progress.
 
     Parameters:

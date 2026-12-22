@@ -1,6 +1,6 @@
 # import\_artifact\_bytes
 
-scikitplot.cython.import\_artifact\_bytes(*data*, *\**, *module\_name*, *artifact\_filename*, *temp\_dir=None*, *key=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L999)
+scikitplot.cython.import\_artifact\_bytes(*data*, *\**, *module\_name*, *artifact\_filename*, *temp\_dir=None*, *key=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L999)
 :   Import a compiled extension artifact from raw bytes.
 
     Parameters:

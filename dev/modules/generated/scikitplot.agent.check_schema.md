@@ -1,6 +1,6 @@
 # check\_schema
 
-scikitplot.agent.check\_schema(*schema*, *\**, *what='parameters'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_schema.py#L76)
+scikitplot.agent.check\_schema(*schema*, *\**, *what='parameters'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_schema.py#L76)
 :   Check that a tool’s argument schema is in the supported subset.
 
     Parameters:

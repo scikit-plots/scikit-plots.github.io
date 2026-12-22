@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-22T11:00:26.648678Z",
+      "created": "2026-12-22T15:41:10.484511Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-22T10:49:27.992055Z",
+      "last_modified": "2026-12-22T15:30:32.867884Z",
       "mimetype": null,
       "name": "plot_mcp_corpus_annoy_hamlet_script.ipynb",
       "path": "jupyterlite_contents/auto_examples/mcp/plot_mcp_corpus_annoy_hamlet_script.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-22T11:00:26.648678Z",
+  "created": "2026-12-22T15:41:10.484409Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-22T11:00:26.648678Z",
+  "last_modified": "2026-12-22T15:41:10.484409Z",
   "mimetype": null,
   "name": "mcp",
   "path": "jupyterlite_contents/auto_examples/mcp",

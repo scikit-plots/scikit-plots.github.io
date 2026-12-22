@@ -3,6 +3,7 @@
 Scikit-plots Functional API module.
 
 **User guide.** See the [Metric Performance](../user_guide/api/index.html#api-index) section for further details.
+.. \_api\_ref-plot-a-pca-representation:
 
 ## Plot a PCA representation
 

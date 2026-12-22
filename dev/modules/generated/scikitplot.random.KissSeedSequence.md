@@ -1,6 +1,6 @@
 # KissSeedSequence
 
-class scikitplot.random.KissSeedSequence(*entropy=None*, *\**, *spawn\_key=()*, *pool\_size=4*, *n\_children\_spawned=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
+class scikitplot.random.KissSeedSequence(*entropy=None*, *\**, *spawn\_key=()*, *pool\_size=4*, *n\_children\_spawned=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/random/__init__.py#L)
 :   Seed sequence compatible with numpy.random.SeedSequence.
 
     Parameters:

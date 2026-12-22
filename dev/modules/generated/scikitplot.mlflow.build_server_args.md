@@ -1,6 +1,6 @@
 # build\_server\_args
 
-scikitplot.mlflow.build\_server\_args(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L179)
+scikitplot.mlflow.build\_server\_args(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L179)
 :   Build the CLI args for `mlflow server` from a ServerConfig.
 
     Parameters:

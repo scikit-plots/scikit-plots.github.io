@@ -1,6 +1,6 @@
 # log\_if
 
-scikitplot.logging.log\_if(*level*, *msg*, *condition*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1654)
+scikitplot.logging.log\_if(*level*, *msg*, *condition*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1654)
 :   Log only if a condition is True.
 
     Parameters:

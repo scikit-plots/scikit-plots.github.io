@@ -1,6 +1,6 @@
 # Span
 
-class scikitplot.cleanprompt.Span(*start*, *end*, *kind*, *text*, *detector*, *priority=0*, *confidence=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+class scikitplot.cleanprompt.Span(*start*, *end*, *kind*, *text*, *detector*, *priority=0*, *confidence=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)
 :   A half-open `[start, end)` character interval flagged by one detector.
 
     Parameters:
@@ -59,11 +59,11 @@ class scikitplot.cleanprompt.Span(*start*, *end*, *kind*, *text*, *detector*, *p
 
     confidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 1.0
 
-    detector: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+    detector: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)
 
-    end: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+    end: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)
 
     property length: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of characters covered by this span.
@@ -71,7 +71,7 @@ class scikitplot.cleanprompt.Span(*start*, *end*, *kind*, *text*, *detector*, *p
         Type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    overlaps(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L119)
+    overlaps(*other*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L119)
     :   Return whether this span shares at least one character with `other`.
 
         Parameters:
@@ -90,6 +90,6 @@ class scikitplot.cleanprompt.Span(*start*, *end*, *kind*, *text*, *detector*, *p
 
     priority: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+    start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_types.py#L48)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_types.py#L48)

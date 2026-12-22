@@ -1,6 +1,6 @@
 # uuid7\_unix\_ms
 
-scikitplot.corpus.uuid7\_unix\_ms(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L366)
+scikitplot.corpus.uuid7\_unix\_ms(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L366)
 :   Return the Unix time in milliseconds that a UUID version 7 carries.
 
     Parameters:

@@ -1,6 +1,6 @@
 # JudgeParseError
 
-exception scikitplot.corpus.JudgeParseError(*reason*, *text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L211)
+exception scikitplot.corpus.JudgeParseError(*reason*, *text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L211)
 :   A judge’s response that is not a valid verdict.
 
     Parameters:

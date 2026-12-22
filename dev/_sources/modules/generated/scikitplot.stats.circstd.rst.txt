@@ -1,0 +1,12 @@
+﻿circstd
+=======
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: circstd
+
+.. minigallery:: scikitplot.stats.circstd
+   :add-heading: Gallery examples
+   :heading-level: -

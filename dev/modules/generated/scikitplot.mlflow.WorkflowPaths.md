@@ -1,6 +1,6 @@
 # WorkflowPaths
 
-class scikitplot.mlflow.WorkflowPaths(*\_project\_root*, *\_config\_dir*, *\_toml\_path*, *\_yaml\_path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L36)
+class scikitplot.mlflow.WorkflowPaths(*\_project\_root*, *\_config\_dir*, *\_toml\_path*, *\_yaml\_path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L36)
 :   Standardized project config paths used by the workflow.
 
     Attributes:

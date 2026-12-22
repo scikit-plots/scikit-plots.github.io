@@ -1,6 +1,6 @@
 # treatment\_groups
 
-scikitplot.feature\_selection.treatment\_groups(*treatments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_analysis.py#L409)
+scikitplot.feature\_selection.treatment\_groups(*treatments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_analysis.py#L409)
 :   Group features that share the same recommended chain.
 
     Parameters:

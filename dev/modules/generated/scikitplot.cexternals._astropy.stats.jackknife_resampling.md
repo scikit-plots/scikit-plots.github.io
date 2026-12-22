@@ -1,6 +1,6 @@
 # jackknife\_resampling
 
-scikitplot.cexternals.\_astropy.stats.jackknife\_resampling(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/jackknife.py#L20)
+scikitplot.cexternals.\_astropy.stats.jackknife\_resampling(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/jackknife.py#L20)
 :   Performs jackknife resampling on numpy arrays.
 
     Jackknife resampling is a technique to generate ‘n’ deterministic samples

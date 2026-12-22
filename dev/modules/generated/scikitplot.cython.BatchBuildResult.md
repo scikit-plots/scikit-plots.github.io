@@ -1,6 +1,6 @@
 # BatchBuildResult
 
-class scikitplot.cython.BatchBuildResult(*successes*, *failures*, *committed*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L405)
+class scikitplot.cython.BatchBuildResult(*successes*, *failures*, *committed*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L405)
 :   Structured result of a batch compile/import (CYTHON-BATCH-001).
 
     `cython_import_all` was fail-fast: a mid-batch failure left earlier
@@ -38,9 +38,9 @@ class scikitplot.cython.BatchBuildResult(*successes*, *failures*, *committed*, *
     * `resume_token` is the sorted tuple of keys still to attempt after a
       fail-fast stop; feed it back via the `only` argument to resume.
 
-    committed: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L405)
+    committed: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L405)
 
-    failures: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[BatchFailure](scikitplot.cython.BatchFailure.html#scikitplot.cython.BatchFailure "scikitplot.cython._result.BatchFailure")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L405)
+    failures: [Sequence](https://docs.python.org/3/library/typing.html#typing.Sequence "(in Python v3.15)")[[BatchFailure](scikitplot.cython.BatchFailure.html#scikitplot.cython.BatchFailure "scikitplot.cython._result.BatchFailure")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L405)
 
     property n\_failed: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of items that failed.
@@ -51,6 +51,6 @@ class scikitplot.cython.BatchBuildResult(*successes*, *failures*, *committed*, *
     property ok: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether the batch completed with no failures.
 
-    policy: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L405)
+    policy: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L405)
 
-    successes: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [BuildResult](scikitplot.cython.BuildResult.html#scikitplot.cython.BuildResult "scikitplot.cython._result.BuildResult")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L405)
+    successes: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [BuildResult](scikitplot.cython.BuildResult.html#scikitplot.cython.BuildResult "scikitplot.cython._result.BuildResult")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L405)

@@ -1,25 +1,25 @@
 # StageStatus
 
-class scikitplot.corpus.StageStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L122)
+class scikitplot.corpus.StageStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L122)
 :   Outcome of one stage.
 
-    CANCELLED = 'cancelled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    CANCELLED = 'cancelled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   A budget or the plan’s deadline stopped the stage before it ran, or
         (`retrieve`) the index cancelled every query that ran.
 
-    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The stage ran on part of its input, or produced part of its output.
 
-    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The stage ran on all of its input and produced nothing.
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The stage was configured but did not produce output.
 
-    SKIPPED = 'skipped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    SKIPPED = 'skipped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The stage was not configured, or had nothing to do.
 
-    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The stage ran on all of its input and produced output.
 
     capitalize(*/*)

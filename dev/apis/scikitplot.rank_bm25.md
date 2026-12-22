@@ -89,6 +89,7 @@ from the collection:
 ```
 
 **User guide.** See the [BM25 lexical ranking](../user_guide/rank_bm25/index.html#id1) section for further details.
+.. \_rank\_bm25\_ref-identities-for-a-lexical-build:
 
 ## Identities for a lexical build
 

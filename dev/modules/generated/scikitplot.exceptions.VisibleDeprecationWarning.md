@@ -1,6 +1,6 @@
 # VisibleDeprecationWarning
 
-exception scikitplot.exceptions.VisibleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L314)
+exception scikitplot.exceptions.VisibleDeprecationWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L314)
 :   Visible deprecation warning.
 
     By default, python will not show deprecation warnings, so this class

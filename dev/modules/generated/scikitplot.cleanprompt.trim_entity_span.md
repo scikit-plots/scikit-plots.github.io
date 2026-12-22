@@ -1,6 +1,6 @@
 # trim\_entity\_span
 
-scikitplot.cleanprompt.trim\_entity\_span(*text*, *start*, *end*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L236)
+scikitplot.cleanprompt.trim\_entity\_span(*text*, *start*, *end*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L236)
 :   Shrink an entity span until it carries no unmatched bracket.
 
     Parameters:

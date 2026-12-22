@@ -1,6 +1,6 @@
 # Action
 
-class scikitplot.cleanprompt.Action(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L94)
+class scikitplot.cleanprompt.Action(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L94)
 :   What happens to a value of one kind once it is detected.
 
     Attributes:
@@ -36,13 +36,13 @@ class scikitplot.cleanprompt.Action(*\*values*)[[source]](https://github.com/sci
     does, so writing a kind’s default action explicitly changes nothing
     (`CP-115`).
 
-    BLOCK = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    BLOCK = 'block'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
-    REPORT = 'report'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    REPORT = 'report'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
-    SURROGATE = 'surrogate'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    SURROGATE = 'surrogate'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
-    TOKENIZE = 'tokenize'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    TOKENIZE = 'tokenize'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

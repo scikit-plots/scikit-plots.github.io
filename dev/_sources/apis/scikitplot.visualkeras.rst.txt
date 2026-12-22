@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _visualkeras_ref:
 
 scikitplot.visualkeras
@@ -8,7 +10,6 @@ scikitplot.visualkeras
 .. automodule:: scikitplot.visualkeras
 
 **User guide.** See the :ref:`visualkeras-index` section for further details.
-
 .. _visualkeras_ref-views:
 
 Views
@@ -24,7 +25,6 @@ Views
   functional_view  
   lenet_view  
   show
-
 .. _visualkeras_ref-options:
 
 Options
@@ -39,7 +39,6 @@ Options
   GraphOptions  
   FunctionalOptions  
   LenetOptions
-
 .. _visualkeras_ref-presets:
 
 Presets
@@ -55,7 +54,6 @@ Presets
   FUNCTIONAL_PRESETS  
   LENET_PRESETS  
   LAYERED_TEXT_CALLABLES
-
 .. _visualkeras_ref-visualization-helper:
 
 Visualization Helper

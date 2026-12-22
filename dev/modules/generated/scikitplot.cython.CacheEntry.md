@@ -1,6 +1,6 @@
 # CacheEntry
 
-class scikitplot.cython.CacheEntry(*key=''*, *build\_dir=PosixPath('.')*, *module\_name=''*, *artifact\_path=PosixPath('.')*, *created\_utc=None*, *fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L131)
+class scikitplot.cython.CacheEntry(*key=''*, *build\_dir=PosixPath('.')*, *module\_name=''*, *artifact\_path=PosixPath('.')*, *created\_utc=None*, *fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L131)
 :   A compiled *module* cache entry.
 
     Parameters:

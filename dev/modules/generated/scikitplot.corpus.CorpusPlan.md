@@ -1,6 +1,6 @@
 # CorpusPlan
 
-class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L166)
+class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L166)
 :   An immutable, canonical description of a corpus configuration.
 
     Parameters:
@@ -51,9 +51,9 @@ class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source
 
         The full SHA-256 is returned. Use [`short_fingerprint`](#scikitplot.corpus.CorpusPlan.short_fingerprint "scikitplot.corpus.CorpusPlan.short_fingerprint") for display.
 
-    fragments: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L166)
+    fragments: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L166)
 
-    get(*domain*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L314)
+    get(*domain*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L314)
     :   Return the fragment for `domain`, or `None`.
 
         Parameters:
@@ -74,7 +74,7 @@ class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source
         **Developer.** Covers `INGEST_DOMAINS` and the effective stage
         order, which changes what is produced rather than how it is read.
 
-    classmethod of(*\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L187)
+    classmethod of(*\*\*fragments*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L187)
     :   Build a plan from keyword fragments.
 
         Raises:
@@ -107,13 +107,13 @@ class scikitplot.corpus.CorpusPlan(*fragments=<factory>*, *stages=None*)[[source
 
     stages: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L391)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L391)
     :   Return a JSON-compatible description of the plan.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L318)
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L318)
     :   Check cross-fragment coherence.
 
         Returns:

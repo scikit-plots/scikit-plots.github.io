@@ -1,6 +1,6 @@
 # MultimodalEmbeddingEngine
 
-class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_transformers'*, *text\_model='all-MiniLM-L6-v2'*, *text\_custom\_fn=None*, *image\_backend='clip'*, *image\_model='openai/clip-vit-base-patch32'*, *image\_custom\_fn=None*, *audio\_backend='whisper'*, *audio\_model='openai/whisper-base'*, *audio\_custom\_fn=None*, *multimodal\_fusion='mean'*, *projection\_dim=None*, *custom\_projection\_fn=None*, *normalize=True*, *batch\_size=32*, *device=None*, *cache\_dir=None*, *enable\_cache=True*, *cache\_policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L652)
+class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_transformers'*, *text\_model='all-MiniLM-L6-v2'*, *text\_custom\_fn=None*, *image\_backend='clip'*, *image\_model='openai/clip-vit-base-patch32'*, *image\_custom\_fn=None*, *audio\_backend='whisper'*, *audio\_model='openai/whisper-base'*, *audio\_custom\_fn=None*, *multimodal\_fusion='mean'*, *projection\_dim=None*, *custom\_projection\_fn=None*, *normalize=True*, *batch\_size=32*, *device=None*, *cache\_dir=None*, *enable\_cache=True*, *cache\_policy=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L652)
 :   Unified embedding engine for any [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
     modality — text, image, audio, video, or multimodal.
 
@@ -184,7 +184,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
 
     device: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    embed\_audio(*waveforms*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1122)
+    embed\_audio(*waveforms*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1122)
     :   Embed a list of audio waveforms via the configured audio backend.
 
         Parameters:
@@ -201,7 +201,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
         Return type:
         :   *NDArray*
 
-    embed\_documents(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L891)
+    embed\_documents(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L891)
     :   Embed all documents in-place (via `doc.replace(embedding=...)`)
         and return the updated list.
 
@@ -238,7 +238,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")]
 
-    embed\_documents\_with\_cache(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1187)
+    embed\_documents\_with\_cache(*documents*, *input\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1187)
     :   Embed documents through the content-addressed disk cache.
 
         Parameters:
@@ -275,7 +275,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
         received an embedding of one shape and dtype; otherwise the call
         computes, which is always correct.
 
-    embed\_images(*arrays*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1095)
+    embed\_images(*arrays*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1095)
     :   Embed a list of raw image arrays via the configured image backend.
 
         Parameters:
@@ -296,7 +296,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
         Return type:
         :   *NDArray*
 
-    embed\_texts(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1076)
+    embed\_texts(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1076)
     :   Embed a list of strings via the configured text backend.
 
         Parameters:
@@ -313,7 +313,7 @@ class scikitplot.corpus.MultimodalEmbeddingEngine(*text\_backend='sentence\_tran
         Return type:
         :   *NDArray*
 
-    embed\_video(*frame\_sequences*, *n\_sample\_frames=8*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1144)
+    embed\_video(*frame\_sequences*, *n\_sample\_frames=8*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1144)
     :   Embed video by sampling frames and mean-pooling CLIP embeddings.
 
         Parameters:

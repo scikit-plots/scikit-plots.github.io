@@ -1,6 +1,6 @@
 # register\_assessment
 
-scikitplot.feature\_selection.register\_assessment(*name*, *func=None*, *\**, *defaults=None*, *version='1'*, *description=''*, *validate=None*, *replace=False*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L535)
+scikitplot.feature\_selection.register\_assessment(*name*, *func=None*, *\**, *defaults=None*, *version='1'*, *description=''*, *validate=None*, *replace=False*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L535)
 :   Register an assessment provider; usable as a decorator.
 
     Parameters:

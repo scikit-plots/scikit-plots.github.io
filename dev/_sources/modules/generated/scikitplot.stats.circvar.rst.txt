@@ -1,0 +1,12 @@
+﻿circvar
+=======
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: circvar
+
+.. minigallery:: scikitplot.stats.circvar
+   :add-heading: Gallery examples
+   :heading-level: -

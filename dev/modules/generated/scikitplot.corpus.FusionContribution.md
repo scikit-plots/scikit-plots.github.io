@@ -1,6 +1,6 @@
 # FusionContribution
 
-class scikitplot.corpus.FusionContribution(*leg*, *position*, *rank*, *weight*, *value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+class scikitplot.corpus.FusionContribution(*leg*, *position*, *rank*, *weight*, *value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)
 :   One leg’s share of a fused item’s score.
 
     Parameters:
@@ -27,12 +27,12 @@ class scikitplot.corpus.FusionContribution(*leg*, *position*, *rank*, *weight*, 
         * **weight** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * **value** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
-    leg: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+    leg: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)
 
-    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)
 
-    rank: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+    rank: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)
 
-    value: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+    value: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)
 
-    weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L113)
+    weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L113)

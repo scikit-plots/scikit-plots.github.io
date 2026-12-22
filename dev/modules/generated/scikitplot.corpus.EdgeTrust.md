@@ -1,15 +1,15 @@
 # EdgeTrust
 
-class scikitplot.corpus.EdgeTrust(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L139)
+class scikitplot.corpus.EdgeTrust(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L139)
 :   How an edge came to exist.
 
-    CLAIMED = 'claimed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    CLAIMED = 'claimed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Asserted by a model. The G2 tier; never auto-promoted.
 
-    DERIVED = 'derived'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    DERIVED = 'derived'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   A pure function of stored fields. The G0 tier.
 
-    EXTRACTED = 'extracted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    EXTRACTED = 'extracted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Produced by a deterministic extractor. The G1 tier.
 
     capitalize(*/*)

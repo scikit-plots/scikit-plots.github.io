@@ -1,6 +1,6 @@
 # ReferenceProfile
 
-class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
+class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L410)
 :   Frozen training distribution of every compared feature.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
 
     ```
 
-    drift(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L513)
+    drift(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L513)
     :   Compare `X` with the reference, feature by feature.
 
         Parameters:
@@ -58,7 +58,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L653)
+    dumps(*format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L653)
     :   Serialise the reference (verified by reading it back).
 
         Parameters:
@@ -75,9 +75,9 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureReference](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
+    features: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[FeatureReference](scikitplot.feature_selection.FeatureReference.html#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L410)
 
-    classmethod fit(*X*, *schema=None*, *\**, *policy=None*, *columns=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L445)
+    classmethod fit(*X*, *schema=None*, *\**, *policy=None*, *columns=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L445)
     :   Freeze the reference buckets of `X`.
 
         Parameters:
@@ -107,7 +107,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L609)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L609)
     :   Rebuild a reference from [`to_dict`](#scikitplot.feature_selection.ReferenceProfile.to_dict "scikitplot.feature_selection.ReferenceProfile.to_dict") output.
 
         Parameters:
@@ -128,7 +128,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod load(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L715)
+    classmethod load(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L715)
     :   Read a reference written by [`save`](#scikitplot.feature_selection.ReferenceProfile.save "scikitplot.feature_selection.ReferenceProfile.save").
 
         Parameters:
@@ -149,7 +149,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [*ReferenceProfile*](#scikitplot.feature_selection.ReferenceProfile "scikitplot.feature_selection._drift.ReferenceProfile")
 
-    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L672)
+    classmethod loads(*text*, *format='json'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L672)
     :   Parse a reference document.
 
         Parameters:
@@ -176,9 +176,9 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    policy: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L410)
+    policy: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L410)
 
-    save(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L695)
+    save(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L695)
     :   Write the reference atomically.
 
         Parameters:
@@ -199,7 +199,7 @@ class scikitplot.feature\_selection.ReferenceProfile(*features*, *policy=<factor
         Return type:
         :   [pathlib.Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L600)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L600)
     :   Return the persisted form.
 
         Return type:

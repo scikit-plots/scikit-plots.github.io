@@ -1,6 +1,6 @@
 # ArchiveNestingError
 
-exception scikitplot.corpus.ArchiveNestingError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_zip.py#L119)
+exception scikitplot.corpus.ArchiveNestingError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_zip.py#L119)
 :   Raised when archive nesting exceeds `max_depth` (nested-archive bomb).
 
     A subclass of [`ValueError`](https://docs.python.org/3/builtins/exceptions.html#ValueError "(in Python v3.15)") (so existing handlers still catch it), but

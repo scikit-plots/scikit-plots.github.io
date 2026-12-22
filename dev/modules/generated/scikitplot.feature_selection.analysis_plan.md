@@ -1,6 +1,6 @@
 # analysis\_plan
 
-scikitplot.feature\_selection.analysis\_plan(*schema*, *target=None*, *\**, *rules=None*, *role='feature'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_analysis.py#L186)
+scikitplot.feature\_selection.analysis\_plan(*schema*, *target=None*, *\**, *rules=None*, *role='feature'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_analysis.py#L186)
 :   Route every feature to the plots, summaries and tests that fit its kind.
 
     Parameters:

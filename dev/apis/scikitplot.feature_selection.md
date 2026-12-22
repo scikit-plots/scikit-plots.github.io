@@ -70,6 +70,7 @@ write TOML. Every persisted artefact carries a `schema_version` and is
 checked field by field on load.
 
 **User guide.** See the [Feature Selection](../user_guide/feature_selection/index.html#feature-selection-index) section for further details.
+.. \_feature\_selection\_ref-profiling-and-the-fitted-schema:
 
 ## Profiling and the fitted schema
 

@@ -1,6 +1,6 @@
 # Vault
 
-class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L72)
+class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L72)
 :   A closed mapping from placeholder label to original secret.
 
     Parameters:
@@ -43,7 +43,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
 
     ```
 
-    add(*label*, *secret*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L127)
+    add(*label*, *secret*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L127)
     :   Record one label-to-secret pair.
 
         Parameters:
@@ -73,7 +73,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
         two different secrets were given the same label, which would make
         restoration ambiguous; that is always a bug and always raises.
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L264)
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L264)
     :   Drop every secret and close the vault.
 
         **Notes**
@@ -92,7 +92,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
         Type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L239)
+    export()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L239)
     :   Return a plain dictionary copy of the mapping, secrets included.
 
         Returns:
@@ -113,7 +113,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
         Nothing in this submodule calls it implicitly, and no serializer reaches
         it by accident.
 
-    get(*label*, *default=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L175)
+    get(*label*, *default=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L175)
     :   Return the secret for `label`, or `default`.
 
         Parameters:
@@ -140,7 +140,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
         Type:
         :   Str or None
 
-    items()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L220)
+    items()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L220)
     :   Return a live view of label-to-secret pairs.
 
         Returns:
@@ -156,7 +156,7 @@ class scikitplot.cleanprompt.Vault(*mapping=None*, *grammar\_fingerprint=None*)[
         than hidden, because restoration needs it. Prefer [`labels`](#scikitplot.cleanprompt.Vault.labels "scikitplot.cleanprompt.Vault.labels") in any
         code path that logs, renders or serializes.
 
-    labels()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_vault.py#L209)
+    labels()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_vault.py#L209)
     :   Return every label in insertion order.
 
         Returns:

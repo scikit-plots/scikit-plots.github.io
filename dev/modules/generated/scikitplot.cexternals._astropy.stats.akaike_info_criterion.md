@@ -1,6 +1,6 @@
 # akaike\_info\_criterion
 
-scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L218)
+scikitplot.cexternals.\_astropy.stats.akaike\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/info_theory.py#L218)
 :   Computes the Akaike Information Criterion (AIC).
 
     Like the Bayesian Information Criterion, the AIC is a measure of

@@ -1,6 +1,6 @@
 # expected\_calibration\_error
 
-scikitplot.corpus.expected\_calibration\_error(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_calibration.py#L303)
+scikitplot.corpus.expected\_calibration\_error(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_calibration.py#L303)
 :   Count-weighted mean absolute gap between prediction and observation.
 
     Parameters:

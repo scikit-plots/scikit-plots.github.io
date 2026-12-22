@@ -1,0 +1,12 @@
+﻿tweedie
+=======
+
+.. data
+
+.. currentmodule:: scikitplot.stats
+
+.. autodata:: tweedie 
+
+.. minigallery:: scikitplot.stats.tweedie
+   :add-heading: Gallery examples
+   :heading-level: -

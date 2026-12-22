@@ -1,6 +1,6 @@
 # ProbabilityFusion
 
-class scikitplot.corpus.ProbabilityFusion(*policy*, *calibrators*, *scope=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L428)
+class scikitplot.corpus.ProbabilityFusion(*policy*, *calibrators*, *scope=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L428)
 :   Opt-in probability fusion for hybrid search: a policy and a calibrator per leg.
 
     Parameters:
@@ -52,11 +52,11 @@ class scikitplot.corpus.ProbabilityFusion(*policy*, *calibrators*, *scope=None*)
     **Developer.** The scope is matched by digest, never by label: two
     filters with one label are two scopes.
 
-    calibrators: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L428)
+    calibrators: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L428)
 
-    policy: [LogOddsFusion](scikitplot.corpus.LogOddsFusion.html#scikitplot.corpus.LogOddsFusion "scikitplot.corpus._logodds_fusion.LogOddsFusion")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L428)
+    policy: [LogOddsFusion](scikitplot.corpus.LogOddsFusion.html#scikitplot.corpus.LogOddsFusion "scikitplot.corpus._logodds_fusion.LogOddsFusion")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L428)
 
-    require\_scope(*scope*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L516)
+    require\_scope(*scope*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L516)
     :   Refuse an index scope the lexical calibrator was not fitted under.
 
         Parameters:
@@ -73,7 +73,7 @@ class scikitplot.corpus.ProbabilityFusion(*policy*, *calibrators*, *scope=None*)
         Return type:
         :   None
 
-    runs(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L543)
+    runs(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L543)
     :   Whether the leg named `leg` is retrieved and fused.
 
         Parameters:

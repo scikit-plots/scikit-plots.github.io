@@ -1,6 +1,6 @@
 # GraphResponse
 
-class scikitplot.corpus.GraphResponse(*nodes=()*, *edges=()*, *errors=()*, *hops\_completed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L255)
+class scikitplot.corpus.GraphResponse(*nodes=()*, *edges=()*, *errors=()*, *hops\_completed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L255)
 :   The outcome of a traversal, including why it stopped.
 
     **Notes**
@@ -31,7 +31,7 @@ class scikitplot.corpus.GraphResponse(*nodes=()*, *edges=()*, *errors=()*, *hops
     property status: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   `"success"`, `"empty"` or `"degraded"`.
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L285)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L285)
     :   Return a JSON-compatible mapping.
 
         Return type:

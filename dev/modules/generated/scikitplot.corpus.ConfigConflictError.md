@@ -1,6 +1,6 @@
 # ConfigConflictError
 
-exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_plan.py#L141)
+exception scikitplot.corpus.ConfigConflictError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_plan.py#L141)
 :   Raised when one domain is configured twice without an explicit intent.
 
     **Notes**

@@ -1,6 +1,6 @@
 # server\_runtime\_status
 
-scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_capabilities.py#L295)
+scikitplot.mcp.server\_runtime\_status()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_capabilities.py#L295)
 :   Report, **without importing the MCP SDK**, whether the protocol server can
     run in this interpreter — so callers can degrade gracefully to the SDK-free
     retrieval layer instead of catching an exception from [`create_server`](scikitplot.mcp.create_server.html#scikitplot.mcp.create_server "scikitplot.mcp.create_server").

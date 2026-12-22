@@ -1,6 +1,6 @@
 # Bm25Retriever
 
-class scikitplot.mcp.Bm25Retriever(*fts\_search*, *doc\_lookup*, *\**, *strict=False*, *close=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L367)
+class scikitplot.mcp.Bm25Retriever(*fts\_search*, *doc\_lookup*, *\**, *strict=False*, *close=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L367)
 :   Lexical retriever (FTS/BM25) leg backed by a full-text search seam.
 
     Parameters:
@@ -35,13 +35,13 @@ class scikitplot.mcp.Bm25Retriever(*fts\_search*, *doc\_lookup*, *\**, *strict=F
     call [`close`](#scikitplot.mcp.Bm25Retriever.close "scikitplot.mcp.Bm25Retriever.close") (R3-8; Python 3.13 reports an unclosed connection as a
     `ResourceWarning`).
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L409)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L409)
     :   Release what the retriever holds; safe to call more than once.
 
         Return type:
         :   None
 
-    classmethod from\_corpus\_sqlite(*storage\_path*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L491)
+    classmethod from\_corpus\_sqlite(*storage\_path*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L491)
     :   Build from a corpus SQLite/FTS5 store (import-guarded).
 
         Wires [`scikitplot.corpus.SQLiteStorage.search_text`](scikitplot.corpus.SQLiteStorage.html#scikitplot.corpus.SQLiteStorage.search_text "scikitplot.corpus.SQLiteStorage.search_text"): BM25-ranked
@@ -66,7 +66,7 @@ class scikitplot.mcp.Bm25Retriever(*fts\_search*, *doc\_lookup*, *\**, *strict=F
         Return type:
         :   [*Bm25Retriever*](#scikitplot.mcp.Bm25Retriever "scikitplot.mcp._hybrid.Bm25Retriever")
 
-    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L423)
+    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L423)
     :   Run FTS5/BM25 and map hits to [`RetrievedChunk`](scikitplot.mcp.RetrievedChunk.html#scikitplot.mcp.RetrievedChunk "scikitplot.mcp.RetrievedChunk").
 
         Parameters:

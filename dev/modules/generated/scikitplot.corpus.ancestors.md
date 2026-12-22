@@ -1,6 +1,6 @@
 # ancestors
 
-scikitplot.corpus.ancestors(*documents*, *doc\_id*, *\**, *max\_depth=64*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_hierarchy.py#L309)
+scikitplot.corpus.ancestors(*documents*, *doc\_id*, *\**, *max\_depth=64*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_hierarchy.py#L309)
 :   Return the chain from `doc_id`’s parent up to the root.
 
     Parameters:

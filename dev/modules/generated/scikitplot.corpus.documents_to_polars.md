@@ -1,6 +1,6 @@
 # documents\_to\_polars
 
-scikitplot.corpus.documents\_to\_polars(*docs*, *\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2915)
+scikitplot.corpus.documents\_to\_polars(*docs*, *\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2915)
 :   Convert a list of [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") instances to a
     `polars.DataFrame`.
 

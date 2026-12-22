@@ -1,6 +1,6 @@
 # FeatureProfiler
 
-class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output='all'*, *on\_mismatch='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L126)
+class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output='all'*, *on\_mismatch='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L126)
 :   Fit a feature schema on the training data; pass data through unchanged.
 
     Parameters:
@@ -61,7 +61,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
 
     ```
 
-    audit(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L237)
+    audit(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L237)
     :   Return [`FeatureSchema.audit`](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema.audit "scikitplot.feature_selection.FeatureSchema.audit") of `X`.
 
         Parameters:
@@ -78,7 +78,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L184)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L184)
     :   Fit the schema on `X`.
 
         Parameters:
@@ -99,7 +99,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         Return type:
         :   [*FeatureProfiler*](#scikitplot.feature_selection.FeatureProfiler "scikitplot.feature_selection._estimators.FeatureProfiler")
 
-    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L913)
+    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L913)
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -120,7 +120,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         :   **X\_new**ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L271)
+    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L271)
     :   Return the exact lineage of this step (a subset or the identity).
 
         Parameters:
@@ -137,7 +137,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         Return type:
         :   [*FeatureMapping*](scikitplot.feature_selection.FeatureMapping.html#scikitplot.feature_selection.FeatureMapping "scikitplot.feature_selection._lineage.FeatureMapping")
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L254)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L254)
     :   Return the output column names.
 
         Parameters:
@@ -154,7 +154,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -165,7 +165,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -177,7 +177,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -199,7 +199,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -215,7 +215,7 @@ class scikitplot.feature\_selection.FeatureProfiler(*policy=None*, *\**, *output
         :   **self**estimator instance
             :   Estimator instance.
 
-    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L212)
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L212)
     :   Check `X` against the schema and return the fitted columns.
 
         Parameters:

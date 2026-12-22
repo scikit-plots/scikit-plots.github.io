@@ -1,6 +1,6 @@
 # profile\_features
 
-scikitplot.feature\_selection.profile\_features(*X*, *policy=None*, *\**, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_schema.py#L1117)
+scikitplot.feature\_selection.profile\_features(*X*, *policy=None*, *\**, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_schema.py#L1117)
 :   Fit a [`FeatureSchema`](scikitplot.feature_selection.FeatureSchema.html#scikitplot.feature_selection.FeatureSchema "scikitplot.feature_selection.FeatureSchema") on training data.
 
     Parameters:

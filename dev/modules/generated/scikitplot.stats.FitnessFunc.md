@@ -1,6 +1,6 @@
 # FitnessFunc
 
-class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L193)
+class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L193)
 :   Base class for bayesian blocks fitness functions.
 
     Derived classes should overload the following method:
@@ -44,7 +44,7 @@ class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[
         * **gamma** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
         * **ncp\_prior** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") *|* *None*)
 
-    compute\_ncp\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)
+    compute\_ncp\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L331)
     :   If `ncp_prior` is not explicitly defined, compute it from `gamma`
         or `p0`.
 
@@ -54,7 +54,7 @@ class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    fit(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)
+    fit(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L346)
     :   Fit the Bayesian Blocks model given the specified fitness function.
 
         Parameters:
@@ -79,9 +79,9 @@ class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    fitness(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L311)
+    fitness(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L311)
 
-    p0\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)
+    p0\_prior(*N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L314)
     :   Empirical prior, parametrized by the false alarm probability `p0`.
 
         See eq. 21 in Scargle (2013).
@@ -96,7 +96,7 @@ class scikitplot.stats.FitnessFunc(*p0=0.05*, *gamma=None*, *ncp\_prior=None*)[[
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
 
-    validate\_input(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L240)
+    validate\_input(*t*, *x=None*, *sigma=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L240)
     :   Validate inputs to the model.
 
         Parameters:

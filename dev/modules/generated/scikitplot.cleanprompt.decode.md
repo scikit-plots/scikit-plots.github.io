@@ -1,6 +1,6 @@
 # decode
 
-scikitplot.cleanprompt.decode(*reply*, *handle*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L480)
+scikitplot.cleanprompt.decode(*reply*, *handle*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L480)
 :   Put the original values back into a model’s reply.
 
     Parameters:

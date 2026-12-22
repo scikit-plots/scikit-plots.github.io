@@ -1,6 +1,6 @@
 # numpy\_include
 
-scikitplot.cython.numpy\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L720)
+scikitplot.cython.numpy\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L720)
 :   Return the NumPy C-API include directory, or `None` if not installed.
 
     Returns:

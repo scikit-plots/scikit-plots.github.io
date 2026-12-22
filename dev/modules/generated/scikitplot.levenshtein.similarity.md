@@ -1,6 +1,6 @@
 # similarity
 
-scikitplot.levenshtein.similarity(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L502)
+scikitplot.levenshtein.similarity(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L502)
 :   Return `max(len(a), len(b)) - distance(a, b)`.
 
     Parameters:

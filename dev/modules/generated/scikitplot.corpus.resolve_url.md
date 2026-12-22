@@ -1,6 +1,6 @@
 # resolve\_url
 
-scikitplot.corpus.resolve\_url(*url*, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L797)
+scikitplot.corpus.resolve\_url(*url*, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L797)
 :   Resolve a provider-specific URL to a direct-download URL.
 
     Parameters:

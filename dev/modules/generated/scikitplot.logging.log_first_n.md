@@ -1,6 +1,6 @@
 # log\_first\_n
 
-scikitplot.logging.log\_first\_n(*level*, *msg*, *n*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1733)
+scikitplot.logging.log\_first\_n(*level*, *msg*, *n*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1733)
 :   Log only for the first *n* calls from the same call site.
 
     Log ‘msg % args’ at level ‘level’ only first ‘n’ times.

@@ -1,6 +1,6 @@
 # session
 
-scikitplot.cleanprompt.session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L801)
+scikitplot.cleanprompt.session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L801)
 :   Open a [`Session`](scikitplot.cleanprompt.Session.html#scikitplot.cleanprompt.Session "scikitplot.cleanprompt.Session").
 
     Parameters:

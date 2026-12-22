@@ -1,0 +1,58 @@
+# freedman\_bin\_width
+
+scikitplot.stats.freedman\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L241)
+:   Return the optimal histogram bin width using the Freedman-Diaconis rule.
+
+    The Freedman-Diaconis rule is a normal reference rule like Scott’s
+    rule, but uses rank-based statistics for results which are more robust
+    to deviations from a normal distribution.
+
+    Parameters:
+    :   **data**array-like, ndim=1
+        :   observed (one-dimensional) data
+
+        **return\_bins**bool, optional
+        :   if True, then return the bin edges
+
+    Returns:
+    :   **width**float
+        :   optimal bin width using the Freedman-Diaconis rule
+
+        **bins**ndarray
+        :   bin edges: returned if `return_bins` is True
+
+    Parameters:
+    :   * **data** (*ArrayLike*)
+        * **return\_bins** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+
+    Return type:
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), NDArray]
+
+    > **See also**
+    > [`knuth_bin_width`](scikitplot.stats.knuth_bin_width.html#scikitplot.stats.knuth_bin_width "scikitplot.stats.knuth_bin_width")
+
+
+    [`scott_bin_width`](scikitplot.stats.scott_bin_width.html#scikitplot.stats.scott_bin_width "scikitplot.stats.scott_bin_width")
+
+
+    [`bayesian_blocks`](scikitplot.stats.bayesian_blocks.html#scikitplot.stats.bayesian_blocks "scikitplot.stats.bayesian_blocks")
+
+
+    [`histogram`](scikitplot.stats.histogram.html#scikitplot.stats.histogram "scikitplot.stats.histogram")
+
+    **Notes**
+
+    The optimal bin width is
+
+    \[\Delta\_b = \frac{2(q\_{75} - q\_{25})}{n^{1/3}}\]
+
+    where \(q\_{N}\) is the \(N\) percent quartile of the data, and
+    \(n\) is the number of data points [[1]](#r9583fefd0336-1).
+
+    **References**
+
+    [[1](#id1)]
+
+    D. Freedman & P. Diaconis (1981)
+    “On the histogram as a density estimator: L2 theory”.
+    Probability Theory and Related Fields 57 (4): 453-476

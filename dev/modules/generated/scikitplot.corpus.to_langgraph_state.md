@@ -1,6 +1,6 @@
 # to\_langgraph\_state
 
-scikitplot.corpus.to\_langgraph\_state(*documents*, *\**, *query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L226)
+scikitplot.corpus.to\_langgraph\_state(*documents*, *\**, *query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L226)
 :   Convert documents to a LangGraph-compatible state dict.
 
     Parameters:

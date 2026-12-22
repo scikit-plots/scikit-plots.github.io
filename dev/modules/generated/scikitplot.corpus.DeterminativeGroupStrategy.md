@@ -1,6 +1,6 @@
 # DeterminativeGroupStrategy
 
-class scikitplot.corpus.DeterminativeGroupStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1323)
+class scikitplot.corpus.DeterminativeGroupStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1323)
 :   Egyptian Hieroglyph segmentation into determinative groups.
 
     Operates on Unicode-digitised hieroglyphic text (U+13000-U+1342F).
@@ -21,7 +21,7 @@ class scikitplot.corpus.DeterminativeGroupStrategy[[source]](https://github.com/
     group, enabling downstream population of
     `CorpusDocument.determinative_groups`.
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1348)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1348)
     :   Segment hieroglyphic *span* into determinative groups.
 
         Parameters:

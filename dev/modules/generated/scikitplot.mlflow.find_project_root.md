@@ -1,6 +1,6 @@
 # find\_project\_root
 
-scikitplot.mlflow.find\_project\_root(*start=None*, *\**, *markers=None*, *config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L289)
+scikitplot.mlflow.find\_project\_root(*start=None*, *\**, *markers=None*, *config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L289)
 :   Find a project root directory deterministically.
 
     Parameters:

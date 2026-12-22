@@ -1,6 +1,6 @@
 # IncompatibleSchemaError
 
-exception scikitplot.corpus.IncompatibleSchemaError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1023)
+exception scikitplot.corpus.IncompatibleSchemaError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1023)
 :   Raised for data written by another generation of the document schema.
 
     A payload, a store row, a pickled export or a checkpoint line that declares

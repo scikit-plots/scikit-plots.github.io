@@ -1,6 +1,6 @@
 # uuid7
 
-scikitplot.corpus.uuid7()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L325)
+scikitplot.corpus.uuid7()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L325)
 :   Return a new RFC 9562 UUID version 7 from this process’s generator.
 
     Returns:

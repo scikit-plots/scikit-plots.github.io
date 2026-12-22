@@ -1,6 +1,6 @@
 # spacy\_detector
 
-scikitplot.cleanprompt.spacy\_detector(*model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *language='en'*, *size='sm'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_ner.py#L331)
+scikitplot.cleanprompt.spacy\_detector(*model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *language='en'*, *size='sm'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_ner.py#L331)
 :   Build a [`NerDetector`](scikitplot.cleanprompt.NerDetector.html#scikitplot.cleanprompt.NerDetector "scikitplot.cleanprompt.NerDetector").
 
     Parameters:

@@ -1,6 +1,6 @@
 # iter\_all\_entry\_dirs
 
-scikitplot.cython.iter\_all\_entry\_dirs(*cache\_root*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L537)
+scikitplot.cython.iter\_all\_entry\_dirs(*cache\_root*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L537)
 :   Return all cache entry directories whose name is a valid cache key.
 
     Parameters:

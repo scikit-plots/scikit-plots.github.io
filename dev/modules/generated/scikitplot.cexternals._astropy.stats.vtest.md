@@ -1,6 +1,6 @@
 # vtest
 
-scikitplot.cexternals.\_astropy.stats.vtest(*data*, *mu=0.0*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L480)
+scikitplot.cexternals.\_astropy.stats.vtest(*data*, *mu=0.0*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L480)
 :   Performs the Rayleigh test of uniformity where the alternative
     hypothesis H1 is assumed to have a known mean angle `mu`.
 

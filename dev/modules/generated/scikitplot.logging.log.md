@@ -1,6 +1,6 @@
 # log
 
-scikitplot.logging.log(*level*, *msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1630)
+scikitplot.logging.log(*level*, *msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1630)
 :   Log a message at the specified log level.
 
     Parameters:

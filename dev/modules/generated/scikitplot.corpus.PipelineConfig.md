@@ -1,6 +1,6 @@
 # PipelineConfig
 
-class scikitplot.corpus.PipelineConfig(*pipeline\_id*, *steps*, *description=''*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L606)
+class scikitplot.corpus.PipelineConfig(*pipeline\_id*, *steps*, *description=''*, *metadata=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L606)
 :   Full pipeline configuration composed of ordered steps.
 
     Parameters:
@@ -30,8 +30,8 @@ class scikitplot.corpus.PipelineConfig(*pipeline\_id*, *steps*, *description=''*
 
     description: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L606)
+    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L606)
 
-    pipeline\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L606)
+    pipeline\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L606)
 
-    steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[PipelineStep](scikitplot.corpus.PipelineStep.html#scikitplot.corpus.PipelineStep "scikitplot.corpus._types.PipelineStep")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L606)
+    steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[PipelineStep](scikitplot.corpus.PipelineStep.html#scikitplot.corpus.PipelineStep "scikitplot.corpus._types.PipelineStep")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L606)

@@ -1,6 +1,6 @@
 # get\_template\_path
 
-scikitplot.cython.get\_template\_path(*template\_id*, *\**, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L483)
+scikitplot.cython.get\_template\_path(*template\_id*, *\**, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L483)
 :   Resolve a template ID to an on-disk path.
 
     Parameters:

@@ -1,6 +1,6 @@
 # SpawnedServer
 
-class scikitplot.mlflow.SpawnedServer(*\_process*, *\_command*, *\_started\_at*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L311)
+class scikitplot.mlflow.SpawnedServer(*\_process*, *\_command*, *\_started\_at*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L311)
 :   Spawned MLflow server process state.
 
     Attributes:
@@ -21,7 +21,7 @@ class scikitplot.mlflow.SpawnedServer(*\_process*, *\_command*, *\_started\_at*)
     property process: [Popen](https://docs.python.org/3/library/subprocess.html#subprocess.Popen "(in Python v3.15)")
     :   The underlying server process.
 
-    read\_all\_output()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L343)
+    read\_all\_output()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L343)
     :   Read all remaining captured stdout (best-effort).
 
         Returns:
@@ -34,7 +34,7 @@ class scikitplot.mlflow.SpawnedServer(*\_process*, *\_command*, *\_started\_at*)
     property started\_at: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
     :   Timestamp (time.time()) when the server was started.
 
-    terminate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L359)
+    terminate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L359)
     :   Terminate the spawned process deterministically.
 
         Returns:

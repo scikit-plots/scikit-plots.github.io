@@ -1,6 +1,6 @@
 # Decision
 
-class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L199)
+class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L199)
 :   What the planner decided: call a tool, or finish with an answer.
 
     Build one with [`act`](#scikitplot.agent.Decision.act "scikitplot.agent.Decision.act") or [`finish`](#scikitplot.agent.Decision.finish "scikitplot.agent.Decision.finish").
@@ -45,7 +45,7 @@ class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale
 
     ```
 
-    classmethod act(*tool*, *arguments=None*, *\**, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L259)
+    classmethod act(*tool*, *arguments=None*, *\**, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L259)
     :   Decide to call `tool` with `arguments` (optionally updating the plan).
 
         Parameters:
@@ -62,7 +62,7 @@ class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale
 
     answer: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    classmethod finish(*answer*, *\**, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L278)
+    classmethod finish(*answer*, *\**, *rationale=''*, *usage=None*, *plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L278)
     :   Decide to finish with `answer` (a JSON value).
 
         Parameters:
@@ -74,7 +74,7 @@ class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale
         Return type:
         :   [*Decision*](#scikitplot.agent.Decision "scikitplot.agent._state.Decision")
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L317)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L317)
     :   Rebuild a decision written by [`to_dict`](#scikitplot.agent.Decision.to_dict "scikitplot.agent.Decision.to_dict").
 
         Parameters:
@@ -83,13 +83,13 @@ class scikitplot.agent.Decision(*kind*, *action=None*, *answer=None*, *rationale
         Return type:
         :   [*Decision*](#scikitplot.agent.Decision "scikitplot.agent._state.Decision")
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L199)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L199)
 
     plan: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[PlanItem](scikitplot.agent.PlanItem.html#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem"), ...] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
     rationale: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L296)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L296)
     :   Return a JSON-compatible mapping.
 
         **Notes**

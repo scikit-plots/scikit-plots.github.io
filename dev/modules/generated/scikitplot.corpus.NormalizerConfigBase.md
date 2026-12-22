@@ -1,6 +1,6 @@
 # NormalizerConfigBase
 
-class scikitplot.corpus.NormalizerConfigBase(*normalizer\_type=NormalizerType.CUSTOM*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L545)
+class scikitplot.corpus.NormalizerConfigBase(*normalizer\_type=NormalizerType.CUSTOM*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L545)
 :   Abstract base configuration for text normaliser implementations.
 
     Parameters:
@@ -16,4 +16,4 @@ class scikitplot.corpus.NormalizerConfigBase(*normalizer\_type=NormalizerType.CU
 
     enabled: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    normalizer\_type: [NormalizerType](scikitplot.corpus.NormalizerType.html#scikitplot.corpus.NormalizerType "scikitplot.corpus._types.NormalizerType") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    normalizer\_type: [NormalizerType](scikitplot.corpus.NormalizerType.html#scikitplot.corpus.NormalizerType "scikitplot.corpus._types.NormalizerType") = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)

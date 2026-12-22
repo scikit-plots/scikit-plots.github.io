@@ -1,6 +1,6 @@
 # CapabilityStatus
 
-class scikitplot.corpus.CapabilityStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L136)
+class scikitplot.corpus.CapabilityStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L136)
 :   Why a capability is or is not usable.
 
     **Notes**
@@ -25,32 +25,32 @@ class scikitplot.corpus.CapabilityStatus(*\*values*)[[source]](https://github.co
 
     Those need opposite responses, so they are now different states.
 
-    ABSENT = 'absent'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    ABSENT = 'absent'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   Not installed. Install the relevant extra.
 
-    AVAILABLE = 'available'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    AVAILABLE = 'available'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   Present, importable and reporting itself usable.
 
-    BROKEN = 'broken'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    BROKEN = 'broken'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   its availability probe raised.
 
         Type:
         :   Installed but failing
 
-    INCOMPATIBLE = 'incompatible'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    INCOMPATIBLE = 'incompatible'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   Installed at a version this build does not support.
 
-    MISCONFIGURED = 'misconfigured'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    MISCONFIGURED = 'misconfigured'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   Importable, but a non-Python prerequisite is missing.
 
         The motivating case is `pytesseract`, which needs a Tesseract *binary*
         that pip cannot supply – so the extra installs “successfully” while the
         capability remains unusable (finding F-R14-01).
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   Not probed. Never a guess – see [`probe_backend`](scikitplot.corpus.probe_backend.html#scikitplot.corpus.probe_backend "scikitplot.corpus.probe_backend").
 
-    UNREACHABLE = 'unreachable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L)
+    UNREACHABLE = 'unreachable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L)
     :   A remote dependency could not be contacted.
 
     capitalize(*/*)

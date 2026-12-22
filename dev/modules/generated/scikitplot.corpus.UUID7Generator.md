@@ -1,6 +1,6 @@
 # UUID7Generator
 
-class scikitplot.corpus.UUID7Generator(*\**, *clock\_ns=None*, *random\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L178)
+class scikitplot.corpus.UUID7Generator(*\**, *clock\_ns=None*, *random\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L178)
 :   Monotonic generator of RFC 9562 UUID version 7 identifiers.
 
     Parameters:
@@ -43,7 +43,7 @@ class scikitplot.corpus.UUID7Generator(*\**, *clock\_ns=None*, *random\_bytes=No
 
     ```
 
-    \_\_call\_\_()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L262)
+    \_\_call\_\_()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L262)
     :   Return the next identifier.
 
         Returns:
@@ -65,7 +65,7 @@ class scikitplot.corpus.UUID7Generator(*\**, *clock\_ns=None*, *random\_bytes=No
         Return type:
         :   [*UUID*](https://docs.python.org/3/library/uuid.html#uuid.UUID "(in Python v3.15)")
 
-    reset()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L229)
+    reset()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L229)
     :   Forget the sequence, so the next identifier starts a new one.
 
         **Notes**

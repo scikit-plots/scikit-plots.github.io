@@ -1,6 +1,6 @@
 # FilterSupport
 
-class scikitplot.corpus.FilterSupport(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L143)
+class scikitplot.corpus.FilterSupport(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L143)
 :   How a backend handled one requested filter.
 
     **Notes**
@@ -26,13 +26,13 @@ class scikitplot.corpus.FilterSupport(*\*values*)[[source]](https://github.com/s
     text. The honest answer is “supported by substring scan, not FTS5
     ranking”, and hiding that difference is how F-R07-01 happened.
 
-    EMULATED = 'emulated'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L)
+    EMULATED = 'emulated'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L)
     :   Executed with equivalent semantics by a fallback path, declared here.
 
-    REJECTED = 'rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L)
+    REJECTED = 'rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L)
     :   Refused; the query did not run.
 
-    SUPPORTED = 'supported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L)
+    SUPPORTED = 'supported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L)
     :   Executed natively by the backend.
 
     capitalize(*/*)

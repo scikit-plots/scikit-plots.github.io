@@ -1,6 +1,6 @@
 # CompilerCapabilities
 
-class scikitplot.cython.CompilerCapabilities(*name*, *spec\_version=1*, *version=None*, *supported\_languages=frozenset({'c'})*, *platforms=None*, *requires\_cpp=False*, *deterministic=True*, *features=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L232)
+class scikitplot.cython.CompilerCapabilities(*name*, *spec\_version=1*, *version=None*, *supported\_languages=frozenset({'c'})*, *platforms=None*, *requires\_cpp=False*, *deterministic=True*, *features=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L232)
 :   Versioned, declarative description of a custom compiler’s capabilities.
 
     A registered compiler may expose one of these (via a `capabilities`
@@ -51,9 +51,9 @@ class scikitplot.cython.CompilerCapabilities(*name*, *spec\_version=1*, *version
 
     deterministic: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    features: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L232)
+    features: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L232)
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L232)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L232)
 
     platforms: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -63,7 +63,7 @@ class scikitplot.cython.CompilerCapabilities(*name*, *spec\_version=1*, *version
 
     supported\_languages: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({'c'})
 
-    supports\_language(*language*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L281)
+    supports\_language(*language*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L281)
     :   Return whether `language` is in [`supported_languages`](#scikitplot.cython.CompilerCapabilities.supported_languages "scikitplot.cython.CompilerCapabilities.supported_languages").
 
         Parameters:
@@ -72,7 +72,7 @@ class scikitplot.cython.CompilerCapabilities(*name*, *spec\_version=1*, *version
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    supports\_platform(*platform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L276)
+    supports\_platform(*platform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L276)
     :   Return whether `platform` (default: current) is supported.
 
         Parameters:

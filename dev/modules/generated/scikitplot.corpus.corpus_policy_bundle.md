@@ -1,6 +1,6 @@
 # corpus\_policy\_bundle
 
-scikitplot.corpus.corpus\_policy\_bundle(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_policies.py#L242)
+scikitplot.corpus.corpus\_policy\_bundle(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_policies.py#L242)
 :   Resolve a policy bundle object, named preset, or mapping.
 
     Parameters:

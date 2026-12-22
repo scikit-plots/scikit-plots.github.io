@@ -1,6 +1,6 @@
 # SentenceSplitterProtocol
 
-class scikitplot.corpus.SentenceSplitterProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L253)
+class scikitplot.corpus.SentenceSplitterProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L253)
 :   Structural protocol for sentence segmenters.
 
     Any object with a `split(text: str) -> list[str]` method satisfies
@@ -17,7 +17,7 @@ class scikitplot.corpus.SentenceSplitterProtocol(*\*args*, *\*\*kwargs*)[[source
 
     ```
 
-    split(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L269)
+    split(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L269)
     :   Split *text* into sentences.
 
         Parameters:

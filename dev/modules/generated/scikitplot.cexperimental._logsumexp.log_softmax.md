@@ -1,6 +1,6 @@
 # log\_softmax
 
-scikitplot.cexperimental.\_logsumexp.log\_softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L383)
+scikitplot.cexperimental.\_logsumexp.log\_softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexperimental/_logsumexp.py#L383)
 :   Compute the logarithm of the softmax function.
 
     In principle:

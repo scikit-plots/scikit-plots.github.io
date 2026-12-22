@@ -1,6 +1,6 @@
 # BackendCandidate
 
-class scikitplot.corpus.BackendCandidate(*name*, *run*, *accept=<function \_accept\_any>*, *fallback\_exceptions=(<class 'Exception'>*, *)*, *failure\_level=30*, *miss\_level=10*, *degrades\_on\_failure=True*, *capability=None*, *requires\_network=False*, *may\_download=False*, *offline\_capable=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L318)
+class scikitplot.corpus.BackendCandidate(*name*, *run*, *accept=<function \_accept\_any>*, *fallback\_exceptions=(<class 'Exception'>*, *)*, *failure\_level=30*, *miss\_level=10*, *degrades\_on\_failure=True*, *capability=None*, *requires\_network=False*, *may\_download=False*, *offline\_capable=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L318)
 :   One lazy backend attempt.
 
     Parameters:
@@ -64,7 +64,7 @@ class scikitplot.corpus.BackendCandidate(*name*, *run*, *accept=<function \_acce
         * **may\_download** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * **offline\_capable** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    accept()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L59)
+    accept()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L59)
     :   Parameters:
         :   **\_value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
@@ -83,10 +83,10 @@ class scikitplot.corpus.BackendCandidate(*name*, *run*, *accept=<function \_acce
 
     miss\_level: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 10
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L318)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L318)
 
     offline\_capable: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
     requires\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    run: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[], \_T][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L318)
+    run: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[], \_T][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L318)

@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _memmap_ref:
 
 scikitplot.memmap
@@ -8,7 +10,6 @@ scikitplot.memmap
 .. automodule:: scikitplot.memmap
 
 **User guide.** See the :ref:`memmap-index` section for further details.
-
 .. _memmap_ref-memmap--file-backed-or-anonymous-memory-mapping:
 
 MemMap: file-backed or anonymous memory mapping.

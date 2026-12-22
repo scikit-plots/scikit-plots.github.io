@@ -1,6 +1,6 @@
 # WordChunkerConfig
 
-class scikitplot.corpus.WordChunkerConfig(*tokenizer=TokenizerBackend.SIMPLE*, *custom\_tokenizer=None*, *stemmer=StemmingBackend.NONE*, *custom\_stemmer=None*, *lemmatizer=LemmatizationBackend.NONE*, *custom\_lemmatizer=None*, *stopwords=StopwordSource.BUILTIN*, *custom\_stopwords=None*, *spacy\_model=None*, *nltk\_language='english'*, *lowercase=True*, *remove\_punctuation=True*, *strip\_unicode\_punctuation=False*, *remove\_numbers=False*, *min\_token\_length=2*, *max\_token\_length=None*, *ngram\_range=(1, 1)*, *chunk\_by='document'*, *include\_offsets=False*, *build\_gensim\_corpus=False*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L294)
+class scikitplot.corpus.WordChunkerConfig(*tokenizer=TokenizerBackend.SIMPLE*, *custom\_tokenizer=None*, *stemmer=StemmingBackend.NONE*, *custom\_stemmer=None*, *lemmatizer=LemmatizationBackend.NONE*, *custom\_lemmatizer=None*, *stopwords=StopwordSource.BUILTIN*, *custom\_stopwords=None*, *spacy\_model=None*, *nltk\_language='english'*, *lowercase=True*, *remove\_punctuation=True*, *strip\_unicode\_punctuation=False*, *remove\_numbers=False*, *min\_token\_length=2*, *max\_token\_length=None*, *ngram\_range=(1, 1)*, *chunk\_by='document'*, *include\_offsets=False*, *build\_gensim\_corpus=False*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L294)
 :   Configuration for [`WordChunker`](scikitplot.corpus.WordChunker.html#scikitplot.corpus.WordChunker "scikitplot.corpus.WordChunker").
 
     Parameters:
@@ -138,7 +138,7 @@ class scikitplot.corpus.WordChunkerConfig(*tokenizer=TokenizerBackend.SIMPLE*, *
 
     include\_offsets: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    lemmatizer: [LemmatizationBackend](scikitplot.corpus.LemmatizationBackend.html#scikitplot.corpus.LemmatizationBackend "scikitplot.corpus._chunkers._word.LemmatizationBackend") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    lemmatizer: [LemmatizationBackend](scikitplot.corpus.LemmatizationBackend.html#scikitplot.corpus.LemmatizationBackend "scikitplot.corpus._chunkers._word.LemmatizationBackend") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     lowercase: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
@@ -177,13 +177,13 @@ class scikitplot.corpus.WordChunkerConfig(*tokenizer=TokenizerBackend.SIMPLE*, *
 
     spacy\_model: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    stemmer: [StemmingBackend](scikitplot.corpus.StemmingBackend.html#scikitplot.corpus.StemmingBackend "scikitplot.corpus._chunkers._word.StemmingBackend") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    stemmer: [StemmingBackend](scikitplot.corpus.StemmingBackend.html#scikitplot.corpus.StemmingBackend "scikitplot.corpus._chunkers._word.StemmingBackend") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    stopwords: [StopwordSource](scikitplot.corpus.StopwordSource.html#scikitplot.corpus.StopwordSource "scikitplot.corpus._chunkers._word.StopwordSource") = 'builtin'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    stopwords: [StopwordSource](scikitplot.corpus.StopwordSource.html#scikitplot.corpus.StopwordSource "scikitplot.corpus._chunkers._word.StopwordSource") = 'builtin'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     strip\_unicode\_punctuation: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    tokenizer: [TokenizerBackend](scikitplot.corpus.TokenizerBackend.html#scikitplot.corpus.TokenizerBackend "scikitplot.corpus._chunkers._word.TokenizerBackend") = 'simple'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    tokenizer: [TokenizerBackend](scikitplot.corpus.TokenizerBackend.html#scikitplot.corpus.TokenizerBackend "scikitplot.corpus._chunkers._word.TokenizerBackend") = 'simple'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
 ## Gallery examples
 

@@ -1,6 +1,6 @@
 # backend\_policy
 
-scikitplot.corpus.backend\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L299)
+scikitplot.corpus.backend\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L299)
 :   Resolve an object, named preset or mapping without hidden global state.
 
     Parameters:

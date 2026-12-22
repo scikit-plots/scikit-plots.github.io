@@ -1,6 +1,6 @@
 # CapabilityStatus
 
-class scikitplot.cleanprompt.CapabilityStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L57)
+class scikitplot.cleanprompt.CapabilityStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L57)
 :   Seven-state usability vocabulary for an optional dependency tier.
 
     This is a by-value copy of the project’s canonical vocabulary. Members are
@@ -30,19 +30,19 @@ class scikitplot.cleanprompt.CapabilityStatus(*\*values*)[[source]](https://gith
         **UNKNOWN**str
         :   Not determined.
 
-    ABSENT = 'ABSENT'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    ABSENT = 'ABSENT'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    AVAILABLE = 'AVAILABLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    AVAILABLE = 'AVAILABLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    BROKEN = 'BROKEN'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    BROKEN = 'BROKEN'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    INCOMPATIBLE = 'INCOMPATIBLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    INCOMPATIBLE = 'INCOMPATIBLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    MISCONFIGURED = 'MISCONFIGURED'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    MISCONFIGURED = 'MISCONFIGURED'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    UNKNOWN = 'UNKNOWN'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    UNKNOWN = 'UNKNOWN'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
-    UNREACHABLE = 'UNREACHABLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L)
+    UNREACHABLE = 'UNREACHABLE'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

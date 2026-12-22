@@ -3,6 +3,7 @@
 Externals.
 
 **User guide.** See the [Externals (experimental)](../user_guide/_externals/index.html#externals-index) section for further details.
+.. \_0\_externals\_ref-sphinx-extensions:
 
 ## Sphinx Extensions
 
@@ -15,24 +16,24 @@ not pull in Sphinx, BeautifulSoup, markdownify, or any other heavy
 dependency. Only the specific submodule that is accessed at runtime
 triggers its own import chain.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_gallery\_grid[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_gallery_grid/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_gallery\_grid[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_gallery_grid/__init__.py#L0)
 :   Theme-independent owner of the public `gallery-grid` directive.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_collection[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_collection/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_collection[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_collection/__init__.py#L0)
 :   Shared filtering, grouping, browser metadata and live-control engine used
     by collection-style directives.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_core[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_core/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_core[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_core/__init__.py#L0)
 :   Dependency-free YouTube URL grammar and player option primitives.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_gallery[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_gallery/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_youtube\_gallery[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_youtube_gallery/__init__.py#L0)
 :   Typed YouTube video/channel adapter that renders through `gallery-grid`.
 
-scikitplot.\_externals.\_sphinx\_ext.\_pydata\_component\_list[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_pydata_component_list/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_pydata\_component\_list[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_pydata_component_list/__init__.py#L0)
 :   PyData Sphinx Theme-specific owner of the public `component-list`
     inventory directive.
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinxcontrib\_youtube[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinxcontrib_youtube/__init__.py#L0)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinxcontrib\_youtube[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinxcontrib_youtube/__init__.py#L0)
 :   Vendored standalone YouTube/Vimeo/PeerTube player directives used by the
     gallery adapter.
 
@@ -76,6 +77,7 @@ still exposes the lazy registry for introspection.
 ```
 
 **User guide.** See the [Bundled Sphinx extensions (experimental)](../user_guide/_externals/_sphinx_ext/index.html#id1) section for further details.
+.. \_0\_externals\_ref-sphinx-ai-extension:
 
 ## Sphinx AI Extension
 

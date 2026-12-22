@@ -1,6 +1,6 @@
 # RunState
 
-class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *stop\_reason=None*, *steps=<factory>*, *spent=<factory>*, *answer=None*, *pending=None*, *in\_flight=None*, *error=None*, *audit\_head=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L781)
+class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *stop\_reason=None*, *steps=<factory>*, *spent=<factory>*, *answer=None*, *pending=None*, *in\_flight=None*, *error=None*, *audit\_head=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L781)
 :   The whole of one run, saved after every step.
 
     Parameters:
@@ -62,7 +62,7 @@ class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *
 
     audit\_head: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    check()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L838)
+    check()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L838)
     :   Check that the state is one a run can be in.
 
         Raises:
@@ -76,13 +76,13 @@ class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *
         Return type:
         :   None
 
-    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L1050)
+    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L1050)
     :   Return an independent copy, rebuilt from [`to_dict`](#scikitplot.agent.RunState.to_dict "scikitplot.agent.RunState.to_dict").
 
         Return type:
         :   [*RunState*](#scikitplot.agent.RunState "scikitplot.agent._state.RunState")
 
-    decisions()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L903)
+    decisions()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L903)
     :   Every decision of the run in order, including one awaiting approval or in flight.
 
         Return type:
@@ -93,7 +93,7 @@ class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *
 
     error: [AgentError](scikitplot.agent.AgentError.html#scikitplot.agent.AgentError "scikitplot.agent._errors.AgentError") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L1002)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L1002)
     :   Rebuild a state written by [`to_dict`](#scikitplot.agent.RunState.to_dict "scikitplot.agent.RunState.to_dict").
 
         Raises:
@@ -107,11 +107,11 @@ class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *
         Return type:
         :   [*RunState*](#scikitplot.agent.RunState "scikitplot.agent._state.RunState")
 
-    goal: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L781)
+    goal: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L781)
 
     in\_flight: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    observations()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L947)
+    observations()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L947)
     :   Return each step as a planner reads it, in order.
 
         Returns:
@@ -137,17 +137,17 @@ class scikitplot.agent.RunState(*run\_id*, *goal*, *status=RunStatus.RUNNING*, *
         Type:
         :   The plan in force
 
-    run\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L781)
+    run\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L781)
 
-    spent: [Spent](scikitplot.agent.Spent.html#scikitplot.agent.Spent "scikitplot.agent._state.Spent")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L781)
+    spent: [Spent](scikitplot.agent.Spent.html#scikitplot.agent.Spent "scikitplot.agent._state.Spent")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L781)
 
-    status: [RunStatus](scikitplot.agent.RunStatus.html#scikitplot.agent.RunStatus "scikitplot.agent._state.RunStatus") = 'running'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    status: [RunStatus](scikitplot.agent.RunStatus.html#scikitplot.agent.RunStatus "scikitplot.agent._state.RunStatus") = 'running'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
 
-    steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[Step](scikitplot.agent.Step.html#scikitplot.agent.Step "scikitplot.agent._state.Step")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L781)
+    steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[Step](scikitplot.agent.Step.html#scikitplot.agent.Step "scikitplot.agent._state.Step")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L781)
 
     stop\_reason: [StopReason](scikitplot.agent.StopReason.html#scikitplot.agent.StopReason "scikitplot.agent._state.StopReason") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L985)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L985)
     :   Return a JSON-compatible mapping (schema version `SCHEMA_VERSION`).
 
         Return type:

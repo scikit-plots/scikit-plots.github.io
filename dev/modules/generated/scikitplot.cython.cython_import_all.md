@@ -1,6 +1,6 @@
 # cython\_import\_all
 
-scikitplot.cython.cython\_import\_all(*directory*, *\**, *pattern='\*.pyx'*, *recursive=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1379)
+scikitplot.cython.cython\_import\_all(*directory*, *\**, *pattern='\*.pyx'*, *recursive=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1379)
 :   Compile and import all `.pyx` files in a directory.
 
     This is the backward-compatible convenience wrapper: it returns a plain

@@ -1,6 +1,6 @@
 # jackknife\_stats
 
-scikitplot.cexternals.\_astropy.stats.jackknife\_stats(*data*, *statistic*, *confidence\_level=0.95*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/jackknife.py#L65)
+scikitplot.cexternals.\_astropy.stats.jackknife\_stats(*data*, *statistic*, *confidence\_level=0.95*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/jackknife.py#L65)
 :   Performs jackknife estimation on the basis of jackknife resamples.
 
     This function requires [SciPy](https://www.scipy.org/) to be installed.

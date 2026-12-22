@@ -1,6 +1,6 @@
 # get\_corpus\_scorer
 
-scikitplot.corpus.get\_corpus\_scorer(*name*, *\**, *response\_method='predict'*, *id\_getter=None*, *on\_degraded='raise'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L524)
+scikitplot.corpus.get\_corpus\_scorer(*name*, *\**, *response\_method='predict'*, *id\_getter=None*, *on\_degraded='raise'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_scorer.py#L524)
 :   Return a new scorer for a metric name.
 
     Parameters:

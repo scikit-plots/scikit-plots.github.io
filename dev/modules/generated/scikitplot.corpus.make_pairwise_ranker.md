@@ -1,6 +1,6 @@
 # make\_pairwise\_ranker
 
-scikitplot.corpus.make\_pairwise\_ranker(*score\_func*, *\**, *greater\_is\_better=True*, *use\_normalized\_text=True*, *score\_cutoff=None*, *name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_pairwise.py#L198)
+scikitplot.corpus.make\_pairwise\_ranker(*score\_func*, *\**, *greater\_is\_better=True*, *use\_normalized\_text=True*, *score\_cutoff=None*, *name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_pairwise.py#L198)
 :   Make a [`CustomRetrievalIndex`](scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") ranker from a pairwise function.
 
     Parameters:

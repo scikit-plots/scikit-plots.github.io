@@ -1,21 +1,21 @@
 # EvidenceGrade
 
-class scikitplot.corpus.EvidenceGrade(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L80)
+class scikitplot.corpus.EvidenceGrade(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L80)
 :   How a grader judged one round’s hits.
 
-    AMBIGUOUS = 'ambiguous'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    AMBIGUOUS = 'ambiguous'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   retry if rounds remain, else keep them as partial evidence.
 
         Type:
         :   Partly
 
-    CORRECT = 'correct'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    CORRECT = 'correct'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   accept them.
 
         Type:
         :   The hits are evidence for the query
 
-    INCORRECT = 'incorrect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L)
+    INCORRECT = 'incorrect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L)
     :   retry if rounds remain, else abstain.
 
         Type:

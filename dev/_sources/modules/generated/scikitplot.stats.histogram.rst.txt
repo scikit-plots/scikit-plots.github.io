@@ -1,0 +1,12 @@
+﻿histogram
+=========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: histogram
+
+.. minigallery:: scikitplot.stats.histogram
+   :add-heading: Gallery examples
+   :heading-level: -

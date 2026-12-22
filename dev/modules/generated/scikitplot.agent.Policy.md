@@ -1,6 +1,6 @@
 # Policy
 
-class scikitplot.agent.Policy(*allow\_effects=frozenset({ToolEffect.READ})*, *granted\_scopes=frozenset({})*, *allow\_tools=None*, *deny\_tools=frozenset({})*, *approval\_effects=frozenset({ToolEffect.EXTERNAL, ToolEffect.WRITE})*, *approval\_tools=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L79)
+class scikitplot.agent.Policy(*allow\_effects=frozenset({ToolEffect.READ})*, *granted\_scopes=frozenset({})*, *allow\_tools=None*, *deny\_tools=frozenset({})*, *approval\_effects=frozenset({ToolEffect.EXTERNAL, ToolEffect.WRITE})*, *approval\_tools=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L79)
 :   What an agent may do: least privilege unless stated otherwise.
 
     Parameters:
@@ -50,7 +50,7 @@ class scikitplot.agent.Policy(*allow\_effects=frozenset({ToolEffect.READ})*, *gr
 
     allow\_tools: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    allows\_effect(*effect*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L141)
+    allows\_effect(*effect*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L141)
     :   Whether the policy allows `effect`.
 
         Parameters:
@@ -67,7 +67,7 @@ class scikitplot.agent.Policy(*allow\_effects=frozenset({ToolEffect.READ})*, *gr
 
     granted\_scopes: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({})
 
-    needs\_approval\_for(*effect*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L145)
+    needs\_approval\_for(*effect*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L145)
     :   Whether a call with `effect` needs approval.
 
         Parameters:
@@ -76,7 +76,7 @@ class scikitplot.agent.Policy(*allow\_effects=frozenset({ToolEffect.READ})*, *gr
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L149)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L149)
     :   Return a JSON-compatible mapping, every set sorted.
 
         Return type:

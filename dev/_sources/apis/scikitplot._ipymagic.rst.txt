@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _0_ipymagic_ref:
 
 scikitplot._ipymagic
@@ -8,7 +10,6 @@ scikitplot._ipymagic
 .. automodule:: scikitplot._ipymagic
 
 **User guide.** See the :ref:`ipymagic-index` section for further details.
-
 .. _0_ipymagic_ref-notebook-magics--extension:
 
 Notebook magics: extension
@@ -21,7 +22,6 @@ Notebook magics: extension
     
   load_ipython_extension  
   unload_ipython_extension
-
 .. _0_ipymagic_ref-notebook-magics--commands:
 
 Notebook magics: commands
@@ -47,7 +47,6 @@ Notebook magics: commands
   Route  
   CommandResult  
   MagicSettings
-
 .. _0_ipymagic_ref-notebook-magics--profiling:
 
 Notebook magics: profiling
@@ -69,7 +68,6 @@ Notebook magics: profiling
   profiler_busy_reason  
   ProfileResult  
   ProfileRow
-
 .. _0_ipymagic_ref-notebook-magics--errors:
 
 Notebook magics: errors

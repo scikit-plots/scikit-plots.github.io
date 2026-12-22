@@ -1,6 +1,6 @@
 # is\_archive
 
-scikitplot.corpus.is\_archive(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_archive_handler.py#L183)
+scikitplot.corpus.is\_archive(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_archive_handler.py#L183)
 :   Check if a file path has a supported archive extension.
 
     Parameters:

@@ -1,6 +1,6 @@
 # resolve\_profile
 
-scikitplot.cython.resolve\_profile(*profile*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L530)
+scikitplot.cython.resolve\_profile(*profile*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L530)
 :   Resolve a profile name to deterministic defaults.
 
     Parameters:

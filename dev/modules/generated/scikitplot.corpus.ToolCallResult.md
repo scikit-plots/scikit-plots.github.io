@@ -1,6 +1,6 @@
 # ToolCallResult
 
-class scikitplot.corpus.ToolCallResult(*call\_id*, *content*, *is\_error=False*, *error\_message=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1155)
+class scikitplot.corpus.ToolCallResult(*call\_id*, *content*, *is\_error=False*, *error\_message=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1155)
 :   Result returned from a Model Context Protocol tool call.
 
     > **Note**
@@ -30,9 +30,9 @@ class scikitplot.corpus.ToolCallResult(*call\_id*, *content*, *is\_error=False*,
         * **is\_error** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * **error\_message** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
-    call\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1155)
+    call\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1155)
 
-    content: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1155)
+    content: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1155)
 
     error\_message: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 

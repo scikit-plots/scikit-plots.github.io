@@ -1,15 +1,15 @@
 # DenseRetriever
 
-class scikitplot.corpus.DenseRetriever(*index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L178)
+class scikitplot.corpus.DenseRetriever(*index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L178)
 :   Vector-similarity evidence path.
 
     Parameters:
     :   **index** (*Any*)
 
-    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'dense'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'dense'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Which evidence path this retriever represents.
 
-    retrieve(*query*, *config*, *\**, *query\_embedding=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L186)
+    retrieve(*query*, *config*, *\**, *query\_embedding=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L186)
     :   Run dense retrieval, reporting why it could not run when it cannot.
 
         Parameters:

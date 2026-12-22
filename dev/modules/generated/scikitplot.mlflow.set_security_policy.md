@@ -1,6 +1,6 @@
 # set\_security\_policy
 
-scikitplot.mlflow.set\_security\_policy(*policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L718)
+scikitplot.mlflow.set\_security\_policy(*policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L718)
 :   Set the active [`SecurityPolicy`](scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy") globally.
 
     Parameters:

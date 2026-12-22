@@ -1,6 +1,6 @@
 # EmbeddingManifest
 
-class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, *dimension=None*, *dtype='float32'*, *normalization='none'*, *preprocessing=None*, *extra=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L99)
+class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, *dimension=None*, *dtype='float32'*, *normalization='none'*, *preprocessing=None*, *extra=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L99)
 :   Identity of one embedding generation.
 
     Parameters:
@@ -60,7 +60,7 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
 
     ```
 
-    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L281)
+    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L281)
     :   Return a compact human-readable identifier.
 
         Return type:
@@ -70,7 +70,7 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
 
     dtype: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'float32'
 
-    extra: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L99)
+    extra: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L99)
 
     property fingerprint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Stable content-derived identifier for this generation.
@@ -90,7 +90,7 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
         `extra` participates, sorted by key, so provider-specific provenance
         that changes the vectors also changes the fingerprint.
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L305)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L305)
     :   Rebuild from [`to_dict`](#scikitplot.corpus.EmbeddingManifest.to_dict "scikitplot.corpus.EmbeddingManifest.to_dict") output.
 
         Raises:
@@ -106,7 +106,7 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
         Return type:
         :   [*EmbeddingManifest*](#scikitplot.corpus.EmbeddingManifest "scikitplot.corpus._embedding_manifest.EmbeddingManifest")
 
-    is\_compatible(*other*, *\**, *assume\_unpinned\_match=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L187)
+    is\_compatible(*other*, *\**, *assume\_unpinned\_match=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L187)
     :   Whether vectors from `self` and `other` may share an index.
 
         Parameters:
@@ -149,15 +149,15 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
         the unverified case is a decision someone made rather than an answer the
         code gave by default.
 
-    model: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L99)
+    model: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L99)
 
     normalization: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'none'
 
     preprocessing: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    provider: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L99)
+    provider: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L99)
 
-    require\_compatible(*other*, *\**, *assume\_unpinned\_match=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L235)
+    require\_compatible(*other*, *\**, *assume\_unpinned\_match=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L235)
     :   Raise unless `other` is compatible with `self`.
 
         Parameters:
@@ -184,13 +184,13 @@ class scikitplot.corpus.EmbeddingManifest(*provider*, *model*, *revision=None*, 
 
     revision: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L299)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L299)
     :   Return a JSON-compatible mapping, including the fingerprint.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    with\_dimension(*dimension*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L287)
+    with\_dimension(*dimension*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L287)
     :   Return a copy with `dimension` set.
 
         **Notes**

@@ -1,6 +1,6 @@
 # get\_compiler
 
-scikitplot.cython.get\_compiler(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L481)
+scikitplot.cython.get\_compiler(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L481)
 :   Retrieve a registered custom compiler by name.
 
     Parameters:

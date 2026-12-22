@@ -1,6 +1,6 @@
 # knuth\_bin\_width
 
-scikitplot.cexternals.\_astropy.stats.knuth\_bin\_width(*data*, *return\_bins=False*, *quiet=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L319)
+scikitplot.cexternals.\_astropy.stats.knuth\_bin\_width(*data*, *return\_bins=False*, *quiet=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L319)
 :   Return the optimal histogram bin width using Knuth’s rule.
 
     Knuth’s rule is a fixed-width, Bayesian approach to determining

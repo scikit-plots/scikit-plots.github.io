@@ -1,6 +1,6 @@
 # TokenizerBackend
 
-class scikitplot.corpus.TokenizerBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L202)
+class scikitplot.corpus.TokenizerBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L202)
 :   Word tokenisation backend.
 
     Attributes:
@@ -21,13 +21,13 @@ class scikitplot.corpus.TokenizerBackend(*\*values*)[[source]](https://github.co
             camel-tools (Arabic/Ottoman), stanza (100+ languages), or any
             HuggingFace / third-party tokenizer.
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    SIMPLE = 'simple'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    SIMPLE = 'simple'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

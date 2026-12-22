@@ -1,15 +1,15 @@
 # InvestigationStatus
 
-class scikitplot.corpus.InvestigationStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L78)
+class scikitplot.corpus.InvestigationStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L78)
 :   How an investigation finished.
 
-    ABSTAIN = 'abstain'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    ABSTAIN = 'abstain'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   Stopped with no usable evidence.
 
-    ANSWERED = 'answered'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    ANSWERED = 'answered'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   Evidence was judged sufficient.
 
-    PARTIAL = 'partial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    PARTIAL = 'partial'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   Stopped with evidence, but short of sufficiency.
 
     capitalize(*/*)

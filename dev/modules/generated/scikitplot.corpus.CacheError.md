@@ -1,6 +1,6 @@
 # CacheError
 
-exception scikitplot.corpus.CacheError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L153)
+exception scikitplot.corpus.CacheError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L153)
 :   The response cache failed (a configuration problem, not a model failure).
 
     **Notes**

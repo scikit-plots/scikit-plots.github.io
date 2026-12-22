@@ -1,6 +1,6 @@
 # ErrorRecord
 
-class scikitplot.corpus.ErrorRecord(*code*, *category*, *message*, *stage=None*, *source\_id=None*, *exception\_type=None*, *traceback\_text=None*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L101)
+class scikitplot.corpus.ErrorRecord(*code*, *category*, *message*, *stage=None*, *source\_id=None*, *exception\_type=None*, *traceback\_text=None*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L101)
 :   One structured, serialisable diagnostic.
 
     Parameters:
@@ -79,15 +79,15 @@ class scikitplot.corpus.ErrorRecord(*code*, *category*, *message*, *stage=None*,
 
     ```
 
-    category: [ErrorCategory](scikitplot.corpus.ErrorCategory.html#scikitplot.corpus.ErrorCategory "scikitplot.corpus._diagnostics.ErrorCategory")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L101)
+    category: [ErrorCategory](scikitplot.corpus.ErrorCategory.html#scikitplot.corpus.ErrorCategory "scikitplot.corpus._diagnostics.ErrorCategory")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L101)
 
-    code: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L101)
+    code: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L101)
 
-    details: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L101)
+    details: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L101)
 
     exception\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L245)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L245)
     :   Rebuild a record from [`to_dict`](#scikitplot.corpus.ErrorRecord.to_dict "scikitplot.corpus.ErrorRecord.to_dict") output.
 
         Parameters:
@@ -103,7 +103,7 @@ class scikitplot.corpus.ErrorRecord(*code*, *category*, *message*, *stage=None*,
         Return type:
         :   [*ErrorRecord*](#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord")
 
-    classmethod from\_exception(*exc*, *\**, *code*, *category*, *stage=None*, *source\_id=None*, *include\_traceback=False*, *details=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L169)
+    classmethod from\_exception(*exc*, *\**, *code*, *category*, *stage=None*, *source\_id=None*, *include\_traceback=False*, *details=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L169)
     :   Build a record from `exc` **without retaining the exception**.
 
         Parameters:
@@ -152,13 +152,13 @@ class scikitplot.corpus.ErrorRecord(*code*, *category*, *message*, *stage=None*,
         F-R11-02 does not recur: the exception is read and dropped inside this
         call, so no frame locals survive it.
 
-    message: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L101)
+    message: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L101)
 
     source\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
     stage: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_diagnostics.py#L227)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_diagnostics.py#L227)
     :   Return a JSON-compatible mapping.
 
         Returns:

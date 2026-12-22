@@ -1,6 +1,6 @@
 # StageOutcome
 
-class scikitplot.corpus.StageOutcome(*stage*, *status*, *component=None*, *items\_in=0*, *items\_out=0*, *calls=0*, *seconds=0.0*, *budget=None*, *error=None*, *details=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L211)
+class scikitplot.corpus.StageOutcome(*stage*, *status*, *component=None*, *items\_in=0*, *items\_out=0*, *calls=0*, *seconds=0.0*, *budget=None*, *error=None*, *details=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L211)
 :   How one stage fared.
 
     Parameters:
@@ -68,11 +68,11 @@ class scikitplot.corpus.StageOutcome(*stage*, *status*, *component=None*, *items
 
     seconds: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.0
 
-    stage: [StageKind](scikitplot.corpus.StageKind.html#scikitplot.corpus.StageKind "scikitplot.corpus._execution.StageKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L211)
+    stage: [StageKind](scikitplot.corpus.StageKind.html#scikitplot.corpus.StageKind "scikitplot.corpus._execution.StageKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L211)
 
-    status: [StageStatus](scikitplot.corpus.StageStatus.html#scikitplot.corpus.StageStatus "scikitplot.corpus._execution.StageStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L211)
+    status: [StageStatus](scikitplot.corpus.StageStatus.html#scikitplot.corpus.StageStatus "scikitplot.corpus._execution.StageStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L211)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L268)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L268)
     :   Return a JSON-compatible mapping.
 
         Return type:

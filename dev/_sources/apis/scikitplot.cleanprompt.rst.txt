@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _cleanprompt_ref:
 
 scikitplot.cleanprompt
@@ -8,7 +10,6 @@ scikitplot.cleanprompt
 .. automodule:: scikitplot.cleanprompt
 
 **User guide.** See the :ref:`cleanprompt-index` section for further details.
-
 .. _cleanprompt_ref-api-encode-prompt:
 
 API Encode Prompt
@@ -25,7 +26,6 @@ API Encode Prompt
   decode  
   encode  
   session
-
 .. _cleanprompt_ref-app-session-store:
 
 APP Session Store
@@ -38,7 +38,6 @@ APP Session Store
     
   SessionStore  
   create_app
-
 .. _cleanprompt_ref-capability:
 
 Capability
@@ -55,7 +54,6 @@ Capability
   capabilities  
   probe  
   require
-
 .. _cleanprompt_ref-custom-domain-and-point:
 
 Custom Domain and Point
@@ -68,7 +66,6 @@ Custom Domain and Point
     
   load_custom  
   with_custom
-
 .. _cleanprompt_ref-detector-registry:
 
 Detector Registry
@@ -84,7 +81,6 @@ Detector Registry
   LiteralDetector  
   RegexDetector  
   default_registry
-
 .. _cleanprompt_ref-diagnosis:
 
 Diagnosis
@@ -103,7 +99,6 @@ Diagnosis
   suggest_terms  
   CoverageRow  
   coverage_matrix
-
 .. _cleanprompt_ref-redactor:
 
 Redactor
@@ -118,7 +113,6 @@ Redactor
   reserved_label_spans  
   resolve_spans  
   restore
-
 .. _cleanprompt_ref-engines-named-entity:
 
 Engines Named-entity
@@ -141,7 +135,6 @@ Engines Named-entity
   trim_entity_span  
   EngineReadiness  
   engine_readiness
-
 .. _cleanprompt_ref-format-spec:
 
 Format Spec
@@ -153,7 +146,6 @@ Format Spec
   :template: base.rst
     
   FormatSpec
-
 .. _cleanprompt_ref-guard-spec:
 
 Guard Spec
@@ -166,7 +158,6 @@ Guard Spec
     
   Guard  
   StreamDecoder
-
 .. _cleanprompt_ref-language-spec:
 
 Language Spec
@@ -185,7 +176,6 @@ Language Spec
   installed_models  
   resolve_model  
   supported_languages
-
 .. _cleanprompt_ref-mcp-server:
 
 Mcp Server
@@ -197,7 +187,6 @@ Mcp Server
   :template: base.rst
     
   McpServer
-
 .. _cleanprompt_ref-ner-detector:
 
 Ner Detector
@@ -212,7 +201,6 @@ Ner Detector
   DEFAULT_MODEL  
   NerDetector  
   spacy_detector
-
 .. _cleanprompt_ref-nltk-detector:
 
 Nltk Detector
@@ -226,7 +214,6 @@ Nltk Detector
   NltkDetector  
   nltk_detector  
   corpora_status
-
 .. _cleanprompt_ref-pack-pattern-detector:
 
 Pack Pattern Detector
@@ -240,7 +227,6 @@ Pack Pattern Detector
   FieldSpec  
   PackError  
   PackSpec
-
 .. _cleanprompt_ref-pattern-spec:
 
 Pattern Spec
@@ -258,7 +244,6 @@ Pattern Spec
   luhn_ok  
   PatternRiskWarning  
   analyse_pattern
-
 .. _cleanprompt_ref-plan-spec:
 
 Plan Spec
@@ -271,7 +256,6 @@ Plan Spec
     
   CleanPlan  
   FluentCleanPrompt
-
 .. _cleanprompt_ref-policy-spec:
 
 Policy Spec
@@ -291,7 +275,6 @@ Policy Spec
   OverlapStrategy  
   RedactionPolicy  
   TagStyle
-
 .. _cleanprompt_ref-render-helper:
 
 Render Helper
@@ -307,7 +290,6 @@ Render Helper
   restoration_note  
   should_colorize  
   summary_table
-
 .. _cleanprompt_ref-runtime-helper:
 
 Runtime Helper
@@ -321,7 +303,6 @@ Runtime Helper
   Cleaner  
   Encoded  
   Item
-
 .. _cleanprompt_ref-vault:
 
 Vault
@@ -333,7 +314,6 @@ Vault
   :template: base.rst
     
   Vault
-
 .. _cleanprompt_ref-vault-encryption:
 
 Vault Encryption
@@ -347,7 +327,6 @@ Vault Encryption
   decrypt_mapping  
   encrypt_mapping  
   new_key
-
 .. _cleanprompt_ref-results-and-types:
 
 Results and Types
@@ -364,7 +343,6 @@ Results and Types
   Span  
   Stats  
   as_dict
-
 .. _cleanprompt_ref-errors-and-warnings:
 
 Errors and Warnings
@@ -393,7 +371,6 @@ Errors and Warnings
   PatternTimeoutError  
   PolicyError  
   RestorationError
-
 .. _cleanprompt_ref-logging-and-audit:
 
 Logging and Audit
@@ -414,7 +391,6 @@ Logging and Audit
   get_logger  
   log_level_from_env  
   redacting
-
 .. _cleanprompt_ref-pattern-catalog-and-surrogate-sets:
 
 Pattern Catalog and Surrogate Sets
@@ -429,7 +405,6 @@ Pattern Catalog and Surrogate Sets
   builtin_catalog  
   SurrogateSet  
   load_surrogate_set
-
 .. _cleanprompt_ref-corpus-integration:
 
 Corpus Integration

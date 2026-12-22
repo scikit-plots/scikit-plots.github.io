@@ -1,6 +1,6 @@
 # TermCoverageGrader
 
-class scikitplot.corpus.TermCoverageGrader(*top\_k=3*, *accept=0.8*, *reject=0.3*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L177)
+class scikitplot.corpus.TermCoverageGrader(*top\_k=3*, *accept=0.8*, *reject=0.3*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L177)
 :   Grade hits by the share of the query’s words their text contains.
 
     `coverage = |query words found in the top hits| / |query words|`, with
@@ -42,7 +42,7 @@ class scikitplot.corpus.TermCoverageGrader(*top\_k=3*, *accept=0.8*, *reject=0.3
 
     ```
 
-    \_\_call\_\_(*query*, *hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_correction.py#L236)
+    \_\_call\_\_(*query*, *hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_correction.py#L236)
     :   Grade `hits` for `query`.
 
         Parameters:

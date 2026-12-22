@@ -1,6 +1,6 @@
 # infer\_extension
 
-scikitplot.corpus.infer\_extension(*headers*, *url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L1450)
+scikitplot.corpus.infer\_extension(*headers*, *url*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L1450)
 :   Infer a file extension from HTTP response headers and URL path.
 
     Public wrapper around `_infer_extension_from_headers`. Call

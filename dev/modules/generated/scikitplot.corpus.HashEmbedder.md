@@ -1,6 +1,6 @@
 # HashEmbedder
 
-class scikitplot.corpus.HashEmbedder(*dimension=1024*, *token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"*, *lowercase=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_hashing.py#L34)
+class scikitplot.corpus.HashEmbedder(*dimension=1024*, *token\_pattern="[^\\W\\d\_]+(?:['’][^\\W\\d\_]+)\*"*, *lowercase=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_hashing.py#L34)
 :   Embed text with deterministic signed feature hashing.
 
     Parameters:
@@ -41,7 +41,7 @@ class scikitplot.corpus.HashEmbedder(*dimension=1024*, *token\_pattern="[^\\W\\d
 
     ```
 
-    \_\_call\_\_(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_hashing.py#L89)
+    \_\_call\_\_(*texts*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_hashing.py#L89)
     :   Return a normalized `float32` matrix for `texts`.
 
         Parameters:

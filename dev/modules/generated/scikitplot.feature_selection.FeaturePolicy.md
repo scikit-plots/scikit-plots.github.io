@@ -1,6 +1,6 @@
 # FeaturePolicy
 
-class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=()*, *assessments=()*, *overrides=()*, *binning=<factory>*, *drift=<factory>*, *on\_missing\_column='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L676)
+class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=()*, *assessments=()*, *overrides=()*, *binning=<factory>*, *drift=<factory>*, *on\_missing\_column='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L676)
 :   Complete, declarative description of how to profile a table.
 
     Parameters:
@@ -87,9 +87,9 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    binning: [BinningPolicy](scikitplot.feature_selection.BinningPolicy.html#scikitplot.feature_selection.BinningPolicy "scikitplot.feature_selection._policy.BinningPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L676)
+    binning: [BinningPolicy](scikitplot.feature_selection.BinningPolicy.html#scikitplot.feature_selection.BinningPolicy "scikitplot.feature_selection._policy.BinningPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L676)
 
-    check\_columns(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L910)
+    check\_columns(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L910)
     :   Refuse `kinds`/`overrides` keys absent from `names` (unless ignored).
 
         Parameters:
@@ -112,9 +112,9 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    drift: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L676)
+    drift: [DriftPolicy](scikitplot.feature_selection.DriftPolicy.html#scikitplot.feature_selection.DriftPolicy "scikitplot.feature_selection._policy.DriftPolicy")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L676)
 
-    dumps(*format='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L1010)
+    dumps(*format='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L1010)
     :   Serialise the policy, verified by reading it back.
 
         Parameters:
@@ -135,7 +135,7 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L961)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L961)
     :   Build a policy from its config form, checking every field first.
 
         Parameters:
@@ -169,7 +169,7 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    classmethod loads(*text*, *format='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L1036)
+    classmethod loads(*text*, *format='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L1036)
     :   Parse a policy document.
 
         Parameters:
@@ -200,7 +200,7 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    resolve\_roles(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L853)
+    resolve\_roles(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L853)
     :   Return the role of every column in `names`.
 
         Parameters:
@@ -222,7 +222,7 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    resolve\_tags(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L888)
+    resolve\_tags(*names*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L888)
     :   Return the tags of every column in `names`.
 
         Parameters:
@@ -255,7 +255,7 @@ class scikitplot.feature\_selection.FeaturePolicy(*roles=()*, *kinds=()*, *tags=
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L940)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L940)
     :   Return the canonical config form, defaults included.
 
         Returns:

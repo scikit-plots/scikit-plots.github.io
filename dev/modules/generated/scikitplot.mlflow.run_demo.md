@@ -1,6 +1,6 @@
 # run\_demo
 
-scikitplot.mlflow.run\_demo(*\**, *profile='local'*, *project\_root=None*, *open\_ui\_seconds=10.0*, *experiment\_name=None*, *fmt='toml'*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L212)
+scikitplot.mlflow.run\_demo(*\**, *profile='local'*, *project\_root=None*, *open\_ui\_seconds=10.0*, *experiment\_name=None*, *fmt='toml'*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L212)
 :   Run a beginner-friendly end-to-end demo workflow.
 
     The workflow demonstrates:

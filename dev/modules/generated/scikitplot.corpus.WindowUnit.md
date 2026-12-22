@@ -1,11 +1,11 @@
 # WindowUnit
 
-class scikitplot.corpus.WindowUnit(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L89)
+class scikitplot.corpus.WindowUnit(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L89)
 :   Unit of measurement for window size and step.
 
-    CHARS = 'chars'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L)
+    CHARS = 'chars'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L)
 
-    TOKENS = 'tokens'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_fixed_window.py#L)
+    TOKENS = 'tokens'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_fixed_window.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

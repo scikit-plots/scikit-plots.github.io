@@ -1,6 +1,6 @@
 # CapabilityReport
 
-class scikitplot.cleanprompt.CapabilityReport(*tier*, *status*, *distribution*, *version*, *supported*, *detail*, *install\_hint*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L166)
+class scikitplot.cleanprompt.CapabilityReport(*tier*, *status*, *distribution*, *version*, *supported*, *detail*, *install\_hint*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L166)
 :   Outcome of probing one tier.
 
     Attributes:
@@ -43,10 +43,10 @@ class scikitplot.cleanprompt.CapabilityReport(*tier*, *status*, *distribution*, 
     count(*value*, */*)
     :   Return number of occurrences of value.
 
-    detail: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    detail: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 5
 
-    distribution: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    distribution: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 2
 
     index(*value*, *start=0*, *stop=sys.maxsize*, */*)
@@ -54,17 +54,17 @@ class scikitplot.cleanprompt.CapabilityReport(*tier*, *status*, *distribution*, 
 
         Raises ValueError if the value is not present.
 
-    install\_hint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    install\_hint: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 6
 
-    status: [CapabilityStatus](scikitplot.cleanprompt.CapabilityStatus.html#scikitplot.cleanprompt.CapabilityStatus "scikitplot.cleanprompt._capabilities.CapabilityStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    status: [CapabilityStatus](scikitplot.cleanprompt.CapabilityStatus.html#scikitplot.cleanprompt.CapabilityStatus "scikitplot.cleanprompt._capabilities.CapabilityStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 1
 
-    supported: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    supported: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 4
 
-    tier: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    tier: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 0
 
-    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 3

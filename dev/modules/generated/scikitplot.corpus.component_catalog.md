@@ -1,6 +1,6 @@
 # component\_catalog
 
-scikitplot.corpus.component\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L360)
+scikitplot.corpus.component\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L360)
 :   Build a snapshot of every registered component.
 
     Returns:

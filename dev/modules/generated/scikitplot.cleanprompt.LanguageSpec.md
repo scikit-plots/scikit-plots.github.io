@@ -1,6 +1,6 @@
 # LanguageSpec
 
-class scikitplot.cleanprompt.LanguageSpec(*code*, *name*, *genre*, *sizes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L70)
+class scikitplot.cleanprompt.LanguageSpec(*code*, *name*, *genre*, *sizes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L70)
 :   One language spaCy publishes models for.
 
     Parameters:
@@ -22,11 +22,11 @@ class scikitplot.cleanprompt.LanguageSpec(*code*, *name*, *genre*, *sizes*)[[sou
         * **genre** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * **sizes** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
 
-    code: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L70)
+    code: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L70)
 
-    genre: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L70)
+    genre: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L70)
 
-    model\_for(*size*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L92)
+    model\_for(*size*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L92)
     :   Return the model name for `size`, falling back to the nearest.
 
         Parameters:
@@ -50,6 +50,6 @@ class scikitplot.cleanprompt.LanguageSpec(*code*, *name*, *genre*, *sizes*)[[sou
         exists. Asking for `lg` on a language that publishes only `sm`
         should get `sm`, not a name that does not resolve.
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L70)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L70)
 
-    sizes: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L70)
+    sizes: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L70)

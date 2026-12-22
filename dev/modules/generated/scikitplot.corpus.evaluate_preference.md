@@ -1,6 +1,6 @@
 # evaluate\_preference
 
-scikitplot.corpus.evaluate\_preference(*dataset*, *answers\_a*, *answers\_b*, *\**, *judges*, *names=('a', 'b')*, *on\_error='record'*, *n\_jobs=1*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_answers.py#L1072)
+scikitplot.corpus.evaluate\_preference(*dataset*, *answers\_a*, *answers\_b*, *\**, *judges*, *names=('a', 'b')*, *on\_error='record'*, *n\_jobs=1*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_answers.py#L1072)
 :   Judge two systems’ answers head to head, in both orders.
 
     Parameters:

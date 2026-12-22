@@ -1,6 +1,6 @@
 # CacheGCResult
 
-class scikitplot.cython.CacheGCResult(*cache\_root=<factory>*, *deleted\_keys=<factory>*, *skipped\_pinned\_keys=<factory>*, *skipped\_missing\_keys=<factory>*, *skipped\_active\_keys=<factory>*, *freed\_bytes=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_result.py#L336)
+class scikitplot.cython.CacheGCResult(*cache\_root=<factory>*, *deleted\_keys=<factory>*, *skipped\_pinned\_keys=<factory>*, *skipped\_missing\_keys=<factory>*, *skipped\_active\_keys=<factory>*, *freed\_bytes=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_result.py#L336)
 :   Result of a cache garbage-collection operation.
 
     Parameters:

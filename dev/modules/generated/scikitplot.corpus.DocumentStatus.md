@@ -1,6 +1,6 @@
 # DocumentStatus
 
-class scikitplot.corpus.DocumentStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L138)
+class scikitplot.corpus.DocumentStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L138)
 :   Lifecycle state of a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") in the corpus pipeline.
 
     Parameters:
@@ -19,15 +19,15 @@ class scikitplot.corpus.DocumentStatus(*\*values*)[[source]](https://github.com/
         **ARCHIVED**
         :   Document retained for audit but excluded from active retrieval.
 
-    ARCHIVED = 'archived'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    ARCHIVED = 'archived'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PENDING = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PENDING = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PROCESSING = 'processing'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PROCESSING = 'processing'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    READY = 'ready'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    READY = 'ready'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

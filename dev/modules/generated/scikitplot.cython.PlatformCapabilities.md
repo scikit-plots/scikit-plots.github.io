@@ -1,6 +1,6 @@
 # PlatformCapabilities
 
-class scikitplot.cython.PlatformCapabilities(*platform*, *is\_browser\_wasm*, *can\_compile\_at\_runtime*, *prebuilt\_only*, *wasm\_package\_suffix*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L212)
+class scikitplot.cython.PlatformCapabilities(*platform*, *is\_browser\_wasm*, *can\_compile\_at\_runtime*, *prebuilt\_only*, *wasm\_package\_suffix*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L212)
 :   Declarative contract describing what the current platform supports.
 
     Runtime Cython compilation requires an out-of-process C/C++ compiler. In a
@@ -50,7 +50,7 @@ class scikitplot.cython.PlatformCapabilities(*platform*, *is\_browser\_wasm*, *c
 
     ```
 
-    can\_compile\_at\_runtime: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    can\_compile\_at\_runtime: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 2
 
     count(*value*, */*)
@@ -61,14 +61,14 @@ class scikitplot.cython.PlatformCapabilities(*platform*, *is\_browser\_wasm*, *c
 
         Raises ValueError if the value is not present.
 
-    is\_browser\_wasm: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    is\_browser\_wasm: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 1
 
-    platform: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    platform: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 0
 
-    prebuilt\_only: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    prebuilt\_only: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 3
 
-    wasm\_package\_suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    wasm\_package\_suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 4

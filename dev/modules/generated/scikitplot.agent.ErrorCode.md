@@ -1,55 +1,55 @@
 # ErrorCode
 
-class scikitplot.agent.ErrorCode(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L37)
+class scikitplot.agent.ErrorCode(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L37)
 :   What went wrong, as a stable code a caller may branch on.
 
-    ANSWER\_REJECTED = 'answer\_rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    ANSWER\_REJECTED = 'answer\_rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The done criterion refused the planner’s answer.
 
-    APPROVAL\_DENIED = 'approval\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    APPROVAL\_DENIED = 'approval\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   An approver refused the action (Approval gate).
 
-    APPROVAL\_STALE = 'approval\_stale'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    APPROVAL\_STALE = 'approval\_stale'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The action changed since it was approved (Approval gate, at resume).
 
-    BUDGET\_EXCEEDED = 'budget\_exceeded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    BUDGET\_EXCEEDED = 'budget\_exceeded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   One more call would pass a limit (Budget gate).
 
-    DONE\_CHECK\_FAILED = 'done\_check\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    DONE\_CHECK\_FAILED = 'done\_check\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The done criterion raised.
 
-    INVALID\_ARGUMENTS = 'invalid\_arguments'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    INVALID\_ARGUMENTS = 'invalid\_arguments'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The arguments do not match the tool’s schema (Validation gate).
 
-    INVALID\_DECISION = 'invalid\_decision'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    INVALID\_DECISION = 'invalid\_decision'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The planner returned something that is not a valid [`Decision`](scikitplot.agent.Decision.html#scikitplot.agent.Decision "scikitplot.agent.Decision").
 
-    LIMIT\_REACHED = 'limit\_reached'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    LIMIT\_REACHED = 'limit\_reached'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   A run limit stopped the run before the next step.
 
-    PERMISSION\_DENIED = 'permission\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    PERMISSION\_DENIED = 'permission\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The policy does not allow the tool or its effect (Permissions gate).
 
-    PLANNER\_FAILED = 'planner\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    PLANNER\_FAILED = 'planner\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The planner raised.
 
-    SCOPE\_DENIED = 'scope\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    SCOPE\_DENIED = 'scope\_denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The tool needs a scope the policy does not grant (Scope gate).
 
-    TOOL\_FAILED = 'tool\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    TOOL\_FAILED = 'tool\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The tool raised.
 
-    TOOL\_INTERRUPTED = 'tool\_interrupted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    TOOL\_INTERRUPTED = 'tool\_interrupted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   A non-idempotent call was in flight when the run stopped; whether it
         took effect is unknown, so it is not repeated.
 
-    TOOL\_RESULT\_NOT\_JSON = 'tool\_result\_not\_json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    TOOL\_RESULT\_NOT\_JSON = 'tool\_result\_not\_json'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The tool returned a value strict JSON cannot hold.
 
-    UNKNOWN\_TOOL = 'unknown\_tool'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    UNKNOWN\_TOOL = 'unknown\_tool'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   The planner named a tool the toolset does not hold (Validation gate).
 
-    USAGE\_NOT\_REPORTED = 'usage\_not\_reported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L)
+    USAGE\_NOT\_REPORTED = 'usage\_not\_reported'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L)
     :   A token limit is set and the planner reported no usage (invariant I7).
 
     capitalize(*/*)

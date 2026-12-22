@@ -1,6 +1,6 @@
 # SQLiteStorage
 
-class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1047)
+class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1047)
 :   SQLite-backed corpus store with FTS5 full-text search.
 
     Uses stdlib `sqlite3` — no external dependencies. Full-text search
@@ -27,7 +27,7 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
 
     ```
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1457)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1457)
     :   Close the database connection; safe to call more than once.
 
         **Notes**
@@ -39,13 +39,13 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
         Return type:
         :   None
 
-    count()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1450)
+    count()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1450)
     :   Return total stored document count via fast SQL COUNT.
 
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1261)
+    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1261)
     :   Retrieve a document by `doc_id`.
 
         Parameters:
@@ -57,7 +57,7 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
         Return type:
         :   [*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") | None
 
-    query(*q*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1370)
+    query(*q*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1370)
     :   Query documents with optional full-text search (FTS5).
 
         Parameters:
@@ -69,7 +69,7 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
         Return type:
         :   [*QueryResult*](scikitplot.corpus.QueryResult.html#scikitplot.corpus.QueryResult "scikitplot.corpus._storage._storage.QueryResult")
 
-    save(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1207)
+    save(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1207)
     :   Persist a single document (upsert by `doc_id`).
 
         Parameters:
@@ -81,7 +81,7 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
         Return type:
         :   None
 
-    save\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1222)
+    save\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1222)
     :   Persist a batch of documents atomically (all-or-nothing).
 
         All rows are serialized and validated before any write; the documents
@@ -99,7 +99,7 @@ class scikitplot.corpus.SQLiteStorage(*db\_path=':memory:'*)[[source]](https://g
         Return type:
         :   None
 
-    search\_text(*text*, *limit=10*, *\**, *collection\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L1279)
+    search\_text(*text*, *limit=10*, *\**, *collection\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L1279)
     :   Rank documents against free text with BM25, best first.
 
         Parameters:

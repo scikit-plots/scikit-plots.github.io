@@ -21,7 +21,7 @@ Parameter 𝑝: The Tweedie family is defined by a parameter 𝑝,
 which controls the distribution’s properties. For different values of 𝑝,
 the distribution can take different forms.
 
-Example of the Tweedie Family [`tweedie`](../../modules/generated/scikitplot.externals._tweedie.tweedie.html#scikitplot.externals._tweedie.tweedie "scikitplot.externals._tweedie.tweedie") or [`tweedie_gen`](../../modules/generated/scikitplot.externals._tweedie.tweedie_gen.html#scikitplot.externals._tweedie.tweedie_gen "scikitplot.externals._tweedie.tweedie_gen") :
+Example of the Tweedie Family [`tweedie`](../../modules/generated/scikitplot.stats.tweedie.html#scikitplot.stats.tweedie "scikitplot.stats.tweedie") or [`tweedie_gen`](../../modules/generated/scikitplot.stats.tweedie_gen.html#scikitplot.stats.tweedie_gen "scikitplot.stats.tweedie_gen") :
 
 * 𝑝=0: Gaussian (Normal) distribution
 * 𝑝=1: Poisson distribution

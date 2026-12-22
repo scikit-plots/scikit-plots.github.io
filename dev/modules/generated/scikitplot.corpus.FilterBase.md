@@ -1,6 +1,6 @@
 # FilterBase
 
-class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L663)
+class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L663)
 :   Abstract base class for corpus document filters.
 
     A filter receives a fully-constructed [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
@@ -40,7 +40,7 @@ class scikitplot.corpus.FilterBase[[source]](https://github.com/scikit-plots/sci
 
     ```
 
-    abstractmethod include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L698)
+    abstractmethod include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L698)
     :   Return `True` if `doc` should be included in the corpus.
 
         Parameters:

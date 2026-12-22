@@ -1,6 +1,6 @@
 # AssessmentSpec
 
-class scikitplot.feature\_selection.AssessmentSpec(*provider*, *params=()*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L384)
+class scikitplot.feature\_selection.AssessmentSpec(*provider*, *params=()*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L384)
 :   Which provider answers one assessment question, with which parameters.
 
     Parameters:
@@ -29,7 +29,7 @@ class scikitplot.feature\_selection.AssessmentSpec(*provider*, *params=()*, *ena
 
     enabled: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    classmethod from\_value(*value*, *\**, *field='assessment'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L440)
+    classmethod from\_value(*value*, *\**, *field='assessment'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L440)
     :   Build a spec from its config form.
 
         Parameters:
@@ -58,9 +58,9 @@ class scikitplot.feature\_selection.AssessmentSpec(*provider*, *params=()*, *ena
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    provider: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L384)
+    provider: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L384)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L471)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L471)
     :   Return the config form.
 
         Return type:

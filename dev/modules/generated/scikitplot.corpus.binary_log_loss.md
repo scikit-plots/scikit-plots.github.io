@@ -1,6 +1,6 @@
 # binary\_log\_loss
 
-scikitplot.corpus.binary\_log\_loss(*y\_true*, *y\_prob*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_calibration.py#L191)
+scikitplot.corpus.binary\_log\_loss(*y\_true*, *y\_prob*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_calibration.py#L191)
 :   Mean negative log-likelihood of binary outcomes under the probabilities.
 
     Parameters:

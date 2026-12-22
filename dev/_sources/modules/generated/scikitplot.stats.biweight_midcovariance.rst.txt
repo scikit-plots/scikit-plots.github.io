@@ -1,0 +1,12 @@
+﻿biweight\_midcovariance
+=======================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: biweight_midcovariance
+
+.. minigallery:: scikitplot.stats.biweight_midcovariance
+   :add-heading: Gallery examples
+   :heading-level: -

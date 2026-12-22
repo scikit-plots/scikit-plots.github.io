@@ -1,6 +1,6 @@
 # BM25Lucene
 
-class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=0.75*, *doc\_ids=None*, *workers=None*, *backend='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1927)
+class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=0.75*, *doc\_ids=None*, *workers=None*, *backend='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1927)
 :   BM25 with a smoothed, always positive idf.
 
     Parameters:
@@ -70,7 +70,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
         Type:
         :   The backend this index scores with
 
-    candidate\_count(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1094)
+    candidate\_count(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1094)
     :   Number of documents that contain at least one query term.
 
         Parameters:
@@ -106,7 +106,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") or None
 
-    get\_batch\_scores(*query*, *doc\_ids*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L837)
+    get\_batch\_scores(*query*, *doc\_ids*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L837)
     :   Score the documents at the row positions `doc_ids` against `query`.
 
         Parameters:
@@ -127,7 +127,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
                 to skip the check, so a bare string was scored one character at a
                 time – the defect the check exists to prevent.
 
-    get\_scores(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L786)
+    get\_scores(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L786)
     :   Score every document in the corpus against `query`.
 
         Parameters:
@@ -149,7 +149,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
         recipe formula, `_term_contribution`, term by term in query
         order, so all three produce the same floating-point values.
 
-    get\_top\_ids(*query*, *n=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1026)
+    get\_top\_ids(*query*, *n=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1026)
     :   Return the `n` best `(doc_id, score)` pairs.
 
         Parameters:
@@ -174,7 +174,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
         while that sequence is in the same order as the corpus the index was
         built from – a precondition nothing can check for you.
 
-    get\_top\_n(*query*, *documents*, *n=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1593)
+    get\_top\_n(*query*, *documents*, *n=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1593)
     :   Return the `n` best entries of `documents`, by row position.
 
         Parameters:
@@ -222,7 +222,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
         Type:
         :   Digest of what produced this index
 
-    classmethod load(*directory*, *\**, *mmap\_mode=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1453)
+    classmethod load(*directory*, *\**, *mmap\_mode=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1453)
     :   Load a published index, or a generation directory directly.
 
         Parameters:
@@ -275,7 +275,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
     property parameters: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
     :   The scoring parameters that belong to this index’s identity.
 
-    prepare()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1004)
+    prepare()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1004)
     :   Build the scoring engine now, and compile the compiled backend if used.
 
         Returns:
@@ -292,7 +292,7 @@ class scikitplot.rank\_bm25.BM25Lucene(*corpus*, *tokenizer=None*, *k1=1.2*, *b=
     property recipe: [Recipe](scikitplot.rank_bm25.Recipe.html#scikitplot.rank_bm25.Recipe "scikitplot.rank_bm25._identity.Recipe")
     :   The named, versioned scoring formula this index used.
 
-    save(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_rank_bm25.py#L1364)
+    save(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_rank_bm25.py#L1364)
     :   Publish this index as a generation behind a pointer.
 
         Parameters:

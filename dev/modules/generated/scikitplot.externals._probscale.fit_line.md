@@ -1,6 +1,6 @@
 # fit\_line
 
-scikitplot.externals.\_probscale.fit\_line(*x*, *y*, *xhat=None*, *fitprobs=None*, *fitlogs=None*, *dist=None*, *estimate\_ci=False*, *niter=10000*, *alpha=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_probscale/viz.py#L455)
+scikitplot.externals.\_probscale.fit\_line(*x*, *y*, *xhat=None*, *fitprobs=None*, *fitlogs=None*, *dist=None*, *estimate\_ci=False*, *niter=10000*, *alpha=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_probscale/viz.py#L455)
 :   Fits a line to x-y data in various forms (linear, log, prob scales).
 
     Parameters:

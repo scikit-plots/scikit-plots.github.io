@@ -1,6 +1,6 @@
 # bayesian\_info\_criterion
 
-scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/info_theory.py#L24)
+scikitplot.cexternals.\_astropy.stats.bayesian\_info\_criterion(*log\_likelihood*, *n\_params*, *n\_samples*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/info_theory.py#L24)
 :   Computes the Bayesian Information Criterion (BIC) given the log of the
     likelihood function evaluated at the estimated (or analytically derived)
     parameters, the number of parameters, and the number of samples.

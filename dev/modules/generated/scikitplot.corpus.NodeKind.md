@@ -1,6 +1,6 @@
 # NodeKind
 
-class scikitplot.corpus.NodeKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L78)
+class scikitplot.corpus.NodeKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L78)
 :   What a graph node represents.
 
     **Notes**
@@ -9,22 +9,22 @@ class scikitplot.corpus.NodeKind(*\*values*)[[source]](https://github.com/scikit
     neither has a producer, and a node kind with no producer is a schema for
     data that cannot be created.
 
-    DOCUMENT = 'document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    DOCUMENT = 'document'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   A `CorpusDocument` with no parent.
 
-    ENTITY = 'entity'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    ENTITY = 'entity'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   Reserved for G1 extraction; no producer exists yet.
 
-    HEADING = 'heading'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    HEADING = 'heading'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   A heading of a source’s outline, from `metadata["heading_path"]`.
 
         One node per source and heading path, so two sections of one source with
         the same titles all the way down share a node.
 
-    SECTION = 'section'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    SECTION = 'section'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   A `CorpusDocument` with `parent_doc_id` set.
 
-    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L)
+    SOURCE = 'source'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L)
     :   the physical origin.
 
         Modelled as a node rather than an implicit property so `same_source` is

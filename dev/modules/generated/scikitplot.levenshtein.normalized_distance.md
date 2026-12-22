@@ -1,6 +1,6 @@
 # normalized\_distance
 
-scikitplot.levenshtein.normalized\_distance(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L462)
+scikitplot.levenshtein.normalized\_distance(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L462)
 :   Return distance normalised to `[0, 1]` by maximum sequence length.
 
     Parameters:

@@ -1,6 +1,6 @@
 # probe\_url\_kind
 
-scikitplot.corpus.probe\_url\_kind(*url*, *\**, *timeout=15*, *skip\_ssrf\_check=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L524)
+scikitplot.corpus.probe\_url\_kind(*url*, *\**, *timeout=15*, *skip\_ssrf\_check=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L524)
 :   Probe a URL with a HEAD request to classify by Content-Type.
 
     Use this when [`classify_url`](scikitplot.corpus.classify_url.html#scikitplot.corpus.classify_url "scikitplot.corpus.classify_url") returns [`URLKind.WEB_PAGE`](scikitplot.corpus.URLKind.html#scikitplot.corpus.URLKind.WEB_PAGE "scikitplot.corpus.URLKind.WEB_PAGE")

@@ -1,6 +1,6 @@
 # build\_package\_from\_code\_result
 
-scikitplot.cython.build\_package\_from\_code\_result(*modules*, *\**, *package\_name*, *profile=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1019)
+scikitplot.cython.build\_package\_from\_code\_result(*modules*, *\**, *package\_name*, *profile=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1019)
 :   Build and import a multi-module extension package from code strings.
 
     Parameters:

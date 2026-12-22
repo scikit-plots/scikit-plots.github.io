@@ -1,6 +1,6 @@
 # MongolianStrategy
 
-class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1281)
+class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1281)
 :   Traditional Mongolian segmentation strategy.
 
     Traditional Mongolian is stored left-to-right and rendered top-to-bottom.
@@ -9,7 +9,7 @@ class scikitplot.corpus.MongolianStrategy[[source]](https://github.com/scikit-pl
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1292)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1292)
     :   Segment Mongolian *span* by whitespace.
 
         Parameters:

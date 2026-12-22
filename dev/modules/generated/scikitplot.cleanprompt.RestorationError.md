@@ -1,6 +1,6 @@
 # RestorationError
 
-exception scikitplot.cleanprompt.RestorationError(*message*, *labels*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L177)
+exception scikitplot.cleanprompt.RestorationError(*message*, *labels*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L177)
 :   A placeholder in the text cannot be restored from the supplied vault.
 
     Parameters:

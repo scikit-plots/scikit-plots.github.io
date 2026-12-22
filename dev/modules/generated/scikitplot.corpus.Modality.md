@@ -1,6 +1,6 @@
 # Modality
 
-class scikitplot.corpus.Modality(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L168)
+class scikitplot.corpus.Modality(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L168)
 :   Primary content modality of a [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument").
 
     **Notes**
@@ -36,19 +36,19 @@ class scikitplot.corpus.Modality(*\*values*)[[source]](https://github.com/scikit
 
     ```
 
-    AUDIO = 'audio'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    AUDIO = 'audio'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Audio waveform — `raw_tensor` shape is `(samples,)` float32.
 
-    IMAGE = 'image'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    IMAGE = 'image'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Raster image tensor — `raw_tensor` shape is `(H, W, C)` uint8.
 
-    MULTIMODAL = 'multimodal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    MULTIMODAL = 'multimodal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Both `text` and `raw_tensor` are present (e.g. image + OCR).
 
-    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    TEXT = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Plain text content — `raw_tensor` is `None`.
 
-    VIDEO = 'video'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    VIDEO = 'video'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Video frame tensor — `raw_tensor` shape is `(T, H, W, C)` uint8.
 
     capitalize(*/*)

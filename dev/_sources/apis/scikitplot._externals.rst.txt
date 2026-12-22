@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _0_externals_ref:
 
 scikitplot._externals
@@ -8,7 +10,6 @@ scikitplot._externals
 .. automodule:: scikitplot._externals
 
 **User guide.** See the :ref:`externals_-index` section for further details.
-
 .. _0_externals_ref-sphinx-extensions:
 
 Sphinx Extensions
@@ -20,7 +21,6 @@ Sphinx Extensions
 
 
 **User guide.** See the :ref:`externals_-sphinx_ext_-index` section for further details.
-
 .. _0_externals_ref-sphinx-ai-extension:
 
 Sphinx AI Extension

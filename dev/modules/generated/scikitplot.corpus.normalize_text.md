@@ -1,6 +1,6 @@
 # normalize\_text
 
-scikitplot.corpus.normalize\_text(*text*, *\**, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_text_normalizer.py#L273)
+scikitplot.corpus.normalize\_text(*text*, *\**, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_text_normalizer.py#L273)
 :   Normalise *text* according to *config*.
 
     Parameters:

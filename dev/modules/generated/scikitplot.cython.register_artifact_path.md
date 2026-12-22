@@ -1,6 +1,6 @@
 # register\_artifact\_path
 
-scikitplot.cython.register\_artifact\_path(*cache\_dir*, *artifact\_path*, *\**, *module\_name*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L858)
+scikitplot.cython.register\_artifact\_path(*cache\_dir*, *artifact\_path*, *\**, *module\_name*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L858)
 :   Register an existing compiled extension artifact into the cache registry.
 
     Parameters:

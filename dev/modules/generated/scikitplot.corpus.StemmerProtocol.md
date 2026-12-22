@@ -1,6 +1,6 @@
 # StemmerProtocol
 
-class scikitplot.corpus.StemmerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L285)
+class scikitplot.corpus.StemmerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L285)
 :   Structural protocol for word stemmers.
 
     **Examples**
@@ -14,7 +14,7 @@ class scikitplot.corpus.StemmerProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
 
     ```
 
-    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L298)
+    stem(*word*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L298)
     :   Return the stem of *word*.
 
         Parameters:

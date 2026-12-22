@@ -1,6 +1,6 @@
 # ModelPlotPy
 
-class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *dataset\_labels=None*, *models=None*, *model\_labels=None*, *ntiles=10*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L167)
+class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *dataset\_labels=None*, *models=None*, *model\_labels=None*, *ntiles=10*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L167)
 :   ModelPlotPy decile analysis.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_da
     :   ValueError
         :   If there is no match with the complete list or the input list again
 
-    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L402)
+    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L402)
     :   Create eval\_t\_tot.
 
         This function builds the pandas dataframe eval\_t\_tot and contains the aggregated output.
@@ -78,12 +78,12 @@ class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_da
         :   ValueError
             :   If there is no match with the complete list or the input list again.
 
-    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L243)
+    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L243)
     :   Get parameters of the model plots object.
 
         Added in version 0.3.9.
 
-    plotting\_scope(*scope='no\_comparison'*, *select\_model\_label=None*, *select\_dataset\_label=None*, *select\_targetclass=None*, *select\_smallest\_targetclass=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L553)
+    plotting\_scope(*scope='no\_comparison'*, *select\_model\_label=None*, *select\_dataset\_label=None*, *select\_targetclass=None*, *select\_smallest\_targetclass=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L553)
     :   Create plot\_input.
 
         This function builds the pandas dataframe plot\_input which is a subset of scores\_and\_ntiles.
@@ -158,7 +158,7 @@ class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_da
         Return type:
         :   [pandas.DataFrame](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L285)
+    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L285)
     :   Create eval\_tot.
 
         This function builds the pandas dataframe eval\_tot that contains for each feature
@@ -202,12 +202,12 @@ class scikitplot.decile.modelplotpy.ModelPlotPy(*feature\_data=None*, *label\_da
         :   ValueError
             :   If there is no match with the complete list or the input list again
 
-    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L271)
+    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L271)
     :   Reset all parameters to default values.
 
         Added in version 0.3.9.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/modelplotpy/_modelplotpy.py#L259)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/modelplotpy/_modelplotpy.py#L259)
     :   Set parameters of the model plots object.
 
         Added in version 0.3.9.

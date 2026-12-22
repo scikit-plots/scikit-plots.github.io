@@ -1,6 +1,6 @@
 # ParagraphChunkerConfig
 
-class scikitplot.corpus.ParagraphChunkerConfig(*min\_length=0*, *max\_length=None*, *overlap=0*, *strip\_whitespace=True*, *include\_offsets=True*, *merge\_short=False*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_paragraph.py#L80)
+class scikitplot.corpus.ParagraphChunkerConfig(*min\_length=0*, *max\_length=None*, *overlap=0*, *strip\_whitespace=True*, *include\_offsets=True*, *merge\_short=False*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_paragraph.py#L80)
 :   Configuration for [`ParagraphChunker`](scikitplot.corpus.ParagraphChunker.html#scikitplot.corpus.ParagraphChunker "scikitplot.corpus.ParagraphChunker").
 
     Parameters:

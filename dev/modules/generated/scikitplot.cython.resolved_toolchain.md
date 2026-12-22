@@ -1,6 +1,6 @@
 # resolved\_toolchain
 
-scikitplot.cython.resolved\_toolchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L373)
+scikitplot.cython.resolved\_toolchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L373)
 :   Return the compiler the build backend actually selects (CYTHON-PORT-001).
 
     Returns:

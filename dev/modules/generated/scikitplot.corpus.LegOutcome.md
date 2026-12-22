@@ -1,6 +1,6 @@
 # LegOutcome
 
-class scikitplot.corpus.LegOutcome(*leg*, *status*, *hit\_count=0*, *generation=None*, *backend=None*, *error=None*, *filter\_capability=None*, *requested\_backend=None*, *fallback\_reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L153)
+class scikitplot.corpus.LegOutcome(*leg*, *status*, *hit\_count=0*, *generation=None*, *backend=None*, *error=None*, *filter\_capability=None*, *requested\_backend=None*, *fallback\_reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L153)
 :   How one evidence path fared.
 
     Parameters:
@@ -70,16 +70,16 @@ class scikitplot.corpus.LegOutcome(*leg*, *status*, *hit\_count=0*, *generation=
 
     hit\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus.LegKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L153)
+    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus.LegKind")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L153)
 
     property ran: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether the leg actually executed.
 
     requested\_backend: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    status: [LegStatus](scikitplot.corpus.LegStatus.html#scikitplot.corpus.LegStatus "scikitplot.corpus.LegStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L153)
+    status: [LegStatus](scikitplot.corpus.LegStatus.html#scikitplot.corpus.LegStatus "scikitplot.corpus.LegStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L153)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L219)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L219)
     :   Return a JSON-compatible mapping.
 
         Return type:

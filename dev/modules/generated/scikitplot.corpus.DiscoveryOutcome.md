@@ -1,6 +1,6 @@
 # DiscoveryOutcome
 
-class scikitplot.corpus.DiscoveryOutcome(*source*, *status*, *count=0*, *reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L81)
+class scikitplot.corpus.DiscoveryOutcome(*source*, *status*, *count=0*, *reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L81)
 :   What happened when one source was asked for its components.
 
     Parameters:
@@ -28,6 +28,6 @@ class scikitplot.corpus.DiscoveryOutcome(*source*, *status*, *count=0*, *reason=
 
     reason: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    source: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L81)
+    source: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L81)
 
-    status: [DiscoveryStatus](scikitplot.corpus.DiscoveryStatus.html#scikitplot.corpus.DiscoveryStatus "scikitplot.corpus._catalog.DiscoveryStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L81)
+    status: [DiscoveryStatus](scikitplot.corpus.DiscoveryStatus.html#scikitplot.corpus.DiscoveryStatus "scikitplot.corpus._catalog.DiscoveryStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L81)

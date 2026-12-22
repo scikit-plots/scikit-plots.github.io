@@ -1,6 +1,6 @@
 # LLMTrainingExporter
 
-class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_prompt='You are a helpful assistant.'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1606)
+class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_prompt='You are a helpful assistant.'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1606)
 :   Export a corpus with embeddings to LLM training formats.
 
     Orchestrates the full journey from
@@ -59,7 +59,7 @@ class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_pro
 
     engine: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    log\_to\_mlflow(*documents*, *\**, *run\_name=None*, *artifact\_dir='corpus\_embeddings'*, *log\_params=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2143)
+    log\_to\_mlflow(*documents*, *\**, *run\_name=None*, *artifact\_dir='corpus\_embeddings'*, *log\_params=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2143)
     :   Log embedding matrix and metadata as MLflow artifacts.
 
         Parameters:
@@ -90,7 +90,7 @@ class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_pro
         Return type:
         :   None
 
-    to\_embedding\_matrix(*documents*, *\**, *include\_metadata=True*, *output\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2010)
+    to\_embedding\_matrix(*documents*, *\**, *include\_metadata=True*, *output\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L2010)
     :   Export embeddings as a `(N, D)` NumPy matrix with metadata.
 
         Parameters:
@@ -130,7 +130,7 @@ class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_pro
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[npt.NDArray, Any]
 
-    to\_huggingface\_training\_dataset(*documents*, *\**, *tokenizer\_name='gpt2'*, *max\_length=512*, *task='clm'*, *text\_field='text'*, *label\_field=None*, *include\_embeddings=False*, *stride=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1843)
+    to\_huggingface\_training\_dataset(*documents*, *\**, *tokenizer\_name='gpt2'*, *max\_length=512*, *task='clm'*, *text\_field='text'*, *label\_field=None*, *include\_embeddings=False*, *stride=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1843)
     :   Build a HuggingFace `datasets.Dataset` for LLM training.
 
         Parameters:
@@ -194,7 +194,7 @@ class scikitplot.corpus.LLMTrainingExporter(*engine=None*, *default\_system\_pro
         Return type:
         :   Any
 
-    to\_openai\_finetuning\_jsonl(*documents*, *output\_path*, *\**, *system\_prompt=None*, *response\_fn=None*, *user\_field='text'*, *include\_embeddings=False*, *skip\_empty=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1714)
+    to\_openai\_finetuning\_jsonl(*documents*, *output\_path*, *\**, *system\_prompt=None*, *response\_fn=None*, *user\_field='text'*, *include\_embeddings=False*, *skip\_empty=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_multimodal_embedding.py#L1714)
     :   Export documents as OpenAI chat fine-tuning JSONL.
 
         Each line is a valid fine-tuning example:

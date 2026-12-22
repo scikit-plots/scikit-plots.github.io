@@ -1,6 +1,6 @@
 # Timer
 
-class scikitplot.utils.\_time.Timer(*message=''*, *\**, *precision=3*, *logging\_level='info'*, *verbose=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_time.py#L20)
+class scikitplot.utils.\_time.Timer(*message=''*, *\**, *precision=3*, *logging\_level='info'*, *verbose=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_time.py#L20)
 :   Lightweight ⏱ timing context manager with [`logger`](scikitplot.logger.html#module-scikitplot.logger "scikitplot.logger") support.
 
     **Examples**

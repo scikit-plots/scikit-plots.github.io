@@ -1,6 +1,6 @@
 # build\_package\_example
 
-scikitplot.cython.build\_package\_example(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L1083)
+scikitplot.cython.build\_package\_example(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L1083)
 :   Build and import a multi-module package example and return loaded modules.
 
     Parameters:

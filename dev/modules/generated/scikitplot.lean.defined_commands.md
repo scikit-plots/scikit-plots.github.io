@@ -1,6 +1,6 @@
 # defined\_commands
 
-scikitplot.lean.defined\_commands(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/lean/_index.py#L254)
+scikitplot.lean.defined\_commands(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/lean/_index.py#L254)
 :   Return the command keywords a Lean file’s text defines, with the line of each.
 
     What [`LeanIndex.from_folder`](scikitplot.lean.LeanIndex.html#scikitplot.lean.LeanIndex.from_folder "scikitplot.lean.LeanIndex.from_folder") learns from every file before it

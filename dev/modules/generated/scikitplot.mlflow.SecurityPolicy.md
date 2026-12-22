@@ -1,6 +1,6 @@
 # SecurityPolicy
 
-class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozenset({'file', 'http', 'https', 'sqlite'})*, *block\_cloud\_metadata\_hosts=True*, *allow\_spawn\_server=True*, *allow\_dev\_mode=False*, *allow\_disable\_security\_middleware=False*, *allow\_cors\_wildcard=False*, *blocked\_env\_key\_prefixes=frozenset({'LD\_'})*, *max\_env\_value\_length=65536*, *max\_env\_pairs=256*, *block\_path\_traversal=True*, *block\_shell\_metacharacters\_in\_args=True*, *block\_header\_injection=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L173)
+class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozenset({'file', 'http', 'https', 'sqlite'})*, *block\_cloud\_metadata\_hosts=True*, *allow\_spawn\_server=True*, *allow\_dev\_mode=False*, *allow\_disable\_security\_middleware=False*, *allow\_cors\_wildcard=False*, *blocked\_env\_key\_prefixes=frozenset({'LD\_'})*, *max\_env\_value\_length=65536*, *max\_env\_pairs=256*, *block\_path\_traversal=True*, *block\_shell\_metacharacters\_in\_args=True*, *block\_header\_injection=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L173)
 :   Declarative security policy for [`scikitplot.mlflow`](../../apis/scikitplot.mlflow.html#module-scikitplot.mlflow "scikitplot.mlflow") operations.
 
     Parameters:
@@ -106,7 +106,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
 
     max\_env\_value\_length: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 65536
 
-    validate\_cli\_arg\_value(*value*, *\**, *context='cli arg'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L572)
+    validate\_cli\_arg\_value(*value*, *\**, *context='cli arg'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L572)
     :   Validate a CLI argument value against shell metacharacter injection.
 
         Parameters:
@@ -132,7 +132,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         Return type:
         :   None
 
-    validate\_env\_item(*key*, *value*, *\**, *context='extra\_env'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L454)
+    validate\_env\_item(*key*, *value*, *\**, *context='extra\_env'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L454)
     :   Validate a single environment variable key-value pair.
 
         Parameters:
@@ -161,7 +161,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         Return type:
         :   None
 
-    validate\_env\_mapping(*env*, *\**, *context='extra\_env'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L503)
+    validate\_env\_mapping(*env*, *\**, *context='extra\_env'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L503)
     :   Validate an entire environment variable mapping.
 
         Parameters:
@@ -186,7 +186,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         Return type:
         :   None
 
-    validate\_path(*path*, *\**, *context='path'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L538)
+    validate\_path(*path*, *\**, *context='path'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L538)
     :   Validate a filesystem path against path traversal.
 
         Parameters:
@@ -210,7 +210,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         Return type:
         :   None
 
-    validate\_server\_config(*cfg*, *\**, *context='server config'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L329)
+    validate\_server\_config(*cfg*, *\**, *context='server config'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L329)
     :   Validate a [`ServerConfig`](scikitplot.mlflow.ServerConfig.html#scikitplot.mlflow.ServerConfig "scikitplot.mlflow.ServerConfig") under this policy.
 
         Parameters:
@@ -240,7 +240,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         `cors_allowed_origins`, `allowed_hosts`, `x_frame_options`,
         `gunicorn_opts`, `uvicorn_opts`, `waitress_opts`, `extra_args`.
 
-    validate\_session\_config(*cfg*, *\**, *context='session config'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L408)
+    validate\_session\_config(*cfg*, *\**, *context='session config'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L408)
     :   Validate a [`SessionConfig`](scikitplot.mlflow.SessionConfig.html#scikitplot.mlflow.SessionConfig "scikitplot.mlflow.SessionConfig") under this policy.
 
         Parameters:
@@ -269,7 +269,7 @@ class scikitplot.mlflow.SecurityPolicy(*allowed\_tracking\_uri\_schemes=frozense
         Validated fields: `tracking_uri`, `registry_uri`, `env_file`,
         `extra_env`.
 
-    validate\_tracking\_uri(*uri*, *\**, *context='tracking\_uri'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L267)
+    validate\_tracking\_uri(*uri*, *\**, *context='tracking\_uri'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L267)
     :   Validate a tracking or registry URI under this policy.
 
         Parameters:

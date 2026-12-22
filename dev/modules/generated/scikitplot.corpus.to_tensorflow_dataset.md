@@ -1,6 +1,6 @@
 # to\_tensorflow\_dataset
 
-scikitplot.corpus.to\_tensorflow\_dataset(*documents*, *\**, *text\_feature=True*, *raw\_tensor\_feature=False*, *embedding\_feature=False*, *label\_field=None*, *label\_map=None*, *batch\_size=32*, *shuffle=False*, *shuffle\_seed=None*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L893)
+scikitplot.corpus.to\_tensorflow\_dataset(*documents*, *\**, *text\_feature=True*, *raw\_tensor\_feature=False*, *embedding\_feature=False*, *label\_field=None*, *label\_map=None*, *batch\_size=32*, *shuffle=False*, *shuffle\_seed=None*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L893)
 :   Convert documents to a `tf.data.Dataset`.
 
     Parameters:

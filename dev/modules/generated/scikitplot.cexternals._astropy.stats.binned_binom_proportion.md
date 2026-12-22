@@ -1,6 +1,6 @@
 # binned\_binom\_proportion
 
-scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(*x*, *success*, *bins=10*, *range=None*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L304)
+scikitplot.cexternals.\_astropy.stats.binned\_binom\_proportion(*x*, *success*, *bins=10*, *range=None*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L304)
 :   Binomial proportion and confidence interval in bins of a continuous
     variable `x`.
 

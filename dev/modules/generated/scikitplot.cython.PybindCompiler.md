@@ -1,6 +1,6 @@
 # PybindCompiler
 
-class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L965)
+class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L965)
 :   Built-in custom compiler: pybind11-only projects.
 
     This compiler wraps the standard Cython+setuptools pipeline but
@@ -38,7 +38,7 @@ class scikitplot.cython.PybindCompiler[[source]](https://github.com/scikit-plots
 
     ```
 
-    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1012)
+    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L1012)
     :   Compile a pybind11 C++ extension from source text.
 
         Parameters:

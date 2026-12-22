@@ -1,6 +1,6 @@
 # make\_kbins\_discretizer
 
-scikitplot.feature\_selection.make\_kbins\_discretizer(*schema*, *columns=None*, *\**, *encode='ordinal'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L338)
+scikitplot.feature\_selection.make\_kbins\_discretizer(*schema*, *columns=None*, *\**, *encode='ordinal'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L338)
 :   Build a `KBinsDiscretizer` with the recommended per-feature bin counts.
 
     Parameters:

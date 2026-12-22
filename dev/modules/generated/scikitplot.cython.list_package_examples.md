@@ -1,6 +1,6 @@
 # list\_package\_examples
 
-scikitplot.cython.list\_package\_examples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L909)
+scikitplot.cython.list\_package\_examples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L909)
 :   List available multi-module package examples.
 
     Returns:

@@ -1,18 +1,18 @@
 # LegKind
 
-class scikitplot.corpus.LegKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L136)
+class scikitplot.corpus.LegKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L136)
 :   Which evidence path a leg represents.
 
-    DENSE = 'dense'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    DENSE = 'dense'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Vector similarity over embeddings.
 
-    GRAPH = 'graph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    GRAPH = 'graph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Relationship traversal.
 
-    LEXICAL = 'lexical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    LEXICAL = 'lexical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Keyword / BM25 matching.
 
-    METADATA = 'metadata'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    METADATA = 'metadata'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Attribute filtering.
 
     capitalize(*/*)

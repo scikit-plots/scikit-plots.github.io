@@ -1,19 +1,19 @@
 # AssessmentState
 
-class scikitplot.feature\_selection.AssessmentState(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L50)
+class scikitplot.feature\_selection.AssessmentState(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L50)
 :   Outcome of one assessment of one feature.
 
     `UNKNOWN` means the evidence was insufficient (too few finite values,
     unhashable cells); `NOT_APPLICABLE` means the question has no meaning for
     the feature (skewness of a string column). Neither is `FALSE`.
 
-    FALSE = 'false'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    FALSE = 'false'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    NOT\_APPLICABLE = 'not\_applicable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    NOT\_APPLICABLE = 'not\_applicable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    TRUE = 'true'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    TRUE = 'true'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

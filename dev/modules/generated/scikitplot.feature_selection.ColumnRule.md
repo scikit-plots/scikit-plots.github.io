@@ -1,6 +1,6 @@
 # ColumnRule
 
-class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L255)
+class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L255)
 :   Select columns by exact name and/or shell-style pattern.
 
     Parameters:
@@ -40,7 +40,7 @@ class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[sou
 
     columns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    classmethod from\_value(*value*, *\**, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L296)
+    classmethod from\_value(*value*, *\**, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L296)
     :   Build a rule from its config form: a string, a list, a mapping or a rule.
 
         Parameters:
@@ -73,7 +73,7 @@ class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[sou
 
     patterns: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    resolve(*names*, *\**, *on\_missing='raise'*, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L334)
+    resolve(*names*, *\**, *on\_missing='raise'*, *field='rule'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L334)
     :   Return the names this rule selects, in the order of `names`.
 
         Parameters:
@@ -102,7 +102,7 @@ class scikitplot.feature\_selection.ColumnRule(*columns=()*, *patterns=()*)[[sou
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L374)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L374)
     :   Return the config form `{"columns": [...], "patterns": [...]}`.
 
         Return type:

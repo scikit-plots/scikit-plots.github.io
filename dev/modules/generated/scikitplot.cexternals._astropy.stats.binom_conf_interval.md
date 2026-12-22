@@ -1,6 +1,6 @@
 # binom\_conf\_interval
 
-scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(*k*, *n*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L70)
+scikitplot.cexternals.\_astropy.stats.binom\_conf\_interval(*k*, *n*, *confidence\_level=0.68269*, *interval='wilson'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L70)
 :   Binomial proportion confidence interval given k successes,
     n trials.
 

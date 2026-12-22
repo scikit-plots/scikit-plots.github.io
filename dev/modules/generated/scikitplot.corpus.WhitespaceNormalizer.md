@@ -1,6 +1,6 @@
 # WhitespaceNormalizer
 
-class scikitplot.corpus.WhitespaceNormalizer(*collapse\_newlines=False*, *strip=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L314)
+class scikitplot.corpus.WhitespaceNormalizer(*collapse\_newlines=False*, *strip=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L314)
 :   Collapse runs of whitespace and optionally strip leading/trailing space.
 
     Parameters:
@@ -28,7 +28,7 @@ class scikitplot.corpus.WhitespaceNormalizer(*collapse\_newlines=False*, *strip=
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L226)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L226)
     :   Apply [`normalize_text`](scikitplot.corpus.normalize_text.html#scikitplot.corpus.normalize_text "scikitplot.corpus.normalize_text") to the document.
 
         Parameters:
@@ -46,7 +46,7 @@ class scikitplot.corpus.WhitespaceNormalizer(*collapse\_newlines=False*, *strip=
         Return type:
         :   [CorpusDocument](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument")
 
-    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L345)
+    normalize\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L345)
     :   Collapse whitespace in the text.
 
         Parameters:

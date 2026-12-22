@@ -1,6 +1,6 @@
 # ScriptSegmenter
 
-class scikitplot.corpus.ScriptSegmenter(*\**, *min\_span\_chars=1*, *inherit\_direction=True*, *unknown\_script\_warning=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1649)
+class scikitplot.corpus.ScriptSegmenter(*\**, *min\_span\_chars=1*, *inherit\_direction=True*, *unknown\_script\_warning=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1649)
 :   Segment NFC-normalised text into contiguous Unicode script spans.
 
     Uses `regex` Unicode Script property matching (`\p{Script=X}`)
@@ -68,7 +68,7 @@ class scikitplot.corpus.ScriptSegmenter(*\**, *min\_span\_chars=1*, *inherit\_di
 
     SCRIPT\_PROPERTY\_MAP: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]] = {'Arabic': 'arabic', 'Armenian': 'armenian', 'Common': '\_common', 'Coptic': 'egyptian', 'Cyrillic': 'cyrillic', 'Devanagari': 'devanagari', 'Egyptian\_Hieroglyphs': 'egyptian\_hieroglyphs', 'Ethiopic': 'ethiopic', 'Georgian': 'georgian', 'Greek': 'greek', 'Han': 'han', 'Hangul': 'hangul', 'Hebrew': 'hebrew', 'Hiragana': 'hiragana', 'Inherited': '\_inherited', 'Kannada': 'south\_asian', 'Katakana': 'katakana', 'Khmer': 'khmer', 'Lao': 'southeast\_asian', 'Latin': 'latin', 'Malayalam': 'south\_asian', 'Mongolian': 'mongolian', 'Myanmar': 'myanmar', 'Sinhala': 'south\_asian', 'Tamil': 'south\_asian', 'Telugu': 'south\_asian', 'Thai': 'thai', 'Tibetan': 'tibetan'}
 
-    segment(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1841)
+    segment(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1841)
     :   Segment *text* into contiguous [`ScriptSpan`](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus.ScriptSpan") objects.
 
         Parameters:

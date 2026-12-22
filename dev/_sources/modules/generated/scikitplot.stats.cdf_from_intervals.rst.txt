@@ -1,0 +1,12 @@
+﻿cdf\_from\_intervals
+====================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: cdf_from_intervals
+
+.. minigallery:: scikitplot.stats.cdf_from_intervals
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -1,6 +1,6 @@
 # register\_corpus\_readers
 
-scikitplot.cleanprompt.register\_corpus\_readers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_corpus.py#L357)
+scikitplot.cleanprompt.register\_corpus\_readers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_corpus.py#L357)
 :   Let corpus read `.docx`, `.xlsx` and `.pptx` with cleanprompt’s reader.
 
     Returns:

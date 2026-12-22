@@ -1,6 +1,6 @@
 # wants\_json
 
-scikitplot.\_ipymagic.wants\_json(*argv*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L201)
+scikitplot.\_ipymagic.wants\_json(*argv*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_bridge.py#L201)
 :   Return whether `argv` asks for JSON output (`--format json`).
 
     Parameters:

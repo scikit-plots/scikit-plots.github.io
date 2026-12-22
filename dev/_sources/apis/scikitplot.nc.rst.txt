@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _nc_ref:
 
 scikitplot.nc
@@ -8,7 +10,6 @@ scikitplot.nc
 .. automodule:: scikitplot.nc
 
 **User guide.** See the :ref:`nc-index` section for further details.
-
 .. _nc_ref-numcpp-library-header:
 
 NumCpp Library Header
@@ -20,7 +21,6 @@ NumCpp Library Header
   :template: base.rst
     
   get_include
-
 .. _nc_ref-linear-algebra-functions:
 
 Linear Algebra Functions

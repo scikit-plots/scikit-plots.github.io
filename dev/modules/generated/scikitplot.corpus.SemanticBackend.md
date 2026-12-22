@@ -1,6 +1,6 @@
 # SemanticBackend
 
-class scikitplot.corpus.SemanticBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L94)
+class scikitplot.corpus.SemanticBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L94)
 :   Semantic chunking backend selector.
 
     Attributes:
@@ -16,11 +16,11 @@ class scikitplot.corpus.SemanticBackend(*\*values*)[[source]](https://github.com
         :   MORPHOLOGICAL first, then EMBEDDING boundary refinement.
             Default — provides linguistic grounding + RAG quality.
 
-    EMBEDDING = 'embedding'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L)
+    EMBEDDING = 'embedding'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L)
 
-    HYBRID = 'hybrid'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L)
+    HYBRID = 'hybrid'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L)
 
-    MORPHOLOGICAL = 'morphological'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_semantic.py#L)
+    MORPHOLOGICAL = 'morphological'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_semantic.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

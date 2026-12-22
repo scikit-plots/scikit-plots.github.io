@@ -1,6 +1,6 @@
 # resolve\_download\_artifacts
 
-scikitplot.mlflow.resolve\_download\_artifacts(*mlflow\_module*, *\**, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_compat.py#L255)
+scikitplot.mlflow.resolve\_download\_artifacts(*mlflow\_module*, *\**, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_compat.py#L255)
 :   Resolve a canonical artifact download function across MLflow versions.
 
     Parameters:

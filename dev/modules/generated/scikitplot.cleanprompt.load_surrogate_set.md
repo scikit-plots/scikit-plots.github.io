@@ -1,6 +1,6 @@
 # load\_surrogate\_set
 
-scikitplot.cleanprompt.load\_surrogate\_set(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L724)
+scikitplot.cleanprompt.load\_surrogate\_set(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L724)
 :   Read and validate a surrogate set from a `.yaml`, `.yml` or `.json` file.
 
     Parameters:

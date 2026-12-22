@@ -1,6 +1,6 @@
 # runtime\_fingerprint
 
-scikitplot.cython.runtime\_fingerprint(*\**, *cython\_version*, *numpy\_version*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L420)
+scikitplot.cython.runtime\_fingerprint(*\**, *cython\_version*, *numpy\_version*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L420)
 :   Compute a runtime fingerprint for caching correctness.
 
     The fingerprint includes the interpreter, platform, and library versions

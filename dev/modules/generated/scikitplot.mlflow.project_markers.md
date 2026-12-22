@@ -1,6 +1,6 @@
 # project\_markers
 
-scikitplot.mlflow.project\_markers(*markers*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L261)
+scikitplot.mlflow.project\_markers(*markers*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L261)
 :   Temporarily override module default markers for a block.
 
     Parameters:

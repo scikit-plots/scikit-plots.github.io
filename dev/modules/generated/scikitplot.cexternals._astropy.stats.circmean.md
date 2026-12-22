@@ -1,6 +1,6 @@
 # circmean
 
-scikitplot.cexternals.\_astropy.stats.circmean(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L90)
+scikitplot.cexternals.\_astropy.stats.circmean(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L90)
 :   Computes the circular mean angle of an array of circular data.
 
     Parameters:

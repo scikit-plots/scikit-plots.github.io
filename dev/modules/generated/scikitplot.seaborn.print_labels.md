@@ -1,6 +1,6 @@
 # print\_labels
 
-scikitplot.seaborn.print\_labels(*as\_json=True*, *indent=2*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/seaborn/_decile.py#L302)
+scikitplot.seaborn.print\_labels(*as\_json=True*, *indent=2*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/seaborn/_decile.py#L302)
 :   Pretty-print the legend of decile table column names.
 
     ```

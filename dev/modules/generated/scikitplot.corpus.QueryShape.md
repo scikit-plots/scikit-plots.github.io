@@ -1,21 +1,21 @@
 # QueryShape
 
-class scikitplot.corpus.QueryShape(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L70)
+class scikitplot.corpus.QueryShape(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L70)
 :   The built-in shapes of [`DEFAULT_ROUTING_POLICY`](scikitplot.corpus.DEFAULT_ROUTING_POLICY.html#scikitplot.corpus.DEFAULT_ROUTING_POLICY "scikitplot.corpus.DEFAULT_ROUTING_POLICY").
 
-    AGGREGATION = 'aggregation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L)
+    AGGREGATION = 'aggregation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L)
     :   The answer counts, sums, averages or lists everything of a kind.
 
-    HIERARCHY = 'hierarchy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L)
+    HIERARCHY = 'hierarchy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L)
     :   The answer depends on what contains what.
 
-    MULTI\_HOP = 'multi\_hop'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L)
+    MULTI\_HOP = 'multi\_hop'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L)
     :   The answer joins facts across documents or entities.
 
-    NEGATION = 'negation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L)
+    NEGATION = 'negation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L)
     :   The answer excludes something.
 
-    TEMPORAL = 'temporal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L)
+    TEMPORAL = 'temporal'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L)
     :   The answer depends on a date, a period or an order in time.
 
     capitalize(*/*)

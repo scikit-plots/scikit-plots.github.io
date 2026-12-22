@@ -1,6 +1,6 @@
 # histogram
 
-scikitplot.cexternals.\_astropy.stats.histogram(*a*, *bins=10*, *range=None*, *weights=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L114)
+scikitplot.cexternals.\_astropy.stats.histogram(*a*, *bins=10*, *range=None*, *weights=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L114)
 :   Enhanced histogram function, providing adaptive binnings.
 
     This is a histogram function that enables the use of more sophisticated

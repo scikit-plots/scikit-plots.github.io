@@ -1,6 +1,6 @@
 # unload\_ipython\_extension
 
-scikitplot.\_ipymagic.unload\_ipython\_extension(*ipython*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/__init__.py#L125)
+scikitplot.\_ipymagic.unload\_ipython\_extension(*ipython*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/__init__.py#L125)
 :   Remove the magics, stop snakeviz servers, delete temporary profiles.
 
     Parameters:

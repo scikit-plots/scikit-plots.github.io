@@ -1,6 +1,6 @@
 # get\_data\_home
 
-scikitplot.datasets.get\_data\_home(*data\_home=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/datasets/_load_dataset.py#L55)
+scikitplot.datasets.get\_data\_home(*data\_home=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/datasets/_load_dataset.py#L55)
 :   Return a path to the cache directory for example datasets.
 
     This directory is used by [`load_dataset`](scikitplot.datasets.load_dataset.html#scikitplot.datasets.load_dataset "scikitplot.datasets.load_dataset").

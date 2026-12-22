@@ -1,6 +1,6 @@
 # to\_torch\_dataloader
 
-scikitplot.corpus.to\_torch\_dataloader(*documents*, *\**, *text\_feature=True*, *raw\_tensor\_feature=False*, *embedding\_feature=False*, *label\_field=None*, *label\_map=None*, *batch\_size=32*, *shuffle=False*, *num\_workers=0*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L1058)
+scikitplot.corpus.to\_torch\_dataloader(*documents*, *\**, *text\_feature=True*, *raw\_tensor\_feature=False*, *embedding\_feature=False*, *label\_field=None*, *label\_map=None*, *batch\_size=32*, *shuffle=False*, *num\_workers=0*, *dtype\_map=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L1058)
 :   Convert documents to a `torch.utils.data.DataLoader`.
 
     Parameters:

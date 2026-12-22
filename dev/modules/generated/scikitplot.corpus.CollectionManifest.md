@@ -1,6 +1,6 @@
 # CollectionManifest
 
-class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *author=None*, *source\_date=None*, *language=None*, *description=''*, *source\_type=None*, *file\_provenance=<factory>*, *tags=<factory>*, *expected\_file\_count=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L50)
+class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *author=None*, *source\_date=None*, *language=None*, *description=''*, *source\_type=None*, *file\_provenance=<factory>*, *tags=<factory>*, *expected\_file\_count=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L50)
 :   Descriptor for a named corpus collection.
 
     A `CollectionManifest` holds corpus-level provenance metadata
@@ -81,7 +81,7 @@ class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *auth
 
     author: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    check\_completeness(*actual\_file\_count*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L201)
+    check\_completeness(*actual\_file\_count*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L201)
     :   Return `True` if the actual file count matches `expected_file_count`.
 
         Parameters:
@@ -98,17 +98,17 @@ class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *auth
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    collection\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L50)
+    collection\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L50)
 
     description: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
     expected\_file\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    file\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L50)
+    file\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L50)
 
     language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    provenance\_for\_file(*filename*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L168)
+    provenance\_for\_file(*filename*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L168)
     :   Return merged provenance for a specific file.
 
         Starts with collection-level defaults, then applies per-file
@@ -147,11 +147,11 @@ class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *auth
 
     source\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    tags: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L50)
+    tags: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L50)
 
     title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L145)
+    to\_provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L145)
     :   Return a provenance dict suitable for
         `create`.
 
@@ -164,7 +164,7 @@ class scikitplot.corpus.CollectionManifest(*collection\_id*, *title=None*, *auth
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L124)
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L124)
     :   Assert that all invariants hold.
 
         Raises:

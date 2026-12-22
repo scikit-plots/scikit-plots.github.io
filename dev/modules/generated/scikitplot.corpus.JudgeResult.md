@@ -1,6 +1,6 @@
 # JudgeResult
 
-class scikitplot.corpus.JudgeResult(*metric*, *score*, *verdict=None*, *completions=()*, *error=None*, *undefined=None*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L459)
+class scikitplot.corpus.JudgeResult(*metric*, *score*, *verdict=None*, *completions=()*, *error=None*, *undefined=None*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L459)
 :   One judged score.
 
     Parameters:
@@ -39,11 +39,11 @@ class scikitplot.corpus.JudgeResult(*metric*, *score*, *verdict=None*, *completi
 
     completions: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)") = ()
 
-    details: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L459)
+    details: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L459)
 
     error: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L515)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L515)
     :   Rebuild from [`to_dict`](#scikitplot.corpus.JudgeResult.to_dict "scikitplot.corpus.JudgeResult.to_dict") output (`None` score is `NaN`).
 
         Parameters:
@@ -55,14 +55,14 @@ class scikitplot.corpus.JudgeResult(*metric*, *score*, *verdict=None*, *completi
     property input\_tokens: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Prompt tokens over [`completions`](#scikitplot.corpus.JudgeResult.completions "scikitplot.corpus.JudgeResult.completions") (`None` if any is unreported).
 
-    metric: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L459)
+    metric: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L459)
 
     property output\_tokens: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Output tokens over [`completions`](#scikitplot.corpus.JudgeResult.completions "scikitplot.corpus.JudgeResult.completions") (`None` if any is unreported).
 
-    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L459)
+    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L459)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_judge.py#L503)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_judge.py#L503)
     :   Return a JSON-compatible mapping.
 
         Return type:

@@ -1,6 +1,6 @@
 # BuilderFactories
 
-class scikitplot.corpus.BuilderFactories(*reader\_factory=None*, *chunker\_factory=None*, *filter\_factory=None*, *downloader\_factory=None*, *normalizer\_factory=None*, *enricher\_factory=None*, *embedding\_engine\_factory=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1344)
+class scikitplot.corpus.BuilderFactories(*reader\_factory=None*, *chunker\_factory=None*, *filter\_factory=None*, *downloader\_factory=None*, *normalizer\_factory=None*, *enricher\_factory=None*, *embedding\_engine\_factory=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1344)
 :   Component factory callables for [`FactoryCorpusBuilder`](scikitplot.corpus.FactoryCorpusBuilder.html#scikitplot.corpus.FactoryCorpusBuilder "scikitplot.corpus.FactoryCorpusBuilder").
 
     Each factory replaces the corresponding lazy-creation method in

@@ -1,6 +1,6 @@
 # load\_policy
 
-scikitplot.feature\_selection.load\_policy(*source*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L1074)
+scikitplot.feature\_selection.load\_policy(*source*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L1074)
 :   Load a [`FeaturePolicy`](scikitplot.feature_selection.FeaturePolicy.html#scikitplot.feature_selection.FeaturePolicy "scikitplot.feature_selection.FeaturePolicy") from a file, a mapping or a policy.
 
     Parameters:

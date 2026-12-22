@@ -1,6 +1,6 @@
 # load\_custom
 
-scikitplot.cleanprompt.load\_custom(*paths*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_custom.py#L141)
+scikitplot.cleanprompt.load\_custom(*paths*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_custom.py#L141)
 :   Load user definitions from one or more files into a catalog of their own.
 
     Parameters:

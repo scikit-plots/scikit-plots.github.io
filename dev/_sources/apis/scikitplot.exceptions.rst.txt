@@ -1,12 +1,13 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _exceptions_ref:
 
 scikitplot.exceptions
 =====================
 
 .. automodule:: scikitplot.exceptions
-
 .. _exceptions_ref-errors:
 
 Errors
@@ -26,7 +27,6 @@ Errors
   ScikitplotTraceDataException  
   ScikitplotTraceDataCorrupted  
   ScikitplotTraceDataNotFound
-
 .. _exceptions_ref-numerical-errors:
 
 Numerical errors
@@ -40,7 +40,6 @@ Numerical errors
   AxisError  
   DTypePromotionError  
   TooHardError
-
 .. _exceptions_ref-warnings:
 
 Warnings

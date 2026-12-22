@@ -1,6 +1,6 @@
 # AssessmentProvider
 
-class scikitplot.feature\_selection.AssessmentProvider(*name*, *func*, *defaults=()*, *version='1'*, *description=''*, *validate=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L330)
+class scikitplot.feature\_selection.AssessmentProvider(*name*, *func*, *defaults=()*, *version='1'*, *description=''*, *validate=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L330)
 :   A named, versioned function that answers one kind of question.
 
     Parameters:
@@ -36,11 +36,11 @@ class scikitplot.feature\_selection.AssessmentProvider(*name*, *func*, *defaults
 
     description: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    func: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [AssessmentOutcome](scikitplot.feature_selection.AssessmentOutcome.html#scikitplot.feature_selection.AssessmentOutcome "scikitplot.feature_selection._assessments.AssessmentOutcome")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L330)
+    func: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [AssessmentOutcome](scikitplot.feature_selection.AssessmentOutcome.html#scikitplot.feature_selection.AssessmentOutcome "scikitplot.feature_selection._assessments.AssessmentOutcome")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L330)
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L330)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L330)
 
-    resolve\_params(*given*, *\**, *field*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L360)
+    resolve\_params(*given*, *\**, *field*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L360)
     :   Merge `given` over the defaults, checking names and types.
 
         Parameters:

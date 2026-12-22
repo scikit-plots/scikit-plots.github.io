@@ -1,6 +1,6 @@
 # check\_runtime\_supported
 
-scikitplot.cython.check\_runtime\_supported(*\**, *allow\_free\_threaded=False*, *allow\_subinterpreter=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L489)
+scikitplot.cython.check\_runtime\_supported(*\**, *allow\_free\_threaded=False*, *allow\_subinterpreter=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L489)
 :   Fail fast on an unsupported runtime configuration (CYTHON-ABI-001).
 
     Safe default: raise [`UnsupportedRuntimeError`](scikitplot.cython.UnsupportedRuntimeError.html#scikitplot.cython.UnsupportedRuntimeError "scikitplot.cython.UnsupportedRuntimeError") on a free-threaded

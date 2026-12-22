@@ -1,21 +1,21 @@
 # RunStatus
 
-class scikitplot.agent.RunStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L57)
+class scikitplot.agent.RunStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L57)
 :   Where a run is.
 
-    AWAITING\_APPROVAL = 'awaiting\_approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    AWAITING\_APPROVAL = 'awaiting\_approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   Paused before an action that needs approval (a human checkpoint).
 
-    COMPLETED = 'completed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    COMPLETED = 'completed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The planner finished and the done criterion accepted the answer.
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The planner or the done criterion failed; `error` says how.
 
-    RUNNING = 'running'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    RUNNING = 'running'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   Steps remain; `run` or `resume` continues it.
 
-    STOPPED = 'stopped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    STOPPED = 'stopped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   A limit stopped the run; `stop_reason` names it.
 
     capitalize(*/*)

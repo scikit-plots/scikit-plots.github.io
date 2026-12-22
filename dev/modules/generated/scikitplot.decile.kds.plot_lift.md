@@ -1,6 +1,6 @@
 # plot\_lift
 
-scikitplot.decile.kds.plot\_lift(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Lift Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L344)
+scikitplot.decile.kds.plot\_lift(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='Lift Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/kds/_kds.py#L344)
 :   Generate the Decile based cumulative Lift Plot from labels and probabilities.
 
     The lift curve is used to determine the effectiveness of a

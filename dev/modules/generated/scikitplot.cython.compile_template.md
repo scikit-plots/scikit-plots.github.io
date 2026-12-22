@@ -1,6 +1,6 @@
 # compile\_template
 
-scikitplot.cython.compile\_template(*template\_id*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L781)
+scikitplot.cython.compile\_template(*template\_id*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L781)
 :   Compile and import a Cython template and return the loaded module.
 
     Parameters:

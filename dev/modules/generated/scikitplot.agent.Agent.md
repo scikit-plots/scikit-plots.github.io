@@ -1,6 +1,6 @@
 # Agent
 
-class scikitplot.agent.Agent(*tools*, *planner*, *\**, *policy=None*, *limits=None*, *approver=None*, *done=None*, *audit=None*, *store=None*, *clock=None*, *now=None*, *artifacts=None*, *offload\_results\_over=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_loop.py#L82)
+class scikitplot.agent.Agent(*tools*, *planner*, *\**, *policy=None*, *limits=None*, *approver=None*, *done=None*, *audit=None*, *store=None*, *clock=None*, *now=None*, *artifacts=None*, *offload\_results\_over=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_loop.py#L82)
 :   Run a goal with a planner and tools, within a policy and limits.
 
     Parameters:
@@ -86,7 +86,7 @@ class scikitplot.agent.Agent(*tools*, *planner*, *\**, *policy=None*, *limits=No
 
     ```
 
-    resume(*state*, *\**, *approvals=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_loop.py#L251)
+    resume(*state*, *\**, *approvals=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_loop.py#L251)
     :   Continue a paused or interrupted run.
 
         Parameters:
@@ -131,7 +131,7 @@ class scikitplot.agent.Agent(*tools*, *planner*, *\**, *policy=None*, *limits=No
         state it returns replaces the one given, even when a paused run stays
         paused: resume that one next.
 
-    run(*goal*, *\**, *run\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_loop.py#L204)
+    run(*goal*, *\**, *run\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_loop.py#L204)
     :   Start a run toward `goal` and drive it until it ends or pauses.
 
         Parameters:

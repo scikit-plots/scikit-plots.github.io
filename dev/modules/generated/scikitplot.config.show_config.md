@@ -1,6 +1,6 @@
 # show\_config
 
-scikitplot.config.show\_config(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/config/__config__.py#L189)
+scikitplot.config.show\_config(*mode='stdout'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/config/__config__.py#L189)
 :   Show libraries and system information on which SciPy was built
     and is being used
 

@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _stats_ref:
 
 scikitplot.stats
@@ -8,7 +10,6 @@ scikitplot.stats
 .. automodule:: scikitplot.stats
 
 **User guide.** See the :ref:`stats-index` section for further details.
-
 .. _stats_ref-astrostatistics--bayesian-blocks-for-time-series-analysis:
 
 Astrostatistics: Bayesian Blocks for Time Series Analysis
@@ -26,7 +27,6 @@ Astrostatistics: Bayesian Blocks for Time Series Analysis
   PointMeasures  
   RegularEvents  
   bayesian_blocks
-
 .. _stats_ref-astrostatistics-tools:
 
 Astrostatistics Tools
@@ -34,7 +34,7 @@ Astrostatistics Tools
 
 .. automodule:: scikitplot.cexternals._astropy.stats.funcs
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -60,7 +60,6 @@ Astrostatistics Tools
   median_absolute_deviation  
   poisson_conf_interval  
   signal_to_noise_oir_ccd
-
 .. _stats_ref-astrostatistics--selecting-the-bin-width-of-histograms:
 
 Astrostatistics: Selecting the bin width of histograms
@@ -76,7 +75,6 @@ Astrostatistics: Selecting the bin width of histograms
   histogram  
   knuth_bin_width  
   scott_bin_width
-
 .. _stats_ref-astrostatistics--model-selection:
 
 Astrostatistics: Model Selection
@@ -84,7 +82,7 @@ Astrostatistics: Model Selection
 
 .. automodule:: scikitplot.cexternals._astropy.stats.info_theory
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -98,7 +96,6 @@ Astrostatistics: Model Selection
   akaike_info_criterion_lsq  
   bayesian_info_criterion  
   bayesian_info_criterion_lsq
-
 .. _stats_ref-astrostatistics--robust-biweight-estimators:
 
 Astrostatistics: Robust Biweight Estimators
@@ -106,7 +103,7 @@ Astrostatistics: Robust Biweight Estimators
 
 .. automodule:: scikitplot.cexternals._astropy.stats.biweight
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -121,7 +118,6 @@ Astrostatistics: Robust Biweight Estimators
   biweight_midcovariance  
   biweight_midvariance  
   biweight_scale
-
 .. _stats_ref-astrostatistics--sigma-clipping:
 
 Astrostatistics: Sigma Clipping
@@ -129,7 +125,7 @@ Astrostatistics: Sigma Clipping
 
 .. automodule:: scikitplot.cexternals._astropy.stats.sigma_clipping
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -143,7 +139,6 @@ Astrostatistics: Sigma Clipping
   SigmaClippedStats  
   sigma_clip  
   sigma_clipped_stats
-
 .. _stats_ref-astrostatistics--circular-statistics:
 
 Astrostatistics: Circular Statistics
@@ -151,7 +146,7 @@ Astrostatistics: Circular Statistics
 
 .. automodule:: scikitplot.cexternals._astropy.stats.circstats
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -169,7 +164,6 @@ Astrostatistics: Circular Statistics
   rayleightest  
   vonmisesmle  
   vtest
-
 .. _stats_ref-astrostatistics--jackknife-resampling:
 
 Astrostatistics: Jackknife Resampling
@@ -177,7 +171,7 @@ Astrostatistics: Jackknife Resampling
 
 .. automodule:: scikitplot.cexternals._astropy.stats.jackknife
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -189,7 +183,6 @@ Astrostatistics: Jackknife Resampling
     
   jackknife_resampling  
   jackknife_stats
-
 .. _stats_ref-astrostatistics--spatial-statistics:
 
 Astrostatistics: Spatial Statistics
@@ -197,7 +190,7 @@ Astrostatistics: Spatial Statistics
 
 .. automodule:: scikitplot.cexternals._astropy.stats.spatial
 
-.. currentmodule:: scikitplot.cexternals._astropy.stats
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`astrostatistics-index` section for further details.
@@ -208,7 +201,6 @@ Astrostatistics: Spatial Statistics
   :template: base.rst
     
   RipleysKEstimator
-
 .. _stats_ref-discrete-distributions-tools:
 
 Discrete Distributions Tools
@@ -216,7 +208,7 @@ Discrete Distributions Tools
 
 .. automodule:: scikitplot.externals._tweedie._tweedie_dist
 
-.. currentmodule:: scikitplot.externals._tweedie
+.. currentmodule:: scikitplot.stats
 
 
 **User guide.** See the :ref:`tweedie-dist-index` section for further details.

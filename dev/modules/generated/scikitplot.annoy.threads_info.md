@@ -1,6 +1,6 @@
 # threads\_info
 
-scikitplot.annoy.threads\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_threads.py#L277)
+scikitplot.annoy.threads\_info()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_threads.py#L277)
 :   Describe what decides the number of threads in this process.
 
     Returns:

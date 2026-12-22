@@ -1,6 +1,6 @@
 # load\_project\_config\_yaml
 
-scikitplot.mlflow.load\_project\_config\_yaml(*path*, *\**, *profile='local'*, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L809)
+scikitplot.mlflow.load\_project\_config\_yaml(*path*, *\**, *profile='local'*, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L809)
 :   Load project MLflow config from a YAML file.
 
     Parameters:

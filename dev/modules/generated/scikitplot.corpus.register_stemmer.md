@@ -1,6 +1,6 @@
 # register\_stemmer
 
-scikitplot.corpus.register\_stemmer(*name*, *stemmer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L862)
+scikitplot.corpus.register\_stemmer(*name*, *stemmer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L862)
 :   Register a named [`StemmerProtocol`](scikitplot.corpus.StemmerProtocol.html#scikitplot.corpus.StemmerProtocol "scikitplot.corpus.StemmerProtocol") implementation.
 
     Parameters:

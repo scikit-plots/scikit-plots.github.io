@@ -1,6 +1,6 @@
 # StructureChunkerConfig
 
-class scikitplot.corpus.StructureChunkerConfig(*markup='markdown'*, *chunk\_size=1000*, *include\_heading=True*, *separators=('\n\n', '\n', '. ', ' ', '')*, *min\_length=1*, *front\_matter=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_structure.py#L520)
+class scikitplot.corpus.StructureChunkerConfig(*markup='markdown'*, *chunk\_size=1000*, *include\_heading=True*, *separators=('\n\n', '\n', '. ', ' ', '')*, *min\_length=1*, *front\_matter=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_structure.py#L520)
 :   Configuration for [`StructureChunker`](scikitplot.corpus.StructureChunker.html#scikitplot.corpus.StructureChunker "scikitplot.corpus.StructureChunker").
 
     Parameters:

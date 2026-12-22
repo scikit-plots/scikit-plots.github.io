@@ -1,6 +1,6 @@
 # poisson\_conf\_interval
 
-scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(*n*, *interval='root-n'*, *sigma=1.0*, *background=0.0*, *confidence\_level=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L514)
+scikitplot.cexternals.\_astropy.stats.poisson\_conf\_interval(*n*, *interval='root-n'*, *sigma=1.0*, *background=0.0*, *confidence\_level=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L514)
 :   Poisson parameter confidence interval given observed counts.
 
     Parameters:

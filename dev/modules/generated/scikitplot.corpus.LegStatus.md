@@ -1,6 +1,6 @@
 # LegStatus
 
-class scikitplot.corpus.LegStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L107)
+class scikitplot.corpus.LegStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L107)
 :   Outcome of one evidence path.
 
     **Notes**
@@ -11,19 +11,19 @@ class scikitplot.corpus.LegStatus(*\*values*)[[source]](https://github.com/sciki
     not run must. Without the distinction, either every non-hybrid search would
     report `DEGRADED`, or F-R09-01 would stay invisible.
 
-    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The leg ran at reduced capability.
 
-    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The leg ran fully and contributed no hits.
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The leg was requested but could not run.
 
-    SKIPPED = 'skipped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    SKIPPED = 'skipped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The leg was not requested by this query.
 
-    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The leg ran and contributed hits.
 
     capitalize(*/*)

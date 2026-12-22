@@ -1,6 +1,6 @@
 # describe\_engines
 
-scikitplot.cleanprompt.describe\_engines(*language='en'*, *mode='auto'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L791)
+scikitplot.cleanprompt.describe\_engines(*language='en'*, *mode='auto'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L791)
 :   Report every engine’s readiness, and what `mode` would select.
 
     Parameters:

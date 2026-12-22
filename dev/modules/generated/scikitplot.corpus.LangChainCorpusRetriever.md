@@ -1,6 +1,6 @@
 # LangChainCorpusRetriever
 
-class scikitplot.corpus.LangChainCorpusRetriever(*index*, *embedding\_fn=None*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L519)
+class scikitplot.corpus.LangChainCorpusRetriever(*index*, *embedding\_fn=None*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L519)
 :   LangChain-compatible retriever backed by `RetrievalIndex`.
 
     Parameters:
@@ -39,7 +39,7 @@ class scikitplot.corpus.LangChainCorpusRetriever(*index*, *embedding\_fn=None*, 
     `langchain_core` is installed, otherwise it provides a
     compatible `get_relevant_documents` method.
 
-    get\_relevant\_documents(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L576)
+    get\_relevant\_documents(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L576)
     :   Retrieve documents relevant to *query*.
 
         Parameters:
@@ -56,7 +56,7 @@ class scikitplot.corpus.LangChainCorpusRetriever(*index*, *embedding\_fn=None*, 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    invoke(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L576)
+    invoke(*query*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L576)
     :   Retrieve documents relevant to *query*.
 
         Parameters:

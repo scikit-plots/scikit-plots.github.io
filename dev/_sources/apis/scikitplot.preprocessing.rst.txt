@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _preprocessing_ref:
 
 scikitplot.preprocessing
@@ -8,7 +10,6 @@ scikitplot.preprocessing
 .. automodule:: scikitplot.preprocessing
 
 **User guide.** See the :ref:`preprocessing-index` section for further details.
-
 .. _preprocessing_ref-extended-sklearn-feature-preprocessing:
 
 Extended sklearn feature preprocessing.

@@ -1,6 +1,6 @@
 # FunctionSentenceSplitter
 
-class scikitplot.corpus.FunctionSentenceSplitter(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L436)
+class scikitplot.corpus.FunctionSentenceSplitter(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L436)
 :   Wrap any `Callable[[str], list[str]]` as a [`SentenceSplitterProtocol`](scikitplot.corpus.SentenceSplitterProtocol.html#scikitplot.corpus.SentenceSplitterProtocol "scikitplot.corpus.SentenceSplitterProtocol").
 
     Parameters:
@@ -23,7 +23,7 @@ class scikitplot.corpus.FunctionSentenceSplitter(*fn*, *name='custom'*)[[source]
 
     ```
 
-    split(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L466)
+    split(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L466)
     :   Split *text* into sentences.
 
         Parameters:

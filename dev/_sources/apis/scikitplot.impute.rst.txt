@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _impute_ref:
 
 scikitplot.impute
@@ -8,7 +10,6 @@ scikitplot.impute
 .. automodule:: scikitplot.impute
 
 **User guide.** See the :ref:`impute-index` section for further details.
-
 .. _impute_ref-approximate-k-nearest-neighbours--knn--imputation:
 
 Approximate K-nearest-neighbours (KNN) imputation.
@@ -34,7 +35,6 @@ Approximate K-nearest-neighbours (KNN) imputation.
   :template: base.rst
     
   _ann.ANNImputer
-
 .. _impute_ref-re-exported-scikit-learn-imputers:
 
 Re-exported scikit-learn imputers.

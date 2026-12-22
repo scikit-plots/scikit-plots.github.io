@@ -1,6 +1,6 @@
 # TibetanStrategy
 
-class scikitplot.corpus.TibetanStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1227)
+class scikitplot.corpus.TibetanStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1227)
 :   Tibetan segmentation strategy.
 
     Word boundary: tsek `·` (U+0F0B Tibetan Mark Intersyllabic Tsheg).
@@ -9,7 +9,7 @@ class scikitplot.corpus.TibetanStrategy[[source]](https://github.com/scikit-plot
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1241)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1241)
     :   Segment Tibetan *span* by tsek (word) or shad (sentence).
 
         Parameters:

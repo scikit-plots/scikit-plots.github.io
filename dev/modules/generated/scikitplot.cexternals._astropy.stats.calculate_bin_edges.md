@@ -1,6 +1,6 @@
 # calculate\_bin\_edges
 
-scikitplot.cexternals.\_astropy.stats.calculate\_bin\_edges(*a*, *bins=10*, *range=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L31)
+scikitplot.cexternals.\_astropy.stats.calculate\_bin\_edges(*a*, *bins=10*, *range=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L31)
 :   Calculate histogram bin edges like `numpy.histogram_bin_edges`.
 
     Parameters:

@@ -1,15 +1,15 @@
 # StopwordSource
 
-class scikitplot.corpus.StopwordSource(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L280)
+class scikitplot.corpus.StopwordSource(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L280)
 :   Stopword list source.
 
-    BUILTIN = 'builtin'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    BUILTIN = 'builtin'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    NONE = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
-    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L)
+    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

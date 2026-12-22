@@ -1,6 +1,6 @@
 # Edge
 
-class scikitplot.agent.Edge(*source*, *target*, *when=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L377)
+class scikitplot.agent.Edge(*source*, *target*, *when=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L377)
 :   A transition from `source` to `target`, taken when `when` is true.
 
     Parameters:
@@ -16,8 +16,8 @@ class scikitplot.agent.Edge(*source*, *target*, *when=None*)[[source]](https://g
         * **target** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * **when** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[**...**]**,* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
 
-    source: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L377)
+    source: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L377)
 
-    target: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L377)
+    target: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L377)
 
     when: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

@@ -1,0 +1,12 @@
+﻿circmoment
+==========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: circmoment
+
+.. minigallery:: scikitplot.stats.circmoment
+   :add-heading: Gallery examples
+   :heading-level: -

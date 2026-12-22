@@ -1,6 +1,6 @@
 # Step
 
-class scikitplot.agent.Step(*index*, *decision*, *outcome*, *gates=()*, *result=None*, *error=None*, *key=None*, *seconds=0.0*, *result\_ref=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L566)
+class scikitplot.agent.Step(*index*, *decision*, *outcome*, *gates=()*, *result=None*, *error=None*, *key=None*, *seconds=0.0*, *result\_ref=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L566)
 :   One completed step: a decision and what came of it.
 
     Parameters:
@@ -44,11 +44,11 @@ class scikitplot.agent.Step(*index*, *decision*, *outcome*, *gates=()*, *result=
         * **seconds** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * **result\_ref** ([*Mapping*](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]* *|* *None*)
 
-    decision: [Decision](scikitplot.agent.Decision.html#scikitplot.agent.Decision "scikitplot.agent._state.Decision")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L566)
+    decision: [Decision](scikitplot.agent.Decision.html#scikitplot.agent.Decision "scikitplot.agent._state.Decision")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L566)
 
     error: [AgentError](scikitplot.agent.AgentError.html#scikitplot.agent.AgentError "scikitplot.agent._errors.AgentError") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L670)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L670)
     :   Rebuild a step written by [`to_dict`](#scikitplot.agent.Step.to_dict "scikitplot.agent.Step.to_dict").
 
         Parameters:
@@ -59,11 +59,11 @@ class scikitplot.agent.Step(*index*, *decision*, *outcome*, *gates=()*, *result=
 
     gates: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], ...] = ()
 
-    index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L566)
+    index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L566)
 
     key: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    outcome: [StepOutcome](scikitplot.agent.StepOutcome.html#scikitplot.agent.StepOutcome "scikitplot.agent._state.StepOutcome")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L566)
+    outcome: [StepOutcome](scikitplot.agent.StepOutcome.html#scikitplot.agent.StepOutcome "scikitplot.agent._state.StepOutcome")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L566)
 
     result: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
@@ -71,7 +71,7 @@ class scikitplot.agent.Step(*index*, *decision*, *outcome*, *gates=()*, *result=
 
     seconds: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.0
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L653)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L653)
     :   Return a JSON-compatible mapping.
 
         Return type:

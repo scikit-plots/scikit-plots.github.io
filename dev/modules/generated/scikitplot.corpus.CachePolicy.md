@@ -1,6 +1,6 @@
 # CachePolicy
 
-class scikitplot.corpus.CachePolicy(*unpinned='bypass'*, *revision\_resolver=None*, *max\_entries=None*, *max\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L148)
+class scikitplot.corpus.CachePolicy(*unpinned='bypass'*, *revision\_resolver=None*, *max\_entries=None*, *max\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L148)
 :   How [`EmbeddingEngine`](scikitplot.corpus.EmbeddingEngine.html#scikitplot.corpus.EmbeddingEngine "scikitplot.corpus.EmbeddingEngine") uses its disk cache.
 
     Parameters:

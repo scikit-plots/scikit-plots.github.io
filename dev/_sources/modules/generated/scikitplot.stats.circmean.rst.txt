@@ -1,0 +1,12 @@
+﻿circmean
+========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: circmean
+
+.. minigallery:: scikitplot.stats.circmean
+   :add-heading: Gallery examples
+   :heading-level: -

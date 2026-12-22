@@ -1,6 +1,6 @@
 # YouTubeReader
 
-class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *preferred\_language=None*, *include\_auto\_generated=True*, *merge\_short\_cues=True*, *min\_cue\_chars=20*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L537)
+class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *preferred\_language=None*, *include\_auto\_generated=True*, *merge\_short\_cues=True*, *min\_cue\_chars=20*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L537)
 :   Extract the transcript of a YouTube video using `youtube-transcript-api`.
 
     Tries to retrieve manually-created captions first (preferred — often
@@ -132,13 +132,13 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
         :   None
 
-    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -360,7 +360,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L537)
+    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L537)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.YouTubeReader.custom_extractor "scikitplot.corpus.YouTubeReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -375,7 +375,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
     default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -384,7 +384,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
     property file\_name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   Return the URL as the effective file name.
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L537)
+    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L537)
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
@@ -409,7 +409,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
         [`default_filter`](#scikitplot.corpus.YouTubeReader.default_filter "scikitplot.corpus.YouTubeReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -533,7 +533,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -638,7 +638,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -684,7 +684,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L703)
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L703)
     :   Fetch the YouTube transcript and yield one chunk per cue.
 
         Yields:
@@ -735,7 +735,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
     include\_auto\_generated: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
     :   Accept auto-generated captions as fallback.
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L537)
+    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L537)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -783,7 +783,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
     preferred\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   ISO 639-1 language code for the preferred transcript track.
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L537)
+    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L537)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -808,7 +808,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -828,7 +828,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -848,7 +848,7 @@ class scikitplot.corpus.YouTubeReader(*input\_path*, *chunker=None*, *filter\_=N
 
         ```
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_web.py#L660)
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_web.py#L660)
     :   Validate that the source URI is a recognisable YouTube URL.
 
         Raises:

@@ -1,6 +1,6 @@
 # biweight\_scale
 
-scikitplot.cexternals.\_astropy.stats.biweight\_scale(*data*, *c=9.0*, *M=None*, *axis=None*, *modify\_sample\_size=False*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L188)
+scikitplot.cexternals.\_astropy.stats.biweight\_scale(*data*, *c=9.0*, *M=None*, *axis=None*, *modify\_sample\_size=False*, *\**, *ignore\_nan=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/biweight.py#L188)
 :   Compute the biweight scale.
 
     The biweight scale is a robust statistic for determining the

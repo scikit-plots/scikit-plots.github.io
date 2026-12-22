@@ -1,6 +1,6 @@
 # get\_mlflow\_server\_cli\_caps
 
-scikitplot.mlflow.get\_mlflow\_server\_cli\_caps()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_cli_caps.py#L130)
+scikitplot.mlflow.get\_mlflow\_server\_cli\_caps()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_cli_caps.py#L130)
 :   Get supported `mlflow server` flags for the installed MLflow version.
 
     Returns:

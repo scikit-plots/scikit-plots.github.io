@@ -1,6 +1,6 @@
 # full\_stack\_prereqs
 
-scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L585)
+scikitplot.cython.full\_stack\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L585)
 :   Check prerequisites full stack setuptools, Cython, pybind11, and NumPy.
 
     Validates setuptools, Cython, pybind11, and NumPy — the full set

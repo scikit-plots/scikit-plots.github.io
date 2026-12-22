@@ -1,6 +1,6 @@
 # exact\_match\_score
 
-scikitplot.corpus.exact\_match\_score(*y\_true*, *y\_pred*, *\**, *normalize='squad'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L280)
+scikitplot.corpus.exact\_match\_score(*y\_true*, *y\_pred*, *\**, *normalize='squad'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L280)
 :   Fraction of predicted answers equal to a reference after normalisation.
 
     Parameters:

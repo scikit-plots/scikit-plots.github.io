@@ -1,6 +1,6 @@
 # SearchService
 
-class scikitplot.mcp.SearchService(*retriever*, *\**, *max\_concurrency=4*, *acquire\_timeout\_seconds=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_server.py#L144)
+class scikitplot.mcp.SearchService(*retriever*, *\**, *max\_concurrency=4*, *acquire\_timeout\_seconds=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_server.py#L144)
 :   Wire adapter: bounded, validated search returning pydantic tool models.
 
     Parameters:
@@ -35,7 +35,7 @@ class scikitplot.mcp.SearchService(*retriever*, *\**, *max\_concurrency=4*, *acq
     Retrieval tier) should use [`SearchCoordinator`](scikitplot.mcp.SearchCoordinator.html#scikitplot.mcp.SearchCoordinator "scikitplot.mcp.SearchCoordinator")
     directly and avoid the `[mcp]` extra entirely.
 
-    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_server.py#L187)
+    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_server.py#L187)
     :   Search and return the validated wire model.
 
         Parameters:

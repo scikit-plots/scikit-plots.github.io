@@ -1,6 +1,6 @@
 # load\_project\_config
 
-scikitplot.mlflow.load\_project\_config(*path*, *\**, *profile='local'*, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L858)
+scikitplot.mlflow.load\_project\_config(*path*, *\**, *profile='local'*, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L858)
 :   Load project MLflow config from TOML or YAML based on file extension.
 
     Parameters:

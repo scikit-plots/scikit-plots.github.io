@@ -1,6 +1,6 @@
 # freedman\_bin\_width
 
-scikitplot.cexternals.\_astropy.stats.freedman\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L241)
+scikitplot.cexternals.\_astropy.stats.freedman\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L241)
 :   Return the optimal histogram bin width using the Freedman-Diaconis rule.
 
     The Freedman-Diaconis rule is a normal reference rule like Scott’s

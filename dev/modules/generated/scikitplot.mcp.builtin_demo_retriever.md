@@ -1,6 +1,6 @@
 # builtin\_demo\_retriever
 
-scikitplot.mcp.builtin\_demo\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_demo.py#L317)
+scikitplot.mcp.builtin\_demo\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_demo.py#L317)
 :   Return a tiny corpus that explains the sample’s own mechanism.
 
     Return type:

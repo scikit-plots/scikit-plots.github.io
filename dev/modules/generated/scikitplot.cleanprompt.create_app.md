@@ -1,6 +1,6 @@
 # create\_app
 
-scikitplot.cleanprompt.create\_app(*policy=None*, *secret\_key=None*, *ephemeral\_secret\_key=False*, *store=None*, *enable\_ner=False*, *ner\_model=None*, *ner\_engine='auto'*, *language='en'*, *model\_size='sm'*, *hide\_terms=()*, *word\_boundary=False*, *session\_cookie\_secure=False*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_app.py#L241)
+scikitplot.cleanprompt.create\_app(*policy=None*, *secret\_key=None*, *ephemeral\_secret\_key=False*, *store=None*, *enable\_ner=False*, *ner\_model=None*, *ner\_engine='auto'*, *language='en'*, *model\_size='sm'*, *hide\_terms=()*, *word\_boundary=False*, *session\_cookie\_secure=False*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_app.py#L241)
 :   Build the Flask application.
 
     Parameters:

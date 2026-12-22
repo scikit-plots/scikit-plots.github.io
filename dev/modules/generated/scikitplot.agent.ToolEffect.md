@@ -1,18 +1,18 @@
 # ToolEffect
 
-class scikitplot.agent.ToolEffect(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L39)
+class scikitplot.agent.ToolEffect(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L39)
 :   The kind of effect a tool has, which the policy permits or not.
 
-    EXTERNAL = 'external'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L)
+    EXTERNAL = 'external'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L)
     :   the network, a message, a payment.
 
         Type:
         :   Reaches outside the process
 
-    READ = 'read'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L)
+    READ = 'read'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L)
     :   Reads only; the world is the same after the call.
 
-    WRITE = 'write'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L)
+    WRITE = 'write'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L)
     :   Changes state the caller owns (a file, a store, an index).
 
     capitalize(*/*)

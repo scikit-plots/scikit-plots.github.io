@@ -1,6 +1,6 @@
 # AnyDownloader
 
-class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *youtube\_mode='transcript'*, *youtube\_language='en'*, *youtube\_include\_auto=True*, *github\_token=None*, *headers=None*, *max\_retries=3*, *retry\_backoff=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L91)
+class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *youtube\_mode='transcript'*, *youtube\_language='en'*, *youtube\_include\_auto=True*, *github\_token=None*, *headers=None*, *max\_retries=3*, *retry\_backoff=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L91)
 :   Auto-dispatching downloader with multi-URL and per-parameter list support.
 
     Accepts one URL **or** a list of URLs. All parameters support
@@ -137,7 +137,7 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
 
     block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L489)
+    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L489)
     :   Remove the temporary directory owned by this instance, if any.
 
         Safe to call multiple times. If `output_path` was supplied at
@@ -146,7 +146,7 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
         Return type:
         :   None
 
-    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L480)
+    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L480)
     :   Download one URL or all URLs and return the result(s).
 
         Returns:
@@ -161,7 +161,7 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
         Batch downloads are sequential. For parallel execution, call
         `download_single` per URL in your own thread/process pool.
 
-    download\_all()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L500)
+    download\_all()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L500)
     :   Download all URLs and always return `list[DownloadResult]`.
 
         Normalises the return type so callers never need to branch on
@@ -181,7 +181,7 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
 
         ```
 
-    classmethod from\_policy(*input\_url*, *policy='secure'*, */*, *\*\*overrides*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L200)
+    classmethod from\_policy(*input\_url*, *policy='secure'*, */*, *\*\*overrides*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L200)
     :   Construct with a [`DownloadPolicy`](scikitplot.corpus.DownloadPolicy.html#scikitplot.corpus.DownloadPolicy "scikitplot.corpus.DownloadPolicy") plus explicit overrides.
 
         Credentials, headers, destination paths and service-specific options are
@@ -192,7 +192,7 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
 
     headers: [object](https://docs.python.org/3/builtins/functions.html#object "(in Python v3.15)") = None
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L91)
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L91)
 
     max\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 104857600
 
@@ -202,14 +202,14 @@ class scikitplot.corpus.AnyDownloader(*input\_url*, *output\_path=None*, *timeou
 
     output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L406)
+    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L406)
     :   Return side-effect-free dispatch plan(s) matching [`download`](#scikitplot.corpus.AnyDownloader.download "scikitplot.corpus.AnyDownloader.download").
 
         This is a string/classification preflight only. It intentionally does
         not perform SSRF DNS resolution or content-type probing because those
         operations can touch external state.
 
-    plan\_all()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_downloader.py#L417)
+    plan\_all()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_downloader.py#L417)
     :   Return one [`DownloadPlan`](scikitplot.corpus.DownloadPlan.html#scikitplot.corpus.DownloadPlan "scikitplot.corpus.DownloadPlan") per input URL, always as a list.
 
         Return type:

@@ -1,6 +1,6 @@
 # provenance\_from\_filename
 
-scikitplot.corpus.provenance\_from\_filename(*filename*, *source\_type=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metadata/_metadata.py#L506)
+scikitplot.corpus.provenance\_from\_filename(*filename*, *source\_type=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metadata/_metadata.py#L506)
 :   Extract provenance metadata from a source filename using heuristics.
 
     Designed for corpora organised by the Project Gutenberg naming

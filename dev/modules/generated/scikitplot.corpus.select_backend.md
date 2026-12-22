@@ -1,6 +1,6 @@
 # select\_backend
 
-scikitplot.corpus.select\_backend(*name='auto'*, *\**, *index\_kwargs=None*, *annoy\_metric='angular'*, *annoy\_n\_trees=10*, *annoy\_search\_k=-1*, *annoy\_impl='auto'*, *annoy\_dtype=None*, *annoy\_index\_dtype=None*, *allow\_fallback=True*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L1004)
+scikitplot.corpus.select\_backend(*name='auto'*, *\**, *index\_kwargs=None*, *annoy\_metric='angular'*, *annoy\_n\_trees=10*, *annoy\_search\_k=-1*, *annoy\_impl='auto'*, *annoy\_dtype=None*, *annoy\_index\_dtype=None*, *allow\_fallback=True*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L1004)
 :   Construct an ANN backend by name.
 
     Parameters:

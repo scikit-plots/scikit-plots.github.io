@@ -1,6 +1,6 @@
 # PDFReader
 
-class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=268435456*, *max\_text\_chars\_per\_byte=50*, *on\_text\_limit='refuse'*, *password=''*, *max\_file\_bytes=2147483648*, *prefer\_backend=None*, *pdfminer\_kwargs=None*, *pdfminer\_ties='stable'*, *pdfminer\_rotated='words'*, *ocr='off'*, *coverage\_min\_chars=10*, *coverage\_warn\_share=0.8*, *ocr\_min\_chars=1*, *ocr\_max\_pages=64*, *ocr\_engine='tesseract'*, *ocr\_lang=None*, *ocr\_dpi=300*, *pypdfium2\_kwargs=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
+class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=268435456*, *max\_text\_chars\_per\_byte=50*, *on\_text\_limit='refuse'*, *password=''*, *max\_file\_bytes=2147483648*, *prefer\_backend=None*, *pdfminer\_kwargs=None*, *pdfminer\_ties='stable'*, *pdfminer\_rotated='words'*, *ocr='off'*, *coverage\_min\_chars=10*, *coverage\_warn\_share=0.8*, *ocr\_min\_chars=1*, *ocr\_max\_pages=64*, *ocr\_engine='tesseract'*, *ocr\_lang=None*, *ocr\_dpi=300*, *pypdfium2\_kwargs=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1228)
 :   PDF document reader with pdfminer.six → pypdf cascade.
 
     Yields one raw chunk per PDF page. Pages that produce no extractable
@@ -256,7 +256,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
     :   Chunker to apply to each raw text block. `None` means each raw chunk
         is used as-is (one CorpusDocument per raw chunk).
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
@@ -275,7 +275,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
         `reader.coverage` holds the counts ([`ReadCoverage`](scikitplot.corpus.ReadCoverage.html#scikitplot.corpus.ReadCoverage "scikitplot.corpus.ReadCoverage")).
         Default: `0.8`.
 
-    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -497,7 +497,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
+    custom\_extractor\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -512,7 +512,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
     default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -539,7 +539,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
+    file\_type: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Single file extension this reader handles (lowercase, including leading
         dot). E.g. `".txt"`, `".xml"`, `".zip"`.
 
@@ -564,7 +564,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
         [`default_filter`](#scikitplot.corpus.PDFReader.default_filter "scikitplot.corpus.PDFReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -688,7 +688,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -793,7 +793,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -839,7 +839,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1675)
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1675)
     :   Yield one raw chunk dict per PDF page.
 
         When `prefer_backend="custom"` and [`custom_extractor`](#scikitplot.corpus.PDFReader.custom_extractor "scikitplot.corpus.PDFReader.custom_extractor") is
@@ -892,7 +892,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
         Return type:
         :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], None, None]
 
-    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
+    input\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -992,7 +992,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
     :   Keyword arguments for pypdfium2’s `PdfPage.render`, used for OCR;
         `scale` is set from [`ocr_dpi`](#scikitplot.corpus.PDFReader.ocr_dpi "scikitplot.corpus.PDFReader.ocr_dpi"). Default: `None`.
 
-    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_pdf.py#L1228)
+    source\_provenance: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_pdf.py#L1228)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -1017,7 +1017,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -1037,7 +1037,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -1057,7 +1057,7 @@ class scikitplot.corpus.PDFReader(*input\_path*, *chunker=None*, *filter\_=None*
 
         ```
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1417)
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1417)
     :   Assert that the input file exists and is readable.
 
         Raises:

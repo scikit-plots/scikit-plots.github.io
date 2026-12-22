@@ -1,6 +1,6 @@
 # profile\_code
 
-scikitplot.\_ipymagic.profile\_code(*code*, *namespace*, *local\_namespace=None*, *\**, *sort='cumulative'*, *limit=25*, *stats\_file=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_profiling.py#L128)
+scikitplot.\_ipymagic.profile\_code(*code*, *namespace*, *local\_namespace=None*, *\**, *sort='cumulative'*, *limit=25*, *stats\_file=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_profiling.py#L128)
 :   Run `code` under `cProfile` and summarise the profile.
 
     Parameters:

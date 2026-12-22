@@ -1,6 +1,6 @@
 # resolve\_engine
 
-scikitplot.cleanprompt.resolve\_engine(*mode='auto'*, *language='en'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L712)
+scikitplot.cleanprompt.resolve\_engine(*mode='auto'*, *language='en'*, *model=None*, *size='sm'*, *check\_assets=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L712)
 :   Resolve an engine mode into the engines that will actually run.
 
     Parameters:

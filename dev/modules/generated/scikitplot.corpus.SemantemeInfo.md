@@ -1,6 +1,6 @@
 # SemantemeInfo
 
-class scikitplot.corpus.SemantemeInfo(*surface*, *script=None*, *direction=None*, *morphemes=None*, *lemma=None*, *pos\_tag=None*, *stem=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_stopword=None*, *language\_hint=None*, *determinative=None*, *raw\_surface=None*, *embedding=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1190)
+class scikitplot.corpus.SemantemeInfo(*surface*, *script=None*, *direction=None*, *morphemes=None*, *lemma=None*, *pos\_tag=None*, *stem=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_stopword=None*, *language\_hint=None*, *determinative=None*, *raw\_surface=None*, *embedding=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1190)
 :   Rich semantic unit descriptor attached to each multilang chunk.
 
     A *semanteme* is the smallest unit of meaning in a language. Depending
@@ -117,9 +117,9 @@ class scikitplot.corpus.SemantemeInfo(*surface*, *script=None*, *direction=None*
 
     stem: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    surface: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1190)
+    surface: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1190)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1270)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1270)
     :   Serialise to a JSON-safe dict for `chunk.metadata` storage.
 
         Returns:
@@ -130,7 +130,7 @@ class scikitplot.corpus.SemantemeInfo(*surface*, *script=None*, *direction=None*
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    with\_embedding(*vector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1301)
+    with\_embedding(*vector*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1301)
     :   Return a copy of this record with an embedding vector attached.
 
         Parameters:

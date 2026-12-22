@@ -1,6 +1,6 @@
 # import\_cached\_package\_result
 
-scikitplot.cython.import\_cached\_package\_result(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L752)
+scikitplot.cython.import\_cached\_package\_result(*key*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L752)
 :   Import a cached *package* entry by cache key.
 
     Parameters:

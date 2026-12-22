@@ -1,6 +1,6 @@
 # ChunkedTextList
 
-class scikitplot.corpus.ChunkedTextList(*pairs*, *chunk\_metadata\_list*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65)
+class scikitplot.corpus.ChunkedTextList(*pairs*, *chunk\_metadata\_list*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L65)
 :   A `list` subclass that carries per-chunk metadata alongside `(int, str)` pairs.
 
     Returned by every [`ChunkerBridge`](scikitplot.corpus.ChunkerBridge.html#scikitplot.corpus.ChunkerBridge "scikitplot.corpus.ChunkerBridge") subclass in place of a plain

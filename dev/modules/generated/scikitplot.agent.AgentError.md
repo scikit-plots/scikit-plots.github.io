@@ -1,6 +1,6 @@
 # AgentError
 
-class scikitplot.agent.AgentError(*code*, *message*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L99)
+class scikitplot.agent.AgentError(*code*, *message*, *details=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L99)
 :   One error, as recorded in a run’s state and audit trail.
 
     Parameters:
@@ -35,11 +35,11 @@ class scikitplot.agent.AgentError(*code*, *message*, *details=<factory>*)[[sourc
 
     ```
 
-    code: [ErrorCode](scikitplot.agent.ErrorCode.html#scikitplot.agent.ErrorCode "scikitplot.agent._errors.ErrorCode")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L99)
+    code: [ErrorCode](scikitplot.agent.ErrorCode.html#scikitplot.agent.ErrorCode "scikitplot.agent._errors.ErrorCode")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L99)
 
-    details: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L99)
+    details: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L99)
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L152)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L152)
     :   Rebuild an error written by [`to_dict`](#scikitplot.agent.AgentError.to_dict "scikitplot.agent.AgentError.to_dict").
 
         Parameters:
@@ -48,9 +48,9 @@ class scikitplot.agent.AgentError(*code*, *message*, *details=<factory>*)[[sourc
         Return type:
         :   [*AgentError*](#scikitplot.agent.AgentError "scikitplot.agent._errors.AgentError")
 
-    message: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L99)
+    message: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L99)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_errors.py#L144)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_errors.py#L144)
     :   Return a JSON-compatible mapping.
 
         Return type:

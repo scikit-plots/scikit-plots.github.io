@@ -1,0 +1,64 @@
+# knuth\_bin\_width
+
+scikitplot.stats.knuth\_bin\_width(*data*, *return\_bins=False*, *quiet=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L319)
+:   Return the optimal histogram bin width using Knuth’s rule.
+
+    Knuth’s rule is a fixed-width, Bayesian approach to determining
+    the optimal bin width of a histogram.
+
+    Parameters:
+    :   **data**array-like, ndim=1
+        :   observed (one-dimensional) data
+
+        **return\_bins**bool, optional
+        :   if True, then return the bin edges
+
+        **quiet**bool, optional
+        :   if True (default) then suppress stdout output from scipy.optimize
+
+    Returns:
+    :   **dx**float
+        :   optimal bin width. Bins are measured starting at the first data point.
+
+        **bins**ndarray
+        :   bin edges: returned if `return_bins` is True
+
+    Parameters:
+    :   * **data** (*ArrayLike*)
+        * **return\_bins** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+        * **quiet** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+
+    Return type:
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), NDArray]
+
+    > **See also**
+    > [`freedman_bin_width`](scikitplot.stats.freedman_bin_width.html#scikitplot.stats.freedman_bin_width "scikitplot.stats.freedman_bin_width")
+
+
+    [`scott_bin_width`](scikitplot.stats.scott_bin_width.html#scikitplot.stats.scott_bin_width "scikitplot.stats.scott_bin_width")
+
+
+    [`bayesian_blocks`](scikitplot.stats.bayesian_blocks.html#scikitplot.stats.bayesian_blocks "scikitplot.stats.bayesian_blocks")
+
+
+    [`histogram`](scikitplot.stats.histogram.html#scikitplot.stats.histogram "scikitplot.stats.histogram")
+
+    **Notes**
+
+    The optimal number of bins is the value M which maximizes the function
+
+    \[F(M|x,I) = n\log(M) + \log\Gamma(\frac{M}{2})
+    - M\log\Gamma(\frac{1}{2})
+    - \log\Gamma(\frac{2n+M}{2})
+    + \sum\_{k=1}^M \log\Gamma(n\_k + \frac{1}{2})\]
+
+    where \(\Gamma\) is the Gamma function, \(n\) is the number of
+    data points, \(n\_k\) is the number of measurements in bin \(k\)
+    [[1]](#r4fb642c2653c-1).
+
+    **References**
+
+    [[1](#id1)]
+
+    Knuth, K.H. “Optimal Data-Based Binning for Histograms”.
+    arXiv:0605197, 2006

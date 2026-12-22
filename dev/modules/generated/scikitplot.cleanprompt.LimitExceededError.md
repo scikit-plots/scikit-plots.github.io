@@ -1,6 +1,6 @@
 # LimitExceededError
 
-exception scikitplot.cleanprompt.LimitExceededError(*message*, *limit\_name*, *limit*, *actual*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L154)
+exception scikitplot.cleanprompt.LimitExceededError(*message*, *limit\_name*, *limit*, *actual*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L154)
 :   A policy limit was exceeded.
 
     Parameters:

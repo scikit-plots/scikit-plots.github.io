@@ -1,6 +1,6 @@
 # calibration\_report
 
-scikitplot.corpus.calibration\_report(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_calibration.py#L348)
+scikitplot.corpus.calibration\_report(*y\_true*, *y\_prob*, *\**, *n\_bins=10*, *strategy='uniform'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_calibration.py#L348)
 :   Every calibration measure for one set of labelled probabilities.
 
     Parameters:

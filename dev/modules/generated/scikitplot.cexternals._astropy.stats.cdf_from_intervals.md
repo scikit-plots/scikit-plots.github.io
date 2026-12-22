@@ -1,6 +1,6 @@
 # cdf\_from\_intervals
 
-scikitplot.cexternals.\_astropy.stats.cdf\_from\_intervals(*breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1594)
+scikitplot.cexternals.\_astropy.stats.cdf\_from\_intervals(*breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L1594)
 :   Construct a callable piecewise-linear CDF from a pair of arrays.
 
     Take a pair of arrays in the format returned by fold\_intervals and

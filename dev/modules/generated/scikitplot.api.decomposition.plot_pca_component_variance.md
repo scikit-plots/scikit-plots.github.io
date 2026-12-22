@@ -1,6 +1,6 @@
 # plot\_pca\_component\_variance
 
-scikitplot.api.decomposition.plot\_pca\_component\_variance(*clf*, *\**, *target\_explained\_variance=0.75*, *model\_type=None*, *title='Cumulative Explained Variance Ratio by Principal Components'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *x\_tick\_rotation=0*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/decomposition/_components.py#L35)
+scikitplot.api.decomposition.plot\_pca\_component\_variance(*clf*, *\**, *target\_explained\_variance=0.75*, *model\_type=None*, *title='Cumulative Explained Variance Ratio by Principal Components'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *x\_tick\_rotation=0*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/decomposition/_components.py#L35)
 :   Plots PCA components’ explained variance ratios. (new in v0.2.2)
 
     Added in version 0.2.2.

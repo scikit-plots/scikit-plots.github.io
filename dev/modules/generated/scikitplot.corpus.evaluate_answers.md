@@ -1,6 +1,6 @@
 # evaluate\_answers
 
-scikitplot.corpus.evaluate\_answers(*system*, *dataset*, *\**, *judges=None*, *metrics=('faithfulness', 'answer\_relevance')*, *criteria=None*, *text\_metrics=('exact\_match', 'token\_f1')*, *on\_error='record'*, *n\_jobs=1*, *keep\_verdicts=True*, *metadata=None*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_answers.py#L787)
+scikitplot.corpus.evaluate\_answers(*system*, *dataset*, *\**, *judges=None*, *metrics=('faithfulness', 'answer\_relevance')*, *criteria=None*, *text\_metrics=('exact\_match', 'token\_f1')*, *on\_error='record'*, *n\_jobs=1*, *keep\_verdicts=True*, *metadata=None*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_answers.py#L787)
 :   Evaluate a system’s answers with text metrics and LLM judges.
 
     Parameters:

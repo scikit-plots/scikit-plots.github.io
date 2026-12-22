@@ -1,6 +1,6 @@
 # NltkDetector
 
-class scikitplot.cleanprompt.NltkDetector(*labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *language='en'*, *kind\_prefix=''*, *priority=None*, *confidence=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L133)
+class scikitplot.cleanprompt.NltkDetector(*labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *language='en'*, *kind\_prefix=''*, *priority=None*, *confidence=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_nltk.py#L133)
 :   Detect named entities with NLTK’s maximum-entropy chunker.
 
     Parameters:
@@ -50,7 +50,7 @@ class scikitplot.cleanprompt.NltkDetector(*labels=frozenset({'EVENT', 'FAC', 'GP
     confidence
     :   !! processed by numpydoc !!
 
-    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L273)
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_nltk.py#L273)
     :   Yield one span per accepted named entity.
 
         Parameters:
@@ -85,7 +85,7 @@ class scikitplot.cleanprompt.NltkDetector(*labels=frozenset({'EVENT', 'FAC', 'GP
     kind\_prefix
     :   !! processed by numpydoc !!
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_nltk.py#L193)
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_nltk.py#L193)
     :   Return the placeholder categories this detector can produce.
 
         Return type:

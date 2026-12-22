@@ -1,6 +1,6 @@
 # biweight\_midcovariance
 
-scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(*data*, *c=9.0*, *M=None*, *modify\_sample\_size=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/biweight.py#L498)
+scikitplot.cexternals.\_astropy.stats.biweight\_midcovariance(*data*, *c=9.0*, *M=None*, *modify\_sample\_size=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/biweight.py#L498)
 :   Compute the biweight midcovariance between pairs of multiple
     variables.
 

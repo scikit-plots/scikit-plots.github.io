@@ -1,6 +1,6 @@
 # NerDetector
 
-class scikitplot.cleanprompt.NerDetector(*model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *kind\_prefix=''*, *priority=None*, *confidence=None*, *disable=None*, *language='en'*, *size='sm'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_ner.py#L104)
+class scikitplot.cleanprompt.NerDetector(*model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *kind\_prefix=''*, *priority=None*, *confidence=None*, *disable=None*, *language='en'*, *size='sm'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_ner.py#L104)
 :   Detect named entities with a spaCy pipeline.
 
     Parameters:
@@ -63,7 +63,7 @@ class scikitplot.cleanprompt.NerDetector(*model=None*, *labels=frozenset({'EVENT
     confidence
     :   !! processed by numpydoc !!
 
-    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_ner.py#L264)
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_ner.py#L264)
     :   Yield one span per accepted named entity.
 
         Parameters:
@@ -110,7 +110,7 @@ class scikitplot.cleanprompt.NerDetector(*model=None*, *labels=frozenset({'EVENT
     kind\_prefix
     :   !! processed by numpydoc !!
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_ner.py#L182)
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_ner.py#L182)
     :   Return the placeholder categories this detector can produce.
 
         Returns:

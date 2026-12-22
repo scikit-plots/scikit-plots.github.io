@@ -1,6 +1,6 @@
 # gc\_cache
 
-scikitplot.cython.gc\_cache(*\**, *cache\_dir=None*, *keep\_n\_newest=None*, *max\_age\_days=None*, *max\_bytes=None*, *dry\_run=False*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_gc.py#L145)
+scikitplot.cython.gc\_cache(*\**, *cache\_dir=None*, *keep\_n\_newest=None*, *max\_age\_days=None*, *max\_bytes=None*, *dry\_run=False*, *lock\_timeout\_s=60.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_gc.py#L145)
 :   Deterministically garbage-collect cached build entries.
 
     Parameters:

@@ -1,6 +1,6 @@
 # CorpusBuilder
 
-class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L605)
+class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L605)
 :   Unified corpus builder — end-to-end pipeline orchestrator.
 
     Parameters:
@@ -70,7 +70,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
 
     ```
 
-    add(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *source\_type=None*, *collection\_id=None*, *rebuild\_index=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L972)
+    add(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *source\_type=None*, *collection\_id=None*, *rebuild\_index=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L972)
     :   Add sources to an existing corpus without re-processing.
 
         Incrementally ingests new sources and appends their documents to
@@ -140,7 +140,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         from scratch over all documents because incremental index
         updates are not supported by all backends.
 
-    build(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *collection\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L782)
+    build(*input\_path*, *\**, *source\_title=None*, *source\_author=None*, *collection\_id=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L782)
     :   Build a corpus from one or more sources.
 
         Parameters:
@@ -178,7 +178,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [BuildResult](scikitplot.corpus.BuildResult.html#scikitplot.corpus.BuildResult "scikitplot.corpus.BuildResult")
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L750)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L750)
     :   Clean up temporary files created during downloads/extraction.
 
         **Notes**
@@ -190,7 +190,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   None
 
-    export(*path*, *\**, *format='parquet'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1343)
+    export(*path*, *\**, *format='parquet'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1343)
     :   Export documents to a file.
 
         Parameters:
@@ -216,7 +216,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   Path
 
-    search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*, *filter=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1105)
+    search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*, *filter=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1105)
     :   Search the built corpus.
 
         Parameters:
@@ -259,7 +259,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1310)
+    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1310)
     :   Export as HuggingFace Dataset.
 
         Returns:
@@ -268,7 +268,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   Any
 
-    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1332)
+    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1332)
     :   Export as JSONL lines.
 
         Yields:
@@ -277,7 +277,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   Iterator[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1183)
+    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1183)
     :   Export documents as LangChain `Document` objects.
 
         Returns:
@@ -286,7 +286,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[Any]
 
-    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1289)
+    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1289)
     :   Create a LangChain-compatible retriever.
 
         Returns:
@@ -295,7 +295,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   Any
 
-    to\_langgraph\_state(*query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1194)
+    to\_langgraph\_state(*query=''*, *match\_mode=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1194)
     :   Export as LangGraph-compatible state dict.
 
         Returns:
@@ -308,7 +308,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
-    to\_mcp\_resources(*uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1213)
+    to\_mcp\_resources(*uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1213)
     :   Export as MCP resources.
 
         Returns:
@@ -320,7 +320,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]]
 
-    to\_mcp\_server(*server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1262)
+    to\_mcp\_server(*server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1262)
     :   Create an MCP server adapter.
 
         Parameters:
@@ -336,7 +336,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   Any
 
-    to\_mcp\_tool\_result(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1230)
+    to\_mcp\_tool\_result(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1230)
     :   Search and format result as MCP tool response.
 
         Parameters:
@@ -361,7 +361,7 @@ class scikitplot.corpus.CorpusBuilder(*config=None*, *\**, *factories=None*)[[so
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]
 
-    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L1321)
+    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L1321)
     :   Export as `(text, metadata, embedding)` tuples.
 
         Returns:

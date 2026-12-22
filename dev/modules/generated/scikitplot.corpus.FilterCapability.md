@@ -1,6 +1,6 @@
 # FilterCapability
 
-class scikitplot.corpus.FilterCapability(*supported=frozenset({})*, *emulated=frozenset({})*, *rejected=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L413)
+class scikitplot.corpus.FilterCapability(*supported=frozenset({})*, *emulated=frozenset({})*, *rejected=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L413)
 :   A backend’s declared answer for the operators in one expression.
 
     Parameters:
@@ -26,7 +26,7 @@ class scikitplot.corpus.FilterCapability(*supported=frozenset({})*, *emulated=fr
 
     emulated: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({})
 
-    classmethod for\_expression(*expression*, *\**, *native=()*, *emulated=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L437)
+    classmethod for\_expression(*expression*, *\**, *native=()*, *emulated=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L437)
     :   Classify every operator in `expression`.
 
         Parameters:
@@ -55,7 +55,7 @@ class scikitplot.corpus.FilterCapability(*supported=frozenset({})*, *emulated=fr
     property ok: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether every operator can be answered.
 
-    raise\_if\_rejected()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L476)
+    raise\_if\_rejected()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L476)
     :   Raise if any operator was refused.
 
         Raises:
@@ -69,7 +69,7 @@ class scikitplot.corpus.FilterCapability(*supported=frozenset({})*, *emulated=fr
 
     supported: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] = frozenset({})
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L492)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L492)
     :   Return a JSON-compatible mapping.
 
         Return type:

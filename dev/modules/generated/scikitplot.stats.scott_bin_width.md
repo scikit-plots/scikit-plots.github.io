@@ -1,0 +1,57 @@
+# scott\_bin\_width
+
+scikitplot.stats.scott\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L177)
+:   Return the optimal histogram bin width using Scott’s rule.
+
+    Scott’s rule is a normal reference rule: it minimizes the integrated
+    mean squared error in the bin approximation under the assumption that the
+    data is approximately Gaussian.
+
+    Parameters:
+    :   **data**array-like, ndim=1
+        :   observed (one-dimensional) data
+
+        **return\_bins**bool, optional
+        :   if True, then return the bin edges
+
+    Returns:
+    :   **width**float
+        :   optimal bin width using Scott’s rule
+
+        **bins**ndarray
+        :   bin edges: returned if `return_bins` is True
+
+    Parameters:
+    :   * **data** (*ArrayLike*)
+        * **return\_bins** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") *|* *None*)
+
+    Return type:
+    :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), NDArray]
+
+    > **See also**
+    > [`knuth_bin_width`](scikitplot.stats.knuth_bin_width.html#scikitplot.stats.knuth_bin_width "scikitplot.stats.knuth_bin_width")
+
+
+    [`freedman_bin_width`](scikitplot.stats.freedman_bin_width.html#scikitplot.stats.freedman_bin_width "scikitplot.stats.freedman_bin_width")
+
+
+    [`bayesian_blocks`](scikitplot.stats.bayesian_blocks.html#scikitplot.stats.bayesian_blocks "scikitplot.stats.bayesian_blocks")
+
+
+    [`histogram`](scikitplot.stats.histogram.html#scikitplot.stats.histogram "scikitplot.stats.histogram")
+
+    **Notes**
+
+    The optimal bin width is
+
+    \[\Delta\_b = \frac{3.5\sigma}{n^{1/3}}\]
+
+    where \(\sigma\) is the standard deviation of the data, and
+    \(n\) is the number of data points [[1]](#r3034c2fba958-1).
+
+    **References**
+
+    [[1](#id1)]
+
+    Scott, David W. (1979). “On optimal and data-based histograms”.
+    Biometricka 66 (3): 605-610

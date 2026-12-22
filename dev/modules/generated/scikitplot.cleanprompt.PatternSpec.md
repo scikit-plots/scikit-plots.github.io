@@ -1,6 +1,6 @@
 # PatternSpec
 
-class scikitplot.cleanprompt.PatternSpec(*kind*, *pattern*, *intent*, *priority=50*, *flags=0*, *validate=None*, *confidence=1.0*, *enabled\_by\_default=True*, *examples\_yes=()*, *examples\_no=()*, *risk\_reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L58)
+class scikitplot.cleanprompt.PatternSpec(*kind*, *pattern*, *intent*, *priority=50*, *flags=0*, *validate=None*, *confidence=1.0*, *enabled\_by\_default=True*, *examples\_yes=()*, *examples\_no=()*, *risk\_reason=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L58)
 :   One named structural pattern.
 
     Parameters:
@@ -59,7 +59,7 @@ class scikitplot.cleanprompt.PatternSpec(*kind*, *pattern*, *intent*, *priority=
         * **examples\_no** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
         * **risk\_reason** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
 
-    compiled()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L124)
+    compiled()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L124)
     :   Return the compiled expression.
 
         Returns:
@@ -86,11 +86,11 @@ class scikitplot.cleanprompt.PatternSpec(*kind*, *pattern*, *intent*, *priority=
 
     flags: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    intent: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L58)
+    intent: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L58)
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L58)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L58)
 
-    pattern: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L58)
+    pattern: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L58)
 
     priority: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 50
 

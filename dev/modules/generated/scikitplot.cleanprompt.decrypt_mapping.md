@@ -1,6 +1,6 @@
 # decrypt\_mapping
 
-scikitplot.cleanprompt.decrypt\_mapping(*mapping*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_crypto.py#L151)
+scikitplot.cleanprompt.decrypt\_mapping(*mapping*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_crypto.py#L151)
 :   Decrypt a mapping produced by [`encrypt_mapping`](scikitplot.cleanprompt.encrypt_mapping.html#scikitplot.cleanprompt.encrypt_mapping "scikitplot.cleanprompt.encrypt_mapping").
 
     Parameters:

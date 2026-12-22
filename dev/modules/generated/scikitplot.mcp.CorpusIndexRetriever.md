@@ -1,6 +1,6 @@
 # CorpusIndexRetriever
 
-class scikitplot.mcp.CorpusIndexRetriever(*embedder*, *index*, *\**, *match\_mode='hybrid'*, *strict=False*, *filter=None*, *documents=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L173)
+class scikitplot.mcp.CorpusIndexRetriever(*embedder*, *index*, *\**, *match\_mode='hybrid'*, *strict=False*, *filter=None*, *documents=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_corpus_annoy.py#L173)
 :   Text-level retriever over a corpus `RetrievalIndex`: hybrid by default.
 
     Parameters:
@@ -76,7 +76,7 @@ class scikitplot.mcp.CorpusIndexRetriever(*embedder*, *index*, *\**, *match\_mod
         Type:
         :   [Filter](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus.Filter") or None
 
-    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L261)
+    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_corpus_annoy.py#L261)
     :   Return one indexed document by id, for the MCP resource route.
 
         Parameters:
@@ -104,7 +104,7 @@ class scikitplot.mcp.CorpusIndexRetriever(*embedder*, *index*, *\**, *match\_mod
         Type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L317)
+    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_corpus_annoy.py#L317)
     :   Search the corpus index and map its hits and legs for MCP.
 
         Parameters:

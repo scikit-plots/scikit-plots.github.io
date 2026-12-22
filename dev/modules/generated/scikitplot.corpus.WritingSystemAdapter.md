@@ -1,6 +1,6 @@
 # WritingSystemAdapter
 
-class scikitplot.corpus.WritingSystemAdapter(*config=None*, *\**, *extra\_strategies=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1413)
+class scikitplot.corpus.WritingSystemAdapter(*config=None*, *\**, *extra\_strategies=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1413)
 :   Dispatch per-script segmentation to the correct strategy.
 
     Receives a list of [`ScriptSpan`](scikitplot.corpus.ScriptSpan.html#scikitplot.corpus.ScriptSpan "scikitplot.corpus.ScriptSpan") objects (produced by
@@ -60,7 +60,7 @@ class scikitplot.corpus.WritingSystemAdapter(*config=None*, *\**, *extra\_strate
 
     ```
 
-    adapt(*spans*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1534)
+    adapt(*spans*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1534)
     :   Segment *spans* using the per-script strategy registry.
 
         Parameters:
@@ -78,7 +78,7 @@ class scikitplot.corpus.WritingSystemAdapter(*config=None*, *\**, *extra\_strate
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
 
-    adapt\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1595)
+    adapt\_text(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1595)
     :   Use convenience method: segment plain *text* end-to-end.
 
         Runs [`ScriptSegmenter`](scikitplot.corpus.ScriptSegmenter.html#scikitplot.corpus.ScriptSegmenter "scikitplot.corpus.ScriptSegmenter") internally, then calls [`adapt`](#scikitplot.corpus.WritingSystemAdapter.adapt "scikitplot.corpus.WritingSystemAdapter.adapt").

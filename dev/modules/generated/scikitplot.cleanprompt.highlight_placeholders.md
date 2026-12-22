@@ -1,6 +1,6 @@
 # highlight\_placeholders
 
-scikitplot.cleanprompt.highlight\_placeholders(*text*, *policy=RedactionPolicy(kinds=None*, *allow=()*, *tag\_style=TagStyle(prefix='['*, *suffix=']'*, *separator='-'*, *uppercase\_kind=True*, *style='placeholder'*, *surrogates=None)*, *overlap=<OverlapStrategy.LONGEST\_WINS: 'LONGEST\_WINS'>*, *limits=Limits(max\_input\_chars=1000000*, *max\_spans=100000*, *max\_entries=50000*, *max\_literal\_terms=10000*, *max\_literal\_length=4096)*, *case\_insensitive=False*, *min\_confidence=0.0*, *preserve\_placeholders=True*, *actions=())*, *color=None*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_render.py#L101)
+scikitplot.cleanprompt.highlight\_placeholders(*text*, *policy=RedactionPolicy(kinds=None*, *allow=()*, *tag\_style=TagStyle(prefix='['*, *suffix=']'*, *separator='-'*, *uppercase\_kind=True*, *style='placeholder'*, *surrogates=None)*, *overlap=<OverlapStrategy.LONGEST\_WINS: 'LONGEST\_WINS'>*, *limits=Limits(max\_input\_chars=1000000*, *max\_spans=100000*, *max\_entries=50000*, *max\_literal\_terms=10000*, *max\_literal\_length=4096)*, *case\_insensitive=False*, *min\_confidence=0.0*, *preserve\_placeholders=True*, *actions=())*, *color=None*, *stream=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_render.py#L101)
 :   Return a copy of `text` with placeholders wrapped in colour.
 
     Parameters:

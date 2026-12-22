@@ -1,6 +1,6 @@
 # InvestigationOutcome
 
-class scikitplot.corpus.InvestigationOutcome(*status*, *stop\_reason*, *hits=()*, *signals=None*, *session=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L472)
+class scikitplot.corpus.InvestigationOutcome(*status*, *stop\_reason*, *hits=()*, *signals=None*, *session=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L472)
 :   The result of a bounded investigation.
 
     Parameters:
@@ -16,11 +16,11 @@ class scikitplot.corpus.InvestigationOutcome(*status*, *stop\_reason*, *hits=()*
 
     signals: [SufficiencySignals](scikitplot.corpus.SufficiencySignals.html#scikitplot.corpus.SufficiencySignals "scikitplot.corpus._agentic.SufficiencySignals") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    status: [InvestigationStatus](scikitplot.corpus.InvestigationStatus.html#scikitplot.corpus.InvestigationStatus "scikitplot.corpus._agentic.InvestigationStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L472)
+    status: [InvestigationStatus](scikitplot.corpus.InvestigationStatus.html#scikitplot.corpus.InvestigationStatus "scikitplot.corpus._agentic.InvestigationStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L472)
 
-    stop\_reason: [StopReason](scikitplot.corpus.StopReason.html#scikitplot.corpus.StopReason "scikitplot.corpus._agentic.StopReason")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L472)
+    stop\_reason: [StopReason](scikitplot.corpus.StopReason.html#scikitplot.corpus.StopReason "scikitplot.corpus._agentic.StopReason")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L472)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L482)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L482)
     :   Return a JSON-compatible mapping.
 
         Return type:

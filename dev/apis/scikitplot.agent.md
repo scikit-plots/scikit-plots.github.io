@@ -51,6 +51,7 @@ limit that cannot be enforced is refused rather than ignored. The invariants
 I1-I9 are listed in `maintenances/agent/todo/todo.md`.
 
 **User guide.** See the [Agents: bounded, audited tool use](../user_guide/agent/index.html#agent-index) section for further details.
+.. \_agent\_ref-agent-loop:
 
 ## Agent loop
 

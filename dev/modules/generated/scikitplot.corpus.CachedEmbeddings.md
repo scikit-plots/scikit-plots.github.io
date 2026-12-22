@@ -1,6 +1,6 @@
 # CachedEmbeddings
 
-class scikitplot.corpus.CachedEmbeddings(*embeddings*, *status*, *key*, *revision*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embeddings/_cache_policy.py#L125)
+class scikitplot.corpus.CachedEmbeddings(*embeddings*, *status*, *key*, *revision*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embeddings/_cache_policy.py#L125)
 :   The result of [`EmbeddingEngine.embed_cached`](scikitplot.corpus.EmbeddingEngine.html#scikitplot.corpus.EmbeddingEngine.embed_cached "scikitplot.corpus.EmbeddingEngine.embed_cached").
 
     Attributes:
@@ -27,7 +27,7 @@ class scikitplot.corpus.CachedEmbeddings(*embeddings*, *status*, *key*, *revisio
     count(*value*, */*)
     :   Return number of occurrences of value.
 
-    embeddings: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    embeddings: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 0
 
     index(*value*, *start=0*, *stop=sys.maxsize*, */*)
@@ -35,11 +35,11 @@ class scikitplot.corpus.CachedEmbeddings(*embeddings*, *status*, *key*, *revisio
 
         Raises ValueError if the value is not present.
 
-    key: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    key: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 2
 
-    revision: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    revision: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 3
 
-    status: [CacheStatus](scikitplot.corpus.CacheStatus.html#scikitplot.corpus.CacheStatus "scikitplot.corpus._embeddings._cache_policy.CacheStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    status: [CacheStatus](scikitplot.corpus.CacheStatus.html#scikitplot.corpus.CacheStatus "scikitplot.corpus._embeddings._cache_policy.CacheStatus")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 1

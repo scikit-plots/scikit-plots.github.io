@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _utils_ref:
 
 scikitplot.utils
@@ -8,7 +10,6 @@ scikitplot.utils
 .. automodule:: scikitplot.utils
 
 **Developer guide.** See the :ref:`developers-guide-index` section for further details.
-
 .. _utils_ref-time-utilities:
 
 Time Utilities
@@ -25,7 +26,6 @@ Time Utilities
   :template: base.rst
     
   _time.Timer
-
 .. _utils_ref-path-utilities:
 
 Path Utilities

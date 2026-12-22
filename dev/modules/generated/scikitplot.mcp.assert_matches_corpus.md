@@ -1,6 +1,6 @@
 # assert\_matches\_corpus
 
-scikitplot.mcp.assert\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_outcome.py#L339)
+scikitplot.mcp.assert\_matches\_corpus()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_outcome.py#L339)
 :   Verify this module’s vocabulary still matches Corpus’s.
 
     Raises:

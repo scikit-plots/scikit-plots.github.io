@@ -1,6 +1,6 @@
 # FunctionLemmatizer
 
-class scikitplot.corpus.FunctionLemmatizer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L546)
+class scikitplot.corpus.FunctionLemmatizer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L546)
 :   Wrap any `Callable[[str, Optional[str]], str]` as a [`LemmatizerProtocol`](scikitplot.corpus.LemmatizerProtocol.html#scikitplot.corpus.LemmatizerProtocol "scikitplot.corpus.LemmatizerProtocol").
 
     Parameters:
@@ -25,7 +25,7 @@ class scikitplot.corpus.FunctionLemmatizer(*fn*, *name='custom'*)[[source]](http
 
     ```
 
-    lemmatize(*word*, *pos=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L599)
+    lemmatize(*word*, *pos=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L599)
     :   Lemmatize *word* with optional POS hint.
 
         Parameters:

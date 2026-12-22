@@ -1,6 +1,6 @@
 # register\_compiler
 
-scikitplot.cython.register\_compiler(*compiler*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L441)
+scikitplot.cython.register\_compiler(*compiler*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L441)
 :   Register a custom compiler in the module-level registry.
 
     Parameters:

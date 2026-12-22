@@ -1,6 +1,6 @@
 # register\_tokenizer
 
-scikitplot.corpus.register\_tokenizer(*name*, *tokenizer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L782)
+scikitplot.corpus.register\_tokenizer(*name*, *tokenizer*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L782)
 :   Register a named [`TokenizerProtocol`](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus.TokenizerProtocol") implementation.
 
     Parameters:

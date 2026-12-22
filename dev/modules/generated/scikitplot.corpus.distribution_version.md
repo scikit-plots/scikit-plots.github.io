@@ -1,6 +1,6 @@
 # distribution\_version
 
-scikitplot.corpus.distribution\_version(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L113)
+scikitplot.corpus.distribution\_version(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L113)
 :   Return the installed version of a distribution, or `None` if absent.
 
     Parameters:

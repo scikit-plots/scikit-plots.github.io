@@ -1,6 +1,6 @@
 # TagStyle
 
-class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'*, *uppercase\_kind=True*, *style='placeholder'*, *surrogates=None*, *surrogate\_set=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L198)
+class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'*, *uppercase\_kind=True*, *style='placeholder'*, *surrogates=None*, *surrogate\_set=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L198)
 :   The placeholder grammar.
 
     Parameters:
@@ -72,7 +72,7 @@ class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'
 
     ```
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L517)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L517)
     :   Return a JSON-safe dictionary of this style.
 
         Returns:
@@ -106,7 +106,7 @@ class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'
         Type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    lenient\_pattern()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L383)
+    lenient\_pattern()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L383)
     :   Return a recogniser that also matches labels a model has rewritten.
 
         Returns:
@@ -186,7 +186,7 @@ class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'
 
         ```
 
-    normalize(*candidate*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L480)
+    normalize(*candidate*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L480)
     :   Return the canonical label that a rewritten one was meant to be.
 
         Parameters:
@@ -224,7 +224,7 @@ class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'
 
         ```
 
-    pattern()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L361)
+    pattern()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L361)
     :   Return the compiled recogniser for labels of this grammar.
 
         Returns:
@@ -245,7 +245,7 @@ class scikitplot.cleanprompt.TagStyle(*prefix='['*, *suffix=']'*, *separator='-'
 
     prefix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = '['
 
-    render(*kind*, *ordinal*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L321)
+    render(*kind*, *ordinal*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L321)
     :   Render one placeholder label.
 
         Parameters:

@@ -1,6 +1,6 @@
 # sigmoid
 
-scikitplot.cexperimental.\_logsumexp.sigmoid(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L19)
+scikitplot.cexperimental.\_logsumexp.sigmoid(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexperimental/_logsumexp.py#L19)
 :   Compute the sigmoid function for the input array `x`.
 
     The sigmoid function is defined as:

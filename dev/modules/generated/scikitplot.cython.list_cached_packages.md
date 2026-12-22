@@ -1,6 +1,6 @@
 # list\_cached\_packages
 
-scikitplot.cython.list\_cached\_packages(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L860)
+scikitplot.cython.list\_cached\_packages(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L860)
 :   List cached *package* entries.
 
     Parameters:

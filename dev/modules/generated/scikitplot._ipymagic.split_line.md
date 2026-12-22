@@ -1,6 +1,6 @@
 # split\_line
 
-scikitplot.\_ipymagic.split\_line(*line*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_bridge.py#L81)
+scikitplot.\_ipymagic.split\_line(*line*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_bridge.py#L81)
 :   Split a magic’s line into arguments the way a POSIX shell would.
 
     Parameters:

@@ -1,6 +1,6 @@
 # fleiss\_kappa
 
-scikitplot.corpus.fleiss\_kappa(*ratings*, *\**, *labels=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_agreement.py#L204)
+scikitplot.corpus.fleiss\_kappa(*ratings*, *\**, *labels=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_agreement.py#L204)
 :   Fleiss’ kappa for any number of raters with nominal labels.
 
     Parameters:

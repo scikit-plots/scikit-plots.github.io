@@ -1,6 +1,6 @@
 # StorageQuery
 
-class scikitplot.corpus.StorageQuery(*input\_path=None*, *source\_type=None*, *language=None*, *section\_type=None*, *collection\_id=None*, *parent\_doc\_id=None*, *full\_text=None*, *limit=100*, *offset=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L98)
+class scikitplot.corpus.StorageQuery(*input\_path=None*, *source\_type=None*, *language=None*, *section\_type=None*, *collection\_id=None*, *parent\_doc\_id=None*, *full\_text=None*, *limit=100*, *offset=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L98)
 :   Query parameters for [`StorageBase.query`](scikitplot.corpus.StorageBase.html#scikitplot.corpus.StorageBase.query "scikitplot.corpus.StorageBase.query").
 
     Parameters:

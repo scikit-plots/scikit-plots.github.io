@@ -1,21 +1,21 @@
 # StopReason
 
-class scikitplot.corpus.StopReason(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L92)
+class scikitplot.corpus.StopReason(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L92)
 :   Why the loop stopped. Always set – a loop that stops silently is a bug.
 
-    BUDGET\_EXHAUSTED = 'budget\_exhausted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    BUDGET\_EXHAUSTED = 'budget\_exhausted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   A declared budget ran out.
 
-    NOT\_RETRIEVED = 'not\_retrieved'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    NOT\_RETRIEVED = 'not\_retrieved'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   Routing determined no retrieval was warranted.
 
-    NO\_PROGRESS = 'no\_progress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    NO\_PROGRESS = 'no\_progress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   A refinement round added nothing new.
 
-    RETRIEVAL\_FAILED = 'retrieval\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    RETRIEVAL\_FAILED = 'retrieval\_failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   Every retrieval leg failed.
 
-    SUFFICIENT = 'sufficient'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L)
+    SUFFICIENT = 'sufficient'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L)
     :   The deterministic signals were satisfied.
 
     capitalize(*/*)

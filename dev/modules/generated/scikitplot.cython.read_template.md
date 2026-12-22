@@ -1,6 +1,6 @@
 # read\_template
 
-scikitplot.cython.read\_template(*template\_id*, *\**, *kind=None*, *encoding='utf-8'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L567)
+scikitplot.cython.read\_template(*template\_id*, *\**, *kind=None*, *encoding='utf-8'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L567)
 :   Read template source text.
 
     Parameters:

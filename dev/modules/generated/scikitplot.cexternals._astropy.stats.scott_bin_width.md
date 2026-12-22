@@ -1,6 +1,6 @@
 # scott\_bin\_width
 
-scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/histogram.py#L177)
+scikitplot.cexternals.\_astropy.stats.scott\_bin\_width(*data*, *return\_bins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/histogram.py#L177)
 :   Return the optimal histogram bin width using Scott’s rule.
 
     Scott’s rule is a normal reference rule: it minimizes the integrated

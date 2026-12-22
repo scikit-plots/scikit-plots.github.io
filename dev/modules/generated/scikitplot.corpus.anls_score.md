@@ -1,6 +1,6 @@
 # anls\_score
 
-scikitplot.corpus.anls\_score(*y\_true*, *y\_pred*, *\**, *threshold=0.5*, *normalize='basic'*, *backend='auto'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L460)
+scikitplot.corpus.anls\_score(*y\_true*, *y\_pred*, *\**, *threshold=0.5*, *normalize='basic'*, *backend='auto'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L460)
 :   Average normalised Levenshtein similarity (ANLS).
 
     Per item, `s = 1 - NL` when the normalised Levenshtein distance `NL`

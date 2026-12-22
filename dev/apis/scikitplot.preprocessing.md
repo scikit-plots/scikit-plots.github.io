@@ -3,6 +3,7 @@
 Methods for scaling, centering, normalization, binarization, and more.
 
 **User guide.** See the [Categorical preprocessing](../user_guide/preprocessing/index.html#preprocessing-index) section for further details.
+.. \_preprocessing\_ref-extended-sklearn-feature-preprocessing:
 
 ## Extended sklearn feature preprocessing.
 

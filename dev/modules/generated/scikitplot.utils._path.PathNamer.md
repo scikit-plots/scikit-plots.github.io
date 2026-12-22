@@ -1,6 +1,6 @@
 # PathNamer
 
-class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*, *prefix=''*, *suffix=''*, *ext=''*, *by\_day=False*, *add\_secret=False*, *private=False*, *mkdir=True*, *directory=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L319)
+class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*, *prefix=''*, *suffix=''*, *ext=''*, *by\_day=False*, *add\_secret=False*, *private=False*, *mkdir=True*, *directory=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_path.py#L319)
 :   Generate portable, collision-resistant filenames and paths.
 
     Parameters:
@@ -172,7 +172,7 @@ class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*
 
     ext: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    make\_filename(*prefix=None*, *suffix=None*, *ext=None*, *\**, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L467)
+    make\_filename(*prefix=None*, *suffix=None*, *ext=None*, *\**, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_path.py#L467)
     :   Create a unique, portable filename.
 
         Parameters:
@@ -202,7 +202,7 @@ class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    make\_path(*prefix=None*, *suffix=None*, *ext=None*, *\**, *subdir=None*, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L520)
+    make\_path(*prefix=None*, *suffix=None*, *ext=None*, *\**, *subdir=None*, *now=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_path.py#L520)
     :   Create a full path (folder + unique filename).
 
         Parameters:
@@ -254,6 +254,6 @@ class scikitplot.utils.\_path.PathNamer(*root=PosixPath('scikitplot-artifacts')*
 
     private: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    root: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") = PosixPath('scikitplot-artifacts')[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../pathlib.py#L)
+    root: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") = PosixPath('scikitplot-artifacts')[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../pathlib.py#L)
 
     suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''

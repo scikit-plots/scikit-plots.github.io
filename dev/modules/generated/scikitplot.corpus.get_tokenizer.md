@@ -1,6 +1,6 @@
 # get\_tokenizer
 
-scikitplot.corpus.get\_tokenizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L801)
+scikitplot.corpus.get\_tokenizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L801)
 :   Retrieve a registered tokenizer by name.
 
     Parameters:

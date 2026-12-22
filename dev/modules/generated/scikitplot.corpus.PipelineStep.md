@@ -1,6 +1,6 @@
 # PipelineStep
 
-class scikitplot.corpus.PipelineStep(*name*, *step\_type*, *config*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L582)
+class scikitplot.corpus.PipelineStep(*name*, *step\_type*, *config*, *enabled=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L582)
 :   Descriptor for a single step in a [`PipelineConfig`](scikitplot.corpus.PipelineConfig.html#scikitplot.corpus.PipelineConfig "scikitplot.corpus.PipelineConfig").
 
     Parameters:
@@ -24,10 +24,10 @@ class scikitplot.corpus.PipelineStep(*name*, *step\_type*, *config*, *enabled=Tr
         * **config** ([*ChunkerConfig*](scikitplot.corpus.ChunkerConfig.html#scikitplot.corpus.ChunkerConfig "scikitplot.corpus._types.ChunkerConfig") *|* [*NormalizerConfigBase*](scikitplot.corpus.NormalizerConfigBase.html#scikitplot.corpus.NormalizerConfigBase "scikitplot.corpus._types.NormalizerConfigBase") *|* [*SourceConfig*](scikitplot.corpus.SourceConfig.html#scikitplot.corpus.SourceConfig "scikitplot.corpus._types.SourceConfig") *|* [*StorageConfig*](scikitplot.corpus.StorageConfig.html#scikitplot.corpus.StorageConfig "scikitplot.corpus._types.StorageConfig"))
         * **enabled** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    config: [ChunkerConfig](scikitplot.corpus.ChunkerConfig.html#scikitplot.corpus.ChunkerConfig "scikitplot.corpus._types.ChunkerConfig") | [NormalizerConfigBase](scikitplot.corpus.NormalizerConfigBase.html#scikitplot.corpus.NormalizerConfigBase "scikitplot.corpus._types.NormalizerConfigBase") | [SourceConfig](scikitplot.corpus.SourceConfig.html#scikitplot.corpus.SourceConfig "scikitplot.corpus._types.SourceConfig") | [StorageConfig](scikitplot.corpus.StorageConfig.html#scikitplot.corpus.StorageConfig "scikitplot.corpus._types.StorageConfig")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L582)
+    config: [ChunkerConfig](scikitplot.corpus.ChunkerConfig.html#scikitplot.corpus.ChunkerConfig "scikitplot.corpus._types.ChunkerConfig") | [NormalizerConfigBase](scikitplot.corpus.NormalizerConfigBase.html#scikitplot.corpus.NormalizerConfigBase "scikitplot.corpus._types.NormalizerConfigBase") | [SourceConfig](scikitplot.corpus.SourceConfig.html#scikitplot.corpus.SourceConfig "scikitplot.corpus._types.SourceConfig") | [StorageConfig](scikitplot.corpus.StorageConfig.html#scikitplot.corpus.StorageConfig "scikitplot.corpus._types.StorageConfig")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L582)
 
     enabled: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L582)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L582)
 
-    step\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L582)
+    step\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L582)

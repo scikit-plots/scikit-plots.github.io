@@ -1,6 +1,6 @@
 # load\_template\_metadata
 
-scikitplot.cython.load\_template\_metadata(*template\_id*, *\**, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L591)
+scikitplot.cython.load\_template\_metadata(*template\_id*, *\**, *kind=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L591)
 :   Load template metadata from an adjacent `*.meta.json` file.
 
     Parameters:

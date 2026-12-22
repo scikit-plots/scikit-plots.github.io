@@ -1,6 +1,6 @@
 # delegate
 
-scikitplot.agent.delegate(*name*, *child*, *\**, *description=''*, *max\_steps=8*, *max\_tool\_calls=None*, *max\_cost=None*, *max\_tokens=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_delegate.py#L78)
+scikitplot.agent.delegate(*name*, *child*, *\**, *description=''*, *max\_steps=8*, *max\_tool\_calls=None*, *max\_cost=None*, *max\_tokens=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_delegate.py#L78)
 :   Return a tool that runs `child` toward the goal it is called with.
 
     Parameters:

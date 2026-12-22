@@ -1,6 +1,6 @@
 # register\_cached\_artifact\_path
 
-scikitplot.cython.register\_cached\_artifact\_path(*artifact\_path*, *\**, *module\_name*, *cache\_dir=None*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L922)
+scikitplot.cython.register\_cached\_artifact\_path(*artifact\_path*, *\**, *module\_name*, *cache\_dir=None*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L922)
 :   Register an existing compiled extension artifact on disk, then import it.
 
     Parameters:

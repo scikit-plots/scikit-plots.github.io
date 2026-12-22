@@ -1,6 +1,6 @@
 # DownloadResult
 
-class scikitplot.corpus.DownloadResult(*input\_url*, *output\_path*, *suffix*, *content\_type=''*, *suggested\_filename=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L85)
+class scikitplot.corpus.DownloadResult(*input\_url*, *output\_path*, *suffix*, *content\_type=''*, *suggested\_filename=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L85)
 :   Immutable result object returned by every [`BaseDownloader`](scikitplot.corpus.BaseDownloader.html#scikitplot.corpus.BaseDownloader "scikitplot.corpus.BaseDownloader").
 
     Parameters:
@@ -60,10 +60,10 @@ class scikitplot.corpus.DownloadResult(*input\_url*, *output\_path*, *suffix*, *
 
     content\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L85)
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L85)
 
-    output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L85)
+    output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L85)
 
-    suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L85)
+    suffix: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L85)
 
     suggested\_filename: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''

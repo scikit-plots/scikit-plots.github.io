@@ -1,6 +1,6 @@
 # StorageBackend
 
-class scikitplot.corpus.StorageBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L203)
+class scikitplot.corpus.StorageBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L203)
 :   Storage backend identifiers for the corpus store.
 
     Parameters:
@@ -28,21 +28,21 @@ class scikitplot.corpus.StorageBackend(*\*values*)[[source]](https://github.com/
         **FILESYSTEM**
         :   Flat-file JSON/JSONL dump on disk.
 
-    CHROMA = 'chroma'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    CHROMA = 'chroma'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    FILESYSTEM = 'filesystem'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    FILESYSTEM = 'filesystem'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    MEMORY = 'memory'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    MEMORY = 'memory'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    PINECONE = 'pinecone'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    PINECONE = 'pinecone'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    POSTGRES = 'postgres'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    POSTGRES = 'postgres'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    QDRANT = 'qdrant'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    QDRANT = 'qdrant'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    SQLITE = 'sqlite'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    SQLITE = 'sqlite'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
-    WEAVIATE = 'weaviate'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L)
+    WEAVIATE = 'weaviate'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

@@ -1,6 +1,6 @@
 # SecurityPolicyViolationError
 
-exception scikitplot.mlflow.SecurityPolicyViolationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_errors.py#L36)
+exception scikitplot.mlflow.SecurityPolicyViolationError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_errors.py#L36)
 :   Raised when an operation is rejected by the active [`SecurityPolicy`](scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy").
 
     **Notes**

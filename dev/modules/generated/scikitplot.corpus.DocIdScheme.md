@@ -1,6 +1,6 @@
 # DocIdScheme
 
-class scikitplot.corpus.DocIdScheme(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L121)
+class scikitplot.corpus.DocIdScheme(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L121)
 :   How a corpus build names its documents.
 
     **Notes**
@@ -14,9 +14,9 @@ class scikitplot.corpus.DocIdScheme(*\*values*)[[source]](https://github.com/sci
     36-character canonical text form. Time-ordered within one build process;
     a rebuild mints new ids. See the module notes for what that changes.
 
-    SHA256 = 'sha256'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L)
+    SHA256 = 'sha256'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L)
 
-    UUID7 = 'uuid7'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L)
+    UUID7 = 'uuid7'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.
@@ -32,7 +32,7 @@ class scikitplot.corpus.DocIdScheme(*\*values*)[[source]](https://github.com/sci
 
         Padding is done using the specified fill character (default is a space).
 
-    classmethod coerce(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L140)
+    classmethod coerce(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L140)
     :   Return the member named by `value`.
 
         Parameters:

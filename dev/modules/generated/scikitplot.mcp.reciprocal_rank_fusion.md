@@ -1,6 +1,6 @@
 # reciprocal\_rank\_fusion
 
-scikitplot.mcp.reciprocal\_rank\_fusion(*ranked\_lists*, *\**, *k=60*, *key=<function \_chunk\_key>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L106)
+scikitplot.mcp.reciprocal\_rank\_fusion(*ranked\_lists*, *\**, *k=60*, *key=<function \_chunk\_key>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L106)
 :   Fuse weighted ranked lists into a single `key -> score` map.
 
     Parameters:

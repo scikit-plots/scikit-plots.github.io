@@ -1,6 +1,6 @@
 # ModelsFacade
 
-class scikitplot.mlflow.ModelsFacade(*mlflow\_module=None*, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L161)
+class scikitplot.mlflow.ModelsFacade(*mlflow\_module=None*, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L161)
 :   Model helper facade bound to a session-bound MLflow client.
 
     Parameters:
@@ -20,7 +20,7 @@ class scikitplot.mlflow.ModelsFacade(*mlflow\_module=None*, *client=None*)[[sour
 
     client: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    load\_model(*model\_uri*, *\**, *flavor=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L181)
+    load\_model(*model\_uri*, *\**, *flavor=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L181)
     :   Load a model by URI.
 
         Parameters:
@@ -48,7 +48,7 @@ class scikitplot.mlflow.ModelsFacade(*mlflow\_module=None*, *client=None*)[[sour
 
     mlflow\_module: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    register\_model(*model\_uri*, *name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L210)
+    register\_model(*model\_uri*, *name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L210)
     :   Register a model version.
 
         Parameters:

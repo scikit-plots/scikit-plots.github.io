@@ -1,6 +1,6 @@
 # LogOddsContribution
 
-class scikitplot.corpus.LogOddsContribution(*leg*, *position*, *score*, *probability*, *weight*, *evidence*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+class scikitplot.corpus.LogOddsContribution(*leg*, *position*, *score*, *probability*, *weight*, *evidence*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 :   One leg’s evidence for one fused item.
 
     Parameters:
@@ -30,14 +30,14 @@ class scikitplot.corpus.LogOddsContribution(*leg*, *position*, *score*, *probabi
         * **weight** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
         * **evidence** ([*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"))
 
-    evidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    evidence: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 
-    leg: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    leg: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 
-    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    position: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 
-    probability: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    probability: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 
-    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)
 
-    weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L130)
+    weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L130)

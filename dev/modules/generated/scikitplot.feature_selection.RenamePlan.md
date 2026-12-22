@@ -1,6 +1,6 @@
 # RenamePlan
 
-class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L71)
+class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L71)
 :   A complete, frozen `old -> new` name mapping.
 
     Parameters:
@@ -30,7 +30,7 @@ class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github
 
     ```
 
-    apply(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L274)
+    apply(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L274)
     :   Rename the columns of `X`, which must equal [`names_in`](#scikitplot.feature_selection.RenamePlan.names_in "scikitplot.feature_selection.RenamePlan.names_in") in order.
 
         Parameters:
@@ -52,7 +52,7 @@ class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github
         Return type:
         :   [*DataFrame*](https://pandas.pydata.org/docs/dev/reference/api/pandas.DataFrame.html#pandas.DataFrame "(in pandas v3.2)")
 
-    classmethod build(*names*, *rule*, *\**, *start=0*, *on\_collision='raise'*, *on\_missing='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L110)
+    classmethod build(*names*, *rule*, *\**, *start=0*, *on\_collision='raise'*, *on\_missing='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L110)
     :   Apply `rule` to `names` once and freeze the result.
 
         Parameters:
@@ -100,7 +100,7 @@ class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github
         Type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L307)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L307)
     :   Rebuild a plan from [`to_dict`](#scikitplot.feature_selection.RenamePlan.to_dict "scikitplot.feature_selection.RenamePlan.to_dict") output.
 
         Parameters:
@@ -117,7 +117,7 @@ class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github
         Return type:
         :   [*RenamePlan*](#scikitplot.feature_selection.RenamePlan "scikitplot.feature_selection._rename.RenamePlan")
 
-    inverse()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L263)
+    inverse()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L263)
     :   Return the plan that undoes this one.
 
         Returns:
@@ -145,9 +145,9 @@ class scikitplot.feature\_selection.RenamePlan(*pairs*)[[source]](https://github
         Type:
         :   List of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    pairs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L71)
+    pairs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L71)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_rename.py#L303)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_rename.py#L303)
     :   Return `{"pairs": [[old, new], ...]}`.
 
         Return type:

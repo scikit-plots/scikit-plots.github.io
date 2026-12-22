@@ -46,6 +46,7 @@ Context manager
 ```
 
 **User guide.** See the [KISS random number generation](../user_guide/random/index.html#random-index) section for further details.
+.. \_random\_ref-random-number-generation–numpy-like–class-numpy-random-generator:
 
 ## Random Number Generation (Numpy-Like [`Generator`](https://numpy.org/devdocs/reference/random/generator.html#numpy.random.Generator "(in NumPy v2.7.dev0)")).
 

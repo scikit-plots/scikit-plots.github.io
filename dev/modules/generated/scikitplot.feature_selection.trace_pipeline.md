@@ -1,6 +1,6 @@
 # trace\_pipeline
 
-scikitplot.feature\_selection.trace\_pipeline(*estimator*, *input\_features=None*, *\**, *X=None*, *trace\_final=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L778)
+scikitplot.feature\_selection.trace\_pipeline(*estimator*, *input\_features=None*, *\**, *X=None*, *trace\_final=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L778)
 :   Trace the feature lineage of a fitted estimator.
 
     Parameters:

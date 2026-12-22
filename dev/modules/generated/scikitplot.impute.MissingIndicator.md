@@ -1,6 +1,6 @@
 # MissingIndicator
 
-class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features='missing-only'*, *sparse='auto'*, *error\_on\_new=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L775)
+class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features='missing-only'*, *sparse='auto'*, *error\_on\_new=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/impute/_base.py#L775)
 :   Binary indicators for missing values.
 
     Note that this component typically should not be used in a vanilla
@@ -83,7 +83,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
 
     ```
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1007)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/impute/_base.py#L1007)
     :   Fit the transformer on `X`.
 
         Parameters:
@@ -98,7 +98,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
         :   **self**object
             :   Fitted estimator.
 
-    fit\_transform(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1070)
+    fit\_transform(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/impute/_base.py#L1070)
     :   Generate missing values indicator for `X`.
 
         Parameters:
@@ -113,7 +113,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
             :   The missing indicator for input data. The data type of `Xt`
                 will be boolean.
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1096)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/impute/_base.py#L1096)
     :   Get output feature names for transformation.
 
         Parameters:
@@ -131,7 +131,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
         :   **feature\_names\_out**ndarray of str objects
             :   Transformed feature names.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -142,7 +142,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -154,7 +154,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -176,7 +176,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -192,7 +192,7 @@ class scikitplot.impute.MissingIndicator(*\**, *missing\_values=nan*, *features=
         :   **self**estimator instance
             :   Estimator instance.
 
-    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/impute/_base.py#L1029)
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/impute/_base.py#L1029)
     :   Generate missing values indicator for `X`.
 
         Parameters:

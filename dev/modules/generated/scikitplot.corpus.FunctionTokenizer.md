@@ -1,6 +1,6 @@
 # FunctionTokenizer
 
-class scikitplot.corpus.FunctionTokenizer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L353)
+class scikitplot.corpus.FunctionTokenizer(*fn*, *name='custom'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L353)
 :   Wrap any `Callable[[str], list[str]]` as a [`TokenizerProtocol`](scikitplot.corpus.TokenizerProtocol.html#scikitplot.corpus.TokenizerProtocol "scikitplot.corpus.TokenizerProtocol").
 
     Parameters:
@@ -46,7 +46,7 @@ class scikitplot.corpus.FunctionTokenizer(*fn*, *name='custom'*)[[source]](https
 
     ```
 
-    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L404)
+    tokenize(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L404)
     :   Tokenize *text* using the wrapped callable.
 
         Parameters:

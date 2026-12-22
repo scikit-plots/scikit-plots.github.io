@@ -1,6 +1,6 @@
 # redact\_documents
 
-scikitplot.cleanprompt.redact\_documents(*documents*, *cleaner*, *format='text'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_corpus.py#L264)
+scikitplot.cleanprompt.redact\_documents(*documents*, *cleaner*, *format='text'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_corpus.py#L264)
 :   Return corpus documents with every text field redacted by one cleaner.
 
     Parameters:

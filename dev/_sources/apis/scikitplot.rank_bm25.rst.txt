@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _rank_bm25_ref:
 
 scikitplot.rank_bm25
@@ -8,7 +10,6 @@ scikitplot.rank_bm25
 .. automodule:: scikitplot.rank_bm25
 
 **User guide.** See the :ref:`rank_bm25-index` section for further details.
-
 .. _rank_bm25_ref-identities-for-a-lexical-build:
 
 Identities for a lexical build
@@ -23,7 +24,6 @@ Identities for a lexical build
   Analyzer  
   Recipe  
   lexical_identity
-
 .. _rank_bm25_ref-bm25-variations:
 
 BM25 Variations
@@ -44,7 +44,6 @@ BM25 Variations
   BM25Lucene  
   BM25NonNegIdf  
   BM25SmoothIdf
-
 .. _rank_bm25_ref-score-calibration:
 
 Score calibration
@@ -57,7 +56,6 @@ Score calibration
     
   CALIBRATION_METHODS  
   ScoreCalibrator
-
 .. _rank_bm25_ref-validation:
 
 Validation

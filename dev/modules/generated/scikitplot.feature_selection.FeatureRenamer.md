@@ -1,6 +1,6 @@
 # FeatureRenamer
 
-class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*, *on\_collision='raise'*, *on\_missing='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L609)
+class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*, *on\_collision='raise'*, *on\_missing='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L609)
 :   Rename columns with a plan frozen at fit time.
 
     Parameters:
@@ -52,7 +52,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
 
     ```
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L682)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L682)
     :   Build and freeze the rename plan from the columns of `X`.
 
         Parameters:
@@ -73,7 +73,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         Return type:
         :   [*FeatureRenamer*](#scikitplot.feature_selection.FeatureRenamer "scikitplot.feature_selection._estimators.FeatureRenamer")
 
-    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L913)
+    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L913)
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -94,7 +94,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         :   **X\_new**ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L772)
+    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L772)
     :   Return the one-to-one lineage of this step.
 
         Parameters:
@@ -111,7 +111,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         Return type:
         :   [*FeatureMapping*](scikitplot.feature_selection.FeatureMapping.html#scikitplot.feature_selection.FeatureMapping "scikitplot.feature_selection._lineage.FeatureMapping")
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L755)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L755)
     :   Return the new names.
 
         Parameters:
@@ -128,7 +128,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -139,7 +139,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -151,7 +151,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -173,7 +173,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -189,7 +189,7 @@ class scikitplot.feature\_selection.FeatureRenamer(*rule=None*, *\**, *start=0*,
         :   **self**estimator instance
             :   Estimator instance.
 
-    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L727)
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L727)
     :   Apply the frozen plan.
 
         Parameters:

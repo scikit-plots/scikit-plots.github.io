@@ -1,6 +1,6 @@
 # generate\_llms\_txt\_standalone
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_llms\_txt\_standalone(*md\_root*, *\**, *base\_url=''*, *output\_file=None*, *project\_name='Documentation'*, *max\_entries=None*, *max\_bytes=None*, *full\_content=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4532)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_llms\_txt\_standalone(*md\_root*, *\**, *base\_url=''*, *output\_file=None*, *project\_name='Documentation'*, *max\_entries=None*, *max\_bytes=None*, *full\_content=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4532)
 :   Write `llms.txt` from an existing set of `.md` files.
 
     This function is entirely **Sphinx-free**.

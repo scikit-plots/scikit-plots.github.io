@@ -1,0 +1,12 @@
+﻿vonmisesmle
+===========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: vonmisesmle
+
+.. minigallery:: scikitplot.stats.vonmisesmle
+   :add-heading: Gallery examples
+   :heading-level: -

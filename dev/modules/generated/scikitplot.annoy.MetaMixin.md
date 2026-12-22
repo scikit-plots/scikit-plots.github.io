@@ -1,6 +1,6 @@
 # MetaMixin
 
-class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L142)
+class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L142)
 :   Mixin that exports and restores index metadata.
 
     The concrete class (or its backend) must implement:
@@ -22,7 +22,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
     the `params` mapping contains `on_disk_path`. This is a deterministic
     behavior controlled only by explicit fields.
 
-    classmethod from\_json(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L449)
+    classmethod from\_json(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L449)
     :   Load metadata from JSON and construct an index.
 
         Parameters:
@@ -32,7 +32,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod from\_metadata(*metadata*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L271)
+    classmethod from\_metadata(*metadata*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L271)
     :   Construct an index from a metadata payload.
 
         Parameters:
@@ -76,7 +76,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`from_yaml`](#scikitplot.annoy.MetaMixin.from_yaml "scikitplot.annoy.MetaMixin.from_yaml")
 
-    classmethod from\_yaml(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L483)
+    classmethod from\_yaml(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L483)
     :   Load metadata from YAML and construct an index (requires PyYAML).
 
         Parameters:
@@ -86,7 +86,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    to\_json(*path=None*, *\**, *indent=2*, *sort\_keys=True*, *ensure\_ascii=False*, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L400)
+    to\_json(*path=None*, *\**, *indent=2*, *sort\_keys=True*, *ensure\_ascii=False*, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L400)
     :   Serialize [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata") to JSON.
 
         Parameters:
@@ -130,7 +130,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata")
 
-    to\_metadata(*\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L168)
+    to\_metadata(*\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L168)
     :   Export a serializable metadata payload.
 
         Parameters:
@@ -171,7 +171,7 @@ class scikitplot.annoy.MetaMixin[[source]](https://github.com/scikit-plots/sciki
 
         [`to_yaml`](#scikitplot.annoy.MetaMixin.to_yaml "scikitplot.annoy.MetaMixin.to_yaml")
 
-    to\_yaml(*path=None*, *\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L462)
+    to\_yaml(*path=None*, *\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L462)
     :   Serialize [`to_metadata`](#scikitplot.annoy.MetaMixin.to_metadata "scikitplot.annoy.MetaMixin.to_metadata") to YAML (requires PyYAML).
 
         Parameters:

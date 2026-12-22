@@ -1,6 +1,6 @@
 # ranking\_metrics
 
-scikitplot.corpus.ranking\_metrics(*y\_true*, *y\_pred*, *\**, *metrics=('hit\_rate@10', 'precision@10', 'recall@10', 'mrr@10', 'ndcg@10')*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *gain='linear'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_ranking.py#L883)
+scikitplot.corpus.ranking\_metrics(*y\_true*, *y\_pred*, *\**, *metrics=('hit\_rate@10', 'precision@10', 'recall@10', 'mrr@10', 'ndcg@10')*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *gain='linear'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_ranking.py#L883)
 :   Compute several ranking metrics in one validated pass.
 
     Parameters:

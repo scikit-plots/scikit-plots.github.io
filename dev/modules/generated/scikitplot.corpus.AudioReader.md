@@ -1,6 +1,6 @@
 # AudioReader
 
-class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *transcribe=False*, *whisper\_model='base'*, *classify=False*, *classifier=None*, *segment\_duration=5.0*, *segment\_overlap=1.0*, *extract\_features=False*, *txt\_as\_single\_chunk=False*, *companion\_options=None*, *max\_file\_bytes=5368709120*, *strict=False*, *backend\_policy=None*, *asr\_backends=<factory>*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L689)
+class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_uri=None*, *source\_provenance=<factory>*, *custom\_extractor=None*, *custom\_extractor\_kwargs=<factory>*, *max\_text\_chars=None*, *max\_text\_chars\_per\_byte=None*, *on\_text\_limit='refuse'*, *transcribe=False*, *whisper\_model='base'*, *classify=False*, *classifier=None*, *segment\_duration=5.0*, *segment\_overlap=1.0*, *extract\_features=False*, *txt\_as\_single\_chunk=False*, *companion\_options=None*, *max\_file\_bytes=5368709120*, *strict=False*, *backend\_policy=None*, *asr\_backends=<factory>*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L689)
 :   Text extraction from audio files via companion transcript/lyrics parsing,
     Whisper ASR, and optional audio classification.
 
@@ -249,7 +249,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
     ```
 
-    asr\_backends: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[ASRBackend](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus.ASRBackend"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L689)
+    asr\_backends: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[ASRBackend](scikitplot.corpus.ASRBackend.html#scikitplot.corpus.ASRBackend "scikitplot.corpus.ASRBackend"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L689)
     :   User-provided ASR backends appended to the built-in backend registry.
 
     backend\_policy: [BackendPolicy](scikitplot.corpus.BackendPolicy.html#scikitplot.corpus.BackendPolicy "scikitplot.corpus.BackendPolicy") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | Mapping[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -290,7 +290,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
     classify: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
     :   Enable audio classification via `classifier` callable.
 
-    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1382)
+    clear\_backend\_reports()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1382)
     :   Clear structured optional-backend reports on this reader instance.
 
         Return type:
@@ -303,7 +303,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
         Type:
         :   Options for the companion file
 
-    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2258)
+    classmethod create(*\*input\_path*, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2258)
     :   Instantiate the appropriate reader for one or more sources.
 
         Accepts any mix of file paths, URL strings, and
@@ -525,7 +525,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    custom\_extractor\_kwargs[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L689)
+    custom\_extractor\_kwargs[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L689)
     :   Extra keyword arguments forwarded to [`custom_extractor`](#scikitplot.corpus.AudioReader.custom_extractor "scikitplot.corpus.AudioReader.custom_extractor") on every
         invocation. Merged into the call as `**custom_extractor_kwargs`.
 
@@ -540,7 +540,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L749)
+    default\_filter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L749)
     :   alias of [`CodeAwareFilter`](scikitplot.corpus.CodeAwareFilter.html#scikitplot.corpus.CodeAwareFilter "scikitplot.corpus._base.CodeAwareFilter")
 
     default\_language = None
@@ -595,7 +595,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
         [`default_filter`](#scikitplot.corpus.AudioReader.default_filter "scikitplot.corpus.AudioReader.default_filter") ([`DefaultFilter`](scikitplot.corpus.DefaultFilter.html#scikitplot.corpus.DefaultFilter "scikitplot.corpus.DefaultFilter") unless the reader says
         otherwise).
 
-    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2581)
+    classmethod from\_manifest(*manifest\_path*, *\**, *chunker=None*, *filter\_=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *encoding='utf-8'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2581)
     :   Build a `_MultiSourceReader` from a manifest file.
 
         The manifest is a text file with one source per line — either a
@@ -719,7 +719,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2777)
+    classmethod from\_url(*url*, *\**, *chunker=None*, *filter\_=None*, *filename\_override=None*, *default\_language=None*, *source\_type=None*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *doi=None*, *isbn=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2777)
     :   Instantiate the appropriate reader for a URL source.
 
         Dispatches to `YouTubeReader`
@@ -824,7 +824,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1723)
+    get\_documents()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1723)
     :   Yield validated [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument")
         instances for the input file.
 
@@ -870,7 +870,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L1029)
+    get\_raw\_chunks()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L1029)
     :   Attempts companion detection first. Falls back to Whisper only
         when `transcribe=True` and no companion was found. Classification
         via `classify=True` runs independently (can combine with
@@ -898,7 +898,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
         Return type:
         :   [*Generator*](https://docs.python.org/3/library/typing.html#typing.Generator "(in Python v3.15)")[[dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")], None, None]
 
-    input\_path[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L689)
+    input\_path[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L689)
     :   Path to the source file.
 
         For URL-based readers ([`WebReader`](scikitplot.corpus.WebReader.html#scikitplot.corpus.WebReader "scikitplot.corpus.WebReader"), [`YouTubeReader`](scikitplot.corpus.YouTubeReader.html#scikitplot.corpus.YouTubeReader "scikitplot.corpus.YouTubeReader")),
@@ -943,7 +943,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
         `text_truncated=True` (none when the limit falls between chunks) and
         logs a warning either way.
 
-    plan\_asr\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L1013)
+    plan\_asr\_backends()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L1013)
     :   Return the exact side-effect-free ASR backend preflight plan.
 
     segment\_duration: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 5.0
@@ -958,7 +958,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
         Type:
         :   Classification window overlap in seconds. Default
 
-    source\_provenance[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_audio.py#L689)
+    source\_provenance[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_audio.py#L689)
     :   Provenance overrides propagated into every yielded `CorpusDocument`.
 
         Keys may include `"source_type"`, `"source_title"`,
@@ -986,7 +986,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
     strict: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
     :   Raise when all Whisper backends fail instead of yielding no ASR chunks.
 
-    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2117)
+    classmethod subclass\_by\_type()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2117)
     :   Return a copy of the extension → reader class registry.
 
         Returns:
@@ -1006,7 +1006,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
         ```
 
-    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L2098)
+    classmethod supported\_types()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L2098)
     :   Return a sorted list of file extensions supported by registered readers.
 
         Returns:
@@ -1031,7 +1031,7 @@ class scikitplot.corpus.AudioReader(*input\_path*, *chunker=None*, *filter\_=Non
 
     txt\_as\_single\_chunk: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L1417)
+    validate\_input()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L1417)
     :   Assert that the input file exists and is readable.
 
         Raises:

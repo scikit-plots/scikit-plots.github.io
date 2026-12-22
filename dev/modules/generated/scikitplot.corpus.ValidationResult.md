@@ -1,6 +1,6 @@
 # ValidationResult
 
-class scikitplot.corpus.ValidationResult(*valid*, *errors=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1017)
+class scikitplot.corpus.ValidationResult(*valid*, *errors=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1017)
 :   Aggregate result of a validation pass.
 
     Parameters:
@@ -23,9 +23,9 @@ class scikitplot.corpus.ValidationResult(*valid*, *errors=<factory>*)[[source]](
 
     ```
 
-    errors: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[ValidationError](scikitplot.corpus.ValidationError.html#scikitplot.corpus.ValidationError "scikitplot.corpus._types.ValidationError")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1017)
+    errors: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[ValidationError](scikitplot.corpus.ValidationError.html#scikitplot.corpus.ValidationError "scikitplot.corpus._types.ValidationError")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1017)
 
-    raise\_if\_invalid(*context=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1038)
+    raise\_if\_invalid(*context=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1038)
     :   Raise a `ValueError` if this result is invalid.
 
         Parameters:
@@ -42,4 +42,4 @@ class scikitplot.corpus.ValidationResult(*valid*, *errors=<factory>*)[[source]](
         Return type:
         :   None
 
-    valid: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L1017)
+    valid: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L1017)

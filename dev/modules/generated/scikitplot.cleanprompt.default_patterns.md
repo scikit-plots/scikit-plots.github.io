@@ -1,6 +1,6 @@
 # default\_patterns
 
-scikitplot.cleanprompt.default\_patterns()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L764)
+scikitplot.cleanprompt.default\_patterns()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L764)
 :   Return the patterns enabled when a policy does not name `kinds`.
 
     Returns:

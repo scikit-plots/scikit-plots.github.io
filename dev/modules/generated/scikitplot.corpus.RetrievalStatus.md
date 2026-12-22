@@ -1,6 +1,6 @@
 # RetrievalStatus
 
-class scikitplot.corpus.RetrievalStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L71)
+class scikitplot.corpus.RetrievalStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L71)
 :   Outcome of a retrieval *operation* as a whole.
 
     **Examples**
@@ -11,27 +11,27 @@ class scikitplot.corpus.RetrievalStatus(*\*values*)[[source]](https://github.com
 
     ```
 
-    CANCELLED = 'cancelled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    CANCELLED = 'cancelled'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Aborted by budget, deadline or explicit cancellation.
 
-    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    DEGRADED = 'degraded'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   At least one requested leg did not run, or ran at reduced capability.
 
         Hits may be incomplete. A `DEGRADED` response always carries at least one
         [`ErrorRecord`](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus._diagnostics.ErrorRecord"); a degradation with no
         explanation is invalid.
 
-    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Every requested leg ran fully and correctly found zero hits.
 
         This value is only reachable when *all* requested legs actually ran. A
         query that returned nothing because a leg could not run is `DEGRADED`, not
         `EMPTY` – that distinction is the whole point of the envelope.
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   The operation could not be performed at all.
 
-    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    SUCCESS = 'success'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Every requested leg ran and at least one hit was found.
 
     capitalize(*/*)

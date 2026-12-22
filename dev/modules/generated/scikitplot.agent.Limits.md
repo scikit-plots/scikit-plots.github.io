@@ -1,6 +1,6 @@
 # Limits
 
-class scikitplot.agent.Limits(*max\_steps=16*, *max\_tool\_calls=None*, *max\_cost=None*, *max\_tokens=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L175)
+class scikitplot.agent.Limits(*max\_steps=16*, *max\_tool\_calls=None*, *max\_cost=None*, *max\_tokens=None*, *max\_seconds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L175)
 :   Stopping conditions: when a run stops, whatever the planner proposes.
 
     Parameters:
@@ -55,7 +55,7 @@ class scikitplot.agent.Limits(*max\_steps=16*, *max\_tool\_calls=None*, *max\_co
 
     max\_tool\_calls: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L232)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L232)
     :   Return a JSON-compatible mapping.
 
         Return type:

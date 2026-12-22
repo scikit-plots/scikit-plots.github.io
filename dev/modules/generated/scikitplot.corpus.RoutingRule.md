@@ -1,6 +1,6 @@
 # RoutingRule
 
-class scikitplot.corpus.RoutingRule(*shape*, *legs*, *phrases=()*, *matcher=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L138)
+class scikitplot.corpus.RoutingRule(*shape*, *legs*, *phrases=()*, *matcher=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L138)
 :   One shape: the words that reveal it and the evidence paths it needs.
 
     Parameters:
@@ -32,11 +32,11 @@ class scikitplot.corpus.RoutingRule(*shape*, *legs*, *phrases=()*, *matcher=None
         * **phrases** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]*)
         * **matcher** ([*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")*[**[*[*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *...**]**]**,* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
 
-    legs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L138)
+    legs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L138)
 
     matcher: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]], [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    matches(*tokens*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L196)
+    matches(*tokens*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L196)
     :   Return whether the query, as [`query_tokens`](scikitplot.corpus.query_tokens.html#scikitplot.corpus.query_tokens "scikitplot.corpus.query_tokens"), has this shape.
 
         Raises:
@@ -51,4 +51,4 @@ class scikitplot.corpus.RoutingRule(*shape*, *legs*, *phrases=()*, *matcher=None
 
     phrases: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    shape: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_routing.py#L138)
+    shape: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_routing.py#L138)

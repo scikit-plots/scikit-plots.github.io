@@ -1,6 +1,6 @@
 # OverlapStrategy
 
-class scikitplot.cleanprompt.OverlapStrategy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L63)
+class scikitplot.cleanprompt.OverlapStrategy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L63)
 :   How to arbitrate two detections that share characters.
 
     Attributes:
@@ -25,11 +25,11 @@ class scikitplot.cleanprompt.OverlapStrategy(*\*values*)[[source]](https://githu
     exactly the kind of hidden positional coupling that makes a redaction result
     unreproducible.
 
-    LONGEST\_WINS = 'LONGEST\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    LONGEST\_WINS = 'LONGEST\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
-    PRIORITY\_WINS = 'PRIORITY\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    PRIORITY\_WINS = 'PRIORITY\_WINS'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
-    STRICT = 'STRICT'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+    STRICT = 'STRICT'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

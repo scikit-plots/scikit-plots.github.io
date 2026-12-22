@@ -1,6 +1,6 @@
 # download\_url
 
-scikitplot.corpus.download\_url(*url*, *\**, *output\_path=None*, *max\_bytes=524288000*, *timeout=120*, *max\_redirects=10*, *max\_retries=3*, *retry\_backoff=1.0*, *skip\_ssrf\_check=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_url_handler.py#L1522)
+scikitplot.corpus.download\_url(*url*, *\**, *output\_path=None*, *max\_bytes=524288000*, *timeout=120*, *max\_redirects=10*, *max\_retries=3*, *retry\_backoff=1.0*, *skip\_ssrf\_check=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_url_handler.py#L1522)
 :   Download a URL to a local file.
 
     Parameters:

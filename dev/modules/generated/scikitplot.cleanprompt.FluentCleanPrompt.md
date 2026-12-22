@@ -1,6 +1,6 @@
 # FluentCleanPrompt
 
-class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L762)
+class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L762)
 :   Build a [`CleanPlan`](scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt.CleanPlan") one decision at a time.
 
     Parameters:
@@ -38,7 +38,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
 
     ```
 
-    action(*kind*, *action*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1015)
+    action(*kind*, *action*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1015)
     :   Choose what happens to one kind once detected.
 
         Parameters:
@@ -77,7 +77,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
 
         ```
 
-    allow(*\*terms*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L948)
+    allow(*\*terms*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L948)
     :   Never hide these exact strings.
 
         Parameters:
@@ -87,7 +87,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    build()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1111)
+    build()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1111)
     :   Return the plan, or raise listing every problem with it.
 
         Returns:
@@ -101,7 +101,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*CleanPlan*](scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt._plan.CleanPlan")
 
-    core(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L907)
+    core(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L907)
     :   Turn the built-in structural patterns on or off.
 
         Parameters:
@@ -111,7 +111,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    custom(*\*paths*, *conflict='error'*, *replace\_builtins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L874)
+    custom(*\*paths*, *conflict='error'*, *replace\_builtins=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L874)
     :   Add custom pack or format definitions from YAML or JSON files.
 
         Parameters:
@@ -136,7 +136,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    formats(*\*names*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L854)
+    formats(*\*names*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L854)
     :   Choose which formats are read: names, extensions, or `'all'`.
 
         Parameters:
@@ -157,7 +157,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    guard(*format='text'*, *verify=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1150)
+    guard(*format='text'*, *verify=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1150)
     :   Return a [`Guard`](scikitplot.cleanprompt.Guard.html#scikitplot.cleanprompt.Guard "scikitplot.cleanprompt._guard.Guard") for this plan.
 
         Parameters:
@@ -175,7 +175,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         :   * **format** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
             * **verify** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    hide(*\*terms*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L944)
+    hide(*\*terms*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L944)
     :   Hide these exact strings wherever they appear.
 
         Parameters:
@@ -185,7 +185,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    infer\_roles(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L930)
+    infer\_roles(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L930)
     :   Guess column roles from their names; reported as inferred.
 
         Parameters:
@@ -195,7 +195,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    keep(*\*parts*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L915)
+    keep(*\*parts*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L915)
     :   Send artefact parts removed by default: `outputs`, `figures`, `paths`.
 
         Parameters:
@@ -205,7 +205,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    materialize()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1131)
+    materialize()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1131)
     :   Return a [`Cleaner`](scikitplot.cleanprompt.Cleaner.html#scikitplot.cleanprompt.Cleaner "scikitplot.cleanprompt._runtime.Cleaner") for this plan.
 
         Returns:
@@ -217,7 +217,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
             :   If the plan does not validate, or an entity engine it asks for is
                 not usable.
 
-    ner(*engine='auto'*, *language='en'*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L936)
+    ner(*engine='auto'*, *language='en'*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L936)
     :   Turn on entity detection with `auto`, `spacy`, `nltk` or `both`.
 
         Parameters:
@@ -228,7 +228,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    packs(*\*names*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L834)
+    packs(*\*names*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L834)
     :   Choose packs: names, or `'all'`, `'auto'` or `'none'`.
 
         Parameters:
@@ -249,7 +249,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    pattern\_risk(*mode*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L986)
+    pattern\_risk(*mode*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L986)
     :   Choose what a risky custom pattern does: `warn`, `ignore` or `refuse`.
 
         Parameters:
@@ -277,7 +277,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    pattern\_timeout(*seconds*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1068)
+    pattern\_timeout(*seconds*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1068)
     :   Limit the time each document may spend in the patterns of custom packs.
 
         Parameters:
@@ -306,13 +306,13 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1103)
+    plan()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1103)
     :   Return the plan as it stands, without validating it.
 
         Return type:
         :   [*CleanPlan*](scikitplot.cleanprompt.CleanPlan.html#scikitplot.cleanprompt.CleanPlan "scikitplot.cleanprompt._plan.CleanPlan")
 
-    profile(*name*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L903)
+    profile(*name*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L903)
     :   Choose the core-pattern profile: `minimal`, `balanced` or `strict`.
 
         Parameters:
@@ -322,7 +322,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    remember(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L952)
+    remember(*enabled=True*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L952)
     :   Hide a value everywhere once it has been hidden anywhere (default on).
 
         **Notes**
@@ -339,7 +339,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    roles(*mapping=None*, *conflict='error'*, *\*\*named*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L919)
+    roles(*mapping=None*, *conflict='error'*, *\*\*named*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L919)
     :   Declare column roles, e.g. `roles(churned="target")`.
 
         Parameters:
@@ -350,7 +350,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    style(*name*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L911)
+    style(*name*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L911)
     :   Choose `placeholder` (`[EMAIL-1]`) or `surrogate` stand-ins.
 
         Parameters:
@@ -360,7 +360,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    surrogates(*path*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L967)
+    surrogates(*path*, *conflict='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L967)
     :   Use a custom surrogate set’s names (needs `style('surrogate')`).
 
         Parameters:
@@ -381,7 +381,7 @@ class scikitplot.cleanprompt.FluentCleanPrompt(*plan=None*)[[source]](https://gi
         Return type:
         :   [*FluentCleanPrompt*](#scikitplot.cleanprompt.FluentCleanPrompt "scikitplot.cleanprompt._plan.FluentCleanPrompt")
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L1107)
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L1107)
     :   Return every problem with the plan; empty when it can run.
 
         Return type:

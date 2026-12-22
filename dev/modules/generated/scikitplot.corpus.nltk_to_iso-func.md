@@ -1,6 +1,6 @@
 # nltk\_to\_iso
 
-scikitplot.corpus.nltk\_to\_iso(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_language_data.py#L1254)
+scikitplot.corpus.nltk\_to\_iso(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_language_data.py#L1254)
 :   Resolve a canonical NLTK language name to its primary ISO 639-1 code.
 
     Parameters:

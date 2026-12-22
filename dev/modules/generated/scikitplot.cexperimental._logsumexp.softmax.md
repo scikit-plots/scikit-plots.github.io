@@ -1,6 +1,6 @@
 # softmax
 
-scikitplot.cexperimental.\_logsumexp.softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexperimental/_logsumexp.py#L288)
+scikitplot.cexperimental.\_logsumexp.softmax(*x*, *axis=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexperimental/_logsumexp.py#L288)
 :   Compute the softmax function.
 
     The softmax function transforms each element of a collection by

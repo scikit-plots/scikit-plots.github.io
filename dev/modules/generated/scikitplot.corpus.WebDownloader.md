@@ -1,6 +1,6 @@
 # WebDownloader
 
-class scikitplot.corpus.WebDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *max\_retries=3*, *retry\_backoff=1.0*, *headers=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_web.py#L42)
+class scikitplot.corpus.WebDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *max\_retries=3*, *retry\_backoff=1.0*, *headers=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_web.py#L42)
 :   Generic HTTP/HTTPS file downloader.
 
     Delegates all network I/O, SSRF prevention, retry logic, and extension
@@ -111,7 +111,7 @@ class scikitplot.corpus.WebDownloader(*input\_url*, *output\_path=None*, *timeou
 
     block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L489)
+    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L489)
     :   Remove the temporary directory owned by this instance, if any.
 
         Safe to call multiple times. If `output_path` was supplied at
@@ -120,7 +120,7 @@ class scikitplot.corpus.WebDownloader(*input\_url*, *output\_path=None*, *timeou
         Return type:
         :   None
 
-    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_web.py#L139)
+    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_web.py#L139)
     :   Download the URL to a local file and return a [`DownloadResult`](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult").
 
         Returns:
@@ -156,7 +156,7 @@ class scikitplot.corpus.WebDownloader(*input\_url*, *output\_path=None*, *timeou
 
     headers: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_web.py#L42)
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_web.py#L42)
 
     max\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 104857600
 

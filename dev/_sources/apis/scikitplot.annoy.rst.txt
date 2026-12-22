@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _annoy_ref:
 
 scikitplot.annoy
@@ -8,7 +10,6 @@ scikitplot.annoy
 .. automodule:: scikitplot.annoy
 
 **User guide.** See the :ref:`annoy-index` section for further details.
-
 .. _annoy_ref-annoy--mod-cython--based--scikitplot-annoy-annoy:
 
 ANNoy (:mod:`cython` based ``scikitplot/annoy/_annoy``)
@@ -29,7 +30,6 @@ ANNoy (Approximate Nearest Neighbors Oh Yeah)
   :template: base.rst
     
   _annoy.Index
-
 .. _annoy_ref-annoy--cpp-based--scikitplot-cexternals-annoy:
 
 ANNoy (cpp based ``scikitplot/cexternals/_annoy``)
@@ -53,7 +53,6 @@ ANNoy (Approximate Nearest Neighbors Oh Yeah)
   AnnoyIndex  
   Index  
   threads_info
-
 .. _annoy_ref-annoy--cpp-based--py-class-scikitplot-annoy-index--mixins:
 
 ANNoy (cpp based :py:class:`~.scikitplot.annoy.Index` Mixins)

@@ -1,6 +1,6 @@
 # WordChunker
 
-class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L1070)
+class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *multilang\_config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L1070)
 :   Process a document at word level, producing normalised token chunks.
 
     Each output `Chunk` contains:
@@ -54,7 +54,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
 
     ```
 
-    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
+    attach\_embedding(*chunk*, *vector*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L788)
     :   Return a new `Chunk` with an embedding attached.
 
         Does NOT mutate the original `Chunk` (frozen dataclass).
@@ -99,7 +99,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
         2. `chunk.metadata["multilang"]["embedding"]` — inside the
            multilang bundle for model provenance tracking.
 
-    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
+    attach\_embedding\_batch(*chunks*, *vectors*, *\**, *model\_name=None*, *model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_multilang_mixin.py#L845)
     :   Return a new list of chunks with embeddings attached.
 
         Parameters:
@@ -133,7 +133,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Chunk*](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk")]
 
-    static build\_gensim\_dictionary(*token\_lists*, *no\_below=2*, *no\_above=0.9*, *keep\_n=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L1587)
+    static build\_gensim\_dictionary(*token\_lists*, *no\_below=2*, *no\_above=0.9*, *keep\_n=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L1587)
     :   Build a `gensim.corpora.Dictionary` from token lists.
 
         Parameters:
@@ -170,7 +170,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L1437)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L1437)
     :   Process *text* into word-level chunks.
 
         Parameters:
@@ -202,7 +202,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
         Return type:
         :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L1538)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L1538)
     :   Process a list of documents into word-level chunks.
 
         Parameters:
@@ -237,7 +237,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
     property config: [WordChunkerConfig](scikitplot.corpus.WordChunkerConfig.html#scikitplot.corpus.WordChunkerConfig "scikitplot.corpus._chunkers._word.WordChunkerConfig")
     :   The resolved [`WordChunkerConfig`](scikitplot.corpus.WordChunkerConfig.html#scikitplot.corpus.WordChunkerConfig "scikitplot.corpus.WordChunkerConfig") for this instance (read-only).
 
-    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L294)
+    config\_class[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L294)
     :   alias of [`WordChunkerConfig`](scikitplot.corpus.WordChunkerConfig.html#scikitplot.corpus.WordChunkerConfig "scikitplot.corpus._chunkers._word.WordChunkerConfig")
 
     text\_is\_source\_slice = False
@@ -249,7 +249,7 @@ class scikitplot.corpus.WordChunker(*config=None*, *gensim\_dictionary=None*, *m
         Type:
         :   `False`
 
-    static vocabulary\_stats(*token\_lists*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_word.py#L1640)
+    static vocabulary\_stats(*token\_lists*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_word.py#L1640)
     :   Compute vocabulary statistics over a corpus.
 
         Parameters:

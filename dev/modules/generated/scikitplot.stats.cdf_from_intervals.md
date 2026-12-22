@@ -1,0 +1,27 @@
+# cdf\_from\_intervals
+
+scikitplot.stats.cdf\_from\_intervals(*breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L1594)
+:   Construct a callable piecewise-linear CDF from a pair of arrays.
+
+    Take a pair of arrays in the format returned by fold\_intervals and
+    make a callable cumulative distribution function on the interval
+    (0,1).
+
+    Parameters:
+    :   **breaks**(N,) array of float
+        :   The boundaries of successive intervals.
+
+        **totals**(N-1,) array of float
+        :   The weight for each interval.
+
+    Returns:
+    :   **f**callable
+        :   A cumulative distribution function corresponding to the
+            piecewise-constant probability distribution given by breaks, weights
+
+    Parameters:
+    :   * **breaks** (*NDArray**[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
+        * **totals** (*NDArray**[*[*float*](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")*]*)
+
+    Return type:
+    :   Callable

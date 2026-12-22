@@ -1,6 +1,6 @@
 # EnvSnapshot
 
-class scikitplot.mlflow.EnvSnapshot(*\_data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L26)
+class scikitplot.mlflow.EnvSnapshot(*\_data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_env.py#L26)
 :   Full snapshot of process environment for strict restoration.
 
     Attributes:
@@ -14,7 +14,7 @@ class scikitplot.mlflow.EnvSnapshot(*\_data*)[[source]](https://github.com/sciki
 
     Restoration clears the current environment first to remove any session-added keys.
 
-    classmethod capture()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L48)
+    classmethod capture()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_env.py#L48)
     :   Capture the current process environment mapping.
 
         Returns:
@@ -27,7 +27,7 @@ class scikitplot.mlflow.EnvSnapshot(*\_data*)[[source]](https://github.com/sciki
     property data: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
     :   A copy of the full environment mapping.
 
-    restore()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_env.py#L60)
+    restore()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_env.py#L60)
     :   Restore the environment exactly to the captured snapshot.
 
         Returns:

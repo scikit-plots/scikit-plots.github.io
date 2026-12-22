@@ -1,6 +1,6 @@
 # Cleaner
 
-class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *chunk\_chars=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L492)
+class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *chunk\_chars=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L492)
 :   Apply one validated plan to text, files, folders and archives.
 
     Parameters:
@@ -60,13 +60,13 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
     catalog
     :   !! processed by numpydoc !!
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L706)
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L706)
     :   Drop every value this cleaner holds. It cannot be used afterwards.
 
         Return type:
         :   None
 
-    decode(*text*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1863)
+    decode(*text*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1863)
     :   Put values back into `text`.
 
         Parameters:
@@ -87,7 +87,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    decode\_archive(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1906)
+    decode\_archive(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1906)
     :   Restore every member of an encoded zip into a new zip.
 
         Parameters:
@@ -112,7 +112,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         > `restore_archive`
         :   The same, given a vault instead of a cleaner.
 
-    decode\_report(*text*, *strict=False*, *kinds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1730)
+    decode\_report(*text*, *strict=False*, *kinds=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1730)
     :   Put values back into `text` and say what was and was not restored.
 
         Parameters:
@@ -138,7 +138,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [RestorationResult](scikitplot.cleanprompt.RestorationResult.html#scikitplot.cleanprompt.RestorationResult "scikitplot.cleanprompt.RestorationResult")
 
-    decode\_tree(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1881)
+    decode\_tree(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1881)
     :   Restore every UTF-8 file under a folder into a mirror folder.
 
         Parameters:
@@ -163,7 +163,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         > `restore_tree`
         :   The same, given a vault instead of a cleaner.
 
-    encode\_archive(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1613)
+    encode\_archive(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1613)
     :   Encode every readable member of a zip into a new zip.
 
         Parameters:
@@ -196,7 +196,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         cleaners gives the same bytes. It is written to a temporary name and
         moved into place, so a failure never leaves half an archive.
 
-    encode\_bytes(*data*, *name*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1294)
+    encode\_bytes(*data*, *name*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1294)
     :   Encode a file’s bytes, choosing the format by name unless given.
 
         Parameters:
@@ -226,7 +226,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [*Encoded*](scikitplot.cleanprompt.Encoded.html#scikitplot.cleanprompt.Encoded "scikitplot.cleanprompt._runtime.Encoded")
 
-    encode\_file(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1355)
+    encode\_file(*path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1355)
     :   Encode one file from disk.
 
         Parameters:
@@ -251,7 +251,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [*Encoded*](scikitplot.cleanprompt.Encoded.html#scikitplot.cleanprompt.Encoded "scikitplot.cleanprompt._runtime.Encoded")
 
-    encode\_files(*paths*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1397)
+    encode\_files(*paths*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1397)
     :   Encode several files into the one shared vault, in the order given.
 
         Parameters:
@@ -272,7 +272,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[Encoded](scikitplot.cleanprompt.Encoded.html#scikitplot.cleanprompt.Encoded "scikitplot.cleanprompt.Encoded")]
 
-    encode\_text(*text*, *format='text'*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L858)
+    encode\_text(*text*, *format='text'*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L858)
     :   Encode a string read as one format.
 
         Parameters:
@@ -306,7 +306,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [*Encoded*](scikitplot.cleanprompt.Encoded.html#scikitplot.cleanprompt.Encoded "scikitplot.cleanprompt._runtime.Encoded")
 
-    encode\_tree(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1422)
+    encode\_tree(*source*, *target*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1422)
     :   Encode every readable file under a folder into a mirror folder.
 
         Parameters:
@@ -338,7 +338,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         so wrap it in `list` to run it all. A file that is skipped or
         refused is not written, and says why.
 
-    fingerprint()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L680)
+    fingerprint()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L680)
     :   Return the plan’s content fingerprint.
 
         Returns:
@@ -354,7 +354,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Type:
         :   Tuple of [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    handle()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L730)
+    handle()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L730)
     :   Return a [`Handle`](scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt.Handle") over every value removed.
 
         Returns:
@@ -365,7 +365,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [*Handle*](scikitplot.cleanprompt.Handle.html#scikitplot.cleanprompt.Handle "scikitplot.cleanprompt._api.Handle")
 
-    kinds\_in(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1829)
+    kinds\_in(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1829)
     :   Return the kinds of held values `text` refers to, sorted.
 
         Parameters:
@@ -390,7 +390,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         uses, so “would this text receive a value of kind K” and “does
         decoding put one there” cannot disagree (`CP-073`).
 
-    leaks(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L747)
+    leaks(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L747)
     :   Return the kinds of held values that still occur in `text`.
 
         Parameters:
@@ -429,7 +429,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Type:
         :   [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")
 
-    survey\_tree(*source*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L1456)
+    survey\_tree(*source*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L1456)
     :   Report what encoding a folder would do, writing nothing.
 
         Parameters:
@@ -453,7 +453,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         of each kind each holds. No file is written and this cleaner’s vault
         is unchanged — the survey runs on a scratch copy of the plan.
 
-    text\_format(*format*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L827)
+    text\_format(*format*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L827)
     :   Return the name of the text format `format` resolves to here.
 
         Parameters:
@@ -474,7 +474,7 @@ class scikitplot.cleanprompt.Cleaner(*plan=None*, *limits=None*, *prior=()*, *ch
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    vault()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_runtime.py#L716)
+    vault()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_runtime.py#L716)
     :   Return a vault of every value removed so far.
 
         Returns:

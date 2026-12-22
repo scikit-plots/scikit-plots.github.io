@@ -1,6 +1,6 @@
 # get\_path
 
-scikitplot.utils.\_path.get\_path(*\**, *filename=None*, *ext=None*, *file\_path=None*, *subfolder=None*, *add\_timestamp=False*, *return\_parts=False*, *overwrite=True*, *verbose=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L818)
+scikitplot.utils.\_path.get\_path(*\**, *filename=None*, *ext=None*, *file\_path=None*, *subfolder=None*, *add\_timestamp=False*, *return\_parts=False*, *overwrite=True*, *verbose=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_path.py#L818)
 :   Generate a full file path for saving result images, ensuring the target directory exists.
 
     Parameters:

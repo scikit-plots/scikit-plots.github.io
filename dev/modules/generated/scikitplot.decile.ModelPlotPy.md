@@ -1,6 +1,6 @@
 # ModelPlotPy
 
-class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *dataset\_labels=None*, *models=None*, *model\_labels=None*, *ntiles=10*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L362)
+class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *dataset\_labels=None*, *models=None*, *model\_labels=None*, *ntiles=10*, *seed=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L362)
 :   Decile/ntile analysis for sklearn classifiers.
 
     Parameters:
@@ -77,7 +77,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
     ```
 
-    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L722)
+    aggregate\_over\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L722)
     :   Aggregate counts and lift/gain metrics per ntile.
 
         Parameters:
@@ -111,7 +111,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
         ```
 
-    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L527)
+    get\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L527)
     :   Get parameters (sklearn-style API).
 
         Parameters:
@@ -142,7 +142,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
         ```
 
-    plotting\_scope(*scope='auto'*, *select\_model\_label=None*, *select\_dataset\_label=None*, *select\_targetclass=None*, *select\_smallest\_targetclass=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L861)
+    plotting\_scope(*scope='auto'*, *select\_model\_label=None*, *select\_dataset\_label=None*, *select\_targetclass=None*, *select\_smallest\_targetclass=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L861)
     :   Build `plot_input` subset according to a strict scope contract.
 
         Parameters:
@@ -232,7 +232,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
         ```
 
-    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L639)
+    prepare\_scores\_and\_ntiles()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L639)
     :   Compute per-row class probabilities and deterministic ntiles.
 
         Parameters:
@@ -270,7 +270,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
         ```
 
-    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L603)
+    reset\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L603)
     :   Reset all parameters to a default empty state.
 
         Parameters:
@@ -299,7 +299,7 @@ class scikitplot.decile.ModelPlotPy(*feature\_data=None*, *label\_data=None*, *d
 
         ```
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/_decile_modelplotpy.py#L567)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/_decile_modelplotpy.py#L567)
     :   Set parameters (sklearn-style API) and re-validate.
 
         Parameters:

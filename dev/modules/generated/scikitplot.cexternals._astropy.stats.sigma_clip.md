@@ -1,6 +1,6 @@
 # sigma\_clip
 
-scikitplot.cexternals.\_astropy.stats.sigma\_clip(*data*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *axis=None*, *masked=True*, *return\_bounds=False*, *copy=True*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L680)
+scikitplot.cexternals.\_astropy.stats.sigma\_clip(*data*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *axis=None*, *masked=True*, *return\_bounds=False*, *copy=True*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L680)
 :   Perform sigma-clipping on the provided data.
 
     The data will be iterated over, each time rejecting values that are

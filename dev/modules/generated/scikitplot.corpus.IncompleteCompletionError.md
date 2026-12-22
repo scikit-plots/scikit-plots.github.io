@@ -1,6 +1,6 @@
 # IncompleteCompletionError
 
-exception scikitplot.corpus.IncompleteCompletionError(*completion*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L165)
+exception scikitplot.corpus.IncompleteCompletionError(*completion*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L165)
 :   A completion that did not end normally (cut off, filtered, refused).
 
     Parameters:

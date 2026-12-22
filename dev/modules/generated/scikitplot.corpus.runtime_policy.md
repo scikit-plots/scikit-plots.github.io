@@ -1,6 +1,6 @@
 # runtime\_policy
 
-scikitplot.corpus.runtime\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L92)
+scikitplot.corpus.runtime\_policy(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L92)
 :   Resolve a runtime policy object, preset name, or mapping.
 
     Parameters:

@@ -1,6 +1,6 @@
 # canonical\_json
 
-scikitplot.agent.canonical\_json(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_canonical.py#L123)
+scikitplot.agent.canonical\_json(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_canonical.py#L123)
 :   Return the canonical JSON text of a plain value.
 
     Keys are sorted, separators carry no whitespace, non-ASCII text is kept

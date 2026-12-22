@@ -1,23 +1,23 @@
 # DtypeFamily
 
-class scikitplot.feature\_selection.DtypeFamily(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L65)
+class scikitplot.feature\_selection.DtypeFamily(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L65)
 :   Physical storage family of a column, read from its pandas dtype and values.
 
-    BOOLEAN = 'boolean'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    BOOLEAN = 'boolean'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    CATEGORICAL = 'categorical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    CATEGORICAL = 'categorical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    DATETIME = 'datetime'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    DATETIME = 'datetime'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    FLOAT = 'float'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    FLOAT = 'float'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    INTEGER = 'integer'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    INTEGER = 'integer'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    OBJECT = 'object'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    OBJECT = 'object'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    STRING = 'string'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    STRING = 'string'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    TIMEDELTA = 'timedelta'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    TIMEDELTA = 'timedelta'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

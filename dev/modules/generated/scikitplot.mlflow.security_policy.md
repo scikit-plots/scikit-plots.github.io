@@ -1,6 +1,6 @@
 # security\_policy
 
-scikitplot.mlflow.security\_policy(*policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_security.py#L826)
+scikitplot.mlflow.security\_policy(*policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_security.py#L826)
 :   Temporarily activate a [`SecurityPolicy`](scikitplot.mlflow.SecurityPolicy.html#scikitplot.mlflow.SecurityPolicy "scikitplot.mlflow.SecurityPolicy") for a context block.
 
     Parameters:

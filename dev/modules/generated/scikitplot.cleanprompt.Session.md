@@ -1,6 +1,6 @@
 # Session
 
-class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L532)
+class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L532)
 :   A conversation: consistent placeholders, and a vault with a lifetime.
 
     Parameters:
@@ -45,13 +45,13 @@ class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com
 
     ```
 
-    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L777)
+    clear()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L777)
     :   Drop every value this session holds.
 
         Return type:
         :   None
 
-    decode(*reply*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L663)
+    decode(*reply*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L663)
     :   Restore values in `reply` from everything seen this session.
 
         Parameters:
@@ -61,7 +61,7 @@ class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    decode\_report(*reply*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L668)
+    decode\_report(*reply*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L668)
     :   Restore `reply` and report what was and was not resolved.
 
         Returns:
@@ -71,7 +71,7 @@ class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com
         Parameters:
         :   **reply** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    encode(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L613)
+    encode(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L613)
     :   Redact `text`, keeping placeholders consistent with earlier turns.
 
         Parameters:
@@ -104,7 +104,7 @@ class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com
         Type:
         :   [RedactionPolicy](scikitplot.cleanprompt.RedactionPolicy.html#scikitplot.cleanprompt.RedactionPolicy "scikitplot.cleanprompt.RedactionPolicy")
 
-    report()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L741)
+    report()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L741)
     :   Return what this session has done and what it can and cannot detect.
 
         Returns:
@@ -134,7 +134,7 @@ class scikitplot.cleanprompt.Session(*\*\*options*)[[source]](https://github.com
         this submodule exists to keep out of anything that gets copied
         elsewhere.
 
-    roundtrip(*text*, *send*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_api.py#L680)
+    roundtrip(*text*, *send*, *\**, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_api.py#L680)
     :   Encode, hand to `send`, decode the answer.
 
         Parameters:

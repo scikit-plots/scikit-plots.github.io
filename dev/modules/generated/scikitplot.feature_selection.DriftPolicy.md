@@ -1,6 +1,6 @@
 # DriftPolicy
 
-class scikitplot.feature\_selection.DriftPolicy(*n\_bins=10*, *max\_categories=50*, *epsilon=0.0001*, *psi\_warn=0.1*, *psi\_alert=0.25*, *min\_count=30*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L587)
+class scikitplot.feature\_selection.DriftPolicy(*n\_bins=10*, *max\_categories=50*, *epsilon=0.0001*, *psi\_warn=0.1*, *psi\_alert=0.25*, *min\_count=30*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L587)
 :   How a drift reference is frozen and judged.
 
     Parameters:
@@ -43,7 +43,7 @@ class scikitplot.feature\_selection.DriftPolicy(*n\_bins=10*, *max\_categories=5
 
     psi\_warn: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 0.1
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L645)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L645)
     :   Return the config form.
 
         Return type:

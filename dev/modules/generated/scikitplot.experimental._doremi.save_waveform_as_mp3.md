@@ -1,6 +1,6 @@
 # save\_waveform\_as\_mp3
 
-scikitplot.experimental.\_doremi.save\_waveform\_as\_mp3(*waveform*, *file\_path='output.mp3'*, *sample\_rate=44100*, *amplitude\_int=32767*, *bitrate='192k'*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/note_io.py#L167)
+scikitplot.experimental.\_doremi.save\_waveform\_as\_mp3(*waveform*, *file\_path='output.mp3'*, *sample\_rate=44100*, *amplitude\_int=32767*, *bitrate='192k'*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/note_io.py#L167)
 :   Save waveform as an MP3 file using pydub and ffmpeg, with support for mono or stereo.
 
     Parameters:

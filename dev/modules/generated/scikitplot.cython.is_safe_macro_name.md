@@ -1,6 +1,6 @@
 # is\_safe\_macro\_name
 
-scikitplot.cython.is\_safe\_macro\_name(*name*, *\**, *allow\_reserved=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L440)
+scikitplot.cython.is\_safe\_macro\_name(*name*, *\**, *allow\_reserved=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L440)
 :   Return `True` when a C preprocessor macro name is safe to define.
 
     Parameters:

@@ -1,6 +1,6 @@
 # distance
 
-scikitplot.levenshtein.distance(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L430)
+scikitplot.levenshtein.distance(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L430)
 :   Return the Levenshtein edit distance between two sequences.
 
     Parameters:

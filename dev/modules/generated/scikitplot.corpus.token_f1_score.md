@@ -1,6 +1,6 @@
 # token\_f1\_score
 
-scikitplot.corpus.token\_f1\_score(*y\_true*, *y\_pred*, *\**, *normalize='squad'*, *tokenizer=None*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L343)
+scikitplot.corpus.token\_f1\_score(*y\_true*, *y\_pred*, *\**, *normalize='squad'*, *tokenizer=None*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L343)
 :   Token-overlap F1 between predicted and reference answers (SQuAD style).
 
     Parameters:

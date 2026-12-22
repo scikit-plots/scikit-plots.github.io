@@ -1,6 +1,6 @@
 # Tool
 
-class scikitplot.agent.Tool(*name*, *function*, *description=''*, *parameters=None*, *effect=ToolEffect.READ*, *scopes=frozenset({})*, *cost=1.0*, *idempotent=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L57)
+class scikitplot.agent.Tool(*name*, *function*, *description=''*, *parameters=None*, *effect=ToolEffect.READ*, *scopes=frozenset({})*, *cost=1.0*, *idempotent=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L57)
 :   One callable tool and the facts the gate chain decides on.
 
     Parameters:
@@ -83,7 +83,7 @@ class scikitplot.agent.Tool(*name*, *function*, *description=''*, *parameters=No
 
     cost: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 1.0
 
-    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L217)
+    describe()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L217)
     :   Return what a planner needs to call this tool, as JSON.
 
         Return type:
@@ -91,13 +91,13 @@ class scikitplot.agent.Tool(*name*, *function*, *description=''*, *parameters=No
 
     description: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    effect: [ToolEffect](scikitplot.agent.ToolEffect.html#scikitplot.agent.ToolEffect "scikitplot.agent._tools.ToolEffect") = 'read'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L)
+    effect: [ToolEffect](scikitplot.agent.ToolEffect.html#scikitplot.agent.ToolEffect "scikitplot.agent._tools.ToolEffect") = 'read'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L)
 
-    function: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L57)
+    function: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[...], [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L57)
 
     idempotent: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_tools.py#L57)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_tools.py#L57)
 
     parameters: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 

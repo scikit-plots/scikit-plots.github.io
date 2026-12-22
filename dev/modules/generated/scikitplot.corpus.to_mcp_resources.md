@@ -1,6 +1,6 @@
 # to\_mcp\_resources
 
-scikitplot.corpus.to\_mcp\_resources(*documents*, *\**, *uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L271)
+scikitplot.corpus.to\_mcp\_resources(*documents*, *\**, *uri\_prefix='corpus://'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L271)
 :   Convert documents to MCP `resources/read` response format.
 
     Parameters:

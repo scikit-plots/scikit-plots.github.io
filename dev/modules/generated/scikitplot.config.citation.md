@@ -1,6 +1,6 @@
 # citation
 
-scikitplot.config.citation(*which='all'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/config/_citation.py#L193)
+scikitplot.config.citation(*which='all'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/config/_citation.py#L193)
 :   Return a BibTeX citation of scikit-plots.
 
     Parameters:

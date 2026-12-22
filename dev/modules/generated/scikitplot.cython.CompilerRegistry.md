@@ -1,6 +1,6 @@
 # CompilerRegistry
 
-class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L317)
+class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L317)
 :   Thread-safe module-level registry of custom compiler callables.
 
     **Notes**
@@ -14,7 +14,7 @@ class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plo
     [`get_compiler`](scikitplot.cython.get_compiler.html#scikitplot.cython.get_compiler "scikitplot.cython.get_compiler"), and [`list_compilers`](scikitplot.cython.list_compilers.html#scikitplot.cython.list_compilers "scikitplot.cython.list_compilers") instead of
     instantiating this class directly.
 
-    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L376)
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L376)
     :   Retrieve a registered compiler by name.
 
         Parameters:
@@ -35,7 +35,7 @@ class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plo
         Return type:
         :   [*CustomCompilerProtocol*](scikitplot.cython.CustomCompilerProtocol.html#scikitplot.cython.CustomCompilerProtocol "scikitplot.cython._custom_compiler.CustomCompilerProtocol")
 
-    list()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L403)
+    list()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L403)
     :   Return sorted list of registered compiler names.
 
         Returns:
@@ -45,7 +45,7 @@ class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plo
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    register(*compiler*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L336)
+    register(*compiler*, *\**, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L336)
     :   Register a custom compiler callable.
 
         Parameters:
@@ -71,7 +71,7 @@ class scikitplot.cython.CompilerRegistry[[source]](https://github.com/scikit-plo
         Return type:
         :   None
 
-    unregister(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L415)
+    unregister(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L415)
     :   Remove a registered compiler.
 
         Parameters:

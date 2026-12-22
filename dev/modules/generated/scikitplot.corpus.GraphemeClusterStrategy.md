@@ -1,6 +1,6 @@
 # GraphemeClusterStrategy
 
-class scikitplot.corpus.GraphemeClusterStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L194)
+class scikitplot.corpus.GraphemeClusterStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L194)
 :   Grapheme-cluster-level fallback strategy for any script.
 
     Splits text into individual grapheme clusters (UAX #29 `\X`).
@@ -32,7 +32,7 @@ class scikitplot.corpus.GraphemeClusterStrategy[[source]](https://github.com/sci
 
     ```
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L225)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L225)
     :   Split *span* into grapheme-cluster or whitespace-word chunks.
 
         Parameters:

@@ -1,6 +1,6 @@
 # should\_colorize
 
-scikitplot.cleanprompt.should\_colorize(*stream=None*, *color=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_render.py#L59)
+scikitplot.cleanprompt.should\_colorize(*stream=None*, *color=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_render.py#L59)
 :   Decide whether to emit terminal colour.
 
     Parameters:

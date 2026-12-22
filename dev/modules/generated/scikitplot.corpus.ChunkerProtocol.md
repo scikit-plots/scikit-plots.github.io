@@ -1,6 +1,6 @@
 # ChunkerProtocol
 
-class scikitplot.corpus.ChunkerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L774)
+class scikitplot.corpus.ChunkerProtocol(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L774)
 :   Structural interface every chunker must satisfy.
 
     Any class that implements `chunk` and `chunk_batch` with the
@@ -12,7 +12,7 @@ class scikitplot.corpus.ChunkerProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
     `runtime_checkable` enables `isinstance(obj, ChunkerProtocol)`
     in pipeline validation and registry lookups.
 
-    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L788)
+    chunk(*text*, *doc\_id=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L788)
     :   Split a single document into chunks.
 
         Parameters:
@@ -36,7 +36,7 @@ class scikitplot.corpus.ChunkerProtocol(*\*args*, *\*\*kwargs*)[[source]](https:
         Return type:
         :   [*ChunkResult*](scikitplot.corpus.ChunkResult.html#scikitplot.corpus.ChunkResult "scikitplot.corpus._types.ChunkResult")
 
-    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_types.py#L811)
+    chunk\_batch(*texts*, *doc\_ids=None*, *extra\_metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_types.py#L811)
     :   Split a list of documents into chunks.
 
         Parameters:

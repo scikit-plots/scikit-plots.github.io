@@ -1,6 +1,6 @@
 # validate\_build\_inputs
 
-scikitplot.cython.validate\_build\_inputs(*\**, *policy=None*, *source=None*, *define\_macros=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *include\_dirs=None*, *libraries=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L538)
+scikitplot.cython.validate\_build\_inputs(*\**, *policy=None*, *source=None*, *define\_macros=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *include\_dirs=None*, *libraries=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L538)
 :   Validate build inputs against a [`SecurityPolicy`](scikitplot.cython.SecurityPolicy.html#scikitplot.cython.SecurityPolicy "scikitplot.cython.SecurityPolicy").
 
     Raises [`SecurityError`](scikitplot.cython.SecurityError.html#scikitplot.cython.SecurityError "scikitplot.cython.SecurityError") on the **first** violation found. All

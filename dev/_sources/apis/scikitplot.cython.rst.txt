@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _cython_ref:
 
 scikitplot.cython
@@ -8,7 +10,6 @@ scikitplot.cython
 .. automodule:: scikitplot.cython
 
 **User guide.** See the :ref:`cython-index` section for further details.
-
 .. _cython_ref-api-stability:
 
 API Stability
@@ -23,7 +24,6 @@ API Stability
   Stability  
   api_stability  
   list_api
-
 .. _cython_ref-build-an-extension-module--pkg-mod:
 
 Build an Extension Module (PKG/MOD)
@@ -39,7 +39,6 @@ Build an Extension Module (PKG/MOD)
   build_extension_module_result  
   build_extension_package_from_code_result  
   build_extension_package_from_paths_result
-
 .. _cython_ref-cache-management:
 
 Cache Management
@@ -70,7 +69,6 @@ Cache Management
   runtime_fingerprint  
   source_digest  
   write_meta
-
 .. _cython_ref-custom-compiler-protocol:
 
 Custom Compiler Protocol
@@ -100,7 +98,6 @@ Custom Compiler Protocol
   collect_header_dirs  
   PybindCompiler  
   CApiCompiler
-
 .. _cython_ref-cache-management-utilities:
 
 Cache Management Utilities
@@ -113,7 +110,6 @@ Cache Management Utilities
     
   cache_stats  
   gc_cache
-
 .. _cython_ref-loader-extension-module:
 
 Loader Extension Module
@@ -127,7 +123,6 @@ Loader Extension Module
   import_extension  
   import_extension_from_bytes  
   import_extension_from_path
-
 .. _cython_ref-locker-cross-platform-build:
 
 Locker Cross-platform Build
@@ -139,7 +134,6 @@ Locker Cross-platform Build
   :template: base.rst
     
   build_lock
-
 .. _cython_ref-pins-aliases-registry:
 
 Pins/Aliases Registry
@@ -155,7 +149,6 @@ Pins/Aliases Registry
   pin  
   resolve_pinned_key  
   unpin
-
 .. _cython_ref-profile-preset-builder:
 
 Profile Preset Builder
@@ -179,7 +172,6 @@ Profile Preset Builder
   resolve_profile  
   resolved_toolchain  
   runtime_capabilities
-
 .. _cython_ref-public-api:
 
 Public API
@@ -217,7 +209,6 @@ Public API
   purge_cache  
   register_cached_artifact_bytes  
   register_cached_artifact_path
-
 .. _cython_ref-result-types:
 
 Result Types
@@ -235,7 +226,6 @@ Result Types
   CacheGCResult  
   CacheStats  
   PackageBuildResult
-
 .. _cython_ref-security-guards:
 
 Security Guards
@@ -254,7 +244,6 @@ Security Guards
   is_safe_macro_name  
   is_safe_path  
   validate_build_inputs
-
 .. _cython_ref-template-and-workflow-assets:
 
 Template and Workflow Assets
@@ -288,7 +277,6 @@ Template and Workflow Assets
   validate_template_info  
   verify_template_assets  
   workflow_cli_template_path
-
 .. _cython_ref-small-utilities:
 
 Small utilities

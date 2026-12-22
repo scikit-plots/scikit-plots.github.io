@@ -1,6 +1,6 @@
 # build\_extension\_package\_from\_code\_result
 
-scikitplot.cython.build\_extension\_package\_from\_code\_result(*modules*, *\**, *package\_name*, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *annotate=False*, *view\_annotate=False*, *numpy\_support=True*, *numpy\_required=False*, *include\_dirs=None*, *library\_dirs=None*, *libraries=None*, *define\_macros=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *compiler\_directives=None*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_builder.py#L1655)
+scikitplot.cython.build\_extension\_package\_from\_code\_result(*modules*, *\**, *package\_name*, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *annotate=False*, *view\_annotate=False*, *numpy\_support=True*, *numpy\_required=False*, *include\_dirs=None*, *library\_dirs=None*, *libraries=None*, *define\_macros=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *compiler\_directives=None*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_builder.py#L1655)
 :   Compile a *package* of multiple extension modules from in-memory code strings.
 
     Parameters:

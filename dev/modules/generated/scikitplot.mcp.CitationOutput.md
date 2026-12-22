@@ -1,6 +1,6 @@
 # CitationOutput
 
-class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*, *doc\_id*, *score*, *also\_in=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_server.py#L78)
+class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*, *doc\_id*, *score*, *also\_in=<factory>*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_server.py#L78)
 :   Stable source metadata for one returned passage.
 
     Parameters:
@@ -18,7 +18,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
 
     anchor: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod construct(*\_fields\_set=None*, *\*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1564)
+    classmethod construct(*\_fields\_set=None*, *\*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1564)
     :   Parameters:
         :   * **\_fields\_set** ([*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* *None*)
             * **values** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
@@ -26,7 +26,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    copy(*\**, *include=None*, *exclude=None*, *update=None*, *deep=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1574)
+    copy(*\**, *include=None*, *exclude=None*, *update=None*, *deep=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1574)
     :   Returns a copy of the model.
 
         !!! warning “Deprecated”
@@ -52,7 +52,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   Self
 
-    dict(*\**, *include=None*, *exclude=None*, *by\_alias=False*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1390)
+    dict(*\**, *include=None*, *exclude=None*, *by\_alias=False*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1390)
     :   Parameters:
         :   * **include** ([*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
             * **exclude** ([*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
@@ -66,14 +66,14 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
 
     doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod from\_orm(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1545)
+    classmethod from\_orm(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1545)
     :   Parameters:
         :   **obj** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    json(*\**, *include=None*, *exclude=None*, *by\_alias=False*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *encoder=PydanticUndefined*, *models\_as\_dict=PydanticUndefined*, *\*\*dumps\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1415)
+    json(*\**, *include=None*, *exclude=None*, *by\_alias=False*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *encoder=PydanticUndefined*, *models\_as\_dict=PydanticUndefined*, *\*\*dumps\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1415)
     :   Parameters:
         :   * **include** ([*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
             * **exclude** ([*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*]* *|* [*set*](https://docs.python.org/3/builtins/stdtypes.html#set "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*Mapping*](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* *IncEx* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* [*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")*]* *|* *None*)
@@ -93,7 +93,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
     model\_config = {'extra': 'forbid'}
     :   Configuration for the model, should be a dictionary conforming to [`ConfigDict`][pydantic.config.ConfigDict].
 
-    classmethod model\_construct(*\_fields\_set=None*, *\*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L333)
+    classmethod model\_construct(*\_fields\_set=None*, *\*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L333)
     :   Creates a new instance of the `Model` class with validated data.
 
         Creates a new model setting `__dict__` and `__pydantic_fields_set__` from trusted or pre-validated data.
@@ -118,7 +118,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    model\_copy(*\**, *update=None*, *deep=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L410)
+    model\_copy(*\**, *update=None*, *deep=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L410)
     :   !!! abstract “Usage Documentation”
         :   [`model_copy`](../concepts/models.md#model-copy)
 
@@ -143,7 +143,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    model\_dump(*\**, *mode='python'*, *include=None*, *exclude=None*, *context=None*, *by\_alias=None*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *exclude\_computed\_fields=False*, *round\_trip=False*, *warnings=True*, *fallback=None*, *serialize\_as\_any=False*, *polymorphic\_serialization=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L472)
+    model\_dump(*\**, *mode='python'*, *include=None*, *exclude=None*, *context=None*, *by\_alias=None*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *exclude\_computed\_fields=False*, *round\_trip=False*, *warnings=True*, *fallback=None*, *serialize\_as\_any=False*, *polymorphic\_serialization=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L472)
     :   !!! abstract “Usage Documentation”
         :   [`model_dump`](../concepts/serialization.md#python-mode)
 
@@ -177,7 +177,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Dict*](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    model\_dump\_json(*\**, *indent=None*, *ensure\_ascii=False*, *include=None*, *exclude=None*, *context=None*, *by\_alias=None*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *exclude\_computed\_fields=False*, *round\_trip=False*, *warnings=True*, *fallback=None*, *serialize\_as\_any=False*, *polymorphic\_serialization=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L538)
+    model\_dump\_json(*\**, *indent=None*, *ensure\_ascii=False*, *include=None*, *exclude=None*, *context=None*, *by\_alias=None*, *exclude\_unset=False*, *exclude\_defaults=False*, *exclude\_none=False*, *exclude\_computed\_fields=False*, *round\_trip=False*, *warnings=True*, *fallback=None*, *serialize\_as\_any=False*, *polymorphic\_serialization=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L538)
     :   !!! abstract “Usage Documentation”
         :   [`model_dump_json`](../concepts/serialization.md#json-mode)
 
@@ -226,7 +226,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         :   A set of strings representing the fields that have been set,
             :   i.e. that were not filled from defaults.
 
-    classmethod model\_json\_schema(*by\_alias=None*, *ref\_template='#/$defs/{model}'*, *schema\_generator=<class 'pydantic.json\_schema.GenerateJsonSchema'>*, *mode='validation'*, *\**, *union\_format='any\_of'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L606)
+    classmethod model\_json\_schema(*by\_alias=None*, *ref\_template='#/$defs/{model}'*, *schema\_generator=<class 'pydantic.json\_schema.GenerateJsonSchema'>*, *mode='validation'*, *\**, *union\_format='any\_of'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L606)
     :   Generates a JSON schema for a model class.
 
         Parameters:
@@ -255,7 +255,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Dict*](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    classmethod model\_parametrized\_name(*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L647)
+    classmethod model\_parametrized\_name(*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L647)
     :   Compute the class name for parametrizations of generic classes.
 
         This method can be overridden to achieve a custom naming scheme for generic BaseModels.
@@ -274,7 +274,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    model\_post\_init(*context*, */*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L674)
+    model\_post\_init(*context*, */*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L674)
     :   Override this method to perform additional initialization after `__init__` and `model_construct`.
         This is useful if you want to do some validation that requires the entire model to be initialized.
 
@@ -284,7 +284,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   None
 
-    classmethod model\_rebuild(*\**, *force=False*, *raise\_errors=True*, *\_parent\_namespace\_depth=2*, *\_types\_namespace=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L679)
+    classmethod model\_rebuild(*\**, *force=False*, *raise\_errors=True*, *\_parent\_namespace\_depth=2*, *\_types\_namespace=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L679)
     :   Try to rebuild the pydantic-core schema for the model.
 
         This may be necessary when one of the annotations is a ForwardRef which could not be resolved during
@@ -303,7 +303,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | None
 
-    classmethod model\_validate(*obj*, *\**, *strict=None*, *extra=None*, *from\_attributes=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L748)
+    classmethod model\_validate(*obj*, *\**, *strict=None*, *extra=None*, *from\_attributes=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L748)
     :   Validate a pydantic model instance.
 
         If validation fails, the resulting [`ValidationError`][pydantic\_core.ValidationError] reports the
@@ -330,7 +330,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod model\_validate\_json(*json\_data*, *\**, *strict=None*, *extra=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L802)
+    classmethod model\_validate\_json(*json\_data*, *\**, *strict=None*, *extra=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L802)
     :   !!! abstract “Usage Documentation”
         :   [JSON Parsing](../concepts/json.md#json-parsing)
 
@@ -359,7 +359,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod model\_validate\_strings(*obj*, *\**, *strict=None*, *extra=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L851)
+    classmethod model\_validate\_strings(*obj*, *\**, *strict=None*, *extra=None*, *context=None*, *by\_alias=None*, *by\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L851)
     :   Validate the given object with string data against the Pydantic model.
 
         Parameters:
@@ -379,7 +379,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
 
     n: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    classmethod parse\_file(*path*, *\**, *content\_type=None*, *encoding='utf8'*, *proto=None*, *allow\_pickle=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1513)
+    classmethod parse\_file(*path*, *\**, *content\_type=None*, *encoding='utf8'*, *proto=None*, *allow\_pickle=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1513)
     :   Parameters:
         :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *Path*)
             * **content\_type** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
@@ -390,14 +390,14 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   Self
 
-    classmethod parse\_obj(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1449)
+    classmethod parse\_obj(*obj*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1449)
     :   Parameters:
         :   **obj** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod parse\_raw(*b*, *\**, *content\_type=None*, *encoding='utf8'*, *proto=None*, *allow\_pickle=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1459)
+    classmethod parse\_raw(*b*, *\**, *content\_type=None*, *encoding='utf8'*, *proto=None*, *allow\_pickle=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1459)
     :   Parameters:
         :   * **b** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*bytes*](https://docs.python.org/3/builtins/stdtypes.html#bytes "(in Python v3.15)"))
             * **content\_type** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* *None*)
@@ -408,7 +408,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   Self
 
-    classmethod schema(*by\_alias=True*, *ref\_template='#/$defs/{model}'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1651)
+    classmethod schema(*by\_alias=True*, *ref\_template='#/$defs/{model}'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1651)
     :   Parameters:
         :   * **by\_alias** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
             * **ref\_template** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
@@ -416,7 +416,7 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
         Return type:
         :   [*Dict*](https://docs.python.org/3/library/typing.html#typing.Dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    classmethod schema\_json(*\**, *by\_alias=True*, *ref\_template='#/$defs/{model}'*, *\*\*dumps\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1663)
+    classmethod schema\_json(*\**, *by\_alias=True*, *ref\_template='#/$defs/{model}'*, *\*\*dumps\_kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1663)
     :   Parameters:
         :   * **by\_alias** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
             * **ref\_template** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
@@ -431,14 +431,14 @@ class scikitplot.mcp.CitationOutput(*\**, *n*, *source\_uri*, *title*, *anchor*,
 
     title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    classmethod update\_forward\_refs(*\*\*localns*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1696)
+    classmethod update\_forward\_refs(*\*\*localns*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1696)
     :   Parameters:
         :   **localns** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 
         Return type:
         :   None
 
-    classmethod validate(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../pydantic/main.py#L1686)
+    classmethod validate(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../pydantic/main.py#L1686)
     :   Parameters:
         :   **value** ([*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)"))
 

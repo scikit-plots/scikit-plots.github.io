@@ -42,6 +42,7 @@ registry), thin magics (`_magics`, the only IPython import). This
 package imports nothing until a name is used.
 
 **User guide.** See the [Notebook magics](../user_guide/_ipymagic/index.html#ipymagic-index) section for further details.
+.. \_0\_ipymagic\_ref-notebook-magics–extension:
 
 ## Notebook magics: extension
 

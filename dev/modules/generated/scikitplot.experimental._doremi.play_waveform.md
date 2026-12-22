@@ -1,6 +1,6 @@
 # play\_waveform
 
-scikitplot.experimental.\_doremi.play\_waveform(*music*, *rate=None*, *file\_path=None*, *blocking=True*, *backend='auto'*, *save\_generated=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/waveform_playback.py#L62)
+scikitplot.experimental.\_doremi.play\_waveform(*music*, *rate=None*, *file\_path=None*, *blocking=True*, *backend='auto'*, *save\_generated=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/waveform_playback.py#L62)
 :   Play audio from a NumPy array using either IPython (for Jupyter) or sounddevice.
 
     Parameters:

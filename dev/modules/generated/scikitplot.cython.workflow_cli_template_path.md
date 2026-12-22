@@ -1,6 +1,6 @@
 # workflow\_cli\_template\_path
 
-scikitplot.cython.workflow\_cli\_template\_path()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L852)
+scikitplot.cython.workflow\_cli\_template\_path()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L852)
 :   Return the workflow CLI template path.
 
     Returns:

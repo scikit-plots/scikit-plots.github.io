@@ -1,6 +1,6 @@
 # JapaneseStrategy
 
-class scikitplot.corpus.JapaneseStrategy(*\**, *tagger\_args='-Owakati'*, *sudachi\_mode='C'*, *custom\_tokenizer\_key='japanese'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L601)
+class scikitplot.corpus.JapaneseStrategy(*\**, *tagger\_args='-Owakati'*, *sudachi\_mode='C'*, *custom\_tokenizer\_key='japanese'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L601)
 :   Multi-tier Japanese segmentation strategy.
 
     Probe order at `__init__` time (first available wins, probed once):
@@ -44,7 +44,7 @@ class scikitplot.corpus.JapaneseStrategy(*\**, *tagger\_args='-Owakati'*, *sudac
 
     ```
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L749)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L749)
     :   Segment Japanese *span* using the probed backend.
 
         Parameters:

@@ -1,6 +1,6 @@
 # list\_assessment\_providers
 
-scikitplot.feature\_selection.list\_assessment\_providers(*registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L616)
+scikitplot.feature\_selection.list\_assessment\_providers(*registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L616)
 :   Tabulate registered providers.
 
     Parameters:

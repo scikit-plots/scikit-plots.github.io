@@ -1,6 +1,6 @@
 # get\_corpus\_scorer\_names
 
-scikitplot.corpus.get\_corpus\_scorer\_names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_scorer.py#L506)
+scikitplot.corpus.get\_corpus\_scorer\_names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_scorer.py#L506)
 :   Return the names [`get_corpus_scorer`](scikitplot.corpus.get_corpus_scorer.html#scikitplot.corpus.get_corpus_scorer "scikitplot.corpus.get_corpus_scorer") accepts.
 
     Returns:

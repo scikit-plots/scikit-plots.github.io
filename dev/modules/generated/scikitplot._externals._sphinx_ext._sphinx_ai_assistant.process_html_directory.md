@@ -1,6 +1,6 @@
 # process\_html\_directory
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.process\_html\_directory(*input\_dir*, *\**, *output\_dir=None*, *selectors=None*, *theme\_preset=None*, *exclude\_patterns=None*, *strip\_tags=None*, *max\_workers=None*, *recursive=True*, *generate\_llms=False*, *base\_url=''*, *llms\_txt\_max\_entries=None*, *llms\_txt\_full\_content=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4115)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.process\_html\_directory(*input\_dir*, *\**, *output\_dir=None*, *selectors=None*, *theme\_preset=None*, *exclude\_patterns=None*, *strip\_tags=None*, *max\_workers=None*, *recursive=True*, *generate\_llms=False*, *base\_url=''*, *llms\_txt\_max\_entries=None*, *llms\_txt\_full\_content=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4115)
 :   Walk any HTML directory tree and convert pages to Markdown.
 
     This function is entirely **Sphinx-free** and works with any

@@ -1,6 +1,6 @@
 # CustomFilter
 
-class scikitplot.corpus.CustomFilter(*fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L288)
+class scikitplot.corpus.CustomFilter(*fn*, *\**, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L288)
 :   Wrap any callable as a [`FilterBase`](scikitplot.corpus.FilterBase.html#scikitplot.corpus.FilterBase "scikitplot.corpus._base.FilterBase").
 
     Parameters:
@@ -54,7 +54,7 @@ class scikitplot.corpus.CustomFilter(*fn*, *\**, *name=None*)[[source]](https://
 
     ```
 
-    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L362)
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L362)
     :   Return the result of the user-supplied filter callable.
 
         Parameters:

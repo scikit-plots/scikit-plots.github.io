@@ -1,6 +1,6 @@
 # ensure\_flags\_supported
 
-scikitplot.mlflow.ensure\_flags\_supported(*args*, *\**, *supported\_flags*, *context*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_cli_caps.py#L145)
+scikitplot.mlflow.ensure\_flags\_supported(*args*, *\**, *supported\_flags*, *context*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_cli_caps.py#L145)
 :   Validate that all long-form CLI flags in `args` are supported.
 
     Parameters:

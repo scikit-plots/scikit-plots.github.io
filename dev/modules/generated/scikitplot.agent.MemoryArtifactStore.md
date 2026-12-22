@@ -1,6 +1,6 @@
 # MemoryArtifactStore
 
-class scikitplot.agent.MemoryArtifactStore[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L114)
+class scikitplot.agent.MemoryArtifactStore[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L114)
 :   Keep artifacts in memory, as their canonical JSON text.
 
     **Examples**
@@ -13,7 +13,7 @@ class scikitplot.agent.MemoryArtifactStore[[source]](https://github.com/scikit-p
 
     ```
 
-    get(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L79)
+    get(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L79)
     :   Return the value stored under `key`.
 
         Raises:
@@ -29,7 +29,7 @@ class scikitplot.agent.MemoryArtifactStore[[source]](https://github.com/scikit-p
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    has(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L99)
+    has(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L99)
     :   Whether a value is stored under `key`.
 
         Parameters:
@@ -38,7 +38,7 @@ class scikitplot.agent.MemoryArtifactStore[[source]](https://github.com/scikit-p
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    put(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_artifacts.py#L59)
+    put(*value*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_artifacts.py#L59)
     :   Store `value` and return its digest.
 
         Parameters:

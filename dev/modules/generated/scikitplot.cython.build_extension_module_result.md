@@ -1,6 +1,6 @@
 # build\_extension\_module\_result
 
-scikitplot.cython.build\_extension\_module\_result(*\**, *code*, *source\_path*, *module\_name*, *cache\_dir*, *use\_cache*, *force\_rebuild*, *verbose*, *profile=None*, *annotate*, *view\_annotate*, *numpy\_support*, *numpy\_required*, *include\_dirs*, *library\_dirs*, *libraries*, *define\_macros*, *extra\_compile\_args*, *extra\_link\_args*, *compiler\_directives*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*, *build\_timeout\_s=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_builder.py#L439)
+scikitplot.cython.build\_extension\_module\_result(*\**, *code*, *source\_path*, *module\_name*, *cache\_dir*, *use\_cache*, *force\_rebuild*, *verbose*, *profile=None*, *annotate*, *view\_annotate*, *numpy\_support*, *numpy\_required*, *include\_dirs*, *library\_dirs*, *libraries*, *define\_macros*, *extra\_compile\_args*, *extra\_link\_args*, *compiler\_directives*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*, *build\_timeout\_s=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_builder.py#L439)
 :   Compile and import an extension module, with deterministic caching.
 
     Parameters:

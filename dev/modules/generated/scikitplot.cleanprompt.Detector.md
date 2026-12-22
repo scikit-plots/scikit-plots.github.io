@@ -1,6 +1,6 @@
 # Detector
 
-class scikitplot.cleanprompt.Detector(*name*, *kind*, *priority=50*, *confidence=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L58)
+class scikitplot.cleanprompt.Detector(*name*, *kind*, *priority=50*, *confidence=1.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L58)
 :   Base class for detectors.
 
     Subclasses implement [`detect`](#scikitplot.cleanprompt.Detector.detect "scikitplot.cleanprompt.Detector.detect"). The base class supplies the identity
@@ -34,7 +34,7 @@ class scikitplot.cleanprompt.Detector(*name*, *kind*, *priority=50*, *confidence
     confidence
     :   !! processed by numpydoc !!
 
-    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_detectors.py#L115)
+    detect(*text*, *policy*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_detectors.py#L115)
     :   Yield spans over `text`.
 
         Parameters:

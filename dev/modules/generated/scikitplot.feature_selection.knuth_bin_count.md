@@ -1,6 +1,6 @@
 # knuth\_bin\_count
 
-scikitplot.feature\_selection.knuth\_bin\_count(*values*, *min\_bins=1*, *max\_bins=100*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L187)
+scikitplot.feature\_selection.knuth\_bin\_count(*values*, *min\_bins=1*, *max\_bins=100*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L187)
 :   Return the equal-width bin count that maximises Knuth’s posterior.
 
     Parameters:

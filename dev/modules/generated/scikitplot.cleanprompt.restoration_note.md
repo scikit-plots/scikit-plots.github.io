@@ -1,6 +1,6 @@
 # restoration\_note
 
-scikitplot.cleanprompt.restoration\_note(*result*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_render.py#L207)
+scikitplot.cleanprompt.restoration\_note(*result*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_render.py#L207)
 :   Return a one-line, secret-free description of a restoration.
 
     Parameters:

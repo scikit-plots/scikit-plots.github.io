@@ -1,6 +1,6 @@
 # LogOddsFusion
 
-class scikitplot.corpus.LogOddsFusion(*base\_rate*, *weights=()*, *default\_weight=1.0*, *clip=1e-06*, *top\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L219)
+class scikitplot.corpus.LogOddsFusion(*base\_rate*, *weights=()*, *default\_weight=1.0*, *clip=1e-06*, *top\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L219)
 :   Pool calibrated legs as log-odds evidence into probabilities of relevance.
 
     Parameters:
@@ -56,13 +56,13 @@ class scikitplot.corpus.LogOddsFusion(*base\_rate*, *weights=()*, *default\_weig
 
     ```
 
-    base\_rate: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L219)
+    base\_rate: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L219)
 
     clip: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 1e-06
 
     default\_weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 1.0
 
-    fuse(*legs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L314)
+    fuse(*legs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L314)
     :   Fuse calibrated legs.
 
         Parameters:
@@ -91,7 +91,7 @@ class scikitplot.corpus.LogOddsFusion(*base\_rate*, *weights=()*, *default\_weig
 
     top\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    weight(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_logodds_fusion.py#L310)
+    weight(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_logodds_fusion.py#L310)
     :   Return the weight of the leg named `leg`.
 
         Parameters:

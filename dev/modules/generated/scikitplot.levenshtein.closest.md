@@ -1,6 +1,6 @@
 # closest
 
-scikitplot.levenshtein.closest(*query*, *choices*, *\**, *key=None*, *score\_cutoff=0.0*, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L581)
+scikitplot.levenshtein.closest(*query*, *choices*, *\**, *key=None*, *score\_cutoff=0.0*, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L581)
 :   Return the closest choice, or `None` for an empty iterable.
 
     Parameters:

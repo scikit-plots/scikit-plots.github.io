@@ -1,6 +1,6 @@
 # get\_pattern
 
-scikitplot.cleanprompt.get\_pattern(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L733)
+scikitplot.cleanprompt.get\_pattern(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L733)
 :   Return one pattern specification by kind.
 
     Parameters:

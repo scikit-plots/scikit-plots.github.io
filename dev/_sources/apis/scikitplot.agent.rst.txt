@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _agent_ref:
 
 scikitplot.agent
@@ -8,7 +10,6 @@ scikitplot.agent
 .. automodule:: scikitplot.agent
 
 **User guide.** See the :ref:`agent-index` section for further details.
-
 .. _agent_ref-agent-loop:
 
 Agent loop
@@ -23,7 +24,6 @@ Agent loop
   Decision  
   Action  
   Usage
-
 .. _agent_ref-sub-runs-and-evaluation:
 
 Sub-runs and evaluation
@@ -39,7 +39,6 @@ Sub-runs and evaluation
   evaluate_audit  
   AuditEvaluation  
   RunSummary
-
 .. _agent_ref-workflow-graphs:
 
 Workflow graphs
@@ -61,7 +60,6 @@ Workflow graphs
   REDUCERS  
   WorkflowError  
   WorkflowBranchError
-
 .. _agent_ref-artifacts:
 
 Artifacts
@@ -75,7 +73,6 @@ Artifacts
   ArtifactStore  
   MemoryArtifactStore  
   DirectoryArtifactStore
-
 .. _agent_ref-plans:
 
 Plans
@@ -90,7 +87,6 @@ Plans
   PlanStatus  
   MAX_PLAN_ITEMS  
   check_plan_change
-
 .. _agent_ref-tools--policy-and-limits:
 
 Tools, policy and limits
@@ -108,7 +104,6 @@ Tools, policy and limits
   Limits  
   GateKind  
   GateResult
-
 .. _agent_ref-run-state-and-approval:
 
 Run state and approval
@@ -130,7 +125,6 @@ Run state and approval
   StateStore  
   MemoryStore  
   JsonFileStore
-
 .. _agent_ref-audit-trail:
 
 Audit trail
@@ -146,7 +140,6 @@ Audit trail
   JsonlAuditSink  
   read_audit  
   verify_audit
-
 .. _agent_ref-errors:
 
 Errors
@@ -161,7 +154,6 @@ Errors
   ErrorCode  
   SchemaError  
   StateError
-
 .. _agent_ref-schemas-and-canonical-values:
 
 Schemas and canonical values

@@ -1,6 +1,6 @@
 # find\_entries\_by\_name
 
-scikitplot.cython.find\_entries\_by\_name(*cache\_dir*, *module\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L837)
+scikitplot.cython.find\_entries\_by\_name(*cache\_dir*, *module\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L837)
 :   Find module cache entries matching an exact module name.
 
     Parameters:

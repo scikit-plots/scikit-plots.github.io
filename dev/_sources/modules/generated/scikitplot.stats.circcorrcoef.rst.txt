@@ -1,0 +1,12 @@
+﻿circcorrcoef
+============
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: circcorrcoef
+
+.. minigallery:: scikitplot.stats.circcorrcoef
+   :add-heading: Gallery examples
+   :heading-level: -

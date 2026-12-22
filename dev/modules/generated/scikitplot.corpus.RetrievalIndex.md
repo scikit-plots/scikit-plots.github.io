@@ -1,6 +1,6 @@
 # RetrievalIndex
 
-class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L606)
+class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L606)
 :   Multi-mode similarity index over `CorpusDocument` collections.
 
     Parameters:
@@ -56,7 +56,7 @@ class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=No
                 index is built. A backend object without `provenance()` (one
                 assigned directly rather than selected) requested itself.
 
-    build(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L670)
+    build(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L670)
     :   Build the index from `CorpusDocument` instances.
 
         Parameters:
@@ -74,7 +74,7 @@ class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=No
         Return type:
         :   None
 
-    static check\_score\_fusion\_allowed(*hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L1553)
+    static check\_score\_fusion\_allowed(*hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L1553)
     :   Whether score-space fusion is defensible for these hits.
 
         Parameters:
@@ -138,7 +138,7 @@ class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=No
     property n\_documents: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
     :   Number of indexed documents.
 
-    query(*vector*, *k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L1742)
+    query(*vector*, *k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L1742)
     :   Vector-level ANN query returning `(doc_id, score)` pairs.
 
         This is the vector-index seam consumed by
@@ -170,7 +170,7 @@ class scikitplot.corpus.RetrievalIndex(*config=None*, *\**, *security\_filter=No
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]]
 
-    search(*query*, *\**, *config=None*, *query\_embedding=None*, *filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L956)
+    search(*query*, *\**, *config=None*, *query\_embedding=None*, *filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L956)
     :   Search the index.
 
         Parameters:

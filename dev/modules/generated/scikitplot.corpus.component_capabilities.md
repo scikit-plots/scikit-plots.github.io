@@ -1,6 +1,6 @@
 # component\_capabilities
 
-scikitplot.corpus.component\_capabilities(*names=None*, *\**, *role=None*, *selected=()*, *active=()*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L908)
+scikitplot.corpus.component\_capabilities(*names=None*, *\**, *role=None*, *selected=()*, *active=()*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L908)
 :   Return JSON-compatible readiness records for components.
 
     Unlike [`capability_snapshot`](scikitplot.corpus.capability_snapshot.html#scikitplot.corpus.capability_snapshot "scikitplot.corpus.capability_snapshot"), this API distinguishes package

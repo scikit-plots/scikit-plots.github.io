@@ -1,6 +1,6 @@
 # circstd
 
-scikitplot.cexternals.\_astropy.stats.circstd(*data*, *axis=None*, *weights=None*, *method='angular'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L195)
+scikitplot.cexternals.\_astropy.stats.circstd(*data*, *axis=None*, *weights=None*, *method='angular'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L195)
 :   Computes the circular standard deviation of an array of circular data.
 
     The standard deviation implemented here is based on the definitions given

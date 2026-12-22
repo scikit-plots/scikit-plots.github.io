@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _corpus_ref:
 
 scikitplot.corpus
@@ -8,7 +10,6 @@ scikitplot.corpus
 .. automodule:: scikitplot.corpus
 
 **User guide.** See the :ref:`corpus-index` section for further details.
-
 .. _corpus_ref-adapter-layer:
 
 Adapter layer
@@ -38,7 +39,6 @@ Adapter layer
   to_torch_dataloader  
   LangChainCorpusRetriever  
   MCPCorpusServer
-
 .. _corpus_ref-agentic-retrieval-session:
 
 Agentic Retrieval Session
@@ -63,7 +63,6 @@ Agentic Retrieval Session
   QueryShape  
   DEFAULT_ROUTING_POLICY  
   query_tokens
-
 .. _corpus_ref-archive-within-archive-handler:
 
 Archive within Archive Handler
@@ -76,7 +75,6 @@ Archive within Archive Handler
     
   extract_archive  
   is_archive
-
 .. _corpus_ref-artifact-handler:
 
 Artifact Handler
@@ -89,7 +87,6 @@ Artifact Handler
     
   ANNIndexArtifact  
   ArtifactError
-
 .. _corpus_ref-base-classes:
 
 Base Classes
@@ -116,7 +113,6 @@ Base Classes
   FilterBase  
   PipelineGuard  
   ReadCoverage
-
 .. _corpus_ref-capability-status:
 
 Capability Status
@@ -137,7 +133,6 @@ Capability Status
   capability_report  
   component_capabilities  
   default_capability_registry
-
 .. _corpus_ref-component-spec:
 
 Component Spec
@@ -153,7 +148,6 @@ Component Spec
   DiscoveryOutcome  
   DiscoveryStatus  
   component_catalog
-
 .. _corpus_ref-chunkers:
 
 Chunkers
@@ -249,7 +243,6 @@ Chunkers
   TibetanStrategy  
   WritingSystemAdapter  
   WritingSystemAdapterConfig
-
 .. _corpus_ref-corpus-builder:
 
 Corpus Builder
@@ -270,7 +263,6 @@ Corpus Builder
   BuildResult  
   BuilderConfig  
   CorpusBuilder
-
 .. _corpus_ref-custom-hooks:
 
 Custom Hooks
@@ -291,7 +283,6 @@ Custom Hooks
   FactoryCorpusBuilder  
   HookableCorpusPipeline  
   PipelineHooks
-
 .. _corpus_ref-diagnostic-error-record:
 
 Diagnostic Error Record
@@ -304,7 +295,6 @@ Diagnostic Error Record
     
   ErrorCategory  
   ErrorRecord
-
 .. _corpus_ref-downloader:
 
 Downloader
@@ -333,7 +323,6 @@ Downloader
   DownloadPlan  
   DownloadPolicy  
   download_policy
-
 .. _corpus_ref-embeddings:
 
 Embeddings
@@ -357,7 +346,6 @@ Embeddings
   DEFAULT_TEXT_MODEL  
   LLMTrainingExporter  
   MultimodalEmbeddingEngine
-
 .. _corpus_ref-embedding-manifest:
 
 Embedding Manifest
@@ -370,7 +358,6 @@ Embedding Manifest
     
   EmbeddingManifest  
   IncompatibleEmbeddingsError
-
 .. _corpus_ref-enricher:
 
 Enricher
@@ -386,7 +373,6 @@ Enricher
   NLPEnricher  
   SimpleEnricherSpec  
   SimpleFrequencyEnricher
-
 .. _corpus_ref-evaluation--retrieval-and-answer-metrics--scorers:
 
 Evaluation: Retrieval and Answer Metrics, Scorers
@@ -436,7 +422,6 @@ Evaluation: Retrieval and Answer Metrics, Scorers
   evaluate_retrieval  
   UndefinedMetricWarning  
   ranked_ids
-
 .. _corpus_ref-evaluation--llm-judges--answer-harness--agreement:
 
 Evaluation: LLM Judges, Answer Harness, Agreement
@@ -472,7 +457,6 @@ Evaluation: LLM Judges, Answer Harness, Agreement
   cohen_kappa  
   fleiss_kappa  
   krippendorff_alpha
-
 .. _corpus_ref-export:
 
 Export
@@ -485,7 +469,6 @@ Export
     
   export_documents  
   load_documents
-
 .. _corpus_ref-filter--backend-neutral--expressions:
 
 Filter (backend-neutral) Expressions
@@ -513,7 +496,6 @@ Filter (backend-neutral) Expressions
   filter_to_dict  
   filterable_fields  
   validate_filter
-
 .. _corpus_ref-generator-index:
 
 Generator Index
@@ -526,7 +508,6 @@ Generator Index
     
   IndexGeneration  
   derive_generation
-
 .. _corpus_ref-document-identity:
 
 Document Identity
@@ -545,7 +526,6 @@ Document Identity
   doc_id_scheme_of  
   uuid7  
   uuid7_unix_ms
-
 .. _corpus_ref-graph-node:
 
 Graph Node
@@ -564,7 +544,6 @@ Graph Node
   NodeKind  
   RelationType  
   derive_graph
-
 .. _corpus_ref-hierarchy-report:
 
 Hierarchy Report
@@ -580,7 +559,6 @@ Hierarchy Report
   children  
   descendants  
   validate_hierarchy
-
 .. _corpus_ref-metadata:
 
 Metadata
@@ -595,7 +573,6 @@ Metadata
   CorpusStats  
   compute_stats  
   provenance_from_filename
-
 .. _corpus_ref-normalizers:
 
 Normalizers
@@ -618,7 +595,6 @@ Normalizers
   TextNormalizer  
   TextNormalizerConfig  
   normalize_text
-
 .. _corpus_ref-pipeline:
 
 Pipeline
@@ -639,7 +615,6 @@ Pipeline
   CorpusPipeline  
   PipelineResult  
   create_corpus
-
 .. _corpus_ref-plan-fluent-facade:
 
 Plan Fluent Facade
@@ -661,7 +636,6 @@ Plan Fluent Facade
   ConfigConflictError  
   CorpusPlan  
   FluentCorpus
-
 .. _corpus_ref-readers:
 
 Readers
@@ -711,7 +685,6 @@ Readers
   ArchiveNestingError  
   ZipReader  
   TarReader
-
 .. _corpus_ref-registry:
 
 Registry
@@ -724,7 +697,6 @@ Registry
     
   ComponentRegistry  
   registry
-
 .. _corpus_ref-retrieval-response:
 
 Retrieval Response
@@ -740,7 +712,6 @@ Retrieval Response
   LegStatus  
   RetrievalResponse  
   RetrievalStatus
-
 .. _corpus_ref-retriever:
 
 Retriever
@@ -771,7 +742,6 @@ Retriever
   ProbabilityFusion  
   Retriever  
   fuse_by_rank
-
 .. _corpus_ref-retrieval-execution-plan:
 
 Retrieval Execution Plan
@@ -791,7 +761,6 @@ Retrieval Execution Plan
   StageKind  
   StageOutcome  
   StageStatus
-
 .. _corpus_ref-corrective-retrieval:
 
 Corrective Retrieval
@@ -809,7 +778,6 @@ Corrective Retrieval
   EvidenceGrade  
   GradeResult  
   TermCoverageGrader
-
 .. _corpus_ref-runtime-policy:
 
 Runtime Policy
@@ -826,7 +794,6 @@ Runtime Policy
   runtime_policy  
   CorpusPolicyBundle  
   corpus_policy_bundle
-
 .. _corpus_ref-optional-backend-policy:
 
 Optional Backend Policy
@@ -852,7 +819,6 @@ Optional Backend Policy
   asr_segment_metadata  
   plan_whisper_backends  
   transcribe_whisper
-
 .. _corpus_ref-samples-for-corpus-usage:
 
 Samples for Corpus Usage
@@ -864,7 +830,6 @@ Samples for Corpus Usage
   :template: base.rst
     
   HAMLET_TEXT
-
 .. _corpus_ref-schema:
 
 Schema
@@ -885,7 +850,6 @@ Schema
   CorpusDocument  
   documents_to_pandas  
   documents_to_polars
-
 .. _corpus_ref-similarity-backend:
 
 Similarity Backend
@@ -919,7 +883,6 @@ Similarity Backend
   PairwiseRanker  
   make_levenshtein_ranker  
   make_pairwise_ranker
-
 .. _corpus_ref-source:
 
 Source
@@ -933,7 +896,6 @@ Source
   CorpusSource  
   SourceEntry  
   SourceKind
-
 .. _corpus_ref-storage:
 
 Storage
@@ -958,7 +920,6 @@ Storage
   SQLiteStorage  
   StorageBase  
   StorageQuery
-
 .. _corpus_ref-type-contracts:
 
 Type Contracts
@@ -1005,7 +966,6 @@ Type Contracts
   PreprocessingStep  
   PreprocessingTrace  
   MultilangChunkMeta
-
 .. _corpus_ref-url-handler:
 
 URL Handler

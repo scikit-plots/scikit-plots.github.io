@@ -1,6 +1,6 @@
 # CleanPlan
 
-class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *custom=()*, *conflict='error'*, *profile=None*, *core=True*, *style='placeholder'*, *keep=()*, *roles=()*, *infer\_roles=False*, *ner='none'*, *language='en'*, *hide=()*, *allow=()*, *remember=True*, *pattern\_risk=None*, *pattern\_timeout=None*, *actions=()*, *surrogates=None*, *configured=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L101)
+class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *custom=()*, *conflict='error'*, *profile=None*, *core=True*, *style='placeholder'*, *keep=()*, *roles=()*, *infer\_roles=False*, *ner='none'*, *language='en'*, *hide=()*, *allow=()*, *remember=True*, *pattern\_risk=None*, *pattern\_timeout=None*, *actions=()*, *surrogates=None*, *configured=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L101)
 :   Everything a cleaner needs to know, and nothing it discovers.
 
     Parameters:
@@ -114,7 +114,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     allow: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L196)
+    as\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L196)
     :   Return the plan as plain data.
 
         Returns:
@@ -126,7 +126,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L241)
+    catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L241)
     :   Return the catalog this plan resolves against.
 
         Returns:
@@ -144,7 +144,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     custom: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    fingerprint()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L419)
+    fingerprint()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L419)
     :   Return a digest of the selection and the definitions it resolves to.
 
         Returns:
@@ -160,7 +160,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     formats: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ('all',)
 
-    formats\_selection()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L233)
+    formats\_selection()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L233)
     :   Return `formats` in the form [`Catalog.resolve_formats`](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog.resolve_formats "scikitplot.cleanprompt.Catalog.resolve_formats") takes.
 
         Return type:
@@ -178,13 +178,13 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     packs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ('auto',)
 
-    packs\_selection()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L225)
+    packs\_selection()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L225)
     :   Return `packs` in the form [`Catalog.resolve_packs`](scikitplot.cleanprompt.Catalog.html#scikitplot.cleanprompt.Catalog.resolve_packs "scikitplot.cleanprompt.Catalog.resolve_packs") takes.
 
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    pattern\_findings()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L283)
+    pattern\_findings()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L283)
     :   Return every pattern-risk finding in this plan’s custom packs.
 
         Returns:
@@ -198,7 +198,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     pattern\_risk: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    pattern\_risk\_mode()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L298)
+    pattern\_risk\_mode()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L298)
     :   Return the pattern-risk mode in force for this plan.
 
         Returns:
@@ -215,7 +215,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     pattern\_timeout: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    pattern\_timeout\_seconds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L315)
+    pattern\_timeout\_seconds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L315)
     :   Return the custom-pattern time limit in force for this plan.
 
         Returns:
@@ -239,7 +239,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     style: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'placeholder'
 
-    surrogate\_set()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L259)
+    surrogate\_set()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L259)
     :   Return the plan’s custom surrogate set, loaded and validated, or None.
 
         Returns:
@@ -255,7 +255,7 @@ class scikitplot.cleanprompt.CleanPlan(*packs=('auto',)*, *formats=('all',)*, *c
 
     surrogates: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_plan.py#L333)
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_plan.py#L333)
     :   Return every problem with this plan, without raising.
 
         Returns:

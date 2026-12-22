@@ -1,6 +1,6 @@
 # session\_from\_toml
 
-scikitplot.mlflow.session\_from\_toml(*toml\_path*, *\**, *profile='local'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L526)
+scikitplot.mlflow.session\_from\_toml(*toml\_path*, *\**, *profile='local'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_session.py#L526)
 :   Create an MLflow session using a shared project TOML config.
 
     **Notes**

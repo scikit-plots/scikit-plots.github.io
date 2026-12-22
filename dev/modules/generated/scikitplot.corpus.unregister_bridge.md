@@ -1,6 +1,6 @@
 # unregister\_bridge
 
-scikitplot.corpus.unregister\_bridge(*chunker\_class*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L492)
+scikitplot.corpus.unregister\_bridge(*chunker\_class*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L492)
 :   Remove a previously registered bridge for *chunker\_class*.
 
     Parameters:

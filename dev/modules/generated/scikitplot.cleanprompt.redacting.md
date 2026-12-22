@@ -1,6 +1,6 @@
 # redacting
 
-class scikitplot.cleanprompt.redacting(*secrets=None*, *logger=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L439)
+class scikitplot.cleanprompt.redacting(*secrets=None*, *logger=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L439)
 :   Scrub known secrets from log records for the duration of a block.
 
     Parameters:

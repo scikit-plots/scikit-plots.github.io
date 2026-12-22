@@ -1,6 +1,6 @@
 # SufficiencySignals
 
-class scikitplot.corpus.SufficiencySignals(*retrieval\_succeeded*, *provenance\_complete*, *independent\_evidence*, *required\_entities\_covered*, *subquestions\_answered*, *graph\_path\_found*, *conflicts\_detected*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+class scikitplot.corpus.SufficiencySignals(*retrieval\_succeeded*, *provenance\_complete*, *independent\_evidence*, *required\_entities\_covered*, *subquestions\_answered*, *graph\_path\_found*, *conflicts\_detected*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 :   The seven deterministic signals, computed before any model judgement.
 
     **Notes**
@@ -18,21 +18,21 @@ class scikitplot.corpus.SufficiencySignals(*retrieval\_succeeded*, *provenance\_
         * **graph\_path\_found** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * **conflicts\_detected** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    conflicts\_detected: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    conflicts\_detected: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    graph\_path\_found: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    graph\_path\_found: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    independent\_evidence: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    independent\_evidence: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    provenance\_complete: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    provenance\_complete: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    required\_entities\_covered: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    required\_entities\_covered: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    retrieval\_succeeded: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    retrieval\_succeeded: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    subquestions\_answered: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L368)
+    subquestions\_answered: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L368)
 
-    sufficient(*\**, *min\_evidence=2*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L387)
+    sufficient(*\**, *min\_evidence=2*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L387)
     :   Whether the evidence is deterministically sufficient.
 
         Parameters:
@@ -41,7 +41,7 @@ class scikitplot.corpus.SufficiencySignals(*retrieval\_succeeded*, *provenance\_
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_agentic.py#L396)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_agentic.py#L396)
     :   Return a JSON-compatible mapping.
 
         Return type:

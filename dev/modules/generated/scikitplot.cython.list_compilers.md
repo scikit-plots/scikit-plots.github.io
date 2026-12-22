@@ -1,6 +1,6 @@
 # list\_compilers
 
-scikitplot.cython.list\_compilers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L503)
+scikitplot.cython.list\_compilers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L503)
 :   Return sorted list of registered custom compiler names.
 
     Returns:

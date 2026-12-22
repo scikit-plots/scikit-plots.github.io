@@ -1,0 +1,12 @@
+﻿mad\_std
+========
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: mad_std
+
+.. minigallery:: scikitplot.stats.mad_std
+   :add-heading: Gallery examples
+   :heading-level: -

@@ -1,0 +1,16 @@
+﻿SigmaClip
+=========
+
+.. class 
+
+.. currentmodule:: scikitplot.stats
+
+.. autoclass:: SigmaClip
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.stats.SigmaClip scikitplot.stats.SigmaClip.__init__ 
+   :add-heading: Gallery examples
+   :heading-level: -

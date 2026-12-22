@@ -1,6 +1,6 @@
 # peek\_cache\_dir
 
-scikitplot.cython.peek\_cache\_dir(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L265)
+scikitplot.cython.peek\_cache\_dir(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L265)
 :   Resolve the cache directory path without creating it.
 
     Parameters:

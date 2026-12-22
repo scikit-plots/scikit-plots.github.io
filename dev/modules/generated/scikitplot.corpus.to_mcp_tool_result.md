@@ -1,6 +1,6 @@
 # to\_mcp\_tool\_result
 
-scikitplot.corpus.to\_mcp\_tool\_result(*documents*, *\**, *tool\_name='corpus\_search'*, *is\_error=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L324)
+scikitplot.corpus.to\_mcp\_tool\_result(*documents*, *\**, *tool\_name='corpus\_search'*, *is\_error=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L324)
 :   Format documents as an MCP `tools/call` response.
 
     Parameters:

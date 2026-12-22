@@ -1,6 +1,6 @@
 # McpServer
 
-class scikitplot.cleanprompt.McpServer(*make\_guard*, *roots*, *name='cleanprompt'*, *version='1.0.0'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_mcp.py#L240)
+class scikitplot.cleanprompt.McpServer(*make\_guard*, *roots*, *name='cleanprompt'*, *version='1.0.0'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_mcp.py#L240)
 :   Answer MCP requests with cleanprompt tools.
 
     Parameters:
@@ -29,13 +29,13 @@ class scikitplot.cleanprompt.McpServer(*make\_guard*, *roots*, *name='cleanpromp
     the server’s state — no I/O — which is what makes the protocol testable
     without a subprocess; `serve` only moves lines.
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_mcp.py#L557)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_mcp.py#L557)
     :   Drop every value held.
 
         Return type:
         :   None
 
-    handle(*message*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_mcp.py#L288)
+    handle(*message*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_mcp.py#L288)
     :   Return the response to one JSON-RPC message, or `None`.
 
         Parameters:

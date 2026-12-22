@@ -1,6 +1,6 @@
 # is\_meta\_schema\_compatible
 
-scikitplot.cython.is\_meta\_schema\_compatible(*meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L83)
+scikitplot.cython.is\_meta\_schema\_compatible(*meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L83)
 :   Return whether `meta` can be trusted by the current reader.
 
     Compatible means the entry’s schema version is a version this library knows

@@ -1,6 +1,6 @@
 # verify\_audit
 
-scikitplot.agent.verify\_audit(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L311)
+scikitplot.agent.verify\_audit(*records*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L311)
 :   Check every run’s hash chain in `records`.
 
     Parameters:

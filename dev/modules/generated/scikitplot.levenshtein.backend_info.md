@@ -1,6 +1,6 @@
 # backend\_info
 
-scikitplot.levenshtein.backend\_info(*name='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L176)
+scikitplot.levenshtein.backend\_info(*name='auto'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L176)
 :   Return capability information for one backend.
 
     `auto` returns information for the backend that would currently be used.

@@ -1,6 +1,6 @@
 # ArtifactsFacade
 
-class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L30)
+class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L30)
 :   Artifact helper facade bound to a specific MLflow client/URI.
 
     Parameters:
@@ -26,7 +26,7 @@ class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[s
 
     client: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)") = None
 
-    download(*run\_id*, *artifact\_path*, *dst\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L76)
+    download(*run\_id*, *artifact\_path*, *dst\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L76)
     :   Download an artifact from a run.
 
         Parameters:
@@ -61,7 +61,7 @@ class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[s
         which applies the same preference order: modern public API first, then
         session-bound client fallback.
 
-    list(*run\_id*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L56)
+    list(*run\_id*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L56)
     :   List artifacts for a run.
 
         Parameters:
@@ -82,7 +82,7 @@ class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[s
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    log\_file(*local\_path*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L117)
+    log\_file(*local\_path*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L117)
     :   Log a local file as an artifact.
 
         Parameters:
@@ -102,7 +102,7 @@ class scikitplot.mlflow.ArtifactsFacade(*mlflow\_module=None*, *client=None*)[[s
         Return type:
         :   None
 
-    log\_files(*local\_paths*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_facade.py#L140)
+    log\_files(*local\_paths*, *artifact\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_facade.py#L140)
     :   Log multiple local files as artifacts.
 
         Parameters:

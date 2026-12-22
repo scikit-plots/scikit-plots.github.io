@@ -1,6 +1,6 @@
 # materialize\_plan
 
-scikitplot.corpus.materialize\_plan(*plan*, *\**, *policy=None*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L648)
+scikitplot.corpus.materialize\_plan(*plan*, *\**, *policy=None*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L648)
 :   Resolve a validated [`CorpusPlan`](scikitplot.corpus.CorpusPlan.html#scikitplot.corpus.CorpusPlan "scikitplot.corpus.CorpusPlan") into runtime components.
 
     Materialization does not read `plan.source`. It constructs only the

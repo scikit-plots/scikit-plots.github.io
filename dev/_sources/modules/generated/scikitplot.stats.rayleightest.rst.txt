@@ -1,0 +1,12 @@
+﻿rayleightest
+============
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: rayleightest
+
+.. minigallery:: scikitplot.stats.rayleightest
+   :add-heading: Gallery examples
+   :heading-level: -

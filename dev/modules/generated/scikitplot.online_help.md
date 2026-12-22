@@ -1,6 +1,6 @@
 # online\_help
 
-scikitplot.online\_help(*query=''*, *docs\_root\_url='https://scikit-plots.github.io/'*, *search\_page='search.html'*, *new\_window=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/__init__.py#L618)
+scikitplot.online\_help(*query=''*, *docs\_root\_url='https://scikit-plots.github.io/'*, *search\_page='search.html'*, *new\_window=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/__init__.py#L618)
 :   Open the online documentation search page in the default web browser.
 
     Parameters:

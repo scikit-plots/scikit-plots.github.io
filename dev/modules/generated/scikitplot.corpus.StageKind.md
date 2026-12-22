@@ -1,21 +1,21 @@
 # StageKind
 
-class scikitplot.corpus.StageKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L98)
+class scikitplot.corpus.StageKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L98)
 :   One stage of a plan, in execution order.
 
-    COMPRESS = 'compress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    COMPRESS = 'compress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   Spans of each hit’s text kept as context.
 
-    FUSE = 'fuse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    FUSE = 'fuse'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   The queries’ rankings fused into one (only with two or more queries).
 
-    RERANK = 'rerank'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    RERANK = 'rerank'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   New scores for the first `rerank_depth` hits.
 
-    RETRIEVE = 'retrieve'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    RETRIEVE = 'retrieve'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   `index.search` for each query.
 
-    TRANSFORM = 'transform'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L)
+    TRANSFORM = 'transform'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L)
     :   Query to one or more queries (rewrite, multi-query, decomposition).
 
     capitalize(*/*)

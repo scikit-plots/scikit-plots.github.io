@@ -1,6 +1,6 @@
 # dump\_project\_config\_yaml
 
-scikitplot.mlflow.dump\_project\_config\_yaml(*cfg=None*, *path=None*, *\**, *profile='local'*, *source\_config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L900)
+scikitplot.mlflow.dump\_project\_config\_yaml(*cfg=None*, *path=None*, *\**, *profile='local'*, *source\_config\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L900)
 :   Write a ProjectConfig to a YAML file.
 
     This function supports two strict modes:

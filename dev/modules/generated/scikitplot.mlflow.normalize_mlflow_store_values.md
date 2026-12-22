@@ -1,6 +1,6 @@
 # normalize\_mlflow\_store\_values
 
-scikitplot.mlflow.normalize\_mlflow\_store\_values(*\**, *backend\_store\_uri*, *default\_artifact\_root*, *base\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_project.py#L426)
+scikitplot.mlflow.normalize\_mlflow\_store\_values(*\**, *backend\_store\_uri*, *default\_artifact\_root*, *base\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_project.py#L426)
 :   Normalize local store values for consistent multi-script usage.
 
     Deterministic normalization rules:

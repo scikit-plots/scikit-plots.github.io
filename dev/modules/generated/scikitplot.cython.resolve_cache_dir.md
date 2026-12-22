@@ -1,6 +1,6 @@
 # resolve\_cache\_dir
 
-scikitplot.cython.resolve\_cache\_dir(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L229)
+scikitplot.cython.resolve\_cache\_dir(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L229)
 :   Resolve and create the cache directory.
 
     Parameters:

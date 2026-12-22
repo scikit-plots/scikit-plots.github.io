@@ -1,6 +1,6 @@
 # IndicAksharaStrategy
 
-class scikitplot.corpus.IndicAksharaStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L905)
+class scikitplot.corpus.IndicAksharaStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L905)
 :   Grapheme-cluster segmentation for Indic scripts.
 
     Devanagari, Tamil, Telugu, Kannada, Malayalam, Sinhala, and other Indic
@@ -10,7 +10,7 @@ class scikitplot.corpus.IndicAksharaStrategy[[source]](https://github.com/scikit
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L919)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L919)
     :   Segment Indic *span* at grapheme-cluster (aksara) granularity.
 
         Parameters:

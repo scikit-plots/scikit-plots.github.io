@@ -1,6 +1,6 @@
 # filter\_to\_dict
 
-scikitplot.corpus.filter\_to\_dict(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L588)
+scikitplot.corpus.filter\_to\_dict(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L588)
 :   Return the JSON form of a filter expression.
 
     Parameters:

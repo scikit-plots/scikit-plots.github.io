@@ -1,6 +1,6 @@
 # error\_log
 
-scikitplot.logging.error\_log(*error\_msg*, *\*args*, *level=40*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1514)
+scikitplot.logging.error\_log(*error\_msg*, *\*args*, *level=40*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1514)
 :   Log an error-like message at a specified level.
 
     Parameters:

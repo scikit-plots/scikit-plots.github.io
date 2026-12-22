@@ -1,6 +1,6 @@
 # get\_lemmatizer
 
-scikitplot.corpus.get\_lemmatizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L909)
+scikitplot.corpus.get\_lemmatizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L909)
 :   Retrieve a registered lemmatizer by name.
 
     Parameters:

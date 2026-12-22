@@ -1,6 +1,6 @@
 # FeatureStats
 
-class scikitplot.feature\_selection.FeatureStats(*name*, *dtype*, *family*, *n\_rows*, *n\_missing*, *n\_non\_null*, *n\_unique=None*, *top\_count=None*, *ordered=None*, *n\_finite=None*, *n\_inf=None*, *min=None*, *max=None*, *mean=None*, *std=None*, *q1=None*, *median=None*, *q3=None*, *skewness=None*, *kurtosis=None*, *integer\_valued=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+class scikitplot.feature\_selection.FeatureStats(*name*, *dtype*, *family*, *n\_rows*, *n\_missing*, *n\_non\_null*, *n\_unique=None*, *top\_count=None*, *ordered=None*, *n\_finite=None*, *n\_inf=None*, *min=None*, *max=None*, *mean=None*, *std=None*, *q1=None*, *median=None*, *q3=None*, *skewness=None*, *kurtosis=None*, *integer\_valued=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 :   Training statistics of one column.
 
     Parameters:
@@ -67,11 +67,11 @@ class scikitplot.feature\_selection.FeatureStats(*name*, *dtype*, *family*, *n\_
     > [`FeatureSpec`](scikitplot.feature_selection.FeatureSpec.html#scikitplot.feature_selection.FeatureSpec "scikitplot.feature_selection.FeatureSpec")
     :   Holds the stats of a fitted feature.
 
-    dtype: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    dtype: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
-    family: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    family: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L202)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L202)
     :   Rebuild stats from [`to_dict`](#scikitplot.feature_selection.FeatureStats.to_dict "scikitplot.feature_selection.FeatureStats.to_dict") output, checking field names and types.
 
         Parameters:
@@ -120,15 +120,15 @@ class scikitplot.feature\_selection.FeatureStats(*name*, *dtype*, *family*, *n\_
 
     n\_inf: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    n\_missing: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    n\_missing: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
-    n\_non\_null: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    n\_non\_null: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
-    n\_rows: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    n\_rows: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
     n\_unique: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L114)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L114)
 
     ordered: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -140,7 +140,7 @@ class scikitplot.feature\_selection.FeatureStats(*name*, *dtype*, *family*, *n\_
 
     std: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_stats.py#L198)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_stats.py#L198)
     :   Return the fields as a mapping of the shared data model.
 
         Return type:

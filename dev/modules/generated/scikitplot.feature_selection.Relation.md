@@ -1,23 +1,23 @@
 # Relation
 
-class scikitplot.feature\_selection.Relation(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L112)
+class scikitplot.feature\_selection.Relation(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L112)
 :   How the outputs of one pipeline stage relate to its inputs.
 
-    COMBINE = 'combine'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    COMBINE = 'combine'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    CONCAT = 'concat'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    CONCAT = 'concat'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    EXPAND = 'expand'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    EXPAND = 'expand'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    INPUT = 'input'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    INPUT = 'input'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    MIXED = 'mixed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    MIXED = 'mixed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    ONE\_TO\_ONE = 'one\_to\_one'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    ONE\_TO\_ONE = 'one\_to\_one'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    SUBSET = 'subset'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    SUBSET = 'subset'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

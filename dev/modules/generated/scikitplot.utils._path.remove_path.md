@@ -1,6 +1,6 @@
 # remove\_path
 
-scikitplot.utils.\_path.remove\_path(*paths=None*, *base\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/utils/_path.py#L928)
+scikitplot.utils.\_path.remove\_path(*paths=None*, *base\_path=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/utils/_path.py#L928)
 :   Remove unwanted files or directories from a specified base path.
 
     Parameters:

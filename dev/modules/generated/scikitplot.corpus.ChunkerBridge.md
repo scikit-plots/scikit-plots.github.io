@@ -1,6 +1,6 @@
 # ChunkerBridge
 
-class scikitplot.corpus.ChunkerBridge(*inner*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L124)
+class scikitplot.corpus.ChunkerBridge(*inner*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L124)
 :   Adapter that wraps a new-style chunker as a `ChunkerBase`-
     compatible object.
 
@@ -34,7 +34,7 @@ class scikitplot.corpus.ChunkerBridge(*inner*)[[source]](https://github.com/scik
     This bridge satisfies both without touching `ChunkerBase` or
     the new chunkers.
 
-    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)
+    chunk(*text*, *metadata=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L163)
     :   Chunk *text* and return a `ChunkResult`.
 
         **CRITICAL-02 (Phase 2):** Returns `ChunkResult` directly.

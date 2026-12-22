@@ -1,6 +1,6 @@
 # edit\_similarity\_score
 
-scikitplot.corpus.edit\_similarity\_score(*y\_true*, *y\_pred*, *\**, *normalize=None*, *backend='auto'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L408)
+scikitplot.corpus.edit\_similarity\_score(*y\_true*, *y\_pred*, *\**, *normalize=None*, *backend='auto'*, *sample\_weight=None*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L408)
 :   Mean normalised edit similarity between predictions and references.
 
     Parameters:

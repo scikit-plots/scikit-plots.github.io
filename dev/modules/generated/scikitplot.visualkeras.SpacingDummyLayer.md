@@ -1,6 +1,6 @@
 # SpacingDummyLayer
 
-class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/layer_utils.py#L25)
+class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/layer_utils.py#L25)
 :   Placeholder layer used only to create visual gaps in a diagram.
 
     This layer has no semantic effect on the underlying model architecture. It
@@ -18,10 +18,10 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
     Parameters:
     :   **spacing** ([*int*](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"))
 
-    \_\_call\_\_(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L925)
+    \_\_call\_\_(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L925)
     :   Call self as a function.
 
-    add\_loss(*loss*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1325)
+    add\_loss(*loss*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1325)
     :   Can be called inside of the `call()` method to add a scalar loss.
 
         Example:
@@ -37,14 +37,14 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
 
         [``](#id5)[`](#id7)
 
-    add\_metric(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1878)
+    add\_metric(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1878)
 
-    add\_variable(*shape*, *initializer*, *dtype=None*, *trainable=True*, *autocast=True*, *regularizer=None*, *constraint=None*, *layout=None*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L510)
+    add\_variable(*shape*, *initializer*, *dtype=None*, *trainable=True*, *autocast=True*, *regularizer=None*, *constraint=None*, *layout=None*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L510)
     :   Add a weight variable to the layer.
 
         Alias of `add_weight()`.
 
-    add\_weight(*\*args*, *shape=None*, *initializer=None*, *dtype=None*, *trainable=True*, *autocast=True*, *regularizer=None*, *constraint=None*, *aggregation='none'*, *overwrite\_with\_gradient=False*, *layout=None*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L538)
+    add\_weight(*\*args*, *shape=None*, *initializer=None*, *dtype=None*, *trainable=True*, *autocast=True*, *regularizer=None*, *constraint=None*, *aggregation='none'*, *overwrite\_with\_gradient=False*, *layout=None*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L538)
     :   Add a weight variable to the layer.
 
         Parameters:
@@ -83,9 +83,9 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
               a backend-specific layout.
             * **name** – String name of the variable. Useful for debugging purposes.
 
-    build(*input\_shape*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L439)
+    build(*input\_shape*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L439)
 
-    build\_from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L490)
+    build\_from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L490)
     :   Builds the layer’s states with the supplied config dict.
 
         By default, this method calls the `build(config["input_shape"])` method,
@@ -96,18 +96,18 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
         Parameters:
         :   **config** – Dict containing the input shape associated with this layer.
 
-    call(*inputs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/layer_utils.py#L49)
+    call(*inputs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/layer_utils.py#L49)
 
     property compute\_dtype
     :   The dtype of the computations performed by the layer.
 
-    compute\_mask(*inputs*, *previous\_mask*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L917)
+    compute\_mask(*inputs*, *previous\_mask*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L917)
 
-    compute\_output\_shape(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1318)
+    compute\_output\_shape(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1318)
 
-    compute\_output\_spec(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1272)
+    compute\_output\_spec(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1272)
 
-    count\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1888)
+    count\_params()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1888)
     :   Count the total number of scalars composing the weights.
 
         Returns:
@@ -119,7 +119,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
     property dtype\_policy
     :   !! processed by numpydoc !!
 
-    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/ops/operation.py#L332)
+    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/ops/operation.py#L332)
     :   Creates an operation from its config.
 
         This method is the reverse of `get_config`, capable of instantiating the
@@ -141,7 +141,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
         Returns:
         :   An operation instance.
 
-    get\_build\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L466)
+    get\_build\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L466)
     :   Returns a dictionary with the layer’s input shape.
 
         This method returns a config dict that can be used by
@@ -157,13 +157,13 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
         Returns:
         :   A dict containing the input shape associated with the layer.
 
-    get\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/externals/_visualkeras/layer_utils.py#L52)
+    get\_config()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/externals/_visualkeras/layer_utils.py#L52)
     :   Returns the config of the object.
 
         An object config is a Python dictionary (serializable)
         containing the information needed to re-instantiate it.
 
-    get\_weights()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L793)
+    get\_weights()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L793)
     :   Return the values of `layer.weights` as a list of NumPy arrays.
 
     property input
@@ -187,7 +187,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
     property input\_spec
     :   !! processed by numpydoc !!
 
-    load\_own\_variables(*store*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1847)
+    load\_own\_variables(*store*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1847)
     :   Loads the state of the layer.
 
         You can override this method to take full control of how the state of
@@ -258,7 +258,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
     property quantization\_mode
     :   The quantization mode of this layer, `None` if not quantized.
 
-    quantize(*mode=None*, *type\_check=True*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1518)
+    quantize(*mode=None*, *type\_check=True*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1518)
     :   Quantizes this layer in place.
 
         Resolves `mode`/`config` into a `QuantizationConfig`, validates that
@@ -283,11 +283,11 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
             * **config** – Optional `QuantizationConfig` carrying the mode and its
               parameters.
 
-    quantized\_build(*input\_shape*, *mode*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1470)
+    quantized\_build(*input\_shape*, *mode*, *config=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1470)
 
-    quantized\_call(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1760)
+    quantized\_call(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1760)
 
-    rematerialized\_call(*layer\_call*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L2167)
+    rematerialized\_call(*layer\_call*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L2167)
     :   Enable rematerialization dynamically for layer’s call method.
 
         Parameters:
@@ -296,7 +296,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
         Returns:
         :   Rematerialized layer’s `call` method.
 
-    save\_own\_variables(*store*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1800)
+    save\_own\_variables(*store*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1800)
     :   Saves the state of the layer.
 
         You can override this method to take full control of how the state of
@@ -305,10 +305,10 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
         Parameters:
         :   **store** – Dict where the state of the model will be saved.
 
-    set\_weights(*weights*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L797)
+    set\_weights(*weights*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L797)
     :   Sets the values of `layer.weights` from a list of NumPy arrays.
 
-    stateless\_call(*trainable\_variables*, *non\_trainable\_variables*, *\*args*, *return\_losses=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L1153)
+    stateless\_call(*trainable\_variables*, *non\_trainable\_variables*, *\*args*, *return\_losses=False*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L1153)
     :   Call the layer without any side effects.
 
         Parameters:
@@ -360,7 +360,7 @@ class scikitplot.visualkeras.SpacingDummyLayer(*\*args*, *\*\*kwargs*)[[source]]
     property supports\_masking
     :   Whether this layer supports computing a mask using `compute_mask`.
 
-    symbolic\_call(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../keras/src/layers/layer.py#L921)
+    symbolic\_call(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../keras/src/layers/layer.py#L921)
 
     property trainable
     :   Settable boolean, whether this layer should be trainable or not.

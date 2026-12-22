@@ -1,6 +1,6 @@
 # mean\_average\_precision
 
-scikitplot.corpus.mean\_average\_precision(*y\_true*, *y\_pred*, *\**, *k=None*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_ranking.py#L692)
+scikitplot.corpus.mean\_average\_precision(*y\_true*, *y\_pred*, *\**, *k=None*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_ranking.py#L692)
 :   Mean average precision (MAP), normalised by all relevant identifiers.
 
     Parameters:

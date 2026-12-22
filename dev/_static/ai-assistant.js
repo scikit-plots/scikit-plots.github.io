@@ -6218,16 +6218,69 @@
         }
     }
 
+    // One region for ordinary messages and one for errors. They are in the page
+    // before a text is put into them, because screen readers announce a change
+    // of a region they know, not a region that arrives with its text.
+    var _notificationRegions = null;
+
+    function _notificationRegion(isError) {
+        if (!_notificationRegions || !_notificationRegions.host.isConnected) {
+            var host = document.createElement('div');
+            host.className = 'ai-assistant-notifications';
+            var regions = { host: host };
+            [['status', 'polite'], ['alert', 'assertive']].forEach(function (kind) {
+                var region = document.createElement('div');
+                region.setAttribute('role', kind[0]);
+                region.setAttribute('aria-live', kind[1]);
+                region.setAttribute('aria-atomic', 'false');
+                host.appendChild(region);
+                regions[kind[0]] = region;
+            });
+            document.body.appendChild(host);
+            _notificationRegions = regions;
+        }
+        return _notificationRegions[isError ? 'alert' : 'status'];
+    }
+
+    /**
+     * Put the messages where the reader looks: at the top of the conversation
+     * while the panel is open, else in the corner of the page.
+     *
+     * The panel covers that corner. Messages shown there were behind it.
+     */
+    function _placeNotifications(host) {
+        var panel = _aiPanelEl;
+        var open = panel && panel.classList.contains('ai-assistant-panel--open');
+        var area = open ? panel.getBoundingClientRect() : null;
+        host.toggleAttribute('data-in-panel', !!(area && area.width));
+        ['top', 'left', 'width'].forEach(function (name) { host.style[name] = ''; });
+        if (!area || !area.width) return;
+        var body = document.getElementById('ai-assistant-panel-body');
+        var talk = body && body.getBoundingClientRect();
+        // A sheet can hide the conversation; then below the head of the panel.
+        var top = talk && talk.height ? talk.top : area.top + 56;
+        host.style.top = Math.round(top + 8) + 'px';
+        host.style.left = Math.round(area.left + 12) + 'px';
+        host.style.width = Math.round(area.width - 24) + 'px';
+    }
+
+    /** Long enough to read: 3 seconds, more for a long text, 10 at most. */
+    function _notificationDuration(message) {
+        return Math.min(10000, Math.max(3000, String(message).length * 70));
+    }
+
     function showNotification(message, isError) {
+        var region = _notificationRegion(isError);
+        _placeNotifications(region.parentNode);
         var el = document.createElement('div');
         el.className = 'ai-assistant-notification' + (isError ? ' error' : '');
         el.textContent = message;
-        document.body.appendChild(el);
-        setTimeout(function () { el.classList.add('show'); }, 10);
+        setTimeout(function () { region.appendChild(el); }, 0);
+        setTimeout(function () { el.classList.add('show'); }, 20);
         setTimeout(function () {
             el.classList.remove('show');
             setTimeout(function () { el.remove(); }, 300);
-        }, 3000);
+        }, _notificationDuration(message));
     }
 
     /**
@@ -11542,7 +11595,7 @@
                 var bounded = body.length < text.length || (Number(item.size) || 0) > readBytes;
                 item.sendEligible = true;
                 item.lastContextError = '';
-                included.push({ item: item, boundedExcerpt: bounded, bodyChars: body.length });
+                included.push({ item: item, boundedExcerpt: bounded, bodyChars: body.length, body: body });
                 parts.push(row.header + '\n' + body);
             } catch (err) {
                 // Mislabeled/binary-looking text is excluded from the text-context
@@ -16721,6 +16774,7 @@
         } else {
             _ssDel(_TRANSCRIPT_KEY); _ssDel(_TRANSCRIPT_COUNT_KEY);
             _ssDel(_CONVERSATION_ID_KEY);
+            _ssDel(_DRAFT_KEY);
             _ssDel(_FEEDBACK_STATE_KEY);
             _ssDel(_PINNED_PAGE_CONTEXT_KEY);
             _ssDel(_CURRENT_PAGE_CONTEXT_EXCLUSIONS_KEY);
@@ -16754,6 +16808,53 @@
     }
     function _ssDel(key) {
         try { sessionStorage.removeItem(key); } catch (_) { /* ignore */ }
+    }
+
+    // ── The question that is being written ────────────────────────────────────
+
+    /** The unsent question, kept in this tab from page to page. */
+    var _DRAFT_KEY = 'ai-assistant-draft';
+    var _DRAFT_MAX_CHARS = 100000;
+
+    /**
+     * Keep the unsent question when the reader leaves the page.
+     *
+     * Under the same switch as the conversation. A text that holds a key or a
+     * password is not kept: the reader did not decide to send it. A page whose
+     * panel was never opened says nothing about the draft and leaves it alone.
+     */
+    function _saveDraft() {
+        var input = document.getElementById('ai-assistant-panel-input');
+        if (!input) return;
+        var text = input.value;
+        if (!_persistEnabled() || !text.trim() || text.length > _DRAFT_MAX_CHARS ||
+                _redactSecrets(text).findings.length) {
+            _ssDel(_DRAFT_KEY);
+            return;
+        }
+        _ssSet(_DRAFT_KEY, text);
+    }
+
+    /** Put the kept question back, unless the reader has written another. */
+    function _restoreDraft() {
+        var input = document.getElementById('ai-assistant-panel-input');
+        if (!input || input.value || !_persistEnabled()) return;
+        var text = _ssGet(_DRAFT_KEY);
+        if (!text || text.length > _DRAFT_MAX_CHARS) return;
+        input.value = text;
+        _updateSendBtnState();
+    }
+
+    /** Listen for the moments in which a page ends; there is no later one. */
+    function _bindDraft() {
+        window.addEventListener('pagehide', _saveDraft);
+        // A phone may end a page in the background without a further event.
+        document.addEventListener('visibilitychange', function () {
+            if (document.visibilityState === 'hidden') _saveDraft();
+        });
+        // "Back" shows a page that was kept alive with the text of that time.
+        window.addEventListener('pageshow', function (e) { if (e.persisted) _restoreDraft(); });
+        _restoreDraft();
     }
 
     /** Persist `_transcript` if persistence is enabled.
@@ -20607,12 +20708,17 @@
      */
     function _replayTranscript(body) {
         if (_transcript.length) _ensureFirstMessagePrivacyBanner(body);
+        // An answer belongs to the question before it, not to the last one of
+        // the conversation. null: the beginning was not kept, so no question
+        // is known; "Retry" is then left out instead of asking a wrong one.
+        var askedBefore = null;
         _transcript.forEach(function (m) {
+            if (m.role === 'user') askedBefore = m.text;
             _renderBubble(
                 body,
                 (typeof m.displayText === 'string' ? m.displayText : m.text),
                 m.role,
-                undefined,
+                askedBefore,
                 m.ts,
                 m.text,
                 {
@@ -20626,6 +20732,18 @@
     }
 
     // ── R7: keyboard shortcut parsing ─────────────────────────────────────────
+
+    /**
+     * True while an input method (Japanese, Chinese, Korean, …) is writing.
+     * Its keys belong to it: Enter confirms a word and must not send anything.
+     * Safari ends the composition before the key event and reports only 229.
+     *
+     * @param {KeyboardEvent} e
+     * @returns {boolean}
+     */
+    function _inComposition(e) {
+        return e.isComposing === true || e.keyCode === 229;
+    }
 
     /**
      * Parse a human shortcut string ("Alt+Shift+A", "Ctrl+/") into a
@@ -21031,8 +21149,7 @@
      * -------
      * HTMLElement | null
      *     ``.ai-assistant-fbk-float-wrapper`` ready to append to the action
-     *     row.  Returns null when ``cfg.panelFeedback === false`` or when
-     *     quick-rate has already been given for this answer index.
+     *     row.  Returns null when ``cfg.panelFeedback === false``.
      *
      * Notes
      * -----
@@ -21582,7 +21699,6 @@
     function _buildFbkFloat(answerIndex, answerText, questionText) {
         var cfg = _cfg();
         if (cfg.panelFeedback === false) return null;
-        if (_feedbackGivenSet.has(answerIndex)) return null;
 
         var popupId = 'ai-assistant-fbk-popup-' + answerIndex;
 
@@ -21608,7 +21724,10 @@
             btn.setAttribute('data-feedback-answer-index', String(answerIndex));
             btn.setAttribute('data-feedback-rating-value', String(opt.value));
             btn.setAttribute('data-feedback-mode', 'quick');
-            btn.setAttribute('aria-pressed', 'false');
+            // A rating given before a reload is shown, and can be changed.
+            var given = _feedbackStore[answerIndex];
+            btn.setAttribute('aria-pressed',
+                given && given.ratingMode === 'quick' && Number(given.ratingValue) === opt.value ? 'true' : 'false');
             var _btnLabel = opt.title + ' (' + (opt.value > 0 ? '+' : '') + String(opt.value) + ')';
             btn.setAttribute('aria-label', _btnLabel);
             btn.title = _btnLabel;
@@ -21995,7 +22114,16 @@
     function _buildFeedbackBlock(answerIndex, answerText, questionText) {
         var cfg = _cfg();
         if (cfg.panelFeedback === false) return null;     // opt-out
-        if (_feedbackGivenSet.has(answerIndex)) return null;
+        if (_feedbackGivenSet.has(answerIndex)) {
+            // Rated before a reload: the same thanks and "Edit feedback" as
+            // right after rating, closed until the reader opens it.
+            var rated = document.createElement('div');
+            rated.className = 'ai-assistant-panel-feedback ai-assistant-panel-feedback--inline';
+            rated.id = 'ai-assistant-panel-feedback-detail-' + answerIndex;
+            rated.setAttribute('data-answer-index', String(answerIndex));
+            _showFeedbackThanks(rated, answerIndex, answerText, questionText, cfg);
+            return rated;
+        }
 
         var question = (typeof cfg.panelFeedbackQuestion === 'string' &&
             cfg.panelFeedbackQuestion) || 'Was this helpful?';
@@ -24866,7 +24994,7 @@
         var rememberDefaultOn = _cfg().panelRememberConversation !== false;
         var rememberToggle = _buildExtToggleRow(
             'Remember conversation in this tab',
-            (rememberDefaultOn ? 'ON' : 'OFF') + ' by site default. When enabled, the transcript, explicitly pinned documentation-page Markdown snapshots, and bounded current-page include/exclude preferences are stored only in sessionStorage for this tab so same-tab page changes and reloads can restore the conversation context. The automatic current-page PAGE item is live and is not stored as a snapshot unless you pin it. Your explicit choice is remembered only for this tab. Same-origin page scripts can read sessionStorage, so turn this off on pages you do not fully trust.',
+            (rememberDefaultOn ? 'ON' : 'OFF') + ' by site default. When enabled, the transcript, the question you are still writing, explicitly pinned documentation-page Markdown snapshots, and bounded current-page include/exclude preferences are stored only in sessionStorage for this tab so same-tab page changes and reloads can restore the conversation context. The automatic current-page PAGE item is live and is not stored as a snapshot unless you pin it. Your explicit choice is remembered only for this tab. Same-origin page scripts can read sessionStorage, so turn this off on pages you do not fully trust.',
             _persistEnabled(),
             'ai-assistant-remember-conversation-toggle'
         );
@@ -26645,7 +26773,7 @@
                 '<ul>' +
                 '<li>Formats the current page as Markdown in your browser.</li>' +
                 '<li>Shows this chat panel and its controls.</li>' +
-                '<li>Stores your conversation only in this browser tab ' +
+                '<li>Stores your conversation and a question you have not sent yet only in this browser tab ' +
                 '(sessionStorage) so it survives navigation; it is cleared ' +
                 'when you press \u201cStart a new chat\u201d or close the tab.</li>' +
                 '</ul>' +
@@ -33637,7 +33765,7 @@
         // ── Enter key submits the form from any text field ────────────────────
         [idInp, labelInp, modelInp, descInp, urlInp].forEach(function (inp) {
             inp.addEventListener('keydown', function (e) {
-                if (e.key === 'Enter' || e.keyCode === 13) {
+                if (e.key === 'Enter' && !_inComposition(e)) {
                     e.preventDefault();
                     addBtn.click();
                 }
@@ -35684,7 +35812,7 @@
             _renderReceipt(saved, endpoint);
         });
         recoveryCode.addEventListener('keydown', function (event) {
-            if (event.key === 'Enter') { event.preventDefault(); loadRecoveryCode.click(); }
+            if (event.key === 'Enter' && !_inComposition(event)) { event.preventDefault(); loadRecoveryCode.click(); }
         });
         importReceipt.addEventListener('click', function () { importReceiptFile.click(); });
         importReceiptFile.addEventListener('change', function () {
@@ -39984,7 +40112,7 @@
             if (e.defaultPrevented) return;
             if (e.altKey || e.ctrlKey || e.metaKey) return;
             if (e.repeat) return;
-            if (e.isComposing || e.keyCode === 229) return;
+            if (_inComposition(e)) return;
             if (!e.key || e.key.length !== 1) return;
             if (_isTextEntryTarget(e.target)) return;
 
@@ -40351,7 +40479,7 @@
             inp.value = '';
         }
         inp.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter') { e.preventDefault(); _go(); }
+            if (e.key === 'Enter' && !_inComposition(e)) { e.preventDefault(); _go(); }
         });
         launcher.addEventListener('click', function () {
             // A collapsed rail is a launcher, not a hidden-submit control.
@@ -41023,7 +41151,30 @@
         input.setAttribute('aria-expanded', 'false');
         input.setAttribute('aria-controls', 'ai-assistant-panel-slash-command-menu');
 
+        input.setAttribute('aria-describedby', 'ai-assistant-panel-question-limit-status');
+
         inputGroup.appendChild(input);
+
+        var questionLimit = document.createElement('div');
+        questionLimit.id = 'ai-assistant-panel-question-limit';
+        questionLimit.className = 'ai-assistant-panel-question-limit';
+        questionLimit.hidden = true;
+        var questionCount = document.createElement('span');
+        questionCount.className = 'ai-assistant-panel-question-count';
+        questionCount.setAttribute('aria-hidden', 'true');
+        questionLimit.appendChild(questionCount);
+        var questionAttach = document.createElement('button');
+        questionAttach.type = 'button';
+        questionAttach.className = 'ai-assistant-panel-question-attach';
+        questionAttach.textContent = 'Attach it as text';
+        questionAttach.addEventListener('click', _attachLongQuestion);
+        questionLimit.appendChild(questionAttach);
+        inputGroup.appendChild(questionLimit);
+        var questionLimitStatus = document.createElement('span');
+        questionLimitStatus.id = 'ai-assistant-panel-question-limit-status';
+        questionLimitStatus.className = 'ai-assistant-visually-hidden';
+        questionLimitStatus.setAttribute('role', 'status');
+        inputGroup.appendChild(questionLimitStatus);
 
         // Slash-command palette lives inside the composer stacking context but
         // opens upward into the panel body.  It does not affect textarea layout.
@@ -41061,7 +41212,7 @@
         inputGroup.appendChild(slashPalette);
 
         var slashPaletteStatus = document.createElement('span');
-        slashPaletteStatus.className = 'ai-assistant-panel-sr-only';
+        slashPaletteStatus.className = 'ai-assistant-visually-hidden';
         slashPaletteStatus.setAttribute('role', 'status');
         slashPaletteStatus.setAttribute('aria-live', 'polite');
         slashPaletteStatus.setAttribute('aria-atomic', 'true');
@@ -43751,6 +43902,7 @@
         sendBtn.addEventListener('click', handleAIPanelSubmit);
 
         input.addEventListener('keydown', function (e) {
+            if (_inComposition(e)) return;
             if (_handleSlashCommandKeydown(e)) return;
             if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); handleAIPanelSubmit(); }
         });
@@ -43798,7 +43950,7 @@
             var uploadChord = e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey &&
                 (e.code === 'KeyU' || String(e.key || '').toLowerCase() === 'u');
             if (!uploadChord) return;
-            if (e.defaultPrevented || e.repeat || e.isComposing || e.keyCode === 229) return;
+            if (e.defaultPrevented || e.repeat || _inComposition(e)) return;
             e.preventDefault();
             e.stopPropagation();
             _openAttachmentPicker();
@@ -43897,7 +44049,7 @@
             panel.addEventListener('keydown', function (e) {
                 if (e.key !== ' ' && e.code !== 'Space') return;
                 if (e.defaultPrevented || e.repeat || e.altKey || e.ctrlKey || e.metaKey) return;
-                if (e.isComposing || e.keyCode === 229) return;
+                if (_inComposition(e)) return;
                 if (_isTextEntryTarget(e.target) === true) return;
                 if (!isMicButton(e.target) && e.target && /^(BUTTON|A|INPUT|SELECT|SUMMARY)$/.test(String(e.target.tagName || '').toUpperCase())) return;
                 if (!isMicButton(e.target) && blockedSurfaceOpen()) return;
@@ -43929,6 +44081,7 @@
         }());
 
         document.body.appendChild(panel);
+        _bindDraft();
 
         // Context Shelf mount contract: persistence hydration and DOM projection
         // happen only after the panel is connected. This removes the accidental
@@ -44002,12 +44155,34 @@
 
     // ── Panel state management ────────────────────────────────────────────────
 
+    /** The end of a closing animation that is still running, or null. */
+    var _panelHideTimer = null;
+
+    /**
+     * Hide the panel when its closing animation has ended. There is one timer,
+     * and opening the panel clears it: the last press of the reader wins.
+     * With a timer for each press, the end of an old one hid a panel that had
+     * just been opened again, together with the button that opens it.
+     *
+     * @param {number}   delay  Length of the animation in milliseconds.
+     * @param {Function} [then] Called after the panel is hidden.
+     */
+    function _hidePanelAfter(delay, then) {
+        clearTimeout(_panelHideTimer);
+        _panelHideTimer = setTimeout(function () {
+            _panelHideTimer = null;
+            if (_aiPanelEl) _aiPanelEl.style.display = 'none';
+            if (then) then();
+        }, delay);
+    }
+
     /** Toggle the AI panel open/closed. Creates it on first call. */
     function toggleAIPanel() {
         if (!_aiPanelEl) _aiPanelEl = createAIPanel();
 
-        var isVisible = _aiPanelEl.style.display !== 'none';
-        if (isVisible) {
+        // A panel that is closing is still on screen, but counts as closed.
+        var isOpen = _aiPanelEl.style.display !== 'none' && _panelHideTimer === null;
+        if (isOpen) {
             closeAIPanel();
         } else {
             _openAIPanel();
@@ -44016,6 +44191,8 @@
 
     /** Slide the panel in (shared by toggleAIPanel and restoreAIPanel). */
     function _openAIPanel() {
+        clearTimeout(_panelHideTimer);
+        _panelHideTimer = null;
         if (!_aiPanelEl) _aiPanelEl = createAIPanel();
         else _refreshModelCatalog();
 
@@ -44043,6 +44220,7 @@
 
         var inp = document.getElementById('ai-assistant-panel-input');
         if (inp) setTimeout(function () {
+            if (_panelHideTimer !== null) return;   // closed again meanwhile
             inp.focus();
             /* Resize on open: handles the case where the panel is reopened with
                a pre-filled textarea (retry, chip, or restored draft). */
@@ -44059,15 +44237,12 @@
         _closeAttachmentPreview(false);
         if (typeof _aiPanelEl._resetAttachmentDropUi === 'function') _aiPanelEl._resetAttachmentDropUi();
         _aiPanelEl.classList.remove('ai-assistant-panel--open');
-        setTimeout(function () {
-            if (_aiPanelEl) {
-                _aiPanelEl.style.display = 'none';
-                _aiPanelEl.setAttribute('data-minimized', 'true');
-            }
+        _hidePanelAfter(280, function () {
+            _aiPanelEl.setAttribute('data-minimized', 'true');
             // Always shown while minimized, even when the reader hid the idle
             // pill: the conversation is still live and this is the way back.
             _applyPanelTriggerVisibility('minimized');
-        }, 280);
+        });
     }
 
     /** Restore from minimized state. */
@@ -44089,9 +44264,7 @@
         _applyPanelTriggerVisibility('idle');
         // Stop speech recognition if active
         _stopSpeechRecognition();
-        setTimeout(function () {
-            if (_aiPanelEl) _aiPanelEl.style.display = 'none';
-        }, 300);
+        _hidePanelAfter(300);
         var dropBtn = document.getElementById('ai-assistant-button-dropdown');
         if (dropBtn) dropBtn.focus();
     }
@@ -47991,8 +48164,100 @@
         var hasText = input.value.trim().length > 0;
         var hasAttachmentText = _composerAttachmentUsableCount() > 0 || !!_composerReplayAttachmentContext;
         sendBtn.classList.toggle('has-text', hasText || hasAttachmentText);
+        _updateQuestionLimit(input);
         /* Resize after toggling send state so the layout is already settled */
         _autoResizeInput(input);
+    }
+
+    /**
+     * Longest question that is sent. A longer one is never cut: a pasted error
+     * comes first and the actual question last, so the cut took the question.
+     * It stays in the field, and one press attaches it as text instead.
+     */
+    var _QUESTION_MAX_CHARS = 4000;
+
+    /** "4,000" in every locale, as the rest of the panel is English. */
+    function _countLabel(n) {
+        return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    }
+
+    /**
+     * Split a long text into parts that each fit one text file of a message
+     * (`_ATTACHMENT_MAX_FILE_CONTEXT_CHARS`), at a line break where there is one.
+     *
+     * @param {string} text
+     * @returns {string[]}  Parts that together are the text, none of them empty.
+     */
+    function _questionAsTextParts(text) {
+        var room = _ATTACHMENT_MAX_FILE_CONTEXT_CHARS - 500;
+        var parts = [];
+        var rest = String(text || '');
+        while (rest.length > room) {
+            var cut = rest.lastIndexOf('\n', room - 1) + 1;
+            if (cut < room / 2) {
+                cut = room;
+                // Never between the two halves of an emoji.
+                if (/[\uD800-\uDBFF]/.test(rest.charAt(cut - 1))) cut--;
+            }
+            parts.push(rest.slice(0, cut));
+            rest = rest.slice(cut);
+        }
+        if (rest) parts.push(rest);
+        return parts;
+    }
+
+    /** Attach the text of the question field as text files and empty the field. */
+    function _attachLongQuestion() {
+        var input = document.getElementById('ai-assistant-panel-input');
+        if (!input || !input.value.trim()) return Promise.resolve();
+        var parts = _questionAsTextParts(input.value);
+        var room = _ATTACHMENT_MAX_FILES - _composerAttachments.length;
+        if (parts.length > room) {
+            showNotification('This text needs ' + parts.length + ' files and there is room for ' + Math.max(0, room) +
+                '. Remove a file or shorten the text.', true);
+            return Promise.resolve();
+        }
+        var before = _composerAttachments.length;
+        var text = input.value;
+        return _queueComposerFiles(parts.map(function (part, i) {
+            var name = 'pasted-text' + (parts.length > 1 ? '-' + (i + 1) : '') + '.txt';
+            return new File([part], name, { type: 'text/plain' });
+        })).then(function () {
+            // Give the text up only when it is attached, and only this text.
+            if (_composerAttachments.length === before + parts.length && input.value === text) {
+                input.value = '';
+                showNotification('Attached as text. Now write your question.', false);
+            }
+            _updateSendBtnState();
+            input.focus();
+        });
+    }
+
+    /**
+     * Say how much room is left, from nine tenths of the limit on.
+     *
+     * @param {HTMLTextAreaElement} input
+     * @returns {boolean}  Whether the question can be sent as it is.
+     */
+    function _updateQuestionLimit(input) {
+        var box = document.getElementById('ai-assistant-panel-question-limit');
+        var length = input.value.trim().length;
+        var fits = length <= _QUESTION_MAX_CHARS;
+        if (!box) return fits;
+        var close = length >= _QUESTION_MAX_CHARS * 0.9;
+        var count = _countLabel(length) + ' of ' + _countLabel(_QUESTION_MAX_CHARS) + ' characters';
+        box.hidden = !close;
+        box.setAttribute('data-over', String(!fits));
+        input.setAttribute('aria-invalid', String(!fits));
+        box.querySelector('.ai-assistant-panel-question-count').textContent =
+            fits ? count : 'Too long to send: ' + count + '.';
+        box.querySelector('.ai-assistant-panel-question-attach').hidden = fits;
+        // Spoken once for each change of state, not at every key.
+        var spoken = document.getElementById('ai-assistant-panel-question-limit-status');
+        var said = !close ? '' : (fits ? 'Close to the limit of ' : 'Too long to send. The limit is ') +
+            _countLabel(_QUESTION_MAX_CHARS) + ' characters.';
+        if (spoken.textContent !== said) spoken.textContent = said;
+        return fits;
     }
 
     // ── Message bubbles ───────────────────────────────────────────────────────
@@ -48015,6 +48280,17 @@
      *                                  If omitted, Retry walks _transcript
      *                                  to find the preceding user turn.
      */
+    /**
+     * Number of answers in the panel: the index of the next one.
+     *
+     * Saved ratings, the model of an answer and contributions are found by this
+     * index. It counts answers, never the rating forms below them: a site can
+     * switch those off, and an answer has its place whether it was rated or not.
+     */
+    function _answerCount(body) {
+        return body.querySelectorAll('[data-answer-row]').length;
+    }
+
     function _renderBubble(body, text, role, question, ts, canonicalText, turnMeta) {
         var bubble = document.createElement('div');
         bubble.className = 'ai-assistant-panel-bubble ai-assistant-panel-bubble--' + role;
@@ -48277,6 +48553,8 @@
             // ── R6: action row — Copy + Share + Retry ─────────────────────────
             var actions = document.createElement('div');
             actions.className = 'ai-assistant-panel-bubble-actions';
+            var answerIndex = _answerCount(body);
+            actions.setAttribute('data-answer-row', String(answerIndex));
 
             // Timestamp — prepended before Copy so information precedes action
             // (WCAG 1.3.2).  margin-right: auto in CSS pushes buttons right.
@@ -48285,8 +48563,9 @@
             // Hoist question resolution before Copy so Share (inserted between
             // Copy and Retry) can use it without a second _transcript walk —
             // single source of truth, resolved once.
-            // Prefers the explicit `question` param, then walks _transcript back.
-            var retryQ = question || (function () {
+            // Prefers the explicit `question` param (null: not known), then, for
+            // the answer that has just arrived, walks _transcript back.
+            var retryQ = question !== undefined ? question : (function () {
                 for (var i = _transcript.length - 1; i >= 0; i--) {
                     if (_transcript[i].role === 'user') return _transcript[i].text;
                 }
@@ -48321,12 +48600,6 @@
             }
             actions.appendChild(copyBtn);
 
-            // Hoist answerIndex before the quick-rate block so its closure captures
-            // the correct value — _shareAnswer (in the More menu) and _buildFbkFloat
-            // both look up _feedbackStore[answerIndex] and _transcript model info.
-            var answerIndex = body.querySelectorAll(
-                '.ai-assistant-panel-feedback').length;
-
             // ── Quick-rate 👍 👎 (always visible — mobile-first, see CSS D4-c) ──
             // Row order: time | copy | 👍👎⌃ | more(answer utilities + Home disclosure)
             var fbkFloat = _buildFbkFloat(answerIndex, text, retryQ);
@@ -48347,9 +48620,6 @@
             body.appendChild(actions);
 
             // ── R5: per-answer inline feedback block ──────────────────────────
-            // Count how many assistant answers precede this one so each gets a
-            // unique stable index for independent feedback tracking.
-            //
             // Pass the answer text (this bubble) and the paired user question
             // (retryQ, resolved a few lines above) so the dispatched event
             // payload is a complete (q, a, rating, message) training tuple.
@@ -48933,16 +49203,42 @@
     }
 
     /**
+     * Lines of a patch. Unlike the lines of a statistic they keep what decides
+     * whether a patch applies: a carriage return, and a missing last line break.
+     *
+     * The marker is part of the last line, so that two files which differ only
+     * there differ in that line, and it is printed exactly where git expects it.
+     */
+    function _patchLines(text) {
+        if (typeof text !== 'string' || text === '') return [];
+        var lines = text.split('\n');
+        if (lines[lines.length - 1] === '') lines.pop();
+        else lines[lines.length - 1] += '\n\\ No newline at end of file';
+        return lines;
+    }
+
+    /**
+     * Give new content the line ends of the file it changes. A model answers
+     * with LF; without this, one changed word in a CRLF file is a patch that
+     * replaces every line.
+     */
+    function _withLineEndsOf(base, text) {
+        if (typeof base !== 'string' || base.indexOf('\n') === -1) return text;
+        var lf = text.replace(/\r\n/g, '\n');
+        return /(^|[^\r])\n/.test(base) ? lf : lf.replace(/\n/g, '\r\n');
+    }
+
+    /**
      * Build unified-diff hunks for one file revision pair.
      *
-     * @param {string|null} beforeText  Previous content; null/'' means new file.
+     * @param {string|null} beforeText  Previous content; null means new file.
      * @param {string} afterText        Current content.
      * @returns {{body: string, added: number, removed: number, coarse: boolean, newFile: boolean}}
      */
     function _diffUnified(beforeText, afterText) {
-        var before = _diffStatSplitLines(beforeText);
-        var after = _diffStatSplitLines(afterText);
-        var newFile = !before.length;
+        var before = _patchLines(beforeText);
+        var after = _patchLines(_withLineEndsOf(beforeText, afterText));
+        var newFile = typeof beforeText !== 'string';
         var ops = _diffOps(before, after);
 
         // Line numbers for every op position, computed once. Deriving them
@@ -49011,7 +49307,16 @@
     }
 
     /**
-     * Render one revision as a `git am`-compatible mailbox patch.
+     * Render the change of one file as a patch.
+     *
+     * One writer, two envelopes. `diff` is what `git diff` prints; `git apply`,
+     * `patch -p1` and editors read it, and it changes files without a commit.
+     * `commit` puts the same diff into a mailbox for `git am`, which commits.
+     *
+     * The change starts from what the reader has (`entry.origin`: the file they
+     * attached, or nothing), not from the version before the last one. A patch
+     * from version 1 to 2 cannot be applied by somebody who never took
+     * version 1. `opts.since: 'previous'` asks for that last step alone.
      *
      * Deliberately omits the `index <blob>..<blob>` line: computing git blob
      * SHA-1s in the browser would require an async digest for a value that
@@ -49021,59 +49326,65 @@
      * The author is the panel, never the reader: this file has no identity for
      * the person using it and must not fabricate one. The reader's own git
      * records who applied it.
+     *
+     * @param {Object} entry  Ledger entry.
+     * @param {{format: string, since: string}} [opts]
+     * @returns {string}  '' when there is nothing to change.
      */
     function _gitPatchText(entry, opts) {
         opts = opts || {};
         if (!entry || typeof entry.content !== 'string') return '';
-        var baseContent = (entry.base && typeof entry.base.content === 'string')
-            ? entry.base.content : null;
+        var last = opts.since === 'previous';
+        var baseContent = last ? (entry.base && entry.base.content) : entry.origin;
+        if (typeof baseContent !== 'string') {
+            if (last) return '';
+            baseContent = null;
+        }
         var diff = _diffUnified(baseContent, entry.content);
+        if (!diff.body) return '';
         var path = entry.path;
-        var oldPath = diff.newFile ? '/dev/null' : ('a/' + path);
-        var subject = _patchSafeSubjectText(opts.subject ||
-            ((diff.newFile ? 'Add ' : 'Update ') + path)) || 'Update file';
+        // As git does: a name with a space ends with a tab, or `patch` cuts it.
+        var end = path.indexOf(' ') === -1 ? '' : '\t';
+        var body = 'diff --git a/' + path + ' b/' + path + '\n' +
+            (diff.newFile ? 'new file mode 100644\n' : '') +
+            '--- ' + (diff.newFile ? '/dev/null' : 'a/' + path + end) + '\n' +
+            '+++ b/' + path + end + '\n' + diff.body;
+        if (opts.format !== 'commit') return body;
 
-        var head = [
-            'From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001',
-            'From: sphinx-ai-assistant <ai-assistant@localhost>',
-            'Date: ' + new Date().toUTCString(),
-            'Subject: [PATCH] ' + subject,
-            '',
+        var notes = [
             'Generated in the browser by the documentation assistant panel.',
             'This patch was NOT applied to any repository; applying it is your',
             'own explicit action.',
             ''
         ];
-        if (diff.newFile) {
-            head.push('The previous revision was not retained in this browser session, so');
-            head.push('the file is emitted in full rather than as an incremental change.');
-            head.push('');
-        } else {
-            head.push('Base: revision r' + entry.base.revision + ' \u2192 r' + _artifactContentRevision(entry) + '.');
-            head.push('');
+        if (entry.originLost && !last) {
+            notes.push('The first version was not retained in this browser session, so');
+            notes.push('the file is emitted in full rather than as an incremental change.');
+            notes.push('');
         }
         if (diff.coarse) {
-            head.push('The changed region exceeded the in-browser diff budget, so it is');
-            head.push('expressed as a whole-region replacement rather than minimal hunks.');
-            head.push('');
+            notes.push('The changed region exceeded the in-browser diff budget, so it is');
+            notes.push('expressed as a whole-region replacement rather than minimal hunks.');
+            notes.push('');
         }
-        head.push('---');
-
-        var fileHead = [
-            'diff --git a/' + path + ' b/' + path
-        ];
-        if (diff.newFile) fileHead.push('new file mode 100644');
-        fileHead.push('--- ' + oldPath);
-        fileHead.push('+++ b/' + path);
-
-        return head.join('\n') + '\n' + fileHead.join('\n') + '\n' + diff.body +
-            '-- \n2.0.0\n';
+        return [
+            'From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001',
+            'From: sphinx-ai-assistant <ai-assistant@localhost>',
+            'Date: ' + new Date().toUTCString(),
+            'Subject: [PATCH] ' + (_patchSafeSubjectText((diff.newFile ? 'Add ' : 'Update ') + path) || 'Update file'),
+            ''
+        ].concat(notes).join('\n') + '\n---\n' + body + '-- \n2.0.0\n';
     }
 
-    /** Suggested filename for a revision patch: stable, ordered, portable. */
-    function _gitPatchFilename(entry) {
+    /** Suggested filename for the change of one file: stable, ordered, portable. */
+    function _gitPatchFilename(entry, opts) {
+        opts = opts || {};
         var stem = _artifactNameSlug(entry.path.replace(/\//g, '-')) || 'file';
-        var seq = String(Math.max(1, _artifactContentRevision(entry) || 1));
+        var revision = Math.max(1, _artifactContentRevision(entry) || 1);
+        if (opts.format !== 'commit') {
+            return stem + (opts.since === 'previous' ? '-r' + (revision - 1) + '-r' + revision : '') + '.diff';
+        }
+        var seq = String(revision);
         while (seq.length < 4) seq = '0' + seq;
         return seq + '-' + stem + '.patch';
     }
@@ -49296,6 +49607,9 @@
         if (entry.base && typeof entry.base.content === 'string') {
             total += _utf8ByteLength(entry.base.content);
         }
+        if (typeof entry.origin === 'string' && !(entry.base && entry.base.content === entry.origin)) {
+            total += _utf8ByteLength(entry.origin);
+        }
         return total;
     }
 
@@ -49316,6 +49630,8 @@
         // successor was evicted would let a patch be generated from bytes the
         // ledger has already declared unavailable.
         entry.base = null;
+        entry.origin = null;
+        entry.originLost = true;
         entry.state = 'unavailable';
         entry.reason = reason || 'Preview was evicted from this browser session.';
         entry.sourceLabel = 'preview unavailable';
@@ -49602,14 +49918,20 @@
               run: function () { _generatedArtifactOpenSheet(key); } },
             { label: 'Save as\u2026', hint: 'Download under a name you choose', icon: ICONS.exportTxt,
               run: function () { _generatedArtifactSaveAs(key); } },
-            { label: 'Download patch', hint: 'Apply with git am', icon: ICONS.gitMark,
-              run: function () { _generatedArtifactDownloadPatch(key); } },
+            { label: 'Download diff', hint: 'For git apply, patch or your editor', icon: ICONS.gitMark,
+              run: function () { _generatedArtifactDownloadChange(key, { format: 'diff' }); } },
+            { label: 'Download commit', hint: 'For git am: applies and commits', icon: ICONS.gitMark,
+              run: function () { _generatedArtifactDownloadChange(key, { format: 'commit' }); } }
+        ].concat(_generatedArtifactLedger[key] && _generatedArtifactLedger[key].base ? [
+            { label: 'Download last change', hint: 'Diff to the version before', icon: ICONS.gitMark,
+              run: function () { _generatedArtifactDownloadChange(key, { format: 'diff', since: 'previous' }); } }
+        ] : []).concat([
             _workingFileContinuations[key]
                 ? { label: 'Stop continuing', hint: 'Remove from your next message', icon: ICONS.close,
                     run: function () { _generatedArtifactStopContinuing(key); } }
                 : { label: 'Continue editing', hint: 'Attach to your next message', icon: ICONS.chevronDown,
                     run: function () { _generatedArtifactContinueEditing(key); } }
-        ];
+        ]);
     }
 
     /**
@@ -50110,34 +50432,32 @@
     }
 
     /**
-     * Export every tracked file as one `git am`-able series.
+     * Save the changes of all tracked files as one file.
      *
-     * A concatenated mailbox is what git itself produces for a range, so a
-     * multi-file turn applies as an ordered set of commits rather than as
-     * several downloads the reader has to sequence by hand.
+     * Several diffs in one file are what `git diff` prints; several mailbox
+     * messages are what git writes for a range, one commit for each file.
+     *
+     * @param {string} format  'diff' or 'commit'.
      */
-    function _generatedArtifactDownloadPatchSeries() {
-        var keys = Object.keys(_generatedArtifactLedger).sort();
+    function _generatedArtifactDownloadAllChanges(format) {
         var parts = [], skipped = 0;
-        keys.forEach(function (key) {
+        Object.keys(_generatedArtifactLedger).sort().forEach(function (key) {
             var entry = _generatedArtifactLedger[key];
-            if (!_generatedArtifactIsAvailable(entry)) { skipped++; return; }
-            var text = _gitPatchText(entry, {
-                subject: (entry.base ? 'Update ' : 'Add ') + entry.path
-            });
+            var text = _generatedArtifactIsAvailable(entry) ? _gitPatchText(entry, { format: format }) : '';
             if (text) parts.push(text); else skipped++;
         });
         if (!parts.length) {
-            showNotification('There are no available file revisions to export as a patch series.', true);
+            showNotification('There is no change to save: the files are the same as yours, or no longer kept.', true);
             return;
         }
         if (skipped) {
-            showNotification(skipped + ' file revision(s) were omitted because they are not available.', false);
+            showNotification(skipped + ' file(s) left out: unchanged, or no longer kept.', false);
         }
-        _downloadBlob(parts.join('\n'), 'text/x-patch', 'ai-assistant-changes.patch');
+        _downloadBlob(parts.join(format === 'commit' ? '\n' : ''), 'text/x-patch',
+            'ai-assistant-changes' + (format === 'commit' ? '.patch' : '.diff'));
     }
 
-    function _generatedArtifactDownloadPatch(key) {
+    function _generatedArtifactDownloadChange(key, opts) {
         var entry = _generatedArtifactLedger[key];
         if (!_generatedArtifactIsAvailable(entry)) {
             if (entry) {
@@ -50147,12 +50467,12 @@
             }
             return;
         }
-        var text = _gitPatchText(entry);
+        var text = _gitPatchText(entry, opts);
         if (!text) {
-            showNotification('A patch could not be produced for ' + entry.path + '.', true);
+            showNotification(entry.path + ' is the same as yours: there is no change to save.', true);
             return;
         }
-        _downloadBlob(text, 'text/x-patch', _gitPatchFilename(entry));
+        _downloadBlob(text, 'text/x-patch', _gitPatchFilename(entry, opts));
     }
 
     function _generatedArtifactRefreshRefs(key) {
@@ -50256,6 +50576,27 @@
         return entry;
     }
 
+    /**
+     * Text of the files the reader attached to a question, by path.
+     *
+     * Only complete ones, because a patch against an excerpt cannot be
+     * applied, and not those that "Continue editing" attached: the reader does
+     * not have them, they are versions of this panel.
+     *
+     * @param {Object} plan  Result of _prepareComposerAttachmentPlan.
+     * @returns {Object<string, string>}
+     */
+    function _readerFilesOf(plan) {
+        var files = Object.create(null);
+        ((plan && plan.included) || []).forEach(function (row) {
+            var item = row.item || {};
+            if (row.boundedExcerpt || item.sourceKind === 'working-file' || typeof row.body !== 'string') return;
+            var path = _generatedArtifactSafePath(item.relativePath || item.name || '');
+            if (path) files[path] = row.body;
+        });
+        return files;
+    }
+
     function _registerGeneratedArtifact(spec, st) {
         if (_cfg().panelGeneratedFilePreview === false || !spec) return null;
         var path = _generatedArtifactSafePath(spec.path);
@@ -50319,17 +50660,25 @@
             if (st) st.changedFileKeys[path] = true;
             return old;
         }
+        // What the reader has: the file they attached to this question, else
+        // what they had before the first version. null means a new file.
+        var attached = st && st.readerFiles ? st.readerFiles[path] : undefined;
+        var origin = typeof attached === 'string' ? attached
+            : (old && typeof old.origin === 'string' ? old.origin : null);
+        if (origin !== null && _utf8ByteLength(origin) > _TURN_ACTIVITY_FILE_MAX_BYTES) origin = null;
         var entry = {
             key: path,
             path: path,
             content: content,
+            origin: origin,
+            originLost: typeof attached !== 'string' && !!(old && old.originLost),
             mediaType: mediaType,
             language: _activityBoundedText(spec.language || '', 40),
             // Diffed against the previous revision's bytes while they are
             // still in hand. `old.content` is null once a revision has been
             // evicted or was never previewable, and _diffLineStat treats that
             // as a new file rather than inventing a comparison.
-            diff: _diffLineStat(old && old.content, content),
+            diff: _diffLineStat(old ? old.content : origin, content),
             baseRevision: old ? _artifactContentRevision(old) : 0,
             contentRevision: old ? _artifactContentRevision(old) + 1 : 1,
             // Retained only when the predecessor is still available AND small
@@ -50877,22 +51226,22 @@
                 }).join(' \u00b7 ')
             });
         }
-        // Patch export is offered whenever anything is tracked. The wording
-        // follows the count: a "series" of one file is just a patch, and
-        // naming it a series makes a reader look for the other files.
+        // The change can be saved whenever anything is tracked. Two formats, so
+        // the button opens the menu that every file has; nobody has to know
+        // which command a ".patch" is for before pressing.
         var many = combined.length > 1;
-        var series = document.createElement('button');
-        series.type = 'button';
-        series.className = 'ai-assistant-panel-changed-files-series';
-        _decorateIconButton(series, ICONS.gitMark,
-            many ? 'Download patch series' : 'Download patch');
-        series.setAttribute('aria-label', many
-            ? 'Download all ' + combined.length + ' tracked files as one git patch series'
-            : 'Download ' + _generatedArtifactLedger[combined[0]].path + ' as a git patch');
-        series.title = many
-            ? 'One mailbox applying every tracked file in order (git am)'
-            : 'Apply with git am';
-        series.addEventListener('click', _generatedArtifactDownloadPatchSeries);
+        var series = _buildOverflowMenu(
+            many ? 'Save the changes of all files' : 'Save the change of ' + _generatedArtifactLedger[combined[0]].path,
+            [
+                { label: 'Download diff', hint: 'For git apply, patch or your editor', icon: ICONS.gitMark,
+                  run: function () { _generatedArtifactDownloadAllChanges('diff'); } },
+                { label: many ? 'Download commits' : 'Download commit',
+                  hint: many ? 'For git am: one commit for each file' : 'For git am: applies and commits',
+                  icon: ICONS.gitMark,
+                  run: function () { _generatedArtifactDownloadAllChanges('commit'); } }
+            ], 'ai-assistant-panel-changed-files-series', ICONS.gitMark);
+        _decorateIconButton(series, ICONS.gitMark, 'Save changes');
+        series.title = 'Save the changes for git, patch or your editor';
         var footer = document.createElement('div');
         footer.className = 'ai-assistant-panel-changed-files-footer';
         footerRef = footer;
@@ -50950,7 +51299,7 @@
                 if (unavailable) showNotification(unavailable + ' unavailable latest file revision' + (unavailable === 1 ? ' was' : 's were') + ' skipped.', false);
                 _downloadBlob(_buildZipBlob(files), 'application/zip', 'changed-files-' + _isoFileStamp() + '.zip');
             });
-            // Download all is the big segment; Download patch series is the
+            // Download all is the big segment; the changes for git are the
             // narrow one beside it -- the same shape as a file row, so the
             // footer reads as the bulk version of the control above it rather
             // than as two loose buttons.
@@ -51088,6 +51437,10 @@
         }
 
         var rawText = input.value.trim();
+        if (!_updateQuestionLimit(input)) {
+            input.focus();
+            return;
+        }
         var skillCreatorCommand = _parseSkillCreatorCommand(rawText);
         if (skillCreatorCommand) {
             if (_cfg().panelSkillGenerator === false) {
@@ -51133,10 +51486,7 @@
         var cfg = _cfg();
         var activeBeforePreflight = _getActiveModel(cfg);
         var localStubNoNetwork = _stubUsesLocalFallback(cfg, activeBeforePreflight);
-        var MAX_CHARS    = 4000;
-        var questionText = rawText.length > MAX_CHARS
-            ? rawText.slice(0, MAX_CHARS) + '\u2026 [truncated]'
-            : rawText;
+        var questionText = rawText;
         if (!questionText && (attachmentText || rawResources.length)) questionText = 'Please review the attached file(s).';
 
         // Run the user-protection preflight before we mutate the composer,
@@ -51250,6 +51600,7 @@
             modelLabel: activityModel && (activityModel.label || activityModel.model || activityModel.id)
                 ? (activityModel.label || activityModel.model || activityModel.id) : 'selected model'
         });
+        turnActivity.readerFiles = _readerFilesOf(attachmentPlan);
         input.value = '';
         // Every selected context source is one-turn transport state. Current-page
         // defaults and saved pins only make sources easy to stage; they do not
@@ -52272,7 +52623,8 @@
             // Hoist fbIdx2 before share button so its IIFE closure captures
             // the value and _shareAnswer can look up _feedbackStore[fbIdx2]
             // and model attribution in _transcript.
-            var fbIdx2 = panelBody.querySelectorAll('.ai-assistant-panel-feedback').length;
+            var fbIdx2 = _answerCount(panelBody);
+            acts.setAttribute('data-answer-row', String(fbIdx2));
 
             // Copy button
             var cb2 = document.createElement('button');

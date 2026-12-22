@@ -1,6 +1,6 @@
 # get\_stemmer
 
-scikitplot.corpus.get\_stemmer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L875)
+scikitplot.corpus.get\_stemmer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L875)
 :   Retrieve a registered stemmer by name.
 
     Parameters:

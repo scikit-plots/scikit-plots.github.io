@@ -1,6 +1,6 @@
 # FaissBackend
 
-class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L798)
+class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L798)
 :   ANN backend over a FAISS `IndexFlatIP` on normalised vectors.
 
     Inner product on unit-normalised vectors equals cosine similarity, so the
@@ -9,7 +9,7 @@ class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/s
     property allow\_fallback: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
     :   Whether a fallback was allowed (`False` raises instead).
 
-    build(*embeddings*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L814)
+    build(*embeddings*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L814)
     :   Build the index from an `(n_docs, dim)` embedding matrix.
 
         Parameters:
@@ -24,7 +24,7 @@ class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/s
         Return type:
         :   None
 
-    capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L403)
+    capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L403)
     :   Return every declared capability as a mapping.
 
         Returns:
@@ -45,19 +45,19 @@ class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/s
     property fallback\_reason: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   Why the backend that runs is not the one requested, or `None`.
 
-    classmethod is\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L316)
+    classmethod is\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L316)
     :   Return whether this backend can be used now: installed and loading.
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    classmethod is\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L340)
+    classmethod is\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L340)
     :   Return whether this backend’s packages can be found, importing none.
 
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    classmethod load\_error()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L321)
+    classmethod load\_error()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L321)
     :   Return the exception that stops this backend loading, or `None`.
 
         Imports [`dependency_modules`](#scikitplot.corpus.FaissBackend.dependency_modules "scikitplot.corpus.FaissBackend.dependency_modules") (when installed) and returns the
@@ -82,7 +82,7 @@ class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/s
 
     probe\_modules: [ClassVar](https://docs.python.org/3/library/typing.html#typing.ClassVar "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...]] = ('faiss',)
 
-    provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L458)
+    provenance()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L458)
     :   Return what was requested, what runs, and why they differ (R2-5).
 
         Returns:
@@ -93,7 +93,7 @@ class scikitplot.corpus.FaissBackend[[source]](https://github.com/scikit-plots/s
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    query(*vector*, *k*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_backends.py#L829)
+    query(*vector*, *k*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_backends.py#L829)
     :   Return up to `k` `(row_index, cosine_score)` pairs.
 
         Results are sorted by descending `cosine_score` in `[-1, 1]` with

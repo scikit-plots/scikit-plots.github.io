@@ -1,6 +1,6 @@
 # circvar
 
-scikitplot.cexternals.\_astropy.stats.circvar(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L136)
+scikitplot.cexternals.\_astropy.stats.circvar(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L136)
 :   Computes the circular variance of an array of circular data.
 
     There are some concepts for defining measures of dispersion for circular

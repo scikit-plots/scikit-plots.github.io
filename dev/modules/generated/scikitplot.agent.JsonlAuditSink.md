@@ -1,6 +1,6 @@
 # JsonlAuditSink
 
-class scikitplot.agent.JsonlAuditSink(*path*, *\**, *fsync=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L132)
+class scikitplot.agent.JsonlAuditSink(*path*, *\**, *fsync=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L132)
 :   Append records to a JSON Lines file, one canonical line each.
 
     Parameters:
@@ -15,7 +15,7 @@ class scikitplot.agent.JsonlAuditSink(*path*, *\**, *fsync=False*)[[source]](htt
     :   * **path** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") *|* [*os.PathLike*](https://docs.python.org/3/library/os.html#os.PathLike "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*]*)
         * **fsync** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
 
-    digest\_at(*run\_id*, *seq*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L216)
+    digest\_at(*run\_id*, *seq*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L216)
     :   Return the digest of record `seq` of `run_id` (reads the file).
 
         Parameters:
@@ -25,7 +25,7 @@ class scikitplot.agent.JsonlAuditSink(*path*, *\**, *fsync=False*)[[source]](htt
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | None
 
-    head(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L196)
+    head(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L196)
     :   Return the last record of `run_id` in the file.
 
         The file is read once and then only again when another writer has
@@ -37,7 +37,7 @@ class scikitplot.agent.JsonlAuditSink(*path*, *\**, *fsync=False*)[[source]](htt
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | None
 
-    write(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L153)
+    write(*record*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L153)
     :   Append `record` as one line and flush it.
 
         Parameters:

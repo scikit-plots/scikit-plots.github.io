@@ -1,6 +1,6 @@
 # krippendorff\_alpha
 
-scikitplot.corpus.krippendorff\_alpha(*ratings*, *\**, *level='nominal'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_agreement.py#L279)
+scikitplot.corpus.krippendorff\_alpha(*ratings*, *\**, *level='nominal'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_agreement.py#L279)
 :   Krippendorff’s alpha for any number of raters, with missing ratings.
 
     Parameters:

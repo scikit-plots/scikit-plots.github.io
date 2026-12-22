@@ -1,6 +1,6 @@
 # is\_safe\_compiler\_arg
 
-scikitplot.cython.is\_safe\_compiler\_arg(*arg*, *\**, *allow\_shell\_meta=False*, *allow\_dangerous=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L484)
+scikitplot.cython.is\_safe\_compiler\_arg(*arg*, *\**, *allow\_shell\_meta=False*, *allow\_dangerous=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L484)
 :   Return `True` when a compiler argument string is safe to pass.
 
     Parameters:

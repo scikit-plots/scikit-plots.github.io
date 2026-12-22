@@ -1,24 +1,24 @@
 # StepOutcome
 
-class scikitplot.agent.StepOutcome(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L93)
+class scikitplot.agent.StepOutcome(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L93)
 :   What one step came to.
 
-    DENIED = 'denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    DENIED = 'denied'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   A gate refused the action; the tool did not run.
 
-    EXECUTED = 'executed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    EXECUTED = 'executed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The tool ran and returned a JSON value.
 
-    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    FAILED = 'failed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The tool raised, or returned something that is not JSON.
 
-    FINISHED = 'finished'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    FINISHED = 'finished'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The planner’s answer was accepted.
 
-    INTERRUPTED = 'interrupted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    INTERRUPTED = 'interrupted'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The call was in flight when the run stopped, and was not repeated.
 
-    REJECTED = 'rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_state.py#L)
+    REJECTED = 'rejected'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_state.py#L)
     :   The done criterion refused the planner’s answer.
 
     capitalize(*/*)

@@ -1,6 +1,6 @@
 # SecurityError
 
-exception scikitplot.cython.SecurityError(*message*, *\**, *field=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L139)
+exception scikitplot.cython.SecurityError(*message*, *\**, *field=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L139)
 :   Raised when a build input violates the active [`SecurityPolicy`](scikitplot.cython.SecurityPolicy.html#scikitplot.cython.SecurityPolicy "scikitplot.cython.SecurityPolicy").
 
     Inherits from [`ValueError`](https://docs.python.org/3/builtins/exceptions.html#ValueError "(in Python v3.15)") so callers that catch `ValueError`

@@ -1,6 +1,6 @@
 # ScikitplotException
 
-exception scikitplot.exceptions.ScikitplotException(*message*, *error\_code=0*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/exceptions.py#L369)
+exception scikitplot.exceptions.ScikitplotException(*message*, *error\_code=0*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/exceptions.py#L369)
 :   Generic exception thrown to surface failure information about external-facing operations.
 
     The error message associated with this exception may be exposed to clients

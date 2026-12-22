@@ -1,6 +1,6 @@
 # PlanItem
 
-class scikitplot.agent.PlanItem(*id*, *text*, *status=PlanStatus.PENDING*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L77)
+class scikitplot.agent.PlanItem(*id*, *text*, *status=PlanStatus.PENDING*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L77)
 :   One item of a plan.
 
     Parameters:
@@ -26,7 +26,7 @@ class scikitplot.agent.PlanItem(*id*, *text*, *status=PlanStatus.PENDING*)[[sour
 
     ```
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L117)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L117)
     :   Rebuild an item written by [`to_dict`](#scikitplot.agent.PlanItem.to_dict "scikitplot.agent.PlanItem.to_dict").
 
         Parameters:
@@ -35,13 +35,13 @@ class scikitplot.agent.PlanItem(*id*, *text*, *status=PlanStatus.PENDING*)[[sour
         Return type:
         :   [*PlanItem*](#scikitplot.agent.PlanItem "scikitplot.agent._plan.PlanItem")
 
-    id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L77)
+    id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L77)
 
-    status: [PlanStatus](scikitplot.agent.PlanStatus.html#scikitplot.agent.PlanStatus "scikitplot.agent._plan.PlanStatus") = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L)
+    status: [PlanStatus](scikitplot.agent.PlanStatus.html#scikitplot.agent.PlanStatus "scikitplot.agent._plan.PlanStatus") = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L)
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L77)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L77)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L113)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L113)
     :   Return a JSON-compatible mapping.
 
         Return type:

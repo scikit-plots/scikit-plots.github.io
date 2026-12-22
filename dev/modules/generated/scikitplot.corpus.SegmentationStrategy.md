@@ -1,6 +1,6 @@
 # SegmentationStrategy
 
-class scikitplot.corpus.SegmentationStrategy(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L98)
+class scikitplot.corpus.SegmentationStrategy(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L98)
 :   Protocol for per-script text segmentation strategies.
 
     All implementations MUST be stateless with respect to [`segment`](#scikitplot.corpus.SegmentationStrategy.segment "scikitplot.corpus.SegmentationStrategy.segment")
@@ -18,7 +18,7 @@ class scikitplot.corpus.SegmentationStrategy(*\*args*, *\*\*kwargs*)[[source]](h
 
     ```
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L115)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L115)
     :   Segment *span* into [`Chunk`](scikitplot.corpus.Chunk.html#scikitplot.corpus.Chunk "scikitplot.corpus._types.Chunk") objects.
 
         Parameters:

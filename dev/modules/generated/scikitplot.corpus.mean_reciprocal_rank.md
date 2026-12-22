@@ -1,6 +1,6 @@
 # mean\_reciprocal\_rank
 
-scikitplot.corpus.mean\_reciprocal\_rank(*y\_true*, *y\_pred*, *\**, *k=None*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_ranking.py#L631)
+scikitplot.corpus.mean\_reciprocal\_rank(*y\_true*, *y\_pred*, *\**, *k=None*, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_ranking.py#L631)
 :   Mean of `1 / rank` of the first relevant identifier (MRR).
 
     Parameters:

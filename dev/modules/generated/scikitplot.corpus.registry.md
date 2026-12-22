@@ -1,6 +1,6 @@
 # registry
 
-scikitplot.corpus.registry = ComponentRegistry(chunkers=0, filters=0, readers=0, normalizers=0)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L)
+scikitplot.corpus.registry = ComponentRegistry(chunkers=0, filters=0, readers=0, normalizers=0)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L)
 :   Central look-up table for corpus pipeline components.
 
     Stores class references (not instances) for four component types:

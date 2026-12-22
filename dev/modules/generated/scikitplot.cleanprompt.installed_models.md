@@ -1,6 +1,6 @@
 # installed\_models
 
-scikitplot.cleanprompt.installed\_models()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L272)
+scikitplot.cleanprompt.installed\_models()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L272)
 :   Return the spaCy models installed here, mapped to their versions.
 
     Returns:

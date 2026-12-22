@@ -1,6 +1,6 @@
 # Attribution
 
-class scikitplot.feature\_selection.Attribution(*by\_input*, *unattributed*, *how*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L979)
+class scikitplot.feature\_selection.Attribution(*by\_input*, *unattributed*, *how*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L979)
 :   Values of transformed features summed back onto raw input features.
 
     Attributes:

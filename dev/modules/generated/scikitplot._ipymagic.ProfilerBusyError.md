@@ -1,6 +1,6 @@
 # ProfilerBusyError
 
-exception scikitplot.\_ipymagic.ProfilerBusyError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L119)
+exception scikitplot.\_ipymagic.ProfilerBusyError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_errors.py#L119)
 :   Another profiler is active in this process (Rule 133); nothing was run.
 
     Annotation:

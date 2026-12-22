@@ -1,0 +1,12 @@
+﻿median\_absolute\_deviation
+===========================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: median_absolute_deviation
+
+.. minigallery:: scikitplot.stats.median_absolute_deviation
+   :add-heading: Gallery examples
+   :heading-level: -

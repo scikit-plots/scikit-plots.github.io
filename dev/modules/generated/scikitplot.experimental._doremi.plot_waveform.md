@@ -1,6 +1,6 @@
 # plot\_waveform
 
-scikitplot.experimental.\_doremi.plot\_waveform(*data*, *sample\_rate=None*, *normalize=False*, *title='Audio Waveform (Normalized 440Hz Tone)'*, *figsize=(10, 4)*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/waveform_viz.py#L23)
+scikitplot.experimental.\_doremi.plot\_waveform(*data*, *sample\_rate=None*, *normalize=False*, *title='Audio Waveform (Normalized 440Hz Tone)'*, *figsize=(10, 4)*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/waveform_viz.py#L23)
 :   Plot the waveform of mono or multi-channel audio data.
 
     Parameters:

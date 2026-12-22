@@ -1,6 +1,6 @@
 # FeatureReference
 
-class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *cuts=()*, *categories=()*, *proportions=()*, *truncated=False*, *n\_reference=0*, *note=''*, *family=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L148)
+class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *cuts=()*, *categories=()*, *proportions=()*, *truncated=False*, *n\_reference=0*, *note=''*, *family=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L148)
 :   Frozen reference buckets of one feature.
 
     Parameters:
@@ -49,7 +49,7 @@ class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *
         * **note** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
         * **family** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    bucket\_counts(*series*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L191)
+    bucket\_counts(*series*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L191)
     :   Count the values of `series` per reference bucket.
 
         Parameters:
@@ -76,7 +76,7 @@ class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *
 
     family: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L257)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L257)
     :   Rebuild from [`to_dict`](#scikitplot.feature_selection.FeatureReference.to_dict "scikitplot.feature_selection.FeatureReference.to_dict") output, checking every field.
 
         Parameters:
@@ -93,19 +93,19 @@ class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *
         Return type:
         :   [*FeatureReference*](#scikitplot.feature_selection.FeatureReference "scikitplot.feature_selection._drift.FeatureReference")
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L148)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L148)
 
-    method: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L148)
+    method: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L148)
 
     n\_reference: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 0
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L148)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L148)
 
     note: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
     proportions: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), ...] = ()
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L250)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L250)
     :   Return the shared-data-model form.
 
         Return type:
@@ -113,7 +113,7 @@ class scikitplot.feature\_selection.FeatureReference(*name*, *kind*, *method*, *
 
     truncated: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    unseen\_ratio(*series*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_drift.py#L227)
+    unseen\_ratio(*series*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_drift.py#L227)
     :   Return the share of non-missing values never seen in training.
 
         Parameters:

@@ -8,6 +8,7 @@ bundled directly to ensure consistent behavior across different environments,
 even when the original libraries are missing or version-incompatible.
 
 **User guide.** See the [Externals (experimental)](../user_guide/externals/index.html#externals-index) section for further details.
+.. \_externals\_ref-data-apis-array-api-compat-as-submodule:
 
 ## data-apis array\_api\_compat as submodule.
 
@@ -29,12 +30,14 @@ to ensure they are not using functionality outside of the standard, but prefer
 this implementation for the default when working with NumPy arrays.
 
 **User guide.** See the [Python Data API Standards: array\_api\_compat (experimental)](../user_guide/externals/array_api_compat/index.html#externals-array-api-compat-index) section for further details.
+.. \_externals\_ref-data-apis-array-api-extra-as-submodule:
 
 ## data-apis array\_api\_extra as submodule.
 
 Extra array functions built on top of the array API standard.
 
 **User guide.** See the [Python Data API Standards: array\_api\_extra (experimental)](../user_guide/externals/array_api_extra/index.html#externals-array-api-extra-index) section for further details.
+.. \_externals\_ref-real-probability-scales-for-matplotlib:
 
 ## Real probability scales for matplotlib.
 
@@ -61,6 +64,7 @@ plain dict and repeated registration simply overwrites the same entry.
 ## Seaborn as submodule.
 
 **User guide.** See the [Seaborn (experimental)](../user_guide/externals/_seaborn/index.html#externals-seaborn-index) section for further details.
+.. \_externals\_ref-matplotlib-sphinxext-ext:
 
 ## Matplotlib Sphinxext Ext.
 

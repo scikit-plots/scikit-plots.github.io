@@ -1,6 +1,6 @@
 # resolve\_model
 
-scikitplot.cleanprompt.resolve\_model(*language='en'*, *size='sm'*, *explicit=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_languages.py#L180)
+scikitplot.cleanprompt.resolve\_model(*language='en'*, *size='sm'*, *explicit=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_languages.py#L180)
 :   Resolve a language and size into a spaCy model name.
 
     Parameters:

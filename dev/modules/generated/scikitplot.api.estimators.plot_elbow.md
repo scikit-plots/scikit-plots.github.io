@@ -1,6 +1,6 @@
 # plot\_elbow
 
-scikitplot.api.estimators.plot\_elbow(*clf*, *X*, *\**, *cluster\_ranges=None*, *show\_cluster\_time=True*, *n\_jobs=1*, *title='Elbow Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/estimators/_cluster/_elbow.py#L92)
+scikitplot.api.estimators.plot\_elbow(*clf*, *X*, *\**, *cluster\_ranges=None*, *show\_cluster\_time=True*, *n\_jobs=1*, *title='Elbow Curves'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/estimators/_cluster/_elbow.py#L92)
 :   Plot the elbow curve for different values of K in KMeans clustering.
 
     Parameters:

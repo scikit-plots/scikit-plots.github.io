@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _cexternals_ref:
 
 scikitplot.cexternals
@@ -8,7 +10,6 @@ scikitplot.cexternals
 .. automodule:: scikitplot.cexternals
 
 **User guide.** See the :ref:`cexternals-index` section for further details.
-
 .. _cexternals_ref-spotify-annoy-as-submodule:
 
 Spotify ANNoy as submodule.
@@ -36,7 +37,6 @@ Spotify ANNoy as submodule.
   _annoy.annoylib  
   _annoy.Annoy  
   _annoy.AnnoyIndex
-
 .. _cexternals_ref-astropy-stats-as-submodule:
 
 astropy stats as submodule.
@@ -55,7 +55,6 @@ astropy stats as submodule.
   :template: base.rst
     
   _astropy.stats
-
 .. _cexternals_ref-numpy-f2py-as-submodule:
 
 NumPy f2py as submodule.
@@ -74,7 +73,6 @@ NumPy f2py as submodule.
   :template: base.rst
     
   _f2py.get_include
-
 .. _cexternals_ref-numcpp-header-s-as-submodule:
 
 NumCpp header's as submodule.

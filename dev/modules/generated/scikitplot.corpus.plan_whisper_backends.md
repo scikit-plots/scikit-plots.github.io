@@ -1,6 +1,6 @@
 # plan\_whisper\_backends
 
-scikitplot.corpus.plan\_whisper\_backends(*media\_path*, *model\_size*, *language*, *\**, *component*, *strict=False*, *faster\_model\_kwargs=None*, *faster\_transcribe\_kwargs=None*, *include\_confidence=False*, *policy=None*, *custom\_backends=()*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_whisper.py#L373)
+scikitplot.corpus.plan\_whisper\_backends(*media\_path*, *model\_size*, *language*, *\**, *component*, *strict=False*, *faster\_model\_kwargs=None*, *faster\_transcribe\_kwargs=None*, *include\_confidence=False*, *policy=None*, *custom\_backends=()*, *capability\_registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_whisper.py#L373)
 :   Plan the exact ASR chain without importing/loading/running a model.
 
     Parameters:

@@ -1,6 +1,6 @@
 # JSONLStorage
 
-class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L653)
+class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L653)
 :   Append-friendly JSONL (newline-delimited JSON) flat-file store.
 
     Documents are written one JSON object per line. On construction the
@@ -30,7 +30,7 @@ class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit
 
     ```
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L336)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L336)
     :   Release the backend’s resources; safe to call more than once.
 
         The default holds nothing and does nothing. A backend that holds a
@@ -46,13 +46,13 @@ class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit
         Return type:
         :   None
 
-    count()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L855)
+    count()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L855)
     :   Return total stored document count in O(1).
 
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L804)
+    get(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L804)
     :   Retrieve a document by `doc_id`.
 
         Parameters:
@@ -64,7 +64,7 @@ class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit
         Return type:
         :   [*CorpusDocument*](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus._schema.CorpusDocument") | None
 
-    query(*q*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L818)
+    query(*q*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L818)
     :   Filter documents by query parameters.
 
         Full-text search is not supported and is ignored.
@@ -78,7 +78,7 @@ class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit
         Return type:
         :   [*QueryResult*](scikitplot.corpus.QueryResult.html#scikitplot.corpus.QueryResult "scikitplot.corpus._storage._storage.QueryResult")
 
-    save(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L747)
+    save(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L747)
     :   Append or update a document.
 
         If the `doc_id` already exists, the file is rewritten (update
@@ -93,7 +93,7 @@ class scikitplot.corpus.JSONLStorage(*path*)[[source]](https://github.com/scikit
         Return type:
         :   None
 
-    save\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_storage/_storage.py#L782)
+    save\_batch(*docs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_storage/_storage.py#L782)
     :   Save a batch, rewriting the file atomically once.
 
         Parameters:

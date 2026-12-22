@@ -1,6 +1,6 @@
 # session
 
-scikitplot.mlflow.session(*\**, *config=None*, *server=None*, *start\_server=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L326)
+scikitplot.mlflow.session(*\**, *config=None*, *server=None*, *start\_server=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_session.py#L326)
 :   Create a strict, context-managed MLflow session.
 
     Parameters:

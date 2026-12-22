@@ -1,6 +1,6 @@
 # generate\_markdown\_files
 
-scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_markdown\_files(*app*, *exception*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4978)
+scikitplot.\_externals.\_sphinx\_ext.\_sphinx\_ai\_assistant.generate\_markdown\_files(*app*, *exception*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_externals/_sphinx_ext/_sphinx_ai_assistant/__init__.py#L4978)
 :   Post-build hook: generate `.md` companions for every `.html` file.
 
     Registered with Sphinx’s `build-finished` event in `setup`.

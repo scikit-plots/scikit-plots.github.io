@@ -1,6 +1,6 @@
 # restore
 
-scikitplot.cleanprompt.restore(*text*, *vault*, *policy=None*, *strict=False*, *lenient=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engine.py#L1201)
+scikitplot.cleanprompt.restore(*text*, *vault*, *policy=None*, *strict=False*, *lenient=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engine.py#L1201)
 :   Replace placeholders in `text` with the values held in `vault`.
 
     Parameters:

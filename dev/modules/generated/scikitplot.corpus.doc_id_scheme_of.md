@@ -1,6 +1,6 @@
 # doc\_id\_scheme\_of
 
-scikitplot.corpus.doc\_id\_scheme\_of(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L442)
+scikitplot.corpus.doc\_id\_scheme\_of(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L442)
 :   Return the scheme that produced `doc_id`, judged by its exact form.
 
     Parameters:

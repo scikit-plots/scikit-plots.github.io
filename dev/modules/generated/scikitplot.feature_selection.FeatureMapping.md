@@ -1,6 +1,6 @@
 # FeatureMapping
 
-class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quality='exact'*, *output\_qualities=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L94)
+class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quality='exact'*, *output\_qualities=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L94)
 :   How one transformer’s outputs derive from its inputs.
 
     Return it from `get_feature_lineage(input_features)` on your own
@@ -36,7 +36,7 @@ class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quali
 
     ```
 
-    classmethod all\_to\_all(*n\_in*, *n\_out*, *quality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L159)
+    classmethod all\_to\_all(*n\_in*, *n\_out*, *quality*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L159)
     :   Return a mapping where every output depends on every input.
 
         Parameters:
@@ -47,7 +47,7 @@ class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quali
         Return type:
         :   [*FeatureMapping*](#scikitplot.feature_selection.FeatureMapping "scikitplot.feature_selection._lineage.FeatureMapping")
 
-    classmethod identity(*n*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L149)
+    classmethod identity(*n*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L149)
     :   Return the one-to-one mapping of `n` features.
 
         Parameters:
@@ -64,11 +64,11 @@ class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quali
 
     output\_qualities: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    parents: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L94)
+    parents: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), ...], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L94)
 
     quality: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'exact'
 
-    quality\_of(*output*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L140)
+    quality\_of(*output*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L140)
     :   Return the lineage quality of output `output`.
 
         Parameters:
@@ -77,9 +77,9 @@ class scikitplot.feature\_selection.FeatureMapping(*parents*, *relation*, *quali
         Return type:
         :   [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
 
-    relation: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L94)
+    relation: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L94)
 
-    classmethod subset(*indices*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_lineage.py#L154)
+    classmethod subset(*indices*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_lineage.py#L154)
     :   Return a mapping that keeps the inputs at `indices`, in that order.
 
         Parameters:

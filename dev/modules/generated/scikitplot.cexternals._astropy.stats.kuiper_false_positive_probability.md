@@ -1,6 +1,6 @@
 # kuiper\_false\_positive\_probability
 
-scikitplot.cexternals.\_astropy.stats.kuiper\_false\_positive\_probability(*D*, *N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1337)
+scikitplot.cexternals.\_astropy.stats.kuiper\_false\_positive\_probability(*D*, *N*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L1337)
 :   Compute the false positive probability for the Kuiper statistic.
 
     Uses the set of four formulas described in Paltani 2004; they report

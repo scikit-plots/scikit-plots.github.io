@@ -1,6 +1,6 @@
 # running\_in\_docker
 
-scikitplot.mlflow.running\_in\_docker()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_container.py#L19)
+scikitplot.mlflow.running\_in\_docker()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_container.py#L19)
 :   Detect whether the current process is running in a Docker container.
 
     Returns:

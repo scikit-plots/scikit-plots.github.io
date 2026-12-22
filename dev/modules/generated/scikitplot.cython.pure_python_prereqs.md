@@ -1,6 +1,6 @@
 # pure\_python\_prereqs
 
-scikitplot.cython.pure\_python\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L529)
+scikitplot.cython.pure\_python\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L529)
 :   Check prerequisites pure Python, setuptools only.
 
     No Cython, pybind11, or NumPy is required. Only setuptools (for

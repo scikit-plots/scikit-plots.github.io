@@ -1,6 +1,6 @@
 # DiscoveryStatus
 
-class scikitplot.corpus.DiscoveryStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L64)
+class scikitplot.corpus.DiscoveryStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L64)
 :   Terminal outcome of asking one source what components it has.
 
     A bare `except Exception` that returned `[]` made three of these one
@@ -8,13 +8,13 @@ class scikitplot.corpus.DiscoveryStatus(*\*values*)[[source]](https://github.com
     a module that failed to import. The second is a bug someone needs to see,
     and the difference is what this vocabulary exists to preserve.
 
-    BROKEN = 'broken'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L)
+    BROKEN = 'broken'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L)
     :   The source could not be consulted. Not an answer about components at all.
 
-    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L)
+    EMPTY = 'empty'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L)
     :   The source ran and has nothing to contribute. A real, usable answer.
 
-    OK = 'ok'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_catalog.py#L)
+    OK = 'ok'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_catalog.py#L)
     :   The source ran and contributed components.
 
     capitalize(*/*)

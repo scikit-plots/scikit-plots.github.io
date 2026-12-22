@@ -1,6 +1,6 @@
 # SigmaClippedStats
 
-class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mask=None*, *mask\_value=None*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *axis=None*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L892)
+class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mask=None*, *mask\_value=None*, *sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *axis=None*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L892)
 :   Class to calculate sigma-clipped statistics on the provided data.
 
     Parameters:
@@ -94,7 +94,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
     installed. To preserve accuracy, bottleneck is only used for float64
     computations.
 
-    biweight\_location(*c=6.0*, *M=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1153)
+    biweight\_location(*c=6.0*, *M=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1153)
     :   Calculate the biweight location of the data.
 
         NaN values are ignored.
@@ -119,7 +119,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    biweight\_scale(*c=6.0*, *M=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1178)
+    biweight\_scale(*c=6.0*, *M=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1178)
     :   Calculate the biweight scale of the data.
 
         NaN values are ignored.
@@ -144,7 +144,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    mad\_std()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1201)
+    mad\_std()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1201)
     :   Calculate the median absolute deviation (MAD) based standard
         deviation of the data.
 
@@ -157,7 +157,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    max()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1030)
+    max()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1030)
     :   Calculate the maximum of the data.
 
         NaN values are ignored.
@@ -169,7 +169,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    mean()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1056)
+    mean()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1056)
     :   Calculate the mean of the data.
 
         NaN values are ignored.
@@ -181,7 +181,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    median()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1069)
+    median()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1069)
     :   Calculate the median of the data.
 
         NaN values are ignored.
@@ -193,7 +193,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    min()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1017)
+    min()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1017)
     :   Calculate the minimum of the data.
 
         NaN values are ignored.
@@ -205,7 +205,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    mode(*median\_factor=3.0*, *mean\_factor=2.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1082)
+    mode(*median\_factor=3.0*, *mean\_factor=2.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1082)
     :   Calculate the mode of the data using a estimator of the form
         `(median_factor * median) - (mean_factor * mean)`.
 
@@ -229,7 +229,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    std(*ddof=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1106)
+    std(*ddof=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1106)
     :   Calculate the standard deviation of the data.
 
         NaN values are ignored.
@@ -254,7 +254,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    sum()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1043)
+    sum()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1043)
     :   Calculate the sum of the data.
 
         NaN values are ignored.
@@ -266,7 +266,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClippedStats(*data*, *\**, *mas
         Return type:
         :   [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | NDArray
 
-    var(*ddof=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1130)
+    var(*ddof=0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L1130)
     :   Calculate the variance of the data.
 
         NaN values are ignored.

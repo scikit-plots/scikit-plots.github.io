@@ -1,6 +1,6 @@
 # MCPCorpusServer
 
-class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L620)
+class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_name='corpus-search'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L620)
 :   MCP server adapter for corpus search.
 
     Provides a structured interface for building MCP servers that
@@ -49,7 +49,7 @@ class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_
     Model Context Protocol,
     <https://modelcontextprotocol.io/>
 
-    handle\_resource(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L712)
+    handle\_resource(*doc\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L712)
     :   Handle an MCP `resources/read` request.
 
         Returns:
@@ -62,7 +62,7 @@ class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | None
 
-    handle\_search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L684)
+    handle\_search(*query*, *\**, *top\_k=10*, *match\_mode='hybrid'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L684)
     :   Handle an MCP `tools/call` request.
 
         Returns:
@@ -77,7 +77,7 @@ class scikitplot.corpus.MCPCorpusServer(*index*, *embedding\_fn=None*, *server\_
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    list\_tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L726)
+    list\_tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L726)
     :   Return MCP tool definitions for this server.
 
         Returns:

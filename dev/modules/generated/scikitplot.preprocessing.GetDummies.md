@@ -1,6 +1,6 @@
 # GetDummies
 
-class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *col\_name\_sep='\_'*, *drop=None*, *sparse\_output=False*, *dtype=<class 'numpy.float64'>*, *handle\_unknown='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/preprocessing/_encoders.py#L108)
+class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *col\_name\_sep='\_'*, *drop=None*, *sparse\_output=False*, *dtype=<class 'numpy.float64'>*, *handle\_unknown='error'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/preprocessing/_encoders.py#L108)
 :   Multi-column multi-label string column one-hot encoder [[1]](#rbcee2ffc57f9-1).
 
     Custom transformer to expand string columns that contain multiple labels
@@ -96,12 +96,12 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
 
     ```
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/preprocessing/_encoders.py#L402)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/preprocessing/_encoders.py#L402)
     :   Learn dummy categories from training data.
 
         Stores column order, prefixes, and categories for later alignment.
 
-    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L913)
+    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L913)
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -122,10 +122,10 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
         :   **X\_new**ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/preprocessing/_encoders.py#L537)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/preprocessing/_encoders.py#L537)
     :   Return feature names after transformation.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -136,7 +136,7 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -148,7 +148,7 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -170,7 +170,7 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -186,7 +186,7 @@ class scikitplot.preprocessing.GetDummies(*\**, *columns=None*, *sep='*, *'*, *c
         :   **self**estimator instance
             :   Estimator instance.
 
-    transform(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/preprocessing/_encoders.py#L478)
+    transform(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/preprocessing/_encoders.py#L478)
     :   Transform new data into dummy-expanded format.
 
         Steps:

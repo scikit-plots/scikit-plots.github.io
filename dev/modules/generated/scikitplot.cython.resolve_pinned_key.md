@@ -1,6 +1,6 @@
 # resolve\_pinned\_key
 
-scikitplot.cython.resolve\_pinned\_key(*alias*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_pins.py#L269)
+scikitplot.cython.resolve\_pinned\_key(*alias*, *\**, *cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_pins.py#L269)
 :   Resolve an alias to a cache key.
 
     Parameters:

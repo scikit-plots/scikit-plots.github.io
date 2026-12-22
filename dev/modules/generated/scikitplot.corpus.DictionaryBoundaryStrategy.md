@@ -1,6 +1,6 @@
 # DictionaryBoundaryStrategy
 
-class scikitplot.corpus.DictionaryBoundaryStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L953)
+class scikitplot.corpus.DictionaryBoundaryStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L953)
 :   Dictionary-based word boundary detection for no-space scripts.
 
     Covers:
@@ -27,7 +27,7 @@ class scikitplot.corpus.DictionaryBoundaryStrategy[[source]](https://github.com/
     **Developer note:** Thai has no sentence-terminal character; sentence
     splitting for Thai is handled here via PyThaiNLP `sent_tokenize`.
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L994)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L994)
     :   Segment no-space *span* using dictionary lookup.
 
         Parameters:

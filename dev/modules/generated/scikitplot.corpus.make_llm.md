@@ -1,6 +1,6 @@
 # make\_llm
 
-scikitplot.corpus.make\_llm(*provider*, *model=None*, *\**, *client=None*, *max\_tokens=None*, *options=None*, *cache=None*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_llm.py#L691)
+scikitplot.corpus.make\_llm(*provider*, *model=None*, *\**, *client=None*, *max\_tokens=None*, *options=None*, *cache=None*, *clock=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_llm.py#L691)
 :   Make an [`LLM`](scikitplot.corpus.LLM.html#scikitplot.corpus.LLM "scikitplot.corpus.LLM") for OpenAI, Anthropic, Gemini or a callable.
 
     Parameters:

@@ -1,6 +1,6 @@
 # Index
 
-class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_base.py#L95)
+class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_base.py#L95)
 :   High-level ANNoy index composed from mixins.
 
     Parameters:
@@ -175,7 +175,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         ```
 
-    add\_items(*X*, *ids=None*, *\**, *start\_id=None*, *accept\_sparse='error'*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *order='C'*, *check\_unique\_ids=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L376)
+    add\_items(*X*, *ids=None*, *\**, *start\_id=None*, *accept\_sparse='error'*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *order='C'*, *check\_unique\_ids=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L376)
     :   Add many vectors to the index.
 
         Parameters:
@@ -547,7 +547,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         ```
 
-    classmethod from\_bytes(*data*, *\**, *f=None*, *metric=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L637)
+    classmethod from\_bytes(*data*, *\**, *f=None*, *metric=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L637)
     :   Construct a new index and load it from serialized bytes.
 
         Parameters:
@@ -595,7 +595,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         For `data` if fed `to_bytes(format='native') required params
         ``f``, `metric`.
 
-    classmethod from\_json(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L449)
+    classmethod from\_json(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L449)
     :   Load metadata from JSON and construct an index.
 
         Parameters:
@@ -605,7 +605,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         Return type:
         :   [*Self*](https://docs.python.org/3/library/typing.html#typing.Self "(in Python v3.15)")
 
-    classmethod from\_low\_level(*obj*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_base.py#L298)
+    classmethod from\_low\_level(*obj*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_base.py#L298)
     :   Create a new [`Index`](#scikitplot.annoy.Index "scikitplot.annoy.Index") from a low-level instance.
 
         The new object is rebuilt by round-tripping through Annoy’s native
@@ -660,7 +660,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         This method is deterministic. It always constructs a new index from the
         serialized payload; it does not share low-level state between objects.
 
-    classmethod from\_metadata(*metadata*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L271)
+    classmethod from\_metadata(*metadata*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L271)
     :   Construct an index from a metadata payload.
 
         Parameters:
@@ -704,7 +704,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         [`from_yaml`](#scikitplot.annoy.Index.from_yaml "scikitplot.annoy.Index.from_yaml")
 
-    classmethod from\_yaml(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L483)
+    classmethod from\_yaml(*path*, *\**, *load=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L483)
     :   Load metadata from YAML and construct an index (requires PyYAML).
 
         Parameters:
@@ -771,7 +771,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
             IndexError
             :   If `i` is out of range.
 
-    get\_item\_vectors(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *return\_ids=False*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L509)
+    get\_item\_vectors(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *return\_ids=False*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L509)
     :   Fetch many vectors as a dense NumPy array.
 
         Parameters:
@@ -1033,7 +1033,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         ```
 
-    iter\_item\_vectors(*ids=None*, *\**, *start=0*, *stop=None*, *with\_ids=True*, *dtype=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L605)
+    iter\_item\_vectors(*ids=None*, *\**, *start=0*, *stop=None*, *with\_ids=True*, *dtype=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L605)
     :   Iterate vectors without allocating a dense matrix.
 
         Parameters:
@@ -1064,7 +1064,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         > [`get_item_vectors`](#scikitplot.annoy.Index.get_item_vectors "scikitplot.annoy.Index.get_item_vectors")
         :   Dense export.
 
-    kneighbors(*X*, *n\_neighbors=5*, *\**, *search\_k=-1*, *include\_distances=True*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L721)
+    kneighbors(*X*, *n\_neighbors=5*, *\**, *search\_k=-1*, *include\_distances=True*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L721)
     :   Find k nearest neighbors for one or more query vectors.
 
         This is a sklearn-like convenience wrapper that returns rectangular arrays.
@@ -1134,7 +1134,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         [`kneighbors_graph`](#scikitplot.annoy.Index.kneighbors_graph "scikitplot.annoy.Index.kneighbors_graph")
         :   CSR kNN graph.
 
-    kneighbors\_graph(*X*, *n\_neighbors=5*, *\**, *search\_k=-1*, *mode='connectivity'*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *output\_type='item'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L829)
+    kneighbors\_graph(*X*, *n\_neighbors=5*, *\**, *search\_k=-1*, *mode='connectivity'*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *output\_type='item'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L829)
     :   Compute the k-neighbors graph (CSR) for query vectors.
 
         Parameters:
@@ -1238,7 +1238,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         The in-memory index must have been constructed with the same dimension
         and metric as the on-disk file.
 
-    classmethod load\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L492)
+    classmethod load\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename=None*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L492)
     :   Load a bundle published by [`save_bundle`](#scikitplot.annoy.Index.save_bundle "scikitplot.annoy.Index.save_bundle").
 
         Parameters:
@@ -1300,7 +1300,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         `load=False`, so a location recorded by an older writer is never
         opened; such a location is reported at INFO and otherwise ignored.
 
-    classmethod load\_index(*f*, *metric*, *path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L267)
+    classmethod load\_index(*f*, *metric*, *path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L267)
     :   Load (mmap) an Annoy index file into this object.
 
         Parameters:
@@ -1459,7 +1459,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
     property pickle\_mode: [Literal](https://docs.python.org/3/library/typing.html#typing.Literal "(in Python v3.15)")['auto', 'disk', 'byte']
     :   Persist strategy used by [`PickleMixin`](scikitplot.annoy.PickleMixin.html#scikitplot.annoy.PickleMixin "scikitplot.annoy.PickleMixin").
 
-    plot\_index(*labels=None*, *\**, *ids=None*, *projection='pca'*, *dims=(0*, *1)*, *center=True*, *maxabs=False*, *l2\_normalize=False*, *dtype=<class 'numpy.float32'>*, *ax=None*, *title=None*, *plot\_kwargs=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_plotting.py#L231)
+    plot\_index(*labels=None*, *\**, *ids=None*, *projection='pca'*, *dims=(0*, *1)*, *center=True*, *maxabs=False*, *l2\_normalize=False*, *dtype=<class 'numpy.float32'>*, *ax=None*, *title=None*, *plot\_kwargs=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_plotting.py#L231)
     :   Plot this index as a 2D scatter plot.
 
         This is a thin wrapper around `plot_annoy_index` that uses
@@ -1516,7 +1516,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         ```
 
-    plot\_knn\_edges(*y2*, *\**, *ids=None*, *k=10*, *search\_k=-1*, *ax=None*, *line\_kwargs=None*, *undirected=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_plotting.py#L304)
+    plot\_knn\_edges(*y2*, *\**, *ids=None*, *k=10*, *search\_k=-1*, *ax=None*, *line\_kwargs=None*, *undirected=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_plotting.py#L304)
     :   Overlay kNN edges onto an existing 2D index plot.
 
         This is a thin wrapper around `plot_annoy_knn_edges` that uses
@@ -1579,7 +1579,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         * This flag does not retroactively change already-loaded mappings.
 
-    query\_by\_item(*item*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L351)
+    query\_by\_item(*item*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L351)
     :   Query neighbors by stored item id.
 
         Parameters:
@@ -1645,7 +1645,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         Exclusions are applied deterministically in the order returned by the backend.
 
-    query\_by\_vector(*vector*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L532)
+    query\_by\_vector(*vector*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L532)
     :   Query neighbors by an explicit vector.
 
         Parameters:
@@ -1716,7 +1716,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         If `exclude_self=True` and no exact `0.0` distance candidate is returned
         in the first position, no additional self-exclusion is applied.
 
-    query\_vectors\_by\_item(*item*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L460)
+    query\_vectors\_by\_item(*item*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L460)
     :   Query neighbor vectors by stored item id.
 
         This is a convenience wrapper over [`query_by_item`](#scikitplot.annoy.Index.query_by_item "scikitplot.annoy.Index.query_by_item") that materializes
@@ -1761,7 +1761,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         > [`query_vectors_by_vector`](#scikitplot.annoy.Index.query_vectors_by_vector "scikitplot.annoy.Index.query_vectors_by_vector")
         :   Vector query returning vectors (or ids).
 
-    query\_vectors\_by\_vector(*vector*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_vectors.py#L643)
+    query\_vectors\_by\_vector(*vector*, *n\_neighbors*, *\**, *search\_k=-1*, *include\_distances=False*, *exclude\_self=False*, *exclude\_item\_ids=None*, *ensure\_all\_finite=True*, *copy=False*, *dtype=<class 'numpy.float32'>*, *output\_type='vector'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_vectors.py#L643)
     :   Query neighbor vectors by an explicit vector.
 
         Convenience wrapper over [`query_by_vector`](#scikitplot.annoy.Index.query_by_vector "scikitplot.annoy.Index.query_by_vector"). By default it returns
@@ -1923,7 +1923,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         The output file will be overwritten if it already exists.
         Use prefault=None to fall back to the stored [`prefault`](#scikitplot.annoy.Index.prefault "scikitplot.annoy.Index.prefault") setting.
 
-    save\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename='index.ann'*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L322)
+    save\_bundle(*directory*, *\**, *manifest\_filename='manifest.json'*, *index\_filename='index.ann'*, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L322)
     :   Publish a *directory bundle* holding the metadata and the index.
 
         Parameters:
@@ -1993,7 +1993,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         `scikitplot.annoy._mixins._io`: DEBUG for each step, WARNING when a
         failed publication is undone.
 
-    save\_index(*path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L228)
+    save\_index(*path*, *\**, *prefault=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L228)
     :   Persist the Annoy index to disk.
 
         Parameters:
@@ -2177,7 +2177,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         [`set_verbose`](#scikitplot.annoy.Index.set_verbose "scikitplot.annoy.Index.set_verbose")
         :   Set the verbosity level (callable setter).
 
-    to\_bytes(*format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_io.py#L582)
+    to\_bytes(*format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_io.py#L582)
     :   Serialize the built index to bytes (backend `serialize`).
 
         Parameters:
@@ -2218,7 +2218,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         “Canonical” blobs trade load time for portability: deserialization rebuilds
         the index with `n_jobs=1` for deterministic reconstruction.
 
-    to\_json(*path=None*, *\**, *indent=2*, *sort\_keys=True*, *ensure\_ascii=False*, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L400)
+    to\_json(*path=None*, *\**, *indent=2*, *sort\_keys=True*, *ensure\_ascii=False*, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L400)
     :   Serialize [`to_metadata`](#scikitplot.annoy.Index.to_metadata "scikitplot.annoy.Index.to_metadata") to JSON.
 
         Parameters:
@@ -2262,7 +2262,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         [`to_metadata`](#scikitplot.annoy.Index.to_metadata "scikitplot.annoy.Index.to_metadata")
 
-    to\_metadata(*\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L168)
+    to\_metadata(*\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L168)
     :   Export a serializable metadata payload.
 
         Parameters:
@@ -2303,7 +2303,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
 
         [`to_yaml`](#scikitplot.annoy.Index.to_yaml "scikitplot.annoy.Index.to_yaml")
 
-    to\_numpy(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L571)
+    to\_numpy(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L571)
     :   Export vectors to a dense NumPy array.
 
         > **See also**
@@ -2334,7 +2334,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    to\_pandas(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *id\_location='index'*, *id\_name='id'*, *columns=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L681)
+    to\_pandas(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *id\_location='index'*, *id\_name='id'*, *columns=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L681)
     :   Export vectors to a pandas `DataFrame`.
 
         Parameters:
@@ -2390,7 +2390,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         [`to_scipy_csr`](#scikitplot.annoy.Index.to_scipy_csr "scikitplot.annoy.Index.to_scipy_csr")
         :   Export as SciPy CSR.
 
-    to\_scipy\_csr(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_ndarray.py#L642)
+    to\_scipy\_csr(*ids=None*, *\**, *dtype=<class 'numpy.float32'>*, *start=0*, *stop=None*, *n\_rows=None*, *validate\_vector\_len=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_ndarray.py#L642)
     :   Export vectors as a SciPy CSR matrix.
 
         Returns:
@@ -2419,7 +2419,7 @@ class scikitplot.annoy.Index[[source]](https://github.com/scikit-plots/scikit-pl
         [`to_pandas`](#scikitplot.annoy.Index.to_pandas "scikitplot.annoy.Index.to_pandas")
         :   Export as pandas DataFrame.
 
-    to\_yaml(*path=None*, *\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/annoy/_mixins/_meta.py#L462)
+    to\_yaml(*path=None*, *\**, *include\_info=True*, *strict=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/annoy/_mixins/_meta.py#L462)
     :   Serialize [`to_metadata`](#scikitplot.annoy.Index.to_metadata "scikitplot.annoy.Index.to_metadata") to YAML (requires PyYAML).
 
         Parameters:

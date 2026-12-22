@@ -1,6 +1,6 @@
 # derive\_graph
 
-scikitplot.corpus.derive\_graph(*documents*, *\**, *generation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_graph.py#L513)
+scikitplot.corpus.derive\_graph(*documents*, *\**, *generation=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_graph.py#L513)
 :   Build the G0 view from document fields.
 
     Parameters:

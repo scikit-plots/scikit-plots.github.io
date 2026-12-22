@@ -1,6 +1,6 @@
 # vonmisesmle
 
-scikitplot.cexternals.\_astropy.stats.vonmisesmle(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/circstats.py#L571)
+scikitplot.cexternals.\_astropy.stats.vonmisesmle(*data*, *axis=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/circstats.py#L571)
 :   Computes the Maximum Likelihood Estimator (MLE) for the parameters of
     the von Mises distribution.
 

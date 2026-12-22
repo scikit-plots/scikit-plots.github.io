@@ -1,6 +1,6 @@
 # EthiopicStrategy
 
-class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1173)
+class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1173)
 :   Ethiopic (Amharic, Tigrinya) segmentation strategy.
 
     Sentence boundary: `።` (U+1362 Ethiopic Full Stop).
@@ -9,7 +9,7 @@ class scikitplot.corpus.EthiopicStrategy[[source]](https://github.com/scikit-plo
     Parameters:
     :   **(none)**
 
-    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_writing_system.py#L1186)
+    segment(*span*, *config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_writing_system.py#L1186)
     :   Segment Ethiopic *span* by sentence or word.
 
         Parameters:

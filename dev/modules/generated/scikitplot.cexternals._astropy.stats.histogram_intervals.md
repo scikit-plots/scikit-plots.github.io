@@ -1,6 +1,6 @@
 # histogram\_intervals
 
-scikitplot.cexternals.\_astropy.stats.histogram\_intervals(*n*, *breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/funcs.py#L1661)
+scikitplot.cexternals.\_astropy.stats.histogram\_intervals(*n*, *breaks*, *totals*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/funcs.py#L1661)
 :   Histogram of a piecewise-constant weight function.
 
     This function takes a piecewise-constant weight function and

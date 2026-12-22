@@ -1,6 +1,6 @@
 # builtin\_config\_path
 
-scikitplot.mlflow.builtin\_config\_path(*fmt='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L79)
+scikitplot.mlflow.builtin\_config\_path(*fmt='toml'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L79)
 :   Return the path to the built-in demo config shipped with the package.
 
     Parameters:

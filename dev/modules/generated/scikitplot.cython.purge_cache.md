@@ -1,6 +1,6 @@
 # purge\_cache
 
-scikitplot.cython.purge\_cache(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L307)
+scikitplot.cython.purge\_cache(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L307)
 :   Delete the entire cache directory.
 
     The purge runs under the cache-root GC lock so it cannot race a concurrent

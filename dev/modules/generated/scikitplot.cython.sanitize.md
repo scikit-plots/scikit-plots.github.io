@@ -1,6 +1,6 @@
 # sanitize
 
-scikitplot.cython.sanitize(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_utils.py#L17)
+scikitplot.cython.sanitize(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_utils.py#L17)
 :   Convert an arbitrary string into a valid, collision-resistant module name.
 
     Parameters:

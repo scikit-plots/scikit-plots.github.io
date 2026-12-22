@@ -1,6 +1,6 @@
 # is\_mlflow\_installed
 
-scikitplot.mlflow.is\_mlflow\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_utils.py#L62)
+scikitplot.mlflow.is\_mlflow\_installed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_utils.py#L62)
 :   Check whether MLflow is installed in the current Python environment.
 
     Returns:

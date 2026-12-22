@@ -1,6 +1,6 @@
 # get\_package\_example\_path
 
-scikitplot.cython.get\_package\_example\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L928)
+scikitplot.cython.get\_package\_example\_path(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L928)
 :   Resolve a package example name to its on-disk folder path.
 
     Parameters:

@@ -1,6 +1,6 @@
 # cython\_cpp\_prereqs
 
-scikitplot.cython.cython\_cpp\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L557)
+scikitplot.cython.cython\_cpp\_prereqs()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L557)
 :   Check prerequisites compile C++ via Cython.
 
     Requires Cython only. NumPy is optional; setuptools is optional (the

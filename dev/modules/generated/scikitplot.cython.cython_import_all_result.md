@@ -1,6 +1,6 @@
 # cython\_import\_all\_result
 
-scikitplot.cython.cython\_import\_all\_result(*directory*, *\**, *pattern='\*.pyx'*, *recursive=False*, *collect=False*, *only=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L1280)
+scikitplot.cython.cython\_import\_all\_result(*directory*, *\**, *pattern='\*.pyx'*, *recursive=False*, *collect=False*, *only=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L1280)
 :   Compile and import all `.pyx` files in a directory, with a partial report.
 
     Unlike [`cython_import_all`](scikitplot.cython.cython_import_all.html#scikitplot.cython.cython_import_all "scikitplot.cython.cython_import_all"), this always returns a structured

@@ -1,6 +1,6 @@
 # collect\_header\_dirs
 
-scikitplot.cython.collect\_header\_dirs(*\*paths*, *recursive=True*, *suffixes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L887)
+scikitplot.cython.collect\_header\_dirs(*\*paths*, *recursive=True*, *suffixes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L887)
 :   Collect unique directories that contain C/C++ header files.
 
     This complements [`collect_c_api_sources`](scikitplot.cython.collect_c_api_sources.html#scikitplot.cython.collect_c_api_sources "scikitplot.cython.collect_c_api_sources"):

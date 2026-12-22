@@ -1,6 +1,6 @@
 # cohen\_kappa
 
-scikitplot.corpus.cohen\_kappa(*rater\_a*, *rater\_b*, *\**, *labels=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_agreement.py#L139)
+scikitplot.corpus.cohen\_kappa(*rater\_a*, *rater\_b*, *\**, *labels=None*, *weights=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_agreement.py#L139)
 :   Cohen’s kappa between two raters of the same items.
 
     Parameters:

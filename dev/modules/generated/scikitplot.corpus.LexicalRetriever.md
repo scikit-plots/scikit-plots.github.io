@@ -1,15 +1,15 @@
 # LexicalRetriever
 
-class scikitplot.corpus.LexicalRetriever(*index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L164)
+class scikitplot.corpus.LexicalRetriever(*index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L164)
 :   Keyword / BM25 evidence path.
 
     Parameters:
     :   **index** (*Any*)
 
-    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'lexical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'lexical'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Which evidence path this retriever represents.
 
-    retrieve(*query*, *config*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L172)
+    retrieve(*query*, *config*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L172)
     :   Run keyword retrieval against the index.
 
         Parameters:

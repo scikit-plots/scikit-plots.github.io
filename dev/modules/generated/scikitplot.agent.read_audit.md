@@ -1,6 +1,6 @@
 # read\_audit
 
-scikitplot.agent.read\_audit(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_audit.py#L278)
+scikitplot.agent.read\_audit(*path*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_audit.py#L278)
 :   Read a JSON Lines audit file.
 
     Parameters:

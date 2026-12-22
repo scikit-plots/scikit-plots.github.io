@@ -1,6 +1,6 @@
 # detect\_script
 
-scikitplot.corpus.detect\_script(*text*, *\**, *sample\_size=500*, *majority\_threshold=0.55*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1044)
+scikitplot.corpus.detect\_script(*text*, *\**, *sample\_size=500*, *majority\_threshold=0.55*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1044)
 :   Detect the dominant Unicode script in *text*.
 
     Samples up to *sample\_size* characters for efficiency on long documents.

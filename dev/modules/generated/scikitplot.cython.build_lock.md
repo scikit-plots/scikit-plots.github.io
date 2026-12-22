@@ -1,6 +1,6 @@
 # build\_lock
 
-scikitplot.cython.build\_lock(*lock\_dir*, *\**, *timeout\_s=60.0*, *poll\_s=0.05*, *stale\_after\_s=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_lock.py#L93)
+scikitplot.cython.build\_lock(*lock\_dir*, *\**, *timeout\_s=60.0*, *poll\_s=0.05*, *stale\_after\_s=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_lock.py#L93)
 :   Acquire an exclusive build lock via atomic directory creation.
 
     Parameters:

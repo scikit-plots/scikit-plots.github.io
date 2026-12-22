@@ -1,6 +1,6 @@
 # BackendPolicy
 
-class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_unlisted=True*, *allow\_fallback=True*, *require\_ready=False*, *allow\_network=True*, *allow\_download=True*, *on\_exhausted=ErrorPolicy.COLLECT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L109)
+class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_unlisted=True*, *allow\_fallback=True*, *require\_ready=False*, *allow\_network=True*, *allow\_download=True*, *on\_exhausted=ErrorPolicy.COLLECT*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L109)
 :   Policy for selecting and exhausting optional backend chains.
 
     The policy controls *orchestration*, not backend implementation details.
@@ -56,13 +56,13 @@ class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_
 
     allow\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    classmethod first\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L215)
+    classmethod first\_available()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L215)
     :   Attempt only the first selected candidate; do not cascade.
 
         Return type:
         :   [*BackendPolicy*](#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy")
 
-    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L252)
+    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L252)
     :   Build a policy from JSON/YAML-shaped configuration.
 
         The optional `preset` key selects `resilient` (default), `strict`,
@@ -80,7 +80,7 @@ class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_
 
     name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'resilient'
 
-    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L199)
+    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L199)
     :   Use only local components and forbid network/download side effects.
 
         Readiness may be `UNKNOWN` for model-backed engines whose cache can
@@ -90,7 +90,7 @@ class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_
         Return type:
         :   [*BackendPolicy*](#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy")
 
-    on\_exhausted: [ErrorPolicy](scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus._schema.ErrorPolicy") = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    on\_exhausted: [ErrorPolicy](scikitplot.corpus.ErrorPolicy.html#scikitplot.corpus.ErrorPolicy "scikitplot.corpus._schema.ErrorPolicy") = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
 
     order: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
@@ -99,25 +99,25 @@ class scikitplot.corpus.BackendPolicy(*name='resilient'*, *order=()*, *include\_
 
     require\_ready: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    classmethod resilient()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L189)
+    classmethod resilient()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L189)
     :   Fallback through declared candidates and collect final failure.
 
         Return type:
         :   [*BackendPolicy*](#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy")
 
-    classmethod strict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L194)
+    classmethod strict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L194)
     :   Fallback through candidates, then require the caller to raise.
 
         Return type:
         :   [*BackendPolicy*](#scikitplot.corpus.BackendPolicy "scikitplot.corpus._backends.BackendPolicy")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L239)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L239)
     :   Return a JSON-compatible policy representation.
 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    with\_order(*\*names*, *include\_unlisted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_backends.py#L220)
+    with\_order(*\*names*, *include\_unlisted=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_backends.py#L220)
     :   Return a copy with explicit backend preference order.
 
         Parameters:

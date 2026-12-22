@@ -1,6 +1,6 @@
 # IncompatibleEmbeddingsError
 
-exception scikitplot.corpus.IncompatibleEmbeddingsError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_embedding_manifest.py#L88)
+exception scikitplot.corpus.IncompatibleEmbeddingsError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_embedding_manifest.py#L88)
 :   Raised when vectors from incompatible generations would be combined.
 
     **Notes**

@@ -1,9 +1,9 @@
 # Embedder
 
-class scikitplot.mcp.Embedder(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L66)
+class scikitplot.mcp.Embedder(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_corpus_annoy.py#L66)
 :   Anything that turns a query string into a vector (e.g. corpus `EmbeddingEngine`).
 
-    embed(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_corpus_annoy.py#L69)
+    embed(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_corpus_annoy.py#L69)
     :   Parameters:
         :   **text** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 

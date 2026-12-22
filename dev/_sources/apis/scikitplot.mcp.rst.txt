@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _mcp_ref:
 
 scikitplot.mcp
@@ -8,7 +10,6 @@ scikitplot.mcp
 .. automodule:: scikitplot.mcp
 
 **User guide.** See the :ref:`mcp-index` section for further details.
-
 .. _mcp_ref-mcp--capabilities:
 
 MCP: Capabilities
@@ -23,7 +24,6 @@ MCP: Capabilities
   effective_server_capabilities  
   server_capabilities  
   server_runtime_status
-
 .. _mcp_ref-mcp--core:
 
 MCP: Core
@@ -52,7 +52,6 @@ MCP: Core
   SearchCoordinator  
   build_search_docs_result  
   is_valid_doc_id
-
 .. _mcp_ref-mcp--corpus-index-retriever:
 
 MCP: Corpus Index Retriever
@@ -74,7 +73,6 @@ MCP: Corpus Index Retriever
   CorpusIndexRetriever  
   Embedder  
   VectorIndex
-
 .. _mcp_ref-mcp--corpus-hybrid-retriever:
 
 MCP: Corpus Hybrid Retriever
@@ -96,7 +94,6 @@ MCP: Corpus Hybrid Retriever
   Bm25Retriever  
   HybridRetriever  
   reciprocal_rank_fusion
-
 .. _mcp_ref-mcp--demo:
 
 MCP: Demo
@@ -110,7 +107,6 @@ MCP: Demo
   DemoDocument  
   InMemoryBm25Retriever  
   builtin_demo_retriever
-
 .. _mcp_ref-mcp--outcome:
 
 MCP: Outcome
@@ -137,7 +133,6 @@ MCP: Outcome
   RetrievalOutcome  
   assert_matches_corpus  
   to_corpus_status
-
 .. _mcp_ref-mcp--server:
 
 MCP: Server
@@ -152,7 +147,6 @@ MCP: Server
   SearchDocsOutput  
   SearchService  
   create_server
-
 .. _mcp_ref-mcp--command-line-and-validation:
 
 MCP: Command Line and Validation

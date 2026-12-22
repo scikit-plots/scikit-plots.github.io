@@ -1,6 +1,6 @@
 # NonBlankFilter
 
-class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L722)
+class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L722)
 :   Keep every document whose text holds a non-whitespace character.
 
     For documents whose every line is content: a short block of code
@@ -20,7 +20,7 @@ class scikitplot.corpus.NonBlankFilter[[source]](https://github.com/scikit-plots
 
     ```
 
-    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L741)
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L741)
     :   Return `True` when *doc*’s text is not blank.
 
         Parameters:

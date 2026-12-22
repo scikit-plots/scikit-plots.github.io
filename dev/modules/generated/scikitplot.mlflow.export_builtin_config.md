@@ -1,6 +1,6 @@
 # export\_builtin\_config
 
-scikitplot.mlflow.export\_builtin\_config(*\**, *fmt='toml'*, *dest\_path=None*, *project\_root=None*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L134)
+scikitplot.mlflow.export\_builtin\_config(*\**, *fmt='toml'*, *dest\_path=None*, *project\_root=None*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L134)
 :   Export the built-in demo config into the current project.
 
     Parameters:

@@ -7,6 +7,7 @@ bundled Cython -> RapidFuzz -> dependency-free Python. The GPL-licensed
 `Levenshtein` package is available only when explicitly requested.
 
 **User guide.** See the [Levenshtein distance and fuzzy matching](../user_guide/levenshtein/index.html#levenshtein-index) section for further details.
+.. \_levenshtein\_ref-backend-neutral-levenshtein-edit-distance-helpers:
 
 ## Backend-neutral Levenshtein edit distance helpers.
 

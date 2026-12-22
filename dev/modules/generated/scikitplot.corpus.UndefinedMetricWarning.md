@@ -1,6 +1,6 @@
 # UndefinedMetricWarning
 
-exception scikitplot.corpus.UndefinedMetricWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_inputs.py#L61)
+exception scikitplot.corpus.UndefinedMetricWarning[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_inputs.py#L61)
 :   A metric is undefined for some queries and was scored by `zero_division`.
 
     **Notes**

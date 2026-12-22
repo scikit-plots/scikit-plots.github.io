@@ -1,6 +1,6 @@
 # normalize\_answer
 
-scikitplot.corpus.normalize\_answer(*text*, *\**, *mode='squad'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_text.py#L82)
+scikitplot.corpus.normalize\_answer(*text*, *\**, *mode='squad'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_text.py#L82)
 :   Normalise an answer string for comparison.
 
     Parameters:

@@ -31,6 +31,7 @@ visualkeras` in `tools/`; `scikitplot/externals/_visualkeras/
 vendor.lock.json` records the commit. This module only re-exports it.
 
 **User guide.** See the [Keras architecture visualization](../user_guide/visualkeras/index.html#visualkeras-index) section for further details.
+.. \_visualkeras\_ref-views:
 
 ## Views
 

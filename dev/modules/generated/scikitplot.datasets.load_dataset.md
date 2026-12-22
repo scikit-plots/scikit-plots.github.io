@@ -1,6 +1,6 @@
 # load\_dataset
 
-scikitplot.datasets.load\_dataset(*name*, *cache=True*, *data\_home=None*, *\*\*kws*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/datasets/_load_dataset.py#L74)
+scikitplot.datasets.load\_dataset(*name*, *cache=True*, *data\_home=None*, *\*\*kws*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/datasets/_load_dataset.py#L74)
 :   Load an example dataset from the online repository (requires internet).
 
     This function provides quick access to a small number of example datasets

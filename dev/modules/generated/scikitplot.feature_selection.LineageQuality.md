@@ -1,6 +1,6 @@
 # LineageQuality
 
-class scikitplot.feature\_selection.LineageQuality(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L125)
+class scikitplot.feature\_selection.LineageQuality(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L125)
 :   How strongly a lineage edge is supported.
 
     `EXACT`: derived from fitted attributes or a class contract of the
@@ -10,11 +10,11 @@ class scikitplot.feature\_selection.LineageQuality(*\*values*)[[source]](https:/
     `UNKNOWN`: the estimator exposes no mechanical mapping; parents are
     listed conservatively as all inputs and nothing is attributed.
 
-    EXACT = 'exact'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    EXACT = 'exact'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    MIXED = 'mixed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    MIXED = 'mixed'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
-    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_types.py#L)
+    UNKNOWN = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_types.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

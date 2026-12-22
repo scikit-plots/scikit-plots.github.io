@@ -1,18 +1,18 @@
 # PlanStatus
 
-class scikitplot.agent.PlanStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L57)
+class scikitplot.agent.PlanStatus(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L57)
 :   Where one plan item stands.
 
-    DONE = 'done'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L)
+    DONE = 'done'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L)
     :   Finished. Final.
 
-    DROPPED = 'dropped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L)
+    DROPPED = 'dropped'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L)
     :   Abandoned, kept on record. Final.
 
-    IN\_PROGRESS = 'in\_progress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L)
+    IN\_PROGRESS = 'in\_progress'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L)
     :   Being worked on; at most one item at a time.
 
-    PENDING = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_plan.py#L)
+    PENDING = 'pending'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_plan.py#L)
     :   Not started.
 
     capitalize(*/*)

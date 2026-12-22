@@ -1,6 +1,6 @@
 # spawn\_server
 
-scikitplot.mlflow.spawn\_server(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L418)
+scikitplot.mlflow.spawn\_server(*cfg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L418)
 :   Spawn an MLflow server subprocess.
 
     Parameters:

@@ -1,13 +1,13 @@
 # Stability
 
-class scikitplot.cython.Stability(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L46)
+class scikitplot.cython.Stability(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L46)
 :   Stability tier of a public API symbol.
 
-    ADVANCED = 'advanced'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L)
+    ADVANCED = 'advanced'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L)
 
-    EXPERIMENTAL = 'experimental'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L)
+    EXPERIMENTAL = 'experimental'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L)
 
-    STABLE = 'stable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L)
+    STABLE = 'stable'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

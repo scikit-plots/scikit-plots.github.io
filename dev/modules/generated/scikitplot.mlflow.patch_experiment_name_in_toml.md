@@ -1,6 +1,6 @@
 # patch\_experiment\_name\_in\_toml
 
-scikitplot.mlflow.patch\_experiment\_name\_in\_toml(*path*, *\**, *experiment\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L184)
+scikitplot.mlflow.patch\_experiment\_name\_in\_toml(*path*, *\**, *experiment\_name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L184)
 :   Patch `experiment_name = ...` in a TOML config deterministically.
 
     Parameters:

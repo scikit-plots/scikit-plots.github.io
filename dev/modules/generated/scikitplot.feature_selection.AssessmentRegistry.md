@@ -1,6 +1,6 @@
 # AssessmentRegistry
 
-class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L419)
+class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L419)
 :   Name table of assessment providers.
 
     **Notes**
@@ -9,7 +9,7 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
     existing name unless `replace=True`; `_register_builtin` inserts
     only absent names.
 
-    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L492)
+    copy()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L492)
     :   Return an independent registry with the same providers.
 
         Returns:
@@ -29,7 +29,7 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
 
         ```
 
-    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L464)
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L464)
     :   Return the provider registered as `name`.
 
         Parameters:
@@ -50,13 +50,13 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
         Return type:
         :   [*AssessmentProvider*](scikitplot.feature_selection.AssessmentProvider.html#scikitplot.feature_selection.AssessmentProvider "scikitplot.feature_selection._assessments.AssessmentProvider")
 
-    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L513)
+    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L513)
     :   Tuple of str: Registered names, sorted.
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    register(*provider*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L434)
+    register(*provider*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L434)
     :   Add `provider` under its name.
 
         Parameters:
@@ -77,7 +77,7 @@ class scikitplot.feature\_selection.AssessmentRegistry[[source]](https://github.
         Return type:
         :   None
 
-    unregister(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L518)
+    unregister(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L518)
     :   Remove `name` (mainly for tests); missing names are ignored.
 
         Parameters:

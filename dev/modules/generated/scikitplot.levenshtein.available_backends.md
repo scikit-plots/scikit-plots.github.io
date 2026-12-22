@@ -1,6 +1,6 @@
 # available\_backends
 
-scikitplot.levenshtein.available\_backends(*\**, *include\_gpl=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L194)
+scikitplot.levenshtein.available\_backends(*\**, *include\_gpl=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L194)
 :   Return backend capability records in preferred order.
 
     Parameters:

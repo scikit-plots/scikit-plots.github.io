@@ -1,6 +1,6 @@
 # CharBudgetCompressor
 
-class scikitplot.corpus.CharBudgetCompressor(*max\_chars*, *whole\_words=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L523)
+class scikitplot.corpus.CharBudgetCompressor(*max\_chars*, *whole\_words=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L523)
 :   Keep each hit’s text, best first, until a character budget is spent.
 
     Parameters:
@@ -37,7 +37,7 @@ class scikitplot.corpus.CharBudgetCompressor(*max\_chars*, *whole\_words=True*)[
 
     ```
 
-    \_\_call\_\_(*query*, *hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L564)
+    \_\_call\_\_(*query*, *hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L564)
     :   Return one tuple of spans per hit.
 
         Parameters:
@@ -47,6 +47,6 @@ class scikitplot.corpus.CharBudgetCompressor(*max\_chars*, *whole\_words=True*)[
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)"), [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")], …]]
 
-    max\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_execution.py#L523)
+    max\_chars: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_execution.py#L523)
 
     whole\_words: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True

@@ -1,6 +1,6 @@
 # ResolvedToolchain
 
-class scikitplot.cython.ResolvedToolchain(*compiler\_type*, *cc*, *cxx*, *linker*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_profiles.py#L324)
+class scikitplot.cython.ResolvedToolchain(*compiler\_type*, *cc*, *cxx*, *linker*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_profiles.py#L324)
 :   The compiler the build backend *actually* selects (CYTHON-PORT-001).
 
     Host/toolchain detection based on `PATH` (e.g. “is `cl` present?”) is a
@@ -40,16 +40,16 @@ class scikitplot.cython.ResolvedToolchain(*compiler\_type*, *cc*, *cxx*, *linker
     `ResolvedToolchain("unknown", "", "", "")` if the backend cannot be
     interrogated.
 
-    cc: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    cc: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 1
 
-    compiler\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    compiler\_type: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 0
 
     count(*value*, */*)
     :   Return number of occurrences of value.
 
-    cxx: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    cxx: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 2
 
     index(*value*, *start=0*, *stop=sys.maxsize*, */*)
@@ -57,5 +57,5 @@ class scikitplot.cython.ResolvedToolchain(*compiler\_type*, *cc*, *cxx*, *linker
 
         Raises ValueError if the value is not present.
 
-    linker: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../../collections/__init__.py#L)
+    linker: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../../collections/__init__.py#L)
     :   Alias for field number 3

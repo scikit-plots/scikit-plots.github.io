@@ -1,6 +1,6 @@
 # cache\_stats
 
-scikitplot.cython.cache\_stats(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_gc.py#L77)
+scikitplot.cython.cache\_stats(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_gc.py#L77)
 :   Compute cache statistics.
 
     Parameters:

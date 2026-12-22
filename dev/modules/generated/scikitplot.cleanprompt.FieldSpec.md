@@ -1,6 +1,6 @@
 # FieldSpec
 
-class scikitplot.cleanprompt.FieldSpec(*names*, *kind*, *role='field'*, *suffix=True*, *span='line'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_packs.py#L250)
+class scikitplot.cleanprompt.FieldSpec(*names*, *kind*, *role='field'*, *suffix=True*, *span='line'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_packs.py#L250)
 :   A field whose value is sensitive wherever it appears in a record.
 
     Parameters:
@@ -39,9 +39,9 @@ class scikitplot.cleanprompt.FieldSpec(*names*, *kind*, *role='field'*, *suffix=
         * **suffix** ([*bool*](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)"))
         * **span** ([*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"))
 
-    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_packs.py#L250)
+    kind: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_packs.py#L250)
 
-    names: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_packs.py#L250)
+    names: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_packs.py#L250)
 
     role: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'field'
 

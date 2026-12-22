@@ -1,6 +1,6 @@
 # lexical\_identity
 
-scikitplot.rank\_bm25.lexical\_identity(*recipe*, *analyzer*, *parameters*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L410)
+scikitplot.rank\_bm25.lexical\_identity(*recipe*, *analyzer*, *parameters*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L410)
 :   Return the identity of a lexical build.
 
     Parameters:

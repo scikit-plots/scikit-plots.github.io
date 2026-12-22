@@ -1,6 +1,6 @@
 # MlflowHandle
 
-class scikitplot.mlflow.MlflowHandle(*\_mlflow\_module*, *\_tracking\_uri*, *\_registry\_uri*, *\_ui\_url*, *\_client*, *\_artifacts*, *\_models*, *server=None*, *version=None*, *experiment\_name=None*, *default\_run\_name=None*, *default\_run\_tags=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L163)
+class scikitplot.mlflow.MlflowHandle(*\_mlflow\_module*, *\_tracking\_uri*, *\_registry\_uri*, *\_ui\_url*, *\_client*, *\_artifacts*, *\_models*, *server=None*, *version=None*, *experiment\_name=None*, *default\_run\_name=None*, *default\_run\_tags=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_session.py#L163)
 :   A handle that proxies the upstream `mlflow` module while adding session context.
 
     Attributes:
@@ -94,7 +94,7 @@ class scikitplot.mlflow.MlflowHandle(*\_mlflow\_module*, *\_tracking\_uri*, *\_r
 
     server: [SpawnedServer](scikitplot.mlflow.SpawnedServer.html#scikitplot.mlflow.SpawnedServer "scikitplot.mlflow._server.SpawnedServer") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    start\_run(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_session.py#L276)
+    start\_run(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_session.py#L276)
     :   Start an MLflow run and apply session defaults.
 
         Parameters:

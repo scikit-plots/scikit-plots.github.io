@@ -1,6 +1,6 @@
 # register\_bridge
 
-scikitplot.corpus.register\_bridge(*chunker\_class*, *bridge\_class*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_chunker_bridge.py#L436)
+scikitplot.corpus.register\_bridge(*chunker\_class*, *bridge\_class*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_chunker_bridge.py#L436)
 :   Register a custom bridge for a user-defined chunker class.
 
     After registration, [`bridge_chunker`](scikitplot.corpus.bridge_chunker.html#scikitplot.corpus.bridge_chunker "scikitplot.corpus.bridge_chunker") will automatically wrap

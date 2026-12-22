@@ -1,6 +1,6 @@
 # SearchCoordinator
 
-class scikitplot.mcp.SearchCoordinator(*retriever*, *\**, *max\_concurrency=4*, *acquire\_timeout\_seconds=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L513)
+class scikitplot.mcp.SearchCoordinator(*retriever*, *\**, *max\_concurrency=4*, *acquire\_timeout\_seconds=0.05*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L513)
 :   Validated, concurrency-bounded search orchestration, free of wire models.
 
     This is the Legacy Retrieval tier (Python 3.8+, no `pydantic`, no MCP SDK)
@@ -48,7 +48,7 @@ class scikitplot.mcp.SearchCoordinator(*retriever*, *\**, *max\_concurrency=4*, 
     `integrations/` to depend on the public Tier-L surface without pulling
     `pydantic` into a base install.
 
-    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L623)
+    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L623)
     :   Run one bounded, validated search and return the neutral result.
 
         Parameters:
@@ -77,7 +77,7 @@ class scikitplot.mcp.SearchCoordinator(*retriever*, *\**, *max\_concurrency=4*, 
         Return type:
         :   [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    validate(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_core.py#L583)
+    validate(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_core.py#L583)
     :   Validate and normalise tool arguments.
 
         Parameters:

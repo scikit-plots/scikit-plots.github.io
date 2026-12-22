@@ -1,6 +1,6 @@
 # verify\_template\_assets
 
-scikitplot.cython.verify\_template\_assets()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L1205)
+scikitplot.cython.verify\_template\_assets()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L1205)
 :   Verify every referenced template support asset is actually shipped.
 
     Walks all `*.meta.json` template descriptors and confirms that each file

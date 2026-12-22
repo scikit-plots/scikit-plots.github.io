@@ -1,6 +1,6 @@
 # normalized\_similarity
 
-scikitplot.levenshtein.normalized\_similarity(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/levenshtein/_core.py#L486)
+scikitplot.levenshtein.normalized\_similarity(*a*, *b*, *\**, *backend='auto'*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/levenshtein/_core.py#L486)
 :   Return normalised Levenshtein similarity in `[0, 1]`.
 
     Parameters:

@@ -1,6 +1,6 @@
 # HybridRetriever
 
-class scikitplot.mcp.HybridRetriever(*retrievers*, *\**, *weights=None*, *rrf\_k=60*, *fanout=4*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L169)
+class scikitplot.mcp.HybridRetriever(*retrievers*, *\**, *weights=None*, *rrf\_k=60*, *fanout=4*, *strict=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L169)
 :   Fuse several retrievers into one via Reciprocal Rank Fusion.
 
     Parameters:
@@ -36,7 +36,7 @@ class scikitplot.mcp.HybridRetriever(*retrievers*, *\**, *weights=None*, *rrf\_k
     **User.** [`close`](#scikitplot.mcp.HybridRetriever.close "scikitplot.mcp.HybridRetriever.close") (or `with`) closes every leg that has a
     `close` (a [`Bm25Retriever`](scikitplot.mcp.Bm25Retriever.html#scikitplot.mcp.Bm25Retriever "scikitplot.mcp.Bm25Retriever") built on a SQLite store, R3-8).
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L197)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L197)
     :   Close every leg that has a `close`; safe to call more than once.
 
         **Notes**
@@ -47,7 +47,7 @@ class scikitplot.mcp.HybridRetriever(*retrievers*, *\**, *weights=None*, *rrf\_k
         Return type:
         :   None
 
-    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_hybrid.py#L265)
+    search(*query*, *k=5*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_hybrid.py#L265)
     :   Query every leg, fuse by RRF, and return the top-`k` fused chunks.
 
         Parameters:

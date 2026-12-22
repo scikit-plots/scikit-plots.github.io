@@ -1,6 +1,6 @@
 # import\_artifact\_path
 
-scikitplot.cython.import\_artifact\_path(*artifact\_path*, *\**, *module\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L975)
+scikitplot.cython.import\_artifact\_path(*artifact\_path*, *\**, *module\_name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L975)
 :   Import a compiled extension artifact from a path.
 
     Parameters:

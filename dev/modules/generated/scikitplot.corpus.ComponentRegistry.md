@@ -1,6 +1,6 @@
 # ComponentRegistry
 
-class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L107)
+class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L107)
 :   Central look-up table for corpus pipeline components.
 
     Stores class references (not instances) for four component types:
@@ -24,7 +24,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
 
     ```
 
-    build\_chunker(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L616)
+    build\_chunker(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L616)
     :   Instantiate the chunker registered under `name`.
 
         Parameters:
@@ -77,7 +77,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
 
         ```
 
-    build\_filter(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L706)
+    build\_filter(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L706)
     :   Instantiate the filter registered under `name`.
 
         Parameters:
@@ -96,7 +96,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    build\_normalizer(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L721)
+    build\_normalizer(*name*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L721)
     :   Instantiate the normalizer registered under `name`.
 
         Parameters:
@@ -115,7 +115,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    get\_chunker(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L401)
+    get\_chunker(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L401)
     :   Return the chunker class registered under `name`.
 
         Parameters:
@@ -136,7 +136,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")
 
-    get\_chunker\_config(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L378)
+    get\_chunker\_config(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L378)
     :   Return the configuration dataclass registered for chunker `name`.
 
         Parameters:
@@ -158,7 +158,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)") | None
 
-    get\_filter(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L458)
+    get\_filter(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L458)
     :   Return the filter class registered under `name`.
 
         Parameters:
@@ -177,7 +177,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")
 
-    get\_normalizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L583)
+    get\_normalizer(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L583)
     :   Return the normalizer class registered under `name`.
 
         Parameters:
@@ -196,7 +196,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")
 
-    get\_reader(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L517)
+    get\_reader(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L517)
     :   Return the reader class registered under `name`.
 
         Parameters:
@@ -215,31 +215,31 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [type](https://docs.python.org/3/builtins/functions.html#type "(in Python v3.15)")
 
-    list\_chunkers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L428)
+    list\_chunkers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L428)
     :   Return sorted list of registered chunker names.
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    list\_filters()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L483)
+    list\_filters()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L483)
     :   Return sorted list of registered filter names.
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    list\_normalizers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L608)
+    list\_normalizers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L608)
     :   Return sorted list of registered normalizer names.
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    list\_readers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L542)
+    list\_readers()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L542)
     :   Return sorted list of registered reader names / extensions.
 
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    classmethod load\_from\_snapshot(*snapshot*, *\**, *allowed\_module\_prefixes='scikitplot.'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L765)
+    classmethod load\_from\_snapshot(*snapshot*, *\**, *allowed\_module\_prefixes='scikitplot.'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L765)
     :   Reconstruct a registry from a snapshot.
 
         Parameters:
@@ -272,7 +272,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   [*ComponentRegistry*](#scikitplot.corpus.ComponentRegistry "scikitplot.corpus._registry._registry.ComponentRegistry")
 
-    register\_builtins()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L153)
+    register\_builtins()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L153)
     :   Register all built-in corpus pipeline components.
 
         Safe to call multiple times — subsequent calls are no-ops.
@@ -292,7 +292,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   None
 
-    register\_chunker(*name*, *cls*, *\**, *config=None*, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L304)
+    register\_chunker(*name*, *cls*, *\**, *config=None*, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L304)
     :   Register a chunker class under `name`.
 
         Parameters:
@@ -335,7 +335,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   None
 
-    register\_filter(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L436)
+    register\_filter(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L436)
     :   Register a filter class under `name`.
 
         Parameters:
@@ -354,7 +354,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   None
 
-    register\_normalizer(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L550)
+    register\_normalizer(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L550)
     :   Register a normalizer class under `name`.
 
         Parameters:
@@ -384,7 +384,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         normalizer has, so the old check refused every built-in, and with it
         every snapshot round trip (R3-1).
 
-    register\_reader(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L491)
+    register\_reader(*name*, *cls*, *\**, *replace=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L491)
     :   Register a reader class under `name` (typically a file extension).
 
         Parameters:
@@ -407,7 +407,7 @@ class scikitplot.corpus.ComponentRegistry[[source]](https://github.com/scikit-pl
         Return type:
         :   None
 
-    snapshot()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_registry/_registry.py#L740)
+    snapshot()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_registry/_registry.py#L740)
     :   Return a JSON-safe snapshot of all registered components.
 
         Returns:

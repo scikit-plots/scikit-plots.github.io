@@ -1,6 +1,6 @@
 # GitHubDownloader
 
-class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *token=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_github.py#L74)
+class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *token=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_github.py#L74)
 :   GitHub URL downloader with automatic blob → raw normalisation.
 
     Accepts both `github.com/.../blob/...` and
@@ -117,7 +117,7 @@ class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *tim
 
     block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L489)
+    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L489)
     :   Remove the temporary directory owned by this instance, if any.
 
         Safe to call multiple times. If `output_path` was supplied at
@@ -126,7 +126,7 @@ class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *tim
         Return type:
         :   None
 
-    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_github.py#L256)
+    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_github.py#L256)
     :   Download the GitHub file and return a [`DownloadResult`](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult").
 
         The blob URL (if given) is normalised to a raw URL first, then
@@ -153,7 +153,7 @@ class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *tim
         the *original* URL passed at construction time, not the resolved raw
         URL. This preserves the provenance label shown to end users.
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_github.py#L74)
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_github.py#L74)
 
     max\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 104857600
 
@@ -161,7 +161,7 @@ class scikitplot.corpus.GitHubDownloader(*input\_url*, *output\_path=None*, *tim
 
     output\_path: [Path](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    resolve\_raw\_url()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_github.py#L218)
+    resolve\_raw\_url()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_github.py#L218)
     :   Normalise a GitHub blob URL to its raw.githubusercontent.com equivalent.
 
         Returns:

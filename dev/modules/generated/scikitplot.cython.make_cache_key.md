@@ -1,6 +1,6 @@
 # make\_cache\_key
 
-scikitplot.cython.make\_cache\_key(*payload*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L340)
+scikitplot.cython.make\_cache\_key(*payload*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L340)
 :   Create a deterministic cache key from a JSON-serializable mapping.
 
     Parameters:

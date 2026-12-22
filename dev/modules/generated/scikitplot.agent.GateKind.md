@@ -1,17 +1,17 @@
 # GateKind
 
-class scikitplot.agent.GateKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L49)
+class scikitplot.agent.GateKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L49)
 :   The five gates, in the order an action passes them.
 
-    APPROVAL = 'approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
+    APPROVAL = 'approval'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L)
 
-    BUDGET = 'budget'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
+    BUDGET = 'budget'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L)
 
-    PERMISSIONS = 'permissions'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
+    PERMISSIONS = 'permissions'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L)
 
-    SCOPE = 'scope'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
+    SCOPE = 'scope'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L)
 
-    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_policy.py#L)
+    VALIDATION = 'validation'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_policy.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

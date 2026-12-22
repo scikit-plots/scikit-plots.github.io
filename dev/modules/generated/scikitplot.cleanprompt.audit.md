@@ -1,6 +1,6 @@
 # audit
 
-scikitplot.cleanprompt.audit(*event*, *\*\*fields*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_logging.py#L699)
+scikitplot.cleanprompt.audit(*event*, *\*\*fields*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_logging.py#L699)
 :   Emit one structured audit event on [`AUDIT_LOGGER_NAME`](scikitplot.cleanprompt.AUDIT_LOGGER_NAME.html#scikitplot.cleanprompt.AUDIT_LOGGER_NAME "scikitplot.cleanprompt.AUDIT_LOGGER_NAME").
 
     Parameters:

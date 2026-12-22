@@ -1,6 +1,6 @@
 # BuilderConfig
 
-class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<factory>*, *normalize=True*, *normalizer\_steps=<factory>*, *normalizer\_kwargs=<factory>*, *enrich=False*, *enricher\_kwargs=<factory>*, *embed=False*, *embedding\_model='all-MiniLM-L6-v2'*, *embedding\_kwargs=<factory>*, *build\_index=False*, *retrieval\_config=None*, *index\_kwargs=<factory>*, *source\_title=None*, *source\_author=None*, *source\_type=None*, *collection\_id=None*, *default\_language=None*, *filter\_kwargs=<factory>*, *max\_download\_bytes=524288000*, *download\_timeout=120*, *download\_max\_retries=3*, *download\_retry\_backoff=1.0*, *max\_archive\_files=10000*, *max\_archive\_bytes=2147483648*, *probe\_url\_content\_type=True*, *probe\_url\_timeout=15*, *max\_workers=1*, *reader\_kwargs=<factory>*, *downloader\_kwargs=<factory>*, *download\_policy=None*, *doc\_id\_scheme=DocIdScheme.SHA256*, *security\_filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<factory>*, *normalize=True*, *normalizer\_steps=<factory>*, *normalizer\_kwargs=<factory>*, *enrich=False*, *enricher\_kwargs=<factory>*, *embed=False*, *embedding\_model='all-MiniLM-L6-v2'*, *embedding\_kwargs=<factory>*, *build\_index=False*, *retrieval\_config=None*, *index\_kwargs=<factory>*, *source\_title=None*, *source\_author=None*, *source\_type=None*, *collection\_id=None*, *default\_language=None*, *filter\_kwargs=<factory>*, *max\_download\_bytes=524288000*, *download\_timeout=120*, *download\_max\_retries=3*, *download\_retry\_backoff=1.0*, *max\_archive\_files=10000*, *max\_archive\_bytes=2147483648*, *probe\_url\_content\_type=True*, *probe\_url\_timeout=15*, *max\_workers=1*, *reader\_kwargs=<factory>*, *downloader\_kwargs=<factory>*, *download\_policy=None*, *doc\_id\_scheme=DocIdScheme.SHA256*, *security\_filter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 :   Configuration for [`CorpusBuilder`](scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus.CorpusBuilder").
 
     Parameters:
@@ -177,13 +177,13 @@ class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<fa
 
     chunker: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [ChunkerBase](scikitplot.corpus.ChunkerBase.html#scikitplot.corpus.ChunkerBase "scikitplot.corpus.ChunkerBase") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = 'sentence'
 
-    chunker\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    chunker\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     collection\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
     default\_language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    doc\_id\_scheme: [DocIdScheme](scikitplot.corpus.DocIdScheme.html#scikitplot.corpus.DocIdScheme "scikitplot.corpus.DocIdScheme") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'sha256'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_identity.py#L)
+    doc\_id\_scheme: [DocIdScheme](scikitplot.corpus.DocIdScheme.html#scikitplot.corpus.DocIdScheme "scikitplot.corpus.DocIdScheme") | [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'sha256'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_identity.py#L)
 
     download\_max\_retries: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 3
     :   Maximum retry attempts for transient HTTP errors (429, 500, 502,
@@ -201,21 +201,21 @@ class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<fa
     :   Type:
         :   HTTP timeout for URL downloads in seconds. Default
 
-    downloader\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    downloader\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     embed: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    embedding\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    embedding\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     embedding\_model: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'all-MiniLM-L6-v2'
 
     enrich: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    enricher\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    enricher\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
-    filter\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    filter\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
-    index\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    index\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     max\_archive\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 2147483648
     :   2 GB.
@@ -239,9 +239,9 @@ class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<fa
 
     normalize: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    normalizer\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    normalizer\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
-    normalizer\_steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    normalizer\_steps: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     probe\_url\_content\_type: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
     :   Probe extensionless URLs with a HEAD request to determine the correct
@@ -256,7 +256,7 @@ class scikitplot.corpus.BuilderConfig(*chunker='sentence'*, *chunker\_kwargs=<fa
     :   HTTP timeout in seconds for the URL-probing HEAD request.
         Default: 15.
 
-    reader\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_corpus_builder.py#L160)
+    reader\_kwargs: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), Any]][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_corpus_builder.py#L160)
 
     retrieval\_config: [RetrievalConfig](scikitplot.corpus.RetrievalConfig.html#scikitplot.corpus.RetrievalConfig "scikitplot.corpus.RetrievalConfig") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 

@@ -1,6 +1,6 @@
 # coerce\_language
 
-scikitplot.corpus.coerce\_language(*lang*, *\**, *default='english'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_language_data.py#L1278)
+scikitplot.corpus.coerce\_language(*lang*, *\**, *default='english'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_language_data.py#L1278)
 :   Normalise any language specifier into a list of canonical NLTK names.
 
     Accepts all three forms used by chunkers and the enricher:

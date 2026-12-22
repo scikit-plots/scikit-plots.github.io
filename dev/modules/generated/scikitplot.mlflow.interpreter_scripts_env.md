@@ -1,6 +1,6 @@
 # interpreter\_scripts\_env
 
-scikitplot.mlflow.interpreter\_scripts\_env(*env=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_server.py#L66)
+scikitplot.mlflow.interpreter\_scripts\_env(*env=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_server.py#L66)
 :   Return a copy of *env* with this interpreter’s scripts folder first on `PATH`.
 
     Parameters:

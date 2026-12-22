@@ -1,6 +1,6 @@
 # dump\_policy
 
-scikitplot.feature\_selection.dump\_policy(*policy*, *path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_policy.py#L1115)
+scikitplot.feature\_selection.dump\_policy(*policy*, *path*, *format=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_policy.py#L1115)
 :   Write `policy` to `path` atomically, verified by reading it back.
 
     Parameters:

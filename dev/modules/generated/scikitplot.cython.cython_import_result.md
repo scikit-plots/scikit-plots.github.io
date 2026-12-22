@@ -1,6 +1,6 @@
 # cython\_import\_result
 
-scikitplot.cython.cython\_import\_result(*pyx\_path*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_public.py#L618)
+scikitplot.cython.cython\_import\_result(*pyx\_path*, *\**, *module\_name=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_public.py#L618)
 :   Compile/import a Cython module from a `.pyx` file.
 
     Parameters:

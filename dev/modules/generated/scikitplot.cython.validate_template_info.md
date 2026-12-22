@@ -1,6 +1,6 @@
 # validate\_template\_info
 
-scikitplot.cython.validate\_template\_info(*info*, *\**, *raw=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L364)
+scikitplot.cython.validate\_template\_info(*info*, *\**, *raw=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L364)
 :   Strictly validate template metadata against the schema (CYTHON-TPL-002).
 
     Unlike the permissive default read path (which silently coerces), this

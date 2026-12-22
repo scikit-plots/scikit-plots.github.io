@@ -1,6 +1,6 @@
 # build\_package\_example\_result
 
-scikitplot.cython.build\_package\_example\_result(*name*, *\**, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *numpy\_support=True*, *numpy\_required=False*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *compiler\_directives=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L984)
+scikitplot.cython.build\_package\_example\_result(*name*, *\**, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *numpy\_support=True*, *numpy\_required=False*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *compiler\_directives=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L984)
 :   Build and import a multi-module *package example* and return a structured result.
 
     Parameters:

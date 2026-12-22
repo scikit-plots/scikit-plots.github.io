@@ -1,6 +1,6 @@
 # require
 
-scikitplot.cleanprompt.require(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_capabilities.py#L392)
+scikitplot.cleanprompt.require(*tier*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_capabilities.py#L392)
 :   Return the report for `tier`, raising when it is not usable.
 
     Parameters:

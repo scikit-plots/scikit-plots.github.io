@@ -1,6 +1,6 @@
 # PatternError
 
-exception scikitplot.cleanprompt.PatternError(*message*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L62)
+exception scikitplot.cleanprompt.PatternError(*message*, *name=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L62)
 :   A detection pattern is uncompilable or structurally unsafe.
 
     Parameters:

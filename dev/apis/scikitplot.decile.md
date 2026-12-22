@@ -6,6 +6,7 @@ The [`decile`](#module-scikitplot.decile "scikitplot.decile") module to build ni
 to explain your modelling efforts easily to business colleagues.
 
 **User guide.** See the [Decile analysis](../user_guide/decile/index.html#decile-index) section for further details.
+.. \_decile\_ref-key-to-datascience–kds:
 
 ## Key To DataScience: kds
 

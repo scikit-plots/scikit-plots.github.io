@@ -1,6 +1,6 @@
 # save\_waveform
 
-scikitplot.experimental.\_doremi.save\_waveform(*waveform*, *file\_path='output.wav'*, *ext=None*, *sample\_rate=44100*, *backend=None*, *dtype='float32'*, *normalize=True*, *stereo\_out=True*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/experimental/_doremi/note_io.py#L39)
+scikitplot.experimental.\_doremi.save\_waveform(*waveform*, *file\_path='output.wav'*, *ext=None*, *sample\_rate=44100*, *backend=None*, *dtype='float32'*, *normalize=True*, *stereo\_out=True*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/experimental/_doremi/note_io.py#L39)
 :   Save waveform to an audio file using specified or auto-selected backend.
 
     Parameters:

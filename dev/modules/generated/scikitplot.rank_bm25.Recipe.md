@@ -1,6 +1,6 @@
 # Recipe
 
-class scikitplot.rank\_bm25.Recipe(*name*, *version*, *notes=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L311)
+class scikitplot.rank\_bm25.Recipe(*name*, *version*, *notes=''*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L311)
 :   A named, versioned scoring formula.
 
     Parameters:
@@ -24,8 +24,8 @@ class scikitplot.rank\_bm25.Recipe(*name*, *version*, *notes=''*)[[source]](http
     property identifier: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   `"name/version"`, the string a build records.
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L311)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L311)
 
     notes: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = ''
 
-    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_identity.py#L311)
+    version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_identity.py#L311)

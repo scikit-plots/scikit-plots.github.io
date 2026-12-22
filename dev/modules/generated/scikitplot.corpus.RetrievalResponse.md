@@ -1,6 +1,6 @@
 # RetrievalResponse
 
-class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *query=None*, *status=None*, *filter=None*, *scope=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L242)
+class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *query=None*, *status=None*, *filter=None*, *scope=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L242)
 :   Hits plus the story of how they were obtained.
 
     Parameters:
@@ -74,7 +74,7 @@ class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *q
     property degraded\_legs: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[LegOutcome](scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus._retrieval.LegOutcome")]
     :   Legs that were requested but did not run normally.
 
-    error\_records()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L374)
+    error\_records()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L374)
     :   Return every diagnostic attached to a leg.
 
         Return type:
@@ -82,9 +82,9 @@ class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *q
 
     filter: [Filter](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    hits: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L242)
+    hits: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L242)
 
-    leg(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L366)
+    leg(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L366)
     :   Return the outcome for one evidence path, if present.
 
         Parameters:
@@ -93,7 +93,7 @@ class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *q
         Return type:
         :   [*LegOutcome*](scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus._retrieval.LegOutcome") | None
 
-    legs: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[LegOutcome](scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus._retrieval.LegOutcome")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L242)
+    legs: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[LegOutcome](scikitplot.corpus.LegOutcome.html#scikitplot.corpus.LegOutcome "scikitplot.corpus._retrieval.LegOutcome")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L242)
 
     query: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
@@ -101,7 +101,7 @@ class scikitplot.corpus.RetrievalResponse(*hits=<factory>*, *legs=<factory>*, *q
 
     status: [RetrievalStatus](scikitplot.corpus.RetrievalStatus.html#scikitplot.corpus.RetrievalStatus "scikitplot.corpus._retrieval.RetrievalStatus") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L387)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L387)
     :   Return a JSON-compatible mapping of the outcome (not the hits).
 
         Return type:

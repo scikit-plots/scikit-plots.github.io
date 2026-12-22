@@ -1,6 +1,6 @@
 # RipleysKEstimator
 
-class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=None*, *y\_max=None*, *x\_min=None*, *y\_min=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L26)
+class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=None*, *y\_max=None*, *x\_min=None*, *y\_min=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L26)
 :   Estimators for Ripley’s K function for two-dimensional spatial data.
     See [[1]](#rc5e9dbe789b2-1), [[2]](#rc5e9dbe789b2-2), [[3]](#rc5e9dbe789b2-3), [[4]](#rc5e9dbe789b2-4), [[5]](#rc5e9dbe789b2-5) for detailed mathematical and
     practical aspects of those estimators.
@@ -72,7 +72,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=No
 
     ([`Source code`](../../_downloads/380a5c052bd69ef6e2d8401578e0e8a8/scikitplot-cexternals-_astropy-stats-RipleysKEstimator-1.py))
 
-    Hfunction(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L194)
+    Hfunction(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L194)
     :   Evaluates the H function at `radii`. For parameter description
         see `evaluate` method.
 
@@ -84,7 +84,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=No
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    Lfunction(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L182)
+    Lfunction(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L182)
     :   Evaluates the L function at `radii`. For parameter description
         see `evaluate` method.
 
@@ -96,7 +96,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=No
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    \_\_call\_\_(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L146)
+    \_\_call\_\_(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L146)
     :   Call self as a function.
 
         Parameters:
@@ -110,7 +110,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=No
     property area: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")
     :   !! processed by numpydoc !!
 
-    evaluate(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L206)
+    evaluate(*data*, *radii*, *mode='none'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L206)
     :   Evaluates the Ripley K estimator for a given set of values `radii`.
 
         Parameters:
@@ -166,7 +166,7 @@ class scikitplot.cexternals.\_astropy.stats.RipleysKEstimator(*area*, *x\_max=No
         Return type:
         :   NDArray[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")]
 
-    poisson(*radii*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/spatial.py#L165)
+    poisson(*radii*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/spatial.py#L165)
     :   Evaluates the Ripley K function for the homogeneous Poisson process,
         also known as Complete State of Randomness (CSR).
 

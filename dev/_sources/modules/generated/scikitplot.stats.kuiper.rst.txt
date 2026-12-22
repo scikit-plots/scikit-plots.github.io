@@ -1,0 +1,12 @@
+﻿kuiper
+======
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: kuiper
+
+.. minigallery:: scikitplot.stats.kuiper
+   :add-heading: Gallery examples
+   :heading-level: -

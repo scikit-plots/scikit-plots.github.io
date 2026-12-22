@@ -1,6 +1,6 @@
 # build\_detectors
 
-scikitplot.cleanprompt.build\_detectors(*mode='auto'*, *language='en'*, *model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *size='sm'*, *required=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L920)
+scikitplot.cleanprompt.build\_detectors(*mode='auto'*, *language='en'*, *model=None*, *labels=frozenset({'EVENT', 'FAC', 'GPE', 'LANGUAGE', 'LAW', 'LOC', 'NORP', 'ORG', 'PERSON', 'PRODUCT', 'WORK\_OF\_ART'})*, *size='sm'*, *required=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L920)
 :   Construct the detectors for an engine mode.
 
     Parameters:

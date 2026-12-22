@@ -1,6 +1,6 @@
 # brier\_score
 
-scikitplot.corpus.brier\_score(*y\_true*, *y\_prob*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_calibration.py#L157)
+scikitplot.corpus.brier\_score(*y\_true*, *y\_prob*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_calibration.py#L157)
 :   Mean squared difference between probabilities and binary outcomes.
 
     Parameters:

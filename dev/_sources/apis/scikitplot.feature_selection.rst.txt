@@ -1,5 +1,7 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _feature_selection_ref:
 
 scikitplot.feature_selection
@@ -8,7 +10,6 @@ scikitplot.feature_selection
 .. automodule:: scikitplot.feature_selection
 
 **User guide.** See the :ref:`feature_selection-index` section for further details.
-
 .. _feature_selection_ref-profiling-and-the-fitted-schema:
 
 Profiling and the fitted schema
@@ -23,7 +24,6 @@ Profiling and the fitted schema
   FeatureSchema  
   FeatureSpec  
   FeatureStats
-
 .. _feature_selection_ref-policy-and-configuration:
 
 Policy and configuration
@@ -42,7 +42,6 @@ Policy and configuration
   DEFAULT_ASSESSMENTS  
   load_policy  
   dump_policy
-
 .. _feature_selection_ref-assessments:
 
 Assessments
@@ -61,7 +60,6 @@ Assessments
   default_registry  
   register_assessment  
   list_assessment_providers
-
 .. _feature_selection_ref-binning:
 
 Binning
@@ -75,7 +73,6 @@ Binning
   BinningRecommendation  
   knuth_bin_count  
   make_kbins_discretizer
-
 .. _feature_selection_ref-scikit-learn-estimators:
 
 Scikit-learn estimators
@@ -98,7 +95,6 @@ Scikit-learn estimators
   FeatureColumnSelector  
   FeatureRenamer  
   RenamePlan
-
 .. _feature_selection_ref-pipeline-lineage:
 
 Pipeline lineage
@@ -113,7 +109,6 @@ Pipeline lineage
   FeatureLineage  
   FeatureMapping  
   Attribution
-
 .. _feature_selection_ref-drift:
 
 Drift
@@ -126,7 +121,6 @@ Drift
     
   ReferenceProfile  
   FeatureReference
-
 .. _feature_selection_ref-analysis-routing:
 
 Analysis routing
@@ -141,7 +135,6 @@ Analysis routing
   recommend_treatments  
   treatment_groups  
   DEFAULT_ANALYSIS_RULES
-
 .. _feature_selection_ref-vocabularies-and-errors:
 
 Vocabularies and errors

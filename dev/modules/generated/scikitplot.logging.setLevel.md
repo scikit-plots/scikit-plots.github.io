@@ -1,6 +1,6 @@
 # setLevel
 
-scikitplot.logging.setLevel(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1381)
+scikitplot.logging.setLevel(*level*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1381)
 :   Set the logger’s level.
 
     Parameters:

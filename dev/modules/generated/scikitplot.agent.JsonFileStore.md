@@ -1,6 +1,6 @@
 # JsonFileStore
 
-class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L106)
+class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L106)
 :   Keep each run’s state in `<directory>/<run_id>.json`.
 
     Parameters:
@@ -19,7 +19,7 @@ class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/s
     digits before it names a file, so it cannot name one outside
     `directory`.
 
-    has(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L164)
+    has(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L164)
     :   Whether a state file of `run_id` exists.
 
         Parameters:
@@ -28,7 +28,7 @@ class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/s
         Return type:
         :   [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)")
 
-    load(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L151)
+    load(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L151)
     :   Read `run_id`’s state.
 
         Parameters:
@@ -37,7 +37,7 @@ class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/s
         Return type:
         :   [*RunState*](scikitplot.agent.RunState.html#scikitplot.agent.RunState "scikitplot.agent._state.RunState")
 
-    path(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L129)
+    path(*run\_id*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L129)
     :   Return the file that holds `run_id`’s state.
 
         Parameters:
@@ -46,13 +46,13 @@ class scikitplot.agent.JsonFileStore(*directory*)[[source]](https://github.com/s
         Return type:
         :   [*Path*](https://docs.python.org/3/library/pathlib.html#pathlib.Path "(in Python v3.15)")
 
-    run\_ids()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L168)
+    run\_ids()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L168)
     :   Return the ids of the runs kept, sorted.
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    save(*state*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_store.py#L133)
+    save(*state*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_store.py#L133)
     :   Write `state` atomically.
 
         Parameters:

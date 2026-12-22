@@ -1,6 +1,6 @@
 # OverlapError
 
-exception scikitplot.cleanprompt.OverlapError(*message*, *spans*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L132)
+exception scikitplot.cleanprompt.OverlapError(*message*, *spans*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L132)
 :   Two detections overlap under
     `STRICT`.
 

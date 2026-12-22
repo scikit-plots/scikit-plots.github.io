@@ -1,6 +1,6 @@
 # with\_custom
 
-scikitplot.cleanprompt.with\_custom(*paths*, *conflict='error'*, *base=None*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_custom.py#L220)
+scikitplot.cleanprompt.with\_custom(*paths*, *conflict='error'*, *base=None*, *pattern\_risk=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_custom.py#L220)
 :   Return the built-in catalog with custom definitions merged in.
 
     Parameters:

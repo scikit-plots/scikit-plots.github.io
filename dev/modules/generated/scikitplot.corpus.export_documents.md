@@ -1,6 +1,6 @@
 # export\_documents
 
-scikitplot.corpus.export\_documents(*documents*, *output\_path*, *format*, *\**, *include\_embedding=True*, *json\_indent=2*, *parquet\_compression='snappy'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_export/_export.py#L216)
+scikitplot.corpus.export\_documents(*documents*, *output\_path*, *format*, *\**, *include\_embedding=True*, *json\_indent=2*, *parquet\_compression='snappy'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_export/_export.py#L216)
 :   Export a list of documents to `output_path` in the given format.
 
     Parameters:

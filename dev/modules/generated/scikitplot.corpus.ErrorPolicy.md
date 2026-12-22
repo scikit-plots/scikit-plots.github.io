@@ -1,6 +1,6 @@
 # ErrorPolicy
 
-class scikitplot.corpus.ErrorPolicy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L224)
+class scikitplot.corpus.ErrorPolicy(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L224)
 :   Per-document error handling *behaviour* for [`PipelineGuard`](scikitplot.corpus.PipelineGuard.html#scikitplot.corpus.PipelineGuard "scikitplot.corpus.PipelineGuard").
 
     > **See also**
@@ -42,27 +42,27 @@ class scikitplot.corpus.ErrorPolicy(*\*values*)[[source]](https://github.com/sci
 
     ```
 
-    COLLECT = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    COLLECT = 'collect'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Discard and continue, recording a structured [`ErrorRecord`](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus.ErrorRecord").
 
         This is the policy to choose when a caller wants to know *what* failed
         without stopping the run – the case `SKIP` cannot express and the former
         `LOG` expressed only as unstructured text.
 
-    FALLBACK = 'fallback'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    FALLBACK = 'fallback'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Degrade to a declared alternative and record that the degradation happened.
 
         A `FALLBACK` that produces no [`ErrorRecord`](scikitplot.corpus.ErrorRecord.html#scikitplot.corpus.ErrorRecord "scikitplot.corpus.ErrorRecord") is invalid: an
         unobservable fallback is the “plausible success after altered execution”
         shape this codebase has repeatedly been bitten by.
 
-    RAISE = 'raise'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    RAISE = 'raise'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Propagate exceptions immediately (default, strictest).
 
-    RETRY = 'retry'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    RETRY = 'retry'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Retry transient failures up to `max_retries` times, then `COLLECT`.
 
-    SKIP = 'skip'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    SKIP = 'skip'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Discard failing documents and continue, keeping no record.
 
     capitalize(*/*)

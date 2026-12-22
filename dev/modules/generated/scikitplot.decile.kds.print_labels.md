@@ -1,6 +1,6 @@
 # print\_labels
 
-scikitplot.decile.kds.print\_labels(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L77)
+scikitplot.decile.kds.print\_labels(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/kds/_kds.py#L77)
 :   Display a legend for the abbreviations of decile table column names.
 
     Added in version 0.3.9.

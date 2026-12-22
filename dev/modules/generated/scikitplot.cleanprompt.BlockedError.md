@@ -1,6 +1,6 @@
 # BlockedError
 
-exception scikitplot.cleanprompt.BlockedError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_exceptions.py#L194)
+exception scikitplot.cleanprompt.BlockedError(*message*, *kinds*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_exceptions.py#L194)
 :   The text holds a value of a kind whose action is `block`; nothing was returned.
 
     Parameters:

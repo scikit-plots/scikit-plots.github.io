@@ -1,6 +1,6 @@
 # canonical\_label
 
-scikitplot.cleanprompt.canonical\_label(*label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_engines.py#L348)
+scikitplot.cleanprompt.canonical\_label(*label*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_engines.py#L348)
 :   Map an engine’s entity label onto the canonical vocabulary.
 
     Parameters:

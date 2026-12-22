@@ -1,6 +1,6 @@
 # bayesian\_blocks
 
-scikitplot.stats.bayesian\_blocks(*t*, *x=None*, *sigma=None*, *fitness='events'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L71)
+scikitplot.stats.bayesian\_blocks(*t*, *x=None*, *sigma=None*, *fitness='events'*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/bayesian_blocks.py#L71)
 :   Compute optimal segmentation of data with Scargle’s Bayesian Blocks.
 
     This is a flexible implementation of the Bayesian Blocks algorithm

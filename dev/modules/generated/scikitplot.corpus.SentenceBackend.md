@@ -1,6 +1,6 @@
 # SentenceBackend
 
-class scikitplot.corpus.SentenceBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L248)
+class scikitplot.corpus.SentenceBackend(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L248)
 :   Supported sentence-splitting backends.
 
     Attributes:
@@ -23,13 +23,13 @@ class scikitplot.corpus.SentenceBackend(*\*values*)[[source]](https://github.com
             [`SentenceChunkerConfig.custom_splitter`](scikitplot.corpus.SentenceChunkerConfig.html#scikitplot.corpus.SentenceChunkerConfig.custom_splitter "scikitplot.corpus.SentenceChunkerConfig.custom_splitter"). Use PySBD,
             CAMeL Tools, Stanza, or any custom segmenter.
 
-    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L)
+    CUSTOM = 'custom'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L)
 
-    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L)
+    NLTK = 'nltk'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L)
 
-    REGEX = 'regex'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L)
+    REGEX = 'regex'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L)
 
-    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_sentence.py#L)
+    SPACY = 'spacy'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_sentence.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

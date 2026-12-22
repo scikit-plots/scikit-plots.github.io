@@ -1,6 +1,6 @@
 # validate\_plotting\_kwargs
 
-scikitplot.api.\_utils.validate\_plotting\_kwargs(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/_utils/validation.py#L196)
+scikitplot.api.\_utils.validate\_plotting\_kwargs(*\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/_utils/validation.py#L196)
 :   Validate the provided axes and figure or create new ones if needed.
 
     This function checks if valid axes and figure objects are provided. If not, it creates

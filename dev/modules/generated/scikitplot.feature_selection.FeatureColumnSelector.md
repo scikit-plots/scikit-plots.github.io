@@ -1,6 +1,6 @@
 # FeatureColumnSelector
 
-class scikitplot.feature\_selection.FeatureColumnSelector(*kind=None*, *family=None*, *role='feature'*, *tag=None*, *is\_=()*, *is\_not=()*, *names=None*, *policy=None*, *schema=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L484)
+class scikitplot.feature\_selection.FeatureColumnSelector(*kind=None*, *family=None*, *role='feature'*, *tag=None*, *is\_=()*, *is\_not=()*, *names=None*, *policy=None*, *schema=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L484)
 :   Column selector for `ColumnTransformer` driven by a feature schema.
 
     Called with the training frame when the `ColumnTransformer` is fitted, it
@@ -83,7 +83,7 @@ class scikitplot.feature\_selection.FeatureColumnSelector(*kind=None*, *family=N
 
     ```
 
-    \_\_call\_\_(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L573)
+    \_\_call\_\_(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L573)
     :   Return the matching columns of `X`.
 
         Parameters:

@@ -1,6 +1,6 @@
 # PipelineHooks
 
-class scikitplot.corpus.PipelineHooks(*pre\_read\_hook=None*, *post\_read\_hook=None*, *post\_filter\_hook=None*, *post\_embed\_hook=None*, *pre\_export\_hook=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L870)
+class scikitplot.corpus.PipelineHooks(*pre\_read\_hook=None*, *post\_read\_hook=None*, *post\_filter\_hook=None*, *post\_embed\_hook=None*, *pre\_export\_hook=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L870)
 :   Lifecycle callbacks for [`HookableCorpusPipeline`](scikitplot.corpus.HookableCorpusPipeline.html#scikitplot.corpus.HookableCorpusPipeline "scikitplot.corpus.HookableCorpusPipeline").
 
     Every hook is optional (`None` = no-op). Hooks are called in the order

@@ -1,6 +1,6 @@
 # DEFAULT\_LIMITS
 
-scikitplot.cleanprompt.DEFAULT\_LIMITS = Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+scikitplot.cleanprompt.DEFAULT\_LIMITS = Limits(max\_input\_chars=1000000, max\_spans=100000, max\_entries=50000, max\_literal\_terms=10000, max\_literal\_length=4096)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 :   Hard bounds on one redaction pass.
 
     Parameters:

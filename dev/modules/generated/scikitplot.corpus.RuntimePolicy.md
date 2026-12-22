@@ -1,6 +1,6 @@
 # RuntimePolicy
 
-class scikitplot.corpus.RuntimePolicy(*allow\_network=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L53)
+class scikitplot.corpus.RuntimePolicy(*allow\_network=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L53)
 :   Execution-boundary policy applied by [`RuntimeCorpus`](scikitplot.corpus.RuntimeCorpus.html#scikitplot.corpus.RuntimeCorpus "scikitplot.corpus.RuntimeCorpus").
 
     Parameters:
@@ -8,7 +8,7 @@ class scikitplot.corpus.RuntimePolicy(*allow\_network=False*)[[source]](https://
 
     allow\_network: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = False
 
-    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L77)
+    classmethod from\_config(*config*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L77)
     :   Build from JSON/YAML-shaped data, rejecting unknown fields.
 
         Parameters:
@@ -17,19 +17,19 @@ class scikitplot.corpus.RuntimePolicy(*allow\_network=False*)[[source]](https://
         Return type:
         :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L68)
+    classmethod networked()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L68)
     :   Return a policy that explicitly permits URL source execution.
 
         Return type:
         :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L63)
+    classmethod offline()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L63)
     :   Return the default local-only execution policy.
 
         Return type:
         :   [*RuntimePolicy*](#scikitplot.corpus.RuntimePolicy "scikitplot.corpus._runtime.RuntimePolicy")
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_runtime.py#L73)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_runtime.py#L73)
     :   Return a JSON-compatible representation.
 
         Return type:

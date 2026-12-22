@@ -1,6 +1,6 @@
 # pybind11\_include
 
-scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L687)
+scikitplot.cython.pybind11\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L687)
 :   Return the pybind11 include directory, or `None` if not installed.
 
     Returns:

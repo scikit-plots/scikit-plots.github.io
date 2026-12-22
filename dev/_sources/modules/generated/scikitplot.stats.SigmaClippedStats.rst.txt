@@ -1,0 +1,16 @@
+﻿SigmaClippedStats
+=================
+
+.. class 
+
+.. currentmodule:: scikitplot.stats
+
+.. autoclass:: SigmaClippedStats
+   :members:
+   :inherited-members:
+   :special-members: __call__
+   :undoc-members:
+
+.. minigallery:: scikitplot.stats.SigmaClippedStats scikitplot.stats.SigmaClippedStats.__init__ scikitplot.stats.SigmaClippedStats.biweight_location scikitplot.stats.SigmaClippedStats.biweight_scale scikitplot.stats.SigmaClippedStats.mad_std scikitplot.stats.SigmaClippedStats.max scikitplot.stats.SigmaClippedStats.mean scikitplot.stats.SigmaClippedStats.median scikitplot.stats.SigmaClippedStats.min scikitplot.stats.SigmaClippedStats.mode scikitplot.stats.SigmaClippedStats.std scikitplot.stats.SigmaClippedStats.sum scikitplot.stats.SigmaClippedStats.var 
+   :add-heading: Gallery examples
+   :heading-level: -

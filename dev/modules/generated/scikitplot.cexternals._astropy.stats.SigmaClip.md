@@ -1,6 +1,6 @@
 # SigmaClip
 
-class scikitplot.cexternals.\_astropy.stats.SigmaClip(*sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L41)
+class scikitplot.cexternals.\_astropy.stats.SigmaClip(*sigma=3.0*, *sigma\_lower=None*, *sigma\_upper=None*, *maxiters=5*, *cenfunc='median'*, *stdfunc='std'*, *grow=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L41)
 :   Class to perform sigma clipping.
 
     The data will be iterated over, each time rejecting values that are
@@ -155,7 +155,7 @@ class scikitplot.cexternals.\_astropy.stats.SigmaClip(*sigma=3.0*, *sigma\_lower
     Note that along the other axis, no points would be clipped, as the
     standard deviation is higher.
 
-    \_\_call\_\_(*data*, *axis=None*, *masked=True*, *return\_bounds=False*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L558)
+    \_\_call\_\_(*data*, *axis=None*, *masked=True*, *return\_bounds=False*, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_astropy/stats/sigma_clipping.py#L558)
     :   Perform sigma clipping on the provided data.
 
         Parameters:

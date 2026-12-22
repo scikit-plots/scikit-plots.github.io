@@ -1,6 +1,6 @@
 # r\_precision
 
-scikitplot.corpus.r\_precision(*y\_true*, *y\_pred*, *\**, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_ranking.py#L753)
+scikitplot.corpus.r\_precision(*y\_true*, *y\_pred*, *\**, *sample\_weight=None*, *relevance\_threshold=1*, *duplicates='raise'*, *zero\_division='warn'*, *average='mean'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_ranking.py#L753)
 :   Precision at `|R|`, the number of relevant identifiers of each query.
 
     Parameters:

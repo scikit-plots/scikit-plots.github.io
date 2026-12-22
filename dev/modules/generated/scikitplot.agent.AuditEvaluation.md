@@ -1,6 +1,6 @@
 # AuditEvaluation
 
-class scikitplot.agent.AuditEvaluation(*runs*, *summary*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_evaluate.py#L97)
+class scikitplot.agent.AuditEvaluation(*runs*, *summary*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_evaluate.py#L97)
 :   Per-run summaries and aggregate rates.
 
     Parameters:
@@ -19,11 +19,11 @@ class scikitplot.agent.AuditEvaluation(*runs*, *summary*)[[source]](https://gith
     :   * **runs** ([*tuple*](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")*[*[*RunSummary*](scikitplot.agent.RunSummary.html#scikitplot.agent.RunSummary "scikitplot.agent._evaluate.RunSummary")*,* *...**]*)
         * **summary** ([*dict*](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")*[*[*str*](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")*,* [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")*]*)
 
-    runs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[RunSummary](scikitplot.agent.RunSummary.html#scikitplot.agent.RunSummary "scikitplot.agent._evaluate.RunSummary"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_evaluate.py#L97)
+    runs: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[RunSummary](scikitplot.agent.RunSummary.html#scikitplot.agent.RunSummary "scikitplot.agent._evaluate.RunSummary"), ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_evaluate.py#L97)
 
-    summary: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_evaluate.py#L97)
+    summary: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_evaluate.py#L97)
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_evaluate.py#L118)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_evaluate.py#L118)
     :   Return a JSON-compatible mapping.
 
         Return type:

@@ -1,6 +1,6 @@
 # SurrogateSet
 
-class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*, *identity*, *source='<memory>'*, *avoid=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*, *identity*, *source='<memory>'*, *avoid=frozenset({})*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)
 :   A validated set of invented names.
 
     Parameters:
@@ -42,7 +42,7 @@ class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*,
 
     avoid: [frozenset](https://docs.python.org/3/builtins/stdtypes.html#frozenset "(in Python v3.15)") = frozenset({})
 
-    avoids(*candidate*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L356)
+    avoids(*candidate*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L356)
     :   Return whether `candidate` is one of the set’s avoided words.
 
         Parameters:
@@ -67,7 +67,7 @@ class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*,
         at run time, and for the built-in names of kinds the set leaves out.
         A provider without this method avoids nothing.
 
-    candidate(*kind*, *index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L384)
+    candidate(*kind*, *index*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L384)
     :   Propose the `index`-th stand-in for `kind`.
 
         Parameters:
@@ -96,7 +96,7 @@ class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*,
         the same offset rule as the built-in names, so consecutive people do
         not share a surname.
 
-    capacity(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L418)
+    capacity(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L418)
     :   Return how many distinct stand-ins this set can propose for `kind`.
 
         Parameters:
@@ -105,20 +105,20 @@ class scikitplot.cleanprompt.SurrogateSet(*name*, *version*, *summary*, *pools*,
         Return type:
         :   [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")
 
-    identity: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+    identity: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)
 
-    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L380)
+    kinds()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L380)
     :   Return the kinds this set defines.
 
         Return type:
         :   [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), …]
 
-    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+    name: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)
 
-    pools: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...], ...]], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+    pools: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...], ...]], ...][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)
 
     source: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = '<memory>'
 
-    summary: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+    summary: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)
 
-    version: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_surrogate_sets.py#L319)
+    version: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_surrogate_sets.py#L319)

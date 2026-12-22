@@ -1,6 +1,6 @@
 # list\_pins
 
-scikitplot.cython.list\_pins(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_pins.py#L136)
+scikitplot.cython.list\_pins(*cache\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_pins.py#L136)
 :   List the current alias→key mappings.
 
     Parameters:

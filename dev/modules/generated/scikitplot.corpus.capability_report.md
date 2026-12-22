@@ -1,6 +1,6 @@
 # capability\_report
 
-scikitplot.corpus.capability\_report(*name*, *\**, *selected=False*, *active=False*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L896)
+scikitplot.corpus.capability\_report(*name*, *\**, *selected=False*, *active=False*, *registry=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L896)
 :   Probe one registered component capability.
 
     Parameters:

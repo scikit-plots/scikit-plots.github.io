@@ -1,6 +1,6 @@
 # SecurityPolicy
 
-class scikitplot.cython.SecurityPolicy(*strict=True*, *allow\_absolute\_include\_dirs=None*, *allow\_shell\_metacharacters=None*, *allow\_reserved\_macros=None*, *allow\_dangerous\_compiler\_args=None*, *max\_source\_bytes=10485760*, *max\_extra\_compile\_args=64*, *max\_extra\_link\_args=64*, *max\_include\_dirs=32*, *max\_libraries=32*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L165)
+class scikitplot.cython.SecurityPolicy(*strict=True*, *allow\_absolute\_include\_dirs=None*, *allow\_shell\_metacharacters=None*, *allow\_reserved\_macros=None*, *allow\_dangerous\_compiler\_args=None*, *max\_source\_bytes=10485760*, *max\_extra\_compile\_args=64*, *max\_extra\_link\_args=64*, *max\_include\_dirs=32*, *max\_libraries=32*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L165)
 :   Immutable security policy applied to build inputs before compilation.
 
     Parameters:
@@ -140,7 +140,7 @@ class scikitplot.cython.SecurityPolicy(*strict=True*, *allow\_absolute\_include\
     max\_source\_bytes: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")
     :   !! processed by numpydoc !!
 
-    classmethod relaxed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L292)
+    classmethod relaxed()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L292)
     :   Return a pre-configured policy with all dangerous checks disabled.
 
         > **Warning**

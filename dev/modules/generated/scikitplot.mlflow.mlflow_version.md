@@ -1,6 +1,6 @@
 # mlflow\_version
 
-scikitplot.mlflow.mlflow\_version()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_utils.py#L97)
+scikitplot.mlflow.mlflow\_version()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_utils.py#L97)
 :   Retrieve the installed MLflow version (if available).
 
     Returns:

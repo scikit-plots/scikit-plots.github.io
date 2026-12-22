@@ -1,6 +1,6 @@
 # FeatureFilter
 
-class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('constant', 'identifier\_like')*, *keep\_roles=('feature',)*, *keep=()*, *on\_mismatch='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L292)
+class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('constant', 'identifier\_like')*, *keep\_roles=('feature',)*, *keep=()*, *on\_mismatch='raise'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L292)
 :   Drop features whose assessments are true, and columns with non-feature roles.
 
     Parameters:
@@ -57,7 +57,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
 
     ```
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L351)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L351)
     :   Profile `X` and decide which columns to keep.
 
         Parameters:
@@ -83,7 +83,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         Return type:
         :   [*FeatureFilter*](#scikitplot.feature_selection.FeatureFilter "scikitplot.feature_selection._estimators.FeatureFilter")
 
-    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L913)
+    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L913)
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -104,7 +104,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         :   **X\_new**ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L466)
+    get\_feature\_lineage(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L466)
     :   Return the exact subset lineage of this step.
 
         Parameters:
@@ -121,7 +121,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         Return type:
         :   [*FeatureMapping*](scikitplot.feature_selection.FeatureMapping.html#scikitplot.feature_selection.FeatureMapping "scikitplot.feature_selection._lineage.FeatureMapping")
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L449)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L449)
     :   Return the kept column names.
 
         Parameters:
@@ -138,7 +138,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -149,7 +149,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -161,7 +161,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    get\_support(*indices=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L432)
+    get\_support(*indices=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L432)
     :   Return the mask (or indices) of kept input columns.
 
         Parameters:
@@ -178,7 +178,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         Return type:
         :   [*ndarray*](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -200,7 +200,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -216,7 +216,7 @@ class scikitplot.feature\_selection.FeatureFilter(*policy=None*, *\**, *drop=('c
         :   **self**estimator instance
             :   Estimator instance.
 
-    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_estimators.py#L415)
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_estimators.py#L415)
     :   Return the kept columns of `X`.
 
         Parameters:

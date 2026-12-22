@@ -1,6 +1,6 @@
 # CutPolicy
 
-class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L79)
+class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_cut.py#L79)
 :   A rule for how many ranked hits to keep.
 
     Parameters:
@@ -38,7 +38,7 @@ class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=
 
     ```
 
-    apply(*hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L184)
+    apply(*hits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_cut.py#L184)
     :   Keep the hits this policy keeps, scored by their `score` attribute.
 
         Parameters:
@@ -55,7 +55,7 @@ class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
 
-    cut(*scores*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L139)
+    cut(*scores*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_cut.py#L139)
     :   Decide how many of `scores` (best first) to keep.
 
         Parameters:
@@ -80,6 +80,6 @@ class scikitplot.corpus.CutPolicy(*mode*, *threshold=None*, *min\_k=1*, *max\_k=
 
     min\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = 1
 
-    mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_cut.py#L79)
+    mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_cut.py#L79)
 
     threshold: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

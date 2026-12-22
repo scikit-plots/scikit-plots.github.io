@@ -1,6 +1,6 @@
 # make\_levenshtein\_ranker
 
-scikitplot.corpus.make\_levenshtein\_ranker(*\**, *backend='auto'*, *strict=False*, *use\_normalized\_text=True*, *score\_cutoff=0.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_pairwise.py#L389)
+scikitplot.corpus.make\_levenshtein\_ranker(*\**, *backend='auto'*, *strict=False*, *use\_normalized\_text=True*, *score\_cutoff=0.0*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_pairwise.py#L389)
 :   Make a [`CustomRetrievalIndex`](scikitplot.corpus.CustomRetrievalIndex.html#scikitplot.corpus.CustomRetrievalIndex "scikitplot.corpus.CustomRetrievalIndex") ranker by Levenshtein similarity.
 
     Parameters:

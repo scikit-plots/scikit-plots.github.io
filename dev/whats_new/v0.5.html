@@ -20,7 +20,7 @@ window.AI_ASSISTANT_CONFIG = {"position":"sidebar","content_selector":"article.b
 </script>
 
 <script>
-window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-22T10:49:26Z"}};
+window.AI_ASSISTANT_ENDPOINTS = {"default":{"label":"Default Proxy","datasetRepo":"scikit-plots/ai-assistant-contributions","_schemaV":9,"base":"https://scikit-plots-ai.hf.space","chat":"","share":"","training":"","image":"","video":"","audio":"","document":"","publication":"","shareToken":"","ttlDays":30,"_warn":[]},"_meta":{"schemaVersion":9,"buildId":"2026-12-22T15:30:31Z"}};
 window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
 </script>
 <script type="application/json" id="sphinx-feedback-config">{"buttons_ratings":{"left_button_rating":"left","right_button_rating":"right"},"channel":"dev","comment_enabled":true,"contract":"page.feedback-config.v2","contributor_enabled":true,"counter":{"count":0,"negative_count":0,"neutral_count":0,"positive_count":0,"score":0},"detailed_enabled":true,"enabled":true,"endpoint":"https://scikit-plots-ai.hf.space/v1/feedback","fallback":"main-bottom","main_selectors":["article[role=\"main\"]","article.bd-article","div.rst-content","[role=\"main\"]","main","div.document","div.body","article"],"page_id":"whats_new/v0.5","page_main":true,"page_revision":"","position":"sidebar","quick_enabled":true,"sidebar_selectors":["aside[role=\"complementary\"]",".bd-sidebar-secondary",".bd-toc",".toc-sidebar",".toc-drawer",".sphinxsidebar"],"site_id":"scikit-plots"}</script>
@@ -51,7 +51,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="stylesheet" type="text/css" href="../_static/plot_directive.css" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
-    <link rel="stylesheet" type="text/css" href="../_static/ai-assistant.css?v=96f520ab" />
+    <link rel="stylesheet" type="text/css" href="../_static/ai-assistant.css?v=4bb6a83c" />
     <link rel="stylesheet" type="text/css" href="../_static/jupyter-sphinx.css" />
     <link rel="stylesheet" type="text/css" href="../_static/thebelab.css" />
     <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Vibur" />
@@ -64,7 +64,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <link rel="stylesheet" type="text/css" href="../_static/sk-collection.css?v=3e0ab7e0" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-feedback.css?v=dcc47835" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/colors.css?v=68bd592b" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/custom.css?v=256bf3c9" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/custom.css?v=a7a4c9cc" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/principles-ticker.css" />
   
   <!-- So that users can add custom icons -->
@@ -80,7 +80,7 @@ window.AI_ASSISTANT_ENDPOINT_DEFAULT = "default";
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=eaa0aa5c"></script>
     <script defer="defer" src="../_static/ai-assistant-isolation-host.js?v=2c722d0e"></script>
-    <script defer="defer" src="../_static/ai-assistant.js?v=d3e07a81"></script>
+    <script defer="defer" src="../_static/ai-assistant.js?v=64dd200c"></script>
     <script src="../_static/thebelab-helper.js"></script>
     <script src="../_static/jupyterlite_sphinx.js?v=96e329c5"></script>
     <script>let toggleHintShow = 'Click to show';</script>
@@ -713,8 +713,8 @@ future; or a feature will be removed in the future.</p></li>
 </ul>
 <section id="version-0-5">
 <span id="release-notes-0-5"></span><h1>Version 0.5<a class="headerlink" href="#version-0-5" title="Link to this heading">#</a></h1>
-<section id="version-0-5-dev0-git-20261222-e66d794">
-<span id="changes-0-5-dev0-git-20261222-e66d794"></span><h2>Version 0.5.dev0+git.20261222.e66d794<a class="headerlink" href="#version-0-5-dev0-git-20261222-e66d794" title="Link to this heading">#</a></h2>
+<section id="version-0-5-dev0-git-20261222-cf1a68f">
+<span id="changes-0-5-dev0-git-20261222-cf1a68f"></span><h2>Version 0.5.dev0+git.20261222.cf1a68f<a class="headerlink" href="#version-0-5-dev0-git-20261222-cf1a68f" title="Link to this heading">#</a></h2>
 <p><strong>December 2026</strong></p>
 <section id="array-api-support">
 <h3>Array API support<a class="headerlink" href="#array-api-support" title="Link to this heading">#</a></h3>
@@ -873,6 +873,13 @@ as written: it raised <code class="docutils literal notranslate"><span class="pr
 hybrid search, which needs embeddings the example’s build does not make.
 It now asks for <code class="docutils literal notranslate"><span class="pre">match_mode=&quot;keyword&quot;</span></code> and says how to enable hybrid
 search (<code class="docutils literal notranslate"><span class="pre">BuilderConfig(embed=True)</span></code>). <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/921">#921</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  The API reference has no dead entries left: the 47 astrostatistics and
+Tweedie names of <a class="reference internal" href="../apis/scikitplot.stats.html#module-scikitplot.stats" title="scikitplot.stats"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.stats</span></code></a> are documented under their public
+names, so the index links them, and the type aliases <code class="docutils literal notranslate"><span class="pre">MetadataDict</span></code>,
+<code class="docutils literal notranslate"><span class="pre">BowVector</span></code> and <code class="docutils literal notranslate"><span class="pre">EmbeddingVector</span></code> of <a class="reference internal" href="../apis/scikitplot.corpus.html#module-scikitplot.corpus" title="scikitplot.corpus"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.corpus</span></code></a> have
+their pages back. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1301">#1301</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <strong>Collapse Sidebar</strong> gives its room to the page. The entries disappeared, but
+an empty column of full size stayed. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1315">#1315</a></p></li>
 <li><p>New gallery sections for the notebook magics (<code class="docutils literal notranslate"><span class="pre">galleries/examples/ipymagic</span></code>:
 commands, a <code class="docutils literal notranslate"><span class="pre">cleanprompt</span></code> cell, the MCP server, the profiler) and for the
 environment builder (<code class="docutils literal notranslate"><span class="pre">galleries/examples/env</span></code>: plan, build and remove,
@@ -1421,6 +1428,26 @@ reason: a name that does not exist. <a class="reference external" href="https://
 The proxy’s <code class="docutils literal notranslate"><span class="pre">DEFAULT_MODEL</span></code> overrode that order, so readers got the slowest
 provider although a faster one came first. It is now the default only of
 sites without an order of their own. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1298">#1298</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: Enter that confirms a word of a Japanese, Chinese or Korean
+input method no longer sends the unfinished question. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1306">#1306</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: a question over 4,000 characters is no longer cut. The panel
+shows the length, sends nothing, keeps the text, and attaches it as a text
+file with one press. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1307">#1307</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: closing or minimizing the panel and opening it again at once no
+longer removes both the panel and its button from the page. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1309">#1309</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: a question that is being written is still there after a reload
+and on the next page of the same tab, as the conversation is. A text that
+holds a key is not kept. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1310">#1310</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: after a reload every answer keeps its own question. <strong>Retry</strong>,
+<strong>Share</strong>, ratings and bookmarks used the last question of the conversation.
+One rated answer no longer hides the ratings of all others. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1319">#1319</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: the change of a generated file can be saved as a <strong>diff</strong> (for
+<code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">apply</span></code>, <code class="docutils literal notranslate"><span class="pre">patch</span></code> and editors) or as a <strong>commit</strong> (for <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">am</span></code>).
+Both start from the file you attached, keep its line ends, and hold every
+change since then, so they apply after a second answer too. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1323">#1323</a></p></li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  AI assistant: messages such as “Copied” or “could not be sent” are visible
+while the panel is open, and screen readers announce them. They were behind
+the panel. Long messages stay long enough to be read. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1325">#1325</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  The HF Spaces proxy’s dataset tool and its guides now live in one
 <code class="docutils literal notranslate"><span class="pre">dataset</span></code> folder. Run the tool from the Space root as
 <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">_dataset.deduplicate</span></code> (it was <code class="docutils literal notranslate"><span class="pre">deduplicate_dataset.py</span></code>; the
@@ -3440,6 +3467,9 @@ styles its subclasses.</p></li>
 instead of returning an empty image, and checks <code class="docutils literal notranslate"><span class="pre">one_dim_orientation</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1115">#1115</a></p></li>
 </ul>
 </li>
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  Without the optional package <code class="docutils literal notranslate"><span class="pre">aggdraw</span></code>, <a class="reference internal" href="../apis/scikitplot.visualkeras.html#module-scikitplot.visualkeras" title="scikitplot.visualkeras"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code></a> now
+says “No module named ‘aggdraw’”. Before, its first use ended in a
+<code class="docutils literal notranslate"><span class="pre">RecursionError</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1302">#1302</a></p></li>
 <li><p><span class="raw-html"><span class="badge text-bg-warning">API Change</span></span>  <code class="docutils literal notranslate"><span class="pre">scikitplot.visualkeras</span></code> follows upstream visualkeras 0.3.0:</p>
 <ul>
 <li><p>The views return a <code class="docutils literal notranslate"><span class="pre">PIL.Image.Image</span></code> and save with <code class="docutils literal notranslate"><span class="pre">to_file</span></code>; the
@@ -3473,6 +3503,10 @@ before in the last bits (a different summation order). <a class="reference exter
 <section id="libs-sphinx-ext">
 <h3>libs/sphinx-ext<a class="headerlink" href="#libs-sphinx-ext" title="Link to this heading">#</a></h3>
 <ul class="simple">
+<li><p><span class="raw-html"><span class="badge text-bg-danger">Fix</span></span>  <code class="docutils literal notranslate"><span class="pre">scikit-plots-sphinx-ext</span></code> now works with, and declares, Sphinx 5.0 and
+later. The video directives of <code class="docutils literal notranslate"><span class="pre">_sphinxcontrib_youtube</span></code> needed Sphinx 6.1,
+although an older version was allowed. The extensions are tested with
+Sphinx 5.0, 7.4, 8.2 and, every week, the newest release. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1312">#1312</a></p></li>
 <li><p>The <code class="docutils literal notranslate"><span class="pre">proxy</span></code> extra of <code class="docutils literal notranslate"><span class="pre">scikit-plots-sphinx-ext</span></code> no longer installs
 <code class="docutils literal notranslate"><span class="pre">cryptography</span></code> or <code class="docutils literal notranslate"><span class="pre">tomli</span></code>: only the HF Spaces proxy’s release tooling used
 them, and that tooling no longer ships in the distribution. Install
@@ -3501,6 +3535,9 @@ copied, and a rebuild unlinks them without touching the originals. <a class="ref
 maintenance contract use), and <code class="docutils literal notranslate"><span class="pre">tools/circle/.circleci/_backup/config.yml</span></code>
 (CircleCI reads the repository’s <code class="docutils literal notranslate"><span class="pre">.circleci/</span></code>). Nothing referenced them; the
 <code class="docutils literal notranslate"><span class="pre">tools/cython</span></code> changelog section went with the folder. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1249">#1249</a></p></li>
+<li><p>“CI Prune Workflow Runs” keeps one successful test run for each of the 60
+newest merged pull requests. Deleting a run deletes its checks, and the
+OpenSSF Scorecard then counts the pull request as merged without tests. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1305">#1305</a></p></li>
 </ul>
 </section>
 <section id="tools-ci">
@@ -3542,6 +3579,21 @@ analysed, and Codecov still receives only complete, successful runs. <a class="r
 workflow, its two helper scripts, and the extension tests that pinned that
 workflow’s text. Each site repository (learn, sphinx-ai-learn-template)
 owns and tests its own publication workflow. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1275">#1275</a></p></li>
+<li><p>One file, <code class="docutils literal notranslate"><span class="pre">.github/ci/run_policy.json</span></code>, decides which CI runs are stopped
+when they are overtaken: every check stops at once when a pull request gets
+a new commit, is merged or is closed; coverage runs always finish. The
+maintenance tests share three jobs instead of 24. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1304">#1304</a></p></li>
+<li><p>The workflow that deletes old workflow runs can now also stop the ones that
+wait or work: the old ones or all, with lists of pull requests, branches,
+commits and runs to keep or to touch only. Each part works alone or together
+with the other. The same command works from your own computer:
+<code class="docutils literal notranslate"><span class="pre">tools/maint_tools/stop_workflow_runs.py</span></code>. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1314">#1314</a></p></li>
+<li><p>A pull request that removes a file under <code class="docutils literal notranslate"><span class="pre">.github/</span></code>, or more than 50 files,
+has to name them in its description on lines <code class="docutils literal notranslate"><span class="pre">Removes:</span> <span class="pre">&lt;path&gt;</span></code>; the check
+that compares the description with the change refuses it otherwise. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1321">#1321</a></p></li>
+<li><p>A second workflow stops the checks of pull requests, of <code class="docutils literal notranslate"><span class="pre">main</span></code> and chosen
+Codecov tests at once, also while every CI runner is busy: it needs no
+runner itself. <a class="reference external" href="https://github.com/scikit-plots/scikit-plots/pull/1324">#1324</a></p></li>
 </ul>
 </section>
 <section id="tools-citation">
@@ -3731,7 +3783,7 @@ the project since version 0.4, including:</p>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-5-dev0-git-20261222-e66d794">Version 0.5.dev0+git.20261222.e66d794</a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-5-dev0-git-20261222-cf1a68f">Version 0.5.dev0+git.20261222.cf1a68f</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#array-api-support">Array API support</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#build-and-packaging">Build and packaging</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#compatibility-and-dependencies">Compatibility and dependencies</a></li>
@@ -3841,7 +3893,7 @@ the project since version 0.4, including:</p>
 
   <p class="copyright">
     
-      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261222.e66d794 2026-12-22T10:34Z.
+      © Copyright 2024 - 2026 scikit-plots developers (BSD-3 Clause License) 0.5.dev0+git.20261222.cf1a68f 2026-12-22T15:16Z.
       <br/>
     
   </p>

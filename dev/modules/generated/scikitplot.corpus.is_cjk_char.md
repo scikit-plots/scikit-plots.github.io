@@ -1,6 +1,6 @@
 # is\_cjk\_char
 
-scikitplot.corpus.is\_cjk\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1353)
+scikitplot.corpus.is\_cjk\_char(*ch*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1353)
 :   Return `True` if *ch* is a CJK / Japanese / Korean character.
 
     Parameters:

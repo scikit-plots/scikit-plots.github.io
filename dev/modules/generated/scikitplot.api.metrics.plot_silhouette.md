@@ -1,6 +1,6 @@
 # plot\_silhouette
 
-scikitplot.api.metrics.plot\_silhouette(*X*, *cluster\_labels*, *\**, *metric='euclidean'*, *title='Silhouette Analysis'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *cmap=None*, *digits=4*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/api/metrics/_clustering/_silhouette.py#L40)
+scikitplot.api.metrics.plot\_silhouette(*X*, *cluster\_labels*, *\**, *metric='euclidean'*, *title='Silhouette Analysis'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *cmap=None*, *digits=4*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/api/metrics/_clustering/_silhouette.py#L40)
 :   Plots silhouette analysis of clusters provided.
 
     Silhouette analysis is a method of interpreting and validating the consistency

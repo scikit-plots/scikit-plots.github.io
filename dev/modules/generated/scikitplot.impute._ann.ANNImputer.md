@@ -1,6 +1,6 @@
 # ANNImputer
 
-class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='annoy'*, *index\_access='external'*, *index\_store\_path=None*, *on\_disk\_build=False*, *n\_trees=-1*, *search\_k=-1*, *n\_neighbors=5*, *weights='uniform'*, *metric='angular'*, *initial\_strategy='mean'*, *fill\_value=None*, *copy=True*, *add\_indicator=False*, *keep\_empty\_features=False*, *n\_jobs=None*, *random\_state=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/impute/_ann.py#L114)
+class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='annoy'*, *index\_access='external'*, *index\_store\_path=None*, *on\_disk\_build=False*, *n\_trees=-1*, *search\_k=-1*, *n\_neighbors=5*, *weights='uniform'*, *metric='angular'*, *initial\_strategy='mean'*, *fill\_value=None*, *copy=True*, *add\_indicator=False*, *keep\_empty\_features=False*, *n\_jobs=None*, *random\_state=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/impute/_ann.py#L114)
 :   Approximate K-nearest-neighbours (KNN) imputer with pluggable ANN backends.
 
     [`ANNImputer`](#scikitplot.impute._ann.ANNImputer "scikitplot.impute._ann.ANNImputer") performs vector-based imputation by querying an
@@ -346,7 +346,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
 
     ```
 
-    delete\_external\_index()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/impute/_privacy.py#L318)
+    delete\_external\_index()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/impute/_privacy.py#L318)
     :   Delete the external index file referenced by `index_path_`.
 
         This helper removes the file on disk if `index_path_` is
@@ -358,7 +358,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         Any [`OSError`](https://docs.python.org/3/builtins/exceptions.html#OSError "(in Python v3.15)") raised by [`os.remove`](https://docs.python.org/3/library/os.html#os.remove "(in Python v3.15)") will propagate
         to the caller.
 
-    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/impute/_ann.py#L1065)
+    fit(*X*, *y=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/impute/_ann.py#L1065)
     :   Fit the imputer on X and build the underlying ANN index.
 
         This step:
@@ -368,7 +368,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         * builds the backend-specific ANN index, and
         * fits the missing-value indicator (if enabled).
 
-    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L913)
+    fit\_transform(*X*, *y=None*, *\*\*fit\_params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L913)
     :   Fit to data, then transform it.
 
         Fits transformer to `X` and `y` with optional parameters `fit_params`
@@ -389,10 +389,10 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         :   **X\_new**ndarray array of shape (n\_samples, n\_features\_new)
             :   Transformed array.
 
-    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/impute/_ann.py#L1701)
+    get\_feature\_names\_out(*input\_features=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/impute/_ann.py#L1701)
     :   Return output feature names, including indicator features if used.
 
-    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
+    get\_metadata\_routing()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_metadata_requests.py#L1916)
     :   Get metadata routing of this object.
 
         Please check [User Guide](../../user_guide/metadata_routing.html#metadata-routing) on how the routing
@@ -403,7 +403,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
             :   A [`MetadataRequest`](https://scikit-learn.org/dev/modules/generated/sklearn.utils.metadata_routing.MetadataRequest.html#sklearn.utils.metadata_routing.MetadataRequest "(in scikit-learn v1.11)") encapsulating
                 routing information.
 
-    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L248)
+    get\_params(*deep=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L248)
     :   Get parameters for this estimator.
 
         Parameters:
@@ -415,7 +415,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         :   **params**dict
             :   Parameter names mapped to their values.
 
-    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/utils/_set_output.py#L394)
+    set\_output(*\**, *transform=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/utils/_set_output.py#L394)
     :   Set output container.
 
         Refer to the [user guide](https://scikit-learn.org/dev/modules/df_output_transform.html#df-output-transform "(in scikit-learn v1.11)") for more details
@@ -437,7 +437,7 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         :   **self**estimator instance
             :   Estimator instance.
 
-    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/../sklearn/base.py#L400)
+    set\_params(*\*\*params*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/../sklearn/base.py#L400)
     :   Set the parameters of this estimator.
 
         The method works on simple estimators as well as on nested objects
@@ -460,5 +460,5 @@ class scikitplot.impute.\_ann.ANNImputer(*\**, *missing\_values=nan*, *backend='
         For other values, [`AttributeError`](https://docs.python.org/3/builtins/exceptions.html#AttributeError "(in Python v3.15)") is raised by
         `OutsourcedIndexMixin._get_index`.
 
-    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/impute/_ann.py#L1630)
+    transform(*X*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/impute/_ann.py#L1630)
     :   Impute missing values in X using approximate nearest neighbors.

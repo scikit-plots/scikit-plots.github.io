@@ -1,6 +1,6 @@
 # DefaultFilter
 
-class scikitplot.corpus.DefaultFilter(*min\_words=3*, *min\_chars=10*, *word\_count='script'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L804)
+class scikitplot.corpus.DefaultFilter(*min\_words=3*, *min\_chars=10*, *word\_count='script'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L804)
 :   Standard noise filter ported and improved from remarx’s `include_sentence`.
 
     Rejects a document when **any** of the following is true:
@@ -54,7 +54,7 @@ class scikitplot.corpus.DefaultFilter(*min\_words=3*, *min\_chars=10*, *word\_co
 
     ```
 
-    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_base.py#L905)
+    include(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_base.py#L905)
     :   Return `True` if `doc` passes all noise checks.
 
         Parameters:

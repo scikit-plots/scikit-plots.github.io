@@ -1,6 +1,6 @@
 # is\_valid\_key
 
-scikitplot.cython.is\_valid\_key(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L114)
+scikitplot.cython.is\_valid\_key(*key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L114)
 :   Return True if `key` is a valid cache key.
 
     Parameters:

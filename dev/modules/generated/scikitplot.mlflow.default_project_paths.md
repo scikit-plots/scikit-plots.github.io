@@ -1,6 +1,6 @@
 # default\_project\_paths
 
-scikitplot.mlflow.default\_project\_paths(*\**, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_workflow.py#L110)
+scikitplot.mlflow.default\_project\_paths(*\**, *project\_root=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_workflow.py#L110)
 :   Compute standard config file paths for a project.
 
     Returns:

@@ -1,6 +1,6 @@
 # IpyMagicError
 
-exception scikitplot.\_ipymagic.IpyMagicError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L36)
+exception scikitplot.\_ipymagic.IpyMagicError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_errors.py#L36)
 :   Base class of every error raised by [`scikitplot._ipymagic`](../../apis/scikitplot._ipymagic.html#module-scikitplot._ipymagic "scikitplot._ipymagic").
 
     Parameters:

@@ -1,6 +1,6 @@
 # GraphRetriever
 
-class scikitplot.corpus.GraphRetriever(*graph*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L205)
+class scikitplot.corpus.GraphRetriever(*graph*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L205)
 :   Relationship-traversal evidence path.
 
     **Notes**
@@ -14,10 +14,10 @@ class scikitplot.corpus.GraphRetriever(*graph*)[[source]](https://github.com/sci
     Parameters:
     :   **graph** (*Any*)
 
-    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'graph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrieval.py#L)
+    leg: [LegKind](scikitplot.corpus.LegKind.html#scikitplot.corpus.LegKind "scikitplot.corpus._retrieval.LegKind") = 'graph'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrieval.py#L)
     :   Which evidence path this retriever represents.
 
-    retrieve(*query*, *config*, *\**, *graph\_query=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_retrievers.py#L222)
+    retrieve(*query*, *config*, *\**, *graph\_query=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_retrievers.py#L222)
     :   Traverse the graph from the supplied seeds.
 
         Parameters:

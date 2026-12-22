@@ -1,6 +1,6 @@
 # KissBitGenerator
 
-class scikitplot.random.KissBitGenerator(*seed: Optional[Union[int*, *KissSeedSequence]]=None*, *int bit\_width: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/random/__init__.py#L)
+class scikitplot.random.KissBitGenerator(*seed: Optional[Union[int*, *KissSeedSequence]]=None*, *int bit\_width: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") = None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/random/__init__.py#L)
 :   NumPy-compatible BitGenerator using KISS algorithm with complete serialization.
 
     Parameters:

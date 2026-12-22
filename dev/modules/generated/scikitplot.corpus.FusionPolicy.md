@@ -1,6 +1,6 @@
 # FusionPolicy
 
-class scikitplot.corpus.FusionPolicy(*k=60*, *weights=()*, *default\_weight=1.0*, *top\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L160)
+class scikitplot.corpus.FusionPolicy(*k=60*, *weights=()*, *default\_weight=1.0*, *top\_k=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L160)
 :   Weighted reciprocal rank fusion with one tie-break and returned contributions.
 
     Parameters:
@@ -44,7 +44,7 @@ class scikitplot.corpus.FusionPolicy(*k=60*, *weights=()*, *default\_weight=1.0*
 
     default\_weight: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") = 1.0
 
-    classmethod from\_alpha(*alpha*, *\**, *k=60*, *top\_k=None*, *lexical='lexical'*, *dense='dense'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L230)
+    classmethod from\_alpha(*alpha*, *\**, *k=60*, *top\_k=None*, *lexical='lexical'*, *dense='dense'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L230)
     :   Return the two-leg policy that `alpha` is shorthand for.
 
         Parameters:
@@ -82,7 +82,7 @@ class scikitplot.corpus.FusionPolicy(*k=60*, *weights=()*, *default\_weight=1.0*
         Return type:
         :   [*FusionPolicy*](#scikitplot.corpus.FusionPolicy "scikitplot.corpus._fusion.FusionPolicy")
 
-    fuse(*legs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L281)
+    fuse(*legs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L281)
     :   Fuse ranked legs into one ranking.
 
         Parameters:
@@ -111,7 +111,7 @@ class scikitplot.corpus.FusionPolicy(*k=60*, *weights=()*, *default\_weight=1.0*
 
     top\_k: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    weight(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_fusion.py#L277)
+    weight(*leg*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_fusion.py#L277)
     :   Return the weight of the leg named `leg`.
 
         Parameters:

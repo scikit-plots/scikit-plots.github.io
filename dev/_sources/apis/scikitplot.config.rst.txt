@@ -1,12 +1,13 @@
 :html_theme.sidebar_secondary.remove:
 
+
+
 .. _config_ref:
 
 scikitplot.config
 =================
 
 .. automodule:: scikitplot.config
-
 .. _config_ref-research-and-citation-resources:
 
 Research and Citation Resources
@@ -22,7 +23,6 @@ Cite your source automatically (e.g., .bib, .cff, APA, MLA, IEEE, AMA, Chicago, 
   __bibtex__  
   __citation__  
   citation
-
 .. _config_ref-global-configuration:
 
 Global Configuration

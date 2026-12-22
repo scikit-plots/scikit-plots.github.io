@@ -1,0 +1,12 @@
+﻿biweight\_location
+==================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: biweight_location
+
+.. minigallery:: scikitplot.stats.biweight_location
+   :add-heading: Gallery examples
+   :heading-level: -

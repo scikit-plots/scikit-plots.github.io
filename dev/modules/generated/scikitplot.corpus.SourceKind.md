@@ -1,6 +1,6 @@
 # SourceKind
 
-class scikitplot.corpus.SourceKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_sources/_source.py#L90)
+class scikitplot.corpus.SourceKind(*\*values*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_sources/_source.py#L90)
 :   Discriminant for the kind of source an entry represents.
 
     Attributes:
@@ -17,13 +17,13 @@ class scikitplot.corpus.SourceKind(*\*values*)[[source]](https://github.com/scik
         **MANIFEST**
         :   A text file containing one URL or file path per line.
 
-    DIRECTORY = 'directory'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_sources/_source.py#L)
+    DIRECTORY = 'directory'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_sources/_source.py#L)
 
-    FILE = 'file'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_sources/_source.py#L)
+    FILE = 'file'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_sources/_source.py#L)
 
-    MANIFEST = 'manifest'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_sources/_source.py#L)
+    MANIFEST = 'manifest'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_sources/_source.py#L)
 
-    URL = 'url'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_sources/_source.py#L)
+    URL = 'url'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_sources/_source.py#L)
 
     capitalize(*/*)
     :   Return a capitalized version of the string.

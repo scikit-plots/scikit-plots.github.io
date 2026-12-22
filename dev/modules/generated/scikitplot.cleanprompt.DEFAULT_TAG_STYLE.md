@@ -1,6 +1,6 @@
 # DEFAULT\_TAG\_STYLE
 
-scikitplot.cleanprompt.DEFAULT\_TAG\_STYLE = TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_policy.py#L)
+scikitplot.cleanprompt.DEFAULT\_TAG\_STYLE = TagStyle(prefix='[', suffix=']', separator='-', uppercase\_kind=True, style='placeholder', surrogates=None)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_policy.py#L)
 :   The placeholder grammar.
 
     Parameters:

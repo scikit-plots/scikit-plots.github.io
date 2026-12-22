@@ -1,6 +1,6 @@
 # server\_capabilities
 
-scikitplot.mcp.server\_capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mcp/_capabilities.py#L170)
+scikitplot.mcp.server\_capabilities()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mcp/_capabilities.py#L170)
 :   Return the **static / potential** tool/resource inventory, without importing
     the MCP SDK — safe on any interpreter, including the Legacy Retrieval tier.
 

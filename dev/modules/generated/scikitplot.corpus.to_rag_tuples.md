@@ -1,6 +1,6 @@
 # to\_rag\_tuples
 
-scikitplot.corpus.to\_rag\_tuples(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L444)
+scikitplot.corpus.to\_rag\_tuples(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L444)
 :   Convert documents to `(text, metadata, embedding)` tuples.
 
     Parameters:

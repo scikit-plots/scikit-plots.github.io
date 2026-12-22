@@ -1,6 +1,6 @@
 # load\_package\_example\_metadata
 
-scikitplot.cython.load\_package\_example\_metadata(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L953)
+scikitplot.cython.load\_package\_example\_metadata(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L953)
 :   Load package example metadata from `package.meta.json`.
 
     Parameters:

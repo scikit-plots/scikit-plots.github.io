@@ -1,6 +1,6 @@
 # get\_include
 
-scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cexternals/_f2py/__init__.py#L33)
+scikitplot.cexternals.\_f2py.get\_include()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cexternals/_f2py/__init__.py#L33)
 :   Return the directory that contains the `fortranobject.c` and `.h` files.
 
     > **Note**

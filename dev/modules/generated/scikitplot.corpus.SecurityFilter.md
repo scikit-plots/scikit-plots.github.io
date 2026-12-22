@@ -1,6 +1,6 @@
 # SecurityFilter
 
-class scikitplot.corpus.SecurityFilter(*expression*, *label='security'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L812)
+class scikitplot.corpus.SecurityFilter(*expression*, *label='security'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L812)
 :   A scope bound to an index and AND-ed with every query’s own filter.
 
     Parameters:
@@ -37,7 +37,7 @@ class scikitplot.corpus.SecurityFilter(*expression*, *label='security'*)[[source
 
     ```
 
-    combine(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L887)
+    combine(*expression*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L887)
     :   Return the security expression AND-ed with `expression`.
 
         Parameters:
@@ -65,6 +65,6 @@ class scikitplot.corpus.SecurityFilter(*expression*, *label='security'*)[[source
         Type:
         :   The scope’s identity
 
-    expression: [Filter](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L812)
+    expression: [Filter](scikitplot.corpus.Filter.html#scikitplot.corpus.Filter "scikitplot.corpus._filters.Filter")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L812)
 
     label: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'security'

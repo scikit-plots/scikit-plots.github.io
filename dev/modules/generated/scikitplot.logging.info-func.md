@@ -1,6 +1,6 @@
 # info
 
-scikitplot.logging.info(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/logging/_logging.py#L1598)
+scikitplot.logging.info(*msg*, *\*args*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/logging/_logging.py#L1598)
 :   Log a message at the INFO log level.
 
     Parameters:

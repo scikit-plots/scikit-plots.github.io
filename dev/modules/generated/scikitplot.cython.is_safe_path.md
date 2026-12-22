@@ -1,6 +1,6 @@
 # is\_safe\_path
 
-scikitplot.cython.is\_safe\_path(*path*, *\**, *allow\_absolute=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_security.py#L384)
+scikitplot.cython.is\_safe\_path(*path*, *\**, *allow\_absolute=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_security.py#L384)
 :   Return `True` when a filesystem path does not contain traversal sequences.
 
     Parameters:

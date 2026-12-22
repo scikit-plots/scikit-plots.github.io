@@ -1,6 +1,6 @@
 # api\_stability
 
-scikitplot.cython.api\_stability(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_api.py#L183)
+scikitplot.cython.api\_stability(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_api.py#L183)
 :   Return the [`Stability`](scikitplot.cython.Stability.html#scikitplot.cython.Stability "scikitplot.cython.Stability") tier of a public API symbol.
 
     Parameters:

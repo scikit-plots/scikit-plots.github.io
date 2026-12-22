@@ -1,6 +1,6 @@
 # luhn\_ok
 
-scikitplot.cleanprompt.luhn\_ok(*digits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_patterns.py#L148)
+scikitplot.cleanprompt.luhn\_ok(*digits*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_patterns.py#L148)
 :   Return whether `digits` satisfies the Luhn checksum.
 
     Parameters:

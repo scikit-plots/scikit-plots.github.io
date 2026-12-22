@@ -1,6 +1,6 @@
 # CorpusDocument
 
-class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *modality=<factory>*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *metadata=<factory>*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *raw\_text=None*, *normalized\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *modality=<factory>*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *metadata=<factory>*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *raw\_text=None*, *normalized\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
 :   Canonical representation of a single text chunk in a processed corpus.
 
     A `CorpusDocument` is the unit of data that flows between every stage of
@@ -289,10 +289,10 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     char\_start: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Character offset of chunk start in source, or `None`.
 
-    chunk\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    chunk\_index: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   Zero-based position of this chunk within the source document.
 
-    chunking\_strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    chunking\_strategy: [ChunkingStrategy](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy "scikitplot.corpus._schema.ChunkingStrategy") = 'none'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   [`ChunkingStrategy.NONE`](scikitplot.corpus.ChunkingStrategy.html#scikitplot.corpus.ChunkingStrategy.NONE "scikitplot.corpus.ChunkingStrategy.NONE").
 
         Set explicitly by chunkers when they produce sub-chunks from a raw document.
@@ -327,7 +327,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     content\_hash: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   SHA-256 hex digest (64 chars) of canonical content. Dedup key.
 
-    classmethod create(*input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *metadata=None*, *doc\_id=None*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *normalized\_text=None*, *raw\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *modality=None*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2061)
+    classmethod create(*input\_path*, *chunk\_index*, *text*, *section\_type=SectionType.TEXT*, *chunking\_strategy=ChunkingStrategy.NONE*, *language=None*, *char\_start=None*, *char\_end=None*, *embedding=None*, *metadata=None*, *doc\_id=None*, *source\_type=SourceType.UNKNOWN*, *source\_title=None*, *source\_author=None*, *source\_date=None*, *collection\_id=None*, *url=None*, *doi=None*, *isbn=None*, *page\_number=None*, *paragraph\_index=None*, *line\_number=None*, *parent\_doc\_id=None*, *embedding\_manifest\_id=None*, *act=None*, *scene\_number=None*, *timecode\_start=None*, *timecode\_end=None*, *confidence=None*, *ocr\_engine=None*, *bbox=None*, *normalized\_text=None*, *raw\_text=None*, *tokens=None*, *lemmas=None*, *stems=None*, *keywords=None*, *modality=None*, *raw\_bytes=None*, *raw\_tensor=None*, *raw\_shape=None*, *raw\_dtype=None*, *frame\_index=None*, *content\_hash=None*, *script=None*, *script\_direction=None*, *grapheme\_count=None*, *codepoint\_count=None*, *is\_mixed\_script=None*, *script\_spans=None*, *chunking\_unit=None*, *semanteme\_count=None*, *morphemes=None*, *determinative\_groups=None*, *script\_model\_version=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2061)
     :   Validate factory constructor for [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument").
 
         Preferred over direct dataclass instantiation because it
@@ -547,7 +547,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
         Type:
         :   For Egyptian hieroglyphic chunks
 
-    doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    doc\_id: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   64 hex characters (sha256 scheme) or a UUIDv7.
 
         Type:
@@ -574,7 +574,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
         Type:
         :   Zero-based frame index in a video or multi-frame image. Default
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2675)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2675)
     :   Reconstruct a [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") from a plain dictionary.
 
         Parameters:
@@ -633,7 +633,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
 
         ```
 
-    input\_path: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    input\_path: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   Name of the original source file (not an absolute path).
 
     is\_mixed\_script: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -655,7 +655,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     line\_number: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Zero-based line number within the document.
 
-    static make\_content\_hash(*text=None*, *raw\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2022)
+    static make\_content\_hash(*text=None*, *raw\_bytes=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2022)
     :   Compute the 64-character SHA-256 hex digest used for deduplication.
 
         Parameters:
@@ -687,7 +687,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
         recorded before (checkpoints, exports) do not match and are refused
         with their payloads by [`from_dict`](#scikitplot.corpus.CorpusDocument.from_dict "scikitplot.corpus.CorpusDocument.from_dict").
 
-    classmethod make\_doc\_id(*input\_path*, *chunk\_index*, *text*, *source\_type=SourceType.UNKNOWN*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1922)
+    classmethod make\_doc\_id(*input\_path*, *chunk\_index*, *text*, *source\_type=SourceType.UNKNOWN*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1922)
     :   Compute a deterministic 64-character hex document identifier (v3).
 
         The id is the full SHA-256 hex digest of
@@ -776,10 +776,10 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
 
         ```
 
-    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    metadata: [dict](https://docs.python.org/3/builtins/stdtypes.html#dict "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")][[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   Truly ad-hoc format-specific metadata.
 
-    modality: [Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    modality: [Modality](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality "scikitplot.corpus._schema.Modality")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   [`Modality.TEXT`](scikitplot.corpus.Modality.html#scikitplot.corpus.Modality.TEXT "scikitplot.corpus.Modality.TEXT").
 
         Type:
@@ -878,7 +878,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
         lookalikes. `raw_text` then reflects that garbled output, NOT the
         original script — the problem belongs to the pipeline caller, not here.
 
-    replace(*\*\*changes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2329)
+    replace(*\*\*changes*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2329)
     :   Return a new [`CorpusDocument`](#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") with the specified fields
         replaced.
 
@@ -963,7 +963,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
         Type:
         :   For mixed-script chunks
 
-    section\_type: [SectionType](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType") = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    section\_type: [SectionType](scikitplot.corpus.SectionType.html#scikitplot.corpus.SectionType "scikitplot.corpus._schema.SectionType") = 'text'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Semantic role of this chunk.
 
     semanteme\_count: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -981,13 +981,13 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     source\_title: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Title of the source work.
 
-    source\_type: [SourceType](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L)
+    source\_type: [SourceType](scikitplot.corpus.SourceType.html#scikitplot.corpus.SourceType "scikitplot.corpus._schema.SourceType") = 'unknown'[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L)
     :   Kind of source (BOOK, MOVIE, RESEARCH, WIKI, …).
 
     stems: [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Stemmed token list.
 
-    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1080)
+    text: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1080)
     :   Cleaned, segmented text content.
 
     timecode\_end: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
@@ -996,7 +996,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     timecode\_start: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Start timecode in seconds for subtitle / video / audio sources.
 
-    to\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2386)
+    to\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2386)
     :   Serialise to a plain Python dictionary.
 
         Parameters:
@@ -1035,7 +1035,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
 
         ```
 
-    to\_flat\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2508)
+    to\_flat\_dict(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2508)
     :   Serialise to a flat dictionary with metadata fields promoted to the
         top level.
 
@@ -1074,7 +1074,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
 
         ```
 
-    to\_pandas\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2552)
+    to\_pandas\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2552)
     :   Return a dict formatted for a single row in a `pandas.DataFrame`.
 
         Parameters:
@@ -1105,7 +1105,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
 
         ```
 
-    to\_polars\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2582)
+    to\_polars\_row(*\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2582)
     :   Return a dict formatted for a single row in a `polars.DataFrame`.
 
         Parameters:
@@ -1140,7 +1140,7 @@ class scikitplot.corpus.CorpusDocument(*doc\_id*, *input\_path*, *chunk\_index*,
     url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Source URL for web-fetched documents.
 
-    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L1689)
+    validate()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L1689)
     :   Assert that all invariants hold. Raises on the first violation.
 
         Raises:

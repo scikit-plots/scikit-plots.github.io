@@ -1,6 +1,6 @@
 # MlflowProvider
 
-class scikitplot.mlflow.MlflowProvider(*module*, *version=None*, *client\_factory=None*, *artifact\_downloader=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_custom.py#L31)
+class scikitplot.mlflow.MlflowProvider(*module*, *version=None*, *client\_factory=None*, *artifact\_downloader=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_custom.py#L31)
 :   A customizable provider for MLflow-like libraries.
 
     This class acts as an abstraction layer to support inconsistent MLflow
@@ -31,7 +31,7 @@ class scikitplot.mlflow.MlflowProvider(*module*, *version=None*, *client\_factor
 
     client\_factory: [Callable](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)")], [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")] | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    get\_artifact\_downloader(*client*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_custom.py#L71)
+    get\_artifact\_downloader(*client*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_custom.py#L71)
     :   Resolve the artifact download callable.
 
         Parameters:
@@ -40,7 +40,7 @@ class scikitplot.mlflow.MlflowProvider(*module*, *version=None*, *client\_factor
         Return type:
         :   [*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[…], [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    get\_client(*tracking\_uri*, *registry\_uri=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_custom.py#L58)
+    get\_client(*tracking\_uri*, *registry\_uri=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_custom.py#L58)
     :   Instantiate the MLflow-like client.
 
         Parameters:
@@ -50,6 +50,6 @@ class scikitplot.mlflow.MlflowProvider(*module*, *version=None*, *client\_factor
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    module: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/mlflow/_custom.py#L31)
+    module: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/mlflow/_custom.py#L31)
 
     version: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None

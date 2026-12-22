@@ -1,6 +1,6 @@
 # ArchiveBudgetError
 
-exception scikitplot.corpus.ArchiveBudgetError[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_zip.py#L128)
+exception scikitplot.corpus.ArchiveBudgetError[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_zip.py#L128)
 :   Raised when the members of an archive tree inflate past its extraction budget.
 
     The budget belongs to the top-level archive and is shared by every

@@ -1,6 +1,6 @@
 # filter\_from\_dict
 
-scikitplot.corpus.filter\_from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_filters.py#L665)
+scikitplot.corpus.filter\_from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_filters.py#L665)
 :   Rebuild a filter expression from its JSON form, refusing anything off contract.
 
     Parameters:

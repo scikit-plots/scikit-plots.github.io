@@ -1,6 +1,6 @@
 # dot
 
-scikitplot.nc.dot(*a: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")*, *b: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")*) → [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/nc/_wrappers.py#L193)
+scikitplot.nc.dot(*a: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")*, *b: [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")*) → [numpy.ndarray](https://numpy.org/devdocs/reference/generated/numpy.ndarray.html#numpy.ndarray "(in NumPy v2.7.dev0)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/nc/_wrappers.py#L193)
 :   Dot product of two arrays using the C++ NumCpp backend.
 
     This function behaves similarly to [`numpy.dot`](https://numpy.org/devdocs/reference/generated/numpy.dot.html#numpy.dot "(in NumPy v2.7.dev0)") for 1-D and 2-D

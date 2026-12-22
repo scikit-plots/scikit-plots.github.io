@@ -1,6 +1,6 @@
 # plain
 
-scikitplot.agent.plain(*value*, *\**, *what='value'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_canonical.py#L47)
+scikitplot.agent.plain(*value*, *\**, *what='value'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_canonical.py#L47)
 :   Return `value` as a plain JSON value, or raise.
 
     Parameters:

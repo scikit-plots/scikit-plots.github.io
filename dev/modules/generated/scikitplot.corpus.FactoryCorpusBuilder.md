@@ -1,6 +1,6 @@
 # FactoryCorpusBuilder
 
-class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1456)
+class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1456)
 :   [`CorpusBuilder`](scikitplot.corpus.CorpusBuilder.html#scikitplot.corpus.CorpusBuilder "scikitplot.corpus._corpus_builder.CorpusBuilder") extended with
     pluggable component factories.
 
@@ -51,7 +51,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
 
     ```
 
-    add(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1550)
+    add(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1550)
     :   Add sources to existing corpus — delegates to inner builder.
 
         Parameters:
@@ -61,7 +61,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    build(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1544)
+    build(*input\_path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1544)
     :   Build corpus — delegates to inner builder with factory overrides.
 
         Parameters:
@@ -71,13 +71,13 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1594)
+    close()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1594)
     :   Clean up temporary files.
 
         Return type:
         :   None
 
-    export(*path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1590)
+    export(*path*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1590)
     :   Export documents to file.
 
         Parameters:
@@ -87,7 +87,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    search(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1554)
+    search(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1554)
     :   Search corpus — delegates to inner builder.
 
         Parameters:
@@ -97,31 +97,31 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1578)
+    to\_huggingface()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1578)
     :   Export as HuggingFace Dataset.
 
         Return type:
         :   Any
 
-    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1586)
+    to\_jsonl()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1586)
     :   Export as JSONL lines.
 
         Return type:
         :   Any
 
-    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1558)
+    to\_langchain()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1558)
     :   Export as LangChain documents.
 
         Return type:
         :   Any
 
-    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1562)
+    to\_langchain\_retriever()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1562)
     :   Create LangChain retriever.
 
         Return type:
         :   Any
 
-    to\_langgraph\_state(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1566)
+    to\_langgraph\_state(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1566)
     :   Export as LangGraph state.
 
         Parameters:
@@ -130,7 +130,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    to\_mcp\_resources(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1570)
+    to\_mcp\_resources(*\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1570)
     :   Export as MCP resources.
 
         Parameters:
@@ -139,7 +139,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    to\_mcp\_tool\_result(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1574)
+    to\_mcp\_tool\_result(*query*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1574)
     :   Search and format as MCP tool result.
 
         Parameters:
@@ -149,7 +149,7 @@ class scikitplot.corpus.FactoryCorpusBuilder(*config=None*, *\**, *factories=Non
         Return type:
         :   Any
 
-    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_custom_hooks.py#L1582)
+    to\_rag\_tuples()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_custom_hooks.py#L1582)
     :   Export as RAG tuples.
 
         Return type:

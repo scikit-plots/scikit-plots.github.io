@@ -1,6 +1,6 @@
 # to\_langchain\_documents
 
-scikitplot.corpus.to\_langchain\_documents(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_adapters.py#L165)
+scikitplot.corpus.to\_langchain\_documents(*documents*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_adapters.py#L165)
 :   Convert `CorpusDocument` instances to LangChain `Document`.
 
     Parameters:

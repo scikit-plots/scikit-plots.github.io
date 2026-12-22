@@ -1,6 +1,6 @@
 # CApiCompiler
 
-class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1124)
+class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L1124)
 :   Built-in custom compiler: NumPy C-API projects.
 
     Wraps the Cython+setuptools pipeline with automatic NumPy include
@@ -38,7 +38,7 @@ class scikitplot.cython.CApiCompiler[[source]](https://github.com/scikit-plots/s
 
     ```
 
-    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *extra\_sources=None*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_custom_compiler.py#L1171)
+    \_\_call\_\_(*source*, *\**, *build\_dir*, *module\_name*, *extra\_sources=None*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_custom_compiler.py#L1171)
     :   Compile a Cython+NumPy C-API extension.
 
         Parameters:

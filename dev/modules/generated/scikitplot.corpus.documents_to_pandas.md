@@ -1,6 +1,6 @@
 # documents\_to\_pandas
 
-scikitplot.corpus.documents\_to\_pandas(*docs*, *\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_schema.py#L2842)
+scikitplot.corpus.documents\_to\_pandas(*docs*, *\**, *include\_embedding=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_schema.py#L2842)
 :   Convert a list of [`CorpusDocument`](scikitplot.corpus.CorpusDocument.html#scikitplot.corpus.CorpusDocument "scikitplot.corpus.CorpusDocument") instances to a
     `pandas.DataFrame`.
 

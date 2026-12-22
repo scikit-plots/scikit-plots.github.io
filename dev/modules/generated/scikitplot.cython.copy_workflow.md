@@ -1,6 +1,6 @@
 # copy\_workflow
 
-scikitplot.cython.copy\_workflow(*name*, *\**, *dest\_dir*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L864)
+scikitplot.cython.copy\_workflow(*name*, *\**, *dest\_dir*, *overwrite=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L864)
 :   Copy a workflow template folder to a destination directory.
 
     Parameters:

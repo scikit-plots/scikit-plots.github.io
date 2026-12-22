@@ -1,6 +1,6 @@
 # default\_capability\_registry
 
-scikitplot.corpus.default\_capability\_registry(*\**, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L884)
+scikitplot.corpus.default\_capability\_registry(*\**, *copy=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L884)
 :   Return the built-in component readiness registry.
 
     `copy=True` (default) prevents one caller’s registrations from mutating

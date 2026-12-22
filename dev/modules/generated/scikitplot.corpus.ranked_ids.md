@@ -1,6 +1,6 @@
 # ranked\_ids
 
-scikitplot.corpus.ranked\_ids(*results*, *\**, *id\_getter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_metrics/_inputs.py#L630)
+scikitplot.corpus.ranked\_ids(*results*, *\**, *id\_getter=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_metrics/_inputs.py#L630)
 :   Return the identifiers of retrieval results, in rank order.
 
     Parameters:

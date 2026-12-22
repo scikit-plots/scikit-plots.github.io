@@ -1,6 +1,6 @@
 # require\_count
 
-scikitplot.rank\_bm25.require\_count(*value*, *\**, *maximum=None*, *name='count'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/rank_bm25/_validation.py#L132)
+scikitplot.rank\_bm25.require\_count(*value*, *\**, *maximum=None*, *name='count'*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/rank_bm25/_validation.py#L132)
 :   Return `value` as a non-negative count within its declared maximum.
 
     Parameters:

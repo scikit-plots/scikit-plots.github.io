@@ -1,6 +1,6 @@
 # CustomTokenizerRegistry
 
-class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L642)
+class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L642)
 :   Thread-safe module-level registry for named custom components.
 
     Each registry holds a `dict[str, Protocol]` accessible via module-level
@@ -27,7 +27,7 @@ class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github
     within a `get` callback without deadlocking. This is safe on CPython,
     PyPy, and GraalPy.
 
-    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L714)
+    get(*name*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L714)
     :   Retrieve the component registered under *name*.
 
         Parameters:
@@ -48,7 +48,7 @@ class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github
         Return type:
         :   [*Any*](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")
 
-    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L741)
+    names()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L741)
     :   Return all registered names.
 
         Returns:
@@ -58,7 +58,7 @@ class scikitplot.corpus.CustomTokenizerRegistry(*kind*)[[source]](https://github
         Return type:
         :   [list](https://docs.python.org/3/builtins/stdtypes.html#list "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")]
 
-    register(*name*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L673)
+    register(*name*, *instance*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L673)
     :   Register *instance* under *name*.
 
         Parameters:

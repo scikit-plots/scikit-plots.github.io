@@ -1,6 +1,6 @@
 # ParentChildChunkerConfig
 
-class scikitplot.corpus.ParentChildChunkerConfig(*parent\_size=2000*, *child\_size=400*, *child\_overlap=0*, *separators=('\n\n', '\n', '. ', ' ', '')*, *emit\_parents=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_recursive.py#L491)
+class scikitplot.corpus.ParentChildChunkerConfig(*parent\_size=2000*, *child\_size=400*, *child\_overlap=0*, *separators=('\n\n', '\n', '. ', ' ', '')*, *emit\_parents=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_recursive.py#L491)
 :   Configuration for [`ParentChildChunker`](scikitplot.corpus.ParentChildChunker.html#scikitplot.corpus.ParentChildChunker "scikitplot.corpus.ParentChildChunker").
 
     Parameters:

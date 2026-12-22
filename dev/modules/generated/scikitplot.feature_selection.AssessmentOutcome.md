@@ -1,6 +1,6 @@
 # AssessmentOutcome
 
-class scikitplot.feature\_selection.AssessmentOutcome(*state*, *reasons=()*, *evidence=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L109)
+class scikitplot.feature\_selection.AssessmentOutcome(*state*, *reasons=()*, *evidence=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L109)
 :   What a provider returns: a state, reason codes and evidence.
 
     Parameters:
@@ -22,4 +22,4 @@ class scikitplot.feature\_selection.AssessmentOutcome(*state*, *reasons=()*, *ev
 
     reasons: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), ...] = ()
 
-    state: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_assessments.py#L109)
+    state: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_assessments.py#L109)

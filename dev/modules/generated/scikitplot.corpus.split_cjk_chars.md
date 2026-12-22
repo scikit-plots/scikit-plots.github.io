@@ -1,6 +1,6 @@
 # split\_cjk\_chars
 
-scikitplot.corpus.split\_cjk\_chars(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1428)
+scikitplot.corpus.split\_cjk\_chars(*text*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_chunkers/_custom_tokenizer.py#L1428)
 :   Split *text* into individual CJK character tokens.
 
     Non-CJK runs (Latin words, numbers, spaces) are kept as contiguous

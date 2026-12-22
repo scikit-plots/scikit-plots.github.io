@@ -1,6 +1,6 @@
 # plot\_ks\_statistic
 
-scikitplot.decile.kds.plot\_ks\_statistic(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='KS Statistic Plot'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *digits=2*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/decile/kds/_kds.py#L780)
+scikitplot.decile.kds.plot\_ks\_statistic(*y\_true*, *y\_score*, *\**, *pos\_label=None*, *class\_index=1*, *title='KS Statistic Plot'*, *title\_fontsize='large'*, *text\_fontsize='medium'*, *digits=2*, *data=None*, *\*\*kwargs*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/decile/kds/_kds.py#L780)
 :   Generate the KS Statistic Plot from labels and probabilities.
 
     Kolmogorov-Smirnov (KS) statistic is used to measure how well the

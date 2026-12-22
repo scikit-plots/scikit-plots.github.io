@@ -1,6 +1,6 @@
 # capability\_snapshot
 
-scikitplot.corpus.capability\_snapshot(*extra\_distributions=()*, *\**, *load=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_capabilities.py#L303)
+scikitplot.corpus.capability\_snapshot(*extra\_distributions=()*, *\**, *load=False*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_capabilities.py#L303)
 :   Return a read-only snapshot of the runtime corpus capabilities.
 
     Parameters:

@@ -1,6 +1,6 @@
 # RetrievalHit
 
-class scikitplot.corpus.RetrievalHit(*doc*, *score*, *match\_mode*, *backend=None*, *index\_generation=None*, *native\_score=None*, *native\_metric=None*, *contributions=()*, *rank=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L76)
+class scikitplot.corpus.RetrievalHit(*doc*, *score*, *match\_mode*, *backend=None*, *index\_generation=None*, *native\_score=None*, *native\_metric=None*, *contributions=()*, *rank=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L76)
 :   A single search result.
 
     Parameters:
@@ -59,11 +59,11 @@ class scikitplot.corpus.RetrievalHit(*doc*, *score*, *match\_mode*, *backend=Non
         that ranked #1 and #40 used to be indistinguishable – very different
         confidence signals collapsed into one fused float (finding F-R09-02).
 
-    doc: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L76)
+    doc: [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L76)
 
     index\_generation: [IndexGeneration](scikitplot.corpus.IndexGeneration.html#scikitplot.corpus.IndexGeneration "scikitplot.corpus._generation.IndexGeneration") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    match\_mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L76)
+    match\_mode: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L76)
 
     native\_metric: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
     :   Scale of [`native_score`](#scikitplot.corpus.RetrievalHit.native_score "scikitplot.corpus.RetrievalHit.native_score"), e.g. `"cosine_similarity"`.
@@ -85,4 +85,4 @@ class scikitplot.corpus.RetrievalHit(*doc*, *score*, *match\_mode*, *backend=Non
         §19 names rank as the fallback ordering when no validated normalization
         exists – which, per R06, is the case for every non-cosine metric today.
 
-    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_similarity/_similarity.py#L76)
+    score: [float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_similarity/_similarity.py#L76)

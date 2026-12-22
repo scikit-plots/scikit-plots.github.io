@@ -1,6 +1,6 @@
 # WorkflowGraph
 
-class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channels=None*, *initial=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L574)
+class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channels=None*, *initial=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L574)
 :   A checked, immutable workflow: nodes, edges and channels.
 
     Parameters:
@@ -71,7 +71,7 @@ class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channe
     property nodes: [Mapping](https://docs.python.org/3/library/typing.html#typing.Mapping "(in Python v3.15)")[[str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)"), [Any](https://docs.python.org/3/library/typing.html#typing.Any "(in Python v3.15)")]
     :   Every node, by name.
 
-    planner(*\**, *artifacts=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L896)
+    planner(*\**, *artifacts=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L896)
     :   Return the planner that walks this graph.
 
         Parameters:
@@ -90,7 +90,7 @@ class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channe
         Return type:
         :   [*Callable*](https://docs.python.org/3/library/typing.html#typing.Callable "(in Python v3.15)")[[…], [*Decision*](scikitplot.agent.Decision.html#scikitplot.agent.Decision "scikitplot.agent._state.Decision")]
 
-    replay(*state*, *\**, *artifacts=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L921)
+    replay(*state*, *\**, *artifacts=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L921)
     :   Rebuild where `state` stands in this graph.
 
         Parameters:
@@ -114,7 +114,7 @@ class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channe
         Return type:
         :   [*WorkflowView*](scikitplot.agent.WorkflowView.html#scikitplot.agent.WorkflowView "scikitplot.agent._workflow.WorkflowView")
 
-    classmethod sequence(*\*nodes*, *channels=None*, *initial=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L798)
+    classmethod sequence(*\*nodes*, *channels=None*, *initial=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L798)
     :   Return a graph that runs `nodes` in order and ends at the last one.
 
         Parameters:
@@ -142,7 +142,7 @@ class scikitplot.agent.WorkflowGraph(*start*, *nodes*, *edges=()*, *\**, *channe
     property start: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")
     :   The first node’s name.
 
-    tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/agent/_workflow.py#L884)
+    tools()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/agent/_workflow.py#L884)
     :   Return every tool the graph calls, for the agent’s toolset.
 
         Returns:

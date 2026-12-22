@@ -1,6 +1,6 @@
 # builtin\_catalog
 
-scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cleanprompt/_catalog.py#L851)
+scikitplot.cleanprompt.builtin\_catalog()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cleanprompt/_catalog.py#L851)
 :   Return the built-in catalog, read from the compiled JSON.
 
     Returns:

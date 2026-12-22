@@ -1,6 +1,6 @@
 # find\_package\_entry\_by\_key
 
-scikitplot.cython.find\_package\_entry\_by\_key(*cache\_dir*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L751)
+scikitplot.cython.find\_package\_entry\_by\_key(*cache\_dir*, *key*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L751)
 :   Find a single *package* cache entry by key.
 
     Parameters:

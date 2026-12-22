@@ -1,6 +1,6 @@
 # asr\_segment\_metadata
 
-scikitplot.corpus.asr\_segment\_metadata(*segment*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_readers/_whisper.py#L259)
+scikitplot.corpus.asr\_segment\_metadata(*segment*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_readers/_whisper.py#L259)
 :   Return user/backend metadata without allowing core-field shadowing.
 
     Custom ASR backends may attach provider-specific information to a segment.

@@ -1,6 +1,6 @@
 # YouTubeDownloader
 
-class scikitplot.corpus.YouTubeDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *mode='transcript'*, *language='en'*, *include\_auto\_generated=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_youtube.py#L94)
+class scikitplot.corpus.YouTubeDownloader(*input\_url*, *output\_path=None*, *timeout=30.0*, *max\_bytes=104857600*, *verify\_ssl=True*, *block\_private\_ips=True*, *max\_redirects=5*, *user\_agent='Mozilla/5.0 (compatible; scikitplot-corpus/1.0; +https://github.com/scikit-plots/scikit-plots)'*, *mode='transcript'*, *language='en'*, *include\_auto\_generated=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_youtube.py#L94)
 :   YouTube content downloader.
 
     Downloads a transcript, audio track, or video from a single YouTube
@@ -102,7 +102,7 @@ class scikitplot.corpus.YouTubeDownloader(*input\_url*, *output\_path=None*, *ti
 
     block\_private\_ips: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_base.py#L489)
+    cleanup()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_base.py#L489)
     :   Remove the temporary directory owned by this instance, if any.
 
         Safe to call multiple times. If `output_path` was supplied at
@@ -111,7 +111,7 @@ class scikitplot.corpus.YouTubeDownloader(*input\_url*, *output\_path=None*, *ti
         Return type:
         :   None
 
-    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_youtube.py#L208)
+    download()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_youtube.py#L208)
     :   Download the requested content and return a [`DownloadResult`](scikitplot.corpus.DownloadResult.html#scikitplot.corpus.DownloadResult "scikitplot.corpus.DownloadResult").
 
         Dispatches to `_download_transcript`,
@@ -135,7 +135,7 @@ class scikitplot.corpus.YouTubeDownloader(*input\_url*, *output\_path=None*, *ti
 
     include\_auto\_generated: [bool](https://docs.python.org/3/builtins/functions.html#bool "(in Python v3.15)") = True
 
-    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_downloader/_youtube.py#L94)
+    input\_url: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_downloader/_youtube.py#L94)
 
     language: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") = 'en'
 

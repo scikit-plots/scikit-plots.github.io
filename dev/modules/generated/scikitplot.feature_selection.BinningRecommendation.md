@@ -1,6 +1,6 @@
 # BinningRecommendation
 
-class scikitplot.feature\_selection.BinningRecommendation(*feature*, *state*, *rule=None*, *n\_bins=None*, *rule\_n\_bins=None*, *strategy=None*, *edges=()*, *reasons=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L69)
+class scikitplot.feature\_selection.BinningRecommendation(*feature*, *state*, *rule=None*, *n\_bins=None*, *rule\_n\_bins=None*, *strategy=None*, *edges=()*, *reasons=()*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L69)
 :   A frozen bin recommendation for one feature.
 
     Parameters:
@@ -45,9 +45,9 @@ class scikitplot.feature\_selection.BinningRecommendation(*feature*, *state*, *r
 
     edges: [tuple](https://docs.python.org/3/builtins/stdtypes.html#tuple "(in Python v3.15)")[[float](https://docs.python.org/3/builtins/functions.html#float "(in Python v3.15)"), ...] = ()
 
-    feature: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L69)
+    feature: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L69)
 
-    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L120)
+    classmethod from\_dict(*data*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L120)
     :   Rebuild from [`to_dict`](#scikitplot.feature_selection.BinningRecommendation.to_dict "scikitplot.feature_selection.BinningRecommendation.to_dict") output, checking every field.
 
         Parameters:
@@ -82,11 +82,11 @@ class scikitplot.feature\_selection.BinningRecommendation(*feature*, *state*, *r
 
     rule\_n\_bins: [int](https://docs.python.org/3/builtins/functions.html#int "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    state: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L69)
+    state: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)")[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L69)
 
     strategy: [str](https://docs.python.org/3/builtins/stdtypes.html#str "(in Python v3.15)") | [None](https://docs.python.org/3/builtins/constants.html#None "(in Python v3.15)") = None
 
-    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/feature_selection/_binning.py#L113)
+    to\_dict()[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/feature_selection/_binning.py#L113)
     :   Return the shared-data-model form.
 
         Return type:

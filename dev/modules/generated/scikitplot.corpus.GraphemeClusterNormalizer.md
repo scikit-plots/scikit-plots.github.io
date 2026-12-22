@@ -1,6 +1,6 @@
 # GraphemeClusterNormalizer
 
-class scikitplot.corpus.GraphemeClusterNormalizer(*form='NFC'*, *\**, *strip\_bom=True*, *strip\_control=True*, *max\_text\_length=None*, *write\_normalized\_text=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L858)
+class scikitplot.corpus.GraphemeClusterNormalizer(*form='NFC'*, *\**, *strip\_bom=True*, *strip\_control=True*, *max\_text\_length=None*, *write\_normalized\_text=True*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L858)
 :   Normalize text to NFC and compute grapheme cluster boundaries.
 
     **This is the mandatory first step for all multilang processing.**
@@ -105,7 +105,7 @@ class scikitplot.corpus.GraphemeClusterNormalizer(*form='NFC'*, *\**, *strip\_bo
 
     ```
 
-    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/corpus/_normalizers/_normalizer.py#L1000)
+    normalize\_doc(*doc*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/corpus/_normalizers/_normalizer.py#L1000)
     :   Normalize *doc* text to NFC and populate grapheme-cluster counts.
 
         Parameters:

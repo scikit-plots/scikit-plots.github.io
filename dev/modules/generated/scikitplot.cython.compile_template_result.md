@@ -1,6 +1,6 @@
 # compile\_template\_result
 
-scikitplot.cython.compile\_template\_result(*template\_id*, *\**, *module\_name=None*, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *numpy\_support=True*, *numpy\_required=None*, *annotate=None*, *view\_annotate=False*, *compiler\_directives=None*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_templates_api.py#L630)
+scikitplot.cython.compile\_template\_result(*template\_id*, *\**, *module\_name=None*, *cache\_dir=None*, *use\_cache=True*, *force\_rebuild=False*, *verbose=0*, *profile=None*, *numpy\_support=True*, *numpy\_required=None*, *annotate=None*, *view\_annotate=False*, *compiler\_directives=None*, *include\_dirs=None*, *extra\_compile\_args=None*, *extra\_link\_args=None*, *extra\_sources=None*, *support\_files=None*, *support\_paths=None*, *include\_cwd=True*, *lock\_timeout\_s=60.0*, *language=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_templates_api.py#L630)
 :   Compile and import a Cython template and return a structured result.
 
     Parameters:

@@ -1,6 +1,6 @@
 # import\_extension\_from\_path
 
-scikitplot.cython.import\_extension\_from\_path(*artifact\_path*, *\**, *module\_name=None*, *key=None*, *build\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_loader.py#L138)
+scikitplot.cython.import\_extension\_from\_path(*artifact\_path*, *\**, *module\_name=None*, *key=None*, *build\_dir=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_loader.py#L138)
 :   Import an extension module from a filesystem path.
 
     Parameters:

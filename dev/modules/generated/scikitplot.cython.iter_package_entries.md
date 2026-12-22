@@ -1,6 +1,6 @@
 # iter\_package\_entries
 
-scikitplot.cython.iter\_package\_entries(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L619)
+scikitplot.cython.iter\_package\_entries(*cache\_dir*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L619)
 :   List *package* cache entries found under the cache directory.
 
     Parameters:

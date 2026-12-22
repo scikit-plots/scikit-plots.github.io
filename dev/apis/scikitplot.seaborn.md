@@ -8,6 +8,7 @@ This submodule provides a seaborn-like, high-level plotting API for
 machine-learning model exploration.
 
 **User guide.** See the [Seaborn-style model plots](../user_guide/seaborn/index.html#seaborn-index) section for further details.
+.. \_seaborn\_ref-api-into–seaborn:
 
 ## .api into .seaborn
 

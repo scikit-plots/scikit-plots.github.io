@@ -1,0 +1,12 @@
+﻿jackknife\_resampling
+=====================
+
+.. function
+
+.. currentmodule:: scikitplot.stats
+
+.. autofunction:: jackknife_resampling
+
+.. minigallery:: scikitplot.stats.jackknife_resampling
+   :add-heading: Gallery examples
+   :heading-level: -

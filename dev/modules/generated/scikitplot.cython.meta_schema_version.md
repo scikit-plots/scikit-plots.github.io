@@ -1,6 +1,6 @@
 # meta\_schema\_version
 
-scikitplot.cython.meta\_schema\_version(*meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/cython/_cache.py#L75)
+scikitplot.cython.meta\_schema\_version(*meta*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/cython/_cache.py#L75)
 :   Return the schema version recorded in `meta` (0 if absent/legacy).
 
     Parameters:

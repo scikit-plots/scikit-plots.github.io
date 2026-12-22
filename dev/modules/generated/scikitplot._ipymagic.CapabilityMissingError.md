@@ -1,6 +1,6 @@
 # CapabilityMissingError
 
-exception scikitplot.\_ipymagic.CapabilityMissingError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/e66d794f/scikitplot/_ipymagic/_errors.py#L125)
+exception scikitplot.\_ipymagic.CapabilityMissingError(*message*, *\**, *hint=None*, *code=None*)[[source]](https://github.com/scikit-plots/scikit-plots/blob/cf1a68ff/scikitplot/_ipymagic/_errors.py#L125)
 :   An optional package the request needs is not installed.
 
     Annotation:
